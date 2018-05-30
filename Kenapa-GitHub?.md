@@ -19,6 +19,6 @@ Kebetulan pertamanya kita pilih program yg namanya **BebasBayar** kemudian kita 
 
 Saya bisa tunjukkan kalo metoda saya yg saya bikin di BebasBayar bisa bawa banyak afiliasi sekuat yang kita mampu dalam jalankan metoda. Makin kuat maka makin banyak dapat afiliasinya. 
 
-> Metoda ini gak sekali jadi, itu perlu proses yang panjang untuk bisa sampai ke situ. 
+> **_Metoda ini gak sekali jadi, perlu proses yang panjang untuk bisa sampai ke situ._** 
 
 Dulunya saya jg caranya seperti sebagian besar orang yg ikuti bisnis online, sebar sana sebar sini, spam sana spam sini, akhirnya cape sendiri gak hasil². Tapi bagaimanapun pengalaman seperti itu penting, supaya kita tahu bahwa jalankan bisnis online itu gak gampang, gak seperti yg ada di iklan² atau di promosi² yg sering kita jumpai.
