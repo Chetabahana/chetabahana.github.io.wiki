@@ -1,0 +1,1 @@
+Kenapa GitHub? kenapa saya ajak man teman untuk bikin akun di GitHub, kenapa gak di Facebook saja atau di Google saja misalnya. Kenapa harus repot² di GitHub. Ini baiknya saya jelaskan di awal. Kalo tidak pasti jadi blumer di kemudian hari..
