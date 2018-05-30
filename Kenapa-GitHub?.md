@@ -21,4 +21,6 @@ Saya bisa tunjukkan kalo metoda saya yg saya bikin di BebasBayar bisa bawa banya
 
 > **_Metoda ini gak sekali jadi, perlu proses yang panjang untuk bisa sampai ke situ._** 
 
-Dulunya saya jg caranya seperti sebagian besar orang yg ikuti bisnis online, sebar sana sebar sini, spam sana spam sini, akhirnya cape sendiri gak hasil². Tapi bagaimanapun pengalaman seperti itu penting, supaya kita tahu bahwa jalankan bisnis online itu gak gampang, gak seperti yg ada di iklan² atau di promosi² yg sering kita jumpai.
+Dulunya saya jg caranya seperti sebagian besar orang yg ikuti bisnis online, sebar sana sebar sini, spam sana spam sini, akhirnya cape sendiri gak hasil². 
+
+Tapi bagaimanapun pengalaman seperti itu penting, supaya kita tahu bahwa jalankan bisnis online itu gak gampang, gak seperti yg ada di iklan² atau di promosi² yg sering kita jumpai.
