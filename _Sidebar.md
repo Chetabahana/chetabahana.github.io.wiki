@@ -1,4 +1,4 @@
-Kenapa GitHub
+
 ### Contents
 * [[Home]]
 * [[Kenapa GitHub]]
