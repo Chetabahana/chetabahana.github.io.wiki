@@ -1,7 +1,7 @@
 
 ### Contents
 * [[Home]]
-* [[Kenapa GitHub]]
-    * [[Apa itu GitHub]]
+* [[Apa itu GitHub]]
+    * [[Kenapa GitHub]]
     * [[Akun Personal]]
     * [[Akun Organisasi]]
