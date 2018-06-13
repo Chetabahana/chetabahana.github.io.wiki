@@ -1,4 +1,4 @@
-<source lang="cpp">
+<source lang="Common Lisp">
 {% assign assets = site.assets | sort: 'weight' %}
 {% for asset in assets %} 
 { 
