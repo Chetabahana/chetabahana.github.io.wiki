@@ -1,4 +1,4 @@
-<source >
+<source lang="Ruby">
 {% assign assets = site.assets | sort: 'weight' %}
 {% for asset in assets %} 
 { 
