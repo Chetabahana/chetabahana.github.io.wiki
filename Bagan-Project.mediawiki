@@ -1,4 +1,4 @@
-<source lang="python">
+<source lang="cpp">
 {% assign assets = site.assets | sort: 'weight' %}
 {% for asset in assets %} 
 { 
