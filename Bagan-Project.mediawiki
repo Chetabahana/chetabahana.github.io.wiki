@@ -1,4 +1,18 @@
 <source lang="Ruby">
+directory _assets  
+   directory a  
+     file a1 <- weight: 1    
+     file a2 <- weight: 2       
+   directory b    
+     file b1 <- weight: 1    
+     file b2 <- weight: 2        
+     directory c    
+        file c1 <- weight: 1    
+        file c2 <- weight: 2  
+</source>
+
+
+<source lang="Ruby">
 {% assign assets = site.assets | sort: 'weight' %}
 {% for asset in assets %} 
 { 
@@ -6,4 +20,4 @@
 } 
 {% unless forloop.last %},{% endunless %}
 {% endfor %}
-}</source>
+</source>
