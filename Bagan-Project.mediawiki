@@ -21,3 +21,25 @@ directory _assets
 {% unless forloop.last %},{% endunless %}
 {% endfor %}
 </source>
+
+
+<source lang="Ruby">
+{  
+    "title": file a1     <- weight: 1 
+}, 
+{  
+    "title": file b1     <- weight: 1
+}, 
+{  
+    "title": file c1     <- weight: 1
+}, 
+{  
+    "title": file a2     <- weight: 2
+}, 
+{  
+    "title": file b2     <- weight: 2
+}, 
+{  
+    "title": file c2     <- weight: 2
+}
+</source>
