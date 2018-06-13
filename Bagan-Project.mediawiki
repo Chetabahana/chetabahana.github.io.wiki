@@ -1,4 +1,4 @@
-<source lang="JavaScript">
+<source >
 {% assign assets = site.assets | sort: 'weight' %}
 {% for asset in assets %} 
 { 
