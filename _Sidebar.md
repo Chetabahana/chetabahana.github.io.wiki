@@ -4,7 +4,7 @@
 * [[Apa itu GitHub]]
     * [[Kenapa GitHub]]
     * [[Metoda GitHub]]
-* [[Daftar Akun GitHub]]
+* [[Daftar Akun]]
     * [[Akun Personal]]
     * [[Akun Organisasi]]
 * [[Situs GitHub]]
