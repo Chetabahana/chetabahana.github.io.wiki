@@ -5,6 +5,9 @@ https://en.wikipedia.org/wiki/Template:Highlight
 __TOC__
 
 ==Collections==
+
+[[Stakoverflow|https://stackoverflow.com/questions/50820724/how-to-get-jekyll-collections-as-json-base-on-weight-using-liquid]].
+
 ===Struktur===
 <source lang="Ruby">
 directory _assets  
@@ -91,8 +94,6 @@ sort: 'weight'
    ]                                                       
 }   
 </source>
-
-https://stackoverflow.com/questions/50820724/how-to-get-jekyll-collections-as-json-base-on-weight-using-liquid
 
 <code>{{ asset.title }}</code> => Capital
 
