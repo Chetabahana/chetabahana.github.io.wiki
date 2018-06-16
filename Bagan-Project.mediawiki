@@ -96,8 +96,11 @@ sort: 'weight'
 }   
 </source>
 
+==Pemetaan==
+
 <code>{{ asset.title }}</code> => Capital
 
+===Titik Awal===
 <source lang="Ruby">
 {% assign assets = site.assets | sort: 'weight' %}
 {% for asset in assets %} 
@@ -108,9 +111,9 @@ sort: 'weight'
 {% endfor %}
 </source>
 
-
 [[<img src=https://chetabahana.files.wordpress.com/2018/06/assets.png>|https://chetabahana.github.io/images/github/skema/assets-sort-weight.png?raw=true]]
 
+===Konversi===
 <source lang="Ruby">
 _assets/head/head.md
 _assets/skema/sequence.md
@@ -148,6 +151,7 @@ _assets/head/diskusi.md
 _assets/head/bottom.md
 </source>
 
+===Penyederhanaan===
 <source lang="Ruby">
 _assets/head/
 _assets/head/
@@ -184,6 +188,8 @@ _assets/skema/sequence/object.md
 _assets/skema/sequence/method.md
 </source>
 
+==Pemrograman==
+===Size===
 size: https://shopify.github.io/liquid/filters/size/
 
 <source lang="Ruby">
@@ -252,6 +258,7 @@ size: https://shopify.github.io/liquid/filters/size/
     ]
 </source>
 
+===Konversi===
 <source lang="Ruby">
 _assets/skema/sequence/md
 _assets/skema/sequence/object.md
@@ -305,6 +312,7 @@ _assets/head/md
    _assets/head/bottom.md
 </source>
 
+===Json Struktur===
 <source lang="Ruby">
 {   
    "title": "Beranda",
