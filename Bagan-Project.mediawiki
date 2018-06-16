@@ -173,7 +173,7 @@ _assets/skema/sequence/method.md
 </source>
 
 <source lang="Ruby">
-{% assign assets = site.assets | sort: 'weight' %}
+{% assign my_assets = site.assets | sort: 'weight' %}
 {% assign my_size = 0 %}
 {% for asset in my_assets %}
    {% assign my_split = asset.path | split: "/" %}
