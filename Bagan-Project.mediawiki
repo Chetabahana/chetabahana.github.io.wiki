@@ -373,7 +373,7 @@ size: https://shopify.github.io/liquid/filters/size/
     ]
 </source>
 
-===Loop===
+===Array===
 <source lang="Ruby">
     [
 {% assign my_assets = site.assets | sort: 'weight' %}
