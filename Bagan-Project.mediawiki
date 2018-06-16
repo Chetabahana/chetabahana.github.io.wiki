@@ -173,6 +173,71 @@ _assets/skema/sequence/method.md
 </source>
 
 <source lang="Ruby">
+{% assign assets = site.assets | sort: 'weight' %}
+{% assign my_size = 0 %}
+{% for asset in my_assets %}
+   {% assign my_split = asset.path | split: "/" %}
+   {% assign size = my_split | size %}
+   {% if my_size < size  %}
+      {% assign my_size = size %}
+   {% endif %}
+{ 
+    "title": {{ asset.title }}
+} 
+{% unless forloop.last %},{% endunless %}
+{% endfor %}
+</source>
+
+<source lang="Ruby">
+        {
+            "title": 3
+        },
+        {
+            "title": 3
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        },
+        {
+            "title": 4
+        }
+    ]
+</source>
+
+<source lang="Ruby">
 _assets/skema/sequence/md
 _assets/skema/sequence/object.md
 _assets/skema/sequence/method.md
