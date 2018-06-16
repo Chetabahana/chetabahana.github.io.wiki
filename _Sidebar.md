@@ -1,6 +1,7 @@
 
 ### Contents
 * [[Home]]
+* [[Internet]]
     * [[Situs Online]]
     * [[Project Online]]
 * [[Apa itu GitHub]]
