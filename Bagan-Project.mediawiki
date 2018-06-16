@@ -19,7 +19,7 @@ directory _assets
         file c2 <- weight: 2  
 </source>
 
-===Saring===
+===Metoda Saring===
 https://jekyllrb.com/docs/templates/ <br>
 sort: 'weight'
 
@@ -33,7 +33,7 @@ sort: 'weight'
 {% endfor %}
 </source>
 
-
+===Hasil Saring===
 <source lang="Ruby">
 {  
     "title": file a1     <- weight: 1 
@@ -55,6 +55,7 @@ sort: 'weight'
 }
 </source>
 
+===Target Saring===
 <source lang="Ruby">
 {   
    "title": directory a,   
