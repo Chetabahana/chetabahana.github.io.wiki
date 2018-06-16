@@ -182,7 +182,7 @@ _assets/skema/sequence/method.md
       {% assign my_size = size %}
    {% endif %}
 { 
-    "title": {{ asset.title }}
+    "size": {{ my_size }}
 } 
 {% unless forloop.last %},{% endunless %}
 {% endfor %}
@@ -191,49 +191,49 @@ _assets/skema/sequence/method.md
 <source lang="Ruby">
     [
         {
-            "title": 3
+            "size": 3
         },
         {
-            "title": 3
+            "size": 3
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         },
         {
-            "title": 4
+            "size": 4
         }
     ]
 </source>
