@@ -373,7 +373,10 @@ size: https://shopify.github.io/liquid/filters/size/
     ]
 </source>
 
-===Array===
+===Reversed===
+
+[[optional|https://github.com/Shopify/liquid/wiki/Liquid-for-Designers#optional-arguments]]
+
 <source lang="Ruby">
     [
 {% assign my_assets = site.assets | sort: 'weight' %}
@@ -387,7 +390,7 @@ size: https://shopify.github.io/liquid/filters/size/
       {% assign my_size = size %}
    {% endif %}
 {% endfor %}
-{% for size in my_array) %}
+{% for size in my_array reversed %}
         {
             "size": {{ size }}
         }{% unless forloop.last %},{% endunless %}
@@ -398,10 +401,10 @@ size: https://shopify.github.io/liquid/filters/size/
 <source lang="Ruby">
     [
         {
-            "size": 3
+            "size": 4
         },
         {
-            "size": 4
+            "size": 3
         }
     ]
 </source>
