@@ -382,10 +382,10 @@ size: https://shopify.github.io/liquid/filters/size/
 {% for asset in my_assets %}
    {% assign my_split = asset.path | split: "/" %}
    {% assign size = my_split | size %}
-      {% if size > my_size %}
-          {% assign my_array = my_array | push:size %}
-          {% assign my_size = size %}
-      {% endif %}
+   {% if size > my_size %}
+      {% assign my_array = my_array | push:size %}
+      {% assign my_size = size %}
+   {% endif %}
 {% endfor %}
 {% for i in my_array) %}
         {
