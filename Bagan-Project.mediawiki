@@ -15,6 +15,8 @@ directory _assets
         file c2 <- weight: 2  
 </source>
 
+https://jekyllrb.com/docs/templates/  
+sort: 'weight'
 
 <source lang="Ruby">
 {% assign assets = site.assets | sort: 'weight' %}
@@ -85,6 +87,8 @@ directory _assets
 </source>
 
 https://stackoverflow.com/questions/50820724/how-to-get-jekyll-collections-as-json-base-on-weight-using-liquid
+
+{{ asset.title }} => Capital
 
 <source lang="Ruby">
 {% assign assets = site.assets | sort: 'weight' %}
@@ -171,6 +175,8 @@ _assets/skema/sequence/
 _assets/skema/sequence/object.md
 _assets/skema/sequence/method.md
 </source>
+
+size: https://shopify.github.io/liquid/filters/size/
 
 <source lang="Ruby">
 {% assign my_assets = site.assets | sort: 'weight' %}
