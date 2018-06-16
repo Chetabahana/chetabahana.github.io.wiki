@@ -408,3 +408,84 @@ size: https://shopify.github.io/liquid/filters/size/
         }
     ]
 </source>
+
+===Path===
+
+[[optional|https://github.com/Shopify/liquid/wiki/Liquid-for-Designers#optional-arguments]]
+
+<source lang="Ruby">
+    [
+{% assign my_assets = site.assets | sort: 'weight' %}
+{% assign my_size = 2 %}
+{% assign my_array = "" | split: "," %}
+{% for asset in my_assets %}
+   {% assign my_split = asset.path | split: "/" %}
+   {% assign size = my_split | size %}
+   {% if size > my_size %}
+      {% assign my_array = my_array | push:size %}
+      {% assign my_size = size %}
+   {% endif %}
+{% endfor %}
+{% for size in my_array reversed %}
+   {% for asset in my_assets %}
+      {% assign my_split = asset.path | split: "/" %}
+      {% assign size = my_split | size %}
+      {% if size == my_size %}
+        {
+            "path": {{ asset.path }}
+        }{% unless forloop.last %},{% endunless %}
+      {% endif %}
+   {% endfor %}
+{% endfor %}
+    ]
+</source>
+
+<source lang="Ruby">
+    [
+        {
+            "path": _assets/skema/sequence/object.md
+        },
+        {
+            "path": _assets/skema/sequence/method.md
+        },
+        {
+            "path": _assets/head/head.md
+        },
+        {
+            "path": _assets/skema/sequence.md
+        },
+        {
+            "path": _assets/head/beranda.md
+        },
+        {
+            "path": _assets/skema/flowchart.md
+        },
+        {
+            "path": _assets/head/abstrak.md
+        },
+        {
+            "path": _assets/skema/railroad.md
+        },
+        {
+            "path": _assets/head/skema.md
+        },
+        {
+            "path": _assets/head/eksekusi.md
+        },
+        {
+            "path": _assets/head/portfolio.md
+        },
+        {
+            "path": _assets/head/network.md
+        },
+        {
+            "path": _assets/head/publikasi.md
+        },
+        {
+            "path": _assets/head/diskusi.md
+        },
+        {
+            "path": _assets/head/bottom.md
+        }
+    ] 
+</source>
