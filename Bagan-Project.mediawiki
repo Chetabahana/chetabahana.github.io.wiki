@@ -15,7 +15,7 @@ directory _assets
         file c2 <- weight: 2  
 </source>
 
-https://jekyllrb.com/docs/templates/  
+https://jekyllrb.com/docs/templates/ <br>
 sort: 'weight'
 
 <source lang="Ruby">
@@ -88,7 +88,7 @@ sort: 'weight'
 
 https://stackoverflow.com/questions/50820724/how-to-get-jekyll-collections-as-json-base-on-weight-using-liquid
 
-{{ asset.title }} => Capital
+<code>{{ asset.title }}</code> => Capital
 
 <source lang="Ruby">
 {% assign assets = site.assets | sort: 'weight' %}
