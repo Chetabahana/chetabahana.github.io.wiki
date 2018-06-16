@@ -4,6 +4,8 @@ https://en.wikipedia.org/wiki/Template:Highlight
 
 __TOC__
 
+==Collection==
+===Struktur===
 <source lang="Ruby">
 directory _assets  
    directory a  
@@ -17,6 +19,7 @@ directory _assets
         file c2 <- weight: 2  
 </source>
 
+===Saring===
 https://jekyllrb.com/docs/templates/ <br>
 sort: 'weight'
 
