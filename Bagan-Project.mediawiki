@@ -307,6 +307,7 @@ _assets/head/md
 size: https://shopify.github.io/liquid/filters/size/
 
 <source lang="Ruby">
+    [
 {% assign my_assets = site.assets | sort: 'weight' %}
 {% assign my_size = 0 %}
 {% for asset in my_assets %}
@@ -315,11 +316,11 @@ size: https://shopify.github.io/liquid/filters/size/
    {% if my_size < size  %}
       {% assign my_size = size %}
    {% endif %}
-{ 
-    "size": {{ my_size }}
-} 
-{% unless forloop.last %},{% endunless %}
+        { 
+            "size": {{ my_size }}
+        }{% unless forloop.last %},{% endunless %}
 {% endfor %}
+    ]
 </source>
 
 <source lang="Ruby">
@@ -372,3 +373,35 @@ size: https://shopify.github.io/liquid/filters/size/
     ]
 </source>
 
+===Loop===
+<source lang="Ruby">
+    [
+{% assign my_assets = site.assets | sort: 'weight' %}
+{% assign my_size = 2 %}
+{% assign my_array = "" | split: "," %}
+{% for asset in my_assets %}
+   {% assign my_split = asset.path | split: "/" %}
+   {% assign size = my_split | size %}
+      {% if size > my_size %}
+          {% assign my_array = my_array | push:size %}
+          {% assign my_size = size %}
+      {% endif %}
+{% endfor %}
+{% for i in my_array) %}
+        {
+            "size": {{ i }}
+        }{% unless forloop.last %},{% endunless %}
+{% endfor %}
+    ]
+</source>
+
+<source lang="Ruby">
+    [
+        {
+            "size": 3
+        },
+        {
+            "size": 4
+        }
+    ]
+</source>
