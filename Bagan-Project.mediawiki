@@ -508,7 +508,7 @@ size: https://shopify.github.io/liquid/filters/size/
 {% assign my_paths = "" | split: "," %}
 {% for my_size in my_path reversed %}
    {% for asset in my_assets %}
-      {% unless my_path.path contains "/head/" %}   
+      {% unless asset.path contains "/head/" %}   
          {% assign my_split = asset.path | split: "/" %}
          {% assign size = my_split | size %}
          {% if size == my_size %}
@@ -612,7 +612,7 @@ size: https://shopify.github.io/liquid/filters/size/
 {% assign my_paths = "" | split: "," %}
 {% for my_size in my_path reversed %}
    {% for asset in my_assets %}
-      {% unless my_path.path contains "/head/" %}   
+      {% unless asset.path contains "/head/" %}   
          {% assign my_split = asset.path | split: "/" %}
          {% assign size = my_split | size %}
          {% if size == my_size %}
