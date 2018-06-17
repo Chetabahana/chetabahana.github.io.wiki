@@ -2,6 +2,8 @@ Prinsip nya projek ini utamanya di API nya, jadi yg saya bikin ini tujuannya sup
 
 Sebenernya udah ada yang kembangin ilmunya, namanya Artificial Intelligence (AI) kelanjutan dari IT (Information Teknologi). Dia bukan lagi spt mesin tapi lebih seperti kecerdasan buatan.
 
+[[https://chetabahana.files.wordpress.com/2018/06/artificial_intelligence.jpg|Artificial_Intelligence]]
+
 Seperti yg saya uraikan sebelumnya, nanti orang² kaya dunia akan dikuasai oleh yg menang online. Karena nanti duit dunia sebagian besarnya muter di dunia online.
 
 Nanti itu mungkin gak ngaruh kita punya rupiah, dolar, atau yuan. Semuanya berlaku di dunia online. Semuanya bisa dibelanjain di online.
