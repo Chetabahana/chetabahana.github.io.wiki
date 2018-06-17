@@ -629,9 +629,9 @@ size: https://shopify.github.io/liquid/filters/size/
 {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"path": {{ my_path.path | jsonify }}
 {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}}{% unless forloop.last %},{% endunless %}
    {% endcapture %}
-   {% assign my_captures =  my_captures | push:my_capture %}
+   {% assign my_captures = my_captures | push:my_capture %}
 {% endfor %}
-{% for my_capture in my_array %}
+{% for my_capture in my_captures %}
    {{ my_capture }}
 {% endfor %}
 {% assign my_asset = "" | split: "," %}
