@@ -650,7 +650,7 @@ size: https://shopify.github.io/liquid/filters/size/
    {% endfor %}  
 {{ my_tab }}{{ my_tab }}{
 {{ my_tab }}{{ my_tab }}{{ my_tab }}"path": {{ asset.path | jsonify }}
-{% if my_asset | split: "," | size %}{% for my_captures in my_captures %}{{ my_captures[] }}{% endfor %}{% else %}[]{% endif %}
+{% if my_index | split: "," | size %}{% for index in my_index %}{{ my_captures[index] }}{% endfor %}{% else %}[]{% endif %}
 {{ my_tab }}{{ my_tab }}}{% unless forloop.last %},{% endunless %}
    {% endfor %}
 {% endfor %}
