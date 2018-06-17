@@ -543,3 +543,53 @@ size: https://shopify.github.io/liquid/filters/size/
 {% endfor %}
 {{ my_tab }}]
 </source>
+
+<source lang="Ruby">
+    [
+                {
+                    "path": "_assets/skema/sequence/object.md"
+                },
+                {
+                    "path": "_assets/skema/sequence/method.md"
+                },
+            {
+                "path": "_assets/skema/sequence.md"
+            },
+            {
+                "path": "_assets/skema/flowchart.md"
+            },
+            {
+                "path": "_assets/skema/railroad.md"
+            },
+        {
+            "path": "_assets/head/head.md"
+        },
+        {
+            "path": "_assets/head/beranda.md"
+        },
+        {
+            "path": "_assets/head/abstrak.md"
+        },
+        {
+            "path": "_assets/head/skema.md"
+        },
+        {
+            "path": "_assets/head/eksekusi.md"
+        },
+        {
+            "path": "_assets/head/portfolio.md"
+        },
+        {
+            "path": "_assets/head/network.md"
+        },
+        {
+            "path": "_assets/head/publikasi.md"
+        },
+        {
+            "path": "_assets/head/diskusi.md"
+        },
+        {
+            "path": "_assets/head/bottom.md"
+        }
+    ]
+</source>
