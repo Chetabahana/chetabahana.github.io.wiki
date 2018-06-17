@@ -511,7 +511,7 @@ size: https://shopify.github.io/liquid/filters/size/
       {% assign my_split = asset.path | split: "/" %}
       {% assign size = my_split | size %}
       {% if size == my_size %}
-         {% assign my_paths = my_paths | push:asset.path %}
+         {% assign my_paths = my_paths | push:asset %}
       {% endif %}
    {% endfor %}
 {% endfor %}
