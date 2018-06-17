@@ -641,8 +641,8 @@ size: https://shopify.github.io/liquid/filters/size/
    {% endif %}
 {% endfor %}
 {% for asset in my_asset %}
-   {% assign my_index = asset.title | downcase | prepend: "_assets/" | append: "/" %}
-   {% assign my_asset = "" | split: "," %}
+   {% assign my_title = asset.title | downcase | prepend: "_assets/" | append: "/" %}
+   {% assign my_index = "" | split: "," %}
    {% for my_path in my_paths %}
       {% if my_path.path contains my_index %}
          {% assign my_asset = my_asset | push:my_path %}
