@@ -616,27 +616,36 @@ size: https://shopify.github.io/liquid/filters/size/
 {% assign my_paths = "" | split: "," %}
 {% for my_size in my_path reversed %}
    {% for asset in my_assets %}
-      {% unless asset.path contains "/head/" %}   
+      {% unless asset.path contains "/head/" %}
          {% assign my_split = asset.path | split: "/" %}
          {% assign size = my_split | size %}
          {% if size == my_size %}
-            {% assign my_paths = my_paths | push:asset %}
+             {% assign my_paths = my_paths | push:asset %}
          {% endif %}
       {% endunless %}
    {% endfor %}
 {% endfor %}
-{% assign my_captures = "" | split: "::" %}
+{% assign my_captures = "" | split: "," %}
 {% for my_path in my_paths %}
-   {% assign my_size = my_path.path | split: "/" | size %}
+   {% assign my_split = my_path.path | split: "/" %}
+   {% assign my_part = my_split | size | minus:2 %}
+   {% assign my_size = my_split | size | | times: 2 | minus:2 %}
+   {% assign my_dir = my_split[my_part] | prepend: "/" | append: "/" %}
+   {% assign my_title = my_path.title | downcase | prepend: my_dir | append: "/" %}
+   {% assign my_index = "" | split: "," %}
+   {% for my_push in my_paths %}
+      {% if my_push.path contains my_title %}
+         {% assign my_index = my_index | push:forloop.index0 %}
+      {% endif %}
+   {% endfor %}
    {% capture my_capture %}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"path": {{ my_path.path | jsonify }}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}}{% unless forloop.last %},{% endunless %}
+        {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{
+        {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"path": {{ my_path.path | jsonify }}{% assign my_index_size = my_index | size %}{% if my_index_size > 0 %},
+        {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"item": [{% for index in my_index %}{{ my_captures[index] }}{% unless forloop.last %},{% endunless %}{% endfor %}
+        {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}]{% endif %}
+        {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}}
    {% endcapture %}
-   {% assign my_captures = my_captures | push:my_capture %}
-{% endfor %}
-{% for my_capture in my_captures %}
-   {{ my_capture }}
+   {% assign my_captures =  my_captures | push:my_capture %}
 {% endfor %}
 {% assign my_asset = "" | split: "," %}
 {% for asset in my_assets %}
@@ -650,14 +659,67 @@ size: https://shopify.github.io/liquid/filters/size/
    {% for my_path in my_paths %}
       {% assign my_size = my_path.path | split: "/" | size %}
       {% if my_size == 3 and my_path.path contains my_title %}
-         {% assign my_index = my_index | push:forloop.index0 %}
+          {% assign my_index = my_index | push:forloop.index0 %}
       {% endif %}
-   {% endfor %}  
-{{ my_tab }}{{ my_tab }}{
-{{ my_tab }}{{ my_tab }}{{ my_tab }}"path": {{ asset.path | jsonify }}
-{% if my_index | split: "," | size %}{% for index in my_index %}{{ my_captures[index] }}{% endfor %}{% else %}[]{% endif %}
-{{ my_tab }}{{ my_tab }}}{% unless forloop.last %},{% endunless %}
    {% endfor %}
-{% endfor %}
+{{ my_tab }}{{ my_tab }}{
+{{ my_tab }}{{ my_tab }}{{ my_tab }}"path": {{ asset.path | jsonify }}{% assign my_index_size = my_index | size %}{% if my_index_size > 0 %},
+{{ my_tab }}{{ my_tab }}{{ my_tab }}"item": [{% for index in my_index %}{{ my_captures[index] }}{% unless forloop.last %},{% endunless %}{% endfor %}
+{{ my_tab }}{{ my_tab }}{{ my_tab }}]{% endif %}
+{{ my_tab }}{{ my_tab }}}{% unless forloop.last %},{% endunless %}{% endfor %}
 {{ my_tab }}]
+</source>
+
+<source lang="Ruby">
+    [
+        {
+            "path": "_assets/head/head.md"
+        },
+        {
+            "path": "_assets/head/beranda.md"
+        },
+        {
+            "path": "_assets/head/abstrak.md"
+        },
+        {
+            "path": "_assets/head/skema.md",
+            "item": [
+                {
+                    "path": "_assets/skema/sequence.md",
+                    "item": [
+                        {
+                            "path": "_assets/skema/sequence/object.md"
+                        },
+                        {
+                            "path": "_assets/skema/sequence/method.md"
+                        }
+                    ]
+                },
+                {
+                    "path": "_assets/skema/flowchart.md"
+                },
+                {
+                    "path": "_assets/skema/railroad.md"
+                }
+            ]
+        },
+        {
+            "path": "_assets/head/eksekusi.md"
+        },
+        {
+            "path": "_assets/head/portfolio.md"
+        },
+        {
+            "path": "_assets/head/network.md"
+        },
+        {
+            "path": "_assets/head/publikasi.md"
+        },
+        {
+            "path": "_assets/head/diskusi.md"
+        },
+        {
+            "path": "_assets/head/bottom.md"
+        }
+    ]
 </source>
