@@ -431,9 +431,9 @@ size: https://shopify.github.io/liquid/filters/size/
       {% assign my_split = asset.path | split: "/" %}
       {% assign size = my_split | size %}
       {% if size == my_size %}
-        {
+         {
             "path": {{ asset.path | jsonify }}
-        }{% unless forloop.last %},{% endunless %}
+         }{% unless forloop.last %},{% endunless %}
       {% endif %}
    {% endfor %}
 {% endfor %}
