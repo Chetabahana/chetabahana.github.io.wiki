@@ -517,7 +517,7 @@ size: https://shopify.github.io/liquid/filters/size/
 {% endfor %}
 {% assign my_array = "" | split: "::" %}
 {% for my_path in my_paths %}
-   {% assign my_size = my_path.path | split: "/" %}
+   {% assign my_size = my_path.path | split: "/" | size %}
    {% capture my_capture %}
         {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{
             {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}"path": {{ my_path.path | jsonify }}
