@@ -14,6 +14,7 @@ Jadi saya apa boleh buat, solusi nya ya mesti mikir aja sendiri..
 ''Note: If you can't understand bahasa, you may see what this all about here in [[Stack Overflow|https://stackoverflow.com/questions/50820724/how-to-get-jekyll-collections-as-json-base-on-weight-using-liquid]]''.
 
 ===Struktur===
+https://github.com/chetabahana/chetabahana.github.io/tree/master/_assets
 <source lang="Ruby">
 directory _assets  
    directory a  
@@ -307,6 +308,8 @@ _assets/head/md
 </source>
 
 ==Pemrograman==
+https://github.com/chetabahana/chetabahana.github.io/blob/master/feed.json
+https://github.com/chetabahana/chetabahana.github.io/blob/master/_includes/feed/Json
 ===Size===
 size: https://shopify.github.io/liquid/filters/size/
 
@@ -880,3 +883,9 @@ size: https://shopify.github.io/liquid/filters/size/
         }
     ]
 </source>
+
+===Terapan===
+- Input API: https://github.com/MarketLeader
+- Hasil: https://chetabahana.github.io/feed.json
+- Studi: https://jsfiddle.net/chetabahana/rrxnah40/
+- Terapan: https://chetabahana.github.io/#chetabahana-skema
