@@ -11,8 +11,7 @@ You are browsing our **wiki** :
 * [Google Sites API](https://github.com/MarketLeader/Google-Sites-API)
 * [Google-Content-API](https://github.com/MarketLeader/Google-Content-API)
 * [Google AdWords API](https://github.com/MarketLeader/Google-AdWords-API)
-* [Current Repository](https://github.com/chetabahana/chetabahana.github.io)
-* [Document Repository](https://github.com/chetabahana/chetabahana.github.io/wiki)
+* [Document Repository](https://github.com/chetabahana/chetabahana.github.io)
 * [Destinasi Chetabahana](https://github.com/MarketLeader/Toko-Chetabahana)
 
 ### Daftar Isi
