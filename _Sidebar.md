@@ -6,13 +6,13 @@ You are browsing our **wiki** :
 * [Home](https://github.com/MarketLeader)
 * [Konsep](https://marketleader.github.io/)
 * [Presentasi](https://chetabahana.github.io/)
+* [Repository](https://github.com/chetabahana/chetabahana.github.io)
 * [Bagan Project](https://github.com/MarketLeader/marketleader.github.io/wiki)
 * [Project Tutorial](https://github.com/MarketLeader/Tutorial-HelloWorld)
 * [Google Sites API](https://github.com/MarketLeader/Google-Sites-API)
 * [Google-Content-API](https://github.com/MarketLeader/Google-Content-API)
 * [Google AdWords API](https://github.com/MarketLeader/Google-AdWords-API)
-* [Document Repository](https://github.com/chetabahana/chetabahana.github.io)
-* [Destinasi Chetabahana](https://github.com/MarketLeader/Toko-Chetabahana)
+* [Project Implementasi](https://github.com/MarketLeader/Toko-Chetabahana)
 
 ### Daftar Isi
 * [[Home]]
