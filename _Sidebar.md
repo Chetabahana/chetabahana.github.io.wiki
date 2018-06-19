@@ -26,6 +26,6 @@ You are browsing our **wiki** :
     * [[Akun Personal]]
     * [[Akun Organisasi]]
 * [[Situs GitHub]]
-    * [[Bagan Project]]
+    * [[Portfolio]]    
     * [[Project API]]
-    * [[Portfolio]]
+    * [[Bagan Project]]
