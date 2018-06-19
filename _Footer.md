@@ -2,7 +2,7 @@
 
 This documentation is licensed under Apache License, Version 2.0.
 
-> Copyright (c) 2014-2015 [Chetabahana Project](https://github.com/MarketLeader "Chetabahana.com")
+> Copyright (c) 2018 [Chetabahana Project](https://github.com/MarketLeader "Open Source Project - Chetabahana.com")
 > 
 > Licensed under the Apache License, Version 2.0 (the "License");
 > you may not use this file except in compliance with the License.
