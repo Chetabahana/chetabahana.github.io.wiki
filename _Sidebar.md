@@ -1,5 +1,5 @@
 # Pratinjau
-You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabahana.github.io)**:   
+You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabahana.github.io)**   
       
 [![Chetabahana Project](https://chetabahana.github.io/logo.png)](https://chetabahana.github.io/)    
 ## Navigasi
