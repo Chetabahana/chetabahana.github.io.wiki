@@ -1,5 +1,5 @@
 ## License
-:arrow_double_up:
+
 This documentation is licensed under Apache License, Version 2.0.
 
 > Copyright (c) 2018 [Chetabahana Project](https://github.com/MarketLeader "Open Source Project - Chetabahana.com")
