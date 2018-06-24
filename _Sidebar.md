@@ -22,7 +22,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
 * [[Apa itu GitHub]]
     * [[Kenapa GitHub]]
     * [[Metoda GitHub]]
-* [[Daftar Akun]]
+* [[Cara Daftar Akun]]
     * [[Akun Personal]]
     * [[Akun Organisasi]]
 * [[Situs GitHub]]
