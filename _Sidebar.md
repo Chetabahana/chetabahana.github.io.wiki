@@ -26,6 +26,5 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
     * [[Akun Personal]]
     * [[Akun Organisasi]]
 * [[Situs GitHub]]
-    * [[Portfolio]]    
     * [[Project API]]
     * [[Bagan Project]]
