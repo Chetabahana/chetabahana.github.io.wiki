@@ -16,7 +16,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
 
 ### Daftar Isi
 * [[Home]]
-* [[Internet]]
+* [[Dunia Internet]]
     * [[Situs Online]]
     * [[Project Online]]
 * [[Apa itu GitHub]]
