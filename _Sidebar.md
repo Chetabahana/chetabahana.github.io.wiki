@@ -15,7 +15,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
 * [Project Implementasi](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
 
 ### Daftar Isi
-* [[Home]]
+* [[Beranda]]
 * [[Dunia Internet]]
     * [[Situs Online]]
     * [[Project Online]]
