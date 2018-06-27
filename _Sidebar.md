@@ -3,7 +3,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       
 [![Chetabahana Project](https://chetabahana.github.io/logo.png)](https://chetabahana.github.io/)    
 ## Navigasi
-* [Home](https://chetabahana.github.io)
+* [Site](https://chetabahana.github.io)
 * [Project](https://github.com/MarketLeader)
 * [Pratinjau](https://github.com/chetabahana/chetabahana.github.io/wiki)
 * [Skema Kerja](https://marketleader.github.io/)
