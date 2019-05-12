@@ -294,16 +294,15 @@ Bisa canggihnya itu karena pake sistem baris tadi..
 
 Saya contohkan gini:
 
-Kita misalkan saja kalau dikasi 0 alatnya mati
-Dikasi 1 alatnya hidup
+Kita misalkan saja kalau:
 
-0 - mati<br>
-1 - nyala
+Dikasi 0 alatnya mati<br>
+Dikasi 1 alatnya hidup<br>
 
 Kan bisa ditulis seperti ini:
 <source lang="Ruby">
-0
-1
+0 - mati
+1 - nyala
 </source>
 
 Nah coba kita kasi baris.<br>
@@ -327,20 +326,26 @@ Dia bisa 2³ = 8<br>
 Kalo 1 bit kita terjemah kan 0 dan 1, terus kalo yg 2 dan 3 bit itu berapa..?
 
 Nah yg 2 bit spt ini:<br>
-00 diterjemahkan 0<br>
-01 diterjemahkan 1<br>
-10 diterjemahkan 2<br>
-11 diterjemahkan 3<br>
+
+<source lang="Ruby">
+00 diterjemahkan 0
+01 diterjemahkan 1
+10 diterjemahkan 2
+11 diterjemahkan 3
+</source>
 
 Yg 3 bit spt ini<br>
-000 diterjemahkan 0<br>
-001 diterjemahkan 1<br>
-010 diterjemahkan 2<br>
-011 diterjemahkan 3<br>
-100 diterjemahkan 4<br>
-101 diterjemahkan 5<br>
-110 diterjemahkan 6<br>
-111 diterjemahkan 7<br>
+<source lang="Ruby">
+000 diterjemahkan 0
+001 diterjemahkan 1
+010 diterjemahkan 2
+011 diterjemahkan 3
+100 diterjemahkan 4
+101 diterjemahkan 5
+110 diterjemahkan 6
+111 diterjemahkan 7
+</source>
+
 Begitu seterusnya..
 
 ===Bit dan Byte===
