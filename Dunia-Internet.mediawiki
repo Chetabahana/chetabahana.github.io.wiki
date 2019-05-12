@@ -305,9 +305,9 @@ Kan bisa ditulis seperti ini:
 1 - nyala
 </source>
 
-Nah coba kita kasi baris.<br>
-Misal dua baris.
+Nah coba kita kasi seperti tentara berbaris.<br>
 
+Misal barisnya dua-dua.
 <source lang="Ruby">
 00
 01
@@ -315,18 +315,20 @@ Misal dua baris.
 11
 </source>
 
-Nah yg 1 baris istilahnya 1 bit<br>
-Yg 2 baris 2 bit<br>
-Yg 1 bit bisa simpen dua data (0 dan 1)<br>
-Yang 2 bit bisa simpen 4 data (00, 01, 10, dan 11)<br>
+Nah yg baris 1-1 istilahnya 1 bit<br>
+Yg baris 2-2 istilahnya 2 bit<br>
 
-Kalo 3 bit berapa?<br>
+Yg 1 bit bisa simpen dua macam data (0 dan 1)<br>
+Yang 2 bit bisa simpen 4 macam data (00, 01, 10, dan 11)<br>
+
+Jumlah macam data nya alan ikut krlipatan bilangan pangkat 2.
+
+Jadi kalo 3 bit berapa?<br>
 Dia bisa 2³ = 8<br>
 
 Kalo 1 bit kita terjemah kan 0 dan 1, terus kalo yg 2 dan 3 bit itu berapa..?
 
 Nah yg 2 bit spt ini:<br>
-
 <source lang="Ruby">
 00 diterjemahkan 0
 01 diterjemahkan 1
