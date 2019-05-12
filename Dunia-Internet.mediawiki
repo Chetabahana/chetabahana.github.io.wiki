@@ -204,6 +204,9 @@ Karena kan kita sebelum bicara kita tekan nomer dulu, nah nomer yg kita tekan ta
 
 Dengan data ini maka telepon yg kita tekan nomernya itu bunyi..
 
+Nah saat itu peristiwa mengalirnya data dari satu tempat ke tempat lain telah terjadi, sebenernya itu sudah berupa internet..
+
+Cuma saat itu baru data berupa nomer saja yg bisa dialirkan, jadi belom bisa alirkan kata², maklum waktu itu pemikiran dan keperluan manusia belum sampai kesitu..
 
 Jadi saya sederhanakannya gini:
 Misal alat kita tersambung kabel telepon, saya ketik nomer, terus nomernya nyampe ke temen²..
@@ -297,10 +300,15 @@ Dikasi 1 alatnya hidup
 0 - mati<br>
 1 - nyala
 
+Kan bisa ditulis seperti ini:
+<source lang="Ruby">
+0
+1
+</source>
+
 Nah coba kita kasi baris.<br>
 Misal dua baris.
 
-Kan bisa gini:
 <source lang="Ruby">
 00
 01
@@ -308,51 +316,61 @@ Kan bisa gini:
 11
 </source>
 
-Nah yg 1 baris istilahnya 1 bit
-Yg 2 baris 2 bit
-Yg 1 bit bisa simpen dua data (0 dan 1)
-Yang 2 bit bisa simpen 4 data (00, 01, 10, dan 11)
-Kalo 3 bit berapa?
-Dia bisa 2³ = 8
-Nah kalo 1 bit kita terjemah kan 0 dan 1, terus kalo yg 2 dan 3 bit itu berapa..?
-Nah yg 2 bit spt ini
-00 diterjemahkan 0
-01 diterjemahkan 1
-10 diterjemahkan 2
-11 diterjemahkan 3
-Yg 3 bit spt ini
-000 diterjemahkan 0
-001 diterjemahkan 1
-010 diterjemahkan 2
-011 diterjemahkan 3
-100 diterjemahkan 4
-101 diterjemahkan 5
-110 diterjemahkan 6
-111 diterjemahkan 7
+Nah yg 1 baris istilahnya 1 bit<br>
+Yg 2 baris 2 bit<br>
+Yg 1 bit bisa simpen dua data (0 dan 1)<br>
+Yang 2 bit bisa simpen 4 data (00, 01, 10, dan 11)<br>
+
+Kalo 3 bit berapa?<br>
+Dia bisa 2³ = 8<br>
+
+Kalo 1 bit kita terjemah kan 0 dan 1, terus kalo yg 2 dan 3 bit itu berapa..?
+
+Nah yg 2 bit spt ini:<br>
+00 diterjemahkan 0<br>
+01 diterjemahkan 1<br>
+10 diterjemahkan 2<br>
+11 diterjemahkan 3<br>
+
+Yg 3 bit spt ini<br>
+000 diterjemahkan 0<br>
+001 diterjemahkan 1<br>
+010 diterjemahkan 2<br>
+011 diterjemahkan 3<br>
+100 diterjemahkan 4<br>
+101 diterjemahkan 5<br>
+110 diterjemahkan 6<br>
+111 diterjemahkan 7<br>
 Begitu seterusnya..
 
 ===Bit dan Byte===
 Nah dengan kemajuan jaman, yang tadinya cuma bisa sekian bit sekaramg ini sudah era milyaran sampe trilyunan bit bisa diproses perdetiknya..
-Padahal kalo kita pecah isinya cuma 2, nyala dan mati.. Cuma barisnya itu, milyaran bahkan trilyunan perdetik, jadi perdetik alat sekarang bisa terjemahkan data segitu banyaknya makanya gimana gak canggih sekarang ini..
+
+Padahal kalo kita pecah isinya cuma 2, nyala dan mati.. 
+
+Cuma barisnya itu, milyaran bahkan trilyunan perdetik, jadi perdetik alat sekarang bisa terjemahkan data segitu banyaknya makanya gimana gak canggih sekarang ini..
+
 Apalagi dengan ditemukannya kabel optik dan sistem wifi 4G/5G makin canggih aja internet..
 
 ===Kabel Optik===
 Kabel Optik itu yang ngalir didalamya bukan arus tapi cahaya..
-Knp cahaya?
-Krn cahaya bisa diterjemahkan sbg nyala dan mati ya kan? Jadi kabel optik itu murni buat alirkan data..
+
+Knp cahaya?<br>
+
+Krn cahaya bisa diterjemahkan sebagai nyala dan mati ya kan? 
+
+Jadi kabel optik itu murni buat alirkan data..
 
 kelebihan serat optik mengalirkan data dibanding kabel telepon (tembaga)..
 
 ===Gelombang===
 Terus kalo yg wifi seperti hape itu gimana?
+
 Prinsipnya sama dengan kabel, dia pake media gelombang magnet untuk datanya sampe..
+
 Itu sama aja spt siaran dari pemancar tv, atau radio fm, bedanya bisa berlangsung secara dua arah..
 
 [[<img src="http://i3.ytimg.com/vi/N3Q_haXqTqs/hqdefault.jpg">|https://youtu.be/N3Q_haXqTqs]]
-
-Nah saat itu peristiwa mengalirnya data dari satu tempat ke tempat lain telah terjadi, sebenernya itu sudah berupa internet..
-
-Cuma saat itu baru data berupa nomer saja yg bisa dialirkan, jadi belom bisa alirkan kata², maklum waktu itu pemikiran dan keperluan manusia belum sampai kesitu..
 
 Nah sesuai kemajuan jaman, ahirnya yg saat pada saat itu cuma bisa alirkan nomer² tadi dikembangkan sehingga bisa berupa huruf alpabet.
 
