@@ -13,6 +13,8 @@ Contoh sederhana dari API saya bisa kasih seperti ini
 https://api.github.com/users/chetabahana
 ```
 dengan API ini kita bisa tahu apa aja isi akun..
+===Authorisasi===
+* [[Authentication|https://developer.github.com/v3/guides/getting-started/#authentication]]
 ```
 curl -i -u chetabahana -d '{"scopes": ["repo", "user"], "note": "getting-started"}' \
 >    https://api.github.com/authorizations
