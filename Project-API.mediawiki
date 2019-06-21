@@ -14,7 +14,8 @@ Contoh sederhana dari API saya bisa kasih seperti ini
 https://api.github.com/users/chetabahana
 ```
 dengan API ini kita bisa tahu apa aja isi akun..
-===Authorisasi===
+
+===Token===
 * [[Authentication|https://developer.github.com/v3/guides/getting-started/#authentication]]
 ```
 curl -i -u chetabahana -d '{"scopes": ["repo", "user"], "note": "getting-started"}' \
@@ -67,6 +68,13 @@ X-GitHub-Request-Id: B196:7983:7B0B95:1063FB5:5D0D3439
 }
 
 ```
+===Authorisasi===
+```
+curl -i -H "Authorization: token xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" \
+    https://api.github.com/user
+```
+
+
 Jadi dengan API ini kita bisa dapatkan data barang, laku apa enggak itu barang di pasaran, bahkan sampe siapa saja saingan2 kita yg jual tu barang, brp harganya, brp banyak dia lalu, dll..
 
 Tujuan utama nya kesitu, jadi kita tahu posisi toko kita, dari situ kita bisa lakukan langkah2 untuk kuasai pasar. 
