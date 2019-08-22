@@ -17,6 +17,45 @@ Konfirmasi akan dikirim via email seperti berikut ini:
 
 Lihat [[dokumentasi|https://help.github.com/en/categories/automating-your-workflow-with-github-actions]] dan [[lab pembelajaran|https://lab.github.com/github/hello-github-actions!?utm_source=announcement&utm_medium=email&utm_campaign=ww-actions-beta-080819]] untuk membuat "hello world" pertama Anda. Kemudian kunjungi salah satu repositori Anda, klik tab Actions” untuk membuat workflow pertama Anda.
 
+==Trigger Workflow==
+* [[https://help.github.com/en/articles/events-that-trigger-workflows|https://help.github.com/en/articles/events-that-trigger-workflows]]
+
+Melebihi batas penggunaan dapat menyebabkan antrian pekerjaan, gagal berjalan, atau gagal menyelesaikan. Batas dapat berubah.
+
+* Anda dapat menjalankan hingga 20 alur kerja secara bersamaan per repositori.
+* Anda dapat menjalankan hingga 1000 permintaan API dalam satu jam di semua tindakan dalam repositori.
+* Setiap pekerjaan dalam alur kerja dapat berjalan hingga 6 jam waktu eksekusi.
+* Anda dapat menjalankan hingga 20 pekerjaan secara bersamaan per repositori di semua alur kerja.
+===Push===
+
+
+===Cronjob===
+Contoh ini memicu alur kerja setiap 15 menit:
+```
+on:
+  schedule:
+  # * is a special character in YAML so you have to quote this string
+  - cron:  '*/15 * * * *'
+Cron syntax has five fields separated by a space, and each field represents a unit of time.
+
+┌───────────── minute (0 - 59)
+│ ┌───────────── hour (0 - 23)
+│ │ ┌───────────── day of the month (1 - 31)
+│ │ │ ┌───────────── month (1 - 12 or JAN-DEC)
+│ │ │ │ ┌───────────── day of the week (0 - 6 or SUN-SAT)
+│ │ │ │ │                                   
+│ │ │ │ │
+│ │ │ │ │
+```
+===Eksternal===
+Anda dapat menggunakan GitHub API untuk memicu acara webhook yang disebut repository_dispatch ketika Anda ingin memicu alur kerja untuk aktivitas yang terjadi di luar GitHub. Untuk informasi lebih lanjut, lihat "[[Membuat acara pengiriman repositori|https://developer.github.com/v3/repos/#create-a-repository-dispatch-event]]" di dokumentasi Pengembang GitHub.
+
+Untuk memicu acara ''repository_dispatch'' kustom, Anda harus mengirim permintaan POST ke titik akhir API GitHub dan memberikan nama ''event_type'' untuk menjelaskan jenis aktivitas. Untuk memicu proses alur kerja, Anda juga harus mengonfigurasi alur kerja Anda untuk menggunakan acara repository_dispatch.
+
+```
+on: repository_dispatch
+
+```
 ==Implementasi==
 Implementasi dari GitHub Actions ini akan mengikuti [[Bagan-Project]]. Eksekusi secara detil kita bahas di [[sesi tutorial|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Home]] pada bagian ''[[setelan otomasi|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Otomatisasi-Deploy#step-4]]'' dan selanjutnya akan bermuara di [[sesi implementasi|https://github.com/MarketLeader/Toko-Chetabahana/releases]].
 
