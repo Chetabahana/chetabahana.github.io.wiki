@@ -147,6 +147,14 @@ Docker Webhook Post format
   }
 }
 ```
+===Benefit===
+
+Fungsi Cloud diberi [[harga|https://cloud.google.com/functions/pricing]] sesuai dengan berapa lama fungsi Anda berjalan, berapa kali itu dipanggil dan berapa banyak sumber daya yang Anda berikan untuk fungsi tersebut.
+
+Fungsi yang digunakan dengan pemicu HTTP diberikan domain yang sepenuhnya memenuhi syarat bersama dengan sertifikat SSL / TLS yang dihasilkan secara dinamis untuk komunikasi yang aman.
+
+Menggunakan Repositori Sumber Cloud Anda dapat menggunakan Fungsi Cloud langsung dari repositori GitHub atau Bitbucket Anda tanpa perlu mengunggah kode atau mengelola versi sendiri.
+
 ==''Referensi''==
 * [[Dokumentasi|https://developer.github.com/actions/]]
 * [[GH Action- opini|https://github.com/mirumee/saleor/issues/3855#issuecomment-480347251]]
