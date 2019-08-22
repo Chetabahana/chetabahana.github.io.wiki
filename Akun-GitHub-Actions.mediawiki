@@ -79,7 +79,7 @@ X-GitHub-Media-Type: github.v3; param=full; format=json
 Implementasi dari GitHub Actions ini akan mengikuti [[Bagan-Project]]. Eksekusi secara detil kita bahas di [[sesi tutorial|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Home]] pada bagian ''[[setelan otomasi|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Otomatisasi-Deploy#step-4]]'' dan selanjutnya akan bermuara di [[sesi implementasi|https://github.com/MarketLeader/Toko-Chetabahana/releases]].
 
 ===Hook Listener===
-[[Docker Webhook|https://docs.docker.com/docker-hub/webhooks/]] via [[Cloud Function|https://cloud.google.com/functions/docs/calling/http]]:
+[[Docker Webhook|https://docs.docker.com/docker-hub/webhooks/]] via [[Cloud Function|https://cloud.google.com/functions/docs/calling/http]]. Lihat [[HTTP Tutorial|https://cloud.google.com/functions/docs/tutorials/http]] dan [[HTTP Functions|https://cloud.google.com/functions/docs/writing/http]]:
 
 ```
 $ gcloud functions deploy FUNCTION_NAME --runtime nodejs8 --trigger-http
