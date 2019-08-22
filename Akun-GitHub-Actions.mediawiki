@@ -80,7 +80,7 @@ Implementasi dari GitHub Actions ini akan mengikuti [[Bagan-Project]]. Eksekusi 
 
 ===Hook Listener===
 [[Docker Webhook|https://docs.docker.com/docker-hub/webhooks/]] via [[Cloud Function|https://cloud.google.com/functions/docs/calling/http]]. Lihat [[HTTP Tutorial|https://cloud.google.com/functions/docs/tutorials/http]] dan [[HTTP Functions|https://cloud.google.com/functions/docs/writing/http]]:
-
+[[<img src=https://user-images.githubusercontent.com/36441664/63488344-dd856e00-c4d8-11e9-9a34-180ede276d5b.png>|https://user-images.githubusercontent.com/36441664/63488344-dd856e00-c4d8-11e9-9a34-180ede276d5b.png]]
 ```
 $ gcloud functions deploy FUNCTION_NAME --runtime nodejs8 --trigger-http
 $ gcloud functions call FUNCTION_NAME --data '{"name":"Keyboard Cat"}'
