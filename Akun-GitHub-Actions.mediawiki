@@ -83,9 +83,9 @@ Implementasi dari GitHub Actions ini akan mengikuti [[Bagan-Project]]. Eksekusi 
 
 ```
 $ gcloud functions deploy FUNCTION_NAME --runtime nodejs8 --trigger-http
-
+$ gcloud functions call FUNCTION_NAME --data '{"name":"Keyboard Cat"}'
 ```
-Actifkan
+Actifkan via Http Post
 ```
 curl -X POST "https://YOUR_REGION-YOUR_PROJECT_ID.cloudfunctions.net/FUNCTION_NAME" -H "Content-Type:application/json" --data '{"name":"Keyboard Cat"}'
 ```
