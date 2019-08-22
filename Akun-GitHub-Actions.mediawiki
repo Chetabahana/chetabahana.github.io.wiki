@@ -26,7 +26,7 @@ Melebihi batas penggunaan dapat menyebabkan antrian pekerjaan, gagal berjalan, a
 * Anda dapat menjalankan hingga 20 pekerjaan secara bersamaan per repositori di semua alur kerja.
 ===Push===
 Lihat [[dokumentasi|https://help.github.com/en/categories/automating-your-workflow-with-github-actions]] dan [[lab pembelajaran|https://lab.github.com/github/hello-github-actions!?utm_source=announcement&utm_medium=email&utm_campaign=ww-actions-beta-080819]] untuk membuat "hello world" pertama Anda. Kemudian kunjungi salah satu repositori Anda, klik tab Actions” untuk membuat workflow pertama Anda.
-[[<img src=https://camo.githubusercontent.com/5e8a60c275531b4c0e8434ce42e78acd33f495ca/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f6a65747061636b746f6361742e706e67|https://github.com/chetabahana/hello-github-actions/issues/3]]
+[[<img src=https://camo.githubusercontent.com/5e8a60c275531b4c0e8434ce42e78acd33f495ca/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f6a65747061636b746f6361742e706e67>|https://github.com/chetabahana/hello-github-actions/issues/3]]
 * Tinjau [[dokumentasi|https://help.github.com/articles/about-github-actions]] di situs Pengembang GitHub.
 * Gunakan tindakan yang ada dari [[GitHub Marketplace|https://github.com/marketplace/actions]].
 * Gunakan tindakan yang ada dari [[daftar resmi|https://github.com/actions]] GitHub.
@@ -51,14 +51,18 @@ Cron syntax has five fields separated by a space, and each field represents a un
 │ │ │ │ │
 ```
 ===Eksternal===
-Anda dapat menggunakan GitHub API untuk memicu acara webhook yang disebut repository_dispatch ketika Anda ingin memicu alur kerja untuk aktivitas yang terjadi di luar GitHub. Untuk informasi lebih lanjut, lihat "[[Membuat acara pengiriman repositori|https://developer.github.com/v3/repos/#create-a-repository-dispatch-event]]" di dokumentasi Pengembang GitHub.
+Anda dapat menggunakan GitHub API untuk memicu acara webhook yang disebut repository_dispatch ketika Anda ingin memicu alur kerja untuk aktivitas yang terjadi di luar GitHub. 
 
-Untuk memicu acara ''repository_dispatch'' kustom, Anda harus mengirim permintaan POST ke titik akhir API GitHub dan memberikan nama ''event_type'' untuk menjelaskan jenis aktivitas. Untuk memicu proses alur kerja, Anda juga harus mengonfigurasi alur kerja Anda untuk menggunakan acara repository_dispatch.
-
+Untuk informasi lebih lanjut, lihat "[[Membuat acara pengiriman repositori|https://developer.github.com/v3/repos/#create-a-repository-dispatch-event]]" di dokumentasi Pengembang GitHub.
 ```
 on: repository_dispatch
 
 ```
+
+Untuk memicu acara ''repository_dispatch'' kustom, Anda harus mengirim permintaan POST ke titik akhir API GitHub dan memberikan nama ''event_type'' untuk menjelaskan jenis aktivitas. 
+
+Untuk memicu proses alur kerja, Anda juga harus mengonfigurasi alur kerja Anda untuk menggunakan acara repository_dispatch.
+
 ==Implementasi==
 Implementasi dari GitHub Actions ini akan mengikuti [[Bagan-Project]]. Eksekusi secara detil kita bahas di [[sesi tutorial|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Home]] pada bagian ''[[setelan otomasi|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Otomatisasi-Deploy#step-4]]'' dan selanjutnya akan bermuara di [[sesi implementasi|https://github.com/MarketLeader/Toko-Chetabahana/releases]].
 
