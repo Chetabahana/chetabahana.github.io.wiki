@@ -85,7 +85,7 @@ Implementasi dari GitHub Actions ini akan mengikuti [[Bagan-Project]]. Eksekusi 
 $ gcloud functions deploy FUNCTION_NAME --runtime nodejs8 --trigger-http
 $ gcloud functions call FUNCTION_NAME --data '{"name":"Keyboard Cat"}'
 ```
-Contoh dalam python:
+Contoh dalam python untuk [[triggering|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Codefresh#triggering]]:
 ```
 from flask import escape
 
