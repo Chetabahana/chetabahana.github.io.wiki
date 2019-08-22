@@ -79,8 +79,10 @@ X-GitHub-Media-Type: github.v3; param=full; format=json
 Implementasi dari GitHub Actions ini akan mengikuti [[Bagan-Project]]. Eksekusi secara detil kita bahas di [[sesi tutorial|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Home]] pada bagian ''[[setelan otomasi|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Otomatisasi-Deploy#step-4]]'' dan selanjutnya akan bermuara di [[sesi implementasi|https://github.com/MarketLeader/Toko-Chetabahana/releases]].
 
 ===Integrasi===
-===Delivery===
+Integrasi dengan GitHub Actions dapat dilakukan dengan eksternal seperti misalnya Listener via [[Google-Cloud-Functions|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Google-Cloud-Functions#implementasi]] atau triggering via [[Codefresh|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Codefresh#triggering]].
 
+===Delivery===
+Continuous delivery (CD atau CDE) adalah pendekatan rekayasa perangkat lunak untuk memastikan bahwa perangkat lunak dapat dirilis setiap saat. Kita akan bahas lebih lanjut di sesi [[Continuous Delivery|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Delivery]]
 ==''Referensi''==
 * [[Dokumentasi|https://developer.github.com/actions/]]
 * [[GH Action- opini|https://github.com/mirumee/saleor/issues/3855#issuecomment-480347251]]
