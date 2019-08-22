@@ -15,8 +15,6 @@ Konfirmasi akan dikirim via email seperti berikut ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/63442794-e553fc80-c45d-11e9-82c8-5af9fce11477.png>|https://user-images.githubusercontent.com/36441664/63442794-e553fc80-c45d-11e9-82c8-5af9fce11477.png]]
 
-Lihat [[dokumentasi|https://help.github.com/en/categories/automating-your-workflow-with-github-actions]] dan [[lab pembelajaran|https://lab.github.com/github/hello-github-actions!?utm_source=announcement&utm_medium=email&utm_campaign=ww-actions-beta-080819]] untuk membuat "hello world" pertama Anda. Kemudian kunjungi salah satu repositori Anda, klik tab Actions” untuk membuat workflow pertama Anda.
-
 ==Trigger Workflow==
 * [[https://help.github.com/en/articles/events-that-trigger-workflows|https://help.github.com/en/articles/events-that-trigger-workflows]]
 
@@ -27,7 +25,12 @@ Melebihi batas penggunaan dapat menyebabkan antrian pekerjaan, gagal berjalan, a
 * Setiap pekerjaan dalam alur kerja dapat berjalan hingga 6 jam waktu eksekusi.
 * Anda dapat menjalankan hingga 20 pekerjaan secara bersamaan per repositori di semua alur kerja.
 ===Push===
-
+Lihat [[dokumentasi|https://help.github.com/en/categories/automating-your-workflow-with-github-actions]] dan [[lab pembelajaran|https://lab.github.com/github/hello-github-actions!?utm_source=announcement&utm_medium=email&utm_campaign=ww-actions-beta-080819]] untuk membuat "hello world" pertama Anda. Kemudian kunjungi salah satu repositori Anda, klik tab Actions” untuk membuat workflow pertama Anda.
+[[<img src=https://camo.githubusercontent.com/5e8a60c275531b4c0e8434ce42e78acd33f495ca/68747470733a2f2f6f63746f6465782e6769746875622e636f6d2f696d616765732f6a65747061636b746f6361742e706e67|https://github.com/chetabahana/hello-github-actions/issues/3]]
+* Tinjau [[dokumentasi|https://help.github.com/articles/about-github-actions]] di situs Pengembang GitHub.
+* Gunakan tindakan yang ada dari [[GitHub Marketplace|https://github.com/marketplace/actions]].
+* Gunakan tindakan yang ada dari [[daftar resmi}https://github.com/actions]] GitHub.
+* Gunakan tindakan yang dibuat oleh orang lain dalam [[aksi-mengagumkan|https://github.com/sdras/awesome-actions]].
 
 ===Cronjob===
 Contoh ini memicu alur kerja setiap 15 menit:
