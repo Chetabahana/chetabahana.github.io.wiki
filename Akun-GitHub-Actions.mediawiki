@@ -61,8 +61,20 @@ on: repository_dispatch
 
 Untuk memicu acara ''repository_dispatch'' kustom, Anda harus mengirim permintaan POST ke titik akhir API GitHub dan memberikan nama ''event_type'' untuk menjelaskan jenis aktivitas. 
 
-Untuk memicu proses alur kerja, Anda juga harus mengonfigurasi alur kerja Anda untuk menggunakan acara repository_dispatch.
-
+Untuk memicu proses alur kerja, Anda juga harus mengonfigurasi alur kerja Anda untuk menggunakan acara repository_dispatch. Untuk mengakses titik akhir ini selama periode pratinjau, Anda harus memberikan jenis [[media khusus|https://developer.github.com/v3/media]] di header:
+```
+curl https://api.github.com/users/technoweenie -I
+HTTP/1.1 200 OK
+X-GitHub-Media-Type: github.v3
+curl https://api.github.com/users/technoweenie -I \
+ -H "Accept: application/vnd.github.everest-preview+json"
+HTTP/1.1 200 OK
+X-GitHub-Media-Type: github.v3; param=full; format=json
+curl https://api.github.com/users/technoweenie -I \
+ -H "Accept: application/vnd.github.everest-preview+json"
+HTTP/1.1 200 OK
+X-GitHub-Media-Type: github.v3; param=full; format=json
+```
 ==Implementasi==
 Implementasi dari GitHub Actions ini akan mengikuti [[Bagan-Project]]. Eksekusi secara detil kita bahas di [[sesi tutorial|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Home]] pada bagian ''[[setelan otomasi|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Otomatisasi-Deploy#step-4]]'' dan selanjutnya akan bermuara di [[sesi implementasi|https://github.com/MarketLeader/Toko-Chetabahana/releases]].
 
