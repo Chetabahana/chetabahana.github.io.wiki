@@ -79,7 +79,7 @@ Catatan: Bila dijumpai Error [[nil:NilClass|https://github.com/chetabahana/cheta
 Error: could not read file /srv/jekyll/_assets/docs/Header: undefined method `split' for nil:NilClass
 
 ```
-[[Solusinya}https://stackoverflow.com/questions/16678473/how-to-fix-undefined-method-split-for-nilnilclass-error]] adalah [[safe navigation operator (&.):|http://mitrev.net/ruby/2015/11/13/the-operator-in-ruby/]]
+[[Solusinya|https://stackoverflow.com/questions/16678473/how-to-fix-undefined-method-split-for-nilnilclass-error]] adalah [[safe navigation operator (&.):|http://mitrev.net/ruby/2015/11/13/the-operator-in-ruby/]]
 ```
 nil&.split(",")
 ```
