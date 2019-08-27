@@ -73,16 +73,6 @@ sort: 'weight'
 }
 </source>
 
-Catatan: Bila dijumpai Error [[nil:NilClass|https://github.com/chetabahana/chetabahana.github.io/commit/dda092196c3a1628ff02a4c10383896c097481ff/checks#step:3:12]] sbb:
-
-```
-Error: could not read file /srv/jekyll/_assets/docs/Header: undefined method `split' for nil:NilClass
-
-```
-[[Solusinya|https://stackoverflow.com/questions/16678473/how-to-fix-undefined-method-split-for-nilnilclass-error]] adalah [[safe navigation operator (&.):|http://mitrev.net/ruby/2015/11/13/the-operator-in-ruby/]]
-```
-nil&.split(",")
-```
 
 ===Target Saring===
 <source lang="Ruby">
@@ -349,6 +339,18 @@ size: https://shopify.github.io/liquid/filters/size/
 {% endfor %}
     ]
 </source>
+
+Catatan: Bila dijumpai Error [[nil:NilClass|https://github.com/chetabahana/chetabahana.github.io/commit/dda092196c3a1628ff02a4c10383896c097481ff/checks#step:3:12]] sbb:
+
+```
+Error: could not read file /srv/jekyll/_assets/docs/Header: undefined method `split' for nil:NilClass
+
+```
+[[Solusinya|https://stackoverflow.com/questions/16678473/how-to-fix-undefined-method-split-for-nilnilclass-error]] adalah [[safe navigation operator (&.):|http://mitrev.net/ruby/2015/11/13/the-operator-in-ruby/]]
+```
+nil&.split(",")
+```
+
 
 <source lang="Ruby">
     [
