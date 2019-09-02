@@ -29,5 +29,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
     * [[Akun GitHub Actions]]
 * [[Bagan Project]]
     * [[Optimasi GitHub]]
+      * [[Sub Module]]
+      * [[Big Size]]
     * [[Situs GitHub]]
     * [[Project API]]
