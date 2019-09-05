@@ -32,5 +32,6 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Sub Module]]
       * [[Branching]]
       * [[Big Size]]
+      * [[Hooks]]
     * [[Situs GitHub]]
     * [[Project API]]
