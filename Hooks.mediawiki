@@ -1,4 +1,15 @@
+__TOC__
 
 ===Pre Commit===
 * [[Pre-commit hook - githooks|https://mirrors.edge.kernel.org/pub/software/scm/git/docs/githooks.html]]
 * [[How can I get Git to follow symlinks?|https://stackoverflow.com/a/18692600/4058484]]
+
+Hooks adalah program yang dapat Anda tempatkan di direktori hooks untuk memicu tindakan pada titik tertentu dalam eksekusi git. Kait yang tidak memiliki set bit yang dapat dieksekusi diabaikan.
+
+Secara default direktori hooks adalah $ GIT_DIR / hooks, tetapi itu dapat diubah melalui variabel konfigurasi core.hooksPath (lihat git-config (1)).
+
+Sebelum Git memanggil sebuah hook, ia mengubah direktori kerjanya menjadi $ GIT_DIR dalam repositori kosong atau root dari pohon yang berfungsi dalam repositori non-telanjang. Pengecualian adalah kait yang dipicu selama push (pra-terima, perbarui, pasca-terima, pasca-pembaruan, push-to-checkout) yang selalu dijalankan dalam $ GIT_DIR.
+
+Hooks bisa mendapatkan argumen mereka melalui lingkungan, argumen command-line, dan stdin. Lihat dokumentasi untuk setiap kait di bawah ini untuk detailnya.
+
+git init dapat menyalin kait ke repositori baru, tergantung pada konfigurasinya. Lihat bagian "TEMPLATE DIRECTORY" di git-init (1) untuk detailnya. Ketika sisa dokumen ini mengacu pada "kait default", itu berbicara tentang templat default yang dikirimkan bersama Git.
