@@ -1,4 +1,5 @@
 __TOC__
+* [[Dokumentasi - githooks|https://mirrors.edge.kernel.org/pub/software/scm/git/docs/githooks.html]]
 
 Hooks adalah program yang dapat Anda tempatkan di direktori hooks untuk memicu tindakan pada titik tertentu dalam eksekusi git. Kait yang tidak memiliki set bit yang dapat dieksekusi diabaikan.
 <br><br>
@@ -13,6 +14,5 @@ Hooks bisa mendapatkan argumen mereka melalui lingkungan, argumen command-line, 
 git init dapat menyalin kait ke repositori baru, tergantung pada konfigurasinya. Lihat bagian "TEMPLATE DIRECTORY" di git-init (1) untuk detailnya. Ketika sisa dokumen ini mengacu pada "kait default", itu berbicara tentang templat default yang dikirimkan bersama Git.
 
 ===Pre Commit===
-* [[Pre-commit hook - githooks|https://mirrors.edge.kernel.org/pub/software/scm/git/docs/githooks.html]]
 * [[How can I get Git to follow symlinks?|https://stackoverflow.com/a/18692600/4058484]]
 
