@@ -4,7 +4,7 @@ __TOC__
 * [[Pre-commit hook - githooks|https://mirrors.edge.kernel.org/pub/software/scm/git/docs/githooks.html]]
 * [[How can I get Git to follow symlinks?|https://stackoverflow.com/a/18692600/4058484]]
 
-Hooks adalah program yang dapat Anda tempatkan di direktori hooks untuk memicu tindakan pada titik tertentu dalam eksekusi git. Kait yang tidak memiliki set bit yang dapat dieksekusi diabaikan.
+Hooks adalah program yang dapat Anda tempatkan di direktori hooks untuk memicu tindakan pada titik tertentu dalam eksekusi git. Kait yang tidak memiliki set bit yang dapat dieksekusi diabaikan.<br><br>
 
 Secara default direktori hooks adalah $ GIT_DIR / hooks, tetapi itu dapat diubah melalui variabel konfigurasi core.hooksPath (lihat git-config (1)).
 
