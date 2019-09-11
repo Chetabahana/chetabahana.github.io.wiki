@@ -1,4 +1,4 @@
-[[Submodule|https://git-scm.com/docs/gitsubmodules]] adalah repositori yang tertanam di dalam repositori lain. Submodule memiliki sejarahnya sendiri terpisah dari repository yang menanam; repositori yang tertanam submodule di dalamnya disebut superproject.
+[[Submodule|https://git-scm.com/docs/gitsubmodules]] adalah repositori yang tertanam di dalam repositori lain. Submodule memiliki sejarahnya sendiri terpisah dari repository yang menanam; repositori yang tertanam submodule di dalamnya disebut superproject. Dengan hanya melakukan rutin <code>git pull --rebase</code> di tingkat atas akan [[memperbarui|https://stackoverflow.com/a/37903039/4058484]] semua submodule.
 __TOC__
 * [[Git Submodules basic explanation|https://gist.github.com/gitaarik/8735255]]
 * [[Using submodules in Git - Tutorial|https://git-scm.com/book/en/v2/Git-Tools-Submodules]]
