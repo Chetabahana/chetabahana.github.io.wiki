@@ -62,6 +62,17 @@ Cron syntax has five fields separated by a space, and each field represents a un
 │ │ │ │ │
 │ │ │ │ │
 ```
+
+===!master===
+Sintaks untuk menjalankan alur kerja, on push, pada cabang apa pun [[kecuali master|https://github.community/t5/GitHub-Actions/Github-Actions-on-push-not-master/m-p/31374/highlight/true#M787]].
+```
+on:
+  push:
+    branches:
+      - '*'
+      - '!master'
+
+```
 ===Eksternal===
 Anda dapat menggunakan GitHub API untuk memicu acara webhook yang disebut repository_dispatch ketika Anda ingin memicu alur kerja untuk aktivitas yang terjadi di luar GitHub. 
 
