@@ -43,8 +43,9 @@ Syntax dapat dibagi kedalam item berikut:
 * jobs.<job_id>.services
 
 Untuk lebih lengkapnya lihat [[dokumentasi|https://help.github.com/en/categories/automating-your-workflow-with-github-actions]] dan [[lab pembelajaran|https://lab.github.com/github/hello-github-actions!?utm_source=announcement&utm_medium=email&utm_campaign=ww-actions-beta-080819]] untuk membuat "hello world" pertama Anda. Kemudian kunjungi salah satu repositori Anda, klik tab Actions” untuk membuat workflow pertama Anda.
+
 ===!master===
-Sintaks untuk menjalankan alur kerja, on push, pada cabang apa pun [[kecuali master|https://github.community/t5/GitHub-Actions/Github-Actions-on-push-not-master/m-p/31374/highlight/true#M787]].
+Sintaks [[Wildcards|http://tldp.org/LDP/GNU-Linux-Tools-Summary/html/x11655.htm]] untuk menjalankan alur kerja, on push, pada cabang apa pun [[kecuali master|https://github.community/t5/GitHub-Actions/Github-Actions-on-push-not-master/m-p/31374/highlight/true#M787]].
 ```
 on:
   push:
