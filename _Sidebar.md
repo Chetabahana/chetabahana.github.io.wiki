@@ -43,6 +43,6 @@ on:
       * [[Hooks]]
       * [[Big Size]]
       * [[Branching]]
-      * [[Sub Module]]
     * [[Situs GitHub]]
+      * [[Sub Module]]
     * [[Project API]]
