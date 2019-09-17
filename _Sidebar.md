@@ -3,16 +3,6 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       
 [![Chetabahana Project](https://chetabahana.github.io/logo.png)](https://chetabahana.github.io/)    
 
-===Push di Cabang Bukan Master===
-Sintaks untuk menjalankan alur kerja, on push, pada cabang apa pun [[kecuali master|https://github.community/t5/GitHub-Actions/Github-Actions-on-push-not-master/m-p/31374/highlight/true#M787]].
-```
-on:
-  push:
-    branches:
-      - '*'
-      - '!master'
-```
-
 ## Navigasi
 * [Site](https://chetabahana.github.io)
 * [Project](https://github.com/MarketLeader)
