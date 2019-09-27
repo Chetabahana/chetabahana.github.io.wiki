@@ -36,7 +36,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
     * [[Situs GitHub]]
       * [[Plugin]]
       * [[Redirect]]
-      * [[Application]]
       * [[Collections]]
+      * [[Application]]
       * [[Sub Module]]
     * [[Project API]]
