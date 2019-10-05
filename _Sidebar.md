@@ -28,7 +28,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
     * [[Akun Personal]]
     * [[Akun Organisasi]]
     * [[Akun GitHub Actions]]
-* [[Bagan Project]]
+* [[Fitur GitHub]]
     * [[Optimasi GitHub]]
       * [[Hooks]]
       * [[Big Size]]
@@ -43,3 +43,4 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
     * [[Project API]]
       * [[REST API v3]]
       * [[GraphQL API v4]]
+* [[Bagan Project]]
