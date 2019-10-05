@@ -1,2 +1,14 @@
 https://github.blog/2016-09-14-the-github-graphql-api/<br>
 https://developer.github.com/v4/
+
+Alasan tentang perpindahan ke GraphQL adalah bahwa tidak ada standar yang benar-benar cocok dengan persyaratan berikut ini:
+
+* mengidentifikasi cakupan OAuth yang diperlukan untuk setiap titik akhir
+* menjadi lebih pintar tentang bagaimana sumber daya dibuat paginasi
+* menginginkan jaminan keamanan tipe untuk parameter yang disediakan pengguna
+* ingin menghasilkan dokumentasi dari kode kami
+* menghasilkan klien alih-alih memasok tambalan secara manual ke rangkaian Octokit kami
+* mempelajari berbagai spesifikasi API yang dibuat untuk membuatnya lebih mudah
+
+
+.
