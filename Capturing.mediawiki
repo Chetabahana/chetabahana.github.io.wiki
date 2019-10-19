@@ -1,8 +1,636 @@
+items.json
 ```
-code
+{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{
+{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"weight": {{ my_asset.weight | jsonify }},
+{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"title": {{ my_asset.title | jsonify }},{% for item in my_asset %}{% unless atributs contains item %} 
+{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}{{ item | jsonify }}: {{ my_asset[item] | jsonify }},{% endunless %}{% endfor %}
+{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"path": {{ my_asset.path | jsonify }},
+{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"input": {% assign my_input = "" %}{% for item_hash in site.data.skema %}{% assign item = item_hash[1] %}{% if item.title == my_asset.slug %}{% assign my_input = item.content %}{{ my_input | jsonify }}{% endif %}{% endfor %}{% if my_input == "" %}{% include item.json %}{% assign my_childs_array = my_childs_output | replace: "participant ", "participant," | replace: "--", "-" | replace: ">>", ">" | replace: "->", "," | replace: ": ", "," | replace: "\n", "," | append: "@@@@" | replace: ",@@@@", "" | replace: "@@@@", "" | split: "," %}{{ my_childs_array.first | jsonify }}{% endif %},
+{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"query": {% if my_asset.layout == "assets/skema" %}{% capture my_query_output %}{% include _assets/skema.json query=my_asset.title %}{% endcapture %}{{ my_query_output | jsonify }}{% else %}{% include item.json %}{{ my_childs_output | jsonify }}{% endif %},
+{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"result": {% include item.json %}{% assign my_childs_array = my_childs_output | replace: "participant ", "participant," | replace: "--", "-" | replace: ">>", ">" | replace: "->", "," | replace: ": ", "," | replace: "\n", "," | append: "@@@@" | replace: ",@@@@", "" | replace: "@@@@", "" | split: "," %}{{ my_childs_array.last | jsonify | replace: "\n", "" }},
+{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"output": {% include item.json %}{% assign my_childs_array = my_childs_output | replace: "--", "-" | replace: ">>", ">" | replace: "->", "," | replace: ": ", "," | replace: "\n", "," | append: "@@@@" | replace: ",@@@@", "" | replace: "@@@@", "" | split: "," | pop %}{{ my_childs_array.last | jsonify | replace: "\n", "" }},
+{% assign my_index_size = my_index | size %}{% if my_index_size > 0 %}{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"items": [{% for index in my_index %}{{ my_captures[index] }}{% unless forloop.last %},{% endunless %}{% endfor %}
+{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}]{% else %}{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"items": []{% endif %}
+
 ```
+item.json
+```
+{% assign my_asset_layout = my_asset.path | split: "/" | pop | join: "/" | append: "/" | append: my_asset.slug | replace: "_", "" | downcase %}{% assign my_layout_path = my_asset_layout | append: "/" %}{% assign my_childs = site.assets | where_exp:"item", "item.layout == my_asset_layout" | where_exp:"item", "item.path contains my_layout_path" %}{% if my_childs.size > 0 %}{% capture my_childs_output %}{% for my_child in my_childs %}{% if page.dir %}{{ my_child.output }}{% else %}{{ my_child.content }}{% endif %}{% endfor %}{% endcapture %}{% else %}{% assign my_childs_output = my_asset.output %}{% endif %}
+```
+
 output
 ```
-hasil
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Chetabahana Project - A Way To Win The Market | GitHub Page",
+    "description": "Halaman Presentasi dari 'Chetabahana Project' berikut Tutorial Situs GitHub dengan Jeckyll",
+    "home_page_url": "https://chetabahana.github.io/",
+    "feed_url": "https://chetabahana.github.io/01/feed.json",
+    "redirect_from": "https://chetabahana.github.io/01/feed.json",
+    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
+    "items": [ 
+        {
+            "weight": 0,
+            "title": "Head", 
+            "layout": "assets/section",
+            "path": "_assets/section/head.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": []
+        }, 
+        {
+            "weight": 1,
+            "title": "Header", 
+            "layout": "assets/section",
+            "path": "_assets/section/header.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": []
+        }, 
+        {
+            "weight": 2,
+            "title": "Beranda", 
+            "layout": "assets/section",
+            "path": "_assets/section/beranda.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": []
+        }, 
+        {
+            "weight": 3,
+            "title": "Abstrak", 
+            "layout": "assets/section",
+            "path": "_assets/section/abstrak.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": []
+        }, 
+        {
+            "weight": 4,
+            "title": "Skema", 
+            "layout": "assets/section",
+            "path": "_assets/section/skema.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": [
+                        {
+                            "weight": 0,
+                            "title": "Scenetree", 
+                            "layout": "assets/section/skema/scenetree", 
+                            "permalink": "/assets/skema/scenetree.json", 
+                            "redirect_from": "/assets/skema/scenetree", 
+                            "js": "scenetree/build.js",
+                            "path": "_assets/section/skema/scenetree.md",
+                            "input": {"theme":"simple","font-size":14},
+                            "query": "## Render a scene into a viewport with\n## a PerspectiveCamera and a Scene containing\n## a Mesh constructed with a BoxGeometry and\n## a MeshBasicMaterial\nquery render($width: Float,\n             $height: Float,\n             #$rotateX: Float,\n             #$rotateY: Float\n             $tickr: Float) {\n  ## Describes renderer\n  WebGLRenderer {\n    ## set viewport width/height based on context inputs\n    setSize(width: $width, height: $height)\n\n    ## Configures a PerspectiveCamera\n    PerspectiveCamera(fov: 75, aspect: 1, near: 1, far: 10000) {\n      setPosition(z: 500)\n    }\n\n    ## Describes a Scene\n    Scene {\n\n      ## Describes a named Mesh\n      a: Mesh(name: \"box-a\") {\n        setRotation(x: $tickr)\n        setPosition(x: 200, y: 200)\n        ...BoxWireframe\n      }\n\n      b: Mesh(name: \"box-b\") {\n        setPosition(x: -200, y: -200)\n        setRotation(y: $tickr)\n        ...Box\n      }\n\n      c: Mesh(name: \"box-c\") {\n        setRotation(z: $tickr)\n        setPosition(x: 0)\n        ...Box\n      }\n    }\n  }\n}\n\nfragment BoxWireframe on Mesh {\n  ## Contruct geometry and material for mesh\n  BoxGeometry(width: 100, height: 100, depth: 100)\n  MeshBasicMaterial(wireframe: true)\n}\n\nfragment Box on Mesh {\n  BoxGeometry(width: 100, height: 100, depth: 100)\n  MeshBasicMaterial(wireframe: false)\n}\n\n",
+                            "result": "false)}",
+                            "output": "100)  MeshBasicMaterial(wireframe",
+                            "items": []
+                        },
+                        {
+                            "weight": 1,
+                            "title": "Flowchart", 
+                            "layout": "assets/section/skema/flowchart", 
+                            "js": "flowchart/flowchart-latest.js",
+                            "path": "_assets/section/skema/flowchart.md",
+                            "input": {"x":-10,"y":-5,"font-size":15,"line-width":3,"line-length":42,"text-margin":10,"font-color":"black","line-color":"black","element-color":"black","fill":"white","yes-text":"yes","no-text":"no","arrow-end":"block","scale":1,"symbols":{"start":{"font-color":"red","element-color":"green","class":"flowchart"},"end":{"font-color":"red","element-color":"green","class":"flowchart"}},"flowstate":{"past":{"font-size":15},"current":{"font-weight":"bold"},"future":{"font-weight":"bold"},"invalid":{"font-weight":"bold"},"approved":{"font-weight":"bold","yes-text":"LANJUT","no-text":"DITOLAK"},"rejected":{"font-weight":"bold","yes-text":"LULUS","no-text":"TIDAK LULUS"}}},
+                            "query": "st=>start: Start|past\ne=>end: End|past\nop1=>operation: Input|future\nop2=>operation: Output|future\nsub1=>subroutine: Sub Input|current\nsub2=>subroutine: Sub Output|current\nuji1=>condition: Uji Input|rejected\nuji2=>condition: Uji Output|approved\nio1=>inputoutput: Fix Input|invalid\nio2=>inputoutput: Fix Output|invalid\nst->op1(right)->sub1\nsub1(right)->uji1(yes, right)->sub2\nuji1(no)->io1(left)->sub1\nsub2->uji2(yes, right)->op2\nuji2(no)->io2(left)->io1\nop2->e\n\n",
+                            "result": "e",
+                            "output": "io1op2",
+                            "items": [
+                                {
+                                    "weight": 1,
+                                    "title": "Start",
+                                    "path": "_assets/section/skema/flowchart/start.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 2,
+                                    "title": "End",
+                                    "path": "_assets/section/skema/flowchart/end.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 3,
+                                    "title": "Operation",
+                                    "path": "_assets/section/skema/flowchart/operation.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 4,
+                                    "title": "Inputoutput",
+                                    "path": "_assets/section/skema/flowchart/inputoutput.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 5,
+                                    "title": "Subroutine",
+                                    "path": "_assets/section/skema/flowchart/subroutine.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 6,
+                                    "title": "Condition",
+                                    "path": "_assets/section/skema/flowchart/condition.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 7,
+                                    "title": "Parallel",
+                                    "path": "_assets/section/skema/flowchart/parallel.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "weight": 2,
+                            "title": "Sequence", 
+                            "layout": "assets/section/skema", 
+                            "permalink": "/assets/skema/sequence.json", 
+                            "js": "sequence/js/sequence-diagram-snap-min.js", 
+                            "redirect_from": ["/0/skema.json","/0/skema.json","/00/skema.json","/01/skema.json","/02/skema.json","/03/skema.json","/04/skema.json","/05/skema.json","/06/skema.json","/07/skema.json","/08/skema.json","/09/skema.json","/10/skema.json","/11/skema.json","/12/skema.json","/13/skema.json","/14/skema.json","/15/skema.json","/16/skema.json","/21/skema.json","/22/skema.json","/23/skema.json","/24/skema.json","/25/skema.json","/26/skema.json","/99/skema.json","/000/skema.json","/001/skema.json","/002/skema.json","/003/skema.json","/004/skema.json","/005/skema.json","/006/skema.json","/007/skema.json","/008/skema.json","/009/skema.json","/010/skema.json","/011/skema.json","/012/skema.json","/013/skema.json","/014/skema.json","/015/skema.json","/016/skema.json","/017/skema.json","/018/skema.json","/019/skema.json","/020/skema.json","/021/skema.json","/022/skema.json","/023/skema.json","/024/skema.json","/025/skema.json","/026/skema.json","/027/skema.json","/028/skema.json","/029/skema.json","/030/skema.json","/031/skema.json","/999/skema.json","/0000/skema.json","/0001/skema.json","/0002/skema.json","/0003/skema.json","/9999/skema.json","/00000/skema.json","/99999/skema.json"],
+                            "path": "_assets/section/skema/sequence.md",
+                            "input": {"theme":"hand","font-size":13},
+                            "query": "",
+                            "result": null,
+                            "output": null,
+                            "items": [
+                                {
+                                    "weight": 0,
+                                    "title": "Object", 
+                                    "layout": "assets/section/skema/sequence", 
+                                    "redirect_from": "/assets/skema/sequence/object",
+                                    "path": "_assets/section/skema/sequence/object.md",
+                                    "input": "participant",
+                                    "query": "participant Buka Toko\nparticipant Stok Barang\nparticipant Merchant Center\nparticipant Peluang Terbaik\nparticipant Portfolio\nparticipant Network\n",
+                                    "result": "Network",
+                                    "output": null,
+                                    "items": [
+                                        {
+                                            "weight": 0,
+                                            "title": "Object1", 
+                                            "label": "Buka Toko", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/object", 
+                                            "redirect_from": "/assets/skema/sequence/method/object1",
+                                            "path": "_assets/section/skema/sequence/object/object1.md",
+                                            "input": "participant",
+                                            "query": "participant Buka Toko\n",
+                                            "result": "Buka Toko",
+                                            "output": null,
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 1,
+                                            "title": "Object2", 
+                                            "label": "Stok Barang", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/object", 
+                                            "redirect_from": "/assets/skema/sequence/method/object2",
+                                            "path": "_assets/section/skema/sequence/object/object2.md",
+                                            "input": "participant",
+                                            "query": "participant Stok Barang\n",
+                                            "result": "Stok Barang",
+                                            "output": null,
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 2,
+                                            "title": "Object3", 
+                                            "label": "Merchant Center", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/object", 
+                                            "redirect_from": "/assets/skema/sequence/method/object3",
+                                            "path": "_assets/section/skema/sequence/object/object3.md",
+                                            "input": "participant",
+                                            "query": "participant Merchant Center\n",
+                                            "result": "Merchant Center",
+                                            "output": null,
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 3,
+                                            "title": "Object4", 
+                                            "label": "Peluang Terbaik", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/object", 
+                                            "redirect_from": "/assets/skema/sequence/method/object4",
+                                            "path": "_assets/section/skema/sequence/object/object4.md",
+                                            "input": "participant",
+                                            "query": "participant Peluang Terbaik\n",
+                                            "result": "Peluang Terbaik",
+                                            "output": null,
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 4,
+                                            "title": "Object5", 
+                                            "label": "Portfolio", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/object", 
+                                            "redirect_from": "/assets/skema/sequence/method/object5",
+                                            "path": "_assets/section/skema/sequence/object/object5.md",
+                                            "input": "participant",
+                                            "query": "participant Portfolio\n",
+                                            "result": "Portfolio",
+                                            "output": null,
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 5,
+                                            "title": "Object6", 
+                                            "label": "Network", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/object", 
+                                            "redirect_from": "/assets/skema/sequence/method/object6",
+                                            "path": "_assets/section/skema/sequence/object/object6.md",
+                                            "input": "participant",
+                                            "query": "participant Network\n",
+                                            "result": "Network",
+                                            "output": null,
+                                            "items": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "weight": 1,
+                                    "title": "Method", 
+                                    "layout": "assets/section/skema/sequence", 
+                                    "redirect_from": "/assets/skema/sequence/method",
+                                    "path": "_assets/section/skema/sequence/method.md",
+                                    "input": "Buka Toko",
+                                    "query": "Buka Toko-->Stok Barang: Optimasi\nStok Barang->Merchant Center: Cloud-Task-API\nMerchant Center->Peluang Terbaik: Cloud-Site-API\nPeluang Terbaik->>Portfolio: Google-Ads-API\nPortfolio->>Stok Barang: Google-Trend-API\nPortfolio-->>Network: eShop SEO\n",
+                                    "result": "eShop SEO",
+                                    "output": "Network",
+                                    "items": [
+                                        {
+                                            "weight": 0,
+                                            "title": "Method1", 
+                                            "to": 1, 
+                                            "from": 0, 
+                                            "event": "object", 
+                                            "type": "external", 
+                                            "flow": "internal", 
+                                            "label": "Optimasi", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/method", 
+                                            "redirect_from": "/assets/skema/sequence/method/method1.txt",
+                                            "path": "_assets/section/skema/sequence/method/method1.md",
+                                            "input": "Buka Toko",
+                                            "query": "Buka Toko-->Stok Barang: Optimasi\n",
+                                            "result": "Optimasi",
+                                            "output": "Stok Barang",
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 1,
+                                            "title": "Method2", 
+                                            "to": 2, 
+                                            "from": 1, 
+                                            "event": "object", 
+                                            "type": "internal", 
+                                            "flow": "internal", 
+                                            "label": "Cloud-Task-API", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/method", 
+                                            "redirect_from": "/assets/skema/sequence/method/method2",
+                                            "path": "_assets/section/skema/sequence/method/method2.md",
+                                            "input": "Stok Barang",
+                                            "query": "Stok Barang->Merchant Center: Cloud-Task-API\n",
+                                            "result": "Cloud-Task-API",
+                                            "output": "Merchant Center",
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 2,
+                                            "title": "Method3", 
+                                            "to": 3, 
+                                            "from": 2, 
+                                            "event": "object", 
+                                            "type": "internal", 
+                                            "flow": "internal", 
+                                            "label": "Cloud-Site-API", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/method", 
+                                            "redirect_from": "/assets/skema/sequence/method/method3",
+                                            "path": "_assets/section/skema/sequence/method/method3.md",
+                                            "input": "Merchant Center",
+                                            "query": "Merchant Center->Peluang Terbaik: Cloud-Site-API\n",
+                                            "result": "Cloud-Site-API",
+                                            "output": "Peluang Terbaik",
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 3,
+                                            "title": "Method4", 
+                                            "to": 4, 
+                                            "from": 3, 
+                                            "event": "object", 
+                                            "type": "internal", 
+                                            "flow": "external", 
+                                            "label": "Google-Ads-API", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/method", 
+                                            "redirect_from": "/assets/skema/sequence/method/method4",
+                                            "path": "_assets/section/skema/sequence/method/method4.md",
+                                            "input": "Peluang Terbaik",
+                                            "query": "Peluang Terbaik->>Portfolio: Google-Ads-API\n",
+                                            "result": "Google-Ads-API",
+                                            "output": "Portfolio",
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 4,
+                                            "title": "Method5", 
+                                            "to": 1, 
+                                            "from": 4, 
+                                            "event": "object", 
+                                            "type": "internal", 
+                                            "flow": "external", 
+                                            "label": "Google-Trend-API", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/method", 
+                                            "redirect_from": "/assets/skema/sequence/method/method5",
+                                            "path": "_assets/section/skema/sequence/method/method5.md",
+                                            "input": "Portfolio",
+                                            "query": "Portfolio->>Stok Barang: Google-Trend-API\n",
+                                            "result": "Google-Trend-API",
+                                            "output": "Stok Barang",
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 5,
+                                            "title": "Method6", 
+                                            "to": 5, 
+                                            "from": 4, 
+                                            "type": "external", 
+                                            "flow": "external", 
+                                            "event": "object", 
+                                            "label": "eShop SEO", 
+                                            "tag_name": "ubuntu", 
+                                            "run_time": "/bin/python", 
+                                            "layout": "assets/section/skema/sequence/method", 
+                                            "redirect_from": "/assets/skema/sequence/method/method6",
+                                            "path": "_assets/section/skema/sequence/method/method6.md",
+                                            "input": "Portfolio",
+                                            "query": "Portfolio-->>Network: eShop SEO\n",
+                                            "result": "eShop SEO",
+                                            "output": "Network",
+                                            "items": []
+                                        }
+                                    ]
+                                }
+                            ]
+                        },
+                        {
+                            "weight": 3,
+                            "title": "Nodelinks", 
+                            "layout": "assets/section/skema/nodelinks", 
+                            "permalink": "/assets/skema/nodelinks.json", 
+                            "redirect_from": "/assets/skema/nodelinks", 
+                            "js": "nodelinks/release/go.js",
+                            "path": "_assets/section/skema/nodelinks.md",
+                            "input": [{"node":[{"key":"Alpha","color":"lightblue"},{"key":"Beta","color":"orange"},{"key":"Gamma","color":"lightgreen"},{"key":"Delta","color":"pink"}]},{"link":[{"from":"Alpha","to":"Beta"},{"from":"Alpha","to":"Gamma"},{"from":"Beta","to":"Beta"},{"from":"Gamma","to":"Delta"},{"from":"Delta","to":"Alpha"}]}],
+                            "query": "{ from: \"Alpha\", to: \"Beta\" },\n{ from: \"Alpha\", to: \"Gamma\" },\n{ from: \"Beta\", to: \"Beta\" },\n{ from: \"Gamma\", to: \"Delta\" },\n{ from: \"Delta\", to: \"Alpha\" }\n",
+                            "result": "\"Alpha\" }",
+                            "output": " to",
+                            "items": []
+                        },
+                        {
+                            "weight": 4,
+                            "title": "Railroad", 
+                            "layout": "assets/section/skema/railroad", 
+                            "js": "railroad/railroad-diagrams.js",
+                            "path": "_assets/section/skema/railroad.md",
+                            "input": {"theme":"hand","font-size":12},
+                            "query": "Diagram(\n    Stack(\n        Sequence(\n            'SELECT',\n            Optional('DISTINCT', 'skip'),\n            Choice(0,\n                '*',\n                OneOrMore(\n                    Sequence(NonTerminal('expression'), Optional(Sequence('AS', NonTerminal('output_name')))),\n                    ','\n                )\n            ),\n            'FROM',\n            OneOrMore(NonTerminal('from_item'), ','),\n            Optional(Sequence('WHERE', NonTerminal('condition')))\n        ),\n        Sequence(\n            Optional(Sequence('GROUP BY', NonTerminal('expression'))),\n            Optional(Sequence('HAVING', NonTerminal('condition'))),\n            Optional(Sequence(\n                Choice(0, 'UNION', 'INTERSECT', 'EXCEPT'),\n                Optional('ALL'),\n                NonTerminal('select')\n            ))\n        ),\n        Sequence(\n            Optional(Sequence(\n                'ORDER BY',\n                OneOrMore(Sequence(NonTerminal('expression'), Choice(0, Skip(), 'ASC', 'DESC')), ','))\n            ),\n            Optional(Sequence(\n                'LIMIT',\n                Choice(0, NonTerminal('count'), 'ALL')\n            )),\n            Optional(Sequence('OFFSET', NonTerminal('start'), Optional('ROWS')))\n        )\n    )\n)\n",
+                            "result": " Optional('ROWS')))        )    ))",
+                            "output": " NonTerminal('start')",
+                            "items": [
+                                {
+                                    "weight": 1,
+                                    "title": "Sequence", 
+                                    "layout": null,
+                                    "path": "_assets/section/skema/railroad/Sequence.js",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": [
+                                        {
+                                            "weight": 1,
+                                            "title": "Cube", 
+                                            "layout": "skema/railroad/sequence",
+                                            "path": "_assets/section/skema/railroad/sequence/cube.coffee",
+                                            "input": "(function() {\n  var cube;\n\n  cube = function(x) {\n    return square(x) * x;\n  };\n\n}).call(this);\n",
+                                            "query": "(function() {\n  var cube;\n\n  cube = function(x) {\n    return square(x) * x;\n  };\n\n}).call(this);\n",
+                                            "result": "(function() {  var cube;  cube = function(x) {    return square(x) * x;  };}).call(this);",
+                                            "output": null,
+                                            "items": []
+                                        },
+                                        {
+                                            "weight": 2,
+                                            "title": "Square", 
+                                            "layout": "skema/railroad/sequence",
+                                            "path": "_assets/section/skema/railroad/sequence/square.coffee",
+                                            "input": "(function() {\n  var square;\n\n  square = function(x) {\n    return x * x;\n  };\n\n}).call(this);\n",
+                                            "query": "(function() {\n  var square;\n\n  square = function(x) {\n    return x * x;\n  };\n\n}).call(this);\n",
+                                            "result": "(function() {  var square;  square = function(x) {    return x * x;  };}).call(this);",
+                                            "output": null,
+                                            "items": []
+                                        }
+                                    ]
+                                },
+                                {
+                                    "weight": 2,
+                                    "title": "Stack",
+                                    "path": "_assets/section/skema/railroad/Stack.json",
+                                    "input": null,
+                                    "query": "",
+                                    "result": null,
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 3,
+                                    "title": "Optionalsequence",
+                                    "path": "_assets/section/skema/railroad/OptionalSequence.js",
+                                    "input": null,
+                                    "query": "",
+                                    "result": null,
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 4,
+                                    "title": "Choice",
+                                    "path": "_assets/section/skema/railroad/Choice.css",
+                                    "input": null,
+                                    "query": "",
+                                    "result": null,
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 5,
+                                    "title": "Multiplechoice",
+                                    "path": "_assets/section/skema/railroad/MultipleChoice.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 6,
+                                    "title": "Optional",
+                                    "path": "_assets/section/skema/railroad/Optional.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 7,
+                                    "title": "Oneormore",
+                                    "path": "_assets/section/skema/railroad/OneOrMore.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                },
+                                {
+                                    "weight": 8,
+                                    "title": "Zeroormore",
+                                    "path": "_assets/section/skema/railroad/ZeroOrMore.md",
+                                    "input": "\n",
+                                    "query": "\n",
+                                    "result": "",
+                                    "output": null,
+                                    "items": []
+                                }
+                            ]
+                        }
+            ]
+        }, 
+        {
+            "weight": 5,
+            "title": "Eksekusi", 
+            "layout": "assets/section",
+            "path": "_assets/section/eksekusi.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": []
+        }, 
+        {
+            "weight": 6,
+            "title": "Portfolio", 
+            "layout": "assets/section",
+            "path": "_assets/section/portfolio.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": []
+        }, 
+        {
+            "weight": 7,
+            "title": "Network", 
+            "layout": "assets/section",
+            "path": "_assets/section/network.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": []
+        }, 
+        {
+            "weight": 8,
+            "title": "Publikasi", 
+            "layout": "assets/section",
+            "path": "_assets/section/publikasi.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": []
+        }, 
+        {
+            "weight": 9,
+            "title": "Diskusi", 
+            "layout": "assets/section",
+            "path": "_assets/section/diskusi.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": []
+        }, 
+        {
+            "weight": 10,
+            "title": "Bottom", 
+            "layout": "assets/section",
+            "path": "_assets/section/bottom.md",
+            "input": null,
+            "query": "",
+            "result": null,
+            "output": null,
+            "items": []
+        }
+    ]
+}
 ```
 
