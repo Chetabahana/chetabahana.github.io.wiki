@@ -48,6 +48,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Size]]
       * [[Sorting]]
       * [[Capture]]
+      * [[Looping]]
     * [[Implementasi]]
       * [[Type Diagram]]
       * [[Event Listener]]
