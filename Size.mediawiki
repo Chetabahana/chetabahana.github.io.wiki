@@ -1,8 +1,76 @@
 ```
-code
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "{{ site.title | xml_escape }}",
+    "description": {{ site.description | jsonify }},
+    "home_page_url": "{{ "/" | absolute_url }}",
+    "feed_url": "{{ page.url | absolute_url }}",{% if page.redirect.from %}
+    "redirect_from": "{{ page.redirect.from | absolute_url }}",{% endif %}
+    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
+    "items": [{% comment %} assign the required variables {% endcomment %}{% assign my_size = 0 %}{% assign my_tab = "    " %}{% assign my_path = "" | split: "," %}{% assign atributs = "weight, title, next, content, output, previous, relative_path, id, collection, excerpt, categories, ext, tags, path, url, draft, slug" | split:", " %}{% assign assets = site.assets | sort:0 %}{% comment %} get current size of json {% endcomment %}{% for asset in assets %}{{ asset.path }}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size > my_size %}{% assign my_path = my_path | push:size %}{% assign my_size = size %}{% endif %} {{ my_path }}
+    {% endfor %}
+    ]
+}
 ```
 output
 ```
-hasil
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Chetabahana Project - A Way To Win The Market | GitHub Page",
+    "description": "Halaman Presentasi dari 'Chetabahana Project' berikut Tutorial Situs GitHub dengan Jeckyll",
+    "home_page_url": "https://chetabahana.github.io/",
+    "feed_url": "https://chetabahana.github.io/01/feed.json",
+    "redirect_from": "https://chetabahana.github.io/01/feed.json",
+    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
+    "items": [_assets/feed.md 2
+    _assets/section/abstrak.md 23
+    _assets/section/beranda.md 23
+    _assets/section/bottom.md 23
+    _assets/section/diskusi.md 23
+    _assets/section/eksekusi.md 23
+    _assets/section/head.md 23
+    _assets/section/header.md 23
+    _assets/section/network.md 23
+    _assets/section/portfolio.md 23
+    _assets/section/publikasi.md 23
+    _assets/section/skema.md 23
+    _assets/section/skema/flowchart.md 234
+    _assets/section/skema/flowchart/condition.md 2345
+    _assets/section/skema/flowchart/end.md 2345
+    _assets/section/skema/flowchart/inputoutput.md 2345
+    _assets/section/skema/flowchart/operation.md 2345
+    _assets/section/skema/flowchart/parallel.md 2345
+    _assets/section/skema/flowchart/start.md 2345
+    _assets/section/skema/flowchart/subroutine.md 2345
+    _assets/section/skema/nodelinks.md 2345
+    _assets/section/skema/railroad.md 2345
+    _assets/section/skema/railroad/Choice.css 2345
+    _assets/section/skema/railroad/MultipleChoice.md 2345
+    _assets/section/skema/railroad/OneOrMore.md 2345
+    _assets/section/skema/railroad/Optional.md 2345
+    _assets/section/skema/railroad/OptionalSequence.js 2345
+    _assets/section/skema/railroad/Sequence.js 2345
+    _assets/section/skema/railroad/Stack.json 2345
+    _assets/section/skema/railroad/ZeroOrMore.md 2345
+    _assets/section/skema/railroad/sequence/cube.coffee 23456
+    _assets/section/skema/railroad/sequence/square.coffee 23456
+    _assets/section/skema/scenetree.md 23456
+    _assets/section/skema/sequence.md 23456
+    _assets/section/skema/sequence/method.md 23456
+    _assets/section/skema/sequence/method/method1.md 23456
+    _assets/section/skema/sequence/method/method2.md 23456
+    _assets/section/skema/sequence/method/method3.md 23456
+    _assets/section/skema/sequence/method/method4.md 23456
+    _assets/section/skema/sequence/method/method5.md 23456
+    _assets/section/skema/sequence/method/method6.md 23456
+    _assets/section/skema/sequence/object.md 23456
+    _assets/section/skema/sequence/object/object1.md 23456
+    _assets/section/skema/sequence/object/object2.md 23456
+    _assets/section/skema/sequence/object/object3.md 23456
+    _assets/section/skema/sequence/object/object4.md 23456
+    _assets/section/skema/sequence/object/object5.md 23456
+    _assets/section/skema/sequence/object/object6.md 23456
+    ]
+}
 ```
 
