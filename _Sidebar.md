@@ -45,6 +45,8 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[GraphQL API v4]]
 * [[Bagan Project]]
     * [[Bagan Json]]
+      * [[Size]]
+      * [[Sorting]]
     * [[Implementasi]]
       * [[Type Diagram]]
       * [[Event Listener]]
