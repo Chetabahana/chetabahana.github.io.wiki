@@ -47,6 +47,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
     * [[Bagan Json]]
       * [[Size]]
       * [[Sorting]]
+      * [[Capture]]
     * [[Implementasi]]
       * [[Type Diagram]]
       * [[Event Listener]]
