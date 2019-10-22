@@ -1,4 +1,16 @@
-https://ben.balter.com/2015/02/20/jekyll-collections/
+https://ben.balter.com/2015/02/20/jekyll-collections/<br>
+https://stackoverflow.com/questions/31171041/listing-all-collections-in-jekyll
+```
+{% for collection in site.collections %}
+  <h2>Items from {{ collection.label }}</h2>
+  <ul>
+    {% for item in site[collection.label] %}
+      <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+    {% endfor %}
+  </ul>
+{% endfor %}
+```
+
 https://stackoverflow.com/questions/36851496/in-jekyll-can-we-group-multiple-collections-inside-the-same-folder
 ```
 + ------------------------------------- + + ---------- ------ + 
