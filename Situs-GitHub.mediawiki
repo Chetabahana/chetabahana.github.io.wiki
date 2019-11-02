@@ -82,8 +82,8 @@ theme: jekyll-theme-primer
 ```
 ===Repos===
 ```
-{% assign my_items = site.github.public_repositories %}
-{% for item in my_items %}{{ my_items[item] }}
+{% for item in site.github %}
+{{ item | jsonify }}: {{ site.github[item] | jsonify }}
 {% endfor %}
 ```
 output:
