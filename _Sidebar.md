@@ -57,7 +57,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Nodelinks]]
       * [[Flowchart]]
       * [[Sequence]]
-      * [[Structure]]
+      * [[Channel]]
       * [[Pattern]]
       * [[Model]]
       * [[Node]]
