@@ -59,7 +59,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Scenetree]]
       * [[Nodelinks]]
       * Sequence
-      * Compose
+      * Texture
       * Pattern
       * Model
       * Node
