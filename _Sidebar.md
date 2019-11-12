@@ -59,5 +59,5 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Sequence]]
       * [[Channel]]
       * [[Pattern]]
-      * [[Model]]
+      * [[Route]]
       * [[Node]]
