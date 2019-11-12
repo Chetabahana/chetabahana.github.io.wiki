@@ -54,11 +54,10 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
     * [[Type Diagram]]
       * [[Railroad]]
       * [[Sitewheel]]
-      * [[Scenetree]]
       * [[Nodelinks]]
       * [[Flowchart]]
       * [[Sequence]]
-      * Structure
-      * Pattern
-      * Model
+      * [[Structure]]
+      * [[Pattern]]
+      * [[Model]]
       * [[Node]]
