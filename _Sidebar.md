@@ -60,7 +60,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Nodelinks]]
       * Sequence
       * Compose
-      * Grammar
+      * Syntax
       * Model
       * Node
       * Flow
