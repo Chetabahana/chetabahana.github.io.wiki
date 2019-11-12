@@ -55,10 +55,9 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Railroad]]
       * [[Sitewheel]]
       * [[Flowchart]]
-      * [[Sequence]]
       * [[Scenetree]]
       * [[Nodelinks]]
-      * Sequence
+      * [[Sequence]]
       * Structure
       * Pattern
       * Model
