@@ -58,7 +58,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Sequence]]
       * [[Scenetree]]
       * [[Nodelinks]]
-      * Assets
+      * Sequence
       * Layout
       * Syntax
       * Model
