@@ -49,6 +49,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Size]]
       * [[Sorting]]
       * [[Looping]]
+      * [[Listener]]
       * [[Capturing]]
     * [[Type Diagram]]
       * [[Railroad]]
@@ -57,5 +58,3 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Sequence]]
       * [[Scenetree]]
       * [[Nodelinks]]
-    * [[Implementasi]]
-      * [[Event Listener]]
