@@ -49,7 +49,7 @@ Instalasi [[node_modules|https://github.com/chetabahana/scenetree/tree/gh-pages/
 * [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
 Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 
-* `prepublish`: Jalankan SEBELUM paket ini dikemas dan dipublikasikan, serta pada instalasi npm lokal tanpa argumen. (Lihat di bawah)
+* <code>prepublish</code>: Jalankan SEBELUM paket ini dikemas dan dipublikasikan, serta pada instalasi npm lokal tanpa argumen. (Lihat di bawah)
 * prepare: Jalankan keduanya SEBELUM paket dikemas dan dipublikasikan, pada npm lokal instal tanpa argumen apa pun, dan ketika menginstal dependensi git (Lihat di bawah). Ini dijalankan SETELAH pra-publikasi, tetapi SEBELUM pra-publikasi Hanya.
 * prepublishOnly: Jalankan SEBELUM paket disiapkan dan dikemas, HANYA pada npm publish. (Lihat di bawah.)
 * prepack: jalankan SEBELUM tarball dikemas (pada paket npm, npm publish, dan ketika menginstal dependensi git)
