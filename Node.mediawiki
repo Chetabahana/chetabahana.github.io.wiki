@@ -51,22 +51,18 @@ Pada diagram ini konfigurasi disusun sesuai tabel berikut.
 <table>
   <thead><tr><th>Fitur</th><th>Google</th><th>GitHub</th><th>Docker</th><th>Codefresh</th><th>CircleCI</th></tr></thead>
   <tbody>  
-    <tr><td>Build Image</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Build API</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td><td>Yes</td></tr>
-    <tr><td>Compose</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Deploy</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>CI/CD</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Logs</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Registry</td><td>Yes</td><td>Yes</td><td>Yes</td><td>-</td><td>Yes</td></tr>
-    <tr><td>Pull External</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Push External</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td></tr>
-    <tr><td>Notify</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Trigger</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Webhooks</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>HELM Chart</td><td>Yes</td><td>-</td><td>-</td><td>-</td><td>Yes</td></tr>
-    <tr><td>Repository</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td><td>-</td></tr>
-    <tr><td>Biaya</td><td>Yes</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-    <tr><td>Free Tier</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>domready</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>glob</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td><td>Yes</td></tr>
+    <tr><td>graph</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>graph.ql</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>three</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>brfs</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>budo</td><td>Yes</td><td>Yes</td><td>Yes</td><td>-</td><td>Yes</td></tr>
+    <tr><td>graphiql</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>react</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td></tr>
+    <tr><td>react-dom</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>core-js</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>browserify</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
   </tbody>
 </table>
 
