@@ -51,16 +51,17 @@ Pada diagram ini konfigurasi disusun sesuai tabel berikut.
 <table>
   <thead><tr><th>Fitur</th><th>Original</th><th>Update</th><th>Docker</th><th>Codefresh</th><th>CircleCI</th></tr></thead>
   <tbody>  
-    <tr><td>domready</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>glob</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td><td>Yes</td></tr>
     <tr><td>graph</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>graphql</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>graphiql</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
     <tr><td>graph.ql</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>domready</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
     <tr><td>three</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>react</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td>-</tr>
+    <tr><td>react-dom</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>glob</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td><td>Yes</td></tr>
     <tr><td>brfs</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
     <tr><td>budo</td><td>Yes</td><td>Yes</td><td>Yes</td><td>-</td><td>Yes</td></tr>
-    <tr><td>graphiql</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>react</td><td>Yes</td><td>Yes</td><td>-</td><td>-</td></tr>
-    <tr><td>react-dom</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
     <tr><td>core-js</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
     <tr><td>browserify</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
   </tbody>
