@@ -7,7 +7,7 @@ __TOC__
 * Case Study: [[GitHub Action|https://github.com/chetabahana/node/actions]]
 
 ==Konfigurasi==
-[[node_modules|https://github.com/chetabahana/scenetree/tree/gh-pages/node_modules]] via [[package.json|https://github.com/chetabahana/scenetree/blob/gh-pages/package.json]]
+Instalasi [[node_modules|https://github.com/chetabahana/scenetree/tree/gh-pages/node_modules]] dilakukan via [[package.json|https://github.com/chetabahana/scenetree/blob/gh-pages/package.json]].
 ===Package===
 ```json
 {
@@ -45,6 +45,10 @@ __TOC__
 }
 
 ```
+===Scripts===
+* [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
+
+
 ===Tabulasi===
 Pada diagram ini konfigurasi disusun sesuai tabel berikut.
 
