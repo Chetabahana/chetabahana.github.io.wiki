@@ -5,6 +5,29 @@ __TOC__
 * Demo: [[GitHub Page|https://chetabahana.github.io/node/test/fixtures/three.graphql/index.html]]
 * Developer: [[Joseph Werle|https://github.com/jwerle/three.graphql]]
 * Case Study: [[GitHub Action|https://github.com/chetabahana/node/actions]]
+===Query===
+```json
+var root = {
+  hello: () => {
+    return 'Hello world!';
+  },
+};
+
+```
+
+===Schema===
+```json
+var schema = buildSchema(`
+  type Query {
+    hello: String
+  }
+`);
+
+```
+===Output===
+```json
+{ data: { hello: 'Hello world!' } }
+```
 
 ==Konfigurasi==
 * [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
