@@ -6,7 +6,7 @@ __TOC__
 * Developer: [[Joseph Werle|https://github.com/jwerle/three.graphql]]
 * Case Study: [[GitHub Action|https://github.com/chetabahana/node/actions]]
 ===Query===
-```json
+```js
 var root = {
   hello: () => {
     return 'Hello world!';
@@ -16,7 +16,7 @@ var root = {
 ```
 
 ===Schema===
-```json
+```js
 var schema = buildSchema(`
   type Query {
     hello: String
@@ -25,7 +25,7 @@ var schema = buildSchema(`
 
 ```
 ===Output===
-```json
+```js
 { data: { hello: 'Hello world!' } }
 ```
 
