@@ -27,6 +27,10 @@ var schema = buildSchema(`
 ```
 ===Output===
 ```js
+graphql(schema, '{ hello }', root).then((response) => {
+  console.log(response);
+});
+
 { data: { hello: 'Hello world!' } }
 ```
 
