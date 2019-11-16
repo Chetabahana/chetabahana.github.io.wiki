@@ -79,6 +79,41 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 * <code>prerestart, restart, postrestart</code>: Dijalankan oleh perintah restart npm. Catatan: npm restart akan menjalankan skrip berhenti dan mulai jika tidak ada skrip restart yang disediakan.
 * <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
 
+Implementasi dalam projek ini adalah sbb:
+
+```sh
+#!/bin/bash
+echo Reserved for REPO_NAME=$REPO_NAME
+
+source $LIST_FILES
+cd $WORKSPACE/test/fixtures/three.graphql
+
+echo -e "\n$hr\nCYCLE\n$hr"
+# https://makefiletutorial.com/
+make
+
+echo -e "\n$hr\nPREINSTALL\n$hr"
+# https://stackoverflow.com/a/40814801/4058484
+npm install -f
+
+echo -e "\n$hr\nAUDIT FIX\n$hr"
+# https://docs.npmjs.com/cli/audit
+make audit
+
+echo -e "\n$hr\nBUILD\n$hr"
+#https://gist.github.com/kvz/79554af7f2d1b1379536
+make build
+
+echo -e "\n$hr\nDEBUG\n$hr"
+# https://docs.npmjs.com/cli/run-script
+make test
+
+echo -e "\n$hr\nPUSH OUTPUT\n$hr"
+rm -rf node_modules && ls -al
+cd $WORKSPACE && git_push
+
+```
+
 ===Tabulasi===
 Pada diagram ini konfigurasi disusun sesuai tabel berikut.
 
