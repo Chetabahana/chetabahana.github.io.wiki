@@ -6,15 +6,6 @@ __TOC__
 * Demo: [[GitHub Page|https://chetabahana.github.io/node/test/fixtures/three.graphql/index.html]]
 * Developer: [[Joseph Werle|https://github.com/jwerle/three.graphql]]
 * Case Study: [[GitHub Action|https://github.com/chetabahana/node/actions]]
-===Query===
-```js
-var root = {
-  hello: () => {
-    return 'Hello world!';
-  },
-};
-
-```
 
 ===Schema===
 ```js
@@ -25,7 +16,17 @@ var schema = buildSchema(`
 `);
 
 ```
-===Output===
+===Resolver===
+```js
+var root = {
+  hello: () => {
+    return 'Hello world!';
+  },
+};
+
+```
+
+===Query Output===
 ```js
 graphql(schema, '{ hello }', root).then((response) => {
   console.log(response);
