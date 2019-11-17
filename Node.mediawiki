@@ -41,51 +41,40 @@ graphql(schema, '{ hello }', root).then((response) => {
 
 Instalasi [[node_modules|https://github.com/chetabahana/scenetree/tree/gh-pages/node_modules]] dilakukan via [[package.json|https://github.com/chetabahana/scenetree/blob/gh-pages/package.json]].
 ===File===
+Original [[package.json|https://github.com/jwerle/three.graphql/blob/master/package.json]]
 ```json
 {
   "name": "three.graphql",
-  "version": "0.1.1",
-  "description": "Create & Query THREE objects with GraphQL",
-  "author": "Chetabahana <chetabahana@gmail.com>",
-  "developer": "Joseph Werle <werle@littlstar.com>",
-  "license": "MIT",
+  "version": "0.0.1",
+  "description": "Query & Create THREE objects with GraphQL",
   "main": "index.js",
+  "scripts": {
+    "test": "budo test -p 3000 -s --- -t brfs",
+    "editor": "npm run build:editor && budo",
+    "build": "npm run build:editor",
+    "build:editor": "browserify editor.js -t brfs -o build.js",
+    "start": "budo -s . -p 3000"
+  },
   "keywords": [
     "three",
     "graphql"
   ],
+  "author": "Joseph Werle <werle@littlstar.com>",
+  "license": "MIT",
   "dependencies": {
-    "glob": "^7.1.6",
-    "graph": "^0.2.0",
-    "three": "^0.110.0",
-    "core-js": "^3.4.1",
-    "graph.ql": "^2.0.2",
     "domready": "^1.0.8",
-    "browserify": "^16.5.0"
+    "glob": "^7.0.5",
+    "graph": "^0.2.0",
+    "graph.ql": "^2.0.0",
+    "three": "^0.79.0"
   },
   "devDependencies": {
-    "brfs": "^2.0.2",
-    "budo": "^11.6.3",
-    "graphql": "^14.5.8",
-    "graphiql": "^0.15.1",
-    "react": "^16.11.0",
-    "react-dom": "^16.11.0"
-  },
-  "repository": {
-    "type": "git",
-    "url": "https://github.com/chetabahana/node",
-    "source": "https://github.com/jwerle/three.graphql"
-  },
-  "scripts": {
-    "preinstall": "bash scripts/preinstall.sh",
-    "install": "bash scripts/install.sh",
-    "build": "npm run build:editor",
-    "editor": "npm run build:editor && budo",
-    "build:editor": "bash scripts/build.sh",
-    "test": "budo test -p 3000 -s --- -t brfs",
-    "start": "budo -s . -p 3000"
+    "brfs": "^1.4.3",
+    "budo": "^8.3.0",
+    "graphiql": "^0.7.3",
+    "react": "^15.3.0",
+    "react-dom": "^15.3.0"
   }
-}
 ```
 ===Scripts===
 Untuk step berikut npm mendukung properti "scripts" dari file package.json:
@@ -145,7 +134,7 @@ cd $WORKSPACE && git_push
 ```
 
 ===Tabulasi===
-Pada diagram ini konfigurasi disusun sesuai tabel berikut.
+Pada diagram ini konfigurasi [[package.json|https://github.com/chetabahana/node/blob/Chetabahana/test/fixtures/three.graphql/package.json]] disusun sesuai tabel berikut.
 
 <table>
   <thead><tr><th>Fitur</th><th>Original</th><th>Update</th><th>Featuring</th><th>Usage</th><th>Develop</th></tr></thead>
