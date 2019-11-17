@@ -98,6 +98,7 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 * <code>prerestart, restart, postrestart</code>: Dijalankan oleh perintah restart npm. Catatan: npm restart akan menjalankan skrip berhenti dan mulai jika tidak ada skrip restart yang disediakan.
 * <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
 
+===Install===
 Implementasi dalam projek ini adalah sbb:
 
 ```bash
@@ -132,6 +133,13 @@ rm -rf node_modules && ls -al
 cd $WORKSPACE && git_push
 
 ```
+==Pengembangan==
+* [[Node.js API|https://nodejs.org/api/all.json]]
+* [[GraphQL specification|https://graphql.github.io/graphql-spec/June2018/]]
+* [[Usage stats|https://libraries.io/npm/graphiql/usage]] for [[graphiql|https://libraries.io/npm/graphiql]] on [[npm|https://libraries.io/NPM]]
+* VRMLLoader [[Node.js|https://github.com/chetabahana/scenetree/blob/gh-pages/node_modules/three/examples/js/loaders/VRMLLoader.js]] ([[r79|https://github.com/mrdoob/three.js/blob/r79/examples/js/loaders/VRMLLoader.js#L5]]) vs [[Three.js|https://github.com/chetabahana/threejs/blob/master/examples/js/loaders/VRMLLoader.js#L5]] ([[r110|https://github.com/mrdoob/three.js/blob/r110/examples/js/loaders/VRMLLoader.js#L5]])
+* [[The Absolute Easiest Way to Debug Node.js — with VS Code|https://itnext.io/the-absolute-easiest-way-to-debug-node-js-with-vscode-2e02ef5b1bad]]
+
 
 ===Tabulasi===
 Pada diagram ini konfigurasi [[package.json|https://github.com/chetabahana/node/blob/Chetabahana/test/fixtures/three.graphql/package.json]] disusun sesuai tabel berikut.
@@ -155,13 +163,6 @@ Pada diagram ini konfigurasi [[package.json|https://github.com/chetabahana/node/
   </tbody>
 </table>
 
-
-==Pengembangan==
-* [[Node.js API|https://nodejs.org/api/all.json]]
-* [[GraphQL specification|https://graphql.github.io/graphql-spec/June2018/]]
-* [[Usage stats|https://libraries.io/npm/graphiql/usage]] for [[graphiql|https://libraries.io/npm/graphiql]] on [[npm|https://libraries.io/NPM]]
-* VRMLLoader [[Node.js|https://github.com/chetabahana/scenetree/blob/gh-pages/node_modules/three/examples/js/loaders/VRMLLoader.js]] ([[r79|https://github.com/mrdoob/three.js/blob/r79/examples/js/loaders/VRMLLoader.js#L5]]) vs [[Three.js|https://github.com/chetabahana/threejs/blob/master/examples/js/loaders/VRMLLoader.js#L5]] ([[r110|https://github.com/mrdoob/three.js/blob/r110/examples/js/loaders/VRMLLoader.js#L5]])
-* [[The Absolute Easiest Way to Debug Node.js — with VS Code|https://itnext.io/the-absolute-easiest-way-to-debug-node-js-with-vscode-2e02ef5b1bad]]
 
 ==''Referensi''==
 * [[graphql-js vs graph.ql|https://github.com/matthewmueller/graph.ql#graphql-js-vs-graphql]]
