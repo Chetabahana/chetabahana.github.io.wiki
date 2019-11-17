@@ -98,7 +98,7 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 * <code>prerestart, restart, postrestart</code>: Dijalankan oleh perintah restart npm. Catatan: npm restart akan menjalankan skrip berhenti dan mulai jika tidak ada skrip restart yang disediakan.
 * <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
 
-===Install===
+===Instalasi===
 Implementasi dalam projek ini adalah sbb:
 
 ```bash
