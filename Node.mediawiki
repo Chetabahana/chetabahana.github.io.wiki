@@ -9,6 +9,9 @@ __TOC__
 * Case Study: [[GitHub Action|https://github.com/chetabahana/node/actions]]
 
 ===Schema===
+* [[A journey through ReactDOM.render|https://dev.to/carlmungazi/a-journey-through-reactdom-render-302c]]
+
+
 ```js
 var schema = buildSchema(`
   type Query {
@@ -18,6 +21,8 @@ var schema = buildSchema(`
 
 ```
 ===Resolver===
+* [[How to return list of files in directory using GraphQL query?|https://stackoverflow.com/questions/58781369/how-to-return-list-of-files-in-directory-using-graphql-query]]
+
 ```js
 var root = {
   hello: () => {
@@ -28,6 +33,7 @@ var root = {
 ```
 
 ===Query Output===
+* [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 ```js
 graphql(schema, '{ hello }', root).then((response) => {
   console.log(response);
@@ -178,4 +184,3 @@ Pada diagram ini konfigurasi [[package.json|https://github.com/chetabahana/node/
 * [[Spec Compliance: Strict input coercion for scalars|https://github.com/graphql/graphql-js/issues/1324#issuecomment-390011471]]
 * [[GraphQL error: Schema must be an instance of GraphQLSchema|https://github.com/apollographql/react-apollo/issues/742]]
 * [[Error: Cannot use GraphQLObjectType “__Directive” from another module or realm|https://stackoverflow.com/a/55026878/4058484]]
-* [[How to return list of files in directory using GraphQL query?|https://stackoverflow.com/questions/58781369/how-to-return-list-of-files-in-directory-using-graphql-query]]
