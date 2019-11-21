@@ -33,6 +33,7 @@ var root = {
 ```
 
 ===Query Output===
+* [[React-getting a component from a DOM element for debugging|https://src-bin.com/en/q/1bf6a0e]]
 * [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 ```js
 graphql(schema, '{ hello }', root).then((response) => {
