@@ -13,6 +13,8 @@ __TOC__
 ===Schema===
 * [[A journey through ReactDOM.render|https://dev.to/carlmungazi/a-journey-through-reactdom-render-302c]]
 
+====Query====
+* [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 
 ```js
 var schema = buildSchema(`
@@ -34,7 +36,7 @@ var root = {
 
 ```
 
-====Query Output====
+====Output====
 * [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 ```js
 graphql(schema, '{ hello }', root).then((response) => {
