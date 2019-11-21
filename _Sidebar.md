@@ -53,7 +53,6 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Capturing]]
     * [[Type Diagram]]
       * [[Railroad]]
-      * [[Sitewheel]]
       * [[Nodelinks]]
       * [[Flowchart]]
       * [[Sequence]]
