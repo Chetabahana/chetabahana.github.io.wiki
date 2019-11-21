@@ -44,13 +44,26 @@ graphql(schema, '{ hello }', root).then((response) => {
 
 ===React===
 ====Instance====
-* [[React-getting a component from a DOM element for debugging|https://src-bin.com/en/q/1bf6a0e]]
+* [[React-getting a component from a DOM element for debugging|https://stackoverflow.com/a/58968770/4058484]]
 
 ```js
+
+var dom, node, root, tree = {
+
+    feed : function(id, class) {
+
+        element = document.getElementById(id);
+        root = element._reactRootContainer._internalRoot;
+
+        dom = element.getElementsByClassName(class)[1];
+        node = this.getReact();
+
+    },
+
     getReact : function() {
 
         // Accessing react-dom
-        // https://src-bin.com/en/q/1bf6a0e
+        // https://stackoverflow.com/a/58968770/4058484
         // https://medium.com/@sitambas/get-global-element-state-a408a744e99d
 
         let key = Object.keys(dom).find(key=>key.startsWith("__reactInternalInstance$"));
@@ -65,8 +78,8 @@ graphql(schema, '{ hello }', root).then((response) => {
             return internalInstance._currentElement._owner._instance;
         }
 
-    },
-
+    }
+}
 
 ```
 ==Konfigurasi==
