@@ -34,15 +34,15 @@ var root = {
   },
 };
 
+graphql(schema, '{ hello }', root).then((response) => {
+  console.log(response);
+});
+
 ```
 
 ====Output====
 * [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 ```js
-graphql(schema, '{ hello }', root).then((response) => {
-  console.log(response);
-});
-
 { data: { hello: 'Hello world!' } }
 ```
 
