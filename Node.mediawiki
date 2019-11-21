@@ -20,7 +20,7 @@ var schema = buildSchema(`
 `);
 
 ```
-===Resolver===
+====Resolver====
 * [[How to return list of files in directory using GraphQL query?|https://stackoverflow.com/questions/58781369/how-to-return-list-of-files-in-directory-using-graphql-query]]
 
 ```js
@@ -32,8 +32,7 @@ var root = {
 
 ```
 
-===Query Output===
-* [[React-getting a component from a DOM element for debugging|https://src-bin.com/en/q/1bf6a0e]]
+====Query Output====
 * [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 ```js
 graphql(schema, '{ hello }', root).then((response) => {
@@ -43,6 +42,33 @@ graphql(schema, '{ hello }', root).then((response) => {
 { data: { hello: 'Hello world!' } }
 ```
 
+===React===
+====Instance===
+* [[React-getting a component from a DOM element for debugging|https://src-bin.com/en/q/1bf6a0e]]
+
+```js
+    getReact : function() {
+
+        // Accessing react-dom
+        // https://src-bin.com/en/q/1bf6a0e
+        // https://medium.com/@sitambas/get-global-element-state-a408a744e99d
+
+        let key = Object.keys(dom).find(key=>key.startsWith("__reactInternalInstance$"));
+        let internalInstance = dom[key];
+        if (internalInstance == null) return null;
+
+        if (internalInstance.return) { // react 16+
+            return internalInstance._debugOwner
+                ? internalInstance._debugOwner.stateNode
+                : internalInstance.return.stateNode;
+        } else { // react <16
+            return internalInstance._currentElement._owner._instance;
+        }
+
+    },
+
+
+```
 ==Konfigurasi==
 * [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
 
