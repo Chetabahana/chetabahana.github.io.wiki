@@ -56,7 +56,7 @@ var dom, node, root, tree = {
         root = element._reactRootContainer._internalRoot;
 
         dom = element.getElementsByClassName(class)[1];
-        node = this.getReact();
+        node = this.getReact().setState({test1: test2});
 
     },
 
