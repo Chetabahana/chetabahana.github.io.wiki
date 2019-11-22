@@ -190,6 +190,7 @@ cd $WORKSPACE && git_push
 ```
 Contoh output via [[GitHub Action|https://github.com/chetabahana/node/actions]]:
 [[<img src=https://user-images.githubusercontent.com/36441664/69005634-9b44bf00-0957-11ea-8aee-0feb194856cb.png>|https://github.com/chetabahana/node/commit/d76f0e85d5b369cca44c8ed600e280fb7de6888b/checks?check_suite_id=314720671]]
+
 ==Pengembangan==
 * [[Node.js API|https://nodejs.org/api/all.json]]
 * [[GraphQL specification|https://graphql.github.io/graphql-spec/June2018/]]
@@ -199,7 +200,6 @@ Contoh output via [[GitHub Action|https://github.com/chetabahana/node/actions]]:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69289855-8191c900-0c30-11ea-80c0-5c7c8141a027.png>|https://github.com/chetabahana/skema/pull/44]]
 
-
 ===Tabulasi===
 * [[graphql-js vs graph.ql|https://github.com/matthewmueller/graph.ql#graphql-js-vs-graphql]]
 * [[React setState() vs Redux|https://medium.com/javascript-scene/setstate-gate-abc10a9b2d82]]
@@ -207,7 +207,7 @@ Contoh output via [[GitHub Action|https://github.com/chetabahana/node/actions]]:
 * VRMLLoader [[Node.js|https://github.com/chetabahana/scenetree/blob/gh-pages/node_modules/three/examples/js/loaders/VRMLLoader.js]] ([[r79|https://github.com/mrdoob/three.js/blob/r79/examples/js/loaders/VRMLLoader.js#L5]]) vs [[Three.js|https://github.com/chetabahana/threejs/blob/master/examples/js/loaders/VRMLLoader.js#L5]] ([[r110|https://github.com/mrdoob/three.js/blob/r110/examples/js/loaders/VRMLLoader.js#L5]])
 * [[Masalah dan solusi yang dihadapi di React Road|https://translate.google.com/translate?sl=auto&tl=id&u=https%3A%2F%2Fwww.itread01.com%2Fcontent%2F1547124845.html]]
 
-Pengembangan pada [[diagram|https://chetabahana.github.io/node/test/fixtures/three.graphql/index.html]] ini [[disusun|https://chetabahana.github.io/skema/js/tree.js]] sesuai [[konfigurasi|https://github.com/chetabahana/node/blob/gh-pages/test/fixtures/three.graphql/package.json]] berikut:
+[[Implementasi|https://chetabahana.github.io/#chetabahana-skema]] pada [[diagram|https://chetabahana.github.io/node/test/fixtures/three.graphql/index.html]] ini [[disusun|https://chetabahana.github.io/skema/js/tree.js]] sesuai [[konfigurasi|https://github.com/chetabahana/node/blob/gh-pages/test/fixtures/three.graphql/package.json]] berikut:
 <br /><br />
 <table>
   <thead><tr><th>Fitur</th><th>Original</th><th>Update</th><th>Featuring</th><th>Usage</th><th>Develop</th></tr></thead>
