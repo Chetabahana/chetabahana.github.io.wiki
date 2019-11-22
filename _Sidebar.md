@@ -52,8 +52,6 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Listener]]
       * [[Capturing]]
     * [[Type Diagram]]
-      * [[Railroad]]
-      * [[Nodelinks]]
       * [[Flowchart]]
       * [[Sequence]]
       * [[Channel]]
