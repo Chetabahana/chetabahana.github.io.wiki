@@ -54,7 +54,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
     * [[Type Diagram]]
       * [[Flowchart]]
       * [[Sequence]]
+      * [[Grammar]]
       * [[Channel]]
-      * [[Pattern]]
       * [[Route]]
       * [[Tree]]
