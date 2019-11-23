@@ -51,6 +51,15 @@ let lexingResult = SelectLexer.tokenize(inputText)
 ```
 
 ===Parser===
+* CONSUME - ambil Token.
+* SUBRULE - referensi ke aturan lain.
+* OR - Alternatif
+* OPTION - produksi opsional
+* MANY - repetisi nol atau lebih
+* AT_LEAST_ONE - pengulangan satu atau lebih
+* MANY_SEP - pengulangan (nol atau lebih) dengan pemisah antara dua item
+* AT_LEAST_ONE_SEP - pengulangan (satu atau lebih) dengan pemisah antara dua item
+
 ====SQL grammar====
 ```
 selectStatement
