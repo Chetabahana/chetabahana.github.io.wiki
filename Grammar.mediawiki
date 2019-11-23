@@ -51,14 +51,14 @@ let lexingResult = SelectLexer.tokenize(inputText)
 ```
 
 ===Parser===
-* CONSUME - ambil Token.
-* SUBRULE - referensi ke aturan lain.
-* OR - Alternatif
-* OPTION - produksi opsional
-* MANY - repetisi nol atau lebih
-* AT_LEAST_ONE - pengulangan satu atau lebih
-* MANY_SEP - pengulangan (nol atau lebih) dengan pemisah antara dua item
-* AT_LEAST_ONE_SEP - pengulangan (satu atau lebih) dengan pemisah antara dua item
+* [[CONSUME|https://github.com/chetabahana/grammar/documentation/6_5_0/classes/cstparser.html#consume]] - ambil Token.
+* [[SUBRULE|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#subrule]]  - referensi ke aturan lain.
+* [[OR|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#or]]  - Alternatif
+* [[OPTION|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#option]]  - produksi opsional
+* [[MANY|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#many]]  - repetisi nol atau lebih
+* [[AT_LEAST_ONE|]]  - pengulangan satu atau lebih
+* [[MANY_SEP|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#many_sep]]  - pengulangan (nol atau lebih) dengan pemisah antara dua item
+* [[AT_LEAST_ONE_SEP|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#at_least_one_sep]]  - pengulangan (satu atau lebih) dengan pemisah antara dua item
 
 ====SQL grammar====
 ```
