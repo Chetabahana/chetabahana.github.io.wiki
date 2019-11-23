@@ -149,6 +149,16 @@ ws = { "\t" | " " };
 ===Custom API===
 * [[Creating Custom Parsing APIs|https://sap.github.io/chevrotain/docs/guide/custom_apis.html#grammar-validations]]
 ====GAST Structure====
+* Rule
+* Terminal
+* NonTerminal
+* Alternation
+* Option
+* Repetition
+* RepetitionWithSeparator
+* RepetitionMandatory
+* RepetitionMandatoryWithSeparator
+* Flat (sequence)
 ====Grammar Validations====
 ====Code Generation====
 
