@@ -15,7 +15,6 @@ npm install chevrotain
 
 ===Lexer===
 * [[Tutorial runnable source code|https://github.com/SAP/chevrotain/tree/master/examples/tutorial#tutorial-runnable-source-code]]
-* [[Custom Token Patterns|https://sap.github.io/chevrotain/docs/guide/custom_token_patterns.html]]
 
 ====Simple SQL====
 ```sql
@@ -23,6 +22,7 @@ SELECT column1 FROM table2
 SELECT name, age FROM persons WHERE age > 10
 ```
 ====Define Token====
+* [[Custom Token Patterns|https://sap.github.io/chevrotain/docs/guide/custom_token_patterns.html]]
 ```sql
 const createToken = chevrotain.createToken
 // using createToken API
