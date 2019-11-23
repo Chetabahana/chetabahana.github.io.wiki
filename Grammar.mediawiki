@@ -168,7 +168,7 @@ GAST (Grammar AST) data structure
 ===Implementasi===
 ====EBNF Grammar====
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]
-[[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] adalah keluarga notasi metasyntax [[BNF|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]], dapat digunakan untuk mengekspresikan tata bahasa bebas konteks.
+[[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] adalah keluarga notasi metasyntax [[BNF|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]], dapat digunakan untuk visualisasi context-free grammar.
 ```
 grammar = rule, newline;
 rule = lhs, [ ws ], "=", rhs, ";";
