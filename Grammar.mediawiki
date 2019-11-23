@@ -14,6 +14,41 @@ npm install chevrotain
 ===Usage===
 * [[Tutorial runnable source code|https://github.com/SAP/chevrotain/tree/master/examples/tutorial#tutorial-runnable-source-code]]
 
+====Lexer====
+simple SQL
+```sql
+SELECT column1 FROM table2
+SELECT name, age FROM persons WHERE age > 10
+```
+Define Token
+```sql
+const createToken = chevrotain.createToken
+// using createToken API
+const From = createToken({ name: "From", pattern: /FROM/ })
+```
+Using Lexer
+```js
+// note we are placing WhiteSpace first as it is very common thus it will speed up the lexer.
+let allTokens = [
+    WhiteSpace,
+    // "keywords" appear before the Identifier
+    Select,
+    From,
+    Where,
+    Comma,
+    // The Identifier must appear after the keywords because all keywords are valid identifiers.
+    Identifier,
+    Integer,
+    GreaterThan,
+    LessThan
+]
+let SelectLexer = new Lexer(allTokens)
+
+let inputText = "SELECT column1 FROM table2"
+let lexingResult = SelectLexer.tokenize(inputText)
+```
+
+
 ==Konfigurasi==
 * [[Node.js - ES server applications and services|https://en.wikipedia.org/wiki/Node.js]]
 
