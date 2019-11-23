@@ -1,8 +1,13 @@
 Railroad diagrams ([[Syntax diagram|https://en.wikipedia.org/wiki/Syntax_diagram]]) adalah suatu cara untuk visualisasi context-free grammar.
 __TOC__
 ==Arsitektur==
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://chetabahana.github.io/grammar/diagrams_samples/json.html]]
 ==Konfigurasi==
 * [[https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]
+
+[[<img src=https://github.com/chetabahana/tree/raw/gh-pages/test/fixtures/three.graphql/assets/screenshot.png>|https://github.com/chetabahana/tree/tree/gh-pages/test/fixtures/three.graphql]]
+
 ===EBNF Grammar===
 ```
 grammar = rule, newline;
@@ -35,6 +40,8 @@ newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
 ==Pengembangan==
+[[<img src=https://user-images.githubusercontent.com/36441664/69475449-ce77ca00-0dff-11ea-964e-cc959db0740a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=3]]
+===Tabulasi===
 [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=3]]
 ==''Referensi''==
 * [[Wikipedia - Syntax diagram|https://en.wikipedia.org/wiki/Syntax_diagram]]
