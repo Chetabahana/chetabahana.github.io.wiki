@@ -199,8 +199,10 @@ newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
 ====Sysl PlantUML====
-
 Kompiler [[Sysl|https://github.com/anz-bank/sysl]] secara otomatis menghasilkan diagram urutan, integrasi, dan tampilan lainnya. Ia juga menawarkan berbagai opsi pembuatan kode, semuanya dari satu spesifikasi Sysl yang umum.
+
+====Bash-utils====
+[[Koleksi utilitas Bash|https://github.com/igncp/bash-utils]]
 
 ==''Referensi''==
 * [[Wikipedia - Syntax diagram|https://en.wikipedia.org/wiki/Syntax_diagram]]
