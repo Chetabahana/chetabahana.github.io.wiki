@@ -158,9 +158,11 @@ GAST (Grammar AST) data structure
 
 ==Pengembangan==
 [[<img src=https://user-images.githubusercontent.com/36441664/69475449-ce77ca00-0dff-11ea-964e-cc959db0740a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=3]]
+
 ===Tabulasi===
 [[Implementasi|https://github.com/chetabahana/grammar/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[diagram|https://chetabahana.github.io/grammar/playground/]] ini [[disusun|https://chetabahana.github.io/skema/js/part.js]] sesuai [[konfigurasi|https://github.com/chetabahana/grammar/blob/gh-pages/package.json]] berikut:
 <br /><br />
+====VRML Loader====
 
 ===Implementasi===
 ====EBNF Grammar====
@@ -195,7 +197,6 @@ symbol = "~" | "`" | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "-" | "+"
 newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
-====VRML Loader====
 ====CoffeScript====
 
 ==''Referensi''==
