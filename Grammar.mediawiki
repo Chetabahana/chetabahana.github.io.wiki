@@ -48,6 +48,58 @@ let inputText = "SELECT column1 FROM table2"
 let lexingResult = SelectLexer.tokenize(inputText)
 ```
 
+====Parser====
+SQL grammar
+```
+selectStatement
+   : selectClause fromClause (whereClause)?
+```
+grammar rule
+```js
+// selectStatement
+
+const $ = this
+$.RULE("selectStatement", () => {
+    $.SUBRULE($.selectClause)
+    $.SUBRULE($.fromClause)
+    $.OPTION(() => {
+        $.SUBRULE($.whereClause)
+    })
+})
+```
+using parser
+```js
+const { CstParser } = require("chevrotain")
+const allTokens = [
+    WhiteSpace,
+    Select,
+    From,
+    Where,
+    Comma,
+    Identifier,
+    Integer,
+    GreaterThan,
+    LessThan
+]
+
+class SelectParser extends CstParser {
+    constructor() {
+        super(allTokens)
+
+        const $ = this
+
+        $.RULE("selectStatement", () => {
+            $.SUBRULE($.selectClause)
+            $.SUBRULE($.fromClause)
+            $.OPTION(() => {
+                $.SUBRULE($.whereClause)
+            })
+        })
+
+        this.performSelfAnalysis()
+    }
+}
+```
 
 ==Konfigurasi==
 * [[Node.js - ES server applications and services|https://en.wikipedia.org/wiki/Node.js]]
