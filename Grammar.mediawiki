@@ -108,7 +108,7 @@ class SelectParser extends CstParser {
 * [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]]
 * [[ES2015+ cheatsheet|https://devhints.io/es6]]
 
-===Type===
+====Type====
 * [[Implementation Languages: JavaScript(ES), TypeScript, Coffee |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
 
 
@@ -119,7 +119,7 @@ class SelectParser extends CstParser {
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png>|https://chetabahana.github.io/grammar/playground/]]
 
-===EBNF Grammar===
+====EBNF Grammar====
 ```
 grammar = rule, newline;
 rule = lhs, [ ws ], "=", rhs, ";";
