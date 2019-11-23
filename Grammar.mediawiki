@@ -15,7 +15,7 @@ npm install chevrotain
 * [[Tutorial runnable source code|https://github.com/SAP/chevrotain/tree/master/examples/tutorial#tutorial-runnable-source-code]]
 
 
-====simple SQL====
+====Simple SQL====
 ```sql
 SELECT column1 FROM table2
 SELECT name, age FROM persons WHERE age > 10
@@ -54,7 +54,7 @@ let lexingResult = SelectLexer.tokenize(inputText)
 selectStatement
    : selectClause fromClause (whereClause)?
 ```
-====grammar rule====
+====Grammar rule====
 ```js
 // selectStatement
 
@@ -67,7 +67,7 @@ $.RULE("selectStatement", () => {
     })
 })
 ```
-====using parser====
+====Using parser====
 ```js
 const { CstParser } = require("chevrotain")
 const allTokens = [
