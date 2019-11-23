@@ -160,16 +160,18 @@ ws = { "\t" | " " };
 ===Custom API===
 * [[Creating Custom Parsing APIs|https://sap.github.io/chevrotain/docs/guide/custom_apis.html#grammar-validations]]
 ====GAST Structure====
-* Rule
-* Terminal
-* NonTerminal
-* Alternation
-* Option
-* Repetition
-* RepetitionWithSeparator
-* RepetitionMandatory
-* RepetitionMandatoryWithSeparator
-* Flat (sequence)
+GAST (Grammar AST) data structure
+
+* [[Rule|https://sap.github.io/chevrotain/documentation/6_5_0/classes/rule.html]]
+* [[Terminal|https://sap.github.io/chevrotain/documentation/6_5_0/classes/terminal.html]]
+* [[NonTerminal|https://sap.github.io/chevrotain/documentation/6_5_0/classes/nonterminal.html]]
+* [[Alternation|https://sap.github.io/chevrotain/documentation/6_5_0/classes/alternation.html]]
+* [[Option|https://sap.github.io/chevrotain/documentation/6_5_0/classes/option.html]]
+* [[Repetition|https://sap.github.io/chevrotain/documentation/6_5_0/classes/repetition.html]]
+* [[RepetitionWithSeparator|https://sap.github.io/chevrotain/documentation/6_5_0/classes/repetitionwithseparator.html]]
+* [[RepetitionMandatory|https://sap.github.io/chevrotain/documentation/6_5_0/classes/repetitionmandatory.html]]
+* [[RepetitionMandatoryWithSeparator|https://sap.github.io/chevrotain/documentation/6_5_0/classes/repetitionmandatorywithseparator.html]]
+* [[Flat (sequence)|https://sap.github.io/chevrotain/documentation/6_5_0/classes/flat.html]]
 ====Grammar Validations====
 ====Automatic Code Generation====
 * [[JavaScript Parsing Libraries Benchmark|https://sap.github.io/chevrotain/performance/]]
