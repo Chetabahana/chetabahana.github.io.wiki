@@ -9,6 +9,9 @@ __TOC__
 ===NPM===
 * [[Folder structure for a Node.js project|https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project]]
 ====Structure====
+* [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
+* [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
+* [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
 
 ```js
 ├── index.html
@@ -24,96 +27,6 @@ __TOC__
 │       └── ...
 ├── css/
 └── ...
-```
-- Basic
-* [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
-```js
-.
-├── config                  # App configuration files
-│   ├── sequalize.json        # Sequalize config
-│   ├── serviceOne.json       # ServiceOne config
-│   └── ...                 # Other configurations
-├── routes                  
-│   ├── controllers         # Request managers
-│   ├── middlewares         # Request middlewares
-│   └── routes.js           # Define routes and middlewares here
-├── services                # External services implementation   
-│   ├── serviceOne
-│   └── serviceTwo
-│   └── ...                 # Other services
-├── db                      # Data access stuff  (Sequalize mostly)
-│   ├── models              # Models
-│   ├── migrations          # Migrations
-│   ├── seeds               # Seeds
-│   └── index.js            # Sequalize instantiation
-├── core                    # Business logic implementation
-│   ├── accounts.js         
-│   ├── sales.js            
-│   ├── comments.js              
-│   └── ...                 # Other business logic implementations
-├── utils                   # Util libs (formats, validation, etc)
-├── tests                   # Testing
-├── scripts                 # Standalone scripts for dev uses
-├── pm2.js                  # pm2 init
-├── shipitfile.js           # deployment automation file
-├── package.json           
-├── README.md         
-└── app.js                  # App starting point
-```
-- Advance
-* [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
-* [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
-```js
-.
-|-- config
-|   |-- components
-|   |   |-- common.js
-|   |   |-- logger.js
-|   |   |-- rabbitmq.js
-|   |   |-- redis.js
-|   |   |-- server.js
-|   |   `-- twitter.js
-|   |-- index.js
-|   |-- social-preprocessor-worker.js
-|   |-- twitter-stream-worker.js
-|   `-- web.js
-|-- models
-|   |-- redis
-|   |   |-- index.js
-|   |   `-- redis.js
-|   |-- tortoise
-|   |   |-- index.js
-|   |   `-- tortoise.js
-|   `-- twitter
-|       |-- index.js
-|       `-- twitter.js
-|-- scripts
-|-- test
-|   `-- setup.js
-|-- web
-|   |-- middleware
-|   |   |-- index.js
-|   |   `-- parseQuery.js
-|   |-- router
-|   |   |-- api
-|   |   |   |-- tweets
-|   |   |   |   |-- get.js
-|   |   |   |   |-- get.spec.js
-|   |   |   |   `-- index.js
-|   |   |   `-- index.js
-|   |   `-- index.js
-|   |-- index.js
-|   `-- server.js
-|-- worker
-|   |-- social-preprocessor
-|   |   |-- index.js
-|   |   `-- worker.js
-|   `-- twitter-stream
-|       |-- index.js
-|       `-- worker.js
-|-- index.js
-`-- package.json
-```
 ====Module & Classs====
 * [[Classes vs modules in nodejs|https://stackoverflow.com/questions/46493808/classes-vs-modules-in-nodejs]]
 ```js
@@ -165,8 +78,6 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 * <code>prestart, start, poststart</code>: Dijalankan oleh perintah start npm.
 * <code>prerestart, restart, postrestart</code>: Dijalankan oleh perintah restart npm. Catatan: npm restart akan menjalankan skrip berhenti dan mulai jika tidak ada skrip restart yang disediakan.
 * <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
-
-
 
 ==Pengembangan==
 *[[Module Versions|https://github.com/nodejs/node/blob/master/doc/abi_version_registry.json]]
