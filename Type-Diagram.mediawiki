@@ -7,8 +7,9 @@ __TOC__
 [[<img src=https://user-images.githubusercontent.com/36441664/69503601-dba2cf00-0f4d-11ea-81a3-f00213af0b16.png>|https://en.wikipedia.org/wiki/Etymology]]
 [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
-===NPM Structure===
+===NPM===
 * [[Folder structure for a Node.js project|https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project]]
+====Structure====
 
 ```js
 ├── index.html
@@ -25,7 +26,7 @@ __TOC__
 ├── css/
 └── ...
 ```
-====Basic====
+- Basic
 * [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
 ```js
 .
@@ -60,7 +61,7 @@ __TOC__
 ├── README.md         
 └── app.js                  # App starting point
 ```
-====Advance====
+- Advance
 * [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
 ```js
 .
