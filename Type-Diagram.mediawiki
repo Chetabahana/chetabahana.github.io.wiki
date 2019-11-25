@@ -33,9 +33,25 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 * <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
 
 ===Structure===
-* [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
-* [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
+* [[Folder structure for a Node.js project|https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project]]
+
+```js
+├── index.html
+├── js/
+│   ├── main.js
+│   ├── models/
+│   ├── views/
+│   ├── collections/
+│   ├── templates/
+│   └── libs/
+│       ├── backbone/
+│       ├── underscore/
+│       └── ...
+├── css/
+└── ...
+```
 ====Basic====
+* [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
 ```js
 .
 ├── config                  # App configuration files
@@ -70,6 +86,7 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 └── app.js                  # App starting point
 ```
 ====Advance====
+* [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
 ```js
 .
 |-- config
