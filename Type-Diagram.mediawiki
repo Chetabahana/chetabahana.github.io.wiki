@@ -138,6 +138,35 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 |-- index.js
 `-- package.json
 ```
+
+====Module & Classs====
+* [[Classes vs modules in nodejs|https://stackoverflow.com/questions/46493808/classes-vs-modules-in-nodejs]]
+```js
+
+### module
+const privateHello = 'hello' // <- module code (private)
+export const publicHello = 'hello'; // <- module code (public)
+
+
+### class
+export class Classes { // <- module AND class code (public)
+    private privateHello = 'hello'; // <- class code (private)
+    public publicHello = 'hello'; // <- class code (public)
+} // <- class code (public)
+const anotherPrivateHello = 'hello'; // <- module code (private)
+export const anotherPublicHello = 'hello'; // <- module code (public)
+
+
+### prototype
+export function Prototypes() { // <- module AND prototype code (public)
+    const privateHello = 'hello'; // <- prototype code (private)
+    this.publicHello = 'hello'; // <- prototype code (public)
+} // <- prototype code (public)
+const anotherPrivateHello = 'hello'; // <- module code (private)
+export const anotherPublicHello = 'hello'; // <- module code (public)
+
+```
+
 ==''Referensi''==
 * [[Mediawiki - Cara format|https://m.mediawiki.org/wiki/Help:Formatting]]
 * [[Interesting Parsing Libraries: Chevrotain|https://tomassetti.me/parsing-in-javascript/]]
