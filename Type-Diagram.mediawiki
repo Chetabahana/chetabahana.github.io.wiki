@@ -27,12 +27,12 @@ __TOC__
 │       └── ...
 ├── css/
 └── 
-...
+```
 
 ====Module & Classs====
 * [[Classes vs modules in nodejs|https://stackoverflow.com/questions/46493808/classes-vs-modules-in-nodejs]]
-```js
 
+```js
 ### module
 const privateHello = 'hello' // <- module code (private)
 export const publicHello = 'hello'; // <- module code (public)
