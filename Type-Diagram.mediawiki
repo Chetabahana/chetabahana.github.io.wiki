@@ -2,32 +2,10 @@ __TOC__
 
 ==Arsitektur==
 [[<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>|https://en.wikipedia.org/wiki/JSON]]
+
 ==Konfigurasi==
 [[<img src=https://user-images.githubusercontent.com/36441664/69503601-dba2cf00-0f4d-11ea-81a3-f00213af0b16.png>|https://en.wikipedia.org/wiki/Etymology]]
 [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
-===Scripts===
-* [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
-
-Untuk step berikut npm mendukung properti "scripts" dari file package.json:
-
-* <code>prepublish</code>: Jalankan SEBELUM paket ini dikemas dan dipublikasikan, serta pada instalasi npm lokal tanpa argumen. (Lihat di bawah)
-* <code>prepare</code>: Jalankan keduanya SEBELUM paket dikemas dan dipublikasikan, pada npm lokal instal tanpa argumen apa pun, dan ketika menginstal dependensi git (Lihat di bawah). Ini dijalankan SETELAH pra-publikasi, tetapi SEBELUM pra-publikasi Hanya.
-* <code>prepublishOnly</code>: Jalankan SEBELUM paket disiapkan dan dikemas, HANYA pada npm publish. (Lihat di bawah.)
-* <code>prepack</code>: jalankan SEBELUM tarball dikemas (pada paket npm, npm publish, dan ketika menginstal dependensi git)
-* <code>postpack</code>: Jalankan SETELAH tarball telah dihasilkan dan dipindahkan ke tujuan akhirnya.
-* <code>publish, postpublish</code>: Jalankan SETELAH paket diterbitkan.
-* <code>prepublishOnly</code>: Jalankan SEBELUM paket diinstal
-* <code>instal, postinstall</code>: Jalankan SETELAH paket diinstal.
-* <code>preuninstall, uninstall</code>: Jalankan SEBELUM paket dihapus.
-* <code>postuninstall</code>: Jalankan SETELAH paket itu dihapus.
-* <code>preversion</code>: Jalankan SEBELUM menabrak versi paket.
-* <code>version</code>: Jalankan SETELAH membenturkan versi paket, tetapi SEBELUM komit.
-* <code>postversion</code>: Jalankan SETELAH menabrak versi paket, dan SETELAH komit.
-* <code>pretest, test, posttest</code>: Dijalankan oleh perintah tes npm.
-* <code>prestop, stop, poststop</code>: Dijalankan oleh perintah npm stop.
-* <code>prestart, start, poststart</code>: Dijalankan oleh perintah start npm.
-* <code>prerestart, restart, postrestart</code>: Dijalankan oleh perintah restart npm. Catatan: npm restart akan menjalankan skrip berhenti dan mulai jika tidak ada skrip restart yang disediakan.
-* <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
 
 ===Structure===
 * [[Folder structure for a Node.js project|https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project]]
@@ -135,6 +113,30 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 |-- index.js
 `-- package.json
 ```
+===Scripts Handle===
+* [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
+
+Untuk step berikut npm mendukung properti "scripts" dari file package.json:
+
+* <code>prepublish</code>: Jalankan SEBELUM paket ini dikemas dan dipublikasikan, serta pada instalasi npm lokal tanpa argumen. (Lihat di bawah)
+* <code>prepare</code>: Jalankan keduanya SEBELUM paket dikemas dan dipublikasikan, pada npm lokal instal tanpa argumen apa pun, dan ketika menginstal dependensi git (Lihat di bawah). Ini dijalankan SETELAH pra-publikasi, tetapi SEBELUM pra-publikasi Hanya.
+* <code>prepublishOnly</code>: Jalankan SEBELUM paket disiapkan dan dikemas, HANYA pada npm publish. (Lihat di bawah.)
+* <code>prepack</code>: jalankan SEBELUM tarball dikemas (pada paket npm, npm publish, dan ketika menginstal dependensi git)
+* <code>postpack</code>: Jalankan SETELAH tarball telah dihasilkan dan dipindahkan ke tujuan akhirnya.
+* <code>publish, postpublish</code>: Jalankan SETELAH paket diterbitkan.
+* <code>prepublishOnly</code>: Jalankan SEBELUM paket diinstal
+* <code>instal, postinstall</code>: Jalankan SETELAH paket diinstal.
+* <code>preuninstall, uninstall</code>: Jalankan SEBELUM paket dihapus.
+* <code>postuninstall</code>: Jalankan SETELAH paket itu dihapus.
+* <code>preversion</code>: Jalankan SEBELUM menabrak versi paket.
+* <code>version</code>: Jalankan SETELAH membenturkan versi paket, tetapi SEBELUM komit.
+* <code>postversion</code>: Jalankan SETELAH menabrak versi paket, dan SETELAH komit.
+* <code>pretest, test, posttest</code>: Dijalankan oleh perintah tes npm.
+* <code>prestop, stop, poststop</code>: Dijalankan oleh perintah npm stop.
+* <code>prestart, start, poststart</code>: Dijalankan oleh perintah start npm.
+* <code>prerestart, restart, postrestart</code>: Dijalankan oleh perintah restart npm. Catatan: npm restart akan menjalankan skrip berhenti dan mulai jika tidak ada skrip restart yang disediakan.
+* <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
+
 
 ====Module & Classs====
 * [[Classes vs modules in nodejs|https://stackoverflow.com/questions/46493808/classes-vs-modules-in-nodejs]]
