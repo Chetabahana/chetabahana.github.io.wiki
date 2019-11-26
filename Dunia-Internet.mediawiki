@@ -299,11 +299,6 @@ Yg baris 2-2 istilahnya 2 bit<br>
 Yg 1 bit bisa simpen dua macam data (0 dan 1)<br>
 Yang 2 bit bisa simpen 4 macam data (00, 01, 10, dan 11)<br>
 
-Jumlah macam data nya alan ikut krlipatan bilangan pangkat 2.
-
-Jadi kalo 3 bit berapa?<br>
-Dia bisa 2³ = 8<br>
-
 Kalo 1 bit kita terjemah kan 0 dan 1, terus kalo yg 2 dan 3 bit itu berapa..?
 
 Nah yg 2 bit spt ini:<br>
@@ -326,7 +321,12 @@ Yg 3 bit spt ini<br>
 111 diterjemahkan 7
 </source>
 
-Yang 3 bit ini kemudian dikonversi memakai satuan [[byte atau bita|https://id.wikipedia.org/wiki/Bita]]:
+Jumlah macam data nya akan ikut kelipatan bilangan pangkat 2.
+
+Jadi kalo 8 bit berapa?<br>
+Dia akan berjumlah 2 pangkat 8 = 1024<br>
+
+Yang 8 bit ini kemudian dikonversi memakai satuan [[byte atau bita|https://id.wikipedia.org/wiki/Bita]]:
 <source lang="Ruby">
 1 byte = 8 bit
 1 kilobyte = 1.024 byte
