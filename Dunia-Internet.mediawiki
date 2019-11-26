@@ -321,12 +321,12 @@ Yg 3 bit spt ini<br>
 111 diterjemahkan 7
 </source>
 
-Jumlah macam data nya akan ikut kelipatan bilangan pangkat 2.
+Jadi macam datanya akan ikut bilangan pangkat dari angka 2.
 
-Jadi kalo 8 bit berapa?<br>
+Nah kalo 8 bit jadi berapa?<br>
 Dia akan berjumlah 2 pangkat 8 = 1024<br>
 
-Yang 8 bit ini kemudian dikonversi memakai satuan [[byte atau bita|https://id.wikipedia.org/wiki/Bita]]:
+Yang 8 bit ini kemudian dikonversi lagi memakai satuan [[byte atau bita|https://id.wikipedia.org/wiki/Bita]]:
 <source lang="Ruby">
 1 byte = 8 bit
 1 kilobyte = 1.024 byte
