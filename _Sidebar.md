@@ -51,7 +51,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Looping]]
       * [[Listener]]
       * [[Capturing]]
-    * [[Type Diagram]]
+    * [[Tipe Diagram]]
       * [[Flowchart]]
       * [[Sequence]]
       * [[Grammar]]
