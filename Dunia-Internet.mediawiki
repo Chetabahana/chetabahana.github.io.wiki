@@ -293,7 +293,7 @@ Misal barisnya dua-dua.
 
 ===Bit dan Byte===
 
-Nah yg baris 1-1 istilahnya 1 bit<br>
+Nah yg baris 1-1 istilahnya 1 [[''bit''|https://id.wikipedia.org/wiki/Bit]]<br>
 Yg baris 2-2 istilahnya 2 bit<br>
 
 Yg 1 bit bisa simpen dua macam data (0 dan 1)<br>
@@ -324,6 +324,16 @@ Yg 3 bit spt ini<br>
 101 diterjemahkan 5
 110 diterjemahkan 6
 111 diterjemahkan 7
+</source>
+
+Yang 3 bit ini kemudian dikonversi memakai satuan [[''byte atau bita''|https://id.wikipedia.org/wiki/Bita]]:
+<source lang="Ruby">
+1 byte = 8 bit
+1 kilobyte = 1.024 byte
+1 megabyte = 1.024 kilobyte
+1 gigabyte = 1.024 megabyte
+1 terabyte = 1.024 gigabyte
+1 petabyte = 1.024 terabyte
 </source>
 
 Begitu seterusnya..
