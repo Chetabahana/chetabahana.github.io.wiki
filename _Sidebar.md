@@ -41,7 +41,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Collections]]
       * [[Application]]
       * [[Sub Module]]
-    * [[Project API]]
+    * [[GitHub API]]
       * [[REST API v3]]
       * [[GraphQL API v4]]
 * [[Bagan Project]]
