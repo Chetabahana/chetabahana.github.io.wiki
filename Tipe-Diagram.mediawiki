@@ -25,6 +25,7 @@ Beberapa kata terdengar mirip, tetapi tidak berasal dari akar yang sama; ini dis
 Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapatkan hasil yang menyimpang dari akarnya, oleh karenanya design dan struktur yang digunakan perlu ditelusuri secara detil, disinilah fungsi dari diagram akan memegang peranan yang sangat penting.
 
 ===Metode===
+* [[Introduction to Object Oriented Programming|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
 Berdasarkan [[Tipe-Diagram#OOPs|Metode OOPs]] maka pola penelusuran dapat disusun sesuai bagan berikut:
 <br /><br />
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
@@ -73,6 +74,7 @@ Setiap objek dikatakan sebagai instance dari kelas tertentu (misalnya, objek den
 [[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
 
 ====Object====
+* [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
 Prosedur dalam pemrograman berorientasi objek dikenal sebagai metode; variabel juga dikenal sebagai bidang, anggota, atribut, atau properti. Ini mengarah pada ketentuan berikut:
 
 # Variabel kelas - milik kelas secara keseluruhan; hanya ada satu salinan dari masing-masing
@@ -81,11 +83,13 @@ Prosedur dalam pemrograman berorientasi objek dikenal sebagai metode; variabel j
 # Metode kelas - milik kelas secara keseluruhan dan hanya memiliki akses ke variabel kelas dan input dari pemanggilan prosedur
 # Metode instance - milik objek individual, dan memiliki akses ke variabel instan untuk objek spesifik yang dipanggil, input, dan variabel kelas
 
+[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
+[[Sequence#Object_dan_Class|Object dan Class]] merupakan pengejawantahan dari [[Tipe-Diagram#terminologi|terminologi]] dan [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]], sedangkan untuk [[Tipe-Diagram#etimologi|etimologi]] maka kita akan terapkan metode [[Sequence#Inheritance|Inheritance]] sampai ke [[Sequence#Encapsulation|Encapsulation]].
+
 ==Konfigurasi==
 Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga program eksekusinya menjadi sangat kompleks.
 
 Pada bagian ini kita akan bahas metode untuk mengatasi hal tersebut.
-
 
 ====OOPs====
 Prinsip yang disarankan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programming]] sesuai paradigma pemrograman adalah sbb:
@@ -196,12 +200,6 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 ===Struktur===
 * [[Working with objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
 * [[JavaScript Object Methods|https://www.w3schools.com/js/js_object_methods.asp]]
-
-====Object====
-* [[Introduction to Object Oriented Programming|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
-* [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
-[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
-[[Sequence#Object_dan_Class|Object dan Class]] merupakan pengejawantahan dari [[Tipe-Diagram#terminologi|terminologi]] dan [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]], sedangkan untuk [[Tipe-Diagram#etimologi|etimologi]] maka kita akan terapkan metode [[Sequence#Inheritance|Inheritance]] sampai ke [[Sequence#Encapsulation|Encapsulation]].
 
 ====Piramida====
 [[<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>|https://en.wikipedia.org/wiki/JSON]]
