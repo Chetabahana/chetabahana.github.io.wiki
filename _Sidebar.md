@@ -38,6 +38,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Form]]
       * [[Plugin]]
       * [[Redirect]]
+      * [[Publishing]]
       * [[Collections]]
       * [[Application]]
       * [[Sub Module]]
