@@ -29,7 +29,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
     * [[Akun Organisasi]]
     * [[Akun GitHub Actions]]
 * [[Fitur GitHub]]
-    * [[Optimasi GitHub]]
+    * [[Optimasi]]
       * [[Hooks]]
       * [[Big Size]]
       * [[Branching]]
