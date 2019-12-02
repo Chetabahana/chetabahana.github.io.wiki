@@ -164,7 +164,7 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 
 * [[Tipe-Diagram#structure|Struktur]] dan [[Tipe-Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Bagan JSON|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Json]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
 * [[Tipe-Diagram#jenis-diagram|Tipe Diagram]] dipilih dan dijalankan berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
-* [[Tipe-Diagram#jenis-diagram|Setiap Diagram]] dikembangkan [[Tipe-Diagram#oops|secara terpisah]] dan [[diintegrasikan|https://help.github.com/en/github/working-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site]] via [[Fitur-GitHub|Fitur GitHub]]
+* [[Tipe-Diagram#jenis-diagram|Setiap Diagram]] dikembangkan [[Tipe-Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
 * Pengembangan di [[Fitur-GitHub#git|repository terkait]] dilakukan dengan [[Tipe-Diagram#paket-npm|Paket NPM]] via [[Akun-GitHub-Actions|GitHub Actions]]
 * Kendali perubahan versi diatur via [[Tipe-Diagram#scripts-field-handle|scripts-field-handle]] yang ditempatkan sesuai [[Tipe-Diagram#korelasi|Korelasi]]
 
