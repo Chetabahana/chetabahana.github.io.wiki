@@ -38,7 +38,7 @@ Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapat
 [[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]
 
 ==Konfigurasi==
-====Modul====
+===Modul===
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
 
 Perluas fungsionalitas kelas setiap kali Anda mendapatkan kesempatan untuk menyelesaikan analisis kompleks menggunakan pewarisan. Ubah mereka menjadi skrip yang dapat dieksekusi dan letakkan di dalam modul kecil. 
@@ -66,6 +66,8 @@ Fungsi Node.js adalah non-pemblokiran, perintah dijalankan secara bersamaan atau
 ====Structure====
 * [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
 * [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
+* [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
+* [[Folder structure for a Node.js project|https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project]]
 
 ```js
 ├── index.html
@@ -112,8 +114,6 @@ export const anotherPublicHello = 'hello'; // <- module code (public)
 ```
 
 ===Paket NPM===
-* [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
-* [[Folder structure for a Node.js project|https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project]]
 
 [[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah pengelola paket untuk bahasa pemrograman JavaScript. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Tipe-Diagram#Nodejs|Node.js]].
 <br /><br />
