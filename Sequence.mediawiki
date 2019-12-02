@@ -22,8 +22,6 @@ Pemrograman berorientasi objek lebih dari sekadar kelas dan objek; ini adalah pa
 Sangat penting untuk memahami ini; menggunakan kelas untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
 
 ====Object====
-Setiap objek dikatakan sebagai instance dari kelas tertentu (misalnya, objek dengan bidang namanya diatur ke "Mary" mungkin merupakan instance dari kelas Karyawan). 
-
 Prosedur dalam pemrograman berorientasi objek dikenal sebagai metode; variabel juga dikenal sebagai bidang, anggota, atribut, atau properti. Ini mengarah pada ketentuan berikut:
 
 # Variabel kelas - milik kelas secara keseluruhan; hanya ada satu salinan dari masing-masing
@@ -36,6 +34,8 @@ Prosedur dalam pemrograman berorientasi objek dikenal sebagai metode; variabel j
 Kelas - definisi untuk format data dan prosedur yang tersedia untuk jenis atau kelas objek tertentu; mungkin juga berisi data dan prosedur (dikenal sebagai metode kelas) sendiri.
 
 Misal kelas berisi data anggota dan fungsi anggota
+
+Setiap objek dikatakan sebagai instance dari kelas tertentu (misalnya, objek dengan bidang namanya diatur ke "Mary" mungkin merupakan instance dari kelas Karyawan). 
 
 
 ===Method===
