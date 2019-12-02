@@ -24,12 +24,69 @@ Beberapa kata terdengar mirip, tetapi tidak berasal dari akar yang sama; ini dis
 
 Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapatkan hasil yang menyimpang dari akarnya, oleh karenanya design dan struktur yang digunakan perlu ditelusuri secara detil, disinilah fungsi dari diagram akan memegang peranan yang sangat penting.
 
+===Metode Penelusuran===
+Berdasarkan [[Tipe-Diagram#OOPs|Metode OOPs]] maka pola kerja disusun sesuai bagan berikut:
+<br /><br />
+[[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
+
+====Encapsulation====
+# Istilah enkapsulasi sebenarnya adalah kombinasi data dan fungsionalitas dalam sebuah unit tunggal sebagai bentuk untuk menyembunyikan detail informasi.
+# Proses enkapsulasi memudahkan kita untuk menggunakan sebuah objek dari suatu kelas karena kita tidak perlu mengetahui segala hal secara rinci.
+# Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.
+Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69991906-29858b80-157b-11ea-9210-dfac92db694e.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation]]
+
+====Abstraction====
+# Kelas merupakan deskripsi abstrak informasi dan tingkah laku dari sekumpulan data.
+# Kelas dapat diilustrasikan sebagai suatu cetak biru(blueprint) atau prototipe yang digunakan untuk menciptakan objek.
+# Kelas merupakan tipe data bagi objek yang mengenkapsulasi data dan operasi pada data dalam suatu unit tunggal.
+# Kelas mendefinisikan suatu struktur yang terdiri atas data kelas (data field), prosedur atau fungsi (method), dan sifat kelas (property).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Open_recursion]]
+
+====Polymorphism====
+# Polimorfisme merupakan kemampuan objekobjek yang berbeda kelas namun terkait dalam pewarisan untuk merespon secara # berbeda terhadap suatu pesan yang sama.
+# Polimorfisme juga dapat dikatakan kemampuan sebuah objek untuk memutuskan method mana yang akan diterapkan padanya, tergantung letak objek tersebut pada jenjang pewarisan.
+
+Misalnya, objek bertipe Circle dan Square berasal dari kelas umum yang disebut Shape. Fungsi Draw untuk setiap jenis Shape mengimplementasikan apa yang diperlukan untuk menggambar dirinya sendiri sementara kode panggilan dapat tetap dengan tipe Shape tertentu yang sedang digambar.
+<br /><br />
+Ini adalah jenis [[abstraksi|https://en.wikipedia.org/wiki/Abstract_type]] lain yang menyederhanakan kode [[Sequence#eksternal|eksternal]] ke hierarki kelas dan memungkinkan pemisahan masalah secara lebih jelas.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism]]
+
+====Inheritance====
+# Kita dapat mendefinisikan suatu kelas baru dengan mewarisi sifat dari kelas lain yang sudah ada.
+# Penurunan sifat ini bisa dilakukan secara bertingkat-tingkat, sehingga semakin ke bawah kelas tersebut menjadi semakin spesifik.
+# Sub kelas memungkinkan kita untuk melakukan spesifikasi detail dan perilaku khusus dari kelas supernya.
+# Dengan konsep pewarisan, seorang programmer dapat menggunakan kode yang telah ditulisnya pada kelas super berulang kali pada kelas-kelas turunannya tanpa harus menulis ulang semua kodekode itu.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69991764-e4f9f000-157a-11ea-8062-36419bc7479f.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation]]
+
+====Class====
+Kelas - definisi untuk format data dan prosedur yang tersedia untuk jenis atau kelas objek tertentu; mungkin juga berisi data dan prosedur (dikenal sebagai metode kelas) sendiri.
+
+Misal kelas berisi data anggota dan fungsi anggota
+
+Setiap objek dikatakan sebagai instance dari kelas tertentu (misalnya, objek dengan bidang namanya diatur ke "Mary" mungkin merupakan instance dari kelas Karyawan). 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
+
+====Object====
+Prosedur dalam pemrograman berorientasi objek dikenal sebagai metode; variabel juga dikenal sebagai bidang, anggota, atribut, atau properti. Ini mengarah pada ketentuan berikut:
+
+# Variabel kelas - milik kelas secara keseluruhan; hanya ada satu salinan dari masing-masing
+# Variabel instan atau atribut - data yang dimiliki oleh objek individu; setiap objek memiliki salinannya masing-masing
+# Variabel anggota - merujuk pada variabel kelas dan contoh yang ditentukan oleh kelas tertentu
+# Metode kelas - milik kelas secara keseluruhan dan hanya memiliki akses ke variabel kelas dan input dari pemanggilan prosedur
+# Metode instance - milik objek individual, dan memiliki akses ke variabel instan untuk objek spesifik yang dipanggil, input, dan variabel kelas
+
 ==Konfigurasi==
 Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga program eksekusinya menjadi sangat kompleks.
 
 Pada bagian ini kita akan bahas metode untuk mengatasi hal tersebut.
 
-===Modul===
+
 ====OOPs====
 Prinsip yang disarankan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programming]] sesuai paradigma pemrograman adalah sbb:
 * Perluas fungsionalitas kelas setiap kali Anda mendapatkan kesempatan untuk menyelesaikan analisis kompleks menggunakan pewarisan. Ubah mereka menjadi skrip yang dapat dieksekusi dan letakkan di dalam modul kecil. 
@@ -144,6 +201,8 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 * [[Introduction to Object Oriented Programming|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
 * [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
 [[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
+[[Sequence#Object_dan_Class|Object dan Class]] merupakan pengejawantahan dari [[Tipe-Diagram#terminologi|terminologi]] dan [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]], sedangkan untuk [[Tipe-Diagram#etimologi|etimologi]] maka kita akan terapkan metode [[Sequence#Inheritance|Inheritance]] sampai ke [[Sequence#Encapsulation|Encapsulation]].
+
 ====Piramida====
 [[<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>|https://en.wikipedia.org/wiki/JSON]]
 
