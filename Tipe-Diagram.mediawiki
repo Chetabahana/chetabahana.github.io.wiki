@@ -29,7 +29,7 @@ Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapat
 
 Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga program eksekusinya menjadi sangat kompleks.
 <br /><br />
-Berdasarkan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programming]] maka pola penelusuran dapat disusun sesuai bagan berikut:
+Oleh karenanya maka diperlukan suatu pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Berdasarkan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programming]] maka pola penelusuran ini dapat disusun sesuai bagan berikut:
 <br /><br />
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
 
@@ -50,7 +50,7 @@ Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebu
 [[<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Open_recursion]]
 
 ====Polymorphism====
-# Polimorfisme merupakan kemampuan objekobjek yang berbeda kelas namun terkait dalam pewarisan untuk merespon secara # berbeda terhadap suatu pesan yang sama.
+# Polimorfisme merupakan kemampuan objek yang berbeda kelas namun terkait dalam pewarisan untuk merespon secara # berbeda terhadap suatu pesan yang sama.
 # Polimorfisme juga dapat dikatakan kemampuan sebuah objek untuk memutuskan method mana yang akan diterapkan padanya, tergantung letak objek tersebut pada jenjang pewarisan.
 
 Misalnya, objek bertipe Circle dan Square berasal dari kelas umum yang disebut Shape. Fungsi Draw untuk setiap jenis Shape mengimplementasikan apa yang diperlukan untuk menggambar dirinya sendiri sementara kode panggilan dapat tetap dengan tipe Shape tertentu yang sedang digambar.
