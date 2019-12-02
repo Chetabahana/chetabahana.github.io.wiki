@@ -36,7 +36,7 @@ Polymorphism
 
 Misalnya, objek bertipe Circle dan Square berasal dari kelas umum yang disebut Shape. Fungsi Draw untuk setiap jenis Shape mengimplementasikan apa yang diperlukan untuk menggambar dirinya sendiri sementara kode panggilan dapat tetap dengan tipe Shape tertentu yang sedang digambar.
 <br /><br />
-Ini adalah jenis abstraksi lain yang menyederhanakan kode [[Sequence#eksternal|eksternal]] ke hierarki kelas dan memungkinkan pemisahan masalah secara lebih jelas.
+Ini adalah jenis [[abstraksi|https://en.wikipedia.org/wiki/Abstract_type]] lain yang menyederhanakan kode [[Sequence#eksternal|eksternal]] ke hierarki kelas dan memungkinkan pemisahan masalah secara lebih jelas.
 
 ===Eksternal===
 ====Peluang====
