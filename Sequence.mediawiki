@@ -36,7 +36,7 @@ Polymorphism
 # Polimorfisme merupakan kemampuan objekobjek yang berbeda kelas namun terkait dalam pewarisan untuk merespon secara # berbeda terhadap suatu pesan yang sama.
 # Polimorfisme juga dapat dikatakan kemampuan sebuah objek untuk memutuskan method mana yang akan diterapkan padanya, tergantung letak objek tersebut pada jenjang pewarisan.
 
-Misalnya, objek bertipe Circle dan Square berasal dari kelas umum yang disebut Shape. Fungsi Draw untuk setiap jenis Shape mengimplementasikan apa yang diperlukan untuk menggambar dirinya sendiri sementara kode panggilan dapat tetap tidak peduli dengan tipe Shape tertentu yang sedang digambar.
+Misalnya, objek bertipe Circle dan Square berasal dari kelas umum yang disebut Shape. Fungsi Draw untuk setiap jenis Shape mengimplementasikan apa yang diperlukan untuk menggambar dirinya sendiri sementara kode panggilan dapat tetap dengan tipe Shape tertentu yang sedang digambar.
 
 Ini adalah jenis abstraksi lain yang menyederhanakan kode [[Sequence#eksternal|eksternal]] ke hierarki kelas dan memungkinkan pemisahan masalah secara lebih jelas.
 
