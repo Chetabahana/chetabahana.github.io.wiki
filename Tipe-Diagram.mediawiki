@@ -63,14 +63,6 @@ Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisny
 
 Fungsi Node.js adalah non-pemblokiran, perintah dijalankan secara bersamaan atau bahkan secara paralel dan gunakan panggilan balik untuk menandakan penyelesaian atau kegagalan.
 
-===Paket NPM===
-* [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
-* [[Folder structure for a Node.js project|https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project]]
-
-[[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah pengelola paket untuk bahasa pemrograman JavaScript. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Tipe-Diagram#Nodejs|Node.js]].
-<br /><br />
-[[<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>|https://www.npmjs.com/]]
-
 ====Structure====
 * [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
 * [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
@@ -118,6 +110,14 @@ const anotherPrivateHello = 'hello'; // <- module code (private)
 export const anotherPublicHello = 'hello'; // <- module code (public)
 
 ```
+
+===Paket NPM===
+* [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
+* [[Folder structure for a Node.js project|https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project]]
+
+[[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah pengelola paket untuk bahasa pemrograman JavaScript. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Tipe-Diagram#Nodejs|Node.js]].
+<br /><br />
+[[<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>|https://www.npmjs.com/]]
 
 ====Scripts Field Handle====
 * [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
