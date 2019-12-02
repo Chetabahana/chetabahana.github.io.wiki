@@ -24,20 +24,6 @@ Beberapa kata terdengar mirip, tetapi tidak berasal dari akar yang sama; ini dis
 
 Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapatkan hasil yang menyimpang dari akarnya, oleh karenanya design dan struktur yang digunakan perlu ditelusuri secara detil, disinilah fungsi dari diagram akan memegang peranan yang sangat penting.
 
-===Struktur===
-* [[Working with objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
-* [[JavaScript Object Methods|https://www.w3schools.com/js/js_object_methods.asp]]
-
-====Object====
-* [[Introduction to Object Oriented Programming|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
-* [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
-[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
-====Piramida====
-[[<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>|https://en.wikipedia.org/wiki/JSON]]
-
-====Jenis Diagram====
-[[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]
-
 ==Konfigurasi==
 Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga program eksekusinya menjadi sangat kompleks.
 
@@ -150,6 +136,20 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 * <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
 
 ==Pengembangan==
+===Struktur===
+* [[Working with objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
+* [[JavaScript Object Methods|https://www.w3schools.com/js/js_object_methods.asp]]
+
+====Object====
+* [[Introduction to Object Oriented Programming|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
+* [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
+[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]
+====Piramida====
+[[<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>|https://en.wikipedia.org/wiki/JSON]]
+
+====Jenis Diagram====
+[[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]
+
 ===Sistematika===
 ====Hirarki====
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
