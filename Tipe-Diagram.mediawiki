@@ -147,7 +147,7 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 ====Piramida====
 [[<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>|https://en.wikipedia.org/wiki/JSON]]
 
-====Jenis Diagram====
+====Diagram====
 [[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]
 
 ===Sistematika===
@@ -161,7 +161,7 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 [[<img src=https://user-images.githubusercontent.com/36441664/69912366-0663ba80-145b-11ea-9688-9f6474f1c2e9.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
 
 * [[Tipe-Diagram#structure|Struktur]] dan [[Tipe-Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Bagan JSON|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Json]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
-* [[Tipe-Diagram#jenis-diagram|Tipe Diagram]] dipilih dan dijalankan berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
+* [[Tipe-Diagram#diagram|Tipe Diagram]] dipilih dan dijalankan berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
 * [[Tipe-Diagram#jenis-diagram|Setiap Diagram]] dikembangkan [[Tipe-Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
 * Pengembangan di [[Fitur-GitHub#git|repository terkait]] dilakukan dengan [[Tipe-Diagram#paket-npm|Paket NPM]] via [[Akun-GitHub-Actions|GitHub Actions]]
 * Kendali perubahan versi diatur via [[Tipe-Diagram#scripts-field-handle|scripts-field-handle]] yang ditempatkan sesuai [[Tipe-Diagram#korelasi|Korelasi]]
