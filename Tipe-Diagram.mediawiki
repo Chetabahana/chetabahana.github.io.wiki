@@ -53,7 +53,7 @@ Node.js terutama digunakan untuk membangun program jaringan seperti Web server s
 
 Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisnya mengkritisi sistem di banyak server dimana terjadi kode memblokir keseluruhan proses dalam kasus koneksi simultan atau menyisakan banyak tumpukan eksekusi.
 
-Fungsi Node.js adalah non-pemblokiran (perintah dijalankan secara bersamaan atau bahkan secara paralel dan gunakan panggilan balik untuk menandakan penyelesaian atau kegagalan)).
+Fungsi Node.js adalah non-pemblokiran, perintah dijalankan secara bersamaan atau bahkan secara paralel dan gunakan panggilan balik untuk menandakan penyelesaian atau kegagalan.
 
 ===Paket NPM===
 * [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
