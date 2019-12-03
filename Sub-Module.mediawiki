@@ -1,11 +1,15 @@
 [[Submodule|https://git-scm.com/docs/gitsubmodules]] adalah repositori yang tertanam di dalam repositori lain. Submodule memiliki sejarahnya sendiri terpisah dari repository yang menanam. Dengan hanya melakukan rutin <code>git pull --rebase</code> di tingkat atas akan [[memperbarui|https://stackoverflow.com/a/37903039/4058484]] semua submodule dan juga [[otomatis|https://help.github.com/en/articles/using-submodules-with-pages]] di [[Situs-GitHub|Situs GitHub]].
 __TOC__
+
+==Arsitektur==
+==Konfigurasi==
+==Pengembangan==
 * [[Git Submodules basic explanation|https://gist.github.com/gitaarik/8735255]]
 * [[Using submodules in Git - Tutorial|https://git-scm.com/book/en/v2/Git-Tools-Submodules]]
 
 [[<img src=http://jr0cket.co.uk/images/git-submodules-abstract.png>|http://jr0cket.co.uk/2014/05/git-submodules-pros-and-cons.html]]
 
 
-==Referensi==
+==''Referensi''==
 * [[Working with submodules|https://github.blog/2016-02-01-working-with-submodules/]]
 * [[How do I remove a submodule?|https://stackoverflow.com/a/7646931/4058484]]
