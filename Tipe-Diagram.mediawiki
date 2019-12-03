@@ -224,6 +224,10 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 <tr><td>[[6.|https://chetabahana.github.io/#chetabahana-skema?pad=6]]</td><td>[[Tipe-Diagram#class|Class]]</td><td>[[Tree]]</td></tr>
 <tr><td>[[1.|https://chetabahana.github.io/#chetabahana-skema?pad=1]]</td><td>[[Tipe-Diagram#object|Object]] (child)</td><td>[[Flowchart]]</td></tr>
 </table>
+
+''Catatan'':
+# Dalam project ini proses penelusuran akan disetel secara berulang dimana targetnya adalah produk turunan (child) dari object yang ditetapkan.
+# Diagram [[Sequence]] seperti yang terlihat di bawah ini disetel sebagai titik awal dimana objectnya diasumsikan sebagai hasil dari proses sebelumnya (parent).
 ====Konstruksi====
 *[[Module Versions|https://github.com/chetabahana/tree/blob/Chetabahana/doc/abi_version_registry.json]]
 [[<img src=https://user-images.githubusercontent.com/36441664/69912366-0663ba80-145b-11ea-9688-9f6474f1c2e9.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
