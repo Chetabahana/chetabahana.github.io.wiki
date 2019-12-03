@@ -234,10 +234,10 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 [[<img src=https://user-images.githubusercontent.com/36441664/69912366-0663ba80-145b-11ea-9688-9f6474f1c2e9.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
 
 * [[Tipe-Diagram#structure|Struktur]] dan [[Tipe-Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Bagan JSON|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Json]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
-* [[Tipe-Diagram#diagram|Tipe Diagram]] dipilih dan [[dijalankan|https://github.com/chetabahana/skema/tree/Chetabahana/js/draw]] berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
+* [[Tipe-Diagram#diagram|Tipe Diagram]] dipilih dan [[dijalankan|https://github.com/chetabahana/skema/tree/gh-pages/js/draw]] berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
 * [[Tipe-Diagram#jenis-diagram|Setiap Diagram]] dikembangkan [[Tipe-Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
 * Pengembangan di [[Fitur-GitHub#git|repository terkait]] dilakukan dengan [[Tipe-Diagram#paket-npm|Paket NPM]] via [[Akun-GitHub-Actions|GitHub Actions]]
-* Kendali perubahan versi [[Listener|diatur]] via [[Tipe-Diagram#scripts-field-handle|scripts-field-handle]] yang ditempatkan sesuai [[Tipe-Diagram#korelasi|Korelasi]]
+* Kendali perubahan versi [[Listener|diatur]] via [[Tipe-Diagram#scripts-field-handle|scripts-field-handle]] yang [[ditempatkan|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema]] sesuai [[Tipe-Diagram#korelasi|Korelasi]]
 
 ===Implementasi===
 ====CI / CD====
