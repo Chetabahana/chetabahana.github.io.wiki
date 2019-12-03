@@ -211,9 +211,18 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 
 ===Sistematika===
 ====Diagram====
+Pada project ini akan diimplementasikan sejumlah diagram untuk merekonstruksi penelusuran. Diantaranya seperti yang terlihat dalam bagan di bawah ini.
+
+Diagram ini adalah alat untuk membuat diagram sintaks, juga dikenal sebagai diagram rel, dari tata bahasa bebas konteks yang ditentukan dalam EBNF. Diagram sintaks telah digunakan selama beberapa dekade sekarang, jadi konsepnya sudah terkenal, dan beberapa alat untuk pembuatan diagram sudah ada. Fitur yang satu ini adalah
+# penggunaan notasi EBNF W3C,
+# web-memoing tata bahasa dari spesifikasi W3C,
+# pengeditan tata bahasa secara online,
+# presentasi diagram dalam SVG,
+# sepenuhnya ditulis dalam bahasa web (XQuery, XHTML, CSS, JavaScript).
+
 [[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]
 
-[[Tipe-Diagram#object|Object]] merupakan pengejawantahan dari [[Tipe-Diagram#etimologi|etimologi]], sedangkan untuk [[Tipe-Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Tipe-Diagram#encapsulation|Encapsulation]] sampai ke [[Tipe-Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Tipe-Diagram#class|Class]] akan ''[[ditelusuri|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]'' akurasinya terhadap [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]].
+Dengan [[Tipe-Diagram#object|Object]] sebagai pengejawantahan dari [[Tipe-Diagram#etimologi|etimologi]], sedangkan untuk [[Tipe-Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Tipe-Diagram#encapsulation|Encapsulation]] sampai ke [[Tipe-Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Tipe-Diagram#class|Class]] akan ''[[ditelusuri|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]'' akurasinya terhadap [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]]. Penggunaan diagram dan type ditabulasikan seperti berikut ini: 
 
 <table>
 <tr><th>No.</th><th>Metode</th><th>Diagram</th></tr>
