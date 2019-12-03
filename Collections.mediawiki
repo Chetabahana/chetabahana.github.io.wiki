@@ -1,5 +1,6 @@
-https://ben.balter.com/2015/02/20/jekyll-collections/<br>
-https://stackoverflow.com/questions/31171041/listing-all-collections-in-jekyll
+__TOC__
+
+==Arsitektur==
 ```
 {% for collection in site.collections %}
   <h2>Items from {{ collection.label }}</h2>
@@ -23,5 +24,9 @@ https://stackoverflow.com/questions/36851496/in-jekyll-can-we-group-multiple-col
 | Gunakan posting | + ------------------------------------- +
 
 ```
-
+==Konfigurasi==
+==Pengembangan==
+==''Referensi''==
+https://ben.balter.com/2015/02/20/jekyll-collections/<br>
+https://stackoverflow.com/questions/31171041/listing-all-collections-in-jekyll
 https://stackoverflow.com/questions/25094970/passing-multiple-variables-in-a-jekyll-include-and-detecting-wich-ones-are-assig
