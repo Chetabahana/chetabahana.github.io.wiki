@@ -107,13 +107,13 @@ Pengertian dari modul:
 * unit kecil dari satu sistem yang dapat beroperasi sendiri
 
 ====Node.js====
-Dari sejumlah [[bahasa pemrograman|https://en.wikipedia.org/wiki/List_of_programming_languages_by_type]] yang tersedia  [[Node.js|https://en.wikipedia.org/wiki/Node.js]] memungkinkan pembuatan [[Web Server|https://en.wikipedia.org/wiki/Server-side_scripting]] dan alat jaringan menggunakan JavaScript dan kumpulan [[Tipe-Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.
+[[Node.js|https://en.wikipedia.org/wiki/Node.js]] memungkinkan pembuatan [[Web Server|https://en.wikipedia.org/wiki/Server-side_scripting]] dan alat jaringan menggunakan JavaScript dan kumpulan [[Tipe-Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.
 
 Modul disediakan untuk sistem file I / O, jaringan (DNS, HTTP, TCP, TLS / SSL, atau UDP), data biner (buffer), fungsi kriptografi, aliran data, dan fungsi inti lainnya. Modul Node.js menggunakan API yang dirancang untuk mengurangi kompleksitas aplikasi server penulisan 
 
 Node.js terutama digunakan untuk membangun program jaringan seperti Web server seperti [[PHP|https://en.wikipedia.org/wiki/PHP]]. Perbedaan paling signifikan antara Node.js dan PHP adalah bahwa sebagian besar fungsi dalam blok PHP hingga selesai (perintah hanya dijalankan setelah perintah sebelumnya selesai).
 
-Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisnya mengkritisi sistem di banyak server dimana terjadi kode memblokir keseluruhan proses dalam kasus koneksi simultan atau menyisakan banyak tumpukan eksekusi.
+Dari sejumlah [[bahasa pemrograman|https://en.wikipedia.org/wiki/List_of_programming_languages_by_type]] yang tersedia  Node.js ini masih tergolong baru. Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisnya mengkritisi pengelolaan di banyak server dimana terjadi kode memblokir keseluruhan proses dalam kasus koneksi simultan atau menyisakan banyak tumpukan eksekusi.
 
 Fungsi Node.js adalah non-pemblokiran, perintah dijalankan secara bersamaan atau bahkan secara paralel dan gunakan panggilan balik untuk menandakan penyelesaian atau kegagalan.
 
