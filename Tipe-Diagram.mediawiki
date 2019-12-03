@@ -226,7 +226,7 @@ Fitur yang satu ini adalah
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]
 ====Tabulasi====
-Pada project ini [[Tipe-Diagram#object|Object]] dikembangkan sebagai pengejawantahan dari [[Tipe-Diagram#etimologi|etimologi]], sedangkan untuk [[Tipe-Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Tipe-Diagram#encapsulation|Encapsulation]] sampai ke [[Tipe-Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Tipe-Diagram#class|Class]] akan ''[[ditelusuri|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]'' akurasinya terhadap [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]]. 
+Berdasarkan [[Tipe-Diagram#skema|Skema]] di atas, [[Tipe-Diagram#object|Object]] akan dikembangkan sebagai pengejawantahan dari [[Tipe-Diagram#etimologi|etimologi]], sedangkan untuk [[Tipe-Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Tipe-Diagram#encapsulation|Encapsulation]] sampai ke [[Tipe-Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Tipe-Diagram#class|Class]] akan ''[[ditelusuri|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]'' akurasinya terhadap [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]]. 
 
 Penggunaan diagram dan type ditabulasikan seperti berikut ini: 
 
@@ -250,7 +250,7 @@ Penggunaan diagram dan type ditabulasikan seperti berikut ini:
 
 * [[Tipe-Diagram#structure|Struktur]] dan [[Tipe-Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Bagan JSON|https://github.com/chetabahana/chetabahana.github.io/wiki/Bagan-Json]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
 * [[Tipe-Diagram#diagram|Tipe Diagram]] dipilih dan [[dijalankan|https://github.com/chetabahana/skema/tree/gh-pages/js/draw]] berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
-* [[Tipe-Diagram#jenis-diagram|Setiap Diagram]] dikembangkan [[Tipe-Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
+* [[Tipe-Diagram#tabulasi|Setiap Diagram]] dikembangkan [[Tipe-Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
 * Pengembangan di [[Fitur-GitHub#git|repository terkait]] dilakukan dengan [[Tipe-Diagram#paket-npm|Paket NPM]] via [[Akun-GitHub-Actions|GitHub Actions]]
 * Kendali perubahan (versi) [[Listener|diatur]] via [[Tipe-Diagram#scripts-field-handle|scripts-field-handle]] yang [[ditempatkan|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema]] sesuai [[Tipe-Diagram#korelasi|Korelasi]]
 
