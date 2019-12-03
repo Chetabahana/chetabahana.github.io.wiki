@@ -228,7 +228,7 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 
 ''Catatan'':
 # Dalam project ini proses penelusuran akan disetel secara berulang dimana targetnya adalah produk turunan (child) dari object yang diuraikan pada [[Konsep Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]].
-# Diagram [[Sequence]] seperti terlihat di bawah ini disetel sebagai titik awal yang diasumsikan sebagai hasil dari proses sebelumnya (parent).
+# Diagram [[Sequence]] seperti terlihat di bawah ini disetel sebagai titik awal yang diasumsikan sebagai hasil proses penelusuran dari object sebelumnya (parent).
 ====Konstruksi====
 *[[Module Versions|https://github.com/chetabahana/tree/blob/Chetabahana/doc/abi_version_registry.json]]
 [[<img src=https://user-images.githubusercontent.com/36441664/69912366-0663ba80-145b-11ea-9688-9f6474f1c2e9.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
