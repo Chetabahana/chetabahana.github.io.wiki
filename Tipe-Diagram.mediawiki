@@ -110,11 +110,11 @@ Pengertian dari modul:
 ====Node.js====
 [[Node.js|https://en.wikipedia.org/wiki/Node.js]] memungkinkan pembuatan [[Web Server|https://en.wikipedia.org/wiki/Server-side_scripting]] dan alat jaringan menggunakan JavaScript dan kumpulan [[Tipe-Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.
 
-Modul disediakan untuk sistem file I / O, jaringan (DNS, HTTP, TCP, TLS / SSL, atau UDP), data biner (buffer), fungsi kriptografi, aliran data, dan fungsi inti lainnya. Modul Node.js menggunakan API yang dirancang untuk mengurangi kompleksitas aplikasi server penulisan 
+[[Modul disediakan|https://github.com/chetabahana/tree/tree/master/lib]] untuk sistem file [[I/O|https://en.wikipedia.org/wiki/Input/output]], jaringan ([[DNS|https://en.wikipedia.org/wiki/Domain_Name_System]], [[HTTP|https://en.wikipedia.org/wiki/HTTP]], [[TCP|https://en.wikipedia.org/wiki/Transmission_Control_Protocol]], [[TLS/SSL|https://en.wikipedia.org/wiki/Transport_Layer_Security]], atau [[UDP|https://en.wikipedia.org/wiki/User_Datagram_Protocol]]), [[data biner|https://en.wikipedia.org/wiki/Binary_file]] (buffer), fungsi [[kriptografi|https://en.wikipedia.org/wiki/Cryptography]], [[aliran data|https://en.wikipedia.org/wiki/Stream_(computing)]], dan fungsi inti lainnya. Modul Node.js menggunakan API yang dirancang untuk mengurangi kompleksitas aplikasi server penulisan 
 
 Node.js terutama digunakan untuk membangun program jaringan seperti Web server seperti [[PHP|https://en.wikipedia.org/wiki/PHP]]. Perbedaan paling signifikan antara Node.js dan PHP adalah bahwa sebagian besar fungsi dalam blok PHP hingga selesai (perintah hanya dijalankan setelah perintah sebelumnya selesai).
 
-Dari sejumlah [[bahasa pemrograman|https://en.wikipedia.org/wiki/List_of_programming_languages_by_type]] yang tersedia  Node.js ini masih tergolong baru. Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisnya mengkritisi pengelolaan di banyak server dimana umum terjadi kode memblok keseluruhan proses dalam kasus koneksi simultan atau menyisakan banyak tumpukan eksekusi.
+Dari sejumlah [[bahasa pemrograman|https://en.wikipedia.org/wiki/List_of_programming_languages_by_type]] yang tersedia,  Node.js ini masih tergolong baru. Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisnya mengkritisi pengelolaan di banyak server dimana umum terjadi kode memblok keseluruhan proses dalam kasus koneksi simultan atau menyisakan banyak tumpukan eksekusi.
 
 Fungsi Node.js adalah non-pemblokiran, perintah dijalankan secara bersamaan atau bahkan secara paralel dan gunakan panggilan balik untuk menandakan penyelesaian atau kegagalan.
 
@@ -142,7 +142,7 @@ Fungsi Node.js adalah non-pemblokiran, perintah dijalankan secara bersamaan atau
 ====Paket NPM====
 * [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
 * [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
-[[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah salah satu [[pengelola paket|https://en.wikipedia.org/wiki/List_of_software_package_management_systems]] yang berbasis modul. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Tipe-Diagram#Nodejs|Node.js]].
+[[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah salah satu [[pengelola paket|https://en.wikipedia.org/wiki/List_of_software_package_management_systems]] yang berbasis [[modul|https://github.com/chetabahana/tree/tree/master/deps/npm/node_modules]]. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Tipe-Diagram#Nodejs|Node.js]].
 <br /><br />
 [[<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>|https://www.npmjs.com/]]
 
