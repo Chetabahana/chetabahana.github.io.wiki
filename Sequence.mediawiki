@@ -13,6 +13,10 @@ __TOC__
 Sesuai dengan karakternya sebagai [[diagram sequence|https://en.wikipedia.org/wiki/Sequence_diagram]] maka diagram ini digunakan untuk mengurutkan pola kerja berdasarkan metode [[Tipe-Diagram#encapsulation|Enkapsulasi]].  
 
 ===Model===
+Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.
+
+Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
+
 Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/artifacts/sequenceDiagram.htm]]'' sesuai bagan berikut:
 <br /><br />
 [[<img src=https://user-images.githubusercontent.com/36441664/69988876-15d72680-1575-11ea-885f-fb3efc4b7e65.png>|http://www.agilemodeling.com/artifacts/sequenceDiagram.htm]]
@@ -26,10 +30,6 @@ Pada bagian ini kita akan bahas prinsip dasar dari Enkapsulasi:
 # Sangat penting untuk memahami ini, menggunakan kelas untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69991906-29858b80-157b-11ea-9210-dfac92db694e.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
-
-Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.
-
-Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 
 Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] maka pola kerja ini dikelompokkan kedalam dua jenis pola yaitu [[Sequence#internal|pola internal]] dan [[Sequence#eksternal|pola eksternal]].
 
