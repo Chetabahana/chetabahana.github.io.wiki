@@ -158,6 +158,30 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
 * Eksternal: Identik ID#2 sd -49 (48x ID)
 * ID#50 sd -66 berpasangan dengan ID#67 sd -114
 
+
+===Struktur===
+[[_feeds/section/skema/sequence|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]]
+```js
+├── method/
+│   ├── method1
+│   ├── method2
+│   ├── method3
+│   ├── method4
+│   ├── method5
+│   └── method6
+├── object/
+│   ├── object1
+│   ├── object2
+│   ├── object3
+│   ├── object4
+│   ├── object5
+│   └── object6
+├── method
+└── object
+├── title
+```
+
+
 ==Pengembangan==
 [[<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
 ===Grammar===
