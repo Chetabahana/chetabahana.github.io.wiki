@@ -3,8 +3,6 @@ Pada bagian ini saya akan contohkan bagaimana program dibuat. Contoh ini adalah 
 __TOC__
 
 ==Collections==
-
-* [[Tool for generating railroad diagram used on json.org|https://stackoverflow.com/a/32602779/4058484]]
 Berikut ini saya uraikan cara dan bagaimana sebuah program dibuat dari suatu konsep. Saya uraikan prosesnya satu persatu. 
 <br /><br />
 Untuk penampilan dari cara dokumentasinya Anda bisa pelajari disini:
@@ -13,7 +11,9 @@ Untuk penampilan dari cara dokumentasinya Anda bisa pelajari disini:
 * Template:Highlight: https://en.wikipedia.org/wiki/Template:Highlight  
 * Extension:SyntaxHighlight: https://www.mediawiki.org/wiki/Extension:SyntaxHighlight  
 ''Note: If you can't understand [[Bahasa|https://en.wikipedia.org/wiki/Bahasa]], you may see what this all about here in [[Stack Overflow|https://stackoverflow.com/questions/50820724/how-to-get-jekyll-collections-as-json-base-on-weight-using-liquid]]''.
+
 ===JSON===
+* [[Tool for generating railroad diagram used on json.org|https://stackoverflow.com/a/32602779/4058484]]
 Yang sedang saya uraikan disini udah masuk ke dapur projek nya, ini tentang bagaimana menyusun file ''[[Collections|https://jekyllrb.com/docs/collections/]]'' di GitHub supaya bisa [[disusun|http://zaa.ch/orderly.js/]] sebagai [[JSON|https://www.json.org/json-en.html]] untuk bikin ''Bagan Project''. 
 <br><br>
 Karena projeknya di GitHub maka harus dengan menggunakan [[Jekyll/liquid|https://jekyllrb.com/docs/liquid/]]. 
