@@ -10,10 +10,7 @@ __TOC__
 * Case Study: [[GitHub Action|https://github.com/chetabahana/sequence/actions]] & [[Wiki|https://github.com/chetabahana/sequence/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/sequence]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
 
-===Pola===
-# Sesuai dengan karakternya sebagai [[diagram sequence|https://en.wikipedia.org/wiki/Sequence_diagram]] maka diagram ini digunakan untuk mengurutkan pola kerja yang akan dieksekusi.  
-# Pemrograman berorientasi objek lebih dari sekadar kelas dan objek; ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek (struktur data) yang berisi bidang dan metode data.
-# Sangat penting untuk memahami ini; menggunakan kelas untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
+Sesuai dengan karakternya sebagai [[diagram sequence|https://en.wikipedia.org/wiki/Sequence_diagram]] maka diagram ini digunakan untuk mengurutkan pola kerja yang akan dieksekusi.  
 
 ===Model===
 Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/artifacts/sequenceDiagram.htm]]'' sesuai bagan berikut:
@@ -23,6 +20,10 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 # Garis putus-putus yang tergantung dari kotak-kotak disebut garis hidup objek, mewakili rentang hidup objek selama skenario dimodelkan. 
 # Kotak-kotak panjang dan tipis pada garis kehidupan adalah kotak aktivasi, yang menunjukkan pemrosesan sedang dilakukan oleh objek / kelas target untuk memenuhi pesan.
 ===Metode===
+# Pemrograman berorientasi objek lebih dari sekadar kelas dan objek; ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek (struktur data) yang berisi bidang dan metode data.
+# Sangat penting untuk memahami ini; menggunakan kelas untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
+
+
 [[<img src=https://user-images.githubusercontent.com/36441664/69991906-29858b80-157b-11ea-9210-dfac92db694e.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 
 Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] maka pola kerja ini dikelompokkan kedalam dua jenis pola yaitu [[Sequence#internal|pola internal]] dan [[Sequence#eksternal|pola eksternal]].
