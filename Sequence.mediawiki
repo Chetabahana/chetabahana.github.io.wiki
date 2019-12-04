@@ -368,37 +368,37 @@ Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada sa
 ====Bagan JSON====
 ```json
 [
-	{
-		"type": "Rule",
-		"name": "json",
-		"definition": [
-			{
-				"type": "Alternation",
-				"definition": [
-					{
-						"type": "Flat",
-						"definition": [
-							{
-								"type": "NonTerminal",
-								"name": "object",
-								"occurrenceInParent": 1
-							}
-						]
-					},
-					{
-						"type": "Flat",
-						"definition": [
-							{
-								"type": "NonTerminal",
-								"name": "array",
-								"occurrenceInParent": 1
-							}
-						]
-					}
-				]
-			}
-		]
-	},
+    {
+        "type": "Rule",
+        "name": "json",
+        "definition": [
+            {
+                "type": "Alternation",
+                "definition": [
+                    {
+                        "type": "Flat",
+                        "definition": [
+                            {
+                                "type": "NonTerminal",
+                                "name": "object",
+                                "occurrenceInParent": 1
+                            }
+                        ]
+                    },
+                    {
+                        "type": "Flat",
+                        "definition": [
+                            {
+                                "type": "NonTerminal",
+                                "name": "array",
+                                "occurrenceInParent": 1
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    },
 ```
 ===Tabulasi===
 [[Implementasi|https://github.com/chetabahana/sequence/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=2]] dari [[diagram|https://chetabahana.github.io/sequence]] ini [[disusun|https://chetabahana.github.io/skema/js/draw/Sequence.js]] sesuai [[konfigurasi|https://github.com/chetabahana/sequence/blob/gh-pages/package.json]] berikut:
