@@ -30,6 +30,132 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70066334-1deba080-161f-11ea-884a-9215980b4243.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
 
+<source>
+              |                                                          |
+              |                                                          |
+  Eksternal --|->                       Internal                       --|->   Eksternal
+              |                                                          |
+              |                                                          |
+</source>
+
+<source>
+              |                                                          |
+              |                                                          |
+    Input   --|->                       Internal                       --|->   Output
+              |                                                          |
+              |                                                          |
+</source>
+
+<source>
+              |              |              |             |              |
+        7     |       2      |       3      |       4     |       5      |      6
+              |              |              |             |              |
+  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
+              |              |              |             |              |
+           Method-6          |              |             |           Method-5
+              |              |              |             |              |
+</source>
+
+* ID#1 berdiri sendiri
+* ID#2 sd -5 berpasangan dengan ID#6 & -7 
+
+<source>
+              |              |              |             |              |
+        7     |       2      |       3      |       4     |       5      |      6
+              |              |              |             |              |
+  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
+              |              |              |             |              |
+           Method-6          |              |             |           Method-5
+              |              |              |             |              |
+              |              9              |             8              |
+              |              |              |             |              |
+</source>
+
+<source>
+              |              |              |             |              |
+            Start            |              |             |              |
+              |              |              |             |              |
+              9              |              |             |              |
+              |              |              |             |              |
+  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
+              |              |              |             |              |
+            Input        Sub Input       Uji Input    Sub Output      Output
+              |              |              |             |              |
+             10             11             12            13             15
+              |              |              |             |              |
+              |            <-|--        Uji Output      <-|--            |
+              |              |              |             |              |
+              |              |             14             |              |
+              |              |              |             |              |
+              |          Fix Input          |         Fix Output         |
+              |              |              |             |              |
+              |             16              |            17              |
+              |              |              |             |              |
+              |              |              |             |             End
+              |              |              |             |              |
+              |              |              |             |             18
+              |              |              |             |              |
+</source>
+
+<source>
+              |              |              |             |              |
+       19     |      20      |      21      |      22     |      23      |      24
+              |              |              |             |              |
+  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
+              |              |              |             |              |
+            Start            |              |             |              |
+              |              |              |             |              |
+             25              |              |             |              |
+              |              |              |             |              |
+</source>
+
+<source>
+              |              |              |             |              |
+            Start            |              |             |              |
+              |              |              |             |              |
+             25              |              |             |              |
+              |              |              |             |              |
+  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
+              |              |              |             |              |
+            Input        Sub Input       Uji Input    Sub Output      Output
+              |              |              |             |              |
+             26             27             28            29             31
+              |              |              |             |              |
+              |            <-|--        Uji Output      <-|--            |
+              |              |              |             |              |
+              |              |             30             |              |
+              |              |              |             |              |
+              |          Fix Input          |         Fix Output         |
+              |              |              |             |              |
+              |             32              |            33              |
+              |              |              |             |              |
+              |              |              |             |             End
+              |              |              |             |              |
+              |              |              |             |             34
+              |              |              |             |              |
+</source>
+* ID#8 & -9 berpasangan dengan ID#10 sd -23 dengan Output di ID#24
+* ID#50 sd -66 (Output di ID#33) berpasangan dengan ID#34 sd -45 (Output di ID#47 sd -49) 
+
+<source>
+              |              |              |             |              |
+      1       |       2      |       3      |       4     |       5      |
+              |              |              |             |              |
+  Eksternal --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->   Eksternal
+              |              |              |             |              |
+              |              |              |             |             End
+              |              |              |             |              |
+              |              |              |             |             49
+              |              |              |             |              |
+              |         66 <-|--         Method-4       <-|-- 50         |
+              |              |              |             |              |
+             67              |              |             |              |
+              |              |              |             |              |
+</source>
+
+* Internal: ID#1 sd -66 (66x ID)
+* Eksternal: Identik ID#2 sd -49 (48x ID)
+* ID#50 sd -66 berpasangan dengan ID#67 sd -114
 
 ==Pengembangan==
 [[<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
