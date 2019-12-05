@@ -13,7 +13,14 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 
 Sesuai dengan karakternya sebagai [[diagram sequence|https://en.wikipedia.org/wiki/Sequence_diagram]] maka diagram ini digunakan untuk mengurutkan pola kerja berdasarkan metode [[Tipe-Diagram#encapsulation|Enkapsulasi]].  
 
-===Model===
+===Pola===
+* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Sequence mengacu ke Diagram [[Flowchart]]
+* Secara [[Tipe-Diagram#terminologi|Terminology]] maka [[Tipe-Diagram#object|Object]] memiliki 2 (dua) turunan: Property dan Method
+* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: 6 (enam) Object
+
+[[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/70067371-bdf5f980-1620-11ea-9a19-79584f32faa8.png>]]
+
+====Model====
 Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.
 
 Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
@@ -24,13 +31,6 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 
 # Garis putus-putus yang tergantung dari kotak-kotak disebut garis hidup objek, mewakili rentang hidup objek selama skenario dimodelkan. 
 # Kotak-kotak panjang dan tipis pada garis kehidupan adalah kotak aktivasi, yang menunjukkan pemrosesan sedang dilakukan oleh objek / kelas target untuk memenuhi pesan.
-
-====Pola====
-* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Sequence mengacu ke Diagram [[Flowchart]]
-* Secara [[Tipe-Diagram#terminologi|Terminology]] maka [[Tipe-Diagram#object|Object]] memiliki 2 (dua) turunan: Property dan Method
-* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: 6 (enam) Object
-
-[[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/70067371-bdf5f980-1620-11ea-9a19-79584f32faa8.png>]]
 
 ===Diagram===
 [[Implementasi|https://github.com/chetabahana/sequence/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=2]] dari [[diagram|https://chetabahana.github.io/sequence]] ini [[disusun|https://chetabahana.github.io/skema/js/draw/Sequence.js]] sesuai [[konfigurasi|https://github.com/chetabahana/sequence/blob/gh-pages/package.json]] berikut:
