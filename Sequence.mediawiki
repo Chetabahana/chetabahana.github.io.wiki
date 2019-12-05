@@ -228,10 +228,11 @@ Pada bagian ini kita akan bahas Enkapsulasi dari pola kerja.
 # Pemrograman berorientasi objek lebih dari sekadar kelas dan objek, ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek.
 # Sangat penting untuk memahami ini, menggunakan kelas untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
 [[<img src=https://user-images.githubusercontent.com/36441664/69991906-29858b80-157b-11ea-9210-dfac92db694e.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
+
 ===Object===
 Prinsip dasar Enkapsulasi dari suatu object adalah sbb:
-# Object yang disertakan harus menyertai data karena diperlukan karakter spesifik (struktur data) yang berisi variable dan metode data (lihat gambar di atas).
-# Variabel juga dikenal sebagai bidang, anggota, atribut, atau berupa properti dari object seperti terlihat pada bagan berikut:
+# Object yang disertakan harus menyertai [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] karena diperlukan karakter spesifik (struktur data) yang berisi [[variable|https://en.wikipedia.org/wiki/Variable_(computer_science)]] dan [[metode|https://en.wikipedia.org/wiki/Method_(computer_programming)]] data (lihat gambar di atas).
+# Variabel juga dikenal sebagai bidang, anggota, atribut, atau berupa [[properti|https://en.wikipedia.org/wiki/Property_(programming)]] dari object seperti terlihat pada bagan berikut:
 [[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]
 
 Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.
@@ -367,13 +368,12 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
 [[<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
 
 ===Events===
+* [[DOM_events|https://en.wikipedia.org/wiki/DOM_events]]
 * [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
 
 Events adalah bagian dari object selain method dan property.  
 <br /><br />
 Events merupakan suatu peristiwa adalah tindakan yang dikenali oleh suatu objek, seperti mengklik mouse atau menekan tombol, dan Anda dapat menulis kode untuk merespons.
-<br /><br />
-
 ====Interaksi====
 * [[Interaction diagram|https://www.uml-diagrams.org/uml-25-diagrams.html#interaction-diagram]]
 
@@ -413,7 +413,6 @@ Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas):
 [[<img src=https://user-images.githubusercontent.com/36441664/70179129-122bd700-1710-11ea-9d07-37ffcf029189.png>|https://medium.com/coderupa/panduan-komplit-asynchronous-programming-pada-javascript-part-2-callback-3a717df6cfdf]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70179160-25d73d80-1710-11ea-9112-160e6480c9c4.png>|https://medium.com/coderupa/panduan-komplit-asynchronous-programming-pada-javascript-part-4-async-await-fc504c344238]]
-
 
 ===Grammar===
 ====Delegasi====
