@@ -396,12 +396,12 @@ Untuk [[Sequence#interaksi|Interaksi]] maka dalam project ini diatur identifikas
 <tr align="center"><td align="left">Property4</td><td>44</td><td>45</td><td>46</td><td>47</td><td>48</td><td>49</td><td>41,42</td><td title="End">50</td></tr>
 <tr align="center"><td rowspan="2">[[Sequence#object5|Object5]]</td><td align="left">Method5</td><td title="Start">51</td><td>59</td><td>52</td><td>53</td><td>54</td><td>55</td><td>56</td><td>-</td></tr>
 <tr align="center"><td align="left">Property5</td><td>60</td><td>61</td><td>62</td><td>63</td><td>64</td><td>65</td><td>57,58</td><td title="End">66</td></tr>
-<tr align="center"><td rowspan="3">[[Sequence#object6|Object6]]</td><td align="left">Method6</td><td title="Start">67,68</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr align="center"><td rowspan="3">[[Sequence#object6|Object6*]]</td><td align="left">Method6</td><td title="Start">67,68</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">Property6(1)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td title="End">-</td></tr>
 <tr align="center"><td align="left">Property6(2)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td title="End">-</td></tr>
 </table>
 
-Catatan:
+Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas):
 # Property<code>Fix Output</code> memiliki 2 (dua) koneksi [[paralel|https://github.com/chetabahana/flowchart#parallel-1]]. Oleh karenanya identifikasi disetel 2 (dua) property yang dipisahkan dengan tanda koma <code>(,)</code>.
 # Sesuai bagan [[Flowchart]], <code>Object6</code> mempunyai karakter <code>Fix Output</code>. Oleh karenanya identifikasi disetel dengan 2 (dua) property untuk setiap item.
 
