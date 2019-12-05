@@ -56,7 +56,6 @@ Path: [[_feeds/section/skema/sequence|https://github.com/chetabahana/chetabahana
 ====Bagan JSON====
 Link: [[feed.json|https://chetabahana.github.io/feed.json]]
 ```json
-{
     "weight": 2,
     "title": "Sequence",
     "category": "skema",
@@ -64,66 +63,46 @@ Link: [[feed.json|https://chetabahana.github.io/feed.json]]
         {
             "weight": 1,
             "title": "Title",
-            "category": null,
             "items": []
         },
         {
             "weight": 2,
-            "title": "Object",
-            "category": null,
+            "title": "Property",
             "items": [
                 {
                     "weight": 1,
-                    "title": "Object1",
-                    "category": null,
+                    "title": "Property1",
                     "label": "Buka Toko",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
                     "items": []
                 },
                 {
                     "weight": 2,
-                    "title": "Object2",
-                    "category": null,
+                    "title": "Property2",
                     "label": "Stok Barang",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
                     "items": []
                 },
                 {
                     "weight": 3,
-                    "title": "Object3",
-                    "category": null,
+                    "title": "Property3",
                     "label": "Merchant Center",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
                     "items": []
                 },
                 {
                     "weight": 4,
-                    "title": "Object4",
-                    "category": null,
+                    "title": "Property4",
                     "label": "Peluang Terbaik",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
                     "items": []
                 },
                 {
                     "weight": 5,
-                    "title": "Object5",
-                    "category": null,
+                    "title": "Property5",
                     "label": "Portfolio",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
                     "items": []
                 },
                 {
                     "weight": 6,
-                    "title": "Object6",
-                    "category": null,
+                    "title": "Property6",
                     "label": "Network",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
                     "items": []
                 }
             ]
@@ -136,85 +115,31 @@ Link: [[feed.json|https://chetabahana.github.io/feed.json]]
                 {
                     "weight": 1,
                     "title": "Method1",
-                    "category": null,
-                    "event": "object",
-                    "flow": "internal",
-                    "from": 1,
-                    "label": "Optimasi",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
-                    "to": 2,
-                    "type": "external",
                     "items": []
                 },
                 {
                     "weight": 2,
                     "title": "Method2",
-                    "category": null,
-                    "event": "object",
-                    "flow": "internal",
-                    "from": 2,
-                    "label": "Cloud-Task-API",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
-                    "to": 3,
-                    "type": "internal",
                     "items": []
                 },
                 {
                     "weight": 3,
                     "title": "Method3",
-                    "category": null,
-                    "event": "object",
-                    "flow": "internal",
-                    "from": 3,
-                    "label": "Cloud-Site-API",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
-                    "to": 4,
-                    "type": "internal",
-                    "items": []
+                   "items": []
                 },
                 {
                     "weight": 4,
                     "title": "Method4",
-                    "category": null,
-                    "event": "object",
-                    "flow": "external",
-                    "from": 4,
-                    "label": "Google-Ads-API",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
-                    "to": 5,
-                    "type": "internal",
                     "items": []
                 },
                 {
                     "weight": 5,
                     "title": "Method5",
-                    "category": null,
-                    "event": "object",
-                    "flow": "external",
-                    "from": 5,
-                    "label": "Google-Trend-API",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
-                    "to": 2,
-                    "type": "internal",
                     "items": []
                 },
                 {
                     "weight": 6,
                     "title": "Method6",
-                    "category": null,
-                    "event": "object",
-                    "flow": "external",
-                    "from": 5,
-                    "label": "eShop SEO",
-                    "run_time": "/bin/python",
-                    "tag_name": "ubuntu",
-                    "to": 6,
-                    "type": "external",
                     "items": []
                 }
             ]
