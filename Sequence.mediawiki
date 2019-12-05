@@ -380,12 +380,12 @@ Peristiwa dapat terjadi sebagai akibat dari tindakan pengguna atau kode program,
 [[<img src=https://user-images.githubusercontent.com/36441664/70178430-dcd2b980-170e-11ea-8b4b-df0e8f710670.png>|https://www.uml-diagrams.org/sequence-diagrams.html]]
 
 ====Identifikasi====
-* Fix Output memiliki 2 (dua) property [[paralel|https://github.com/chetabahana/flowchart#parallel-1]] yang dipisahkan dengan tanda koma <code>(,)</code>.
+Untuk [[Sequence#interaksi|Interaksi]] maka dalam project ini diatur identifikasi object sesuai tabel berikut:
 
 <table>
 <tr><th rowspan="3">Object</th><th rowspan="3">Class</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th></tr>
 <tr><th rowspan="2">Input</th><th colspan="3">f(Input)</th><th colspan="3">f(Output)</th><th rowspan="2">Output</th></tr>
-<tr><th>Fix</th><th>Sub</th><th>Uji</th><th>Sub</th><th>Uji</th><th>Fix</th></tr>
+<tr><th>Fix</th><th>Sub</th><th>Uji</th><th>Sub</th><th>Uji</th><th>Fix*</th></tr>
 <tr align="center"><td rowspan="2">[[Sequence#object1|Object1]]</td><td align="left">Method1</td><td title="Start">1</td><td>-</td><td>2</td><td>3</td><td>4</td><td>5</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">Property1</td><td>-</td><td>8</td><td>-</td><td>-</td><td>-</td><td>-</td><td>6,7</td><td title="End">9</td></tr>
 <tr align="center"><td rowspan="2">[[Sequence#object2|Object2]]</td><td align="left">Method2</td><td title="Start">10</td><td>18</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>-</td></tr>
@@ -400,6 +400,9 @@ Peristiwa dapat terjadi sebagai akibat dari tindakan pengguna atau kode program,
 <tr align="center"><td align="left">Property6(1)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td title="End">-</td></tr>
 <tr align="center"><td align="left">Property6(2)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td title="End">-</td></tr>
 </table>
+
+Catatan:
+* Fix Output memiliki 2 (dua) property [[paralel|https://github.com/chetabahana/flowchart#parallel-1]] yang dipisahkan dengan tanda koma <code>(,)</code>.
 
 
 ====Asynchronous====
