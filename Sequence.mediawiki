@@ -226,7 +226,7 @@ Link: [[feed.json|https://chetabahana.github.io/feed.json]]
 ==Konfigurasi==
 Pada bagian ini kita akan bahas Enkapsulasi dari pola kerja.
 # [[Tipe-diagram#oops|Pemrograman berorientasi objek]] lebih dari sekadar kelas dan objek, ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek.
-# Sangat penting untuk memahami ini, menggunakan kelas untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
+# Sangat penting untuk memahami ini, menggunakan [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
 [[<img src=https://user-images.githubusercontent.com/36441664/69991906-29858b80-157b-11ea-9210-dfac92db694e.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 
 ===Object===
@@ -235,9 +235,9 @@ Prinsip dasar Enkapsulasi dari suatu [[object|https://en.wikipedia.org/wiki/Obje
 # Variabel juga dikenal sebagai [[fields|https://en.wikipedia.org/wiki/Field_(computer_science)]], [[member|https://en.wikipedia.org/wiki/Member_variable]], [[atribut|https://en.wikipedia.org/wiki/Attribute_(computing)]], atau berupa [[properti|https://en.wikipedia.org/wiki/Property_(programming)]] dari object seperti terlihat pada bagan berikut:
 [[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]
 
-Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.
+Enkapsulasi menekankan pada antarmuka suatu [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]], atau dengan kata lain bagaimana menggunakan objek kelas tertentu.
 
-Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
+Contoh: [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 
 Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] maka pola kerja ini dikelompokkan kedalam dua jenis pola yaitu [[Sequence#internal|pola internal]] dan [[Sequence#eksternal|pola eksternal]].
 
