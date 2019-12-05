@@ -225,7 +225,6 @@ Link: [[feed.json|https://chetabahana.github.io/feed.json]]
 },
 ```
 
-
 ==Konfigurasi==
 Pada bagian ini kita akan bahas Enkapsulasi dari pola kerja dengan prinsip dasar sbb:
 # Pemrograman berorientasi objek lebih dari sekadar kelas dan objek, ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek.
@@ -360,7 +359,23 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
 * Eksternal: Identik ID#2 sd -49 (48x ID)
 * ID#50 sd -66 berpasangan dengan ID#67 sd -114
 
-===Tabulasi===
+==Pengembangan==
+[[<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
+
+===Events===
+* [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
+
+Events adalah bagian dari object selain method dan property.  
+<br /><br />
+Events merupakan suatu peristiwa adalah tindakan yang dikenali oleh suatu objek, seperti mengklik mouse atau menekan tombol, dan Anda dapat menulis kode untuk merespons.
+<br /><br />
+Peristiwa dapat terjadi sebagai akibat dari tindakan pengguna atau kode program, atau mereka dapat dipicu oleh sistem.
+
+====Interaksi====
+* [[Interaction diagram|https://www.uml-diagrams.org/uml-25-diagrams.html#interaction-diagram]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70178430-dcd2b980-170e-11ea-8b4b-df0e8f710670.png>|https://www.uml-diagrams.org/sequence-diagrams.html]]
+
+====Identifikasi====
 [[Implementasi|https://github.com/chetabahana/sequence/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=2]] dari [[diagram|https://chetabahana.github.io/sequence]] ini [[disusun|https://chetabahana.github.io/skema/js/draw/Sequence.js]] sesuai [[konfigurasi|https://github.com/chetabahana/sequence/blob/gh-pages/package.json]] berikut:
 
 * Fix Output memiliki 2 (dua) property [[paralel|https://github.com/chetabahana/flowchart#parallel-1]] yang dipisahkan dengan tanda koma <code>(,)</code>.
@@ -384,22 +399,6 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
 <tr align="center"><td>Property6(2)</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td title="End">-</td></tr>
 </table>
 
-
-==Pengembangan==
-[[<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
-
-===Events===
-* [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
-
-Events adalah bagian dari object selain method dan property.  
-<br /><br />
-Events merupakan suatu peristiwa adalah tindakan yang dikenali oleh suatu objek, seperti mengklik mouse atau menekan tombol, dan Anda dapat menulis kode untuk merespons.
-<br /><br />
-Peristiwa dapat terjadi sebagai akibat dari tindakan pengguna atau kode program, atau mereka dapat dipicu oleh sistem.
-
-====Interaksi====
-* [[Interaction diagram|https://www.uml-diagrams.org/uml-25-diagrams.html#interaction-diagram]]
-[[<img src=https://user-images.githubusercontent.com/36441664/70178430-dcd2b980-170e-11ea-8b4b-df0e8f710670.png>|https://www.uml-diagrams.org/sequence-diagrams.html]]
 
 ====Asynchronous====
 
