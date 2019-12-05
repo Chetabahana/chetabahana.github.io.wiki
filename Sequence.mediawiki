@@ -21,10 +21,6 @@ Sesuai dengan karakternya sebagai [[diagram sequence|https://en.wikipedia.org/wi
 [[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/70067371-bdf5f980-1620-11ea-9a19-79584f32faa8.png>]]
 
 ====Model====
-Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.
-
-Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
-
 Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/artifacts/sequenceDiagram.htm]]'' sesuai bagan berikut:
 <br /><br />
 [[<img src=https://user-images.githubusercontent.com/36441664/69988876-15d72680-1575-11ea-885f-fb3efc4b7e65.png>|http://www.agilemodeling.com/artifacts/sequenceDiagram.htm]]
@@ -237,6 +233,10 @@ Prinsip dasar Enkapsulasi dari suatu object adalah sbb:
 # Object yang disertakan harus menyertai data karena diperlukan karakter spesifik (struktur data) yang berisi variable dan metode data (lihat gambar di atas).
 # Variabel juga dikenal sebagai bidang, anggota, atribut, atau berupa properti dari object seperti terlihat pada bagan berikut:
 [[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]
+
+Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.
+
+Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 
 Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] maka pola kerja ini dikelompokkan kedalam dua jenis pola yaitu [[Sequence#internal|pola internal]] dan [[Sequence#eksternal|pola eksternal]].
 
