@@ -25,7 +25,7 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 # Garis putus-putus yang tergantung dari kotak-kotak disebut garis hidup objek, mewakili rentang hidup objek selama skenario dimodelkan. 
 # Kotak-kotak panjang dan tipis pada garis kehidupan adalah kotak aktivasi, yang menunjukkan pemrosesan sedang dilakukan oleh objek / kelas target untuk memenuhi pesan.
 
-===Metode===
+===Object===
 Pada bagian ini kita akan bahas Enkapsulasi dari pola kerja dengan prinsip dasar sbb:
 # Pemrograman berorientasi objek lebih dari sekadar kelas dan objek, ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek.
 # Object yang disertakan harus menyertai data karena diperlukan karakter spesifik (struktur data) yang berisi variable dan metode data (lihat gambar).
@@ -51,7 +51,7 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
               |                                                          |
               |                                                          |
 </source>
-====Method1====
+====Object1====
 * ID#1 berpasangan dengan ID#2 sd -5  
 <source>
               |              |              |             |              |
@@ -63,7 +63,7 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
               |              |              |             |              |
 </source>
 
-====Method2====
+====Object2====
 * ID#6 & -7 berpasangan dengan ID#8 & -9 
 <source>
               |              |              |             |              |
@@ -76,7 +76,7 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
               |              9              |             8              |
               |              |              |             |              |
 </source>
-====Method3====
+====Object3====
 * ID#15 & -18 berpasangan dengan ID#19 & -24 
 <source>
               |              |              |             |              |
@@ -107,7 +107,7 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
               |              |              |             |              |
 </source>
 
-====Method4====
+====Object4====
 * ID#8 & -9 berpasangan dengan ID#10 sd -23 dengan Output di ID#24
 <source>
               |              |              |             |              |
@@ -135,7 +135,7 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
               |              |              |             |              |
 </source>
 
-====Method5====
+====Object5====
 * ID#50 sd -66 (Output di ID#33) berpasangan dengan ID#34 sd -45 (Output di ID#47 sd -49) 
 <source>
               |              |              |             |              |
@@ -153,7 +153,7 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
               |              |              |             |              |
 </source>
 
-====Method6====
+====Object6====
 * Internal: ID#1 sd -66 (66x ID)
 * Eksternal: Identik ID#2 sd -49 (48x ID)
 * ID#50 sd -66 berpasangan dengan ID#67 sd -114
@@ -166,7 +166,7 @@ Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/
 [[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/70067371-bdf5f980-1620-11ea-9a19-79584f32faa8.png>]]
 
 <table>
-<tr><th rowspan="3">No.</th><th rowspan="3">Metode</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th></tr>
+<tr><th rowspan="3">Object</th><th rowspan="3">Class</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th></tr>
 <tr><th rowspan="2">Input</th><th colspan="3">f(Input)</th><th colspan="3">f(Output)</th><th rowspan="2">Output</th></tr>
 <tr><th>Fix</th><th>Sub</th><th>Uji</th><th>Sub</th><th>Uji</th><th>Fix</th></tr>
 <tr align="center"><td rowspan="2">1.</td><td>[[Sequence#method1|Method1]]</td><td>-</td><td>-</td><td>2</td><td>3</td><td>4</td><td>5</td><td>-</td><td>-</td></tr>
