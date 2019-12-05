@@ -25,7 +25,6 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 # Garis putus-putus yang tergantung dari kotak-kotak disebut garis hidup objek, mewakili rentang hidup objek selama skenario dimodelkan. 
 # Kotak-kotak panjang dan tipis pada garis kehidupan adalah kotak aktivasi, yang menunjukkan pemrosesan sedang dilakukan oleh objek / kelas target untuk memenuhi pesan.
 
-==Konfigurasi==
 ===Struktur===
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Sequence mengacu ke Diagram [[Flowchart]]
 * Secara [[Tipe-Diagram#terminologi|Terminology]] maka [[Tipe-Diagram#object|Object]] memiliki 2 (dua) turunan: Property dan Method
@@ -33,6 +32,7 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 
 [[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]
 
+==Konfigurasi==
 ===Object===
 Pada bagian ini kita akan bahas Enkapsulasi dari pola kerja dengan prinsip dasar sbb:
 # Pemrograman berorientasi objek lebih dari sekadar kelas dan objek, ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek.
