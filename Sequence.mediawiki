@@ -228,12 +228,13 @@ Link: [[feed.json|https://chetabahana.github.io/feed.json]]
 ```
 
 ==Konfigurasi==
-Pada bagian ini kita akan bahas Enkapsulasi dari pola kerja dengan prinsip dasar sbb:
-# Pemrograman berorientasi objek lebih dari sekadar kelas dan objek, ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek.
-# Object yang disertakan harus menyertai data karena diperlukan karakter spesifik (struktur data) yang berisi variable dan metode data (lihat gambar).
-# Sangat penting untuk memahami ini, menggunakan kelas untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
+Pada bagian ini kita akan bahas Enkapsulasi dari pola kerja.
 [[<img src=https://user-images.githubusercontent.com/36441664/69991906-29858b80-157b-11ea-9210-dfac92db694e.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 ===Object===
+Prinsip dasar dari Enkapsulasi adalah sbb:
+# Pemrograman berorientasi objek lebih dari sekadar kelas dan objek, ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek.
+# Object yang disertakan harus menyertai data karena diperlukan karakter spesifik (struktur data) yang berisi variable dan metode data (lihat gambar di atas).
+# Sangat penting untuk memahami ini, menggunakan kelas untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
 [[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]
 
 Seperti yang diuraikan pada sesi [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] maka pola kerja ini dikelompokkan kedalam dua jenis pola yaitu [[Sequence#internal|pola internal]] dan [[Sequence#eksternal|pola eksternal]].
