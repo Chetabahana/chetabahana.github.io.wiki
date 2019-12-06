@@ -109,13 +109,13 @@ Prinsip yang disarankan [[Tipe-Diagram#metode-oops|Metode OOPs]] sesuai paradigm
 * Bangun kebiasaan memodulasi pekerjaan Anda sehingga dapat dengan mudah digunakan kembali dan diperluas oleh siapa saja, di mana saja.
 
 ====Node.js====
-[[Node.js|https://en.wikipedia.org/wiki/Node.js]] memungkinkan pembuatan Web Server dan alat jaringan menggunakan JavaScript dan kumpulan [[Tipe-Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.
+[[Node.js|https://en.wikipedia.org/wiki/Node.js]] adalah salah satu bahasa pemrograman yang memungkinkan pembuatan Web Server dan alat jaringan menggunakan JavaScript dan kumpulan [[Tipe-Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.
 
 [[Modul disediakan|https://github.com/chetabahana/tree/tree/master/lib]] untuk sistem file [[I/O|https://en.wikipedia.org/wiki/Input/output]], jaringan ([[DNS|https://en.wikipedia.org/wiki/Domain_Name_System]], [[HTTP|https://en.wikipedia.org/wiki/HTTP]], [[TCP|https://en.wikipedia.org/wiki/Transmission_Control_Protocol]], [[TLS/SSL|https://en.wikipedia.org/wiki/Transport_Layer_Security]], atau [[UDP|https://en.wikipedia.org/wiki/User_Datagram_Protocol]]), [[data biner|https://en.wikipedia.org/wiki/Binary_file]] (buffer), fungsi [[kriptografi|https://en.wikipedia.org/wiki/Cryptography]], [[aliran data|https://en.wikipedia.org/wiki/Stream_(computing)]], dan fungsi inti lainnya yang semuanya dapat difungsikan [[via API|https://nodejs.org/api/modules.html]]. Selain Javascript, Modul Node.js juga support [[CoffeeScript|https://github.com/chetabahana/tree/blob/master/deps/npm/docs/content/using-npm/scripts.md#use-cases]], Dart, TypeScript, ClojureScript dll.
 
 Node.js terutama digunakan untuk membangun [[program jaringan Web server|https://en.wikipedia.org/wiki/Server-side_scripting]] seperti halnya [[PHP|https://en.wikipedia.org/wiki/PHP]]. Perbedaan paling signifikan antara Node.js dan PHP adalah bahwa sebagian besar fungsi dalam blok PHP hingga selesai (perintah hanya dijalankan setelah perintah sebelumnya selesai).
 
-Dari sejumlah [[bahasa pemrograman|https://en.wikipedia.org/wiki/List_of_programming_languages_by_type]] yang tersedia,  Node.js ini masih tergolong baru. Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisnya mengkritisi pengelolaan di banyak server dimana umum terjadi kode memblok keseluruhan proses dalam kasus koneksi simultan atau menyisakan banyak tumpukan eksekusi.
+Dari ''[[sejumlah bahasa pemrograman|https://en.wikipedia.org/wiki/List_of_programming_languages_by_type]]'' yang tersedia,  Node.js ini masih tergolong baru. Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisnya mengkritisi pengelolaan di banyak server dimana umum terjadi kode memblok keseluruhan proses dalam kasus koneksi simultan atau menyisakan banyak tumpukan eksekusi.
 
 Fungsi Node.js adalah non-pemblokiran, perintah dijalankan secara bersamaan atau bahkan secara paralel dan gunakan panggilan balik untuk menandakan penyelesaian atau kegagalan.
 
