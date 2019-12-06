@@ -73,7 +73,7 @@ Path: [[_feeds/section/skema/sequence|https://github.com/chetabahana/chetabahana
 ├── title.md
 ```
 ====Bagan JSON====
-Untuk membangun ''[[Tipe-Diagram#piramida|piramida data]]'' maka [[output feed.json|https://chetabahana.github.io/feed.json]] dari [[Sequence#collections|collections]] disetel seperti ini:
+Untuk membangun ''[[Sequence#piramida-data|piramida data]]'' maka [[output feed.json|https://chetabahana.github.io/feed.json]] dari [[Sequence#collections|collections]] disetel seperti ini:
 
 ```json
     "weight": 2,
@@ -233,6 +233,8 @@ Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada sa
 [[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]
 
 ====Piramida Data====
+Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar penelusuran]]'' maka [[Sequence#pewarisan|pewarisan]] dari diagram akan diproses menggunakan [[Grammar|Diagram Grammar]] dengan formasi data sebagai berikut:
+
 ```json
 [
     {
