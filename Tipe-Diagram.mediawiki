@@ -117,7 +117,7 @@ Node.js terutama digunakan untuk membangun [[program jaringan Web server|https:/
 
 Dari ''[[sejumlah bahasa pemrograman|https://en.wikipedia.org/wiki/List_of_programming_languages_by_type]]'' yang tersedia,  Node.js ini masih tergolong baru. Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisnya mengkritisi pengelolaan di banyak server dimana umum terjadi kode memblok keseluruhan proses dalam kasus koneksi simultan atau menyisakan banyak tumpukan eksekusi.
 
-Fungsi Node.js adalah ''[[non-pemblokiran|https://en.wikipedia.org/wiki/Node.js#Overview]]'', perintah dijalankan secara bersamaan atau bahkan secara paralel dengan menggunakan ''[[panggilan balik|https://en.wikipedia.org/wiki/Callback_(computer_programming)]]'' untuk menandakan penyelesaian atau kegagalan.
+Fungsi Node.js adalah ''[[non-pemblokiran|https://en.wikipedia.org/wiki/Node.js#Overview]]'', perintah dijalankan secara bersamaan atau bahkan paralel dengan menggunakan panggilan balik (''[[Callback|https://en.wikipedia.org/wiki/Callback_(computer_programming)]]'') untuk menandakan penyelesaian atau kegagalan.
 
 ====Structure====
 * [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
