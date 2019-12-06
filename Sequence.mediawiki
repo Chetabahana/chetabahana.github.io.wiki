@@ -21,7 +21,7 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 # Garis putus-putus yang tergantung dari kotak-kotak disebut garis hidup objek, mewakili rentang hidup objek selama skenario dimodelkan. 
 # Kotak-kotak panjang dan tipis pada garis kehidupan adalah kotak aktivasi, yang menunjukkan pemrosesan sedang dilakukan oleh objek / kelas target untuk memenuhi pesan.
 
-====Pola Diagram====
+====Pola====
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Sequence mengacu ke Diagram [[Flowchart]]
 * Secara [[Tipe-Diagram#terminologi|Terminology]] maka [[Tipe-Diagram#object|Object]] memiliki 2 (dua) turunan: Property dan Method
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: [[Sequence#identifikasi|6 (enam) Object]]
@@ -34,7 +34,7 @@ Pada bagian ini kita akan bahas Enkapsulasi dari pola kerja.
 # Sangat penting untuk memahami ini, menggunakan [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
 [[<img src=https://user-images.githubusercontent.com/36441664/69991906-29858b80-157b-11ea-9210-dfac92db694e.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 
-====Class & Object====
+====Class====
 Prinsip dasar Enkapsulasi dari suatu [[object|https://en.wikipedia.org/wiki/Object_(computer_science)]] adalah sbb:
 # Object yang disertakan harus menyertai [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] karena dalam [[Sequence#identifikasi|identifikas]] diperlukan [[struktur data|https://en.wikipedia.org/wiki/Data_structure]] yang berisi [[variable|https://en.wikipedia.org/wiki/Variable_(computer_science)]] dan [[metode|https://en.wikipedia.org/wiki/Method_(computer_programming)]] data (lihat gambar di atas).
 # Variabel juga dikenal sebagai [[fields|https://en.wikipedia.org/wiki/Field_(computer_science)]], [[member|https://en.wikipedia.org/wiki/Member_variable]], [[atribut|https://en.wikipedia.org/wiki/Attribute_(computing)]], atau berupa [[properti|https://en.wikipedia.org/wiki/Property_(programming)]] dari object seperti terlihat pada bagan berikut:
@@ -185,7 +185,7 @@ Events merupakan suatu peristiwa adalah tindakan yang dikenali oleh suatu objek,
 [[<img src=https://user-images.githubusercontent.com/36441664/70178430-dcd2b980-170e-11ea-8b4b-df0e8f710670.png>|https://www.uml-diagrams.org/sequence-diagrams.html]]
 
 ====Identifikasi====
-Guna mendukung [[Sequence#interaksi|Interaksi]] maka perlu diatur identifikasi dari [[Sequence#class--object|setiap class]] yang yang [[Sequence#model|dimodelkan]]. Berdasarkan ''[[Sequence#pola-diagram|Pola Diagram]]'' maka identifikasi disetel sesuai tabel berikut:
+Guna mendukung [[Sequence#interaksi|Interaksi]] maka perlu diatur identifikasi dari [[Sequence#class|setiap class]] yang yang [[Sequence#model|dimodelkan]]. Berdasarkan ''[[Sequence#pola|Pola Diagram]]'' maka identifikasi disetel sesuai tabel berikut:
 
 <table>
 <tr><th rowspan="3">Object</th><th rowspan="3">Class</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th><th rowspan="3">Sum</th></tr>
