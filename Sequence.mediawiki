@@ -13,20 +13,20 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 
 Sesuai dengan karakternya sebagai [[diagram sequence|https://en.wikipedia.org/wiki/Sequence_diagram]] maka diagram ini digunakan untuk mengurutkan pola kerja berdasarkan metode [[Tipe-Diagram#encapsulation|Enkapsulasi]].  
 
-===Pola===
-* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Sequence mengacu ke Diagram [[Flowchart]]
-* Secara [[Tipe-Diagram#terminologi|Terminology]] maka [[Tipe-Diagram#object|Object]] memiliki 2 (dua) turunan: Property dan Method
-* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: [[Sequence#identifikasi|6 (enam) Object]]
-
-[[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/70067371-bdf5f980-1620-11ea-9a19-79584f32faa8.png>]]
-
-====Model====
+===Model===
 Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/artifacts/sequenceDiagram.htm]]'' sesuai bagan berikut:
 <br /><br />
 [[<img src=https://user-images.githubusercontent.com/36441664/69988876-15d72680-1575-11ea-885f-fb3efc4b7e65.png>|http://www.agilemodeling.com/artifacts/sequenceDiagram.htm]]
 
 # Garis putus-putus yang tergantung dari kotak-kotak disebut garis hidup objek, mewakili rentang hidup objek selama skenario dimodelkan. 
 # Kotak-kotak panjang dan tipis pada garis kehidupan adalah kotak aktivasi, yang menunjukkan pemrosesan sedang dilakukan oleh objek / kelas target untuk memenuhi pesan.
+
+====Pola Diagram====
+* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Sequence mengacu ke Diagram [[Flowchart]]
+* Secara [[Tipe-Diagram#terminologi|Terminology]] maka [[Tipe-Diagram#object|Object]] memiliki 2 (dua) turunan: Property dan Method
+* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: [[Sequence#identifikasi|6 (enam) Object]]
+
+[[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/70067371-bdf5f980-1620-11ea-9a19-79584f32faa8.png>]]
 
 ===Enkapsulasi===
 Pada bagian ini kita akan bahas Enkapsulasi dari pola kerja.
@@ -185,7 +185,7 @@ Events merupakan suatu peristiwa adalah tindakan yang dikenali oleh suatu objek,
 [[<img src=https://user-images.githubusercontent.com/36441664/70178430-dcd2b980-170e-11ea-8b4b-df0e8f710670.png>|https://www.uml-diagrams.org/sequence-diagrams.html]]
 
 ====Identifikasi====
-Guna mendukung [[Sequence#interaksi|Interaksi]] maka perlu diatur identifikasi dari [[Sequence#object|setiap object]] yang yang [[Sequence#model|dimodelkan]]. Berdasarkan ''[[Sequence#pola|Pola Diagram]]'' maka identifikasi disetel sesuai tabel berikut:
+Guna mendukung [[Sequence#interaksi|Interaksi]] maka perlu diatur identifikasi dari [[Sequence#object|setiap object]] yang yang [[Sequence#model|dimodelkan]]. Berdasarkan ''[[Sequence#pola-diagram|Pola Diagram]]'' maka identifikasi disetel sesuai tabel berikut:
 
 <table>
 <tr><th rowspan="3">Object</th><th rowspan="3">Class</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th><th rowspan="3">Sum</th></tr>
