@@ -221,14 +221,13 @@ Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas):
 ===Grammar===
 ====Delegasi====
 
-Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada satu entitas yang memberikan sesuatu kepada entitas lain, dan secara sempit ke berbagai bentuk hubungan tertentu. Ini termasuk:
+Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada satu entitas yang memberikan sesuatu kepada entitas lain, dan secara sempit ke berbagai [[Sequence#model|model]] hubungan tertentu. Ini termasuk:
 
-# Delegasi (pemrograman berorientasi objek), mengevaluasi anggota dari satu objek (penerima) dalam konteks yang lain, objek asli (pengirim).
-# Pola pendelegasian, pola desain yang menerapkan fitur ini.
-# Penerusan (pemrograman berorientasi objek), teknik yang sering membingungkan di mana objek pengiriman menggunakan anggota yang sesuai dari objek lain, tanpa objek penerima memiliki pengetahuan tentang objek pengirim asli.
-# Agregasi atau konsultasi objek, istilah umum untuk satu objek menggunakan objek lain.
-# Delegasi (keamanan komputer), satu pengguna atau proses yang memungkinkan pengguna atau proses lain untuk menggunakan kredensial atau izin mereka.
-# Suatu bentuk pointer fungsi aman-tipe yang digunakan oleh Common Language Infrastructure (CLI), menentukan metode untuk memanggil dan secara opsional objek untuk memanggil metode.
+# Delegasi (pemrograman berorientasi objek), mengevaluasi [[Sequence#class|class]] dari satu objek (penerima) dalam konteks yang lain, objek asli (pengirim).
+# Pola pendelegasian, [[Sequence#pewarisan|pola desain]] yang menerapkan fitur ini.
+# Penerusan (pemrograman berorientasi objek), teknik yang sering membingungkan di mana objek pengiriman menggunakan [[Sequence#class|class]] dari objek lain, tanpa objek penerima memiliki pengetahuan tentang objek pengirim asli.
+# Agregasi atau [[Tipe-Diagram#kaidah-kognitif|kaidah-kognitif]], istilah umum untuk satu objek menggunakan objek lain.
+# Suatu bentuk pointer fungsi yang digunakan oleh Common Language Infrastructure (CLI), untuk memanggil dan secara opsional objek dalam proses [[Sequence#interaksi|interaksi]].
 
 ====Pewarisan====
 [[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]
