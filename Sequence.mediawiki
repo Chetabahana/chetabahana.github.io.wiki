@@ -73,7 +73,9 @@ Path: [[_feeds/section/skema/sequence|https://github.com/chetabahana/chetabahana
 ├── title.md
 ```
 ====Bagan JSON====
-Link: [[feed.json|https://chetabahana.github.io/feed.json]]
+Untuk membangun ''[[Tipe-Diagram#piramida|piramida data]]'' maka [[output dari feed.json|https://chetabahana.github.io/feed.json]] dari [[Sequence#collections|collections]] disetel seperti ini:
+
+Link: 
 ```json
     "weight": 2,
     "title": "Sequence",
