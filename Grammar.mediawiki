@@ -4,7 +4,7 @@ __TOC__
 ==Arsitektur==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/grammar]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/grammar/wiki]] terkait.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://chetabahana.github.io/grammar/diagrams_samples/json.html]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://sap.github.io/chevrotain/diagrams_samples/json.html]]
 * Developer: [[SAP/chevrotain|https://github.com/SAP/chevrotain]]
 * Case Study: [[GitHub Action|https://github.com/chetabahana/grammar/actions]] & [[Wiki|https://github.com/chetabahana/grammar/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/grammar/diagrams/json.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=3]]
@@ -31,7 +31,7 @@ const createToken = chevrotain.createToken
 // using createToken API
 const From = createToken({ name: "From", pattern: /FROM/ })
 ```
-====Using Lexer====
+====Gunakan Lexer====
 ```js
 // note we are placing WhiteSpace first as it is very common thus it will speed up the lexer.
 let allTokens = [
@@ -81,7 +81,7 @@ $.RULE("selectStatement", () => {
     })
 })
 ```
-====Using parser====
+====Gunakan Parser====
 ```js
 const { CstParser } = require("chevrotain")
 const allTokens = [
@@ -116,12 +116,11 @@ class SelectParser extends CstParser {
 ```
 
 ==Konfigurasi==
+* [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]]
+* [[ES2015+ cheatsheet|https://devhints.io/es6]]
 * [[Node.js - ES server applications and services|https://en.wikipedia.org/wiki/Node.js]]
 [[<img src=https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png>|https://chetabahana.github.io/grammar/playground/]]
 
-===Specification===
-* [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]]
-* [[ES2015+ cheatsheet|https://devhints.io/es6]]
 ===Metode===
 Dengan Diagram Grammar ini kita akan melakukan penelusuran dengan ''[[Tipe-Diagram#abstraction|Konsep Abstraction]]''.  
 
@@ -166,11 +165,7 @@ GAST (Grammar AST) data structure
 ====Automatic Code Generation====
 * [[generateParserModule|https://sap.github.io/chevrotain/documentation/6_5_0/globals.html#generateparsermodule]]
 * [[generateParserFactory|https://sap.github.io/chevrotain/documentation/6_5_0/globals.html#generateparserfactory]]
-===Syntax Diagram===
-*[[Automatic Concrete Syntax Tree Creation|https://sap.github.io/chevrotain/docs/guide/concrete_syntax_tree.html]]
-====Features====
-====Instructions====
-====Customization====
+* [[Automatic Concrete Syntax Tree Creation|https://sap.github.io/chevrotain/docs/guide/concrete_syntax_tree.html]]
 
 ==Pengembangan==
 [[<img src=https://user-images.githubusercontent.com/36441664/69475449-ce77ca00-0dff-11ea-964e-cc959db0740a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=3]]
@@ -220,6 +215,11 @@ Kompiler [[Sysl|https://github.com/anz-bank/sysl]] secara otomatis menghasilkan 
 
 ====Bash-utils====
 Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chevrotain|https://github.com/igncp/bash-utils/search?q=chevrotain&unscoped_q=chevrotain]] dan [[eslint-plugin-bashutils|https://github.com/chetabahana/bash-utils/blob/e0f1062a66a02af6b42a6502b0f0d7d9f9a5dc09/package.json#L36]] untuk [[display|https://bash-utils.netlify.com/]] dari [[grammar|https://chetabahana.github.io/bash/grammar.html]] bash.
+
+===Syntax Diagram===
+====Features====
+====Instructions====
+====Customization====
 
 ==''Referensi''==
 * [[Wikipedia - Syntax diagram|https://en.wikipedia.org/wiki/Syntax_diagram]]
