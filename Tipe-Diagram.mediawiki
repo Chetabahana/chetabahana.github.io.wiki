@@ -36,12 +36,11 @@ Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasala
 
 ====Encapsulation====
 Encapsulation merupakan suatu mekanisme untuk menyembunyikan atau memproteksi suatu proses dari kemungkinan interferensi atau penyalahgunaan dari luar sistem dan sekaligus menyederhanakan penggunaan sistem tersebut.
-[[<img src=https://user-images.githubusercontent.com/36441664/69991906-29858b80-157b-11ea-9210-dfac92db694e.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation]]  
 
 # Istilah enkapsulasi sebenarnya adalah kombinasi data dan fungsionalitas dalam sebuah unit tunggal sebagai bentuk untuk menyembunyikan detail informasi.
 # Proses enkapsulasi memudahkan kita untuk menggunakan sebuah objek dari suatu kelas karena kita tidak perlu mengetahui segala hal secara rinci.
-# Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.  
-
+# Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.    
+[[<img src=https://user-images.githubusercontent.com/36441664/69991906-29858b80-157b-11ea-9210-dfac92db694e.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation]]   
 Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 ====Abstraction====
 Abstraction adalah suatu cara untuk melihat suatu object dalam bentuk yang lebih sederhana. Sebagai contoh kita tidak melihat sebuah mobil sebagai ribuan komponen elektronik, sistem mekanik dengan empat buah ban, jok, stir kemudi dan sebagainya.  
@@ -57,14 +56,13 @@ Dengan Abstraction, suatu sistem yang kompleks dapat dipandang sebagai kumpulan 
 Polymorphism merupakan konsep yang memungkinkan digunakannya suatu interface yang sama untuk memerintah suatu object agar melakukan suatu tindakan yang mungkin secara prinsip sama tetapi secara proses berbeda.  
 
 # Polymorphism merupakan kemampuan objek yang berbeda kelas namun terkait dalam pewarisan untuk merespon secara berbeda terhadap suatu pesan yang sama.
-# Polymorphism juga dapat dikatakan kemampuan sebuah objek untuk memutuskan method mana yang akan diterapkan padanya, tergantung letak objek tersebut pada jenjang pewarisan.
-
-Misalnya, objek bertipe Circle dan Square berasal dari kelas umum yang disebut Shape. Fungsi Draw untuk setiap jenis Shape mengimplementasikan apa yang diperlukan untuk menggambar dirinya sendiri sementara kode panggilan dapat tetap dengan tipe Shape tertentu yang sedang digambar.
-<br /><br />
-Ini adalah jenis [[abstraksi|https://en.wikipedia.org/wiki/Abstract_type]] lain yang menyederhanakan kode [[Sequence#eksternal|eksternal]] ke hierarki kelas dan memungkinkan pemisahan masalah secara lebih jelas.
+# Polymorphism juga dapat dikatakan kemampuan sebuah objek untuk memutuskan method mana yang akan diterapkan padanya, tergantung letak objek tersebut pada jenjang pewarisan.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism]]
 
+Misalnya, objek bertipe Circle dan Square berasal dari kelas umum yang disebut Shape. Fungsi Draw untuk setiap jenis Shape mengimplementasikan apa yang diperlukan untuk menggambar dirinya sendiri sementara kode panggilan dapat tetap dengan tipe Shape tertentu yang sedang digambar.  
+
+Ini adalah jenis [[abstraksi|https://en.wikipedia.org/wiki/Abstract_type]] lain yang menyederhanakan kode [[Sequence#eksternal|eksternal]] ke hierarki kelas dan memungkinkan pemisahan masalah secara lebih jelas.
 ====Inheritance====
 Inheritance merupakan konsep mewariskan attribute dan method yang dimiliki oleh sebuah class kepada class turunannya.  
 
