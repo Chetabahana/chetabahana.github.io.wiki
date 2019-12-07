@@ -278,16 +278,18 @@ Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada sa
 # Suatu bentuk pointer fungsi yang digunakan oleh Common Language Infrastructure (CLI), untuk memanggil dan secara opsional objek dalam proses [[Sequence#interaksi|interaksi]].
 
 ====Pewarisan====
-Pada tahap berikutnya kita akan melakukan [[Tipe-Diagram#abstraction|Konsep Abstraction]] dengan menggunakan  ''[[Grammar|Diagram Grammar]]'':  
-
-[[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]
-
 Perlu diingat bahwa Abstraksi (fokus pada detail yang diperlukan) berbeda dari Enkapsulasi (menyembunyikan detail dari dunia luar).   
 
 Enkapsulasi berarti menyembunyikan detail objek dan menyediakan antarmuka yang layak untuk entitas di dunia luar untuk berinteraksi dengan objek atau entitas itu.  
 
+[[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]
+
 Misalnya, jika seseorang ingin tahu nama saya maka dia tidak bisa langsung mengakses sel-sel otak saya untuk mengetahui siapa nama saya. Sebaliknya orang itu akan menanyakan nama saya.   
 
 Jika seorang pengemudi ingin mempercepat kendaraan maka ada antarmuka (pedal akselerator, roda gigi, dll) untuk tujuan itu.
+
+Berikutnya kita akan melakukan [[Tipe-Diagram#abstraction|Konsep Abstraction]] ini dengan menggunakan  ''[[Grammar|Diagram Grammar]]'':  
+
+
 ==''Referensi''==
 * [[Confused about the definition of 'abstraction' in OOP|https://softwareengineering.stackexchange.com/questions/230401/confused-about-the-definition-of-abstraction-in-oop]]
