@@ -212,7 +212,7 @@ Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada sa
 [[<img src=https://user-images.githubusercontent.com/36441664/70179160-25d73d80-1710-11ea-9112-160e6480c9c4.png>|https://medium.com/coderupa/panduan-komplit-asynchronous-programming-pada-javascript-part-4-async-await-fc504c344238]]
 
 ===Grammar===
-Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#pewarisan|pewarisan]] dari Diagram Sequence akan diproses berdasarkan [[Tipe-Diagram#abstraction|Konsep Abstraction]]
+Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#interaksi|Interaksi]] dari Diagram Sequence akan diproses berdasarkan [[Tipe-Diagram#abstraction|Konsep Abstraction]]
 ====Pewarisan====
 Perlu diingat bahwa Abstraksi (fokus pada detail yang diperlukan) berbeda dari Enkapsulasi (menyembunyikan detail dari dunia luar).   
 
@@ -225,7 +225,7 @@ Misalnya, jika seseorang ingin tahu nama saya maka dia tidak bisa langsung menga
 Jika seorang pengemudi ingin mempercepat kendaraan maka ada antarmuka (pedal akselerator, roda gigi, dll) untuk tujuan itu.
 
 ====Identifikasi====
-Guna mendukung [[Sequence#interaksi|Interaksi]] maka perlu diatur ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dari [[Sequence#class|setiap class]] yang akan [[Sequence#model|dimodelkan]]. Berdasarkan ''[[Sequence#pola|Pola Diagram]]'' maka identifikasi ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]] pada file [[Sequence#collections|collections]] sesuai tabel berikut:
+Guna mendukung [[Sequence#pewarisan|pewarisan]] maka perlu diatur ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dari [[Sequence#class|setiap class]] yang akan [[Sequence#model|dimodelkan]]. Berdasarkan ''[[Sequence#pola|Pola Diagram]]'' maka identifikasi ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]] pada file [[Sequence#collections|collections]] sesuai tabel berikut:
 
 <table>
 <tr><th rowspan="3">Object</th><th rowspan="3">Class</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th><th rowspan="3">Sum</th></tr>
