@@ -219,6 +219,60 @@ Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#dele
 Polymorphic dapat berarti banyak bentuk, maksudnya yaitu kita dapat menimpa (override), suatu method, yang berasal dari parent class (super class) dimana object tersebut diturunkan, sehingga memiliki kelakuan yang berbeda.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
+
+Polimorfisme ad-hoc membuat suatu fungsi kompatibel dengan domain tipe yang lebih besar. Contoh berikut menggambarkan tujuan "map-over" dan bagaimana tipe dapat mengimplementasikan batasan ini. Alih-alih seperangkat fungsi, kendala "mappable" hanya mencakup fungsi peta tunggal:
+```js
+// Option type
+class Option {
+  cata(pattern, option) {
+    return pattern[option.constructor.name](option.x);
+  }
+  
+  map(f, opt) {
+    return this.cata({Some: x => new Some(f(x)), None: () => this}, opt);
+  }
+};
+
+class Some extends Option {
+  constructor(x) {
+    super(x);
+    this.x = x;
+  }
+};
+
+class None extends Option {
+  constructor() {
+    super();
+  }
+};
+
+
+// ad-hoc polymorphic function
+const map = f => t => t.map(f, t);
+
+// helper/data
+
+const sqr = x => x * x;
+
+const xs = [1, 2, 3];
+const x = new Some(5);
+const y = new None();
+
+// application
+
+console.log(
+  map(sqr) (xs) // [1, 4, 9]
+);
+
+console.log(
+  map(sqr) (x) // Some {x: 25}
+);
+
+console.log(
+  map(sqr) (y) // None {}
+);
+
+```
 ====Instructions====
 [[Implementasi|https://github.com/chetabahana/grammar/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[diagram|https://chetabahana.github.io/grammar/playground/]] ini [[disusun|https://chetabahana.github.io/skema/js/draw/Grammar.js]] sesuai [[konfigurasi|https://github.com/chetabahana/grammar/blob/gh-pages/package.json]] berikut:
 
