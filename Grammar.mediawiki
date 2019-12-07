@@ -64,7 +64,7 @@ let lexingResult = SelectLexer.tokenize(inputText)
 * [[MANY_SEP|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#many_sep]]  - pengulangan (nol atau lebih) dengan pemisah antara dua item
 * [[AT_LEAST_ONE_SEP|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#at_least_one_sep]]  - pengulangan (satu atau lebih) dengan pemisah antara dua item
 
-====SQL grammar====
+====SQL Grammar====
 ```
 selectStatement
    : selectClause fromClause (whereClause)?
