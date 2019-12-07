@@ -195,7 +195,7 @@ Guna mendukung [[Sequence#interaksi|Interaksi]] maka perlu diatur ''[[identifika
 
 <table>
 <tr><th rowspan="3">Object</th><th rowspan="3">Class</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th><th rowspan="3">Sum</th></tr>
-<tr><th rowspan="2">Input</th><th colspan="3">f(Input)</th><th colspan="3">f(Output)</th><th rowspan="2">Output</th></tr>
+<tr><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th></tr>
 <tr><th>Fix</th><th>Sub</th><th>Uji</th><th>Sub</th><th>Uji</th><th>Fix*</th></tr>
 <tr align="center"><td rowspan="2">[[Object1|https://github.com/MarketLeader/marketleader.github.io/wiki/Toko-ke-Stok]]</td><td align="left">[[Method1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">1</td><td>-</td><td>2</td><td>3</td><td>4</td><td>5</td><td>-</td><td>-</td><td rowspan="2">9</td></tr>
 <tr align="center"><td align="left">[[Property1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property1.md]]</td><td>-</td><td>8</td><td>-</td><td>-</td><td>-</td><td>-</td><td>6,7</td><td title="End">9</td></tr>
