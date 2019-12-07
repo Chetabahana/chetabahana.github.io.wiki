@@ -228,7 +228,30 @@ Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas):
 [[<img src=https://user-images.githubusercontent.com/36441664/70179160-25d73d80-1710-11ea-9112-160e6480c9c4.png>|https://medium.com/coderupa/panduan-komplit-asynchronous-programming-pada-javascript-part-4-async-await-fc504c344238]]
 
 ===Grammar===
-Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#pewarisan|pewarisan]] dari Diagram Sequence akan diproses berdasarkan [[Tipe-Diagram#abstraction|Konsep Abstraction]] dengan contoh formasi data seperti berikut ini:
+Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#pewarisan|pewarisan]] dari Diagram Sequence akan diproses berdasarkan [[Tipe-Diagram#abstraction|Konsep Abstraction]]
+====Delegasi====
+
+Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada satu entitas yang memberikan sesuatu kepada entitas lain, dan secara sempit ke berbagai [[Sequence#model|model]] hubungan tertentu. Ini termasuk:
+
+# Delegasi (pemrograman berorientasi objek), mengevaluasi [[Sequence#class|class]] dari satu objek (penerima) dalam konteks yang lain, objek asli (pengirim).
+# Pola pendelegasian, [[Sequence#pewarisan|pola desain]] yang menerapkan fitur ini.
+# Penerusan (pemrograman berorientasi objek), teknik yang sering membingungkan di mana objek pengiriman menggunakan [[Sequence#class|class]] dari objek lain, tanpa objek penerima memiliki pengetahuan tentang objek pengirim asli.
+# Agregasi atau [[Tipe-Diagram#kaidah-kognitif|kaidah-kognitif]], istilah umum untuk satu objek menggunakan objek lain.
+# Suatu bentuk pointer fungsi yang digunakan oleh Common Language Infrastructure (CLI), untuk memanggil dan secara opsional objek dalam proses [[Sequence#interaksi|interaksi]].
+
+====Pewarisan====
+Perlu diingat bahwa Abstraksi (fokus pada detail yang diperlukan) berbeda dari Enkapsulasi (menyembunyikan detail dari dunia luar).   
+
+Enkapsulasi berarti menyembunyikan detail objek dan menyediakan antarmuka yang layak untuk entitas di dunia luar untuk berinteraksi dengan objek atau entitas itu.  
+
+[[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]
+
+Misalnya, jika seseorang ingin tahu nama saya maka dia tidak bisa langsung mengakses sel-sel otak saya untuk mengetahui siapa nama saya. Sebaliknya orang itu akan menanyakan nama saya.   
+
+Jika seorang pengemudi ingin mempercepat kendaraan maka ada antarmuka (pedal akselerator, roda gigi, dll) untuk tujuan itu.
+
+====Formasi Data====
+Proses [[Sequence#pewarisan|pewarisan]] dari Diagram Sequence dilakukan dengan formasi data seperti berikut ini:
 
 ```json
 [
@@ -264,29 +287,7 @@ Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#dele
         ]
     },
 ```
-====Delegasi====
-
-Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada satu entitas yang memberikan sesuatu kepada entitas lain, dan secara sempit ke berbagai [[Sequence#model|model]] hubungan tertentu. Ini termasuk:
-
-# Delegasi (pemrograman berorientasi objek), mengevaluasi [[Sequence#class|class]] dari satu objek (penerima) dalam konteks yang lain, objek asli (pengirim).
-# Pola pendelegasian, [[Sequence#pewarisan|pola desain]] yang menerapkan fitur ini.
-# Penerusan (pemrograman berorientasi objek), teknik yang sering membingungkan di mana objek pengiriman menggunakan [[Sequence#class|class]] dari objek lain, tanpa objek penerima memiliki pengetahuan tentang objek pengirim asli.
-# Agregasi atau [[Tipe-Diagram#kaidah-kognitif|kaidah-kognitif]], istilah umum untuk satu objek menggunakan objek lain.
-# Suatu bentuk pointer fungsi yang digunakan oleh Common Language Infrastructure (CLI), untuk memanggil dan secara opsional objek dalam proses [[Sequence#interaksi|interaksi]].
-
-====Pewarisan====
-Perlu diingat bahwa Abstraksi (fokus pada detail yang diperlukan) berbeda dari Enkapsulasi (menyembunyikan detail dari dunia luar).   
-
-Enkapsulasi berarti menyembunyikan detail objek dan menyediakan antarmuka yang layak untuk entitas di dunia luar untuk berinteraksi dengan objek atau entitas itu.  
-
-[[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]
-
-Misalnya, jika seseorang ingin tahu nama saya maka dia tidak bisa langsung mengakses sel-sel otak saya untuk mengetahui siapa nama saya. Sebaliknya orang itu akan menanyakan nama saya.   
-
-Jika seorang pengemudi ingin mempercepat kendaraan maka ada antarmuka (pedal akselerator, roda gigi, dll) untuk tujuan itu.
-
-Berikutnya kita akan melakukan [[Tipe-Diagram#abstraction|Konsep Abstraction]] ini dengan menggunakan  ''[[Grammar|Diagram Grammar]]'':  
-
+Berikutnya kita akan melakukan [[Tipe-Diagram#abstraction|Konsep Abstraction]] ini dengan menggunakan  ''[[Grammar|Diagram Grammar]]''.  
 
 ==''Referensi''==
 * [[Confused about the definition of 'abstraction' in OOP|https://softwareengineering.stackexchange.com/questions/230401/confused-about-the-definition-of-abstraction-in-oop]]
