@@ -136,6 +136,39 @@ Contoh pada ''Diagram Grammar'' sebenarnya penelusuran dilakukan menggunakan det
 Document Object Model (DOM)
 [[<img src=https://user-images.githubusercontent.com/36441664/69503754-badb7900-0f4f-11ea-9ae5-b2e2cb50b102.png>|https://tomassetti.me/parsing-in-javascript/]]
 
+====EBNF Grammar====
+* [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]
+[[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] adalah keluarga notasi metasyntax [[BNF|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]], untuk visualisasi context-free grammar.
+```
+grammar = rule, newline;
+rule = lhs, [ ws ], "=", rhs, ";";
+lhs = identifier;
+rhs = [ [ ws ], alternation, [ ws ], { ",", [ ws ], alternation, [ ws ] } ];
+alternation = [ [ ws ], element, [ ws ], { "|", element, [ ws ] } ];
+element = optional | repeated | group | terminal | identifier;
+optional = "[", [ ws ], rhs, [ ws ], "]";
+repeated = "{", [ ws ], rhs, [ ws ], "}";
+group = "(", [ ws ], rhs, [ ws ], ")";
+terminal = dq_string | sq_string;
+dq_string = '"', dq_string_char, '"';
+sq_string = "'", sq_string_char, "'";
+dq_string_char = "'" | character;
+sq_string_char = '"' | character;
+identifier = letter, { identifier_character };
+identifier_character = "_" | letter | digit;
+letter = "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "I" | "J" | "K" | "L"
+       | "M" | "N" | "O" | "P" | "Q" | "R" | "S" | "T" | "U" | "V" | "W" | "X"
+       | "Y" | "Z" | "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j"
+       | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v"
+       | "w" | "x" | "y" | "z";
+digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9";
+character = "[" | "]" | "{" | "}" | "(" | ")" | "|" | "," | "=" | ";"
+          | symbol | newline | ws | identifier_character;
+symbol = "~" | "`" | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "-" | "+"
+       | "\" | ":" | "<" | ">" | "?" | "." | "/";
+newline = { [ "\r" ], "n" };
+ws = { "\t" | " " };
+```
 ====Type Language====
 * [[Implementation Languages: JavaScript(ES), TypeScript, Coffee |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
 
@@ -177,39 +210,6 @@ GAST (Grammar AST) data structure
 ====CoffeScript====
 * [[Implementation Languages Examples|https://github.com/chetabahana/grammar/tree/master/examples/implementation_languages#implementation-languages-examples]]
 ===Implementasi===
-====EBNF Grammar====
-* [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]
-[[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] adalah keluarga notasi metasyntax [[BNF|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]], untuk visualisasi context-free grammar.
-```
-grammar = rule, newline;
-rule = lhs, [ ws ], "=", rhs, ";";
-lhs = identifier;
-rhs = [ [ ws ], alternation, [ ws ], { ",", [ ws ], alternation, [ ws ] } ];
-alternation = [ [ ws ], element, [ ws ], { "|", element, [ ws ] } ];
-element = optional | repeated | group | terminal | identifier;
-optional = "[", [ ws ], rhs, [ ws ], "]";
-repeated = "{", [ ws ], rhs, [ ws ], "}";
-group = "(", [ ws ], rhs, [ ws ], ")";
-terminal = dq_string | sq_string;
-dq_string = '"', dq_string_char, '"';
-sq_string = "'", sq_string_char, "'";
-dq_string_char = "'" | character;
-sq_string_char = '"' | character;
-identifier = letter, { identifier_character };
-identifier_character = "_" | letter | digit;
-letter = "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "I" | "J" | "K" | "L"
-       | "M" | "N" | "O" | "P" | "Q" | "R" | "S" | "T" | "U" | "V" | "W" | "X"
-       | "Y" | "Z" | "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j"
-       | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v"
-       | "w" | "x" | "y" | "z";
-digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9";
-character = "[" | "]" | "{" | "}" | "(" | ")" | "|" | "," | "=" | ";"
-          | symbol | newline | ws | identifier_character;
-symbol = "~" | "`" | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "-" | "+"
-       | "\" | ":" | "<" | ">" | "?" | "." | "/";
-newline = { [ "\r" ], "n" };
-ws = { "\t" | " " };
-```
 ====Sysl PlantUML====
 Kompiler [[Sysl|https://github.com/anz-bank/sysl]] secara otomatis menghasilkan [[sequence|Sequence]] diagrams, integrasi, dan tampilan lainnya. Ia juga menawarkan berbagai opsi pembuatan kode, semuanya dari satu [[spesifikasi Sysl|http://www.omgsysml.org/INCOSE-OMGSysML-Tutorial-Final-090901.pdf]] yang umum.
 
