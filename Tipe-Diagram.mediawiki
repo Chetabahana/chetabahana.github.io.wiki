@@ -61,13 +61,15 @@ Ini adalah jenis [[abstraksi|https://en.wikipedia.org/wiki/Abstract_type]] lain 
 [[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Polymorphism]]
 
 ====Inheritance====
+Inheritance merupakan konsep mewariskan attribute dan method yang dimiliki oleh sebuah class kepada class turunannya. 
+Dengan konsep ini class yang dibuat cukup mendefinisikan attribute dan method yang spesifik didalamnya, sedangkan attribute dan method yang lebih umum akan didapatkan dari class yang menjadi induknya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69991764-e4f9f000-157a-11ea-8062-36419bc7479f.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation]]
+
 # Kita dapat mendefinisikan suatu kelas baru dengan mewarisi sifat dari kelas lain yang sudah ada.
 # Penurunan sifat ini bisa dilakukan secara bertingkat-tingkat, sehingga semakin ke bawah kelas tersebut menjadi semakin spesifik.
 # Sub kelas memungkinkan kita untuk melakukan spesifikasi detail dan perilaku khusus dari kelas supernya.
 # Dengan konsep pewarisan, seorang programmer dapat menggunakan kode yang telah ditulisnya pada kelas super berulang kali pada kelas-kelas turunannya tanpa harus menulis ulang semua kodekode itu.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/69991764-e4f9f000-157a-11ea-8062-36419bc7479f.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Composition,_inheritance,_and_delegation]]
-
 ====Class====
 * [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]]
 Definisi untuk [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] adalah format data dan prosedur yang tersedia untuk jenis atau class objek tertentu; mungkin juga berisi data ([[property|https://en.wikipedia.org/wiki/Property_(programming)]]) dan prosedur ([[metode|https://en.wikipedia.org/wiki/Method_(computer_programming)]]).
