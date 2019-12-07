@@ -23,7 +23,7 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 
 ====Pola====
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Sequence mengacu ke ''[[Flowchart|Diagram Flowchart]]''
-* Secara [[Tipe-Diagram#terminologi|Terminology]] maka [[Tipe-Diagram#object|Object]] memiliki 2 (dua) turunan: ''[[Property|https://en.wikipedia.org/wiki/Property_(programming)]]'' dan ''[[Method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]''
+* Secara [[Tipe-Diagram#terminologi|Terminology]] maka [[Tipe-Diagram#object|Object]] memiliki 2 (dua) turunan: ''[[Method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' dan ''[[Property|https://en.wikipedia.org/wiki/Property_(programming)]]''
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: [[Sequence#identifikasi|6 (enam) Object]]
 
 [[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/70067371-bdf5f980-1620-11ea-9a19-79584f32faa8.png>]]
@@ -57,13 +57,9 @@ Property dan Method dari [[Sequence#class|setiap class]] disusun [[Sequence#iden
 
 Path: [[_feeds/section/skema/sequence|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]]
 ```js
-├── property/
-│   ├── property1.md
-│   ├── property2.md
-│   ├── property3.md
-│   ├── property4.md
-│   ├── property5.md
-│   └── property6.md
+├── title.md
+├── method.md
+├── property.md
 ├── method/
 │   ├── method1.md
 │   ├── method2.md
@@ -71,9 +67,13 @@ Path: [[_feeds/section/skema/sequence|https://github.com/chetabahana/chetabahana
 │   ├── method4.md
 │   ├── method5.md
 │   └── method6.md
-├── property.md
-├── method.md
-└── title.md
+└──property/
+    ├── property1.md
+    ├── property2.md
+    ├── property3.md
+    ├── property4.md
+    ├── property5.md
+    └── property6.md
 ```
 ====Bagan JSON====
 Untuk membangun ''[[Sequence#piramida-data|piramida data]]'' maka [[output feed.json|https://chetabahana.github.io/feed.json]] dari [[Sequence#collections|collections]] disetel seperti ini:
