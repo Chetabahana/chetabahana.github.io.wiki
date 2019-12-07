@@ -4,7 +4,6 @@ __TOC__
 ==Arsitektur==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/grammar]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/grammar/wiki]] terkait.
 
-
 [[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://chetabahana.github.io/grammar/diagrams_samples/json.html]]
 * Developer: [[SAP/chevrotain|https://github.com/SAP/chevrotain]]
 * Case Study: [[GitHub Action|https://github.com/chetabahana/grammar/actions]] & [[Wiki|https://github.com/chetabahana/grammar/wiki]]
@@ -124,7 +123,12 @@ class SelectParser extends CstParser {
 * [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]]
 * [[ES2015+ cheatsheet|https://devhints.io/es6]]
 ===Metode===
-[[<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#abstraction]]
+Ketika mengenkapsulasi maka implementasi hanya menunjukkan jenis hal dan definisi, berarti menyembunyikan detail. Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke operasi yang tersedia sehingga membuat pemrograman lebih sederhana, lebih umum, dan lebih abstrak.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#abstraction]] 
+
+Contoh pada Diagram Grammar sebenarnya menggunakan detail implementasi dari Lexer atau Parser, tetapi informasi ini diwujudkan menggunakan simbol diagram yang lebih umum.
+
 ====Structure====
 Document Object Model (DOM)
 [[<img src=https://user-images.githubusercontent.com/36441664/69503754-badb7900-0f4f-11ea-9ae5-b2e2cb50b102.png>|https://tomassetti.me/parsing-in-javascript/]]
