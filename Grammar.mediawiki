@@ -127,11 +127,11 @@ Dengan diagram ini kita akan melakukan penelusuran dengan [[Tipe-Diagram#abstrac
 
 [[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]] 
 
-Ketika mengenkapsulasi maka implementasi hanya menunjukkan jenis hal dan definisi, berarti konsdepnya adalah menyembunyikan detail. 
+Ketika mengenkapsulasi maka implementasi ke ''[[Sequence|Diagram Sequence]]'' hanya menunjukkan urutan dari Pola Kerja dan definisi, berarti konsdepnya adalah menyembunyikan detail. 
 
 Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke operasi yang tersedia sehingga membuat pemrograman lebih sederhana dan lebih abstrak.
 
-Contoh pada Diagram Grammar sebenarnya menggunakan detail implementasi dari Lexer atau Parser, tetapi informasi ini dikemas menggunakan simbol diagram yang lebih umum.
+Contoh pada ''Diagram Grammar'' sebenarnya proses dilakukan menggunakan detail implementasi dari Lexer atau Parser, informasi ini ditunjukkan (tidak disembunyikan) tetapi dikemas dengan menggunakan simbol diagram yang lebih umum.
 
 ====Structure====
 Document Object Model (DOM)
