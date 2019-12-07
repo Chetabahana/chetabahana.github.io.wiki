@@ -38,12 +38,18 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 * [[Working with Objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
 * [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]]
 
-Selanjutnya kita akan bahas [[Sequence#enkapsulasi|Enkapsulasi]] dari [[Sequence#pola|pola kerja]].
-# Object yang disertakan harus menyertai [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] karena dalam [[Sequence#identifikasi|identifikas]] diperlukan [[struktur data|https://en.wikipedia.org/wiki/Data_structure]] yang berisi [[variable|https://en.wikipedia.org/wiki/Variable_(computer_science)]] dan [[metode|https://en.wikipedia.org/wiki/Method_(computer_programming)]] data (lihat gambar di atas).
-# Variabel juga dikenal sebagai [[fields|https://en.wikipedia.org/wiki/Field_(computer_science)]], [[member|https://en.wikipedia.org/wiki/Member_variable]], [[atribut|https://en.wikipedia.org/wiki/Attribute_(computing)]], atau berupa [[properti|https://en.wikipedia.org/wiki/Property_(programming)]] dari object seperti terlihat pada bagan berikut:
-[[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]
+Selanjutnya kita akan bahas [[Sequence#enkapsulasi|Enkapsulasi]] dari [[Sequence#pola|pola kerja]].  
 
-Enkapsulasi menekankan pada antarmuka suatu [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]], atau dengan kata lain bagaimana menggunakan objek kelas tertentu.
+Enkapsulasi menekankan pada antarmuka suatu [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]], atau dengan kata lain bagaimana menggunakan objek kelas tertentu.   
+
+# Object yang disertakan harus menyertai [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] karena dalam [[Sequence#identifikasi|identifikas]] diperlukan [[struktur data|https://en.wikipedia.org/wiki/Data_structure]] yang berisi [[variable|https://en.wikipedia.org/wiki/Variable_(computer_science)]] dan [[metode|https://en.wikipedia.org/wiki/Method_(computer_programming)]] data (lihat gambar di atas).
+# Variabel juga dikenal sebagai [[fields|https://en.wikipedia.org/wiki/Field_(computer_science)]], [[member|https://en.wikipedia.org/wiki/Member_variable]], [[atribut|https://en.wikipedia.org/wiki/Attribute_(computing)]], atau berupa [[properti|https://en.wikipedia.org/wiki/Property_(programming)]] dari object seperti terlihat pada bagan berikut:  
+
+[[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]   
+# Kelas merupakan deskripsi abstrak informasi dan tingkah laku dari sekumpulan data.
+# Kelas dapat diilustrasikan sebagai suatu cetak biru(blueprint) atau prototipe yang digunakan untuk menciptakan objek.
+# Kelas merupakan tipe data bagi objek yang mengenkapsulasi data dan operasi pada data dalam suatu unit tunggal.
+# Kelas mendefinisikan suatu struktur yang terdiri atas data kelas (data field), prosedur atau fungsi (method), dan sifat kelas (property).  
 
 Contoh: [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 
