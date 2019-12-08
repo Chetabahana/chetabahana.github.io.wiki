@@ -57,12 +57,12 @@ let lexingResult = SelectLexer.tokenize(inputText)
 * [[MANY_SEP|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#many_sep]]  - pengulangan (nol atau lebih) dengan pemisah antara dua item
 * [[AT_LEAST_ONE_SEP|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#at_least_one_sep]]  - pengulangan (satu atau lebih) dengan pemisah antara dua item
 
-====SQL Grammar====
+====Grammar====
 ```
 selectStatement
    : selectClause fromClause (whereClause)?
 ```
-====Grammar Rule====
+====Rule====
 ```js
 // selectStatement
 
@@ -75,7 +75,7 @@ $.RULE("selectStatement", () => {
     })
 })
 ```
-====Gunakan Parser====
+====Run====
 ```js
 const { CstParser } = require("chevrotain")
 const allTokens = [
@@ -126,7 +126,7 @@ Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke
 
 Contoh pada ''Diagram Grammar'' sebenarnya penelusuran dilakukan menggunakan detail dari ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. Informasi ini ditunjukkan (tidak disembunyikan), tetapi dikemas dan ''diperlihatkan secara Abstrak'' dengan menggunakan simbol diagram yang lebih umum.
 
-====Grammar====
+====EBNF====
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]
 
 [[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] adalah keluarga notasi metasyntax [[BNF|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]], untuk visualisasi context-free grammar.
