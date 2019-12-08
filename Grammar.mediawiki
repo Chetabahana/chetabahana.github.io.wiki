@@ -27,7 +27,23 @@ SELECT name, age FROM persons WHERE age > 10
 ```sql
 const createToken = chevrotain.createToken
 // using createToken API
-const From = createToken({ name: "From", pattern: /FROM/ })
+const Select = createToken({
+    name: "Select",
+    pattern: /SELECT/,
+    longer_alt: Identifier
+})
+
+const From = createToken({
+    name: "From",
+    pattern: /FROM/,
+    longer_alt: Identifier
+})
+const Where = createToken({
+    name: "Where",
+    pattern: /WHERE/,
+    longer_alt: Identifier
+})
+
 ```
 ====Jalankan Lexer====
 ```js
