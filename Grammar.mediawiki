@@ -20,19 +20,19 @@ npm install chevrotain
 ===Lexer===
 * [[Tutorial runnable source code|https://github.com/SAP/chevrotain/tree/master/examples/tutorial#tutorial-runnable-source-code]]
 
-====Simple SQL====
+====SQL====
 ```sql
 SELECT column1 FROM table2
 SELECT name, age FROM persons WHERE age > 10
 ```
-====Define Token====
+====Token====
 * [[Custom Token Patterns|https://sap.github.io/chevrotain/docs/guide/custom_token_patterns.html]]
 ```sql
 const createToken = chevrotain.createToken
 // using createToken API
 const From = createToken({ name: "From", pattern: /FROM/ })
 ```
-====Gunakan Lexer====
+====Define====
 ```js
 // note we are placing WhiteSpace first as it is very common thus it will speed up the lexer.
 let allTokens = [
