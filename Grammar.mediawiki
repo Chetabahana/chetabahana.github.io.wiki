@@ -26,13 +26,13 @@ SELECT name, age FROM persons WHERE age > 10
 * [[Custom Token Patterns|https://sap.github.io/chevrotain/docs/guide/custom_token_patterns.html]]
 ```sql
 const createToken = chevrotain.createToken
+
 // using createToken API
 const Select = createToken({
     name: "Select",
     pattern: /SELECT/,
     longer_alt: Identifier
 })
-
 const From = createToken({
     name: "From",
     pattern: /FROM/,
