@@ -29,7 +29,7 @@ const createToken = chevrotain.createToken
 // using createToken API
 const From = createToken({ name: "From", pattern: /FROM/ })
 ```
-====Run Lexing====
+====Jalankan Lexer====
 ```js
 // note we are placing WhiteSpace first as it is very common thus it will speed up the lexer.
 let allTokens = [
@@ -79,7 +79,7 @@ $.RULE("selectStatement", () => {
     })
 })
 ```
-====Excecute Parsing====
+====Jalankan Parser====
 ```js
 const { CstParser } = require("chevrotain")
 const allTokens = [
