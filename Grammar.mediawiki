@@ -12,6 +12,8 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 
 Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki/Syntax_diagram]] maka berdasarkan [[Tipe-Diagram#abstraction|Konsep Abstraction]] diagram ini digunakan untuk [[Grammar#abstraction|visualisasi abstrak pola kerja]] warisan dari [[Sequence#identifikasi|Diagram Sequence]] dengan menggunakan pustaka javascript: ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. 
 
+[[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://tomassetti.me/parsing-in-javascript/]]
+
 ===Lexer===
 * [[Tutorial runnable source code|https://github.com/SAP/chevrotain/tree/master/examples/tutorial#tutorial-runnable-source-code]]
 
@@ -115,7 +117,6 @@ class SelectParser extends CstParser {
 * [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]]
 * [[ES2015+ cheatsheet|https://devhints.io/es6]]
 * [[Node.js - ES server applications and services|https://en.wikipedia.org/wiki/Node.js]]
-[[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://tomassetti.me/parsing-in-javascript/]]
 
 ===Metode===
 Dengan Diagram Grammar ini kita akan melakukan penelusuran dengan ''[[Tipe-Diagram#abstraction|Konsep Abstraction]]''.  
