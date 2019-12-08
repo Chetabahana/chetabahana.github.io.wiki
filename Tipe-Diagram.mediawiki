@@ -28,7 +28,7 @@ Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapat
 * [[Mengenal Konsep OOP|https://idcloudhost.com/panduan/mengenal-pengertian-dan-konsep-oop/]]
 * [[Introduction to Object Oriented Programming|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]  
 
-Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga program eksekusinya menjadi sangat kompleks.  
+Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga eksekusinya menjadi sangat kompleks.  
 
 Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan menggunakan pola penelusuran dengan ''Metode OOP''.  
 
@@ -42,8 +42,8 @@ Pesawat sebagai objek yang terbentuk dari objek-objek yang lebih kecil saling be
 
 Begitu juga dengan program, sebuah objek yang besar dibentuk dari beberapa objek yang lebih kecil, objek-objek itu saling berkomunikasi, dan saling berkirim pesan kepada objek yang lain.  
 
-Berdasarkan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programming]] maka pola ini dapat disusun sesuai bagan berikut:
-<br /><br />
+Berdasarkan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programming]] maka pola ini dapat disusun sesuai bagan berikut:  
+
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
 
 ====Encapsulation====
