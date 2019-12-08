@@ -80,14 +80,10 @@ let lexingResult = SelectLexer.tokenize(inputText)
 
 Grammar:
 ```js
-```
 selectStatement
    : selectClause fromClause (whereClause)?
 ```
-
-```
-
-Rule:
+Grammar Rule:
 ```js
 // selectStatement
 
