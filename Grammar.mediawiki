@@ -4,11 +4,13 @@ __TOC__
 ==Arsitektur==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/grammar]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/grammar/wiki]] terkait.  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png>|https://sap.github.io/chevrotain/playground/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://sap.github.io/chevrotain/diagrams_samples/json.html]]
 
 * Developer: [[SAP/chevrotain|https://github.com/SAP/chevrotain]]
 * Case Study: [[GitHub Action|https://github.com/chetabahana/grammar/actions]] & [[Wiki|https://github.com/chetabahana/grammar/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/grammar/playground/]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=3]]
+
+Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki/Syntax_diagram]] maka diagram ini digunakan untuk [[Grammar#abstraction|membuat model abstrak]] dari warisan [[Sequence#identifikasi|Diagram Sequence]] berdasarkan [[Tipe-Diagram#abstraction|Konsep Abstraction]] dengan menggunakan pustaka javascript: ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. 
 
 ===Lexer===
 * [[Tutorial runnable source code|https://github.com/SAP/chevrotain/tree/master/examples/tutorial#tutorial-runnable-source-code]]
@@ -165,7 +167,7 @@ ws = { "\t" | " " };
 * [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
 
 ====Abstraction====
-[[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://chetabahana.github.io/grammar/diagrams/json.html]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png>|https://chetabahana.github.io/grammar/playground/]]
 
 ===Custom API===
 * [[Creating Custom Parsing APIs|https://sap.github.io/chevrotain/docs/guide/custom_apis.html#grammar-validations]]
