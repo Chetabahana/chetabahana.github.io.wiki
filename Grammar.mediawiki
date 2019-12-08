@@ -267,7 +267,7 @@ Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chev
 
 ===Syntax Diagram===
 Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]]
-====Features====
+====Pewarisan====
 * [[What is polymorphism in Javascript?|https://stackoverflow.com/a/40816947/4058484]]
 Polymorphic dapat berarti banyak bentuk, yaitu kita dapat menimpa (override) suatu method, yang berasal dari parent class (super class) dimana object tersebut diturunkan, sehingga memiliki kelakuan yang berbeda. 
 
