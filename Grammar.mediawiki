@@ -17,19 +17,19 @@ Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki
 ===Lexer===
 * [[Tutorial runnable source code|https://github.com/SAP/chevrotain/tree/master/examples/tutorial#tutorial-runnable-source-code]]
 
-====SQL====
+====Syntax====
 ```sql
 SELECT column1 FROM table2
 SELECT name, age FROM persons WHERE age > 10
 ```
-====Token====
+====Define Token====
 * [[Custom Token Patterns|https://sap.github.io/chevrotain/docs/guide/custom_token_patterns.html]]
 ```sql
 const createToken = chevrotain.createToken
 // using createToken API
 const From = createToken({ name: "From", pattern: /FROM/ })
 ```
-====Define====
+====Run Lexing====
 ```js
 // note we are placing WhiteSpace first as it is very common thus it will speed up the lexer.
 let allTokens = [
@@ -57,7 +57,7 @@ let lexingResult = SelectLexer.tokenize(inputText)
 selectStatement
    : selectClause fromClause (whereClause)?
 ```
-====Rule====
+====Define Rule====
 * [[CONSUME|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#consume]] - ambil Token.
 * [[SUBRULE|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#subrule]]  - referensi ke aturan lain.
 * [[OR|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#or]]  - Alternatif
@@ -79,7 +79,7 @@ $.RULE("selectStatement", () => {
     })
 })
 ```
-====Run====
+====Excecute Parsing====
 ```js
 const { CstParser } = require("chevrotain")
 const allTokens = [
