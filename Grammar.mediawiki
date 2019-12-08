@@ -133,12 +133,13 @@ Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke
 
 Contoh pada ''Diagram Grammar'' sebenarnya penelusuran dilakukan menggunakan detail dari ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. Informasi ini ditunjukkan (tidak disembunyikan), tetapi dikemas dan ''diperlihatkan secara Abstrak'' dengan menggunakan simbol diagram yang lebih umum.
 
-====Language====
-* [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
+====Model====
+[[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://tomassetti.me/parsing-in-javascript/]]
 
 ====Grammar====
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]
 [[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] adalah keluarga notasi metasyntax [[BNF|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]], untuk visualisasi context-free grammar.
+* [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
 ```
 grammar = rule, newline;
 rule = lhs, [ ws ], "=", rhs, ";";
@@ -169,7 +170,8 @@ symbol = "~" | "`" | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "-" | "+"
 newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
-====Graphical====
+
+====Abstraction====
 Document Object Model (DOM)
 [[<img src=https://user-images.githubusercontent.com/36441664/69503754-badb7900-0f4f-11ea-9ae5-b2e2cb50b102.png>|https://tomassetti.me/parsing-in-javascript/]]
 
