@@ -133,12 +133,8 @@ Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke
 
 Contoh pada ''Diagram Grammar'' sebenarnya penelusuran dilakukan menggunakan detail dari ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. Informasi ini ditunjukkan (tidak disembunyikan), tetapi dikemas dan ''diperlihatkan secara Abstrak'' dengan menggunakan simbol diagram yang lebih umum.
 
-====Model====
-[[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://chetabahana.github.io/grammar/diagrams/json.html]]
-
 ====Grammar====
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]
-* [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
 
 [[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] adalah keluarga notasi metasyntax [[BNF|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]], untuk visualisasi context-free grammar.
 ```
@@ -172,9 +168,11 @@ newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
 
+====Language====
+* [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
+
 ====Abstraction====
-Document Object Model (DOM)
-[[<img src=https://user-images.githubusercontent.com/36441664/69503754-badb7900-0f4f-11ea-9ae5-b2e2cb50b102.png>|https://tomassetti.me/parsing-in-javascript/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://chetabahana.github.io/grammar/diagrams/json.html]]
 
 ===Custom API===
 * [[Creating Custom Parsing APIs|https://sap.github.io/chevrotain/docs/guide/custom_apis.html#grammar-validations]]
