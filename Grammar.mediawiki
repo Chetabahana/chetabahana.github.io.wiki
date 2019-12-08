@@ -122,7 +122,7 @@ class SelectParser extends CstParser {
 * [[Node.js - ES server applications and services|https://en.wikipedia.org/wiki/Node.js]]
 [[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://chetabahana.github.io/grammar/diagrams/json.html]]
 
-===Metode===
+===Model===
 Dengan Diagram Grammar ini kita akan melakukan penelusuran dengan ''[[Tipe-Diagram#abstraction|Konsep Abstraction]]''.  
 
 Ketika mengenkapsulasi maka implementasi ke ''[[Sequence|Diagram Sequence]]'' hanya menunjukkan urutan dan definisi dari [[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]], berarti konsep nya adalah menyembunyikan detail. 
@@ -133,7 +133,7 @@ Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke
 
 Contoh pada ''Diagram Grammar'' sebenarnya penelusuran dilakukan menggunakan detail dari ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. Informasi ini ditunjukkan (tidak disembunyikan), tetapi dikemas dan ''diperlihatkan secara Abstrak'' dengan menggunakan simbol diagram yang lebih umum.
 
-====Model====
+====Metode====
 [[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://tomassetti.me/parsing-in-javascript/]]
 
 ====Grammar====
