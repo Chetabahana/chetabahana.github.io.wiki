@@ -127,6 +127,7 @@ class SelectParser extends CstParser {
         this.performSelfAnalysis()
     }
 }
+```
 Input:
 ```
 {
@@ -144,7 +145,6 @@ Output:
 	"isAlive": true,
 	"age": 25
 }
-```
 ```
 
 ==Konfigurasi==
