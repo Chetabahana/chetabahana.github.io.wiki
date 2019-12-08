@@ -68,11 +68,6 @@ let lexingResult = SelectLexer.tokenize(inputText)
 ```
 
 ===Parser===
-====Grammar====
-```
-selectStatement
-   : selectClause fromClause (whereClause)?
-```
 ====Define Rule====
 * [[CONSUME|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#consume]] - ambil Token.
 * [[SUBRULE|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#subrule]]  - referensi ke aturan lain.
@@ -83,6 +78,16 @@ selectStatement
 * [[MANY_SEP|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#many_sep]]  - pengulangan (nol atau lebih) dengan pemisah antara dua item
 * [[AT_LEAST_ONE_SEP|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#at_least_one_sep]]  - pengulangan (satu atau lebih) dengan pemisah antara dua item
 
+Grammar:
+```js
+```
+selectStatement
+   : selectClause fromClause (whereClause)?
+```
+
+```
+
+Rule:
 ```js
 // selectStatement
 
@@ -128,6 +133,10 @@ class SelectParser extends CstParser {
     }
 }
 ```
+====Abstraction====
+[[<img src=https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png>|https://chetabahana.github.io/grammar/playground/]]
+
+
 
 ==Konfigurasi==
 * [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]]
@@ -182,9 +191,6 @@ ws = { "\t" | " " };
 
 ====Language====
 * [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
-
-====Abstraction====
-[[<img src=https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png>|https://chetabahana.github.io/grammar/playground/]]
 
 ===Custom API===
 * [[Creating Custom Parsing APIs|https://sap.github.io/chevrotain/docs/guide/custom_apis.html#grammar-validations]]
