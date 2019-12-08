@@ -16,13 +16,13 @@ Dengan Etimologi, akar bahasa yang telah diketahui dapat ditelusuri jauh ke bela
 Dalam project ini Terminologi diterapkan kedalam pemekaran fungsi ([[produk turunan|https://pintarbahasainggris.com/community/grammar/pengertian-derivative-words-contoh-dan-penggunaannya-pada-kalimat/]]) dari bahasa pemrograman yang sudah tersedia secara umum. Dengan menggabungkan kaidah [[Tipe-Diagram#etimologi|Etimologi]] maka penelusuran dilakukan secara bolak-balik, baik ke belakang maupun kedepan.
 
 ====Kaidah Kognitif====
-Dalam linguistik, kata serumpun adalah kata-kata yang memiliki asal etimologis yang sama ([[Kognitif|https://en.wikipedia.org/wiki/Cognate]]). Kaidah ini sering diwariskan dari bahasa induk bersama, tetapi mereka juga mungkin melibatkan pinjaman dari bahasa lain.
+Dalam linguistik, kata serumpun adalah kata-kata yang memiliki asal etimologis yang sama ([[Kognitif|https://en.wikipedia.org/wiki/Cognate]]). Kaidah ini sering diwariskan dari bahasa induk bersama, tetapi mereka juga mungkin melibatkan pinjaman dari bahasa lain.  
 
-Kognitif mungkin telah berevolusi makna yang serupa, berbeda atau bahkan berlawanan, tetapi dalam kebanyakan kasus ada beberapa bunyi atau huruf yang sama dalam kata-kata, dalam beberapa kasus tampaknya berbeda. 
+Kognitif mungkin telah berevolusi makna yang serupa, berbeda atau bahkan berlawanan, tetapi dalam kebanyakan kasus ada beberapa bunyi atau huruf yang sama dalam kata-kata, dalam beberapa kasus tampaknya berbeda.  
 
-Beberapa kata terdengar mirip, tetapi tidak berasal dari akar yang sama; ini disebut kognitif palsu, sementara beberapa benar-benar serumpun tetapi berbeda maknanya; ini disebut teman palsu.
+Beberapa kata terdengar mirip, tetapi tidak berasal dari akar yang sama; ini disebut kognitif palsu, sementara beberapa benar-benar serumpun tetapi berbeda maknanya; ini disebut teman palsu.  
 
-Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapatkan hasil yang menyimpang dari akarnya, oleh karenanya design dan struktur yang digunakan perlu ditelusuri secara detil, disinilah fungsi dari diagram akan memegang peranan yang sangat penting.
+Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapatkan hasil yang menyimpang dari akarnya, oleh karenanya design dan struktur yang digunakan perlu ditelusuri secara detil, disinilah fungsi dari diagram akan memegang peranan yang sangat penting.  
 
 ===Metode OOPs===
 * [[Mengenal Konsep OOP|https://idcloudhost.com/panduan/mengenal-pengertian-dan-konsep-oop/]]
@@ -32,11 +32,15 @@ Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan m
 <br /><br />
 Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan gunakan ''Metode OOP''.
 
-[[OOP (Object Oriented Programming)|https://en.wikipedia.org/wiki/Object-oriented_programming]] adalah suatu metode pemrograman yang berorientasi kepada objek. Tujuan dari OOP diciptakan adalah untuk mempermudah pengembangan program dengan cara mengikuti model yang telah ada di kehidupan sehari-hari. 
+[[OOP (Object Oriented Programming)|https://en.wikipedia.org/wiki/Object-oriented_programming]] adalah suatu metode pemrograman yang berorientasi kepada objek. Tujuan dari OOP diciptakan adalah untuk mempermudah pengembangan program dengan cara mengikuti model yang telah ada di kehidupan sehari-hari.   
 
-Jadi setiap bagian dari suatu permasalahan adalah objek, nah objek itu sendiri merupakan gabungan dari beberapa objek yang lebih kecil lagi. Saya ambil contoh Pesawat, Pesawat adalah sebuah objek. Pesawat itu sendiri terbentuk dari beberapa objek yang lebih kecil lagi seperti mesin, roda, baling-baling, kursi, dll. 
+Jadi setiap bagian dari suatu permasalahan adalah objek, nah objek itu sendiri merupakan gabungan dari beberapa objek yang lebih kecil lagi.  
 
-Pesawat sebagai objek yang terbentuk dari objek-objek yang lebih kecil saling berhubungan, berinteraksi, berkomunikasi dan saling mengirim pesan kepada objek-objek yang lainnya. Begitu juga dengan program, sebuah objek yang besar dibentuk dari beberapa objek yang lebih kecil, objek-objek itu saling berkomunikasi, dan saling berkirim pesan kepada objek yang lain.
+Saya ambil contoh Pesawat, Pesawat adalah sebuah objek. Pesawat itu sendiri terbentuk dari beberapa objek yang lebih kecil lagi seperti mesin, roda, baling-baling, kursi, dll.  
+
+Pesawat sebagai objek yang terbentuk dari objek-objek yang lebih kecil saling berhubungan, berinteraksi, berkomunikasi dan saling mengirim pesan kepada objek-objek yang lainnya.  
+
+Begitu juga dengan program, sebuah objek yang besar dibentuk dari beberapa objek yang lebih kecil, objek-objek itu saling berkomunikasi, dan saling berkirim pesan kepada objek yang lain.  
 
 Berdasarkan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programming]] maka pola penelusuran ini dapat disusun sesuai bagan berikut:
 <br /><br />
