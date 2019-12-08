@@ -66,24 +66,7 @@ let SelectLexer = new Lexer(allTokens)
 let inputText = "SELECT column1 FROM table2"
 let lexingResult = SelectLexer.tokenize(inputText)
 ```
-Input:
-```
-{
-	"firstName": "John",
-	"lastName": "Smith",
-	"isAlive": true,
-	"age": 25
-}
-```
-Output:
-```
-{
-	"firstName": "John",
-	"lastName": "Smith",
-	"isAlive": true,
-	"age": 25
-}
-```
+
 ===Parser===
 ====Grammar====
 ```
@@ -144,6 +127,24 @@ class SelectParser extends CstParser {
         this.performSelfAnalysis()
     }
 }
+Input:
+```
+{
+	"firstName": "John",
+	"lastName": "Smith",
+	"isAlive": true,
+	"age": 25
+}
+```
+Output:
+```
+{
+	"firstName": "John",
+	"lastName": "Smith",
+	"isAlive": true,
+	"age": 25
+}
+```
 ```
 
 ==Konfigurasi==
