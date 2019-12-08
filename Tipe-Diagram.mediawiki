@@ -30,7 +30,15 @@ Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapat
 
 Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga program eksekusinya menjadi sangat kompleks.
 <br /><br />
-Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Berdasarkan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programming]] maka pola penelusuran ini dapat disusun sesuai bagan berikut:
+Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan gunakan ''Metode OOP''.
+
+[[OOP (Object Oriented Programming)|https://en.wikipedia.org/wiki/Object-oriented_programming]] adalah suatu metode pemrograman yang berorientasi kepada objek. Tujuan dari OOP diciptakan adalah untuk mempermudah pengembangan program dengan cara mengikuti model yang telah ada di kehidupan sehari-hari. 
+
+Jadi setiap bagian dari suatu permasalahan adalah objek, nah objek itu sendiri merupakan gabungan dari beberapa objek yang lebih kecil lagi. Saya ambil contoh Pesawat, Pesawat adalah sebuah objek. Pesawat itu sendiri terbentuk dari beberapa objek yang lebih kecil lagi seperti mesin, roda, baling-baling, kursi, dll. 
+
+Pesawat sebagai objek yang terbentuk dari objek-objek yang lebih kecil saling berhubungan, berinteraksi, berkomunikasi dan saling mengirim pesan kepada objek-objek yang lainnya. Begitu juga dengan program, sebuah objek yang besar dibentuk dari beberapa objek yang lebih kecil, objek-objek itu saling berkomunikasi, dan saling berkirim pesan kepada objek yang lain.
+
+Berdasarkan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programming]] maka pola penelusuran ini dapat disusun sesuai bagan berikut:
 <br /><br />
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
 
