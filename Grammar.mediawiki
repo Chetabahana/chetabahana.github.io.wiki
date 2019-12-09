@@ -200,6 +200,7 @@ newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
 
+====Grammar Rule====
 
 ===Custom API===
 * [[Creating Custom Parsing APIs|https://sap.github.io/chevrotain/docs/guide/custom_apis.html#grammar-validations]]
@@ -233,7 +234,7 @@ GAST (Grammar AST) data structure
 ==Pengembangan==
 [[<img src=https://user-images.githubusercontent.com/36441664/69475449-ce77ca00-0dff-11ea-964e-cc959db0740a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=3]]
 
-===Grammar===
+===Parsing===
 ====Bash-utils====
 Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chevrotain|https://github.com/igncp/bash-utils/search?q=chevrotain&unscoped_q=chevrotain]] dan [[eslint-plugin-bashutils|https://github.com/chetabahana/bash-utils/blob/e0f1062a66a02af6b42a6502b0f0d7d9f9a5dc09/package.json#L36]] untuk [[display|https://bash-utils.netlify.com/]] dari [[grammar|https://chetabahana.github.io/bash/grammar.html]] bash.
 
