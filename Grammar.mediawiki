@@ -155,9 +155,9 @@ Contoh pada ''Diagram Grammar'' sebenarnya ''[[Tipe-Diagram#abstraction|penelusu
 ====Bahasa====
 * [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]  
 
-Bahasa terbagi menjadi dua jenis yaitu ''[[Bahasa Natural|https://en.wikipedia.org/wiki/Natural_language]]'' dan ''[[Bahasa Formal|https://en.wikipedia.org/wiki/Formal_language]]''. Secara [[Tipe-Diagram#terminologi|terminologi]], ''bahasa formal'' dapat diuraikan dengan suatu prosedur berupa aturan yang terdiri dari dua bagian yang disebut dengan ''[[context-free languages|https://en.wikipedia.org/wiki/Context-free_language]]'' and ''[[regular languages|https://en.wikipedia.org/wiki/Regular_language]]''.   
+Bahasa terbagi menjadi dua jenis yaitu ''[[Bahasa Natural|https://en.wikipedia.org/wiki/Natural_language]]'' dan ''[[Bahasa Formal|https://en.wikipedia.org/wiki/Formal_language]]''. Secara [[Tipe-Diagram#terminologi|terminologi]], ''bahasa formal'' dapat diuraikan dengan suatu prosedur berupa aturan ([[metalanguage|https://en.wikipedia.org/wiki/Metalanguage]]) yang terdiri dari dua bagian yang disebut dengan ''[[context-free languages|https://en.wikipedia.org/wiki/Context-free_language]]'' and ''[[regular languages|https://en.wikipedia.org/wiki/Regular_language]]''.   
 
-<br>Produk dari prosedur ini disebut dengan Tata bahasa (''[[Grammar|https://en.wikipedia.org/wiki/Grammar]]''). Dalam [[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]] produk dari prosedur ini disebut dengan ''[[syntax|https://en.wikipedia.org/wiki/Syntax]]''.  
+<br>Produk dari prosedur ini disebut dengan Tata bahasa (''[[Grammar|https://en.wikipedia.org/wiki/Grammar]]''). Dalam [[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]] produk dari prosedur ini disebut dengan ''[[Syntax|https://en.wikipedia.org/wiki/Syntax]]''. Sedangkan aturannya disebut ''[[Metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]''.    
 
 ====Tata Bahasa====
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]  
