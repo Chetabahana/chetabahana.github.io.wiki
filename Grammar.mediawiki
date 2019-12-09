@@ -189,7 +189,7 @@ ws = { "\t" | " " };
 ====Language====
 * [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
 
-====Collections====
+====Piramida Data====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
 Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]]
@@ -278,7 +278,7 @@ Polymorphic dapat berarti banyak bentuk, yaitu kita dapat menimpa (override) sua
 Jenis polymorphism meliputi: [[Ad hoc|https://en.wikipedia.org/wiki/Ad_hoc_polymorphism]], [[Parametric|https://en.wikipedia.org/wiki/Parametric_polymorphism]] dan [[Subtyping|https://en.wikipedia.org/wiki/Subtyping]]. Guna mendukung ''[[visualisasi|https://en.wikipedia.org/wiki/Unified_Modeling_Language]]'' pada ''[[Tipe-Diagram#inheritance|Konsep Inheritance]]'' maka yang akan digunakan adalah jenis [[Subtyping|https://en.wikipedia.org/wiki/Subtyping#Relationship_with_inheritance]]. 
 
 ====Identifikasi====
-Pola ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dalam [[Grammar#pewarisan|pewarisan]] dari [[Sequence#Instantiate|setiap instance]] yang [[Grammar#visual-abstraction|dimodelkan]] pada [[implementasi|https://github.com/chetabahana/grammar/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[diagram|https://chetabahana.github.io/grammar/playground/]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]] di [[Grammar#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Grammar.js]] sesuai [[konfigurasi|https://github.com/chetabahana/grammar/blob/gh-pages/package.json]] sbb:
+Pola ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dalam [[Grammar#pewarisan|pewarisan]] dari [[Sequence#Instantiate|setiap instance]] yang [[Grammar#visual-abstraction|dimodelkan]] pada [[implementasi|https://github.com/chetabahana/grammar/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[diagram|https://chetabahana.github.io/grammar/playground/]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]] di [[Grammar#piramida-data|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Grammar.js]] sesuai [[konfigurasi|https://github.com/chetabahana/grammar/blob/gh-pages/package.json]] sbb:
 
 <table>
 <tr><th rowspan="3">Instantiated</th><th rowspan="3">Step</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th><th rowspan="3">Sum</th></tr>
