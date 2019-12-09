@@ -168,7 +168,7 @@ Senada dengan teori bahasa, maka jenis grammar yang terpenting adalah ''[[contex
 
 Context-free grammars adalah yang dipakai untuk membuat ''syntax'' dalam membangun suatu ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''. Formasi yang banyak digunakan adalah ''[[Backus – Naur Form (BNF)|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]]''.  
 
-[[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] adalah keluarga notasi ''[[metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]'' BNF, untuk visualisasi Context-free_grammars.  
+Dalam project ini kita akan gunakan [[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]]. ''EBNF'' adalah keluarga notasi ''[[metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]'' BNF untuk visualisasi Context-free_grammars.  
 ```
 grammar = rule, newline;
 rule = lhs, [ ws ], "=", rhs, ";";
