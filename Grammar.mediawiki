@@ -152,6 +152,13 @@ Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke
 
 Contoh pada ''Diagram Grammar'' sebenarnya ''[[Tipe-Diagram#abstraction|penelusuran]]'' dilakukan menggunakan detail dari ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. Informasi ini ditunjukkan (tidak disembunyikan), tetapi ''[[Grammar#jalankan-parser|dikemas]]'' dan ''[[Grammar#visual-abstraction|diperlihatkan secara Abstrak]]'' dengan menggunakan diagram.
 
+====Pola====
+* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Grammar mengacu ke ''[[Sequence|Diagram Sequence]]''
+* Secara [[Tipe-Diagram#terminologi|Terminology]] maka Diagram Grammar memiliki 3 (dua) turunan: ''[[Grammar#lexer|Lexer]]'', [[Grammar#lexer|Lexer]], dan ''[[Grammar#syntax|Syntax Tree]]''
+* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: 10 Instance
+
+[[Sequence|<img src=hhttps://user-images.githubusercontent.com/36441664/70066334-1deba080-161f-11ea-884a-9215980b4243.png>]]
+
 ====Bahasa====
 * [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]  
 
@@ -199,9 +206,6 @@ symbol = "~" | "`" | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "-" | "+"
 newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
-
-====Grammar Rule====
-
 ===Custom API===
 * [[Creating Custom Parsing APIs|https://sap.github.io/chevrotain/docs/guide/custom_apis.html#grammar-validations]]
 * [[JavaScript Parsing Libraries Benchmark|https://sap.github.io/chevrotain/performance/]]
