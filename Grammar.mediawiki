@@ -192,10 +192,6 @@ Method dan Property untuk [[Grammar#class|setiap class]] disusun [[Grammar#ident
 
 Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]]
 ```js
-├── title.md
-├── lexer.md
-├── parser.md
-├── syntax.md
 ├── lexer/
 │   ├── lexer1.md
 │   ├── lexer2.md
@@ -214,15 +210,19 @@ Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.
 │   ├── parser6.md
 │   ├── parser7.md
 │   └── parser8.md
-└──syntax/
-    ├── syntax1.md
-    ├── syntax2.md
-    ├── syntax3.md
-    ├── syntax4.md
-    ├── syntax5.md
-    ├── syntax6.md
-    ├── syntax7.md
-    └── syntax8.md
+├── syntax/
+│   ├── syntax1.md
+│   ├── syntax2.md
+│   ├── syntax3.md
+│   ├── syntax4.md
+│   ├── syntax5.md
+│   ├── syntax6.md
+│   ├── syntax7.md
+│   └── syntax8.md
+├── lexer.md
+├── parser.md
+├── syntax.md
+└── tree.md
 ```
 
 ===Custom API===
