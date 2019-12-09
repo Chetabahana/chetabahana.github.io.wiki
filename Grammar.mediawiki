@@ -157,7 +157,7 @@ Contoh pada ''Diagram Grammar'' sebenarnya ''[[Tipe-Diagram#abstraction|penelusu
 
 Bahasa terbagi menjadi dua jenis yaitu ''[[Bahasa Natural|https://en.wikipedia.org/wiki/Natural_language]]'' dan ''[[Bahasa Formal|https://en.wikipedia.org/wiki/Formal_language]]''. Secara [[Tipe-Diagram#terminologi|terminologi]], ''bahasa formal'' dapat diuraikan dengan suatu prosedur berupa aturan ([[metalanguage|https://en.wikipedia.org/wiki/Metalanguage]]) yang terdiri dari dua bagian yang disebut dengan ''[[context-free languages|https://en.wikipedia.org/wiki/Context-free_language]]'' and ''[[regular languages|https://en.wikipedia.org/wiki/Regular_language]]''.   
 
-<br>Produk dari prosedur ini disebut dengan Tata bahasa (''[[Grammar|https://en.wikipedia.org/wiki/Grammar]]''). Dalam [[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]] produk dari prosedur ini disebut dengan ''[[Syntax|https://en.wikipedia.org/wiki/Syntax]]''. Sedangkan aturannya disebut ''[[Metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]''.    
+<br>Produk dari prosedur ini disebut dengan Tata bahasa (''[[Grammar|https://en.wikipedia.org/wiki/Grammar]]''). Dalam ''[[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]]'' produk dari prosedur ini disebut dengan ''[[Syntax|https://en.wikipedia.org/wiki/Syntax]]''. Sedangkan aturannya disebut ''[[Metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]''.    
 
 ====Tata Bahasa====
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]  
@@ -168,7 +168,7 @@ Senada dengan teori bahasa, maka jenis grammar yang terpenting adalah ''[[contex
 
 Context-free grammars adalah yang dipakai untuk membuat ''syntax'' dalam membangun suatu ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''. Formasi yang banyak digunakan adalah ''[[Backus – Naur Form (BNF)|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]]''.  
 
-Dalam project ini kita akan gunakan [[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]]. ''EBNF'' adalah keluarga notasi ''Metasyntax BNF'' untuk visualisasi Context-free_grammars.  
+Dalam project ini kita akan gunakan [[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] yang merupakan adalah keluarga notasi ''Metasyntax BNF'' untuk mengekspresikan (visualisasi) dari Context-free_grammars.  
 ```
 grammar = rule, newline;
 rule = lhs, [ ws ], "=", rhs, ";";
