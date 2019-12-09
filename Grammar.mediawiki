@@ -130,9 +130,11 @@ class SelectParser extends CstParser {
 }
 ```
 ====Visual Abstraction====
+Output akan berupa visual abstrak yang dikenal dengan istilah [[Abstract syntax tree (AST)|https://en.wikipedia.org/wiki/Abstract_syntax_tree]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png>|https://chetabahana.github.io/grammar/playground/]]
 
-
+Dalam ilmu komputer, Abstract syntax tree (AST), atau hanya syntax tree, adalah representasi pohon dari struktur sintaksis abstrak kode sumber yang ditulis dalam bahasa pemrograman. Setiap simpul pohon menunjukkan konstruksi yang terjadi dalam kode sumber.
 ==Konfigurasi==
 * [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]]
 * [[ES2015+ cheatsheet|https://devhints.io/es6]]
