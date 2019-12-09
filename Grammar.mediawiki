@@ -157,7 +157,7 @@ Contoh pada ''Diagram Grammar'' sebenarnya ''[[Tipe-Diagram#abstraction|penelusu
 
 Secara [[Tipe-Diagram#terminologi|terminologi]], bahasa dapat diuraikan dengan suatu prosedur berupa aturan yang terdiri dari dua bagian yang disebut dengan ''[[context-free languages|https://en.wikipedia.org/wiki/Context-free_language]]'' and ''[[regular languages|https://en.wikipedia.org/wiki/Regular_language]]''.   
 
-<br>Produk dari prosedur ini disebut dengan Tata bahasa (Grammar). Dalam [[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]] produk dari prosedur ini disebut dengan ''[[syntax|https://en.wikipedia.org/wiki/Metasyntax]]''.  
+<br>Produk dari prosedur ini disebut dengan Tata bahasa (Grammar). Dalam [[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]] produk dari prosedur ini disebut dengan ''[[syntax|https://en.wikipedia.org/wiki/Syntax]]''.  
 
 ====Tata Bahasa====
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]  
@@ -166,7 +166,7 @@ Tata bahasa (Grammar) adalah seperangkat aturan untuk dalam menata kata dalam ba
 
 Senada dengan teori bahasa, maka jenis grammar yang terpenting adalah ''[[context-free grammars|https://en.wikipedia.org/wiki/Context-free_grammar]]'' and ''[[regular grammars|https://en.wikipedia.org/wiki/Regular_grammar]]''.  
 
-Context-free grammars adalah yang dipakai untuk membuat syntax dalam membangun suatu ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''. Formasi yang banyak digunakan adalah ''[[Backus – Naur Form (BNF)|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]]''.  
+Context-free grammars adalah yang dipakai untuk membuat ''syntax'' dalam membangun suatu ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''. Formasi yang banyak digunakan adalah ''[[Backus – Naur Form (BNF)|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]]''.  
 
 [[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] adalah keluarga notasi ''[[metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]'' BNF, untuk visualisasi Context-free_grammars.  
 ```
