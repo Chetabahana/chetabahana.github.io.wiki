@@ -200,43 +200,6 @@ newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
 
-====Piramida Data====
-[[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
-
-Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]]
-```js
-├── lexer/
-│   ├── lexer1.md
-│   ├── lexer2.md
-│   ├── lexer3.md
-│   ├── lexer4.md
-│   ├── lexer5.md
-│   ├── lexer6.md
-│   ├── lexer7.md
-│   └── lexer8.md
-├── parser/
-│   ├── parser1.md
-│   ├── parser2.md
-│   ├── parser3.md
-│   ├── parser4.md
-│   ├── parser5.md
-│   ├── parser6.md
-│   ├── parser7.md
-│   └── parser8.md
-├── syntax/
-│   ├── syntax1.md
-│   ├── syntax2.md
-│   ├── syntax3.md
-│   ├── syntax4.md
-│   ├── syntax5.md
-│   ├── syntax6.md
-│   ├── syntax7.md
-│   └── syntax8.md
-├── lexer.md
-├── parser.md
-├── syntax.md
-└── tree.md
-```
 
 ===Custom API===
 * [[Creating Custom Parsing APIs|https://sap.github.io/chevrotain/docs/guide/custom_apis.html#grammar-validations]]
@@ -322,7 +285,43 @@ Pola ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dalam [[Gra
 <tr align="center"><td align="left">[[Syntax8|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 </table>
 
-====Customization====
+====Piramida Data====
+[[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
+
+Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]]
+```js
+├── lexer/
+│   ├── lexer1.md
+│   ├── lexer2.md
+│   ├── lexer3.md
+│   ├── lexer4.md
+│   ├── lexer5.md
+│   ├── lexer6.md
+│   ├── lexer7.md
+│   └── lexer8.md
+├── parser/
+│   ├── parser1.md
+│   ├── parser2.md
+│   ├── parser3.md
+│   ├── parser4.md
+│   ├── parser5.md
+│   ├── parser6.md
+│   ├── parser7.md
+│   └── parser8.md
+├── syntax/
+│   ├── syntax1.md
+│   ├── syntax2.md
+│   ├── syntax3.md
+│   ├── syntax4.md
+│   ├── syntax5.md
+│   ├── syntax6.md
+│   ├── syntax7.md
+│   └── syntax8.md
+├── lexer.md
+├── parser.md
+├── syntax.md
+└── tree.md
+```
 Berikutnya kita akan melakukan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]] ini dengan menggunakan  ''[[Channel|Diagram Channel]]''.  
 
 ==''Referensi''==
