@@ -135,6 +135,7 @@ Output akan berupa visual abstrak yang dikenal dengan istilah [[Abstract syntax 
 [[<img src=https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png>|https://chetabahana.github.io/grammar/playground/]]
 
 Dalam ilmu komputer, Abstract syntax tree (AST), atau hanya syntax tree, adalah [[representasi pohon|https://en.wikipedia.org/wiki/Parse_tree]] dari struktur ''[[sintaksis abstrak|https://en.wikipedia.org/wiki/Abstract_syntax]]'' dari [[kode sumber|https://en.wikipedia.org/wiki/Source_code]] yang ditulis dalam [[Grammar#language|bahasa pemrograman]]. Setiap simpul pohon menunjukkan konstruksi yang terjadi dalam kode sumber.
+
 ==Konfigurasi==
 * [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]]
 * [[ES2015+ cheatsheet|https://devhints.io/es6]]
@@ -151,8 +152,18 @@ Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke
 
 Contoh pada ''Diagram Grammar'' sebenarnya ''[[Tipe-Diagram#abstraction|penelusuran]]'' dilakukan menggunakan detail dari ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. Informasi ini ditunjukkan (tidak disembunyikan), tetapi ''[[Grammar#jalankan-parser|dikemas]]'' dan ''[[Grammar#visual-abstraction|diperlihatkan secara Abstrak]]'' dengan menggunakan diagram.
 
-====Grammar====
+====Bahasa====
+* [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
+
+Secara teori, bahasa dapat diuraikan dengan suatu prosedur yang terdiri dari dua bagian yang disebut dengan ''[[context-free languages|https://en.wikipedia.org/wiki/Context-free_language]]'' and ''[[regular languages|https://en.wikipedia.org/wiki/Regular_language]]''. 
+
+Dalam [[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]] prosedur ini disebut dengan syntax. 
+
+====Tata Bahasa====
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]
+
+Tata bahasa (Grammar) adalah seperangkat aturan untuk dalam menata kata dalam bahasa formal.
+Senada dengan teori bahasa, maka jenis grammar yang terpenting adalah ''[[context-free grammars|https://en.wikipedia.org/wiki/Context-free_grammar]]'' and ''[[regular grammars|https://en.wikipedia.org/wiki/Regular_grammar]]''. Context-free_grammar adalah jenis yang dipakai untuk membangun suatu ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]].
 
 [[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]] adalah keluarga notasi metasyntax [[BNF|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]], untuk visualisasi ''[[context-free grammar|https://en.wikipedia.org/wiki/Generative_grammar#Context-free_grammars]]''.
 ```
@@ -185,11 +196,6 @@ symbol = "~" | "`" | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "-" | "+"
 newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
-
-====Language====
-* [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]
-
-[[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]]
 
 ====Piramida Data====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
