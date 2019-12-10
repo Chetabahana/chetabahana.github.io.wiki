@@ -250,7 +250,7 @@ Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chev
 ===Implementasi===
 Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]]. Proses yang dilakukan antara lain:
 
-* Konversi ''[[Grammar#parser|Syntatic parsing]]'' via ''treebank'' guna ''[[Grammar#code-generation|code generation]]'' algoritma pola kerja
+* Konversi ''[[Grammar#parser|Syntatic parsing]]'' via ''[[treebank|https://en.wikipedia.org/wiki/Treebank]]'' guna ''[[Grammar#code-generation|code generation]]'' dari algoritma ''Pola Kerja''
 * Analisa ''[[morpologi|https://id.wikipedia.org/wiki/Morfologi]]'', ''[[metonymy|https://en.wikipedia.org/wiki/Metonymy]]'', dan ''[[semantic|https://en.wikipedia.org/wiki/Semantics]]'' untuk ekstrak informasi dan deteksi relation
 
 ====Pewarisan====
