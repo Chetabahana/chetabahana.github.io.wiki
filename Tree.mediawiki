@@ -28,6 +28,15 @@ var schema = buildSchema(`
 `);
 
 ```
+Update:
+```js
+query($channel_id: ID!) {
+ channel(id: $channel_id) {
+   id
+ }
+}
+```
+
 ====Resolver====
 * [[How to return list of files in directory using GraphQL query?|https://stackoverflow.com/questions/58781369/how-to-return-list-of-files-in-directory-using-graphql-query]]
 
