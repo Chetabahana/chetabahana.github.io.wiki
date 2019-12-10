@@ -248,7 +248,11 @@ Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chev
 [[VRML|https://en.wikipedia.org/wiki/VRML]] (Virtual Reality Modeling Language, diucapkan vermal atau dengan inisialnya, awalnya — sebelum 1995 — dikenal sebagai Virtual Reality Markup Language) adalah format file standar untuk mewakili [[grafik vektor|https://en.wikipedia.org/wiki/Vector_graphics]] interaktif [[3-dimensi (3D)|https://en.wikipedia.org/wiki/3-D_computer_graphics]], yang dirancang khusus dengan World Wide Web. Saat ini VRML akan digantikan oleh [[X3D|https://en.wikipedia.org/wiki/X3D]].
 
 ===Implementasi===
-Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]]
+Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]]. Proses yang dilakukan antara lain:
+
+* Konversi ''[[Grammar#parser|Syntatic parsing]]'' kedalam treebank guna menyusun ''[[Grammar#code-generation|code generation]] dari algoritma pola kerja
+* Analisa ''[[morpologi|https://id.wikipedia.org/wiki/Morfologi]]'', ''[[metonymy|https://en.wikipedia.org/wiki/Metonymy]]'', dan ''[[semantic|]] untuk mengekstrak informasi dan mendeteksi relation
+
 ====Pewarisan====
 * [[What is polymorphism in Javascript?|https://stackoverflow.com/a/40816947/4058484]]
 Polymorphic dapat berarti banyak bentuk, yaitu kita dapat menimpa (override) suatu method, yang berasal dari parent class (super class) dimana object tersebut diturunkan, sehingga memiliki kelakuan yang berbeda. 
