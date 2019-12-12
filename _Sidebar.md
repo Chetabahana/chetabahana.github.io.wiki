@@ -11,9 +11,9 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
 * [Konsep Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki)
 * [Project Tutorial](https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki)
 * [Cloud Site API](https://github.com/MarketLeader/Cloud-Site-API/wiki)
-* [Cloud-Tasks-API](https://github.com/MarketLeader/Cloud-Tasks-API/wiki)
 * [Google Ads API](https://github.com/MarketLeader/Google-Ads-API/wiki)
-* [Google Trends API](https://github.com/MarketLeader/Google-Trends-API/wiki)
+* [Cloud-Tasks-API](https://github.com/MarketLeader/Cloud-Tasks-API/wiki)
+* [Google Trend API](https://github.com/MarketLeader/Google-Trend-API/wiki)
 * [Optimasi Chetabahana](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
 
 ### Daftar Isi
