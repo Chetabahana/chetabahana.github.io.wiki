@@ -34,7 +34,7 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 [[Tipe-Diagram#encapsulation|Prinsip dasar]] Enkapsulasi dari suatu [[object|https://en.wikipedia.org/wiki/Object_(computer_science)]] adalah sbb:
 # [[Tipe-diagram#oops|Pemrograman berorientasi objek]] lebih dari sekadar kelas dan objek, ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek.
 # Sangat penting untuk memahami ini, menggunakan [[Sequence#class|suatu class]] untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
-[[<img src=https://user-images.githubusercontent.com/36441664/69991906-29858b80-157b-11ea-9210-dfac92db694e.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 
 Enkapsulasi menekankan pada antarmuka suatu [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]], atau dengan kata lain bagaimana menggunakan objek kelas tertentu.    
 
@@ -255,6 +255,8 @@ Guna mendukung [[Sequence#pewarisan|pewarisan]] maka perlu diatur ''[[identifika
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas):
 # [[Sequence#instantiate|Interaksi]] ''<code>Fix Output</code>'' memiliki 2 (dua) koneksi ''[[paralel|https://github.com/chetabahana/flowchart#parallel-1]]''. Dengan demikian identifikasi dari setiap ''[[Property|https://en.wikipedia.org/wiki/Property_(programming)]]'' yang terkait disetel dengan 2 (dua) item yang dipisahkan dengan tanda koma <code>(,)</code>.
 # Sesuai bagan [[Flowchart]], ''<code>Object6</code>'' mempunyai karakter ''<code>Fix Output</code>''. Oleh karenanya identifikasi disetel paralel pada setiap item untuk ''2 (dua) Sub Property'': ''<code>Property6(1)</code>'' dan ''<code>Property6(2)</code>''.
+
+[[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
 
 ====Formasi Data====
 Proses [[Sequence#pewarisan|pewarisan]] dari Diagram Sequence dilakukan dengan formasi data seperti berikut ini:
