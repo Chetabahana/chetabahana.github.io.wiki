@@ -187,9 +187,7 @@ export function Prototypes() { // <- module AND prototype code (public)
 } // <- prototype code (public)
 const anotherPrivateHello = 'hello'; // <- module code (private)
 export const anotherPublicHello = 'hello'; // <- module code (public)
-
 ```
-
 
 ===Pengelola===
 ====Paket NPM====
@@ -232,6 +230,8 @@ Instalasi [[node_modules|https://github.com/chetabahana/tree/tree/gh-pages/node_
 [[<img src=https://user-images.githubusercontent.com/36441664/70690599-915d7400-1ce9-11ea-8f87-f09a9154d4e8.png>|https://medium.com/@jeffrey.allen.lewis/the-ultimate-2018-webpack-4-and-babel-setup-guide-npm-yarn-dependencies-compared-entry-points-866b577da6a]]
 
 ==Pengembangan==
+Tujuan utama dari penelusuran yang akan dilakukan adalah mendapatkan data turunan yang dapat menunjang data yang sudah ada. Object, class dan metode yang sudah diuraikan di atas adalah hanya merupakan bagian dari perangkat berupa ''[[Tipe-Diagram#skema|Skema]]'' yang digunakan untuk meraih tujuan ini.
+
 ===Struktur===
 
 ====Hirarki====
@@ -242,11 +242,9 @@ Instalasi [[node_modules|https://github.com/chetabahana/tree/tree/gh-pages/node_
 
 ====Piramida====
 
-Tujuan utama dari penelusuran yang akan dilakukan adalah mendapatkan data turunan yang dapat menunjang data yang sudah ada. Object, class dan metode yang sudah diuraikan di atas adalah hanya merupakan bagian dari perangkat berupa ''[[Tipe-Diagram#skema|Skema]]'' yang digunakan untuk meraih tujuan ini.
+Hasil yang diharapkan akan berupa piramida data dengan formasi ''[[Bagan-Json]]'' berikut ''[[Tipe-Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk diimplementasikan kedalam tujuan yang lebih spesifik.
 
 [[Bagan-Json|<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>]]
-
-Hasil yang diharapkan akan berupa piramida data dengan formasi ''[[Bagan-Json]]'' berikut ''[[Tipe-Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk diimplementasikan kedalam tujuan yang lebih spesifik.
 
 Untuk project ini tujuan akhir dari penelusuran adalah menentukan metoda ''[[Tipe-Diagram#cicd|CI/CD]]'' yang paling efisien dalam melaksanakan [[Tipe-Diagram#optimasi|Optimasi]]. 
 
