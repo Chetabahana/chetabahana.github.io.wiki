@@ -26,7 +26,9 @@ Keuntungan pemograman dengan menggunakan Polymorphism, yaitu :
 # Dapat membuat super kelas yang hanya mendefinisikan behaviuor namun tidak memberikan implementasi dari metode-metode yang ada. Hal ini berguna jika ingin membuat template kelas, kelas ini disebut kelas abstrak karena behaviournya masih abstrak dan belum diimplementasikan.
 # Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang sudah ada, sehingga tidak perlu menuliskan code dari nol ataupun mengulangnya, namun tetap bisa menambahkan attribute dan atau method unik dari class itu sendiri. Dalam konsep yang lebih umum sering kali polymorphism disebut dalam istilah satu interface banyak aksi.
 
-===Jenjang===
+====Jenjang====
+
+===Konsep===
 ====Pola====
 [[<img src=https://user-images.githubusercontent.com/36441664/70094284-c9fbae80-1654-11ea-956b-93381399cd2d.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]
 ====Hirarki====
