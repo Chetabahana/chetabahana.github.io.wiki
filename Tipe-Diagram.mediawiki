@@ -119,18 +119,16 @@ Prosedur dalam pemrograman berorientasi objek dikenal sebagai metode; variabel j
 ==Konfigurasi==
 Pada bagian ini kita akan bahas konfigurasi berdasarkan [[Tipe-Diagram#metode-oops|Metode OOPs]].
 ===Modul===
+Prinsip yang disarankan [[Tipe-Diagram#metode-oops|Metode OOPs]] sesuai paradigma pemrograman adalah sbb:
+# Perluas fungsionalitas kelas setiap kali Anda mendapatkan kesempatan untuk menyelesaikan analisis kompleks menggunakan pewarisan. Ubah mereka menjadi skrip yang dapat dieksekusi dan letakkan di dalam modul kecil. 
+# Bangun kebiasaan memodulasi pekerjaan Anda sehingga dapat dengan mudah digunakan kembali dan diperluas oleh siapa saja, di mana saja.  
+
 Pengertian dari modul:
 * standar atau satuan pengukur
 * satuan standar yang bersama-sama dengan yang lain digunakan secara bersama
 * satuan bebas yang merupakan bagian dari struktur keseluruhan
 * komponen dari suatu sistem yang berdiri sendiri, tetapi menunjang program dari sistem itu
 * unit kecil dari satu sistem yang dapat beroperasi sendiri
-
-====Prinsip====
-Prinsip yang disarankan [[Tipe-Diagram#metode-oops|Metode OOPs]] sesuai paradigma pemrograman adalah sbb:
-* Perluas fungsionalitas kelas setiap kali Anda mendapatkan kesempatan untuk menyelesaikan analisis kompleks menggunakan pewarisan. Ubah mereka menjadi skrip yang dapat dieksekusi dan letakkan di dalam modul kecil. 
-
-* Bangun kebiasaan memodulasi pekerjaan Anda sehingga dapat dengan mudah digunakan kembali dan diperluas oleh siapa saja, di mana saja.
 
 ====Node.js====
 [[Node.js|https://en.wikipedia.org/wiki/Node.js]] adalah salah satu bahasa pemrograman yang memungkinkan pembuatan Web Server dan alat jaringan menggunakan JavaScript dan kumpulan [[Tipe-Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.  
@@ -164,15 +162,6 @@ Fungsi Node.js adalah ''[[non-pemblokiran|https://en.wikipedia.org/wiki/Node.js#
 ├── css/
 └── 
 ```
-
-===Pengelola===
-====Paket NPM====
-* [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
-* [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
-[[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah salah satu [[pengelola paket|https://en.wikipedia.org/wiki/List_of_software_package_management_systems]] yang berbasis [[modul|https://github.com/chetabahana/tree/tree/master/deps/npm/node_modules]]. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Tipe-Diagram#Nodejs|Node.js]].
-<br /><br />
-[[<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>|https://www.npmjs.com/]]
-
 ====Module & Class====
 * [[Classes vs modules in nodejs|https://stackoverflow.com/questions/46493808/classes-vs-modules-in-nodejs]]
 
@@ -200,6 +189,15 @@ const anotherPrivateHello = 'hello'; // <- module code (private)
 export const anotherPublicHello = 'hello'; // <- module code (public)
 
 ```
+
+
+===Pengelola===
+====Paket NPM====
+* [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
+* [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
+[[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah salah satu [[pengelola paket|https://en.wikipedia.org/wiki/List_of_software_package_management_systems]] yang berbasis [[modul|https://github.com/chetabahana/tree/tree/master/deps/npm/node_modules]]. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Tipe-Diagram#Nodejs|Node.js]].
+<br /><br />
+[[<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>|https://www.npmjs.com/]]
 
 ====Scripts Field Handle====
 * [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
