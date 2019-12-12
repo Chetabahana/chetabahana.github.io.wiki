@@ -117,14 +117,15 @@ Prosedur dalam pemrograman berorientasi objek dikenal sebagai metode; variabel j
 # Metode instance - milik objek individual, dan memiliki akses ke variabel instan untuk objek spesifik yang dipanggil, input, dan variabel kelas
 
 ==Konfigurasi==
-Pada bagian ini kita akan bahas konfigurasi berdasarkan [[Tipe-Diagram#metode-oops|Metode OOPs]].
-===Modul===
+Pada bagian ini kita akan bahas konfigurasi berdasarkan [[Tipe-Diagram#metode-oops|Metode OOPs]].  
+
 Prinsip yang disarankan [[Tipe-Diagram#metode-oops|Metode OOPs]] sesuai paradigma pemrograman adalah sbb:
 # Perluas fungsionalitas kelas setiap kali Anda mendapatkan kesempatan untuk menyelesaikan analisis kompleks menggunakan pewarisan. Ubah mereka menjadi skrip yang dapat dieksekusi dan letakkan di dalam modul kecil. 
 # Bangun kebiasaan memodulasi pekerjaan Anda sehingga dapat dengan mudah digunakan kembali dan diperluas oleh siapa saja, di mana saja.  
 
+===Modul===
 Pengertian dari modul:  
-<br><br>
+
 * standar atau satuan pengukur
 * satuan standar yang bersama-sama dengan yang lain digunakan secara bersama
 * satuan bebas yang merupakan bagian dari struktur keseluruhan
