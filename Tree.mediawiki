@@ -106,8 +106,12 @@ var dom, node, root, tree = {
 * [[Call a React component method from outside|https://src-bin.com/en/q/1e25eb6]]
 * [[Calling a React component's methods from outside of React with Demo|https://gist.github.com/primaryobjects/64734b8fe3f54aa637f444c95f061eed]]
 ==Konfigurasi==
+* [[Babel Loader: webpack 4.x + babel-loader 8.x + babel 7.x|https://github.com/babel/babel-loader]]
+* [[SyntaxError: 'import' and 'export' may appear only with 'sourceType: module'|https://stackoverflow.com/a/40029232/4058484]]
 
-Instalasi [[node_modules|https://github.com/chetabahana/tree/tree/gh-pages/node_modules]] dilakukan via [[package.json|https://github.com/chetabahana/scenetree/blob/gh-pages/package.json]].
+Instalasi [[node_modules|https://github.com/chetabahana/tree/tree/gh-pages/node_modules]] dilakukan via [[package.json|https://github.com/chetabahana/scenetree/blob/gh-pages/package.json]]. Jika Anda temukan [[SyntaxError:'sourceType: module'|https://stackoverflow.com/a/40029232/4058484]], salah satu solusinya gunakan setup [[Webpack 4 + Babel 7|https://medium.com/@jeffrey.allen.lewis/the-ultimate-2018-webpack-4-and-babel-setup-guide-npm-yarn-dependencies-compared-entry-points-866b577da6a]].
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70690599-915d7400-1ce9-11ea-8f87-f09a9154d4e8.png>|https://medium.com/@jeffrey.allen.lewis/the-ultimate-2018-webpack-4-and-babel-setup-guide-npm-yarn-dependencies-compared-entry-points-866b577da6a]]
 
 ===File===
 
