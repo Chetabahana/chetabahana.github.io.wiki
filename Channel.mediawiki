@@ -76,7 +76,7 @@ Kita kembali lagi pada analogi object dalam kehidupan sehari hari, saya ambil co
 
 Kemudian Child-nya adalah PC dg property (mouse, mother board, keyboard) dan Smartphone dg property (sim card, camera, touchscreen). Nah, Class Barang Elektronik dapat menurunkan property-nya (merek, harga, OS) kepada Class PC dan Smartphone, sehingga Class Child tidak perlu lagi membuat property yang sama secara berulang-ulang.  
 ===Pewarisan===
-Sebenarnya inheritance sudah dibahas di bab sebelumnya di karakteristik OOP, namun disin saya akan menjelaskan sekaligus memberi contoh program inheritance.  
+Sebenarnya inheritance sudah dibahas di bab sebelumnya di karakteristik OOP, namun disini saya akan menjelaskan sekaligus memberi contoh jenis warisan dalam proses inheritance.  
 
 Inheritance  adalah kemampuan untuk menciptakan sebuah kelas baru dari kelas yang ada . Anda dapat menambahkan perangkat tambahan untuk kelas yang ada tanpa memodifikasi kelas yang asli  dengan  menciptakan kelas baru yang mewarisi dari kelas yang ada.  
 
