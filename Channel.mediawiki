@@ -79,14 +79,26 @@ Inheritance  adalah kemampuan untuk menciptakan sebuah kelas baru dari kelas yan
 
 Anda dapat menambahkan atau memodifikasi variabel kelas dan metode. Misalnya, setiap bentuk yang Anda buat diwariskan dari, atau berasal dari, kelas Formulir yang sudah ada.  
 
-Kelas yang asli dikenal sebagai kelas dasar, superclass, atau kelas induk. Kelas yang diwarisi disebut subclass, kelas turunan, atau kelas anak. Tentu saja, kelas baru dapat mewarisi dari subclass – subclass yang menjadi superclass.  
-[[<img src=https://user-images.githubusercontent.com/36441664/70811387-16cf4a00-1df8-11ea-83a3-6832a56ce1c6.png>|https://user-images.githubusercontent.com/36441664/70811387-16cf4a00-1df8-11ea-83a3-6832a56ce1c6.png]]
+Kelas yang asli dikenal sebagai kelas dasar, superclass, atau kelas induk. Kelas yang diwarisi disebut subclass, kelas turunan, atau kelas anak. Tentu saja, kelas baru dapat mewarisi dari subclass – subclass yang menjadi superclass.   
 
 Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung metode yang unik untuk kelas turunan. di warisan, biasanya kelas pergi dari umum ke yang lebih spesifik 
+
+Metode OOP mendukung enam jenis warisan seperti digambarkan di bawah ini:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70811387-16cf4a00-1df8-11ea-83a3-6832a56ce1c6.png>|https://user-images.githubusercontent.com/36441664/70811387-16cf4a00-1df8-11ea-83a3-6832a56ce1c6.png]]
+
 ====Single====
+Dalam warisan ini, kelas turunan dibuat dari kelas basis tunggal.
+
+Dalam contoh yang diberikan, Kelas A adalah kelas induk dan Kelas B adalah kelas anak karena Kelas B mewarisi fitur dan perilaku kelas induk A.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png>|https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png]]
 
 ====Multi-level====
+Dalam warisan ini, kelas turunan dibuat dari kelas turunan lainnya.
+
+Dalam contoh yang diberikan, kelas c mewarisi sifat dan perilaku kelas B dan kelas B mewarisi sifat dan perilaku kelas B. Jadi, di sini A adalah kelas induk B dan kelas B adalah kelas induk C. Jadi, di sini kelas C secara implisit mewarisi sifat-sifat dan perilaku kelas A bersama dengan Kelas B yaitu ada multitingkat warisan.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png>|https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png]]
 
 ====Multiple====
@@ -94,12 +106,22 @@ Dalam [[Multiple|https://en.wikipedia.org/wiki/Multiple_inheritance]] ini, kelas
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png>|https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png]]
 ====Multipath====
+Dalam warisan ini, kelas turunan dibuat dari kelas turunan lain dan kelas dasar yang sama dari kelas turunan lainnya.
+
+Dalam contoh yang diberikan, kelas D mewarisi sifat dan perilaku kelas C dan kelas B serta Kelas A. Baik kelas C dan kelas B mewarisi Kelas A. Jadi, Kelas A adalah induk untuk Kelas B dan Kelas C juga. sebagai Kelas D. Jadi membuatnya menjadi warisan Multipath.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70811531-54cc6e00-1df8-11ea-8da1-178c3cae689b.png>|https://user-images.githubusercontent.com/36441664/70811531-54cc6e00-1df8-11ea-8da1-178c3cae689b.png]]
 
 ====Hierarchical====
+Dalam warisan ini, lebih dari satu kelas turunan dibuat dari kelas dasar tunggal dan kelas anak lebih lanjut bertindak sebagai kelas induk untuk lebih dari satu kelas anak.
+
+Dalam contoh yang diberikan, kelas A memiliki dua anak kelas B dan kelas D. Selanjutnya, kelas B dan kelas C keduanya memiliki dua anak - kelas D dan E; kelas F dan G masing-masing.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70811553-5f870300-1df8-11ea-950a-1fd099a7e98f.png>|https://user-images.githubusercontent.com/36441664/70811553-5f870300-1df8-11ea-950a-1fd099a7e98f.png]]
 
 ====Hybrid====
+This is combination of more than one inheritance. Hence, it may be a combination of Multilevel and Multiple inheritance or Hierarchical and Multilevel inheritance or Hierarchical and Multipath inheritance or Hierarchical, Multilevel and Multiple inheritance.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png>|https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png]]
 ===Collections===
 ====Basic====
