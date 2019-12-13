@@ -95,9 +95,9 @@ Dalam contoh yang diberikan, Kelas A adalah kelas induk dan Kelas B adalah kelas
 [[<img src=https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png>|https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png]]
 
 ====Multi-level====
-Dalam warisan ini, kelas turunan dibuat dari kelas turunan lainnya.
+Dalam warisan ini, kelas turunan dibuat dari kelas turunan lainnya. Dalam contoh yang diberikan, kelas c mewarisi sifat dan perilaku kelas B dan kelas B mewarisi sifat dan perilaku kelas B.  
 
-Dalam contoh yang diberikan, kelas c mewarisi sifat dan perilaku kelas B dan kelas B mewarisi sifat dan perilaku kelas B. Jadi, di sini A adalah kelas induk B dan kelas B adalah kelas induk C. Jadi, di sini kelas C secara implisit mewarisi sifat-sifat dan perilaku kelas A bersama dengan Kelas B yaitu ada multitingkat warisan.
+Jadi, di sini A adalah kelas induk B dan kelas B adalah kelas induk C. Jadi, di sini kelas C secara implisit mewarisi sifat-sifat dan perilaku kelas A bersama dengan Kelas B yaitu ada multitingkat warisan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png>|https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png]]
 
