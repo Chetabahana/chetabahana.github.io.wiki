@@ -80,20 +80,26 @@ Inheritance  adalah kemampuan untuk menciptakan sebuah kelas baru dari kelas yan
 Anda dapat menambahkan atau memodifikasi variabel kelas dan metode. Misalnya, setiap bentuk yang Anda buat diwariskan dari, atau berasal dari, kelas Formulir yang sudah ada.  
 
 Kelas yang asli dikenal sebagai kelas dasar, superclass, atau kelas induk. Kelas yang diwarisi disebut subclass, kelas turunan, atau kelas anak. Tentu saja, kelas baru dapat mewarisi dari subclass – subclass yang menjadi superclass.  
-[[<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#inheritance]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70811387-16cf4a00-1df8-11ea-83a3-6832a56ce1c6.png>|https://user-images.githubusercontent.com/36441664/70811387-16cf4a00-1df8-11ea-83a3-6832a56ce1c6.png]]
 
 Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung metode yang unik untuk kelas turunan. di warisan, biasanya kelas pergi dari umum ke yang lebih spesifik 
 ====Single====
+[[<img src=https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png>|https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png]]
 
 ====Multi-level====
+[[<img src=https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png>|https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png]]
 
 ====Multiple====
 Dalam [[Multiple|https://en.wikipedia.org/wiki/Multiple_inheritance]] ini, kelas turunan dibuat dari lebih dari satu kelas dasar. Dalam contoh ini kelas c mewarisi sifat dan perilaku kelas B dan kelas A pada tingkat yang sama. Jadi, di sini A dan Kelas B keduanya adalah kelas induk untuk Kelas C.
+[[<img src=https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png>|https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png]]
 ====Multipath====
+[[<img src=https://user-images.githubusercontent.com/36441664/70811531-54cc6e00-1df8-11ea-8da1-178c3cae689b.png>|https://user-images.githubusercontent.com/36441664/70811531-54cc6e00-1df8-11ea-8da1-178c3cae689b.png]]
 
 ====Hierarchical====
+[[<img src=https://user-images.githubusercontent.com/36441664/70811553-5f870300-1df8-11ea-950a-1fd099a7e98f.png>|https://user-images.githubusercontent.com/36441664/70811553-5f870300-1df8-11ea-950a-1fd099a7e98f.png]]
 
 ====Hybrid====
+[[<img src=https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png>|https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png]]
 ===Collections===
 ====Basic====
 Tujuan sebenarnya dari inheritance  Anda mungkin perlu untuk menggunakan kembali atau  mendapatkan fungsi dari satu kelas atau objek bila Anda memiliki situasi lain yang serupa.
