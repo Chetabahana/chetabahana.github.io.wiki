@@ -70,6 +70,10 @@ Dalam bahasa pemrograman dimungkinkan untuk mendaftarkan banyak base class pada 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70758873-eabfb480-1d76-11ea-844d-eab5dd796365.png>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]
 ====Visibility====
+Saat menulis kode untuk sebuah kelas turunan, Anda dapat referensi semua publik dan dilindungi anggota data dan metode dari kelas dasar. Jika Anda ingin diturunkan kelas untuk memiliki implementasi yang berbeda untuk metode dasar kelas, Anda harus menulis metode di kelas turunan yang menimpa metode dasar kelas.  
+
+Di masa lalu Anda telah menggunakan kata kunci publik dan swasta. Anda juga dapat mendeklarasikan elemen dengan kata kunci yang dilindungi, yang menentukan bahwa elemen dapat diakses hanya dalam kelasnya sendiri atau kelas turunan dari kelas tersebut.
+
 {|class="wikitable"
 |- style="background:#ccc;"
 ! Base class visibility
