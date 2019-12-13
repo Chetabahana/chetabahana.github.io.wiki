@@ -68,6 +68,7 @@ Hal ini dilakukan untuk menghindari terjadinya duplikasi content atau untuk mema
 
 ===Pewarisan===
 Sebenarnya inheritance sudah dibahas di bab sebelumnya di karakteristik OOP, namun disin saya akan menjelaskan sekaligus memberi contoh program inheritance.
+[[<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#inheritance]]
 
 Inheritance  adalah kemampuan untuk menciptakan sebuah kelas baru dari kelas yang ada . Anda dapat menambahkan perangkat tambahan untuk kelas yang ada tanpa memodifikasi kelas yang asli  dengan  menciptakan kelas baru yang mewarisi dari kelas yang ada.  
 
@@ -87,7 +88,7 @@ Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung 
 ====Multi-level====
 
 ====Multiple====
-
+Dalam [[Multiple|https://en.wikipedia.org/wiki/Multiple_inheritance]] ini, kelas turunan dibuat dari lebih dari satu kelas dasar. Dalam contoh ini kelas c mewarisi sifat dan perilaku kelas B dan kelas A pada tingkat yang sama. Jadi, di sini A dan Kelas B keduanya adalah kelas induk untuk Kelas C.
 ====Multipath====
 
 ====Hierarchical====
@@ -96,8 +97,6 @@ Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung 
 ===Collections===
 ====Basic====
 Tujuan sebenarnya dari inheritance  Anda mungkin perlu untuk menggunakan kembali atau  mendapatkan fungsi dari satu kelas atau objek bila Anda memiliki situasi lain yang serupa.
-
-Dari sana Anda dapat menambahkan fungsionalitas untuk bentuk baru Anda sendiri. Kelas-kelas lain yang Anda miliki kembali beberapa kali adalah kelas Button dan kelas TextBox.  
 
 Konsep single inheritance hanya memperbolehkan suatu sublass mempunyai satu parent class. Dengan konsep single inheritance ini, masalah pewarisan akan dapat diamati dengan mudah.  
 
