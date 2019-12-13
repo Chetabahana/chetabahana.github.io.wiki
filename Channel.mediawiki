@@ -98,41 +98,6 @@ Dalam konsep dasar inheritance dikatakan bahwa suatu subclass adalah tidak lain 
 Dalam bahasa pemrograman dimungkinkan untuk mendaftarkan banyak base class pada satu derived class. Cara penulisanya sama seperti kita mendaftarkan satu base class pada satu derived class.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70758873-eabfb480-1d76-11ea-844d-eab5dd796365.png>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]
-====Visibility====
-Saat menulis kode untuk sebuah kelas turunan, Anda dapat referensi semua publik dan dilindungi anggota data dan metode dari kelas dasar. Jika Anda ingin diturunkan kelas untuk memiliki implementasi yang berbeda untuk metode dasar kelas, Anda harus menulis metode di kelas turunan yang menimpa metode dasar kelas.  
-
-Di masa lalu Anda telah menggunakan kata kunci publik dan swasta. Anda juga dapat mendeklarasikan elemen dengan kata kunci yang dilindungi, yang menentukan bahwa elemen dapat diakses hanya dalam kelasnya sendiri atau kelas turunan dari kelas tersebut.
-
-{|class="wikitable"
-|- style="background:#ccc;"
-! Base class visibility
-! colspan=3|Derived class visibility
-|- style="background:#ccc;"
-! 
-! Public derivation
-! Private derivation
-! Protected derivation
-|-
-| style="vertical-align:top;"|
-*Private →
-*Protected →
-*Public →
-| style="vertical-align:top;"|
-*Not inherited
-*Protected
-*Public
-| style="vertical-align:top;"|
-*Not inherited
-*Private
-*Private
-| style="vertical-align:top;"|
-*Not inherited
-*Protected
-*Protected
-|}
-
-
-Tidak semua property dan method dapat diturunkan, hanya property dan method dengan hak akses Protected-lah yang dapat diturunkan, tidak termasuk Public dan Private.
 ===Collections===
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Channel#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
