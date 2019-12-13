@@ -48,8 +48,7 @@ Keuntungan pemograman dengan menggunakan Polymorphism, yaitu :
 [[<img src=https://user-images.githubusercontent.com/36441664/70758842-d380c700-1d76-11ea-86a3-01c6c164e810.png>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]
 ====Interface====
 [[<img src=https://user-images.githubusercontent.com/36441664/70758873-eabfb480-1d76-11ea-844d-eab5dd796365.png>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]
-
-
+====Visibility====
 {|class="wikitable"
 |- style="background:#ccc;"
 ! Base class visibility
@@ -61,6 +60,23 @@ Keuntungan pemograman dengan menggunakan Polymorphism, yaitu :
 ! Protected derivation
 |-
 | style="vertical-align:top;"|
+*Private →
+*Protected →
+*Public →
+| style="vertical-align:top;"|
+*Not inherited
+*Protected
+*Public
+| style="vertical-align:top;"|
+*Not inherited
+*Private
+*Private
+| style="vertical-align:top;"|
+*Not inherited
+*Protected
+*Protected
+|}
+
 ===Collections===
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Channel#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
