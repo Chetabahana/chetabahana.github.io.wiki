@@ -41,8 +41,18 @@ Keuntungan pemograman dengan menggunakan Polymorphism, yaitu :
 ====Jenjang====
 [[<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png  width=400 align=center>|https://en.wikipedia.org/wiki/Spinneret]]
 ==Pengembangan==
+Inheritance merupakan sebuah konsep memrograman OOP dimana sebuah Class dapat menurunkan property dan method yang dimilikinya kepada Class lain/Class turunan. Hal ini dilakukan untuk menghindari terjadinya duplikasi content atau untuk memanfaatkan satu content/fungsi untuk banyak Class.  
+
 
 ===Pewarisan===
+Konsep inheritance ini membuat Class lebih terstruktur. Class yang diturunkan dinamakan Parent Class (induk) sedangkan Class yang menerima turunan disebut Child Class (anak).  
+
+Kita kembali lagi pada analogi object dalam kehidupan sehari hari, saya ambil contoh parent-nya adalah Barang Elekronik, dalam Class Barang Elekronik itu memiliki property (merek, harga, OS).  
+
+Kemudian Child-nya adalah PC dg property (mouse, mother board, keyboard) dan Smartphone dg property (sim card, camera, touchscreen). Nah, Class Barang Elektronik dapat menurunkan property-nya (merek, harga, OS) kepada Class PC dan Smartphone, sehingga Class Child tidak perlu lagi membuat property yang sama secara berulang-ulang.  
+
+Tidak semua property dan method dapat diturunkan, hanya property dan method dengan hak akses Protected-lah yang dapat diturunkan, tidak termasuk Public dan Private.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#inheritance]]
 ====Basic====
 [[<img src=https://user-images.githubusercontent.com/36441664/70758842-d380c700-1d76-11ea-86a3-01c6c164e810.png>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]
