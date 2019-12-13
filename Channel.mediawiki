@@ -18,9 +18,9 @@ Pada bagian ini kita akan mebahas fungsi dari Diagram Channel yang merupakan pew
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Channel#identifikasi|24 class]]''
 
 ====Prinsip====
-Polimorfism merupakan penurunan terhadap objek yang sama namun berbeda kelas tergantung letak objek tersebut pada jenjang pewarisan.
+[[Tipe-Diagram#polymorphism|Polimorfism]] merupakan penurunan terhadap objek yang sama namun berbeda kelas tergantung letak objek tersebut pada jenjang ''[[Grammar#pewarisan|pewarisan]''.
 
-Metode ini digunakan untuk memutuskan method mana yang akan diterapkan ke hierarki kelas sehingga memungkinkan pemisahan masalah secara lebih spesifik.
+Metode ini digunakan untuk memutuskan metode mana yang akan diterapkan ke hierarki kelas sehingga memungkinkan pemisahan masalah secara lebih spesifik.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
 
@@ -52,7 +52,7 @@ Berikut model diagram yang akan digunakan untuk ''[[visualisasi|https://chetabah
 Pada bagan  ini, Kelas dasar adalah ''Form'' dan ''Form1,2,3'' adalah kelas turunan yang telah mewarisi hubungan dengan kelas dasar.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]
-''Form1,2,3'' disini merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Grammar#pewarisan|Proses Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''Model1,2,3,4'' adalah pemisahan dari bentuk kelas (''model'') terhadap ''property'' dan ''method'' yang dimilikinya. 
+''Form1,2,3'' disini merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Grammar#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''Model1,2,3,4'' adalah pemisahan dari bentuk kelas (''model'') terhadap ''property'' dan ''method'' yang dimilikinya. 
 
 ====Hirarki====
 [[<img src=https://user-images.githubusercontent.com/36441664/70099582-cd496700-1661-11ea-8f0d-ea8e1cd7c311.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]
