@@ -10,7 +10,15 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Demo: [[Test Page|https://chetabahana.github.io/channel/samples/entityRelationship.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=4]]
 
 ===Konsep===
+Pada bagian ini kita akan mebahas fungsi dari Diagram Channel yang merupakan pewarisan dari Diagram Grammar, dimana Diagram Grammar adalah pewarisan dari Diagram Sequence. 
+
+Untuk memudahkan dalam visualisasi proses yang sudah dilakukan sampai ke tahap ini dapat digambarkan seperti jaring laba2 seperti berikut ini.
 [[<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png  width=400 align=center>|https://en.wikipedia.org/wiki/Spinneret]]
+Dengan Diagram Sequence penelusuran dilakukan sesuai urutan pola, sedangkan Diagram Grammar penelusuran dilakukan terhadap struktur jaring yang membentuk pola.  
+
+Detil dari struktur ini terdiri dari bagian (net) atau kita sebut saja sebagai ''Channel'' (lihat gambar). Dengan kata lain ''Channel'' adalah bagian yang diletakkan di setiap struktur (''Grammar'') saat mengitari pola.  
+
+Dengam Diagram Channel maka kita akan melanjutkan proses penelusuran terhadap bagian ini.
 ====Pola====
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang didefinisikan di bawah ini
