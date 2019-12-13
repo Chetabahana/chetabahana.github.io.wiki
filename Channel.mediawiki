@@ -54,8 +54,14 @@ Kemudian Child-nya adalah PC dg property (mouse, mother board, keyboard) dan Sma
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#inheritance]]
 ====Basic====
+Konsep single inheritance
+hanya memperbolehkan suatu sublass mempunyai satu parent class. Dengan konsep single inheritance ini, masalah pewarisan akan dapat diamati dengan mudah.  
+
+Dalam konsep dasar inheritance dikatakan bahwa suatu subclass adalah tidak lain hanya memperluas (extend) parent class-nya. 
 [[<img src=https://user-images.githubusercontent.com/36441664/70758842-d380c700-1d76-11ea-86a3-01c6c164e810.png>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]
 ====Extend====
+Dalam bahasa pemrograman dimungkinkan untuk mendaftarkan banyak base class pada satu derived class. Cara penulisanya sama seperti kita mendaftarkan satu base class pada satu derived class.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70758873-eabfb480-1d76-11ea-844d-eab5dd796365.png>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]
 ====Visibility====
 {|class="wikitable"
