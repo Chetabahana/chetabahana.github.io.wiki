@@ -10,6 +10,8 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Demo: [[Test Page|https://chetabahana.github.io/channel/samples/entityRelationship.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=4]]
 
 ===Konsep===
+Pada bagian ini kita akan mebahas fungsi dari Diagram Channel yang merupakan pewarisan dari ''[[Grammar|Diagram Grammar]]'', dimana ''Diagram Grammar'' adalah pewarisan dari ''[[Sequence|Diagram Sequence]]''. 
+
 ====Pola====
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang didefinisikan di bawah ini
@@ -34,8 +36,6 @@ Keuntungan pemograman dengan menggunakan Polymorphism, yaitu :
 # Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang sudah ada, sehingga tidak perlu menuliskan code dari nol ataupun mengulangnya, namun tetap bisa menambahkan attribute dan atau method unik dari class itu sendiri. Dalam konsep yang lebih umum sering kali polymorphism disebut dalam istilah satu interface banyak aksi.
 
 ====Jenjang====
-Pada bagian ini kita akan mebahas fungsi dari Diagram Channel yang merupakan pewarisan dari ''[[Grammar|Diagram Grammar]]'', dimana ''Diagram Grammar'' adalah pewarisan dari ''[[Sequence|Diagram Sequence]]''. 
-
 Untuk memudahkan dalam visualisasi proses yang sudah dilakukan sampai ke tahap ini maka bentuknya dapat digambarkan seperti ''[[jaring laba-laba|https://en.wikipedia.org/wiki/Spider_silk]]'' berikut ini.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png  width=400 align=center>|https://en.wikipedia.org/wiki/Spinneret]]  
