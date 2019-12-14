@@ -261,7 +261,9 @@ Berdasarkan [[spesifikasi|https://en.wikipedia.org/wiki/Unified_Modeling_Languag
 Pada project ini akan diimplementasikan sejumlah diagram untuk merekonstruksi penelusuran. Diantaranya seperti yang terlihat dalam [[diagram sintaks|http://en.wikipedia.org/wiki/Syntax_diagram]] di bawah ini.
 ====Sintaks====
 Diagram ini adalah alat untuk menggambarkan [[sintaks|https://en.wikipedia.org/wiki/Syntax]], juga dikenal sebagai [[diagram rel|https://www.bottlecaps.de/rr/ui]], dibangun dari [[tata bahasa bebas konteks|http://en.wikipedia.org/wiki/Context-free_grammar]] yang ditentukan dalam [[EBNF|http://en.wikipedia.org/wiki/EBNF]]. 
-<br /><br />
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]  
+
 Diagram sintaks telah digunakan selama beberapa dekade sekarang, jadi konsepnya sudah terkenal, dan beberapa alat untuk pembuatan diagram sudah ada. 
 <br /><br />
 Fitur yang satu ini adalah
@@ -270,8 +272,6 @@ Fitur yang satu ini adalah
 # pengeditan tata bahasa secara online,
 # presentasi diagram dalam [[SVG|http://www.w3.org/Graphics/SVG/]],
 # sepenuhnya ditulis dalam bahasa web ([[XQuery|http://en.wikipedia.org/wiki/XQuery]], [[XHTML|http://en.wikipedia.org/wiki/XHTML]], [[CSS|http://en.wikipedia.org/wiki/Cascading_Style_Sheets]], [[JavaScript|http://en.wikipedia.org/wiki/JavaScript]]).
-
-[[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]
 ====Tabulasi====
 Berdasarkan [[Tipe-Diagram#konsep|Konsep]] di atas, [[Tipe-Diagram#object|Object]] akan dikembangkan sebagai pengejawantahan dari [[Tipe-Diagram#etimologi|etimologi]], sedangkan untuk [[Tipe-Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Tipe-Diagram#encapsulation|Encapsulation]] sampai ke [[Tipe-Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Tipe-Diagram#class|Class]] akan ''[[Tipe-Diagram#akurasi|ditelusuri]]'' akurasinya terhadap [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]]. 
 
