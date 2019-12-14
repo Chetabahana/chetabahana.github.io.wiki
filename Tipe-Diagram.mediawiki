@@ -2,7 +2,7 @@ Pada sesi ini kita akan bahas tentang latar belakang penggunaan, fungsi spesifik
 __TOC__
 
 ==Arsitektur==
-===Skema===
+===Konsep===
 Prinsip dasar dari penggunaan diagram dalam projek ini adalah untuk merekonstruksi informasi. Skema dasar dari kaidah penggunaan diagram dapat dijelaskan seperti bagan berikut:
 [[<img src=https://user-images.githubusercontent.com/36441664/69503601-dba2cf00-0f4d-11ea-81a3-f00213af0b16.png>|https://en.wikipedia.org/wiki/Cognate]]
 ====Etimologi====
@@ -269,7 +269,7 @@ Fitur yang satu ini adalah
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]
 ====Tabulasi====
-Berdasarkan [[Tipe-Diagram#skema|Skema]] di atas, [[Tipe-Diagram#object|Object]] akan dikembangkan sebagai pengejawantahan dari [[Tipe-Diagram#etimologi|etimologi]], sedangkan untuk [[Tipe-Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Tipe-Diagram#encapsulation|Encapsulation]] sampai ke [[Tipe-Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Tipe-Diagram#class|Class]] akan ''[[Tipe-Diagram#akurasi|ditelusuri]]'' akurasinya terhadap [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]]. 
+Berdasarkan [[Tipe-Diagram#konsep|Konsep]] di atas, [[Tipe-Diagram#object|Object]] akan dikembangkan sebagai pengejawantahan dari [[Tipe-Diagram#etimologi|etimologi]], sedangkan untuk [[Tipe-Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Tipe-Diagram#encapsulation|Encapsulation]] sampai ke [[Tipe-Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Tipe-Diagram#class|Class]] akan ''[[Tipe-Diagram#akurasi|ditelusuri]]'' akurasinya terhadap [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]]. 
 
 Penggunaan diagram dan type ditabulasikan seperti berikut ini: 
 
