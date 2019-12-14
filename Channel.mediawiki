@@ -53,7 +53,7 @@ Jenis polymorphism meliputi: [[Ad hoc|https://en.wikipedia.org/wiki/Ad_hoc_polym
 ====Model====
 Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
 
-Pada bagan  ini, Kelas dasar adalah ''form''. Sedangkan ''form1,2,3'' dan ''model1,2,3,4'' adalah kelas turunan yang telah mewarisi hubungan serta pemisahan dengan kelas dasar.  
+Pada bagan  ini, Kelas dasar adalah ''form''. Sedangkan ''form1,2,3'' dan ''model1,2,3,4'' adalah kelas turunan yang telah mewarisi [[Channel#prinsip|hubungan]] serta [[Channel#terapan|pemisahan]] dengan kelas dasar.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]
 Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Channel#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''model1,2,3,4'' adalah pemisahan dari bentuk kelas (''model'') terhadap ''property'' dan ''method'' yang dimilikinya. 
