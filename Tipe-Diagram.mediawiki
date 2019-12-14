@@ -254,7 +254,7 @@ Hasil yang diharapkan akan berupa piramida data dengan formasi ''[[Bagan-Json]]'
 Untuk project ini tujuan akhir dari penelusuran adalah menentukan metoda ''[[Tipe-Diagram#cicd|CI/CD]]'' yang paling efisien dalam melaksanakan [[Tipe-Diagram#optimasi|Optimasi]]. 
 
 ===Diagram===
-Berdasarkan [[spesifikasi|https://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram memiliki banyak jenis.
+Berdasarkan [[spesifikasinya|https://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram memiliki banyak jenis.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70845627-8dfdf000-1e83-11ea-84ff-3c371d50cf04.png>|https://en.wikipedia.org/wiki/Unified_Modeling_Language]]  
 
@@ -264,14 +264,15 @@ Diagram ini adalah alat untuk menggambarkan [[sintaks|https://en.wikipedia.org/w
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]  
 
-Diagram sintaks telah digunakan selama beberapa dekade sekarang, jadi konsepnya sudah terkenal, dan beberapa alat untuk pembuatan diagram sudah ada. 
-<br /><br />
 Fitur yang satu ini adalah
 # penggunaan notasi [[EBNF W3C|http://www.w3.org/]],
 # web-memoing tata bahasa dari spesifikasi W3C,
 # pengeditan tata bahasa secara online,
 # presentasi diagram dalam [[SVG|http://www.w3.org/Graphics/SVG/]],
 # sepenuhnya ditulis dalam bahasa web ([[XQuery|http://en.wikipedia.org/wiki/XQuery]], [[XHTML|http://en.wikipedia.org/wiki/XHTML]], [[CSS|http://en.wikipedia.org/wiki/Cascading_Style_Sheets]], [[JavaScript|http://en.wikipedia.org/wiki/JavaScript]]).
+
+Diagram sintaks telah digunakan selama beberapa dekade sekarang, jadi konsepnya sudah terkenal, dan beberapa alat untuk pembuatan diagram sudah ada. 
+
 ====Tabulasi====
 Berdasarkan [[Tipe-Diagram#konsep|Konsep]] di atas, [[Tipe-Diagram#object|Object]] akan dikembangkan sebagai pengejawantahan dari [[Tipe-Diagram#etimologi|etimologi]], sedangkan untuk [[Tipe-Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Tipe-Diagram#encapsulation|Encapsulation]] sampai ke [[Tipe-Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Tipe-Diagram#class|Class]] akan ''[[Tipe-Diagram#akurasi|ditelusuri]]'' akurasinya terhadap [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]]. 
 
