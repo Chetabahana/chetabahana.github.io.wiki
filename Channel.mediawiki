@@ -35,11 +35,11 @@ Sesuai yang sudah dijelaskan pada [[Tipe-Diagram#tabulasi|Metoda OOP]] maka prin
 ====Prinsip====
 [[Tipe-Diagram#polymorphism|Polimorfism]] merupakan penurunan terhadap objek yang sama namun berbeda kelas tergantung letak objek tersebut pada jenjang ''[[Grammar#pewarisan|pewarisan]]''.
 
-Metode ini digunakan untuk memutuskan metode mana yang akan diterapkan ke hierarki kelas sehingga memungkinkan pemisahan masalah secara lebih spesifik.
+Metode ini digunakan untuk memutuskan metode mana yang akan [[Channel#penerapan|diterapkan]] ke hierarki kelas sehingga memungkinkan pemisahan masalah secara lebih spesifik.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
 
-====Benefit====
+====Penerapan====
 Jenis polymorphism meliputi: [[Ad hoc|https://en.wikipedia.org/wiki/Ad_hoc_polymorphism]], [[Parametric|https://en.wikipedia.org/wiki/Parametric_polymorphism]] dan [[Subtyping|https://en.wikipedia.org/wiki/Subtyping]]. Guna mendukung ''[[visualisasi|https://en.wikipedia.org/wiki/Unified_Modeling_Language]]'' pada ''[[Tipe-Diagram#inheritance|Konsep Inheritance]]'' maka digunakan jenis [[Subtyping|https://en.wikipedia.org/wiki/Subtyping]] untuk:
 
 * Konversi ''[[Grammar#parser|Syntatic parsing]]'' via ''[[treebank|https://en.wikipedia.org/wiki/Treebank]]'' guna ''[[Grammar#code-generation|code generation]]'' dari algoritma ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Kerja]]''
