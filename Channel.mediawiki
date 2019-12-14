@@ -11,7 +11,6 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Demo: [[Test Page|https://chetabahana.github.io/channel/samples/entityRelationship.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=4]]
 
 ===Konsep===
-Sesuai yang sudah dijelaskan pada [Tipe-Diagram#tabulasi|Metoda OOP] maka prinsip penelusuran pada Diagram Channel menggunakan Metode Polymorphism. Sedangkan pewarisan selanjutnya ke Diagram Route akan digunakan Metoda Inheritance.
 ====Pola====
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
@@ -31,6 +30,7 @@ Sebelumnya diduga benang ini adalah tunggal, tetapi rupanya lebih ''[[mirip kabe
 Dalam project ini kita analogikan simpul² tersebut sebagai bentuk [[Channel#bagan|hubungan antar kelas]]. Dengan ''Diagram Channel'' maka kita akan melanjutkan proses penelusuran terhadap bagian ini.
 
 ===Metode===
+Sesuai yang sudah dijelaskan pada [[Tipe-Diagram#tabulasi|Metoda OOP]] maka prinsip penelusuran pada Diagram Channel menggunakan ''[[Channel#prinsip|Metode Polymorphism]]''. Sedangkan [[Channel#pewarisan|pewarisan]] selanjutnya ke ''[[Route|Diagram Route]]'' akan digunakan ''[[Tipe-Diagram#inheritance|Metoda Inheritance]]''.
 ====Prinsip====
 [[Tipe-Diagram#polymorphism|Polimorfism]] merupakan penurunan terhadap objek yang sama namun berbeda kelas tergantung letak objek tersebut pada jenjang ''[[Grammar#pewarisan|pewarisan]]''.
 
