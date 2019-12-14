@@ -10,6 +10,8 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Case Study: [[GitHub Action|https://github.com/chetabahana/channel/actions]] & [[Wiki|https://github.com/chetabahana/channel/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/channel/samples/entityRelationship.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=4]]
 
+Sesuai dengan karakternya sebagai [[diagram hubungan|https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model]] maka berdasarkan ''[[Tipe-Diagram#polymorphism|Konsep Polymorphism]]'' diagram ini digunakan untuk [[Channel#model|visualisasi hubungan]] antar ''[[Tipe-Diagram#class|Class]]'' dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' sebagai ''[[Grammar#pewarisan|warisan]]'' dari [[Grammar|Diagram Grammar]] dengan menggunakan pustaka ''[[https://en.wikipedia.org/wiki/JavaScript_library|Javascript]]'' dan ''[[https://en.wikipedia.org/wiki/TypeScript|TypeScript ]]''. 
+
 ===Konsep===
 Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
 ====Pola====
@@ -69,6 +71,8 @@ Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteri
 [[<img src=https://user-images.githubusercontent.com/36441664/70096389-90797200-1659-11ea-8470-05e2ea6d31f6.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]
 
 ===Realisasi===
+====Custom API====
+Dokumentasi [[Custom API|https://chetabahana.github.io/channel/api/index.html]] dapat disimak untuk referensi mendalam tentang properti dan metode semua kelas JavaScript yang dapat digunakan.
 
 ==Pengembangan==
 * [[Understanding Inheritance and Different Types of Inheritance|https://www.dotnettricks.com/learn/oops/understanding-inheritance-and-different-types-of-inheritance]]
