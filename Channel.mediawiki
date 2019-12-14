@@ -52,7 +52,7 @@ Jenis polymorphism meliputi: [[Ad hoc|https://en.wikipedia.org/wiki/Ad_hoc_polym
 ===Struktur===
 Pada bagian ini kita akan masuk ke detil tentang cara penyusunan yang dilakukan untuk menerapkan [[Channel#konsep|konsep]] dan [[Channel#metode|metode]] yang diuraikan di atas ke dalam bahasa pemrograman.
 
-Realisasi dari uraian berikut ini dapat dilihat pada file script ''[[Channel.js|https://chetabahana.github.io/skema/js/draw/Channel.js]]''.
+[[Channel#realisasi|Realisasi]] dari uraian berikut ini dapat dilihat pada file script ''[[Channel.js|https://chetabahana.github.io/skema/js/draw/Channel.js]]''.
 
 ====Model====
 Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
@@ -67,6 +67,8 @@ Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteri
 
 ====Korelasi====
 [[<img src=https://user-images.githubusercontent.com/36441664/70096389-90797200-1659-11ea-8470-05e2ea6d31f6.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]
+
+===Realisasi===
 
 ==Pengembangan==
 * [[Understanding Inheritance and Different Types of Inheritance|https://www.dotnettricks.com/learn/oops/understanding-inheritance-and-different-types-of-inheritance]]
