@@ -152,7 +152,7 @@ Sesuai ''[[Route#pola|Pola]]'' maka [[identifikasi|https://id.wikipedia.org/wiki
 <tr align="center"><td rowspan="3">[[Uji Output|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[scale1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer7.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">[[scale2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser7.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">[[scale3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax7.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-<tr align="center"><td rowspan="9">[[Fix Output|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[modules1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer8.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr align="center"><td rowspan="9">[[Fix Output*|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[modules1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer8.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">[[modules2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">[[modules3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">[[modules4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
@@ -167,9 +167,12 @@ Sesuai ''[[Route#pola|Pola]]'' maka [[identifikasi|https://id.wikipedia.org/wiki
 <tr align="center"><td>[[End|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Tree|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 </table>
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Sequence#identifikasi]]
+Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):  
+# Sesuai [[Route#model|model]] yang digambarkan di atas maka turunan dari ''Fix Output'' memiliki koneksi [[Channel#multipath|paralel]] dimana basis untuk pemisahan setiap class disetel dengan tiga (3) sub-class.
 
-Berikutnya kita akan melakukan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]] ini dengan menggunakan  ''[[Channel|Diagram Channel]]''.  
+[[Channel#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
+
+Berikutnya kita akan melakukan [[Route#pewarisan|pewarisan]] ini dengan menggunakan  ''[[Tree|Diagram Tree]]''.  
 
 ==''Referensi''==
 * [[Mediawiki - Cara format|https://m.mediawiki.org/wiki/Help:Formatting]]
