@@ -44,7 +44,11 @@ Metode ini digunakan untuk memutuskan metode mana yang akan [[Channel#terapan|di
 [[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
 
 ====Terapan====
-Jenis polymorphism meliputi: [[Ad hoc|https://en.wikipedia.org/wiki/Ad_hoc_polymorphism]], [[Parametric|https://en.wikipedia.org/wiki/Parametric_polymorphism]] dan [[Subtyping|https://en.wikipedia.org/wiki/Subtyping]]. Jenis yang terakhir akan digunakan guna mendukung ''[[visualisasi|https://en.wikipedia.org/wiki/Unified_Modeling_Language]]'' pada ''[[Konsep Inheritance|https://en.wikipedia.org/wiki/Subtyping#Relationship_with_inheritance]]'' untuk hal berikut:
+Jenis polymorphism meliputi: [[Universal|https://en.wikibooks.org/wiki/Introduction_to_Programming_Languages/Universal_Polymorphism]] dan [[Ad hoc|https://en.wikipedia.org/wiki/Ad_hoc_polymorphism]].  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70860349-3e86f500-1f53-11ea-800d-0bb207b146bc.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
+
+Jenis ''Universal'' terbagi menjadi [[Parametric|https://en.wikipedia.org/wiki/Parametric_polymorphism]] dan [[Subtyping|https://en.wikipedia.org/wiki/Subtyping]]. Jenis ''Subtyping'' ini yang akan digunakan guna mendukung ''[[visualisasi|https://en.wikipedia.org/wiki/Unified_Modeling_Language]]'' pada ''[[Konsep Inheritance|https://en.wikipedia.org/wiki/Subtyping#Relationship_with_inheritance]]'' untuk hal berikut:
 
 * Konversi ''[[Grammar#parser|Syntatic parsing]]'' via ''[[treebank|https://en.wikipedia.org/wiki/Treebank]]'' guna ''[[Grammar#code-generation|code generation]]'' dari algoritma ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Kerja]]''
 * Analisa ''[[morpologi|https://id.wikipedia.org/wiki/Morfologi]]'', ''[[metonymy|https://en.wikipedia.org/wiki/Metonymy]]'', dan ''[[semantic|https://en.wikipedia.org/wiki/Semantics]]'' untuk ekstrak ''[[relationships|https://en.wikipedia.org/wiki/Subtyping#Relationship_with_inheritance]]'' dan ''[[coercions|https://en.wikipedia.org/wiki/Subtyping#Coercions]]''.
