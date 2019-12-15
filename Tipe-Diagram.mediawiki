@@ -235,7 +235,11 @@ Instalasi [[node_modules|https://github.com/chetabahana/tree/tree/gh-pages/node_
 Tujuan utama dari penelusuran yang akan dilakukan adalah mendapatkan data turunan yang dapat menunjang data yang sudah ada. Object, class dan metode yang sudah diuraikan di atas adalah hanya merupakan bagian dari perangkat berupa ''[[Tipe-Diagram#skema|Skema]]'' yang digunakan untuk meraih tujuan ini.
 
 ===Struktur===
+Dalam setiap penurunan dari ''Metoda OOP'' kita akan mendapatkan turunan² baru. Guna pewarisan dan perekaman interaksi kita perlu menetapkan identifikasi dari masing² turunan tersebut berdasarkan hirarki dan korelasi nya. 
 
+Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada setiap jenjang penurunan sehingga memudahkan dalam konstruksi data yang dialirkan maupun rekonstruki pewarisan. 
+
+Cara identifikasi ini dapat Anda lakukan dengan berbagai pola dan style sesuai dengan tujuan yang ingin dicapai. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
 ====Hirarki====
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
 
