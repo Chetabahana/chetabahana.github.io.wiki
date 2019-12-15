@@ -11,7 +11,7 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Case Study: [[GitHub Action|https://github.com/chetabahana/tree/actions]] & [[Wiki|https://github.com/chetabahana/tree/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/tree/test/fixtures/three.graphql/index.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=6]]
 
-Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga adalah [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] namun [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini bukan antar Class melainkan Class yang ditentukan. Deklarasi dilakukan via ''[[Tree#query|query]]'' ke dalam bentuk grafik dengan meggunakan [[Three.js|https://github.com/mrdoob/three.js/]] dan [[GraphQL|https://github.com/graphql/graphiql]].  
+Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga adalah [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] namun [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini bukan antar Class melainkan ''[[Tipe-Diagram#class|Class yang ditentukan]]''. Deklarasi dilakukan via ''[[Tree#query|query]]'' ke dalam bentuk grafik dengan meggunakan [[Three.js|https://github.com/mrdoob/three.js/]] dan [[GraphQL|https://github.com/graphql/graphiql]].  
 
 <br>[[<img src=https://upload.wikimedia.org/wikipedia/en/thumb/2/2f/UML_state_machine_Fig2a.png/660px-UML_state_machine_Fig2a.png>|https://en.wikipedia.org/wiki/UML_state_machine]]
 
