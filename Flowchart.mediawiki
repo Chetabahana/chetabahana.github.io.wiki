@@ -12,10 +12,27 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 
 [[Flowchart|https://en.wikipedia.org/wiki/Flowchart]] adalah diagram yang umum digunakan untuk menggambar aliran suatu  proses. Dalam project ini digunakan untuk analisa [[Tipe-Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[Tipe-Diagram#object|Object]]'' yang merupakan perwujudan ''[[Tipe-Diagram#class|Class]]'' hasil proses penelusuran via ''[[Tipe-Diagram#metode-oops|Metode OOP]]''.
 
-==Konfigurasi==
+===Konsep===
+Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
+====Pola====
+* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
+* Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
+* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Channel#identifikasi|24 class]]''
+
+====Skema====
 ===Metode===
 [[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
+====Prinsip====
+====Terapan====
 
+==Konfigurasi==
+===Struktur===
+====Model====
+====Hirarki====
+====Korelasi====
+
+===Realisasi===
+====Custom API====
 ==Pengembangan==
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
