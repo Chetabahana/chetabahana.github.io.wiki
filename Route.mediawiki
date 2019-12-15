@@ -71,7 +71,52 @@ Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses
 
 ===Implementasi===
 ====Collections====
-====Identifikasi====
+[[Tipe-Diagram#piramida|Piramida data]] disusun [[Route#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
+
+Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/route]]
+```js
+├── forms.md
+├── models.md
+├── views.md
+├── modules.md
+├── forms/
+│   ├── forms1.md
+│   ├── forms2.md
+│   ├── forms2.md
+│   └── forms3.md
+├── array/
+│   ├── array1.md
+│   ├── array2.md
+│   ├── array3.md
+│   └── array4.md
+├── models/
+│   ├── models1.md
+│   └── models4.md
+├── views/
+│   ├── views1.md
+│   ├── views2.md
+│   └── views3.md
+├── selection/
+│   ├── selection1.md
+│   ├── selection2.md
+│   ├── selection3.md
+│   └── selection6.md
+├── scale/
+│   ├── scale1.md
+│   ├── scale2.md
+│   └── scale3.md
+├── modules/
+│   ├── modules1.md
+│   ├── modules2.md
+│   ├── modules3.md
+│   ├── modules4.md
+│   ├── modules5.md
+│   ├── modules6.md
+│   ├── modules7.md
+│   ├── modules8.md
+│   └── modules9.md
+└── tree.md
+```====Identifikasi====
 [[Implementasi|https://github.com/chetabahana/route/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=5]] dari [[konsep|https://chetabahana.github.io/route/test/d3concept.js]] ini [[disusun|https://chetabahana.github.io/skema/js/draw/Route.js]] sesuai [[konfigurasi|https://github.com/chetabahana/route/blob/gh-pages/package.json]] berikut:
 ==''Referensi''==
 * [[Mediawiki - Cara format|https://m.mediawiki.org/wiki/Help:Formatting]]
