@@ -50,5 +50,15 @@ Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang
 ====Identifikasi====
 [[Implementasi|https://github.com/chetabahana/flowchart/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=1]] dari [[diagram|https://chetabahana.github.io/flowchart]] ini [[disusun|https://chetabahana.github.io/skema/js/draw/Flowchart.js]] sesuai [[konfigurasi|https://github.com/chetabahana/flowchart/blob/gh-pages/package.json]] berikut:
 
+====Identifikasi====
+Guna mendukung [[Sequence#pewarisan|pewarisan]] maka perlu diatur ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dari [[Sequence#class|setiap class]] yang akan [[Sequence#model|dimodelkan]]. Berdasarkan ''[[Sequence#pola|Pola Diagram]]'' maka identifikasi ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]] pada file [[Sequence#collections|collections]] sesuai tabel berikut:
+
+<table>
+<tr><th rowspan="3">Object</th><th rowspan="3">Class</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th><th rowspan="3">All</th></tr>
+<tr><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th></tr>
+<tr><th>Fix</th><th>Sub</th><th>Uji</th><th>Sub</th><th>Uji</th><th>Fix*</th></tr>
+<tr align="center"><td rowspan="2">[[Object1|https://github.com/MarketLeader/marketleader.github.io/wiki/Toko-ke-Stok]]</td><td align="left">[[Method1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">1</td><td>-</td><td>2</td><td>3</td><td>4</td><td>5</td><td>-</td><td>-</td><td rowspan="2">9</td></tr>
+</table>
+
 ==''Referensi''==
 * [[Mediawiki - Cara format|https://m.mediawiki.org/wiki/Help:Formatting]]
