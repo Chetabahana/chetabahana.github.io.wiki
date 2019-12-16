@@ -15,12 +15,12 @@ Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga ada
 
 <br>[[<img src=https://upload.wikimedia.org/wikipedia/en/thumb/2/2f/UML_state_machine_Fig2a.png/660px-UML_state_machine_Fig2a.png>|https://en.wikipedia.org/wiki/UML_state_machine]]
 
-===Schema===
+===Query===
 * [[Getting Started With GraphQL.js|https://graphql.org/graphql-js/]]
 * [[GraphQL Schema Language Cheat Sheet|https://wehavefaces.net/graphql-shorthand-notation-cheatsheet-17cd715861b6#.9oztv0a7n]]
 * [[A journey through ReactDOM.render|https://dev.to/carlmungazi/a-journey-through-reactdom-render-302c]]
 
-====Query====
+====Konsep====
 * [[Cant get variables to work|https://github.com/graphql/graphiql/issues/156]]
 * [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 
@@ -63,14 +63,26 @@ graphql(schema, '{ hello }', root).then((response) => {
 ```js
 { data: { hello: 'Hello world!' } }
 ```
+===Result===
+====Skema====
+====Object====
+
+==Konfigurasi==
+===Metode===
+====Prinsip====
+====Terapan====
+===Struktur===
+====Model====
+====Hirarki====
+====Korelasi====
+===Realisasi===
+====Custom API====
 
 ==Pengembangan==
-===Metode===
 Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses pembentukan Class akan ditelusuri akurasinya terhadap kaidah kognitif.
 [[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
 
-
-===Implementasi===
+===Instantiation===
 * [[Window localStorage Property|https://www.w3schools.com/jsref/prop_win_localstorage.asp]]
 * Storing to [[.data()|https://api.jquery.com/data/]] and [[jQuery.data()|https://api.jquery.com/jquery.data/]]
 * [[Storing Objects in HTML5 localStorage|https://stackoverflow.com/questions/2010892/storing-objects-in-html5-localstorage]]
@@ -80,7 +92,10 @@ Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses
 ====Voyager====
 [[<img src=https://raw.githubusercontent.com/APIs-guru/graphql-voyager/master/docs/demo-gif.gif>|https://github.com/APIs-guru/graphql-voyager]]
 
-Implementasi dari diagram akan diuraikan di bagian dokumentasi: [[Wiki|https://github.com/chetabahana/tree/wiki]].
+===Implementasi===
+====Collections====
+====Identifikasi====
+
 ==''Referensi''==
 * [[How to use D3 in Node.js properly?|https://stackoverflow.com/a/9949301/4058484]]
 * [[Spec Compliance: Strict input coercion for scalars|https://github.com/graphql/graphql-js/issues/1324#issuecomment-390011471]]
