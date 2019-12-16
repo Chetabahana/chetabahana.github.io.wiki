@@ -70,7 +70,13 @@ Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses
 [[<img src=https://user-images.githubusercontent.com/36441664/70871031-63b84980-1fcd-11ea-8379-6df001761e0b.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]  
 
 ====Property====
+Properti adalah atribut yang menggambarkan data dalam suatu kelas. Misalnya kelas Film memiliki properti seperti judul, MovieId, dan hasMovieBudget. Kelas Kredit Film memiliki properti seperti hasActor dan hasDirector.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70888111-1e6a3b00-2012-11ea-9a15-608b9c1c4275.png width=550>|https://docs.cambridgesemantics.com/anzo/v4.1/userdoc/models-intro.htm]]  
+
+Penelusuran dilakukan untuk dua jenis properti:
+# Properti data: Menghubungkan kelas ke nilai sederhana. Misalnya, di kelas Film, properti judul dan movieId terkait dengan nilai-nilai sederhana.
+# Properti objek: Menghubungkan kelas ke kelas lain. Misalnya, kelas Movie Person berkaitan dengan kelas Aktor dan Sutradara
 
 
 ===Implementasi===
