@@ -45,18 +45,6 @@ Enkapsulasi menekankan pada antarmuka suatu [[class|https://en.wikipedia.org/wik
 # Kelas merupakan tipe data bagi objek yang mengenkapsulasi data dan operasi pada data dalam suatu unit tunggal.
 # Kelas mendefinisikan suatu struktur yang terdiri atas data kelas (data field), prosedur atau fungsi (method), dan sifat kelas (property).   
 
-====Class====
-* [[Working with Objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
-* [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]] 
-
-Dengan [[Sequence#enkapsulasi|Enkapsulasi]] akan dipetakan [[Sequence#pola|pola kerja]].    
-<br /><br />
-# Object yang disertakan harus menyertai [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] karena dalam [[Sequence#identifikasi|identifikas]] diperlukan [[struktur data|https://en.wikipedia.org/wiki/Data_structure]] yang berisi [[variable|https://en.wikipedia.org/wiki/Variable_(computer_science)]] dan [[metode|https://en.wikipedia.org/wiki/Method_(computer_programming)]] data (lihat gambar di atas).
-# Variabel juga dikenal sebagai [[fields|https://en.wikipedia.org/wiki/Field_(computer_science)]], [[member|https://en.wikipedia.org/wiki/Member_variable]], [[atribut|https://en.wikipedia.org/wiki/Attribute_(computing)]], atau berupa [[properti|https://en.wikipedia.org/wiki/Property_(programming)]] dari object seperti terlihat pada bagan berikut:  
-
-[[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]   
-
-Contoh: [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 ==Konfigurasi==
 ===Diagram===
 [[Implementasi|https://github.com/chetabahana/sequence/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=2]] dari [[diagram|https://chetabahana.github.io/sequence]] ini [[disusun|https://chetabahana.github.io/skema/js/draw/Sequence.js]] sesuai [[Sequence#identifikasi|identifikasi]] dan [[konfigurasi|https://github.com/chetabahana/sequence/blob/gh-pages/package.json]] berikut:
