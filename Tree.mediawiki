@@ -106,6 +106,14 @@ Penelusuran dilakukan untuk dua jenis properti:
 # Properti data: Menghubungkan kelas ke nilai sederhana. Misalnya, di kelas Film, properti judul dan movieId terkait dengan nilai-nilai sederhana.
 # Properti objek: Menghubungkan kelas ke kelas lain. Misalnya, kelas Movie Person berkaitan dengan kelas Aktor dan Sutradara
 
+====Instantiate====
+[[Subkelas|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Subclasses_and_superclasses]] adalah kelas yang berasal dari kelas lain. Subclass mewarisi keadaan dan perilaku dari semua leluhurnya. Istilah superkelas mengacu pada leluhur langsung suatu kelas dan juga semua kelas yang berpengaruh.  
+
+Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh Sub Class yang dapat diindikasikan. Untuk kasus yang sangat abstrak kita juga akan perlu menelaah kasusnya secara ''[[ontologi|https://id.wikipedia.org/wiki/Ontologi]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70889762-e664f700-2015-11ea-80e5-f1d82fee804d.png width=550>|https://docs.cambridgesemantics.com/anzo/v4.1/userdoc/models-intro.htm]]  
+
+Dalam ontologi, Anda dapat menentukan hubungan antara properti, instance, dan kelas. Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adalah kelas yang lebih umum, atau kelas dasar, untuk Aktor dan Direktur. Dan Aktor dan Direktur adalah subkelas Person
 ===Instantiation===
 * [[Window localStorage Property|https://www.w3schools.com/jsref/prop_win_localstorage.asp]]
 * Storing to [[.data()|https://api.jquery.com/data/]] and [[jQuery.data()|https://api.jquery.com/jquery.data/]]
