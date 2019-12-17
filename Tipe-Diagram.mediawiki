@@ -229,8 +229,8 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 * <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
 
 ====Import/Export====
-* [[Browserify vs. Webpack|https://mattdesl.svbtle.com/browserify-vs-webpack]]
-* [[browserify for webpack users'|https://gist.github.com/substack/68f8d502be42d5cd4942]]
+* [[From zero to webpack|https://www.jumoel.com/2017/zero-to-webpack.html]]
+* [[Browserify for webpack users'|https://gist.github.com/substack/68f8d502be42d5cd4942]]
 
 Instalasi [[node_modules|https://github.com/graphql/graphiql/issues/1090#issuecomment-566469364]] dilakukan via [[package.json|https://github.com/chetabahana/scenetree/blob/gh-pages/package.json]]. Jika Anda temukan [[SyntaxError:'sourceType: module'|https://stackoverflow.com/a/40029232/4058484]], salah satu solusinya gunakan setup [[Babel Loader|https://github.com/babel/babel-loader#install]] untuk [[Webpack|https://medium.com/@jeffrey.allen.lewis/the-ultimate-2018-webpack-4-and-babel-setup-guide-npm-yarn-dependencies-compared-entry-points-866b577da6a]].
 
