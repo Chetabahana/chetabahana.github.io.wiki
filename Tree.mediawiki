@@ -15,6 +15,16 @@ Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga ada
 
 <br>[[<img src=https://upload.wikimedia.org/wikipedia/en/thumb/2/2f/UML_state_machine_Fig2a.png/660px-UML_state_machine_Fig2a.png>|https://en.wikipedia.org/wiki/UML_state_machine]]
 
+===Konsep===
+Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
+====Pola====
+* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Route|Diagram Route]]''
+* Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Tree#metode|didefinisikan]] di bawah ini
+* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Tree#identifikasi|3 Subclass]]''
+
+====Skema====
+
+==Konfigurasi==
 ===Query===
 * [[Getting Started With GraphQL.js|https://graphql.org/graphql-js/]]
 * [[GraphQL Schema Language Cheat Sheet|https://wehavefaces.net/graphql-shorthand-notation-cheatsheet-17cd715861b6#.9oztv0a7n]]
@@ -71,7 +81,6 @@ graphql(schema, '{ hello }', root).then((response) => {
 ====Instance====
 [[<img src=https://user-images.githubusercontent.com/36441664/71038486-83c64500-2154-11ea-9256-b94c91e636c9.png>|https://github.com/graphql/graphiql]]
 
-==Konfigurasi==
 Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses pembentukan Class akan ditelusuri akurasinya terhadap kaidah kognitif.
 ===Metode===
 [[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
