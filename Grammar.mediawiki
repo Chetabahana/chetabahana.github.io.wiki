@@ -238,18 +238,7 @@ GAST (Grammar AST) data structure
 ==Pengembangan==
 [[<img src=https://user-images.githubusercontent.com/36441664/69475449-ce77ca00-0dff-11ea-964e-cc959db0740a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=3]]
 
-===Parsing===
-====Bash-utils====
-Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chevrotain|https://github.com/igncp/bash-utils/search?q=chevrotain&unscoped_q=chevrotain]] dan [[eslint-plugin-bashutils|https://github.com/chetabahana/bash-utils/blob/e0f1062a66a02af6b42a6502b0f0d7d9f9a5dc09/package.json#L36]] untuk [[display|https://bash-utils.netlify.com/]] dari [[grammar|https://chetabahana.github.io/bash/grammar.html]] bash.
-
-====CoffeScript====
-* [[Implementation Languages Examples|https://github.com/chetabahana/grammar/tree/master/examples/implementation_languages#implementation-languages-examples]]
-====VRML Loader====
-[[VRML|https://en.wikipedia.org/wiki/VRML]] (Virtual Reality Modeling Language, diucapkan vermal atau dengan inisialnya, awalnya — sebelum 1995 — dikenal sebagai Virtual Reality Markup Language) adalah format file standar untuk mewakili [[grafik vektor|https://en.wikipedia.org/wiki/Vector_graphics]] interaktif [[3-dimensi (3D)|https://en.wikipedia.org/wiki/3-D_computer_graphics]], yang dirancang khusus dengan World Wide Web. Saat ini VRML akan digantikan oleh [[X3D|https://en.wikipedia.org/wiki/X3D]].
-
-===Implementasi===
-Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]].
-====Pewarisan====
+===Pewarisan===
 * [[What is polymorphism in Javascript?|https://stackoverflow.com/a/40816947/4058484]]
 Polymorphic dapat berarti banyak bentuk, yaitu kita dapat menimpa (override) suatu method, yang berasal dari parent class (super class) dimana object tersebut diturunkan, sehingga memiliki kelakuan yang berbeda. 
 
@@ -261,6 +250,17 @@ Keuntungan pemograman dengan menggunakan Polymorphism, yaitu :
 # Dapat membuat super kelas yang hanya mendefinisikan behaviuor namun tidak memberikan implementasi dari metode-metode yang ada. Hal ini berguna jika ingin membuat template kelas, kelas ini disebut kelas abstrak karena behaviournya masih abstrak dan belum diimplementasikan.
 # Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang sudah ada, sehingga tidak perlu menuliskan code dari nol ataupun mengulangnya, namun tetap bisa menambahkan attribute dan atau method unik dari class itu sendiri. Dalam konsep yang lebih umum sering kali polymorphism disebut dalam istilah satu interface banyak aksi.
 
+===Instantiation===
+====Bash-utils====
+Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chevrotain|https://github.com/igncp/bash-utils/search?q=chevrotain&unscoped_q=chevrotain]] dan [[eslint-plugin-bashutils|https://github.com/chetabahana/bash-utils/blob/e0f1062a66a02af6b42a6502b0f0d7d9f9a5dc09/package.json#L36]] untuk [[display|https://bash-utils.netlify.com/]] dari [[grammar|https://chetabahana.github.io/bash/grammar.html]] bash.
+
+====CoffeScript====
+* [[Implementation Languages Examples|https://github.com/chetabahana/grammar/tree/master/examples/implementation_languages#implementation-languages-examples]]
+====VRML Loader====
+[[VRML|https://en.wikipedia.org/wiki/VRML]] (Virtual Reality Modeling Language, diucapkan vermal atau dengan inisialnya, awalnya — sebelum 1995 — dikenal sebagai Virtual Reality Markup Language) adalah format file standar untuk mewakili [[grafik vektor|https://en.wikipedia.org/wiki/Vector_graphics]] interaktif [[3-dimensi (3D)|https://en.wikipedia.org/wiki/3-D_computer_graphics]], yang dirancang khusus dengan World Wide Web. Saat ini VRML akan digantikan oleh [[X3D|https://en.wikipedia.org/wiki/X3D]].
+
+===Implementasi===
+Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]].
 ====Collections====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
