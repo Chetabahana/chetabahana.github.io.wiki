@@ -85,6 +85,8 @@ Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses
 [[<img src=https://camo.githubusercontent.com/177fb8bcfc523ee6ce01308ef58820bd86fa041d/68747470733a2f2f692e737461636b2e696d6775722e636f6d2f61343559562e6a7067 width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
 ===Realisasi===
 ====Ontology====
+Dalam [[ontologi|https://id.wikipedia.org/wiki/Ontologi]], Anda dapat menentukan hubungan antara properti, instance, dan kelas. 
+[[<img src=https://user-images.githubusercontent.com/36441664/71169194-f5a0aa80-228a-11ea-8c8f-a6453c469900.png width=600>|http://vowl.visualdataweb.org/webvowl.html]]
 
 ====Penerapan====
 [[<img src=https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Delivery#tampilkan-produk-unggulan]]
@@ -111,11 +113,11 @@ Penelusuran dilakukan untuk dua jenis properti:
 ====Instantiate====
 [[Subkelas|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Subclasses_and_superclasses]] adalah kelas yang berasal dari kelas lain. Subclass mewarisi keadaan dan perilaku dari semua leluhurnya. Istilah superkelas mengacu pada leluhur langsung suatu kelas dan juga semua kelas yang berpengaruh.  
 
-Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh Sub Class yang dapat diindikasikan. Untuk kasus yang sangat abstrak kita juga akan perlu menelaah kasusnya secara ''[[ontologi|https://id.wikipedia.org/wiki/Ontologi]]''.
+Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh Sub Class yang dapat diindikasikan. Untuk kasus yang sangat abstrak kita juga akan perlu menelaah kasusnya secara ''[[Tree#ontology|ontologi]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70889762-e664f700-2015-11ea-80e5-f1d82fee804d.png width=550>|https://docs.cambridgesemantics.com/anzo/v4.1/userdoc/models-intro.htm]]  
 
-Dalam ontologi, Anda dapat menentukan hubungan antara properti, instance, dan kelas. Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adalah kelas yang lebih umum, atau kelas dasar, untuk Aktor dan Direktur. Dan Aktor dan Direktur adalah subkelas Person
+Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adalah kelas yang lebih umum, atau kelas dasar, untuk Aktor dan Direktur. Dan Aktor dan Direktur adalah subkelas Person
 ===Instantiation===
 * [[Window localStorage Property|https://www.w3schools.com/jsref/prop_win_localstorage.asp]]
 * Storing to [[.data()|https://api.jquery.com/data/]] and [[jQuery.data()|https://api.jquery.com/jquery.data/]]
