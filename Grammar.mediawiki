@@ -14,6 +14,15 @@ Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://tomassetti.me/parsing-in-javascript/]]
 
+===Kondep==
+====Pola====
+* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Grammar mengacu ke ''[[Sequence|Diagram Sequence]]''
+* Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki 3 (tiga) turunan: ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'', dan ''[[Grammar#visual-abstraction|Syntax Tree]]''
+* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Grammar#identifikasi|10 Instance]]''
+
+[[Sequence|<img src=https://user-images.githubusercontent.com/36441664/70515089-516e8380-1b67-11ea-8dc4-8b38048d9f33.png>]]
+
+====Skema====
 ===Metode===
 Dengan Diagram Grammar ini kita akan melakukan penelusuran dengan ''[[Tipe-Diagram#abstraction|Konsep Abstraction]]''.   
 
@@ -24,13 +33,6 @@ Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke
 [[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]] 
 
 Contoh pada ''Diagram Grammar'' sebenarnya ''[[Tipe-Diagram#abstraction|penelusuran]]'' dilakukan menggunakan detail dari ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. Informasi ini ditunjukkan (tidak disembunyikan), tetapi ''[[Grammar#jalankan-parser|dikemas]]'' dan ''[[Grammar#visual-abstraction|diperlihatkan secara Abstrak]]'' dengan menggunakan diagram.
-
-====Pola====
-* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Grammar mengacu ke ''[[Sequence|Diagram Sequence]]''
-* Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki 3 (tiga) turunan: ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'', dan ''[[Grammar#visual-abstraction|Syntax Tree]]''
-* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Grammar#identifikasi|10 Instance]]''
-
-[[Sequence|<img src=https://user-images.githubusercontent.com/36441664/70515089-516e8380-1b67-11ea-8dc4-8b38048d9f33.png>]]
 
 ====Bahasa====
 * [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]  
