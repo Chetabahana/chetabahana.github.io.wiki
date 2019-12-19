@@ -14,6 +14,76 @@ Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://tomassetti.me/parsing-in-javascript/]]
 
+===Metode===
+Dengan Diagram Grammar ini kita akan melakukan penelusuran dengan ''[[Tipe-Diagram#abstraction|Konsep Abstraction]]''.   
+
+Ketika mengenkapsulasi maka implementasi ke ''[[Sequence|Diagram Sequence]]'' hanya menunjukkan urutan dan definisi dari [[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]], berarti konsep nya adalah menyembunyikan detail.  
+
+Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke operasi yang tersedia sehingga membuat ''[[struktur pemrograman|https://en.wikipedia.org/wiki/Software_architecture]]'' lebih sederhana dan lebih abstrak.
+
+[[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]] 
+
+Contoh pada ''Diagram Grammar'' sebenarnya ''[[Tipe-Diagram#abstraction|penelusuran]]'' dilakukan menggunakan detail dari ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. Informasi ini ditunjukkan (tidak disembunyikan), tetapi ''[[Grammar#jalankan-parser|dikemas]]'' dan ''[[Grammar#visual-abstraction|diperlihatkan secara Abstrak]]'' dengan menggunakan diagram.
+
+====Pola====
+* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Grammar mengacu ke ''[[Sequence|Diagram Sequence]]''
+* Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki 3 (tiga) turunan: ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'', dan ''[[Grammar#visual-abstraction|Syntax Tree]]''
+* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Grammar#identifikasi|10 Instance]]''
+
+[[Sequence|<img src=https://user-images.githubusercontent.com/36441664/70515089-516e8380-1b67-11ea-8dc4-8b38048d9f33.png>]]
+
+====Bahasa====
+* [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]  
+
+Bahasa terbagi menjadi dua jenis yaitu ''[[Bahasa Natural|https://en.wikipedia.org/wiki/Natural_language]]'' dan ''[[Bahasa Formal|https://en.wikipedia.org/wiki/Formal_language]]''. Secara [[Tipe-Diagram#terminologi|terminologi]], ''bahasa formal'' dapat diuraikan dengan suatu prosedur berupa aturan ([[metalanguage|https://en.wikipedia.org/wiki/Metalanguage]]) yang terdiri dari dua bagian yang disebut dengan ''[[context-free languages|https://en.wikipedia.org/wiki/Context-free_language]]'' and ''[[regular languages|https://en.wikipedia.org/wiki/Regular_language]]''.   
+
+<br>Produk dari prosedur ini disebut dengan Tata bahasa (''[[Grammar|https://en.wikipedia.org/wiki/Grammar]]''). Dalam ''[[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]]'' produk dari prosedur ini disebut dengan ''[[Syntax|https://en.wikipedia.org/wiki/Syntax]]''. Sedangkan aturannya disebut ''[[Metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]''.    
+
+====Grammar====
+* [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]  
+
+Tata bahasa (Grammar) adalah seperangkat aturan untuk dalam menata kata dalam bahasa formal.  
+
+Senada dengan teori bahasa, maka jenis grammar yang terpenting adalah ''[[context-free grammars|https://en.wikipedia.org/wiki/Context-free_grammar]]'' and ''[[regular grammars|https://en.wikipedia.org/wiki/Regular_grammar]]''.  
+
+Context-free grammars adalah yang dipakai untuk ''[[Grammar#syntax|membuat syntax]]'' dalam membangun suatu ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''. Formasi yang banyak digunakan adalah ''[[Backus – Naur Form (BNF)|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]]''.  
+
+Dalam project ini kita akan gunakan ''[[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]]'' yaitu salah satu keluarga notasi ''Metasyntax BNF'' yang digunakan untuk mengekspresikan (visualisasi) dari Context-free_grammars.  
+```
+grammar = rule, newline;
+rule = lhs, [ ws ], "=", rhs, ";";
+lhs = identifier;
+rhs = [ [ ws ], alternation, [ ws ], { ",", [ ws ], alternation, [ ws ] } ];
+alternation = [ [ ws ], element, [ ws ], { "|", element, [ ws ] } ];
+element = optional | repeated | group | terminal | identifier;
+optional = "[", [ ws ], rhs, [ ws ], "]";
+repeated = "{", [ ws ], rhs, [ ws ], "}";
+group = "(", [ ws ], rhs, [ ws ], ")";
+terminal = dq_string | sq_string;
+dq_string = '"', dq_string_char, '"';
+sq_string = "'", sq_string_char, "'";
+dq_string_char = "'" | character;
+sq_string_char = '"' | character;
+identifier = letter, { identifier_character };
+identifier_character = "_" | letter | digit;
+letter = "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "I" | "J" | "K" | "L"
+       | "M" | "N" | "O" | "P" | "Q" | "R" | "S" | "T" | "U" | "V" | "W" | "X"
+       | "Y" | "Z" | "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j"
+       | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v"
+       | "w" | "x" | "y" | "z";
+digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9";
+character = "[" | "]" | "{" | "}" | "(" | ")" | "|" | "," | "=" | ";"
+          | symbol | newline | ws | identifier_character;
+symbol = "~" | "`" | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "-" | "+"
+       | "\" | ":" | "<" | ">" | "?" | "." | "/";
+newline = { [ "\r" ], "n" };
+ws = { "\t" | " " };
+```
+==Konfigurasi==
+* [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]]
+* [[ES2015+ cheatsheet|https://devhints.io/es6]]
+* [[Node.js - ES server applications and services|https://en.wikipedia.org/wiki/Node.js]]
+
 ===Lexer===
 * [[Tutorial runnable source code|https://github.com/SAP/chevrotain/tree/master/examples/tutorial#tutorial-runnable-source-code]]
 
@@ -136,76 +206,6 @@ Output akan berupa visual abstrak yang dikenal dengan istilah [[Abstract syntax 
 
 Dalam ilmu komputer, Abstract syntax tree (AST), atau hanya syntax tree, adalah [[representasi pohon|https://en.wikipedia.org/wiki/Parse_tree]] dari struktur ''[[sintaksis abstrak|https://en.wikipedia.org/wiki/Abstract_syntax]]'' dari [[kode sumber|https://en.wikipedia.org/wiki/Source_code]] yang ditulis dalam [[Grammar#language|bahasa pemrograman]]. Setiap simpul pohon menunjukkan konstruksi yang terjadi dalam kode sumber.
 
-==Konfigurasi==
-* [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]]
-* [[ES2015+ cheatsheet|https://devhints.io/es6]]
-* [[Node.js - ES server applications and services|https://en.wikipedia.org/wiki/Node.js]]
-
-===Metode===
-Dengan Diagram Grammar ini kita akan melakukan penelusuran dengan ''[[Tipe-Diagram#abstraction|Konsep Abstraction]]''.   
-
-Ketika mengenkapsulasi maka implementasi ke ''[[Sequence|Diagram Sequence]]'' hanya menunjukkan urutan dan definisi dari [[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]], berarti konsep nya adalah menyembunyikan detail.  
-
-Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke operasi yang tersedia sehingga membuat ''[[struktur pemrograman|https://en.wikipedia.org/wiki/Software_architecture]]'' lebih sederhana dan lebih abstrak.
-
-[[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]] 
-
-Contoh pada ''Diagram Grammar'' sebenarnya ''[[Tipe-Diagram#abstraction|penelusuran]]'' dilakukan menggunakan detail dari ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. Informasi ini ditunjukkan (tidak disembunyikan), tetapi ''[[Grammar#jalankan-parser|dikemas]]'' dan ''[[Grammar#visual-abstraction|diperlihatkan secara Abstrak]]'' dengan menggunakan diagram.
-
-====Pola====
-* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Grammar mengacu ke ''[[Sequence|Diagram Sequence]]''
-* Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki 3 (tiga) turunan: ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'', dan ''[[Grammar#visual-abstraction|Syntax Tree]]''
-* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Grammar#identifikasi|10 Instance]]''
-
-[[Sequence|<img src=https://user-images.githubusercontent.com/36441664/70515089-516e8380-1b67-11ea-8dc4-8b38048d9f33.png>]]
-
-====Bahasa====
-* [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]  
-
-Bahasa terbagi menjadi dua jenis yaitu ''[[Bahasa Natural|https://en.wikipedia.org/wiki/Natural_language]]'' dan ''[[Bahasa Formal|https://en.wikipedia.org/wiki/Formal_language]]''. Secara [[Tipe-Diagram#terminologi|terminologi]], ''bahasa formal'' dapat diuraikan dengan suatu prosedur berupa aturan ([[metalanguage|https://en.wikipedia.org/wiki/Metalanguage]]) yang terdiri dari dua bagian yang disebut dengan ''[[context-free languages|https://en.wikipedia.org/wiki/Context-free_language]]'' and ''[[regular languages|https://en.wikipedia.org/wiki/Regular_language]]''.   
-
-<br>Produk dari prosedur ini disebut dengan Tata bahasa (''[[Grammar|https://en.wikipedia.org/wiki/Grammar]]''). Dalam ''[[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]]'' produk dari prosedur ini disebut dengan ''[[Syntax|https://en.wikipedia.org/wiki/Syntax]]''. Sedangkan aturannya disebut ''[[Metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]''.    
-
-====Grammar====
-* [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]  
-
-Tata bahasa (Grammar) adalah seperangkat aturan untuk dalam menata kata dalam bahasa formal.  
-
-Senada dengan teori bahasa, maka jenis grammar yang terpenting adalah ''[[context-free grammars|https://en.wikipedia.org/wiki/Context-free_grammar]]'' and ''[[regular grammars|https://en.wikipedia.org/wiki/Regular_grammar]]''.  
-
-Context-free grammars adalah yang dipakai untuk ''[[Grammar#syntax|membuat syntax]]'' dalam membangun suatu ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''. Formasi yang banyak digunakan adalah ''[[Backus – Naur Form (BNF)|https://en.wikipedia.org/wiki/Backus%E2%80%93Naur_form]]''.  
-
-Dalam project ini kita akan gunakan ''[[EBNF|https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form]]'' yaitu salah satu keluarga notasi ''Metasyntax BNF'' yang digunakan untuk mengekspresikan (visualisasi) dari Context-free_grammars.  
-```
-grammar = rule, newline;
-rule = lhs, [ ws ], "=", rhs, ";";
-lhs = identifier;
-rhs = [ [ ws ], alternation, [ ws ], { ",", [ ws ], alternation, [ ws ] } ];
-alternation = [ [ ws ], element, [ ws ], { "|", element, [ ws ] } ];
-element = optional | repeated | group | terminal | identifier;
-optional = "[", [ ws ], rhs, [ ws ], "]";
-repeated = "{", [ ws ], rhs, [ ws ], "}";
-group = "(", [ ws ], rhs, [ ws ], ")";
-terminal = dq_string | sq_string;
-dq_string = '"', dq_string_char, '"';
-sq_string = "'", sq_string_char, "'";
-dq_string_char = "'" | character;
-sq_string_char = '"' | character;
-identifier = letter, { identifier_character };
-identifier_character = "_" | letter | digit;
-letter = "A" | "B" | "C" | "D" | "E" | "F" | "G" | "H" | "I" | "J" | "K" | "L"
-       | "M" | "N" | "O" | "P" | "Q" | "R" | "S" | "T" | "U" | "V" | "W" | "X"
-       | "Y" | "Z" | "a" | "b" | "c" | "d" | "e" | "f" | "g" | "h" | "i" | "j"
-       | "k" | "l" | "m" | "n" | "o" | "p" | "q" | "r" | "s" | "t" | "u" | "v"
-       | "w" | "x" | "y" | "z";
-digit = "0" | "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" | "9";
-character = "[" | "]" | "{" | "}" | "(" | ")" | "|" | "," | "=" | ";"
-          | symbol | newline | ws | identifier_character;
-symbol = "~" | "`" | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "-" | "+"
-       | "\" | ":" | "<" | ">" | "?" | "." | "/";
-newline = { [ "\r" ], "n" };
-ws = { "\t" | " " };
-```
 ===Struktur===
 GAST (Grammar AST) data structure
 
