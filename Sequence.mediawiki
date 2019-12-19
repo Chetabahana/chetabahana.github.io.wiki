@@ -54,16 +54,7 @@ Enkapsulasi menekankan pada antarmuka suatu [[class|https://en.wikipedia.org/wik
 [[<img src=https://user-images.githubusercontent.com/36441664/70515089-516e8380-1b67-11ea-8dc4-8b38048d9f33.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
 ====Hirarki====
 ====Korelasi====
-
-===Events===
-* [[DOM_events|https://en.wikipedia.org/wiki/DOM_events]]
-* [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
-
-Events adalah bagian dari object selain method dan property.  
-<br /><br />
-Events merupakan suatu peristiwa adalah tindakan yang dikenali oleh suatu objek, seperti mengklik mouse atau menekan tombol, dan Anda dapat menulis kode untuk merespons.  
-<br /><br />
-Events dapat terjadi sebagai akibat dari tindakan pengguna atau kode program, atau mereka dapat dipicu oleh sistem.  Tindakan seperti ini dalam pemrograman disebut dengan ''[[Interaksi|https://en.wikipedia.org/wiki/Interaction]]''.
+===Realisasi===
 ====Delegasi====
 
 Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada satu entitas yang memberikan sesuatu kepada entitas lain, dan secara sempit ke berbagai [[Sequence#model|model]] hubungan tertentu. Ini termasuk:
@@ -104,6 +95,15 @@ Misalnya, jika seseorang ingin tahu nama saya maka dia tidak bisa langsung menga
 
 Jika seorang pengemudi ingin mempercepat kendaraan maka ada antarmuka (pedal akselerator, roda gigi, dll) untuk tujuan itu.
 
+====Events====
+* [[DOM_events|https://en.wikipedia.org/wiki/DOM_events]]
+* [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
+
+Events adalah bagian dari object selain method dan property.  
+<br /><br />
+Events merupakan suatu peristiwa adalah tindakan yang dikenali oleh suatu objek, seperti mengklik mouse atau menekan tombol, dan Anda dapat menulis kode untuk merespons.  
+<br /><br />
+Events dapat terjadi sebagai akibat dari tindakan pengguna atau kode program, atau mereka dapat dipicu oleh sistem.  Tindakan seperti ini dalam pemrograman disebut dengan ''[[Interaksi|https://en.wikipedia.org/wiki/Interaction]]''.
 ====Grammar====
 Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Sequence akan diproses berdasarkan [[Tipe-Diagram#abstraction|Konsep Abstraction]]
 ===Implementasi===
