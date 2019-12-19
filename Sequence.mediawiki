@@ -15,7 +15,7 @@ Diagram ini merupakan pustaka javascript untuk mengubah teks menjadi [[UML seque
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70861306-9414cf00-1f5e-11ea-8eb6-e96781a68dd9.png>|http://www.micromouseonline.com/2014/05/05/state-machines-introduction/]]
 
-===Model===
+===Konsep===
 * [[OMG Systems Modeling Language|http://www.omgsysml.org/INCOSE-OMGSysML-Tutorial-Final-090901.pdf]]
 * [[Sysl System Specification Language|https://pypi.org/project/sysl/]]
 Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/artifacts/sequenceDiagram.htm]]'' sesuai bagan berikut:
@@ -31,8 +31,8 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: [[Sequence#identifikasi|6 (enam) Object]]
 
 [[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/70704661-0be7bd00-1d05-11ea-9056-5faad2b21c91.png>]]
-
-===Enkapsulasi===
+====Skema====
+===Metode===
 [[Tipe-Diagram#encapsulation|Prinsip dasar]] Enkapsulasi dari suatu [[object|https://en.wikipedia.org/wiki/Object_(computer_science)]] adalah sbb:
 # [[Tipe-diagram#oops|Pemrograman berorientasi objek]] lebih dari sekadar kelas dan objek, ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek.
 # Sangat penting untuk memahami ini, menggunakan [[Sequence#class|suatu class]] untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
