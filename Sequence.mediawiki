@@ -98,12 +98,13 @@ Events dapat terjadi sebagai akibat dari tindakan pengguna atau kode program, at
 ====Grammar====
 Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Sequence akan diproses berdasarkan [[Tipe-Diagram#abstraction|Konsep Abstraction]]
 ===Instantiation===
+[[<img src=https://user-images.githubusercontent.com/36441664/71263455-7c7d8200-2374-11ea-8400-4565ff0641d4.png width=500>|https://link.springer.com/chapter/10.1007/978-3-319-72886-5_1]]
 ====Interaction====
 * [[Interaction diagram|https://www.uml-diagrams.org/uml-25-diagrams.html#interaction-diagram]]
 
 [[Diagram interaksi|https://en.wikipedia.org/wiki/Unified_Modeling_Language#Interaction_diagrams]], adalah salah satu jenis dari [[diagram UML|https://en.wikipedia.org/wiki/Unified_Modeling_Language]], yang menekankan [[Sequence#identifikasi|aliran kontrol]] dan data di antara hal-hal dalam sistem yang ''[[Sequence#model|dimodelkan]]'' untuk suatu ''Interaksi''. Sebagai contoh, diagram urutan menunjukkan bagaimana objek berkomunikasi satu sama lain mengenai urutan pesan.  
 <br /><br />
-[[<img src=https://user-images.githubusercontent.com/36441664/70178430-dcd2b980-170e-11ea-8b4b-df0e8f710670.png>|https://www.uml-diagrams.org/sequence-diagrams.html]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70178430-dcd2b980-170e-11ea-8b4b-df0e8f710670.png width=600>|https://www.uml-diagrams.org/sequence-diagrams.html]]
 
 Cara untuk menggunakan pada ''Diagram Interaksi'' adalah dengan membuat ''[[Instance|https://en.wikipedia.org/wiki/Instance_(computer_science)]]'' Class dan kemudian memanggil ''Method'' nya,  
 
