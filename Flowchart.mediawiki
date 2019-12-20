@@ -22,6 +22,8 @@ Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang
 ====Skema====
 [[<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>|https://id.wikihow.com/Membuka-Toko]]
 ===Metode===
+Sesuai dengan pewarisan yang sudah dijelaskan di bagian sebelumnya maka pada Diagram Flowchart ini akan dilakukan implementasi dari ''Pola Object'' berdasarkan ''Pola Kerja''. 
+
 [[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]   
 
 ====Object====
@@ -54,9 +56,12 @@ Contoh: [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] mob
 
 ====Custom API====
 ==Pengembangan==
+Pada bagian ini kita akan bahas tentang detil pewarisan dari Diagram Flowchart berikut dengan instantiation dan implementasinya. 
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 ===Pewarisan===
-
+Seperti yang sudah dijelaskan pada topik Type Diagram maka pewarisan dari Diagram Flowchart akan dilakukan dengan pola ''Encaptulation'' dengan menggunakan ''Diagram Sequence''.  
+ 
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 ====Class====
 ====Method====
