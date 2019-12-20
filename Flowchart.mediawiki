@@ -20,11 +20,11 @@ Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Channel#identifikasi|24 class]]''
 
 ====Skema====
-Untuk memudahkan dalam pemahaman terhadap ''Skema Kerja'' maka Anda dapat asumsi-kan bahwa implementasi dari Diagram Flowchart adalah memilih opsi yang tersedia ketika akan memulai suatu proses.  
+Untuk memudahkan dalam pemahaman terhadap ''Skema Kerja'' maka Anda dapat asumsi-kan bahwa implementasi dari Diagram Flowchart adalah sebagai antarmuka untuk mendapatkan bentuk dari opsi yang tersedia ketika akan memulai suatu proses.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>|https://id.wikihow.com/Membuka-Toko]]  
 
-Dalam project ini kita analogikan pemilihan dari opsi² tersebut sebagai bentuk hubungan antar kelas. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
+Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
 
 ===Metode===
 Sesuai dengan pewarisan yang sudah dijelaskan di bagian sebelumnya maka pada Diagram Flowchart ini akan dilakukan implementasi dari ''Pola Object'' berdasarkan ''Pola Kerja''. 
