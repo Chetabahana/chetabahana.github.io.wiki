@@ -67,7 +67,7 @@ Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 ===Pewarisan===
-pewarisan dari Diagram Flowchart ke ''[[Sequence|Diagram Sequence]]'' akan dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encaptulation]]''.  
+Sesuai metoda di atas maka Diagram Flowchart berlaku sebagai interface dari Pola Object. Pewarisan pola dari Diagram Flowchart ke ''[[Sequence|Diagram Sequence]]'' akan dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encaptulation]]''.  
  
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 ====Class====
@@ -88,7 +88,6 @@ pewarisan dari Diagram Flowchart ke ''[[Sequence|Diagram Sequence]]'' akan dilak
 ====Collections====
 ====Identifikasi====
 Sesuai ''[[Flowchart#pola|pola]]'' maka [[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]] dalam [[Flowchart#pewarisan|pewarisan]] dari [[Flowchart#metode|instance]] yang [[Flowchart#model|dimodelkan]] pada [[implementasi|https://github.com/chetabahana/flowchart/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=1]] dari [[diagram|https://chetabahana.github.io/flowchart]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/flowchart]] di [[Flowchart#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Flowchart.js]] dengan [[konfigurasi|https://github.com/chetabahana/flowchart/blob/gh-pages/package.json]] berikut:
-
 
 <table>
 <tr><th rowspan="3">Instance</th><th rowspan="3">Pewarisan</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th><th rowspan="3">All</th></tr>
