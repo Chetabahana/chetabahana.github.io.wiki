@@ -96,7 +96,7 @@ Dokumentasi [[Custom API|https://chetabahana.github.io/channel/api/index.html]] 
 ==Pengembangan==
 * [[Understanding Inheritance and Different Types of Inheritance|https://www.dotnettricks.com/learn/oops/understanding-inheritance-and-different-types-of-inheritance]]
 ===Pewarisan===
-Sesuai [[Channel#metode|metode]] di atas maka Diagram Channel akan berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. Pewarisan ke ''[[Route|Diagram Route]]'' dilakukan via [[Channel#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#inheritance|Pola Inheritance]]'':  
+Sesuai [[Channel#metode|metode]] di atas maka Diagram Channel berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. Pewarisan ke ''[[Route|Diagram Route]]'' dilakukan via [[Channel#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#inheritance|Pola Inheritance]]'':  
 
 [[Tipe-Diagram#inheritance|<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>]]
 
