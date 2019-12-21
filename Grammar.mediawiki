@@ -248,7 +248,7 @@ GAST (Grammar AST) data structure
 
 ===Pewarisan===
 * [[What is polymorphism in Javascript?|https://stackoverflow.com/a/40816947/4058484]]
-Sesuai tujuan dari [[Grammar#metode|metode]] di atas maka Diagram Grammar akan berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Abstraction]]''. Pewarisan ke ''[[Channel|Diagram Channel]]'' dilakukan via [[Grammar#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'':  
+Sesuai [[Grammar#metode|metode]] di atas maka Diagram Grammar akan berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Abstraction]]''. Pewarisan ke ''[[Channel|Diagram Channel]]'' dilakukan via [[Grammar#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'':  
 
 [[Tipe-Diagram#polymorphism|<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>]]
 
