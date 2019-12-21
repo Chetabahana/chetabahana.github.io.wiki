@@ -27,10 +27,12 @@ Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki
 ===Metode===
 Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Sequence adalah [[Sequence#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#encapsulation|Pola Enkapsulasi]]'' yang dilakukan pada ''[[Sequence#metode|Diagram Sequence]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Channel#metode|Diagram Channel]]'' guna penelusuran class dengan ''[[Tipe-Diagram#abstraction|Pola Abstraction]]''. 
 
-Untuk mengatur [[Grammar#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Grammar ini dilakukan [[Grammar#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#abstraction|Pola Abstraction]''. 
+Untuk mengatur [[Grammar#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Grammar ini dilakukan [[Grammar#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#abstraction|Pola Abstraction]]''. 
 
-[[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]] 
+[[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]  
 
+
+====Basic====
 Ketika mengenkapsulasi maka implementasi ke ''[[Sequence|Diagram Sequence]]'' hanya menunjukkan urutan dan definisi dari [[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]], berarti konsep nya adalah menyembunyikan detail.  
 
 Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke operasi yang tersedia sehingga membuat ''[[struktur pemrograman|https://en.wikipedia.org/wiki/Software_architecture]]'' lebih sederhana dan lebih abstrak.
