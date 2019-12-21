@@ -65,7 +65,6 @@ Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Channel#struk
 
 [[Channel#realisasi|Realisasi]] dari uraian berikut ini dapat dilihat pada file script ''[[Channel.js|https://chetabahana.github.io/skema/js/draw/Channel.js]]''. Output berupa [[visualisasi|https://chetabahana.github.io/#chetabahana-skema?pad=4]] dari [[Channel#model|hubungan antar kelas]] adalah seperti terlihat pada gambar berikut:
 
-
 ===Struktur===
 [[<img src=https://user-images.githubusercontent.com/36441664/71280712-9461ff80-238e-11ea-87f3-a877d006df13.png>|https://id.wikipedia.org/wiki/MVC]]
 ====Model====
@@ -97,7 +96,7 @@ Dokumentasi [[Custom API|https://chetabahana.github.io/channel/api/index.html]] 
 ==Pengembangan==
 * [[Understanding Inheritance and Different Types of Inheritance|https://www.dotnettricks.com/learn/oops/understanding-inheritance-and-different-types-of-inheritance]]
 ===Pewarisan===
-Sesuai [[Channel#metode|metode]] di atas maka Diagram Channel akan berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. Pewarisan ke ''[[Route|Diagram Route]]'' dilakukan via [[Channel#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#inheritance|Pola Inheritance]]'':  
+Sesuai dengan tujuan dari [[Channel#metode|metode]] di atas maka Diagram Channel akan berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. Pewarisan ke ''[[Route|Diagram Route]]'' dilakukan via [[Channel#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#inheritance|Pola Inheritance]]'':  
 
 [[Tipe-Diagram#inheritance|<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>]]
 
