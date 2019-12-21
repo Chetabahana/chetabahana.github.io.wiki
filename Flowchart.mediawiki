@@ -27,7 +27,7 @@ Untuk memudahkan dalam pemahaman terhadap ''[[Skema Kerja|http://github.com/chet
 Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
 
 ===Metode===
-Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Flowchart adalah pewarisan dari penelusuran ''Pola Class'' yang dilakukan pada ''[[Tree#pewarisan|Diagram Tree]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Sequence|Diagram Sequence]]'' guna penelusuran object dengan ''[[Tipe-Diagram#encapsulation|Pola Encapsulasi]]''. 
+Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Flowchart adalah pewarisan dari penelusuran ''[[Tipe-Diagram#class|Pola Class]]'' yang dilakukan pada ''[[Tree#pewarisan|Diagram Tree]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Sequence|Diagram Sequence]]'' guna penelusuran object dengan ''[[Tipe-Diagram#encapsulation|Pola Encapsulasi]]''. 
 
 Untuk mengatur setelan instance dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Flowchart ini akan dilakukan implementasi dari ''[[Tipe-Diagram#object|Pola Object]]''. 
 
