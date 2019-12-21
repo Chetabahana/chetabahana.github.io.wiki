@@ -29,7 +29,7 @@ Dalam [[ontologi|https://id.wikipedia.org/wiki/Ontologi]], Anda dapat menentukan
 ===Metode===
 * [[Java Inheritance (Subclass and Superclass)|https://www.w3schools.com/java/java_inheritance.asp]]  
 
-Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'' yang dilakukan pada ''[[Channel#metode|Diagram Channel]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Tree|Diagram Tree]'' guna penelusuran instance dengan '[[Tipe-Diagram#class|Pola Class]]''.  
+Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'' yang dilakukan pada ''[[Channel#metode|Diagram Channel]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Tree|Diagram Tree]]'' guna penelusuran instance dengan '[[Tipe-Diagram#class|Pola Class]]''.  
 
 <br>Untuk mengatur [[Route#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Route ini dilakukan [[Route#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
 
