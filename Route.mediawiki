@@ -82,6 +82,8 @@ Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses
 [[<img src=https://user-images.githubusercontent.com/36441664/71162248-7658aa00-227d-11ea-8cd4-48ec2a246164.png width=600>|https://blog.argoproj.io/introducing-argo-cd-declarative-continuous-delivery-for-kubernetes-da2a73a780cd]]
 
 ==Pengembangan==
+Pada bagian ini kita akan bahas tentang detil [[Route#pewarisan|pewarisan]] dari Diagram Route berikut dengan [[Route#instantiation|instantiation]] dan [[Route#implementasi|implementasinya]].  
+
 [[<img src=https://user-images.githubusercontent.com/36441664/69799589-23ec1680-1206-11ea-88d1-81528fbceb64.png>|https://chetabahana.github.io/#chetabahana-skema?pad=5]]
 ===Pewarisan===
 Sesuai dengan tujuan dari [[Route#metode|metode]] di atas maka Diagram Route akan berlaku sebagai interface dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. Pewarisan ke ''[[Tree#metode|Diagram Tree]]'' dilakukan via [[Route#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#class|Pola Class]]'':  
