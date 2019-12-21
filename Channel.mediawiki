@@ -94,6 +94,8 @@ Dokumentasi [[Custom API|https://chetabahana.github.io/channel/api/index.html]] 
 [[<img src=https://user-images.githubusercontent.com/36441664/70846221-b5f05200-1e89-11ea-88a5-7679f416f3d3.png>|https://pccontrol.wordpress.com/2014/02/14/pengetahuan-dasar-er-diagram-diagram-relasi-entitas/]]
 
 ==Pengembangan==
+Pada bagian ini kita akan bahas tentang detil [[Channel#pewarisan|pewarisan]] dari Diagram Channel berikut dengan [[Channel#instantiation|instantiation]] dan [[Channel#implementasi|implementasinya]].  
+
 * [[Understanding Inheritance and Different Types of Inheritance|https://www.dotnettricks.com/learn/oops/understanding-inheritance-and-different-types-of-inheritance]]
 ===Pewarisan===
 Sesuai [[Channel#metode|metode]] di atas maka Diagram Channel berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. Pewarisan ke ''[[Route#metode|Diagram Route]]'' dilakukan via [[Channel#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#inheritance|Pola Inheritance]]'':  
