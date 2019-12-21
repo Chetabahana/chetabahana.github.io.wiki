@@ -39,13 +39,12 @@ Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram
 
 Untuk mengatur [[Channel#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Channel ini dilakukan [[Channel#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. 
 
+[[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
+
 ====Prinsip====
 [[Tipe-Diagram#polymorphism|Polimorfism]] merupakan penurunan terhadap objek yang sama namun berbeda kelas tergantung letak objek tersebut pada jenjang ''[[Grammar#pewarisan|pewarisan]]''.
 
 Metode ini digunakan untuk memutuskan metode mana yang akan [[Channel#terapan|diterapkan]] ke ''[[Channel#hirarki|hierarki kelas]]'' sehingga memungkinkan ''[[Channel#korelasi|korelasi]]'' guna pemisahan masalah secara [[Channel#terapan|lebih spesifik]].
-
-[[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
-
 ====Terapan====
 * [[Inheritance is not Subtyping|https://medium.com/@mattia512maldini/inheritance-is-not-subtyping-b84488eca5ea]]
 * [[Reveal the magic behind subtype polymorphism|https://www.javaworld.com/article/2075223/reveal-the-magic-behind-subtype-polymorphism.html]]
