@@ -84,7 +84,9 @@ Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses
 ==Pengembangan==
 [[<img src=https://user-images.githubusercontent.com/36441664/69799589-23ec1680-1206-11ea-88d1-81528fbceb64.png>|https://chetabahana.github.io/#chetabahana-skema?pad=5]]
 ===Pewarisan===
-[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]  
+Sesuai dengan tujuan dari [[Route#metode|metode]] di atas maka Diagram Route akan berlaku sebagai interface dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. Pewarisan ke ''[[Tree|Diagram Tree]]'' dilakukan via [[Route#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#class|Pola Class]]'':  
+
+[[Tipe-Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>]]  
 
 Class merupakan model yang berisi kumpulan Method dan Property dalam suatu unit untuk suatu tujuan tertentu. Sebagai contoh class manusia memiliki Method: makan, minum, tidur. Sedangkan Property memiliki berat, tinggi, usia.  
 ====Object====
