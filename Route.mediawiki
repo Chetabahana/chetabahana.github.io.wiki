@@ -26,13 +26,12 @@ Dalam [[ontologi|https://id.wikipedia.org/wiki/Ontologi]], Anda dapat menentukan
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71169194-f5a0aa80-228a-11ea-8c8f-a6453c469900.png width=600>|http://vowl.visualdataweb.org/webvowl.html]]
 
-
 ===Metode===
 * [[Java Inheritance (Subclass and Superclass)|https://www.w3schools.com/java/java_inheritance.asp]]  
 
-Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'' yang dilakukan pada ''[[Channel#metode|Diagram Channel]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Tree|Diagram Tree]'' guna penelusuran instance dengan ''[[Tipe-Diagram#class|Pola Class]]''.  
+Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'' yang dilakukan pada ''[[Channel#metode|Diagram Channel]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Tree|Diagram Tree]'' guna penelusuran instance dengan '[[Tipe-Diagram#class|Pola Class]]''.  
 
-Untuk mengatur [[Route#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Route ini dilakukan [[Route#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
+<br>Untuk mengatur [[Route#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Route ini dilakukan [[Route#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
 
 [[Tipe-Diagram#inheritance|<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>]]
 
