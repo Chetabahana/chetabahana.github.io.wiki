@@ -35,7 +35,7 @@ Sebelumnya diduga benang ini adalah tunggal, tetapi rupanya lebih ''[[mirip kabe
 Dalam project ini kita analogikan simpul² tersebut sebagai bentuk [[Channel#model|hubungan antar kelas]]. Dengan ''Diagram Channel'' maka kita akan melanjutkan proses penelusuran terhadap bagian ini.
 
 ===Metode===
-Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Channel adalah [[Grammar#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#abstraction|Pola Abstraction]]'' yang dilakukan pada ''[[Grammar#metode|Diagram Grammar]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Route|Diagram Route]]'' guna penelusuran class dengan ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
+Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Channel adalah [[Grammar#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#abstraction|Pola Abstraction]]'' yang dilakukan pada ''[[Grammar#metode|Diagram Grammar]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Route#metode|Diagram Route]]'' guna penelusuran class dengan ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
 
 Untuk mengatur [[Channel#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Channel ini dilakukan [[Channel#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. 
 
