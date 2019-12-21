@@ -27,7 +27,7 @@ Untuk memudahkan dalam pemahaman terhadap ''[[Skema Kerja|http://github.com/chet
 Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
 
 ===Metode===
-Sesuai dengan ''[[Tree#pewarisan|pewarisan]]'' yang sudah dijelaskan di bagian sebelumnya maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Flowchart ini akan dilakukan implementasi dari ''[[Tipe-Diagram#object|Pola Object]]''. 
+Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'' Diagram Flowchart yang merupakan ''[[Tree#pewarisan|pewarisan]]'' dari ''Diagram Tree'' akan digunakan sebagai interface dari pola Encapsulasi pada Diagram Sequence . Berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Flowchart ini akan dilakukan implementasi dari ''[[Tipe-Diagram#object|Pola Object]]''. 
 
 [[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]   
 
@@ -65,7 +65,7 @@ Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 ===Pewarisan===
-Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'' maka pewarisan dari Diagram Flowchart ke ''[[Sequence|Diagram Sequence]]'' akan dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encaptulation]]''.  
+pewarisan dari Diagram Flowchart ke ''[[Sequence|Diagram Sequence]]'' akan dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encaptulation]]''.  
  
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 ====Class====
