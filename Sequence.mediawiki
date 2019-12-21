@@ -34,9 +34,9 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 ====Skema====
 [[<img src=https://user-images.githubusercontent.com/36441664/71183332-65725d80-22aa-11ea-8b3d-98fa0fb7063b.png>|https://koinworks.com/blog/langkah-untuk-membangun-brand-bisnis/]]
 ===Metode===
-Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Sequence adalah [[Flowchart#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#class|Pola Class]]'' yang dilakukan pada ''[[Flowchart#metode|Diagram Flowchart]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Grammar#metode|Diagram Grammar]]'' guna penelusuran class dengan ''[[Tipe-Diagram#abstraction|Pola Abstraction]]''. 
+Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Sequence adalah [[Flowchart#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#object|Pola Object]]'' yang dilakukan pada ''[[Flowchart#metode|Diagram Flowchart]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Grammar#metode|Diagram Grammar]]'' guna penelusuran class dengan ''[[Tipe-Diagram#abstraction|Pola Abstraction]]''. 
 
-Untuk mengatur [[Sequence#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Sequence ini dilakukan [[Sequence#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#encapsulation|Encapsulasi]]''. 
+Untuk mengatur [[Sequence#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Sequence ini dilakukan [[Sequence#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#encapsulation|Pola Encapsulasi]]''. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 ====Object====
