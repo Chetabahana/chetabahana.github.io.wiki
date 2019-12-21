@@ -106,6 +106,7 @@ Dalam [[Route#korelasi|ontologi]], Anda dapat menentukan hubungan antara propert
 
 ==Pengembangan==
 ===Pewarisan===
+Sesuai dengan tujuan dari [[Tree#metode|metode]] di atas maka Diagram Tree akan berlaku sebagai interface dari ''[[Tipe-Diagram#class|Pola Class]]''. Pewarisan ke ''[[Flowchart|Diagram Flowchart]]'' dilakukan via [[Tree#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#class|Pola Object]]'':  
 [[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
 ====Method====
 Method dalam sebuah class dapat merubah Property yang dimiliki oleh class tersebut. Sebuah class merupakan dasar dari modularitas dan struktur dalam pemrograman berorientasi object. 
