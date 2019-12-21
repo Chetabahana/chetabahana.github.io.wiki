@@ -248,9 +248,11 @@ GAST (Grammar AST) data structure
 
 ===Pewarisan===
 * [[What is polymorphism in Javascript?|https://stackoverflow.com/a/40816947/4058484]]
-Polymorphic dapat berarti banyak bentuk, yaitu kita dapat menimpa (override) suatu method, yang berasal dari parent class (super class) dimana object tersebut diturunkan, sehingga memiliki kelakuan yang berbeda. 
+Sesuai tujuan dari [[Grammar#metode|metode]] di atas maka Diagram Grammar akan berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Abstraction]]''. Pewarisan ke ''[[Grammar|Diagram Grammar]]'' dilakukan via [[Grammar#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#polymorphism|Polymorphism]]'':  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
+[[Tipe-Diagram#polymorphism|<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>]]
+
+Polymorphism dapat berarti banyak bentuk, yaitu kita dapat menimpa (override) suatu method, yang berasal dari parent class (super class) dimana object tersebut diturunkan, sehingga memiliki kelakuan yang berbeda. 
 
 ====Sub====
 Dapat menggunakan kelas-kelas yang kita buat (sebagai super kelas) dan membuat subkelas baru berdasar superkelas tersebut dengan karakteristik yang lebih khusus dari behaviour umum yang dimiliki superkelas.  
