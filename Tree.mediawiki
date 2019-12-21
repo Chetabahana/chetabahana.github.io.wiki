@@ -141,6 +141,8 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 ===Implementasi===
 ====Collections====
 ====Identifikasi====
+Sesuai ''[[Tree#pola|pola]]'' maka [[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]] dalam [[Tree#pewarisan|pewarisan]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] pada [[implementasi|https://github.com/chetabahana/tree/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]] berikut:
+
 <table>
 <tr><th rowspan="3">Instance</th><th rowspan="3">Pewarisan</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th><th rowspan="3">All</th></tr>
 <tr><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th></tr>
