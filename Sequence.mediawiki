@@ -242,7 +242,7 @@ Untuk membangun ''[[Sequence#piramida-data|piramida data]]'' maka [[output feed.
 ```
 
 ====Identifikasi====
-Guna mendukung [[Sequence#pewarisan|pewarisan]] maka perlu diatur ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dari [[Sequence#class|setiap class]] yang akan [[Sequence#model|dimodelkan]]. Berdasarkan ''[[Sequence#pola|Pola Diagram]]'' maka identifikasi ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]] pada file [[Sequence#collections|collections]] sesuai tabel berikut:
+Sesuai ''[[Sequence#pola|pola]]'' maka [[Flowchart#identifikasi|identifikasi]] dalam [[Sequence#pewarisan|pewarisan]] dari [[Sequence#instance|instance]] yang [[Sequence#model|dimodelkan]] pada [[implementasi|https://github.com/chetabahana/sequence/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=2]] dari [[diagram|https://chetabahana.github.io/sequence]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]] di [[Sequence#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Sequence.js]] dengan [[konfigurasi|https://github.com/chetabahana/sequence/blob/gh-pages/package.json]] berikut:
 
 <table>
 <tr><th rowspan="3">Instance</th><th rowspan="3">Pewarisan</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th><th rowspan="3">All</th></tr>
