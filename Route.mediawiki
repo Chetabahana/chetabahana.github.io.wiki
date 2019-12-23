@@ -205,7 +205,7 @@ Sesuai ''[[Route#pola|pola]]'' maka [[Channel#identifikasi|identifikasi]] dalam 
 </table>
 
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):  
-# Pola identifikasi pada ''Diagram Route'' dilakukan agar pewarisan instance dari ''[[Channel#pewarisan|Diagram Channel]]'' dapat diproses sesuai pola dari ''[[Flowchart#metode|Diagram Flowchart]]''. Contoh: 4 <code>forms</code> dari <code>Input</code> dipasangkan dengan 4 <code>array</code> dari <code>Fix Input</code> via <code>models1</code> dan <code>models2</code> dari <code>Sub Input</code>.  
+# [[Route#metoda|Pola Inheritance]] pada ''Diagram Route'' disetel agar pewarisan instance dari ''[[Channel#pewarisan|Diagram Channel]]'' dapat diproses sesuai pola dari ''[[Flowchart#metode|Diagram Flowchart]]''. Contoh: 4 <code>forms</code> dari <code>Input</code> dipasangkan dengan 4 <code>array</code> dari <code>Fix Input</code> via <code>models1</code> dan <code>models2</code> dari <code>Sub Input</code>.  
 # Baik <code>Uji Input</code> maupun <code>Uji Hasil</code> memiliki tiga (3) turunan. Karena <code>Fix Output</code> mempunyai koneksi [[Channel#multipath|paralel]] maka tiap <code>Uji Hasil</code> disetel triple (total 9). Dengan demikian <code>Sub Output</code> dan <code>Fix Intput</code> memiliki 4 pewarisan: 1 dari <code>Uji Input</code> dan 3 dari <code>Fix Output</code>.
 
 [[Tree#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
