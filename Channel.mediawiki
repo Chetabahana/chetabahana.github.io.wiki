@@ -159,8 +159,6 @@ Ini adalah kombinasi dari lebih dari satu warisan. Oleh karena itu, itu mungkin 
 ===Implementasi===
 Inheritance  adalah kemampuan untuk menciptakan sebuah kelas baru dari kelas yang ada . Anda dapat menambahkan perangkat tambahan untuk kelas yang ada tanpa memodifikasi kelas yang asli  dengan  menciptakan kelas baru yang mewarisi dari kelas yang ada.  
 
-Anda dapat menambahkan atau memodifikasi variabel kelas dan metode. Misalnya, setiap bentuk yang Anda buat diwariskan dari, atau berasal dari, kelas Formulir yang sudah ada.  
-
 Kelas yang asli dikenal sebagai kelas dasar, superclass, atau kelas induk. Kelas yang diwarisi disebut subclass, kelas turunan, atau kelas anak. Tentu saja, kelas baru dapat mewarisi dari subclass – subclass yang menjadi superclass.   
 
 Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung metode yang unik untuk kelas turunan. di warisan, biasanya kelas pergi dari umum ke yang lebih spesifik 
@@ -241,6 +239,8 @@ Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bag
 [[Route#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
 
 Perhatikan dengan seksama pada baris pertama dari file kelas untuk bentuk :Konsep inheritance ini membuat Class lebih terstruktur. Class yang diturunkan dinamakan Parent Class (induk) sedangkan Class yang menerima turunan disebut Child Class (anak).  
+
+Anda dapat menambahkan atau memodifikasi variabel kelas dan metode. Misalnya, setiap bentuk yang Anda buat diwariskan dari, atau berasal dari, kelas yang sudah ada.  
 
 Berikutnya kita akan melakukan [[Channel#pewarisan|pewarisan]] ini dengan menggunakan  ''[[Route|Diagram Route]]''.  
 
