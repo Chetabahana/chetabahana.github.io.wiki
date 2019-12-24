@@ -191,9 +191,10 @@ Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bag
 # Karena [[Tree#instance|pewarisan instance]] terjadi sejak mula dari ''[[Grammar#identifikasi|Diagram Grammar]]''  maka pola identifikasi disetel mengikuti pola pewarisan yang terjadi pada diagram ini sampai ke ''[[Route#identifikasi|Diagram Route]]''. 
 # [[Tree#object|Deklarasi object]] dilakukan via ''[[Tipe-Diagram#piramida|piramida pewarisan]]'' untuk menentukan <code>class</code> baru guna menampilkan output berupa <code>object</code> turunan. Penentuan <code>class</code> disetel berdasarkan ''[[Tipe-Diagram#Akurasi|akurasi]]'' dari <code>object</code> turunan terhadap pola dari ''[[Flowchart|Diagram Flowchart]]''.
 # Sesuai karakter ''Paralel Result'' dari ''[[Flowchart|Diagram Flowchart]]'' maka ''[[Route|Diagram Route]]'' akan berfungsi sebagai basis dimana ''akurasi'' dari pewarisan <code>object</code> hanya dapat diukur bilamana <code>class</code> terkoneksi paralel dengan dua ''[[Tipe-Diagram#piramida|piramida data]]'' yang saling berkaitan via ''[[Channel|Diagram Channel]]''.  
-# Seperti telah dijelaskan pada bagian ''[[Tipe-Diagram#Konstruksi|Konstruksi Diagram]]'', ''piramida data'' pada project ini dikonfigurasikan pada setiap repository yang terkait dengan ''[[Tipe-Diagram#paket-npm|Paket NPM]]'' dan diupdate secara otomatis berdasarkan progres terhadap ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' via ''[[Akun-GitHub-Actions|GitHub Actions]]''.
 
-[[Flowchart#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
+[[Flowchart#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]  
+
+Seperti telah dijelaskan pada bagian ''[[Tipe-Diagram#Konstruksi|Konstruksi Diagram]]'', ''piramida data'' pada project ini dikonfigurasikan pada setiap repository yang terkait dengan ''[[Tipe-Diagram#paket-npm|Paket NPM]]'' dan diupdate secara otomatis berdasarkan progres terhadap ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' via ''[[Akun-GitHub-Actions|GitHub Actions]]''.
 
 Berikutnya kita akan melakukan [[Tree#pewarisan|pewarisan]] ini dengan menggunakan  ''[[Flowchart|Diagram Flowchart]]''.  
 
