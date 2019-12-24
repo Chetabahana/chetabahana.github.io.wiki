@@ -190,7 +190,7 @@ Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bag
 # Sesuai [[Tree#metode|Pola Class]] yang menekankan penurunan terhadap object tertentu maka identifikasi pada ''Diagram Tree'' disetel sebagai [[Tree#classes|representasi class]] yang telah ditentukan via penelusuran object yang dilakukan sejak dari ''[[Sequence#identifikasi|Diagram Sequence]]''.
 # Karena [[Tree#instance|pewarisan instance]] terjadi sejak mula dari ''[[Grammar#identifikasi|Diagram Grammar]]''  maka pola identifikasi disetel mengikuti pola pewarisan yang terjadi pada diagram ini sampai ke ''[[Route#identifikasi|Diagram Route]]''. 
 # [[Tree#object|Deklarasi object]] dilakukan via ''[[Tipe-Diagram#piramida|piramida pewarisan]]'' untuk menentukan <code>class</code> baru guna menampilkan output berupa <code>object</code> turunan.
-# Pada proses penampilan output  maka ''Diagram Route'' akan berfungsi sebagai basis dimana untuk maka akan diperlukan dua koneksi data ke ''Diagram Channel'' sesuai karakter yang identik dengan proses ''Paralel Result'' dari ''[[Flowchart|Diagram Flowchart]]''.  
+# Pada proses penampilan output  maka ''Diagram Route'' akan berfungsi sebagai basis dimana pewarisan <code>object</code> akan diperlukan dua piramida data via ''Diagram Channel'' sesuai karakter ''Paralel Result'' dari ''[[Flowchart|Diagram Flowchart]]''.  
 
 [[Flowchart#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
 
