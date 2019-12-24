@@ -90,6 +90,7 @@ graphql(schema, '{ hello }', root).then((response) => {
 ```js
 { data: { hello: 'Hello world!' } }
 ```
+[[<img src=https://user-images.githubusercontent.com/36441664/71417992-e65e9a00-269a-11ea-8a4c-698886157761.png>|https://grandstack.io/docs/guide-graphql-schema-design.html#a-single-cypher-database-query-is-generated-for-each-graphql-request]]
 ===Struktur===
 [[<img src=https://user-images.githubusercontent.com/36441664/71375240-21f05a00-25f0-11ea-8259-ebd81a04bf3f.png width=500>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
 ====Model====
