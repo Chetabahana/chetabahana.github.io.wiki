@@ -175,7 +175,9 @@ Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamu
 
 Hal ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari <code>instance</code> hasil interaksi sebelumnya pada diagram lain sehingga sejatinya sudah siap untuk diproses via [[Tree#query|query]]. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png>|https://grandstack.io/docs/guide-graphql-schema-design.html]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png>|https://grandstack.io/docs/guide-graphql-schema-design.html]]  
+
+Karena [[Tree#instantiate|pewarisan instance]] terjadi sejak mula dari ''[[Grammar#identifikasi|Diagram Grammar]]''  maka pola identifikasi disetel mengikuti [[Tree#skema|skema pewarisan]] yang terjadi pada diagram ini sampai ke ''[[Route#identifikasi|Diagram Route]]''. 
 ====Identifikasi====
 Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] dalam [[Tree#pewarisan|pewarisan]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] pada [[implementasi|https://github.com/chetabahana/tree/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]] berikut:
 
@@ -192,7 +194,6 @@ Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] dalam [[T
 
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):    
 # Sesuai [[Tree#metode|Pola Class]] yang menekankan penurunan terhadap object tertentu maka identifikasi pada ''Diagram Tree'' disetel sebagai [[Tree#classes|representasi class]] yang telah ditentukan via [[Tree#object|penelusuran object]] yang dilakukan sejak dari ''[[Sequence#identifikasi|Diagram Sequence]]''.
-# Karena [[Tree#instantiate|pewarisan instance]] terjadi sejak mula dari ''[[Grammar#identifikasi|Diagram Grammar]]''  maka pola identifikasi disetel mengikuti [[Tree#skema|skema pewarisan]] yang terjadi pada diagram ini sampai ke ''[[Route#identifikasi|Diagram Route]]''. 
 # [[Tree#object|Deklarasi object]] dilakukan via [[Tree#Query|query]] ke ''[[Tree#database|piramida pewarisan]]'' untuk menentukan <code>class</code> baru guna menampilkan output berupa <code>object</code> turunan. Penentuan <code>class</code> ini disetel berdasarkan ''[[Tipe-Diagram#Akurasi|akurasi]]'' dari <code>object</code> turunan terhadap [[Tree#korelasi|korelasinya]] dengan pola dari ''[[Flowchart|Diagram Flowchart]]''.
 # Sesuai karakter ''Paralel Result'' dari ''[[Flowchart|Diagram Flowchart]]'' maka ''[[Route|Diagram Route]]'' akan beralih fungsi sebagai [[Tree#instance|instance]] dimana ''akurasi'' dari pewarisan <code>object</code> hanya dapat diukur bilamana <code>class</code> ''[[Tree#collections|terkoneksi paralel]]'' dengan dua ''[[Tipe-Diagram#piramida|piramida data]]'' yang [[Tree#instantiation|saling berkaitan]] via ''[[Channel|Diagram Channel]]''.  
 
