@@ -191,7 +191,7 @@ Berbeda dengan penerapan pada diagram lain yang hanya menggunakan konsep ''[[Tre
 
 Konsep ini merupakan konsep pengembangan dari ''Neural Network'', proses ini yang umumnya menggandakan ''Hidden Data'' untuk menerapkan tingkat yang lebih tersembunyi agar algoritma dapat menangani data penting dengan struktur yang berbeda.
 
-Pada dasarnya, teknik ini membantu untuk menyelidiki banyak model kritis nonlinier termasuk juga untuk mengukur ''[[Tipe-Diagram#Akurasi|akurasi]]'' output dari ''Neural Network''.
+Pada dasarnya, teknik ini berfungsi seperti ''check and recheck'' membantu untuk menyelidiki banyak model kritis nonlinier (misakan akibat adanya peningkatan volume data) termasuk juga untuk mengukur tingkat ''[[Tipe-Diagram#Akurasi|akurasi]]'' output dari ''Neural Network''.
 
 Penggunaan konsep ini dimungkinkan karena Diagram Tree dapat digunakan bukan hanya menguji output namun juga input dengan cara query input dari hasil output dimana koneksi paralel akan terjadi pada <code>class</code> induk. Ini berguna untuk mengembangkan konsep kerja kearah paralel. 
 
