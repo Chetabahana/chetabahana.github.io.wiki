@@ -193,9 +193,9 @@ Konsep ini merupakan konsep pengembangan dari ''Neural Network''. Pada dasarnya,
 
 Berbeda dengan jaringan saraf tradisional, proses ini yang umumnya menggandakan ''Hidden Data'' untuk menerapkan tingkat yang lebih tersembunyi agar algoritma dapat menangani data penting dengan struktur yang berbeda.
 
-Penggunaan konsep ini dimungkinkan karena Diagram Tree dapat digunakan bukan hanya menguji output namun juga input dengan cara query input dari hasil output dimana koneksi paralel akan terjadi pada <code>class</code> induk. 
+Penggunaan konsep ini dimungkinkan karena Diagram Tree dapat digunakan bukan hanya menguji output namun juga input dengan cara query input dari hasil output dimana koneksi paralel akan terjadi pada <code>class</code> induk. Ini berguna untuk mengembangkan konsep kerja kearah paralel. 
 
-Ini berguna untuk mengembangkan konsep kerja kearah paralel. Contoh konkretnya adalah bilamana ''[[Channel#skema|skema jaring laba laba]]'' juga diterapkan pada ''Diagram Sequence'', dimana jika Anda ingin mendapatkan akurasi dari turunan <code>Object1</code> maka Anda terlebih dahulu membangun piramida data pada <code>Object2</code>.
+Contoh konkretnya adalah bilamana ''[[Channel#skema|skema jaring laba laba]]'' juga diterapkan pada ''[[Sequence|Diagram Sequence]]'', dimana jika Anda ingin mendapatkan akurasi dari turunan <code>Object1</code> maka Anda akan perlu terlebih dahulu membangun piramida data pada <code>Object2</code>.
 
 Demikian juga jika Anda ingin mendapatkan akurasi dari turunan <code>Object2</code> maka Anda perlu membangun piramida data pada <code>Object3</code>, demikian seterusnya. 
 
