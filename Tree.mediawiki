@@ -50,7 +50,7 @@ Ada sejumlah konsep yang [[didefinisikan|https://graphql.org/learn/schema/]] dal
 ## Satu-ke-banyak (panah)
 ## Many-to-many (panah dua sisi - tidak ditemukan dalam diagram di atas).
 
-Kesimpulannya skema yang dikembangkan lebih ke tujuan percabangan suatu object atau data, jadi seolah seperti dahan dan ranting pohon atau [[Tree|https://en.wikipedia.org/wiki/Tree]], sesuai dengan nama diagram yang kita bahas.  
+Kesimpulannya skema yang dikembangkan lebih ke tujuan percabangan suatu object atau data, jadi seolah seperti dahan dan ranting pohon atau ''[[Tree|https://en.wikipedia.org/wiki/Tree]]'', sesuai dengan nama diagram yang kita bahas.  
 ===Metode===
 Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Tree adalah [[Route#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#inheritance|Pola Inheritance]]'' yang dilakukan pada ''[[Route#metode|Diagram Route]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Flowchart#Metode|Diagram Flowchart]]'' guna penelusuran instance dengan ''[[Tipe-Diagram#object|Pola Object]]''.  
 
