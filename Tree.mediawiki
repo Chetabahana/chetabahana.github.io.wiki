@@ -28,6 +28,9 @@ Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang
 Keduanya berorientasi ''[[API|https://en.wikipedia.org/wiki/Application_programming_interface]]''. Intinya, Anda membangun permintaan Anda dengan mendefinisikan sumber daya yang Anda inginkan. Anda mengirim ini melalui POST ke server, dan responsnya cocok dengan format permintaan Anda
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71421300-97b9fb80-26ac-11ea-9561-0e91e58ee922.png>|http://graphdatamodeling.com/Graph%20Data%20Modeling/GraphQL/GraphQL.html]]
+
+GraphQL adalah [[tren baru|https://habr.com/en/post/476308/]] dan alternatif terbaik untuk arsitektur berbasis ''[[REST|https://en.wikipedia.org/wiki/Representational_state_transfer]]'' yang menarik semua data yang relevan dari beberapa situs dengan satu permintaan. Hal ini meningkatkan interaksi klien-server dan mengurangi latensi yang membuat aplikasi jauh lebih responsif kepada pengguna.
+
 ====Skema====
 Ada sejumlah konsep yang [[didefinisikan|https://graphql.org/learn/schema/]] dalam konteks GraphQL. Model konsep berikut menjabarkan semua yang penting:
 
