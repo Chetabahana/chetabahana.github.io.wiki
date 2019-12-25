@@ -177,7 +177,7 @@ Hal ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</co
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png>|https://grandstack.io/docs/guide-graphql-schema-design.html]]  
 
-Karena [[Tree#instantiate|pewarisan instance]] terjadi dari interaksi yang dilakukan pada ''[[Sequence#identifikasi|Diagram Sequence]]''  maka pola identifikasi disetel mengikuti [[Tree#skema|skema pewarisan]] yang terjadi sejak mula pada ''[[Grammar#identifikasi|Diagram Grammar]]'' sampai ke ''[[Route#identifikasi|Diagram Route]]'' dimana diagram akan beralih fungsi sebagai <code>instance</code>.  
+Karena [[Tree#instantiate|pewarisan instance]] terjadi dari interaksi yang dilakukan pada ''[[Sequence#identifikasi|Diagram Sequence]]''  maka pola identifikasi disetel mengikuti [[Tree#skema|skema pewarisan]] yang terjadi sejak mula pada ''[[Grammar#identifikasi|Diagram Grammar]]'' sampai ke ''[[Route#identifikasi|Diagram Route]]'' yang akan beralih fungsi sebagai basis <code>instance</code>.  
 
 Sesuai karakter ''Paralel Result'' dari ''[[Flowchart|Diagram Flowchart]]'' maka ''[[Tipe-Diagram#Akurasi|akurasi]]'' dari pewarisan <code>object</code> ini hanya dapat diukur bilamana <code>class</code> ''[[Tree#instantiation|terkoneksi paralel]]'' dengan dua ''[[Tipe-Diagram#piramida|piramida data]]'' yang [[Tree#instantiation|saling berkaitan]] via <code>instance</code> dari ''[[Channel|Diagram Channel]]''.  
 
