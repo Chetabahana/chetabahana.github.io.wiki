@@ -11,7 +11,7 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Case Study: [[GitHub Action|https://github.com/chetabahana/tree/actions]] & [[Wiki|https://github.com/chetabahana/tree/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/tree/test/fixtures/three.graphql/index.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=6]]
 
-Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga adalah [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] namun [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini bukan antar Class melainkan ''[[Tipe-Diagram#class|Class yang ditentukan]]''. Deklarasi dilakukan via ''[[Tree#query|query]]'' ke dalam bentuk grafik dengan meggunakan [[Three.js|https://github.com/mrdoob/three.js/]] dan [[GraphQL|https://github.com/graphql/graphiql]].  
+Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga adalah [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] namun [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini bukan antar Class melainkan ''[[Tipe-Diagram#class|Class yang ditentukan]]''.  
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71287350-bf525080-239a-11ea-9e6c-e3d535a48278.png>|https://www.viralpatel.net/graphql-spring-boot-tutorial/]]
 
@@ -23,6 +23,8 @@ Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Tree#identifikasi|3 Subclass]]''
 
 ====Node====
+Deklarasi pada ''Diagram Tree'' dilakukan via ''[[Tree#query|query]]'' ke dalam bentuk grafik dengan meggunakan [[Three.js|https://github.com/mrdoob/three.js/]] dan [[GraphQL|https://github.com/graphql/graphiql]].  
+
 [[Three.js|https://en.wikipedia.org/wiki/Three.js]] seperti halnya [[Route#node|D3.js]], adalah pustaka JavaScript yang digunakan untuk membuat dan menampilkan grafik komputer 3D animasi menggunakan [[WebGL|https://en.wikipedia.org/wiki/WebGL]]. Sedangkan [[GraphQL|https://en.wikipedia.org/wiki/GraphQL]] adalah bahasa yang dikembangkan oleh Facebook selama beberapa tahun secara internal.  
 
 Keduanya berorientasi ''[[API|https://en.wikipedia.org/wiki/Application_programming_interface]]''. Intinya, Anda membangun permintaan Anda dengan mendefinisikan sumber daya yang Anda inginkan. Anda mengirim ini melalui POST ke server, dan responsnya cocok dengan format permintaan Anda
