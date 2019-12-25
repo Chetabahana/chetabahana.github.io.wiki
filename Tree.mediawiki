@@ -23,6 +23,8 @@ Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Tree#identifikasi|3 Subclass]]''
 
 ====Node====
+GraphQL adalah bahasa yang dikembangkan oleh Facebook selama beberapa tahun. Intinya, Anda membangun permintaan Anda dengan mendefinisikan sumber daya yang Anda inginkan. Anda mengirim ini melalui POST ke server, dan responsnya cocok dengan format permintaan Anda
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71421300-97b9fb80-26ac-11ea-9561-0e91e58ee922.png>|http://graphdatamodeling.com/Graph%20Data%20Modeling/GraphQL/GraphQL.html]]
 ====Skema====
 [[<img src=https://user-images.githubusercontent.com/36441664/71421114-74428100-26ab-11ea-858c-b492a39ee552.png>|https://glennas.wordpress.com/2011/03/13/understanding-graph-databases-marko-rodriguez/]]
@@ -116,11 +118,12 @@ graphql(schema, '{ hello }', root).then((response) => {
 
 [[<img src=https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png width=600>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Delivery#tampilkan-produk-unggulan]]
 ====Custom API====
-* [[Google Cloud Vision API|http://blog.nostratech.com/2017/12/google-cloud-vision-api.html]]
-* [[GraphQL on Cloud Functions for Firebase|https://codeburst.io/graphql-on-cloud-functions-for-firebase-153fe7b02ea5]]
+* [[GraphQL on Cloud Functions for Firebase|https://codeburst.io/graphql-on-cloud-functions-for-firebase-153fe7b02ea5]]  
 * [[Google Gets Serious About Managing APIs|https://www.programmableweb.com/news/google-gets-serious-about-managing-apis-hosted-google-cloud-platform/brief/2016/09/06]]
 
-[[<img src=https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png width=600>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki#kenapa-google-cloud]]
+[[GraphQL-API-v4|GitHub API]] dan [[Google Cloud Vision API|http://blog.nostratech.com/2017/12/google-cloud-vision-api.html]]
+
+<br>[[<img src=https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png width=600>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki#kenapa-google-cloud]]
 
 ==Pengembangan==
 Pada bagian ini kita akan bahas tentang detil [[Tree#pewarisan|pewarisan]] dari Diagram Tree berikut dengan [[Tree#instantiation|instantiation]] dan [[Tree#implementasi|implementasinya]].  
