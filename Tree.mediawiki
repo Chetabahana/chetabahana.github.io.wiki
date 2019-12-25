@@ -193,7 +193,7 @@ Konsep ini merupakan pengembangan dari ''Neural Network'' dengan cara menggandak
 
 Pada dasarnya, teknik ini berfungsi seperti ''check and recheck'' membantu untuk menyelidiki banyak model kritis nonlinier (misakan akibat adanya peningkatan volume data) termasuk juga untuk mengukur tingkat ''[[Tipe-Diagram#Akurasi|akurasi]]'' output dari ''Neural Network''.
 
-Penggunaan konsep ini dimungkinkan karena Diagram Tree dapat digunakan bukan hanya menguji output namun juga input dengan cara query input dari hasil output dimana koneksi paralel akan terjadi pada <code>class</code> induk. Ini berguna untuk mengembangkan konsep kerja kearah paralel. 
+Penggunaan konsep ini dimungkinkan karena Diagram Tree dapat digunakan bukan hanya menguji output namun juga input dengan cara query input dari hasil output. Ini akan berguna untuk mengembangkan implementasi dari ''Konsep Kerja'' pada <code>class</code> induk. 
 
 Contoh konkretnya adalah bilamana ''[[Channel#skema|skema jaring laba laba]]'' juga diterapkan pada ''[[Sequence|Diagram Sequence]]'', dimana jika Anda ingin mendapatkan akurasi dari turunan <code>Object1</code> maka Anda akan perlu terlebih dahulu membangun piramida data pada <code>Object2</code>.
 
