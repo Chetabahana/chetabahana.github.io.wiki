@@ -222,7 +222,7 @@ Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamu
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png>|https://grandstack.io/docs/guide-graphql-schema-design.html]]  
 
-Karena [[Tree#instantiate|pewarisan instance]] terjadi dari interaksi yang dilakukan pada ''[[Sequence#identifikasi|Diagram Sequence]]''  maka pola identifikasi disetel mengikuti [[Tree#skema|skema pewarisan]] yang terjadi sejak mula pada ''[[Grammar#identifikasi|Diagram Grammar]]'' sampai ke ''[[Route#identifikasi|Diagram Route]]'' yang akan beralih fungsi sebagai basis <code>instance</code>.  
+Karena [[Tree#instantiate|pewarisan instance]] terjadi dari interaksi yang dilakukan pada ''[[Sequence#identifikasi|Diagram Sequence]]''  maka pola identifikasi disetel mengikuti [[Tree#skema|skema pewarisan]] yang terjadi sejak mula pada ''[[Grammar#identifikasi|Diagram Grammar]]'' sampai ke ''[[Route#identifikasi|Diagram Route]]'' yang akan beralih fungsi sebagai basis ''[[Tree#query|query]]''.  
 
 Sesuai karakter ''Paralel Result'' dari interaksi <code>Fix Output</code> pada ''[[Flowchart|Diagram Flowchart]]'' maka ''[[Tipe-Diagram#Akurasi|akurasi]]'' dari pewarisan <code>object</code> ini hanya dapat diukur bilamana <code>class</code> ''[[terkoneksi paralel|https://github.com/chetabahana/flowchart#parallel-1]]'' dengan dua ''[[Tree#database|piramida data]]'' yang [[Tree#instantiation|saling berkaitan]] via <code>instance</code> dari ''[[Channel|Diagram Channel]]''.  
 
