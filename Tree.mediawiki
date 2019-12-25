@@ -195,7 +195,7 @@ Pada dasarnya, teknik ini berfungsi seperti ''check and recheck'' membantu untuk
 
 Penggunaan konsep ini dimungkinkan karena Diagram Tree dapat digunakan bukan hanya menguji output namun juga input dengan cara query input dari hasil output. Ini akan berguna untuk mengembangkan implementasi dari ''Konsep Kerja'' pada <code>class</code> induk. 
 
-Contoh konkretnya adalah bilamana ''[[Channel#skema|skema jaring laba laba]]'' juga diterapkan pada ''[[Sequence#identifikasi|Diagram Sequence]]'', dimana jika Anda ingin mendapatkan akurasi dari turunan <code>Object1</code> maka Anda akan perlu terlebih dahulu membangun piramida data pada <code>Object2</code>.
+Contoh konkretnya adalah bilamana ''[[Channel#skema|skema jaring laba laba]]'' juga diterapkan pada ''[[Sequence#identifikasi|Diagram Sequence]]'', dimana jika Anda ingin mendapatkan akurasi dari turunan <code>Object1</code> maka Anda akan perlu terlebih dahulu membangun piramida data pada <code>Object2</code> untuk difungsikan sebagai ''Hidden Data''.
 
 Demikian juga jika Anda ingin mendapatkan akurasi dari turunan <code>Object2</code> maka Anda perlu membangun piramida data pada <code>Object3</code>, demikian seterusnya. 
 
