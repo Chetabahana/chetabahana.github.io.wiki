@@ -32,11 +32,15 @@ Keduanya berorientasi ''[[API|https://en.wikipedia.org/wiki/Application_programm
 GraphQL adalah [[tren baru|https://habr.com/en/post/476308/]] dan alternatif terbaik untuk arsitektur berbasis ''[[REST|https://en.wikipedia.org/wiki/Representational_state_transfer]]'' yang menarik semua data yang relevan dari beberapa situs dengan satu permintaan. Hal ini meningkatkan interaksi klien-server dan mengurangi latensi yang membuat aplikasi jauh lebih responsif kepada pengguna.
 
 ====Skema====
-Ada sejumlah konsep yang [[didefinisikan|https://graphql.org/learn/schema/]] dalam konteks GraphQL. Model konsep berikut menjabarkan semua yang penting:
+Pengembangan perangkat lunak tradisional adalah tentang mengembangkan perangkat lunak dengan menulis kode dan mengikuti beberapa aturan tetap. Tetapi saat ini terjadi perubahan paradigma dengan kemajuan dalam [[Kecerdasan Buatan|https://en.wikipedia.org/wiki/Artificial_intelligence]], [[Pembelajaran Mesin|https://en.wikipedia.org/wiki/Machine_learning]], dan [[Pembelajaran Jauh|https://en.wikipedia.org/wiki/Deep_learning]].  
+
+Dengan integrasi ketiga teknologi ini, pengembang akan dapat membangun solusi perangkat lunak yang mempelajari instruksi dan menambahkan fitur dan pola tambahan dalam data yang diperlukan untuk hasil yang diinginkan. Sebelumnya ''[[Neural Network|https://en.wikipedia.org/wiki/Neural_network]]'' sudah dikembangkan untuk tujuan ini.
+
+Sekilas GraphQL skemanya mirip ''Neural Network'' namun ada beberapa hal yang khusus.  Model konsep berikut menjabarkan semua yang penting:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71421114-74428100-26ab-11ea-858c-b492a39ee552.png>|https://glennas.wordpress.com/2011/03/13/understanding-graph-databases-marko-rodriguez/]]
 
-Sekilas skemanya mirip ''[[Neural Network|https://en.wikipedia.org/wiki/Neural_network]]'' namun ada beberapa hal yang khusus sbb:
+Kesimpulannya ada sejumlah konsep yang [[didefinisikan|https://graphql.org/learn/schema/]] dalam konteks GraphQL.
 # Ini adalah grafik terarah (dari kategori peta konsep)
 # Hubungan dinamai
 # Hubungan mungkin:
