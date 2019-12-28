@@ -240,6 +240,12 @@ Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & bagan di bawah
 # Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi di atas diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola yang identik dengan ''[[Flowchart|Diagram Flowchart]]''.
 # Karena ''Diagram Flowchart'' mempunyai pola dengan menyertakan 10 instance untuk setiap interaksi maka untuk memudahkan identifikasi dari ''[[Grammar#lexer|Lexer]]'' dengan  ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang terkait, digunakan basis kelipatan 10 secara bertingkat.
 
+Perhatikan dengan seksama pada baris pertama dari file kelas untuk bentuk :Konsep inheritance ini membuat Class lebih terstruktur. Class yang diturunkan dinamakan Parent Class (induk) sedangkan Class yang menerima turunan disebut Child Class (anak).  
+
+Anda dapat menambahkan atau memodifikasi variabel kelas dan metode. Misalnya, setiap bentuk yang Anda buat diwariskan dari, atau berasal dari, kelas yang sudah ada.  
+
+[[Channel#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
+
 Berikutnya kita akan melakukan [[Channel#pewarisan|pewarisan]] ini dengan menggunakan  ''[[Route|Diagram Route]]''.  
 
 ==''Referensi''==
