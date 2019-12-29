@@ -119,6 +119,8 @@ Dalam pemrograman berorientasi objek, objek yang dirancang dengan baik merangkum
 Di bawah ini adalah tiga versi kelas persegi panjang yang dirancang untuk menggambar persegi panjang. Setiap versi kelas membawanya lebih dekat untuk mencapai tujuan SRP, usabilitas ulang, fleksibilitas, dan enkapsulasi.
 
 ====Method====
+[[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png>|https://www.onlineteachinghub.com/c-encapsulation/]]
+
 Metode pertama adalah untuk menyediakan cara yang disederhanakan dan dimengerti untuk menggunakan objek Anda tanpa perlu memahami kompleksitas di dalamnya.  
 
 Seperti disebutkan di atas, pengemudi tidak perlu tahu cara kerja mesin pembakaran internal. Cukup mengetahui bagaimana menghidupkan mobil, bagaimana melibatkan transmisi jika Anda ingin bergerak, cara menyediakan bahan bakar, cara menghentikan mobil, dan cara mematikan mesin.  
@@ -130,8 +132,6 @@ Dengan cara yang sama, menyembunyikan fungsionalitas kompleks objek Anda dari pe
 
 Konsep ini menjaga detail implementasi tersembunyi dari sisa sistem adalah kunci untuk desain berorientasi objek.
  
-[[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png>|https://www.onlineteachinghub.com/c-encapsulation/]]
-
 Metode kedua adalah menyembunyikan kompleksitas adalah untuk mengelola perubahan. Saat ini sebagian besar dari kita yang berkendara menggunakan kendaraan dengan mesin pembakaran internal bertenaga bensin.  
 
 Namun, ada hibrida gas-listrik, motor listrik murni, dan berbagai mesin pembakaran internal yang menggunakan bahan bakar alternatif. Masing-masing tipe mesin memiliki mekanisme internal yang berbeda namun kami dapat menggerakkan masing-masing karena kompleksitasnya telah disembunyikan.  
