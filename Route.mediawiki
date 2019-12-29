@@ -78,6 +78,20 @@ Menggunakan pewarisan untuk membuat hierarki ini sering kali membuat kode lebih 
 Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses pembentukan Class akan ditelusuri akurasinya terhadap kaidah kognitif.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71191184-80e46500-22b8-11ea-9f97-5ce856a39820.png>|http://www.allinoneblogs.com/java-tutorials/oops-concept/object-oriented-programming/]]
+
+Dalam pemrograman berorientasi objek, pewarisan memungkinkan objek baru mengambil properti dari objek yang ada. Kelas yang digunakan sebagai dasar pewarisan disebut kelas superclass atau base. Kelas yang mewarisi dari superclass disebut subclass atau turunan kelas.  
+
+Istilah kelas induk dan kelas anak juga merupakan ketentuan yang dapat diterima untuk digunakan masing-masing. Seorang anak mewarisi properti dan metode yang terlihat dari induknya sambil menambahkan properti dan metode tambahannya sendiri.
+ 
+Subclass dan superclasses dapat dipahami dalam hal hubungan.  
+
+Subclass adalah turunan dari superclass yang lebih spesifik. Misalnya, jeruk adalah buah jeruk, yang merupakan buah. Seorang gembala adalah seekor anjing, yang merupakan binatang. Klarinet adalah alat musik tiup kayu, yang merupakan alat musik. 
+
+Jika hubungan adalah tidak ada antara subclass dan superclass, Anda tidak boleh menggunakan warisan. Jeruk adalah buah; jadi tidak apa-apa untuk menulis kelas Oranye yang merupakan subkelas dari kelas Buah. 
+
+Sebaliknya, dapur memiliki wastafel. Tidak masuk akal untuk mengatakan bahwa dapur adalah wastafel atau bahwa wastafel adalah dapur. 
+
+Memiliki hubungan menunjukkan komposisi (lihat konsep pemrograman berorientasi objek: [[Komposisi dan agregasi|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/composition-and-aggregation.html]]) daripada warisan.
 ===Realisasi===
 [[<img src=https://user-images.githubusercontent.com/36441664/71199467-9497c780-22c8-11ea-99f4-52df9a8b2d28.png width=600>|https://realpython.com/inheritance-composition-python/]]
 
