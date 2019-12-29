@@ -96,7 +96,9 @@ Misalnya, Anda tidak perlu memahami cara kerja mesin pembakaran internal bertena
 ====Class====
 Beberapa prinsip pemrograman berorientasi objek adalah prinsip-prinsip desain kelas. Menggunakan kelas yang dirancang dengan baik membantu meningkatkan stabilitas dan pemeliharaan aplikasi Anda. Objek yang dirancang dengan baik hanya memiliki satu tanggung jawab dan dapat digunakan kembali, fleksibel, dan dikemas.
 
-[[Single responsibility principle|https://en.wikipedia.org/wiki/Single_responsibility_principle]] (SRP) menyatakan bahwa suatu kelas tidak boleh memiliki lebih dari satu tanggung jawab. Jika memang memiliki banyak tanggung jawab, perubahan satu tanggung jawab dapat secara tidak sengaja melanggar tanggung jawab lainnya di kelas. Ini dapat menyebabkan efek domino di aplikasi Anda, menyebabkannya melakukan atau memecah dengan cara yang tidak terduga.
+[[Single responsibility principle|https://en.wikipedia.org/wiki/Single_responsibility_principle]] (SRP) menyatakan bahwa suatu kelas tidak boleh memiliki lebih dari satu tanggung jawab. Jika memang memiliki banyak tanggung jawab, perubahan satu tanggung jawab dapat secara tidak sengaja melanggar tanggung jawab lainnya di kelas.  
+
+Ini dapat menyebabkan efek domino di aplikasi Anda, menyebabkannya melakukan atau memecah dengan cara yang tidak terduga.
 
 Saat mendesain objek, ingatlah usabilitas dan fleksibilitas. Anda ingin menulis kelas yang dapat digunakan berulang kali dalam aplikasi Anda, dan mungkin di kelas yang akan datang.
 
@@ -110,7 +112,9 @@ Ketika Anda mulai menggunakan prinsip penyesuaian melalui pewarisan, objek Anda 
 
 Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Mereka memiliki antarmuka publik yang memungkinkan Anda untuk berhasil menggunakan objek tanpa mengetahui apa pun tentang cara kerjanya. Anda tidak perlu mengetahui detail internal untuk menggunakan objek selama Anda tahu cara menggunakan antarmuka publiknya.
 
-Pikirkan tentang sakelar lampu. Untuk menyalakan lampu, Anda cukup beralih sakelar. Anda tidak perlu menjadi tukang listrik atau mengerti apa pun tentang listrik untuk mengerjakan sistem listrik di sebuah ruangan. Mobil adalah contoh bagus lainnya. Selama Anda tahu cara menggunakan pedal gas dan rem, setir, dan kunci kontak, Anda bisa mengemudi.
+Pikirkan tentang sakelar lampu. Untuk menyalakan lampu, Anda cukup beralih sakelar. Anda tidak perlu menjadi tukang listrik atau mengerti apa pun tentang listrik untuk mengerjakan sistem listrik di sebuah ruangan. 
+
+Mobil adalah contoh bagus lainnya. Selama Anda tahu cara menggunakan pedal gas dan rem, setir, dan kunci kontak, Anda bisa mengemudi.
 
 Anda tidak perlu memahami bagaimana mesin, atau transmisi, atau sistem kelistrikan bekerja untuk mengendarai mobil. Anda juga tidak perlu tahu sifat-sifat spesifik mobil seperti ukuran mesin, tenaga kuda, atau torsi.
 
@@ -119,8 +123,21 @@ Dalam pemrograman berorientasi objek, objek yang dirancang dengan baik merangkum
 Di bawah ini adalah tiga versi kelas persegi panjang yang dirancang untuk menggambar persegi panjang. Setiap versi kelas membawanya lebih dekat untuk mencapai tujuan SRP, usabilitas ulang, fleksibilitas, dan enkapsulasi.
 
 ====Method====
+Memiliki konsep getter dan setter implisit yang memungkinkan Anda untuk menyembunyikan detail implementasi lebih lanjut dari pengguna saat mengatur atau membaca properti untuk menyegarkan apa yang ditampilkan di layar.
+ 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png>|https://www.onlineteachinghub.com/c-encapsulation/]]
 
+Pembuat dan penyetel tersirat adalah benar-benar dua fungsi yang terlihat seperti properti tunggal untuk pengguna objek. Satu fungsi — pengambil — disebut ketika properti dibaca. Fungsi lainnya — setter — dipanggil ketika properti diatur. 
+
+Bersama-sama, fungsi-fungsi ini memungkinkan pengguna kelas Anda untuk mengakses properti pribadi seolah-olah mereka mengakses properti publik. 
+
+Selain itu, akses diberikan tanpa memiliki dua fungsi publik untuk setiap properti pribadi yang menyediakan akses baca dan tulis.  
+ 
+Manfaat tambahan dari fungsi setter adalah menyediakan tempat yang nyaman untuk memastikan bahwa data dibentuk dengan cara yang diharapkan oleh objek Anda.  
+
+Menggunakan fungsi setter, suatu objek dapat berpotensi memvalidasi data sebelum disimpan secara internal, mengurangi kebutuhan untuk lebih lanjut memeriksa data setiap kali digunakan dan memberikan beberapa ukuran konsistensi untuk keadaan internal objek.
+
+Anda sekarang memiliki kemampuan untuk melakukan pekerjaan tambahan ketika salah satu dipanggil. , argumen diperiksa dan metode dipanggil, tetapi sekarang dilakukan secara implisit alih-alih secara eksplisit, menghapus kemungkinan kesalahan pengguna dan menyembunyikan detail implementasi
 ====Variable====
 [[<img src=https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png>|http://www.differencebetween.net/technology/software-technology/difference-between-data-hiding-and-data-encapsulation/]]
 ===Instantiation===
@@ -133,6 +150,7 @@ Seperti disebutkan di atas, pengemudi tidak perlu tahu cara kerja mesin pembakar
 Anda tahu menggunakan kunci, shifter (dan mungkin kopling), pedal gas dan pedal rem untuk menyelesaikan setiap operasi ini. Pengoperasian dasar ini membentuk antarmuka untuk mobil. Pikirkan sebuah antarmuka sebagai kumpulan hal-hal yang dapat Anda lakukan untuk mobil tanpa mengetahui bagaimana masing-masing hal itu bekerja.
  
 Menyembunyikan kompleksitas mobil dari pengguna memungkinkan siapa saja, bukan hanya mekanik, untuk mengendarai mobil. 
+
 Dengan cara yang sama, menyembunyikan fungsionalitas kompleks objek Anda dari pengguna memungkinkan siapa saja untuk menggunakannya dan menemukan cara untuk menggunakannya kembali di masa depan terlepas dari pengetahuan mereka tentang cara kerja internal.  
 
 Konsep ini menjaga detail implementasi tersembunyi dari sisa sistem adalah kunci untuk desain berorientasi objek.
