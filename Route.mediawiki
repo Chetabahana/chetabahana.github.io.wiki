@@ -68,7 +68,12 @@ Dalam bahasa pemrograman dimungkinkan untuk mendaftarkan banyak base class pada 
 [[<img src=https://user-images.githubusercontent.com/36441664/70896785-f4217900-2023-11ea-91be-a46b12e21cf2.png width=500>|http://batmat.github.io/presentations/git-next-level/prez.html#_git_data_model_wrap_up]]
 ====Hirarki====
 * [[Inheritance, Type-Casting and Interfaces|http://people.scs.carleton.ca/~lalonde/105WebPage/Notes/105Notes9.html]]
-[[<img src=https://user-images.githubusercontent.com/36441664/71193961-a162ee00-22bd-11ea-88d0-0f27fa5cdcdc.png width=600>|https://slideplayer.com/slide/5050442/]]
+
+Anda dapat mengatur objek Anda menjadi hierarki dengan menggunakan dua konsep pewarisan, subkelas (membuat kelas baru berdasarkan yang sebelumnya) dan mengesampingkan (mengubah cara kerja kelas sebelumnya), . 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71193961-a162ee00-22bd-11ea-88d0-0f27fa5cdcdc.png width=600>|https://slideplayer.com/slide/5050442/]]  
+
+Menggunakan pewarisan untuk membuat hierarki ini sering kali membuat kode lebih mudah dipahami, tetapi yang paling penting memungkinkan Anda untuk menggunakan kembali dan mengatur kode secara lebih efektif.
 ====Korelasi====
 Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses pembentukan Class akan ditelusuri akurasinya terhadap kaidah kognitif.
 
