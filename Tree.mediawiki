@@ -160,33 +160,32 @@ Pada bagian ini kita akan bahas tentang detil [[Tree#pewarisan|pewarisan]] dari 
 Sesuai dengan tujuan dari [[Tree#metode|metode]] di atas maka Diagram Tree akan berlaku sebagai interface dari ''[[Tipe-Diagram#class|Pola Class]]''. Pewarisan ke ''[[Flowchart#metode|Diagram Flowchart]]'' dilakukan via [[Tree#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#class|Pola Object]]'':  
 [[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
 
-Dalam istilah pemrograman, objek adalah komponen mandiri yang berisi properti dan metode yang diperlukan untuk membuat tipe data tertentu berguna. 
+====Object====
+* [[Working with Objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
+* [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]] 
 
-Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang dapat dilakukannya. 
-# Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. 
-# Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
-====Method====
-Method dalam sebuah class dapat merubah Property yang dimiliki oleh class tersebut. Sebuah class merupakan dasar dari modularitas dan struktur dalam pemrograman berorientasi object. 
+Objek adalah dasar penyusun aplikasi dari perspektif berorientasi objek. Anda akan menggunakan banyak objek dari berbagai jenis dalam aplikasi apa pun yang Anda kembangkan. Setiap jenis objek berbeda berasal dari kelas tertentu dari jenis itu.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70871031-63b84980-1fcd-11ea-8379-6df001761e0b.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]  
+[[<img src=https://user-images.githubusercontent.com/36441664/71555192-d8729580-2a5b-11ea-9300-256fcf1be1fa.png>|http://www.differencebetween.net/technology/difference-between-oop-and-pop/]]
 
-====Property====
-Properti adalah atribut yang menggambarkan data dalam suatu kelas. Misalnya kelas Film memiliki properti seperti judul, MovieId, dan hasMovieBudget. Kelas Kredit Film memiliki properti seperti hasActor dan hasDirector.
+Selain menyediakan fungsionalitas aplikasi, metode memastikan bahwa data objek digunakan dengan tepat dengan menjalankan pemeriksaan untuk tipe data tertentu yang digunakan.  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70888111-1e6a3b00-2012-11ea-9a15-608b9c1c4275.png width=550>|https://docs.cambridgesemantics.com/anzo/v4.1/userdoc/models-intro.htm]]  
+Misalnya, dalam aplikasi manajemen proyek, Anda akan memiliki objek status, objek biaya, dan objek klien. Objek-objek ini akan bekerja bersama (dan dengan banyak objek lain) untuk menyediakan fungsionalitas yang Anda inginkan dari aplikasi manajemen proyek Anda.
 
-Penelusuran dilakukan untuk dua jenis properti:
-# Properti data: Menghubungkan kelas ke nilai sederhana. Misalnya, di kelas Film, properti judul dan movieId terkait dengan nilai-nilai sederhana.
-# Properti objek: Menghubungkan kelas ke kelas lain. Misalnya, kelas Movie Person berkaitan dengan kelas Aktor dan Sutradara
+[[<img src=https://user-images.githubusercontent.com/36441664/71555062-efb08380-2a59-11ea-8f47-ae29ff315103.png>|http://examradar.com/procedure-oriented-programming-vs-oop/]]
 
-====Instantiate====
-[[Subkelas|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Subclasses_and_superclasses]] adalah kelas yang berasal dari kelas lain. Subclass mewarisi keadaan dan perilaku dari semua leluhurnya. Istilah superkelas mengacu pada leluhur langsung suatu kelas dan juga semua kelas yang berpengaruh.  
+Mereka juga memungkinkan pelaksanaan tugas yang sebenarnya disembunyikan dan untuk operasi tertentu distandarisasi di berbagai jenis objek. Anda akan belajar lebih banyak tentang kapabilitas penting ini dalam konsep berorientasi objek: Enkapsulasi.
+ 
+# Object yang disertakan harus menyertai [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] karena dalam [[Sequence#identifikasi|identifikas]] diperlukan [[struktur data|https://en.wikipedia.org/wiki/Data_structure]] yang berisi [[variable|https://en.wikipedia.org/wiki/Variable_(computer_science)]] dan [[metode|https://en.wikipedia.org/wiki/Method_(computer_programming)]] data (lihat gambar di atas).
+# Variabel juga dikenal sebagai [[fields|https://en.wikipedia.org/wiki/Field_(computer_science)]], [[member|https://en.wikipedia.org/wiki/Member_variable]], [[atribut|https://en.wikipedia.org/wiki/Attribute_(computing)]], atau berupa [[properti|https://en.wikipedia.org/wiki/Property_(programming)]] dari object seperti terlihat pada bagan berikut:  
 
-Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh Sub Class yang dapat diindikasikan. Untuk kasus yang sangat abstrak kita juga akan perlu menelaah kasusnya secara ''[[Tree#ontology|ontologi]]''.
+Contoh: [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70889762-e664f700-2015-11ea-80e5-f1d82fee804d.png width=550>|https://docs.cambridgesemantics.com/anzo/v4.1/userdoc/models-intro.htm]]  
 
-Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adalah kelas yang lebih umum, atau kelas dasar, untuk Aktor dan Direktur. Dan Aktor dan Direktur adalah subkelas Person
+====Classes====
+* [[Object-oriented JavaScript for beginners|https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70870968-9150c300-1fcc-11ea-9b40-55e3d4731e4f.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
+
 ===Instantiation===
 
 Dalam pemrograman, [[instantiation|https://en.wiktionary.org/wiki/instantiation]] adalah realisasi [[Tree#instantiate|instantiate]] atau realisasi tertentu dari abstraksi atau dari template seperti kelas objek atau proses komputer.
