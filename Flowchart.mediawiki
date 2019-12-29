@@ -34,16 +34,23 @@ Seperti dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagr
 
 Object-oriented programming (OOP) adalah gaya pemrograman yang berfokus pada penggunaan objek untuk merancang dan membangun aplikasi sebagai model konsep, proses, atau hal-hal di dunia nyata yang bermakna bagi aplikasi Anda.  
 
-Misalnya, dalam aplikasi manajemen proyek, Anda akan memiliki objek status, objek biaya, dan objek klien. Objek-objek ini akan bekerja bersama (dan dengan banyak objek lain) untuk menyediakan fungsionalitas yang Anda inginkan dari aplikasi manajemen proyek Anda.
-
 ====Object====
 * [[Working with Objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
 * [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]] 
 
+Selain menyediakan fungsionalitas aplikasi, metode memastikan bahwa data objek digunakan dengan tepat dengan menjalankan pemeriksaan untuk tipe data tertentu yang digunakan.  
+
+Misalnya, dalam aplikasi manajemen proyek, Anda akan memiliki objek status, objek biaya, dan objek klien. Objek-objek ini akan bekerja bersama (dan dengan banyak objek lain) untuk menyediakan fungsionalitas yang Anda inginkan dari aplikasi manajemen proyek Anda.
+
+Mereka juga memungkinkan pelaksanaan tugas yang sebenarnya disembunyikan dan untuk operasi tertentu distandarisasi di berbagai jenis objek. Anda akan belajar lebih banyak tentang kapabilitas penting ini dalam konsep berorientasi objek: Enkapsulasi.
+ 
 # Object yang disertakan harus menyertai [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] karena dalam [[Sequence#identifikasi|identifikas]] diperlukan [[struktur data|https://en.wikipedia.org/wiki/Data_structure]] yang berisi [[variable|https://en.wikipedia.org/wiki/Variable_(computer_science)]] dan [[metode|https://en.wikipedia.org/wiki/Method_(computer_programming)]] data (lihat gambar di atas).
 # Variabel juga dikenal sebagai [[fields|https://en.wikipedia.org/wiki/Field_(computer_science)]], [[member|https://en.wikipedia.org/wiki/Member_variable]], [[atribut|https://en.wikipedia.org/wiki/Attribute_(computing)]], atau berupa [[properti|https://en.wikipedia.org/wiki/Property_(programming)]] dari object seperti terlihat pada bagan berikut:  
 
 Contoh: [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
+
+Objek adalah dasar penyusun aplikasi dari perspektif berorientasi objek. Anda akan menggunakan banyak objek dari berbagai jenis dalam aplikasi apa pun yang Anda kembangkan. Setiap jenis objek berbeda berasal dari kelas tertentu dari jenis itu.
+
 ====Classes====
 * [[Object-oriented JavaScript for beginners|https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS]]
 [[<img src=https://user-images.githubusercontent.com/36441664/70870968-9150c300-1fcc-11ea-9b40-55e3d4731e4f.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
