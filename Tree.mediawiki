@@ -159,6 +159,10 @@ Pada bagian ini kita akan bahas tentang detil [[Tree#pewarisan|pewarisan]] dari 
 ===Pewarisan===
 Sesuai dengan tujuan dari [[Tree#metode|metode]] di atas maka Diagram Tree akan berlaku sebagai interface dari ''[[Tipe-Diagram#class|Pola Class]]''. Pewarisan ke ''[[Flowchart#metode|Diagram Flowchart]]'' dilakukan via [[Tree#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#class|Pola Object]]'':  
 [[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
+
+Dalam istilah pemrograman, objek adalah komponen mandiri yang berisi properti dan metode yang diperlukan untuk membuat tipe data tertentu berguna. Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang dapat dilakukannya.
+ 
+Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
 ====Method====
 Method dalam sebuah class dapat merubah Property yang dimiliki oleh class tersebut. Sebuah class merupakan dasar dari modularitas dan struktur dalam pemrograman berorientasi object. 
 
