@@ -70,6 +70,15 @@ Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71279883-6e3b6000-238c-11ea-94a4-c9822287b20f.png width=600>|https://opendsa-server.cs.vt.edu/ODSA/Exercises/CMP/CMoopMCQload.html]]
 
+Objek yang dipakai dari kelas yang sama akan memiliki properti dan metode yang sama. Jika setiap instance kelas memiliki nilai yang sama untuk properti. Itu tidak akan sangat berguna dalam jangka waktu yang lama. 
+
+Properti yang bervariasi untuk setiap instance disebut properti instance. Metode instance menyediakan fungsionalitas yang berguna untuk setiap instance kelas.
+
+Properti instance dan metode diakses dengan menggunakan sintaks dengan nama variabel referensi dan nama properti atau metode.
+
+Anda akan melihat bahwa kata kunci ini digunakan untuk referensi contoh itu sendiri. Ini dapat digunakan untuk referensi apa pun yang didefinisikan di tingkat kelas.
+
+Properti dan metode statis milik kelas daripada instance kelas. Properti statis adalah properti yang menggambarkan kelas, bukan hanya contoh spesifik. Dalam versi revisi dari properti ini akan memberi tahu Anda rasa resepnya tanpa harus melalui proses instantiating.
 ==Konfigurasi==
 [[<img src=https://user-images.githubusercontent.com/36441664/71416379-b01d1c80-2692-11ea-953e-437f81aef2e1.png>|https://chetabahana.github.io/tree/test/fixtures/three.graphql/index.html]]
 
