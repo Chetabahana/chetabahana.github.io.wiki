@@ -86,6 +86,7 @@ Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 ===Pewarisan===
+* [[OOPs: Encapsulation|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/encapsulation.html]]
 Sesuai tujuan dari [[Flowchart#metode|metode]] di atas maka Diagram Flowchart akan berlaku sebagai interface dari ''[[Tipe-Diagram#object|Pola Object]]''. Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encapsulasi]]''.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]  
@@ -117,6 +118,8 @@ Anda akan dapat menjawab ya untuk setidaknya salah satu dari pertanyaan ini jika
 Ketika Anda mulai menggunakan prinsip penyesuaian melalui pewarisan, objek Anda dapat mencapai tingkat usabilitas yang lebih tinggi.
 
 Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Mereka memiliki antarmuka publik yang memungkinkan Anda untuk berhasil menggunakan objek tanpa mengetahui apa pun tentang cara kerjanya. Anda tidak perlu mengetahui detail internal untuk menggunakan objek selama Anda tahu cara menggunakan antarmuka publiknya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71580479-72594180-2b33-11ea-83f7-69ad5a681a94.png width=600>|http://xahlee.info/comp/oop.html]]
 
 Pikirkan tentang sakelar lampu. Untuk menyalakan lampu, Anda cukup beralih sakelar. Anda tidak perlu menjadi tukang listrik atau mengerti apa pun tentang listrik untuk mengerjakan sistem listrik di sebuah ruangan. 
 
@@ -155,8 +158,6 @@ Seperti disebutkan di atas, pengemudi tidak perlu tahu cara kerja mesin pembakar
 Anda tahu menggunakan kunci, shifter (dan mungkin kopling), pedal gas dan pedal rem untuk menyelesaikan setiap operasi ini. Pengoperasian dasar ini membentuk antarmuka untuk mobil. Pikirkan sebuah antarmuka sebagai kumpulan hal-hal yang dapat Anda lakukan untuk mobil tanpa mengetahui bagaimana masing-masing hal itu bekerja.
  
 Menyembunyikan kompleksitas mobil dari pengguna memungkinkan siapa saja, bukan hanya mekanik, untuk mengendarai mobil. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71580479-72594180-2b33-11ea-83f7-69ad5a681a94.png width=600>|http://xahlee.info/comp/oop.html]]
 
 ====Context====
 Dengan cara yang sama, menyembunyikan fungsionalitas kompleks objek Anda dari pengguna memungkinkan siapa saja untuk menggunakannya dan menemukan cara untuk menggunakannya kembali di masa depan terlepas dari pengetahuan mereka tentang cara kerja internal.  
