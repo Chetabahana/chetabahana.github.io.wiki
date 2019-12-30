@@ -99,7 +99,7 @@ Dokumentasi [[Custom API|https://chetabahana.github.io/channel/api/index.html]] 
 
 Pada bagian ini kita akan bahas tentang detil [[Channel#pewarisan|pewarisan]] dari Diagram Channel berikut dengan [[Channel#instantiation|instantiation]] dan [[Channel#implementasi|implementasinya]].  
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/71375257-316fa300-25f0-11ea-8177-b7d4066d3b20.png width=500>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/71577594-59e32a00-2b27-11ea-8e75-9992346cb3b2.png width=500>|https://www.grammatech.com/software-assurance/code-understanding]]
 ===Pewarisan===
 Sesuai [[Channel#metode|metode]] di atas maka Diagram Channel berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. Pewarisan ke ''[[Route#metode|Diagram Route]]'' dilakukan via [[Channel#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#inheritance|Pola Inheritance]]'':  
 
