@@ -137,11 +137,11 @@ graphql(schema, '{ hello }', root).then((response) => {
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71375240-21f05a00-25f0-11ea-8259-ebd81a04bf3f.png width=500>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
 ====Model====
-[[<img src=https://user-images.githubusercontent.com/36441664/71420584-9f77a100-26a8-11ea-9eae-25a596941bb0.png>|https://dev.to/graphqleditor/how-to-visualize-your-graphql-schema-3hk3]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71370072-4bed5080-25df-11ea-9502-7a0c5381a8c7.png>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
 ====Hirarki====
 [[<img src=https://user-images.githubusercontent.com/36441664/71038486-83c64500-2154-11ea-9256-b94c91e636c9.png>|https://github.com/graphql/graphiql]]
 ====Korelasi====
-[[<img src=https://camo.githubusercontent.com/177fb8bcfc523ee6ce01308ef58820bd86fa041d/68747470733a2f2f692e737461636b2e696d6775722e636f6d2f61343559562e6a7067 width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71420584-9f77a100-26a8-11ea-9eae-25a596941bb0.png>|https://dev.to/graphqleditor/how-to-visualize-your-graphql-schema-3hk3]]
 
 ===Realisasi===
 [[<img src=https://user-images.githubusercontent.com/36441664/71418137-8288a100-269b-11ea-9ae6-8f8ec127af8b.png width=500>|https://medium.com/open-graphql/graphql-schema-stitching-in-action-with-apollo-eba04f250588]]
@@ -253,6 +253,8 @@ Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamu
 Karena [[Tree#instantiate|pewarisan instance]] terjadi dari interaksi yang dilakukan pada ''[[Sequence#identifikasi|Diagram Sequence]]''  maka pola identifikasi disetel mengikuti [[Tree#skema|skema pewarisan]] yang terjadi sejak mula pada ''[[Grammar#identifikasi|Diagram Grammar]]'' sampai ke ''[[Route#identifikasi|Diagram Route]]'' yang mana setiap <code>intance</code> akan beralih fungsi menjadi basis ''[[Tree#query|query]]''.  
 
 Dengan demikian sesuai karakter ''Paralel Result'' dari interaksi <code>Fix Output</code> pada ''[[Flowchart|Diagram Flowchart]]'' maka ''[[Tipe-Diagram#Akurasi|akurasi]]'' dari pewarisan hanya dapat diukur bilamana <code>instance</code> ''[[terkoneksi paralel|https://github.com/chetabahana/flowchart#parallel-1]]'' dengan dua ''[[Tree#database|piramida data]]'' <code>class</code> induk yang [[Tree#instantiation|saling berkaitan]] via ''instantiation'' dari ''[[Channel|Diagram Channel]]''.  
+
+[[<img src=https://camo.githubusercontent.com/177fb8bcfc523ee6ce01308ef58820bd86fa041d/68747470733a2f2f692e737461636b2e696d6775722e636f6d2f61343559562e6a7067 width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
 
 ====Identifikasi====
 Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] dalam [[Tree#pewarisan|pewarisan]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] pada [[implementasi|https://github.com/chetabahana/tree/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]] berikut:
