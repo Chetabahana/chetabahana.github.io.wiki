@@ -64,7 +64,7 @@ Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh 
 
 Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adalah kelas yang lebih umum, atau kelas dasar, untuk Aktor dan Direktur. Dan Aktor dan Direktur adalah subkelas Person
 ==Konfigurasi==
-[[<img src=https://user-images.githubusercontent.com/36441664/71555526-fe9a3480-2a5f-11ea-972a-eab603b3128e.png width=500>|https://www.py4e.com/html3/14-objects]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>|http://www.tiem.utk.edu/~gross/c++man/]]
 ===Struktur===
 [[<img src=https://user-images.githubusercontent.com/36441664/71575563-fd304100-2b1f-11ea-97b3-abd2eaa06f23.png width=400>|https://www.ntu.edu.sg/home/ehchua/programming/java/J3a_OOPBasics.html]]
 ====Model====
@@ -138,6 +138,8 @@ Di bawah ini adalah tiga versi kelas persegi panjang yang dirancang untuk mengga
 
 Memiliki konsep getter dan setter implisit yang memungkinkan Anda untuk menyembunyikan detail implementasi lebih lanjut dari pengguna saat mengatur atau membaca properti untuk menyegarkan apa yang ditampilkan di layar.
  
+[[<img src=https://user-images.githubusercontent.com/36441664/71555526-fe9a3480-2a5f-11ea-972a-eab603b3128e.png width=500>|https://www.py4e.com/html3/14-objects]]
+
 Pembuat dan penyetel tersirat adalah benar-benar dua fungsi yang terlihat seperti properti tunggal untuk pengguna objek. Satu fungsi — pengambil — disebut ketika properti dibaca. Fungsi lainnya — setter — dipanggil ketika properti diatur. 
 
 Bersama-sama, fungsi-fungsi ini memungkinkan pengguna kelas Anda untuk mengakses properti pribadi seolah-olah mereka mengakses properti publik. 
