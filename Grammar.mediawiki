@@ -258,6 +258,8 @@ Sesuai [[Grammar#metode|metode]] di atas maka Diagram Grammar akan berlaku sebag
 
 Polymorphism dapat berarti banyak bentuk, yaitu kita dapat menimpa (override) suatu method, yang berasal dari parent class (super class) dimana object tersebut diturunkan, sehingga memiliki kelakuan yang berbeda. 
 
+Dalam konsep yang lebih umum sering kali polymorphism disebut dalam istilah satu interface banyak aksi.
+
 ====Sub====
 Dapat menggunakan kelas-kelas yang kita buat (sebagai super kelas) dan membuat subkelas baru berdasar superkelas tersebut dengan karakteristik yang lebih khusus dari behaviour umum yang dimiliki superkelas.  
 
@@ -267,10 +269,12 @@ Subkelas-subkelas dari kelas ini yang disebut kelas konkret, mengimplementasikan
 ====Super====
 Dapat membuat super kelas yang hanya mendefinisikan behaviuor namun tidak memberikan implementasi dari metode-metode yang ada. Hal ini berguna jika ingin membuat template kelas, kelas ini disebut kelas abstrak karena behaviournya masih abstrak dan belum diimplementasikan.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71193012-f271e280-22bb-11ea-94d0-93e69a6e5e41.png width=600>|https://tutorial.eyehunts.com/java/java-polymorphism-definition-type-example/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71193012-f271e280-22bb-11ea-94d0-93e69a6e5e41.png width=400>|https://tutorial.eyehunts.com/java/java-polymorphism-definition-type-example/]]
 
 ====Interface====
-Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang sudah ada, sehingga tidak perlu menuliskan code dari nol ataupun mengulangnya, namun tetap bisa menambahkan attribute dan atau method unik dari class itu sendiri. Dalam konsep yang lebih umum sering kali polymorphism disebut dalam istilah satu interface banyak aksi.
+Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang sudah ada, sehingga tidak perlu menuliskan code dari nol ataupun mengulangnya, namun tetap bisa menambahkan attribute dan atau method unik dari class itu sendiri.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71574882-403ce500-2b1d-11ea-9c3c-71798857e703.png>|https://www.drupal.org/project/oop_examples]]
 
 ===Instantiation===
 ====Bash-utils====
