@@ -34,6 +34,8 @@ Seperti dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagr
 
 Object-oriented programming (OOP) adalah gaya pemrograman yang berfokus pada penggunaan objek untuk merancang dan membangun aplikasi sebagai model konsep, proses, atau hal-hal di dunia nyata yang bermakna bagi aplikasi Anda.  
 
+[[<img src=https://user-images.githubusercontent.com/36441664/71184073-bfbfee00-22ab-11ea-9545-8eb1416b76e8.png>|https://www.merdeka.com/gaya/5-hal-yang-perlu-dipersiapkan-sebelum-memulai-usaha.html]]
+
 Dalam istilah pemrograman, objek adalah komponen mandiri yang berisi properti dan metode yang diperlukan untuk membuat tipe data tertentu berguna. 
 
 Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang dapat dilakukannya. 
@@ -62,7 +64,6 @@ Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh 
 
 Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adalah kelas yang lebih umum, atau kelas dasar, untuk Aktor dan Direktur. Dan Aktor dan Direktur adalah subkelas Person
 ==Konfigurasi==
-* [[Metadata model for TDWG standards|https://github.com/tdwg/rs.tdwg.org#model]]
 [[<img src=https://user-images.githubusercontent.com/36441664/71555526-fe9a3480-2a5f-11ea-972a-eab603b3128e.png width=500>|https://www.py4e.com/html3/14-objects]]
 ===Struktur===
 [[<img src=https://user-images.githubusercontent.com/36441664/71575563-fd304100-2b1f-11ea-97b3-abd2eaa06f23.png width=400>|https://www.ntu.edu.sg/home/ehchua/programming/java/J3a_OOPBasics.html]]
@@ -72,12 +73,13 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 ====Hirarki====
 [[<img src=https://user-images.githubusercontent.com/36441664/70888142-3215a180-2012-11ea-9e30-c0803a8698e9.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
 ====Korelasi====
+* [[Metadata model for TDWG standards|https://github.com/tdwg/rs.tdwg.org#model]]
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
 
 ===Realisasi===
-[[<img src=https://user-images.githubusercontent.com/36441664/71184073-bfbfee00-22ab-11ea-9545-8eb1416b76e8.png>|https://www.merdeka.com/gaya/5-hal-yang-perlu-dipersiapkan-sebelum-memulai-usaha.html]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71586759-dd177680-2b4d-11ea-9f6b-164d8f1ef009.png>|https://www.listendata.com/2019/08/python-object-oriented-programming.html]]
 ====Penerapan====
-[[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
 
 ====Custom API====
 [[<img src=https://user-images.githubusercontent.com/36441664/71373214-05045880-25e9-11ea-96c4-42c710cfa484.png width=600>|https://schema.org/docs/automotive.html]]
