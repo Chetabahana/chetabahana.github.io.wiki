@@ -293,19 +293,22 @@ Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chev
 ===Implementasi===
 Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Grammar#struktur|struktur]] yang dilakukan untuk menerapkan [[Grammar#konsep|konsep]] dan [[Grammar#metode|metode]] yang diuraikan di atas ke dalam bahasa pemrograman.
 
-Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]]. Namun guna mengeksplorasi tentang sifat-sifat abstrak object secara sederhana maka sesuai yang telah dijelaskan sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul.
+Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]].  
 
+Namun guna mengeksplorasi tentang sifat-sifat abstrak object secara sederhana maka sesuai yang telah dijelaskan sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
+====Delivery====
 [[Grammar#realisasi|Realisasi]] dari uraian berikut ini dapat dilihat pada file script ''[[Grammar.js|https://chetabahana.github.io/skema/js/draw/Grammar.js]]''. Output berupa [[visualisasi|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[Grammar#model|hubungan antar kelas]] adalah dengan menerapkan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' dan ''[[Three-tier_architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'' seperti terlihat pada gambar berikut.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71280712-9461ff80-238e-11ea-87f3-a877d006df13.png>|https://id.wikipedia.org/wiki/MVC]]
-====Delivery====
+[[<img src=https://user-images.githubusercontent.com/36441664/71280712-9461ff80-238e-11ea-87f3-a877d006df13.png>|https://id.wikipedia.org/wiki/MVC]]  
+
 ''Model-View-Controller'' atau MVC adalah sebuah metode untuk membuat sebuah aplikasi dengan memisahkan data (Model) dari tampilan (View) dan cara bagaimana memprosesnya (Controller).
 
 # Model mewakili struktur data. Biasanya model berisi fungsi-fungsi yang membantu seseorang dalam pengelolaan basis data seperti memasukkan data ke basis data, pembaruan data dll
 # Viewers adalah bagian yang mengatur tampilan ke pengguna berupa halaman web.
 # Controller merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
 ====Collections====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
