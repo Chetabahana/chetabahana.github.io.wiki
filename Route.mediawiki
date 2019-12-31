@@ -147,9 +147,9 @@ Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip den
 ===Implementasi===
 [[<img src=https://user-images.githubusercontent.com/36441664/71371174-e3a06e00-25e2-11ea-9b81-adb19397a687.png>|http://m.simplepie.org/?feed=mattwarren.org%2Fatom.xml]]
 ====Delivery====
-Sesuai yang telah dijelaskan sebelumnya, [[Route#metode|Pola Inheritance]] menekankan untuk dapat menggunakan kembali suatu <code>object</code> pewarisan atau juga dengan fungsi dari satu <code>class</code> bilamana mendapatkan situasi lain yang serupa. 
+Sesuai yang telah dijelaskan sebelumnya, pada [[Route#metode|Pola Inheritance]] dapat menggunakan kembali suatu <code>object</code> pewarisan atau juga dengan fungsi dari satu <code>class</code> bilamana mendapatkan situasi lain yang serupa. 
 
-Dengan demikian maka pada ''Diagram Route'' disetel agar dapat menggunakan kembali pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' yaitu <code>form</code>, <code>model</code>, <code>view</code> dan <code>module</code>. 
+Konsep [[Route#instance|Pola Class]] menekankan instance untuk menerima atau mewarisi properti dan metode kelas yang ada. Dengan demikian maka pada ''Diagram Route'' disetel agar dapat menggunakan kembali pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' yaitu <code>form</code>, <code>model</code>, <code>view</code> dan <code>module</code>. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
 
