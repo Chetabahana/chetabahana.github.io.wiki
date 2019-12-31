@@ -64,7 +64,7 @@ Jenis ''Universal'' terbagi menjadi [[Parametric|https://en.wikipedia.org/wiki/P
 ==Konfigurasi==
 Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Channel#struktur|struktur]] yang dilakukan untuk menerapkan [[Channel#konsep|konsep]] dan [[Channel#metode|metode]] yang diuraikan di atas ke dalam bahasa pemrograman.
 
-[[Channel#realisasi|Realisasi]] dari uraian berikut ini dapat dilihat pada file script ''[[Channel.js|https://chetabahana.github.io/skema/js/draw/Channel.js]]''. Output berupa [[visualisasi|https://chetabahana.github.io/#chetabahana-skema?pad=4]] dari [[Channel#model|hubungan antar kelas]] adalah dengan menerapkan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' seperti terlihat pada gambar di topik berikut.
+[[Channel#realisasi|Realisasi]] dari uraian berikut ini dapat dilihat pada file script ''[[Channel.js|https://chetabahana.github.io/skema/js/draw/Channel.js]]''. Output berupa [[visualisasi|https://chetabahana.github.io/#chetabahana-skema?pad=4]] dari [[Channel#model|hubungan antar kelas]] adalah dengan menerapkan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' dan ''[[Three-tier_architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'' seperti terlihat pada gambar di topik berikut.
 
 ===Struktur===
 ''Model-View-Controller'' atau MVC adalah sebuah metode untuk membuat sebuah aplikasi dengan memisahkan data (Model) dari tampilan (View) dan cara bagaimana memprosesnya (Controller).
