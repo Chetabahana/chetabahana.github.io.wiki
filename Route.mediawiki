@@ -150,6 +150,10 @@ Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip den
 ====Delivery====
 [[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
 ====Collections====
+Sesuai [[Route#metode|Pola Inheritance]] yang menekankan untuk menggunakan kembali atau mendapatkan fungsi dari satu <code>class</code> atau <code>object</code> bilamana terdapat situasi lain yang serupa, maka pada ''Diagram Route'' disetel agar meggunakan kembali pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' yaitu <code>form</code>, <code>model</code>, <code>view</code> dan <code>module</code>. 
+
+Untuk menghindari duplikasi dalam identifikasi serta membedakan dengan <code>class</code> baru yang bukan berasal dari pewarisan maka nama pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' dibedakan. Contoh: <code>forms</code> adalah penggunaan kembali dari <code>form</code>, kemudian <code>models</code> adalah penggunaan kembali dari <code>model</code> dst.  
+
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Route#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
 Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/route]]
@@ -247,8 +251,6 @@ Sesuai ''[[Route#pola|pola]]'' maka [[Channel#identifikasi|identifikasi]] dalam 
 </table>
 
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):  
-# Sesuai [[Route#metode|Pola Inheritance]] yang menekankan untuk menggunakan kembali atau mendapatkan fungsi dari satu <code>class</code> atau <code>object</code> bilamana terdapat situasi lain yang serupa, maka pada ''Diagram Route'' disetel agar meggunakan kembali pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' yaitu <code>form</code>, <code>model</code>, <code>view</code> dan <code>module</code>. 
-# Untuk menghindari duplikasi dalam identifikasi serta membedakan dengan <code>class</code> baru yang bukan berasal dari pewarisan maka nama pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' dibedakan. Contoh: <code>forms</code> adalah penggunaan kembali dari <code>form</code>, kemudian <code>models</code> adalah penggunaan kembali dari <code>model</code> dst. 
 # Agar tetap mengacu ke ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka pewarisan instance ini dipasangkan dengan turunan <code>class</code> dari object lain yang berkaitan sehingga dapat dijalankan sesuai pola yang sama dengan pola dari ''[[Flowchart#metode|Diagram Flowchart]]''. Contoh: 4 <code>forms</code> dari <code>Input</code> dipasangkan dengan 4 <code>array</code> dari <code>Fix Input</code> via <code>models1</code> dan <code>models2</code> dari <code>Sub Input</code>.  
 # Baik <code>Uji Input</code> maupun <code>Uji Hasil</code> memiliki tiga (3) turunan. Karena <code>Fix Output</code> mempunyai koneksi [[Channel#multipath|paralel]] maka tiap <code>Uji Hasil</code> disetel triple (total 9). Dengan demikian <code>Sub Output</code> dan <code>Fix Intput</code> memiliki 4 pewarisan: 1 dari <code>Uji Input</code> dan 3 dari <code>Fix Output</code>.
 
