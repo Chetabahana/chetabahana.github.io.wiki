@@ -169,38 +169,42 @@ Kelas yang asli dikenal sebagai kelas dasar, superclass, atau kelas induk. Kelas
 Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung metode yang unik untuk kelas turunan. di warisan, biasanya kelas pergi dari umum ke yang lebih spesifik 
 
 ====Collections====
-[[<img src=https://user-images.githubusercontent.com/36441664/71197052-5c41ba80-22c3-11ea-9b25-580b0dce33da.png width=500>|https://www.tedinski.com/2018/06/26/variance.html]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71197052-5c41ba80-22c3-11ea-9b25-580b0dce33da.png width=500>|https://www.tedinski.com/2018/06/26/variance.html]]  
+
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Channel#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
 Path: [[_feeds/section/skema/channel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel]]
 ```js
-├── form.md
-├── model.md
-├── view.md
-├── module.md
-├── form/
-│   ├── form1.md
-│   ├── form2.md
-│   └── form3.md
-├── model/
-│   ├── model1.md
-│   ├── model2.md
-│   ├── model3.md
-│   └── model4.md
-├── view/
-│   ├── view1.md
-│   ├── view2.md
-│   ├── view3.md
-│   ├── view4.md
-│   ├── view5.md
-│   └── view6.md
-├── module/
-│   ├── module1.md
-│   ├── module2.md
-│   ├── module3.md
-│   ├── module4.md
-│   ├── module5.md
-│   └── module6.md
+├── lexer.md
+├── parser.md
+├── syntax.md
+├── lexer/
+│   ├── lexer1.md
+│   ├── lexer2.md
+│   ├── lexer3.md
+│   ├── lexer4.md
+│   ├── lexer5.md
+│   ├── lexer6.md
+│   ├── lexer7.md
+│   └── lexer8.md
+├── parser/
+│   ├── parser1.md
+│   ├── parser2.md
+│   ├── parser3.md
+│   ├── parser4.md
+│   ├── parser5.md
+│   ├── parser6.md
+│   ├── parser7.md
+│   └── parser8.md
+├── syntax/
+│   ├── syntax1.md
+│   ├── syntax2.md
+│   ├── syntax3.md
+│   ├── syntax4.md
+│   ├── syntax5.md
+│   ├── syntax6.md
+│   ├── syntax7.md
+│   └── syntax8.md
 └── tree.md
 ```
 ====Identifikasi====
