@@ -83,7 +83,7 @@ Pada bagan  ini, Kelas dasar adalah ''[[form|https://github.com/chetabahana/chet
 Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Channel#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''model1,2,3,4'' adalah pemisahan [[Tipe-Diagram#class|class]] terhadap bentuk (''[[model|https://en.wikipedia.org/wiki/Conceptual_model]]'') dari ''[[property|https://en.wikipedia.org/wiki/Property_(programming)]]'' dan ''[[method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' yang dimilikinya. 
 
 ====Viewers====
-''Arsitektur three-tier'' adalah pola arsitektur perangkat lunak server klien di mana antarmuka pengguna (presentasi), logika proses fungsional ("aturan bisnis"), penyimpanan data komputer, dan akses data dikembangkan dan dipelihara sebagai modul independen pada platform terpisah .
+''Arsitektur three-tier'' adalah pola arsitektur perangkat lunak server klien dimana antarmuka pengguna (presentasi), logika proses fungsional, penyimpanan data komputer, dan akses data dikembangkan dan dipelihara sebagai modul independen pada platform terpisah .
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70099582-cd496700-1661-11ea-8f0d-ea8e1cd7c311.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]
 
