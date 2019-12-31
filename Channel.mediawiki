@@ -70,8 +70,8 @@ Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Channel#struk
 ''Model-View-Controller'' atau MVC adalah sebuah metode untuk membuat sebuah aplikasi dengan memisahkan data (Model) dari tampilan (View) dan cara bagaimana memprosesnya (Controller).
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71280712-9461ff80-238e-11ea-87f3-a877d006df13.png>|https://id.wikipedia.org/wiki/MVC]]
-# Model mewakili struktur data. Biasanya model berisi fungsi-fungsi yang membantu seseorang dalam pengelolaan basis data seperti memasukkan data ke basis data, pembaruan data dan lain-lain.
-# Viewers adalah bagian yang mengatur tampilan ke pengguna. Bisa di katakan berupa halaman web.
+# Model mewakili struktur data. Biasanya model berisi fungsi-fungsi yang membantu seseorang dalam pengelolaan basis data seperti memasukkan data ke basis data, pembaruan data dll
+# Viewers adalah bagian yang mengatur tampilan ke pengguna berupa halaman web.
 # Controller merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
 ====Model====
