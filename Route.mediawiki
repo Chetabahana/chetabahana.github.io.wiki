@@ -39,6 +39,10 @@ Seperti dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagr
 
 Sesuai uraian pada topik ''[[Channel#pewarisan|Diagram Channel]]'', tujuan sebenarnya dari inheritance  Anda mungkin perlu untuk menggunakan kembali atau  mendapatkan fungsi dari satu kelas atau objek bila Anda memiliki situasi lain yang serupa.
 
+Konsep ini sangat membantu jika Anda memiliki fitur yang mirip dalam dua kelas. Daripada menulis dua kelas yang hampir identik, Anda dapat membuat basis kelas yang berisi metode yang serupa.  
+
+Contoh menggunakan kembali kelas bisa menjadi kelas Person, di mana Anda  mungkin memiliki sifat untuk nama, alamat, dan nomor telepon. Kelas Orang bisa kelas dasar, dari mana Anda berasal kelas Karyawan, kelas pelanggan, atau Siswa kelas.  
+
 ====Basic====
 Konsep single inheritance hanya memperbolehkan suatu subclass mempunyai satu parent class. Dengan konsep single inheritance ini, masalah pewarisan akan dapat diamati dengan mudah.  
 
@@ -46,17 +50,13 @@ Konsep single inheritance hanya memperbolehkan suatu subclass mempunyai satu par
 
 Anda dapat membuat Anda sendiri hirarki kelas. Anda menempatkan kode yang Anda inginkan menjadi umum di kelas dasar. Anda kemudian membuat kelas lain dari itu, yang mewarisi metode kelas dasar.  
 
-Konsep ini sangat membantu jika Anda memiliki fitur yang mirip dalam dua kelas. Daripada menulis dua kelas yang hampir identik, Anda dapat membuat basis kelas yang berisi metode yang serupa.  
-
-Contoh menggunakan kembali kelas bisa menjadi kelas Person, di mana Anda  mungkin memiliki sifat untuk nama, alamat, dan nomor telepon. Kelas Orang bisa kelas dasar, dari mana Anda berasal kelas Karyawan, kelas pelanggan, atau Siswa kelas.  
-
 ====Extend====
 Dalam konsep dasar inheritance dikatakan bahwa suatu subclass adalah tidak lain hanya memperluas (extend) parent class-nya.  
 
-Dalam bahasa pemrograman dimungkinkan untuk mendaftarkan banyak base class pada satu derived class. Cara penulisanya sama seperti kita mendaftarkan satu base class pada satu derived class.
-
 [[<img src=https://user-images.githubusercontent.com/36441664/70758873-eabfb480-1d76-11ea-844d-eab5dd796365.png width=600>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]
 
+
+Dalam bahasa pemrograman dimungkinkan untuk mendaftarkan banyak base class pada satu derived class. Cara penulisanya sama seperti kita mendaftarkan satu base class pada satu derived class.
 ==Konfigurasi==
 [[<img src=https://user-images.githubusercontent.com/36441664/69798606-306f6f80-1204-11ea-8f2f-627ca9f09cf6.png>|https://github.com/chetabahana/route/actions]]
 
