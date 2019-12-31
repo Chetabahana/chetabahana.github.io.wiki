@@ -150,7 +150,7 @@ Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip den
 ====Delivery====
 [[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
 ====Collections====
-Sesuai yang telah dijelaskan sebelumnya, [[Route#metode|Pola Inheritance]] menekankan untuk menggunakan kembali atau mendapatkan fungsi dari satu <code>class</code> atau <code>object</code> bilamana terdapat situasi lain yang serupa. 
+Sesuai yang telah dijelaskan sebelumnya, [[Route#metode|Pola Inheritance]] menekankan untuk dapat menggunakan kembali atau mendapatkan fungsi dari satu <code>class</code> atau <code>object</code> bilamana terdapat situasi lain yang serupa. 
 
 Dengan demikian maka pada ''Diagram Route'' disetel agar meggunakan kembali pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' yaitu <code>form</code>, <code>model</code>, <code>view</code> dan <code>module</code>. 
 
