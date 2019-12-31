@@ -330,14 +330,11 @@ Pola penelusuran ini akan dilakukan berdasarkan ''[[Tipe-Diagram#piramida|pirami
 ====Optimasi====
 Bahasa berorientasi objek menyediakan kerangka kerja dan motivasi untuk mengeksplorasi interaksi antara konsep tipe, abstraksi data, dan polimorfisme, karena mereka memperluas gagasan tipe ke abstraksi data dan karena pewarisan tipe merupakan bentuk penting polimorfisme. 
 
-Model berbasis-kalkulus memungkinkan untuk mengeksplorasi interaksi ini dalam pengaturan yang sederhana, tidak terbebani oleh kompleksitas bahasa pemrograman produksi.  
+Dengan memodelkan tipe dan struktur modul bahasa pemrograman kedalam model berbasis-kalkulus memungkinkan untuk mengeksplorasi tentang sifat-sifat abstrak object secara sederhana dan tidak tergantung pada bahasa pemrograman dimana modul tersebut disematkan. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71628842-c267ff00-2c2c-11ea-840b-84a5a52e6ab1.png width=600>|https://github.com/Mzk-Levi/texts/blob/master/On%20Understanding%20Types%2C%20Data%20Abstraction%2C%20and%20Polymorphism.pdf]]
 
-Evolusi bahasa universal yang diterapkan ke sistem tipe monomorfik dan kemudian mekanisme polimorfik seperti overloading, koersi, subtyping, dan parameterisasi diperiksa.
-
-Secara matematis dapat berfungsi sebagai dasar untuk desain dan implementasi bahasa pemrograman dengan jenis fasilitas yang lebih kuat dan ekspresif. Secara khusus, ini memberikan dasar untuk desain bahasa berorientasi objek.
-
+Secara matematis dapat berfungsi sebagai dasar untuk desain dan implementasi bahasa pemrograman dengan jenis fasilitas yang lebih ekspresif, ini memberikan dasar untuk diterapkan ke monomorfik dan kemudian mekanisme polimorfik seperti overloading, koersi, subtyping, dan parameterisasi dapat ditinjau.
 
 ==''Referensi''==
 * [[Nested hierarchies for Sequelize|https://www.npmjs.com/package/sequelize-hierarchy]]
