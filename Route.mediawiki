@@ -147,17 +147,18 @@ Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip den
 ===Implementasi===
 [[<img src=https://user-images.githubusercontent.com/36441664/71371174-e3a06e00-25e2-11ea-9b81-adb19397a687.png>|http://m.simplepie.org/?feed=mattwarren.org%2Fatom.xml]]
 ====Delivery====
-[[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
-====Collections====
 Sesuai yang telah dijelaskan sebelumnya, [[Route#metode|Pola Inheritance]] menekankan untuk dapat menggunakan kembali suatu <code>object</code> pewarisan atau juga dengan fungsi dari satu <code>class</code> bilamana mendapatkan situasi lain yang serupa. 
 
 Dengan demikian maka pada ''Diagram Route'' disetel agar meggunakan kembali pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' yaitu <code>form</code>, <code>model</code>, <code>view</code> dan <code>module</code>. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
 
 Untuk menghindari duplikasi dalam identifikasi serta membedakan dengan <code>class</code> baru yang bukan berasal dari pewarisan maka nama pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' dibedakan.  
 
 Contoh: <code>forms</code> adalah penggunaan kembali dari <code>form</code>, kemudian <code>models</code> adalah penggunaan kembali dari <code>model</code> dst.  
 
-Berdasarkan hal tersebut maka [[Tipe-Diagram#piramida|Piramida data]] disusun [[Route#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
+====Collections====
+Berdasarkan hal di atas maka [[Tipe-Diagram#piramida|Piramida data]] disusun [[Route#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
 Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/route]]
 ```js
