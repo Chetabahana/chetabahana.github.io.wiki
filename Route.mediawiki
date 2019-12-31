@@ -33,18 +33,17 @@ Dalam [[ontologi|https://id.wikipedia.org/wiki/Ontologi]], Anda dapat menentukan
 ===Metode===
 * [[Java Inheritance (Subclass and Superclass)|https://www.w3schools.com/java/java_inheritance.asp]]  
 
-Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'' yang dilakukan pada ''[[Channel#metode|Diagram Channel]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Tree#metode|Diagram Tree]]'' guna penelusuran instance dengan ''[[Tipe-Diagram#class|Pola Class]]''.  
-
-<br>Untuk mengatur [[Route#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Route ini dilakukan [[Route#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
+Seperti dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'' pada ''[[Channel#metode|Diagram Channel]]''. Untuk mengatur [[Route#identifikasi|identifikasi]] berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Route ini dilakukan [[Route#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
 
 [[Tipe-Diagram#inheritance|<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>]]
 
+Sesuai uraian pada topik ''[[Channel#pewarisan|Diagram Channel]]'', tujuan sebenarnya dari inheritance  Anda mungkin perlu untuk menggunakan kembali atau  mendapatkan fungsi dari satu kelas atau objek bila Anda memiliki situasi lain yang serupa.
+
 ====Basic====
-Tujuan sebenarnya dari inheritance  Anda mungkin perlu untuk menggunakan kembali atau  mendapatkan fungsi dari satu kelas atau objek bila Anda memiliki situasi lain yang serupa.
+Konsep single inheritance hanya memperbolehkan suatu subclass mempunyai satu parent class. Dengan konsep single inheritance ini, masalah pewarisan akan dapat diamati dengan mudah.  
 
-Konsep single inheritance hanya memperbolehkan suatu sublass mempunyai satu parent class. Dengan konsep single inheritance ini, masalah pewarisan akan dapat diamati dengan mudah.  
+[[<img src=https://user-images.githubusercontent.com/36441664/70758842-d380c700-1d76-11ea-86a3-01c6c164e810.png width=600>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70758842-d380c700-1d76-11ea-86a3-01c6c164e810.png width=600>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]
 Anda dapat membuat Anda sendiri hirarki kelas. Anda menempatkan kode yang Anda inginkan menjadi umum di kelas dasar. Anda kemudian membuat kelas lain dari itu, yang mewarisi metode kelas dasar.  
 
 Konsep ini sangat membantu jika Anda memiliki fitur yang mirip dalam dua kelas. Daripada menulis dua kelas yang hampir identik, Anda dapat membuat basis kelas yang berisi metode yang serupa.  
