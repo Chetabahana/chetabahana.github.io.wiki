@@ -152,7 +152,6 @@ Ini adalah kombinasi dari lebih dari satu warisan. Oleh karena itu, itu mungkin 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png>|https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png]]
 
-===Implementasi===
 * [[Inheritance & Polymorphism - Interface|https://slideplayer.info/slide/3222595/]]
 Inheritance  adalah kemampuan untuk menciptakan sebuah kelas baru dari kelas yang ada . Anda dapat menambahkan perangkat tambahan untuk kelas yang ada tanpa memodifikasi kelas yang asli  dengan  menciptakan kelas baru yang mewarisi dari kelas yang ada.
   
@@ -161,15 +160,19 @@ Inheritance  adalah kemampuan untuk menciptakan sebuah kelas baru dari kelas yan
 Kelas yang asli dikenal sebagai kelas dasar, superclass, atau kelas induk. Kelas yang diwarisi disebut subclass, kelas turunan, atau kelas anak. Tentu saja, kelas baru dapat mewarisi dari subclass – subclass yang menjadi superclass.   
 
 Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung metode yang unik untuk kelas turunan. di warisan, biasanya kelas pergi dari umum ke yang lebih spesifik 
-
-====Delivery====
+===Instantiation===
+====Basic====
 Sesuai [[Channel#metode|Pola Polymorpism]] yang menekankan penurunan terhadap <code>object</code> yang sama namun berbeda <code>class</code>  maka seperti [[Channel#model|model]] yang digambarkan di atas, <code>form1,2,3</code> disetel untuk penurunan dasar (Pola Basic) yaitu: [[Channel#single|Single]], [[Channel#multilevel|Multilevel]] dan [[Channel#multiple|Multiple]].
 
+====Paralel====
 Dengan demikian maka <code>model1,2,3,4</code> dari [[Channel#multipath|Multipath]] akan menjadi basis untuk semua jenis penurunan (termasuk penurunan terhadap <code>object</code> yang berlainan). Dimana <code>model4</code> adalah penurunan dari type [[Channel#multiple|Multiple]] yang tidak lain adalah merupakan representasi dari ''Paralel Result'' pada ''[[Flowchart|Diagram Flowchart]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71638159-fd991b00-2c8a-11ea-8126-2def9dc3eb92.png width=400>|https://www.semanticscholar.org/paper/Automatic-Source-Code-Generation-for-Web-based-Hoyos-Restrepo-Calle/230e742c0b36d0dbc9bf547bc5a708ce3dbcffb0]]  
-
+====Interface====
 Pola penurunan type [[Channel#hierarchical|Hierarchical]] dan [[Channel#hybrid|Hybrid]] disetel sebagai interface untuk mendukung implementasi dari ''[[Channel#subtyping|Metode Subtyping]]'' pada ''[[Channel#pewarisan|Pola Inheritance]]'' terhadap pewarisan dari ''[[Grammar#pewarisan|Diagram Grammar]]''. Masing² difokuskan guna membangun interface dari ''Interaksi Input (Query)'' dan ''Interaksi Output (Result)'' berdasarkan pola dari ''[[Flowchart|Diagram Flowchart]]''.
+===Implementasi===
+
+====Delivery====
+[[<img src=https://user-images.githubusercontent.com/36441664/71638159-fd991b00-2c8a-11ea-8126-2def9dc3eb92.png width=400>|https://www.semanticscholar.org/paper/Automatic-Source-Code-Generation-for-Web-based-Hoyos-Restrepo-Calle/230e742c0b36d0dbc9bf547bc5a708ce3dbcffb0]]  
 
 ====Collections====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Channel#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
