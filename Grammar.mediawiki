@@ -332,7 +332,7 @@ Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari seti
 
 ====Viewer====
 Viewer disusun mengikuti konsep ''Model-View-Controller'' 
-# <code>viewer1</code>:
+# <code>viewer1</code>: hanya proses alir atau simpan data (<code>start</code>/<code>end</code>)
 # <code>viewer2</code>:
 # <code>viewer3</code>:
 # <code>viewer4</code>:
@@ -343,7 +343,7 @@ Viewer disusun mengikuti konsep ''Model-View-Controller''
 
 ====Controller====
 Controller juga disusun mengikuti konsep ''Model-View-Controller'' 
-# <code>controller1</code>:
+# <code>controller1</code>: hanya proses alir atau simpan data (<code>start</code>/<code>end</code>)
 # <code>controller2</code>:
 # <code>controller3</code>:
 # <code>controller4</code>:
