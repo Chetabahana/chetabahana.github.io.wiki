@@ -220,7 +220,11 @@ Output akan berupa visual abstrak yang dikenal dengan istilah [[Abstract syntax 
 Dalam ilmu komputer, Abstract syntax tree (AST), atau hanya syntax tree, adalah [[representasi pohon|https://en.wikipedia.org/wiki/Parse_tree]] dari struktur ''[[sintaksis abstrak|https://en.wikipedia.org/wiki/Abstract_syntax]]'' dari [[kode sumber|https://en.wikipedia.org/wiki/Source_code]] yang ditulis dalam [[Grammar#language|bahasa pemrograman]]. Setiap simpul pohon menunjukkan konstruksi yang terjadi dalam kode sumber.
 
 ===Struktur===
-GAST (Grammar AST) data structure
+* [[Translator notasi algoritmik untuk pengajaran pemrograman-dasar|https://docplayer.info/29818215-Translator-notasi-algoritmik-untuk-pengajaran-pemrograman-dasar.html]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71636347-24425c00-2c61-11ea-952c-bd219b086d7a.png width=600>|https://github.com/chetabahana/chetabahana.github.io/files/4013629/Translator.notasi.algoritmik.untuk.pengajaran.pemrograman-dasar.pdf]]
+
+GAST (Grammar AST) data structure:
 
 * [[Rule|https://sap.github.io/chevrotain/documentation/6_5_0/classes/rule.html]]
 * [[Terminal|https://sap.github.io/chevrotain/documentation/6_5_0/classes/terminal.html]]
@@ -303,7 +307,6 @@ Namun guna mengeksplorasi tentang sifat-sifat abstrak object secara sederhana ma
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
 ====Delivery====
-* [[Translator notasi algoritmik untuk pengajaran pemrograman-dasar|https://docplayer.info/29818215-Translator-notasi-algoritmik-untuk-pengajaran-pemrograman-dasar.html]]
 [[Grammar#realisasi|Realisasi]] dari uraian berikut ini dapat dilihat pada file script ''[[Grammar.js|https://chetabahana.github.io/skema/js/draw/Grammar.js]]''. Output berupa [[visualisasi|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[Grammar#model|hubungan antar kelas]] adalah dengan menerapkan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' dan ''[[Three-tier_architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'' seperti terlihat pada gambar berikut.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71280712-9461ff80-238e-11ea-87f3-a877d006df13.png>|https://id.wikipedia.org/wiki/MVC]]  
