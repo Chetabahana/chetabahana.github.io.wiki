@@ -318,7 +318,7 @@ Form disusun mengikuti konsep ''Three-tier_architecture''
 [[<img src=https://user-images.githubusercontent.com/36441664/71640123-b1fc6680-2cb6-11ea-89ca-fbf6a57ccac9.png>|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]  
 
 ====Model====
-Model disusun dari jenis proses pada ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data:  
+Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data:  
 # <code>model1</code>: hanya proses alir atau simpan data (<code>start</code>/<code>end</code>)
 # <code>model2</code>: proses satu aliran data masuk dan keluar (<code>input</code>/<code>output</code>)
 # <code>model3</code>: proses satu aliran data masuk dan dua aliran data keluar (<code>uji</code>)
@@ -411,7 +411,6 @@ Sesuai ''[[Grammar#pola|pola]]'' maka [[Sequence#identifikasi|identifikasi]] dal
 </table>
 
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):  
-# Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi di atas diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola yang identik dengan ''[[Flowchart|Diagram Flowchart]]''.
 
 [[Channel#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
 
