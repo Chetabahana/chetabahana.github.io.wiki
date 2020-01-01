@@ -314,7 +314,7 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 # Controller merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
 ====Form====
-Form disusun mengikuti konsep ''Three-tier_architecture''
+Form disusun mengikuti konsep ''Three-tier_architecture'':
 # <code>form1</code>: presentation tier
 # <code>form2</code>: logic tier
 # <code>form3</code>: data tier
@@ -323,7 +323,8 @@ Form disusun mengikuti konsep ''Three-tier_architecture''
 _architecture#Three-tier_architecture]]  
 
 ====Model====
-Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data:  
+Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data: 
+  
 # <code>model1</code>: hanya proses alir atau simpan data (<code>start</code>/<code>end</code>)
 # <code>model2</code>: proses satu aliran data masuk dan keluar (<code>input</code>/<code>output</code>)
 # <code>model3</code>: dua aliran data masuk dan satu aliran data keluar (<code>sub input</code>/<code>sub output</code>/<code>fix input</code>)
@@ -332,9 +333,10 @@ Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari seti
 [[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70704661-0be7bd00-1d05-11ea-9056-5faad2b21c91.png>]]
 
 ====Viewer====
-Viewer disusun mengikuti konsep ''Model-View-Controller'' 
+Viewer disusun mengikuti konsep ''Model-View-Controller'':
+
 # <code>viewer1</code>: hanya proses alir atau simpan data (<code>start</code>/<code>end</code>)
-# <code>viewer2</code>: proses data dari/ke <code>model2</code> (<code>input</code>/<code> output</code>)
+# <code>viewer2</code>: proses data dari/ke <code>model2</code> (<code>input</code>/<code>output</code>)
 # <code>viewer3</code>: proses data dari/ke <code>model3</code>
 # <code>viewer4</code>: proses data dari/ke <code>model4</code>
 # <code>viewer5</code>: proses data dari/ke <code>controller5</code>
@@ -344,6 +346,7 @@ Viewer disusun mengikuti konsep ''Model-View-Controller''
 
 ====Controller====
 Controller juga disusun mengikuti konsep ''Model-View-Controller'' 
+
 # <code>controller1</code>: hanya proses alir atau simpan data (<code>start</code>/<code>end</code>)
 # <code>controller2</code>: proses data dari/ke <code>model2</code> (<code>input</code>/<code> output</code>)
 # <code>controller3</code>: proses data dari/ke <code>model3</code>
