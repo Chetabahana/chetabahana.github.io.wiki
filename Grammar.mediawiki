@@ -309,13 +309,23 @@ Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang 
 # Viewers adalah bagian yang mengatur tampilan ke pengguna berupa halaman web.
 # Controller merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
+====Form====
+Form disusun mengikuti konsep ''Three-tier_architecture''
+# <code>form1</code>: presentation tier
+# <code>form2</code>: logic tier
+# <code>form3</code>: data tier
+
 ====Model====
-Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
+Model disusun dari jenis proses pada ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data.  
+
+[[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
 
 # <code>model1</code>: hanya proses simpan data (input/output)
-# <code>model2</code>: proses satu aliran data masuk dan satu aliran data keluar
+# <code>model2</code>: proses satu aliran data masuk dan keluar
 # <code>model3</code>: proses satu aliran data masuk dan dua aliran data keluar
 # <code>model4</code>: proses dua aliran data masuk dan satu aliran data keluar
+
+Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
 
 Pada bagan  ini, Kelas dasar adalah ''[[form|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/form.md]]''. Sedangkan ''[[form1,2,3|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel/form]]'' dan ''[[model1,2,3,4|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel/model]]'' adalah kelas turunan yang telah mewarisi [[Channel#prinsip|hubungan]] serta [[Channel#terapan|pemisahan]] dengan kelas dasar.  
 
