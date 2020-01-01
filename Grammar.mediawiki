@@ -312,10 +312,10 @@ Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang 
 ====Model====
 Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
 
-# model1: hanya proses simpan data (input/output)
-# model2: proses satu aliran data masuk dan satu aliran data keluar
-# model3: proses satu aliran data masuk dan dua aliran data keluar
-# model4: proses dua aliran data masuk dan satu aliran data keluar
+# <code>model1</code>: hanya proses simpan data (input/output)
+# <code>model2</code>: proses satu aliran data masuk dan satu aliran data keluar
+# <code>model3</code>: proses satu aliran data masuk dan dua aliran data keluar
+# <code>model4</code>: proses dua aliran data masuk dan satu aliran data keluar
 
 Pada bagan  ini, Kelas dasar adalah ''[[form|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/form.md]]''. Sedangkan ''[[form1,2,3|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel/form]]'' dan ''[[model1,2,3,4|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel/model]]'' adalah kelas turunan yang telah mewarisi [[Channel#prinsip|hubungan]] serta [[Channel#terapan|pemisahan]] dengan kelas dasar.  
 
