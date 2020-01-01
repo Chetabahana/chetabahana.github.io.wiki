@@ -383,10 +383,6 @@ Sesuai ''[[Grammar#pola|pola]]'' maka [[Sequence#identifikasi|identifikasi]] dal
 </table>
 
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):  
-# Sesuai [[Channel#metode|Pola Polymorpism]] yang menekankan penurunan terhadap <code>object</code> yang sama namun berbeda <code>class</code>  maka seperti [[Channel#model|model]] yang digambarkan di atas, <code>form1,2,3</code> disetel untuk penurunan dasar (Pola Basic) yaitu: [[Channel#single|Single]], [[Channel#multilevel|Multilevel]] dan [[Channel#multiple|Multiple]].
-# Dengan demikian maka <code>model1,2,3,4</code> dari [[Channel#multipath|Multipath]] akan menjadi basis untuk semua jenis penurunan (termasuk penurunan terhadap <code>object</code> yang berlainan). Dimana <code>model4</code> adalah penurunan dari type [[Channel#multiple|Multiple]] yang tidak lain adalah merupakan representasi dari ''Paralel Result'' pada ''[[Flowchart|Diagram Flowchart]]''.
-# Pola penurunan type [[Channel#hierarchical|Hierarchical]] dan [[Channel#hybrid|Hybrid]] disetel sebagai interface untuk mendukung implementasi dari ''[[Channel#subtyping|Metode Subtyping]]'' pada ''[[Channel#pewarisan|Pola Inheritance]]'' terhadap pewarisan dari ''[[Grammar#pewarisan|Diagram Grammar]]''. Masing² difokuskan guna membangun interface dari ''Interaksi Input (Query)'' dan ''Interaksi Output (Result)'' berdasarkan pola dari ''[[Flowchart|Diagram Flowchart]]''.
-
 [[Channel#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
 
 
