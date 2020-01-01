@@ -326,13 +326,6 @@ Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari seti
 
 [[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70704661-0be7bd00-1d05-11ea-9056-5faad2b21c91.png>]]
 
-Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
-
-Pada bagan  ini, Kelas dasar adalah ''[[form|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/form.md]]''. Sedangkan ''[[form1,2,3|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel/form]]'' dan ''[[model1,2,3,4|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel/model]]'' adalah kelas turunan yang telah mewarisi [[Channel#prinsip|hubungan]] serta [[Channel#terapan|pemisahan]] dengan kelas dasar.  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]
-Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Channel#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''model1,2,3,4'' adalah pemisahan [[Tipe-Diagram#class|class]] terhadap bentuk (''[[model|https://en.wikipedia.org/wiki/Conceptual_model]]'') dari ''[[property|https://en.wikipedia.org/wiki/Property_(programming)]]'' dan ''[[method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' yang dimilikinya. 
-
 ====Viewer====
 [[<img src=https://user-images.githubusercontent.com/36441664/71638159-fd991b00-2c8a-11ea-8126-2def9dc3eb92.png width=400>|https://www.semanticscholar.org/paper/Automatic-Source-Code-Generation-for-Web-based-Hoyos-Restrepo-Calle/230e742c0b36d0dbc9bf547bc5a708ce3dbcffb0]]
 
@@ -347,6 +340,14 @@ Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#dele
 Namun guna mengeksplorasi tentang sifat-sifat abstrak object secara sederhana maka sesuai yang telah dijelaskan sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul.
 
 ====Delivery====
+Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
+
+Pada bagan  ini, Kelas dasar adalah ''[[form|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/form.md]]''. Sedangkan ''[[form1,2,3|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel/form]]'' dan ''[[model1,2,3,4|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel/model]]'' adalah kelas turunan yang telah mewarisi [[Channel#prinsip|hubungan]] serta [[Channel#terapan|pemisahan]] dengan kelas dasar.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]  
+
+Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Channel#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''model1,2,3,4'' adalah pemisahan [[Tipe-Diagram#class|class]] terhadap bentuk (''[[model|https://en.wikipedia.org/wiki/Conceptual_model]]'') dari ''[[property|https://en.wikipedia.org/wiki/Property_(programming)]]'' dan ''[[method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' yang dimilikinya. 
+
 ====Collections====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
