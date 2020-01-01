@@ -164,6 +164,8 @@ Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung 
 ====Basic====
 Sesuai [[Channel#metode|Pola Polymorpism]] yang menekankan penurunan terhadap <code>object</code> yang sama namun berbeda <code>class</code>  maka seperti [[Channel#model|model]] yang digambarkan di atas, <code>form1,2,3</code> disetel untuk penurunan dasar (Pola Basic) yaitu: [[Channel#single|Single]], [[Channel#multilevel|Multilevel]] dan [[Channel#multiple|Multiple]].
 
+[[<img src=https://user-images.githubusercontent.com/36441664/71642058-34495280-2cd8-11ea-914c-d3899b5c0f2d.png width=800>|http://www.tonymarston.co.uk/php-mysql/infrastructure.html]]  
+
 ====Paralel====
 Dengan demikian maka <code>model1,2,3,4</code> dari [[Channel#multipath|Multipath]] akan menjadi basis untuk semua jenis penurunan (termasuk penurunan terhadap <code>object</code> yang berlainan). Dimana <code>model4</code> adalah penurunan dari type [[Channel#multiple|Multiple]] yang tidak lain adalah merupakan representasi dari ''Paralel Result'' pada ''[[Flowchart|Diagram Flowchart]]''.
 
