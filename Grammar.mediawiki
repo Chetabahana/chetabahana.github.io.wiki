@@ -50,7 +50,8 @@ Bahasa terbagi menjadi dua jenis yaitu ''[[Bahasa Natural|https://en.wikipedia.o
 
 <br>Produk dari prosedur ini disebut dengan Tata bahasa (''[[Grammar|https://en.wikipedia.org/wiki/Grammar]]''). Dalam ''[[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]]'' produk dari prosedur ini disebut dengan ''[[Syntax|https://en.wikipedia.org/wiki/Syntax]]''. Sedangkan aturannya disebut ''[[Metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]''.    
 
-====Grammar====
+===Grammar===
+====EBNF====
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]  
 
 Tata bahasa (Grammar) adalah seperangkat aturan untuk dalam menata kata dalam bahasa formal.  
@@ -90,6 +91,14 @@ symbol = "~" | "`" | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "-" | "+"
 newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
+====Bash-utils====
+Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chevrotain|https://github.com/igncp/bash-utils/search?q=chevrotain&unscoped_q=chevrotain]] dan [[eslint-plugin-bashutils|https://github.com/chetabahana/bash-utils/blob/e0f1062a66a02af6b42a6502b0f0d7d9f9a5dc09/package.json#L36]] untuk [[display|https://bash-utils.netlify.com/]] dari [[grammar|https://chetabahana.github.io/bash/grammar.html]] bash.
+
+====CoffeScript====
+* [[Implementation Languages Examples|https://github.com/chetabahana/grammar/tree/master/examples/implementation_languages#implementation-languages-examples]]
+====VRML Loader====
+[[VRML|https://en.wikipedia.org/wiki/VRML]] (Virtual Reality Modeling Language, diucapkan vermal atau dengan inisialnya, awalnya — sebelum 1995 — dikenal sebagai Virtual Reality Markup Language) adalah format file standar untuk mewakili [[grafik vektor|https://en.wikipedia.org/wiki/Vector_graphics]] interaktif [[3-dimensi (3D)|https://en.wikipedia.org/wiki/3-D_computer_graphics]], yang dirancang khusus dengan World Wide Web. Saat ini VRML akan digantikan oleh [[X3D|https://en.wikipedia.org/wiki/X3D]].
+
 ==Konfigurasi==
 * [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]] & [[ES2015+ cheatsheet|https://devhints.io/es6]]
 * [[Node.js - ES server applications and services|https://en.wikipedia.org/wiki/Node.js]]
@@ -300,14 +309,9 @@ Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang 
 # Viewers adalah bagian yang mengatur tampilan ke pengguna berupa halaman web.
 # Controller merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
-====Bash-utils====
-Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chevrotain|https://github.com/igncp/bash-utils/search?q=chevrotain&unscoped_q=chevrotain]] dan [[eslint-plugin-bashutils|https://github.com/chetabahana/bash-utils/blob/e0f1062a66a02af6b42a6502b0f0d7d9f9a5dc09/package.json#L36]] untuk [[display|https://bash-utils.netlify.com/]] dari [[grammar|https://chetabahana.github.io/bash/grammar.html]] bash.
-
-====CoffeScript====
-* [[Implementation Languages Examples|https://github.com/chetabahana/grammar/tree/master/examples/implementation_languages#implementation-languages-examples]]
-====VRML Loader====
-[[VRML|https://en.wikipedia.org/wiki/VRML]] (Virtual Reality Modeling Language, diucapkan vermal atau dengan inisialnya, awalnya — sebelum 1995 — dikenal sebagai Virtual Reality Markup Language) adalah format file standar untuk mewakili [[grafik vektor|https://en.wikipedia.org/wiki/Vector_graphics]] interaktif [[3-dimensi (3D)|https://en.wikipedia.org/wiki/3-D_computer_graphics]], yang dirancang khusus dengan World Wide Web. Saat ini VRML akan digantikan oleh [[X3D|https://en.wikipedia.org/wiki/X3D]].
-
+====Model====
+====Viewer====
+====Controller====
 ===Implementasi===
 Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Grammar#struktur|struktur]] yang dilakukan untuk menerapkan [[Grammar#konsep|konsep]] dan [[Grammar#metode|metode]] yang diuraikan di atas ke dalam bahasa pemrograman.
 
