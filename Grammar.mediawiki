@@ -316,14 +316,13 @@ Form disusun mengikuti konsep ''Three-tier_architecture''
 # <code>form3</code>: data tier
 
 ====Model====
-Model disusun dari jenis proses pada ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data.  
+Model disusun dari jenis proses pada ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data:  
+# <code>model1</code>: hanya proses simpan data (<code>start</code>/<code>end</code>)
+# <code>model2</code>: proses satu aliran data masuk dan keluar (<code>input</code>/<code>output</code>)
+# <code>model3</code>: proses satu aliran data masuk dan dua aliran data keluar (<code>uji</code>)
+# <code>model4</code>: proses dua aliran data masuk dan satu aliran data keluar (<code>sub</code>/<code>fix</code>)
 
 [[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
-
-# <code>model1</code>: hanya proses simpan data (input/output)
-# <code>model2</code>: proses satu aliran data masuk dan keluar
-# <code>model3</code>: proses satu aliran data masuk dan dua aliran data keluar
-# <code>model4</code>: proses dua aliran data masuk dan satu aliran data keluar
 
 Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
 
