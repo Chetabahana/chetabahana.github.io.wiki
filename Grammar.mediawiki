@@ -334,7 +334,11 @@ Pada bagan  ini, Kelas dasar adalah ''[[form|https://github.com/chetabahana/chet
 Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Channel#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''model1,2,3,4'' adalah pemisahan [[Tipe-Diagram#class|class]] terhadap bentuk (''[[model|https://en.wikipedia.org/wiki/Conceptual_model]]'') dari ''[[property|https://en.wikipedia.org/wiki/Property_(programming)]]'' dan ''[[method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' yang dimilikinya. 
 
 ====Viewer====
+[[<img src=https://user-images.githubusercontent.com/36441664/71638159-fd991b00-2c8a-11ea-8126-2def9dc3eb92.png width=400>|https://www.semanticscholar.org/paper/Automatic-Source-Code-Generation-for-Web-based-Hoyos-Restrepo-Calle/230e742c0b36d0dbc9bf547bc5a708ce3dbcffb0]]
+
 ====Controller====
+[[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
+
 ===Implementasi===
 Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Grammar#struktur|struktur]] yang dilakukan untuk menerapkan [[Grammar#konsep|konsep]] dan [[Grammar#metode|metode]] yang diuraikan di atas ke dalam bahasa pemrograman.
 
@@ -342,10 +346,7 @@ Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#dele
 
 Namun guna mengeksplorasi tentang sifat-sifat abstrak object secara sederhana maka sesuai yang telah dijelaskan sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
 ====Delivery====
-[[<img src=https://user-images.githubusercontent.com/36441664/71638159-fd991b00-2c8a-11ea-8126-2def9dc3eb92.png width=400>|https://www.semanticscholar.org/paper/Automatic-Source-Code-Generation-for-Web-based-Hoyos-Restrepo-Calle/230e742c0b36d0dbc9bf547bc5a708ce3dbcffb0]]
-
 ====Collections====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
