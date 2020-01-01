@@ -168,7 +168,15 @@ Sesuai [[Channel#metode|Pola Polymorpism]] yang menekankan penurunan terhadap <c
 Dengan demikian maka <code>model1,2,3,4</code> dari [[Channel#multipath|Multipath]] akan menjadi basis untuk semua jenis penurunan (termasuk penurunan terhadap <code>object</code> yang berlainan). Dimana <code>model4</code> adalah penurunan dari type [[Channel#multiple|Multiple]] yang tidak lain adalah merupakan representasi dari ''Paralel Result'' pada ''[[Flowchart|Diagram Flowchart]]''.
 
 ====Interface====
-Pola penurunan type [[Channel#hierarchical|Hierarchical]] dan [[Channel#hybrid|Hybrid]] disetel sebagai interface untuk mendukung implementasi dari ''[[Channel#subtyping|Metode Subtyping]]'' pada ''[[Channel#pewarisan|Pola Inheritance]]'' terhadap pewarisan dari ''[[Grammar#pewarisan|Diagram Grammar]]''. Masing² difokuskan guna membangun interface dari ''Interaksi Input (Query)'' dan ''Interaksi Output (Result)'' berdasarkan pola dari ''[[Flowchart|Diagram Flowchart]]''.
+Pola penurunan type [[Channel#hierarchical|Hierarchical]] dan [[Channel#hybrid|Hybrid]] disetel sebagai interface untuk mendukung implementasi dari ''[[Channel#subtyping|Metode Subtyping]]'' pada ''[[Channel#pewarisan|Pola Inheritance]]'' terhadap pewarisan dari ''[[Grammar#pewarisan|Diagram Grammar]]''.  
+
+Masing² difokuskan guna membangun interface dari ''Interaksi Input (Query)'' dan ''Interaksi Output (Result)'' berdasarkan pola dari ''[[Flowchart|Diagram Flowchart]]''.
+
+Karena ''Diagram Flowchart'' mempunyai pola dengan menyertakan 10 instance untuk setiap interaksi maka untuk memudahkan identifikasi dari ''[[Grammar#lexer|Lexer]]'' dengan  ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang terkait, digunakan basis kelipatan 10 secara bertingkat.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71641838-addf4180-2cd4-11ea-8037-a3c7c1afaf0a.png width=400>|https://blog.plover.com/prog/haskell/applicative.html]]  
+
+Perhatikan dengan seksama pada baris pertama dari file kelas untuk bentuk :Konsep inheritance ini membuat Class lebih terstruktur. Class yang diturunkan dinamakan Parent Class (induk) sedangkan Class yang menerima turunan disebut Child Class (anak).  
 
 ===Implementasi===
 [[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
@@ -251,9 +259,6 @@ Sesuai ''[[Channel#pola|pola]]'' maka [[Grammar#identifikasi|identifikasi]] dala
 </table>
 
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & bagan di bawah):
-# Karena ''Diagram Flowchart'' mempunyai pola dengan menyertakan 10 instance untuk setiap interaksi maka untuk memudahkan identifikasi dari ''[[Grammar#lexer|Lexer]]'' dengan  ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang terkait, digunakan basis kelipatan 10 secara bertingkat.
-
-Perhatikan dengan seksama pada baris pertama dari file kelas untuk bentuk :Konsep inheritance ini membuat Class lebih terstruktur. Class yang diturunkan dinamakan Parent Class (induk) sedangkan Class yang menerima turunan disebut Child Class (anak).  
 
 [[Route#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
 
