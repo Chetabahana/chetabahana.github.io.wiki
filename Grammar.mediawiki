@@ -299,7 +299,11 @@ Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang 
 [[<img src=https://user-images.githubusercontent.com/36441664/71574882-403ce500-2b1d-11ea-9c3c-71798857e703.png>|https://www.drupal.org/project/oop_examples]]
 
 ===Instantiation===
-[[Grammar#realisasi|Realisasi]] dari uraian berikut ini dapat dilihat pada file script ''[[Grammar.js|https://chetabahana.github.io/skema/js/draw/Grammar.js]]''. Output berupa [[visualisasi|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[Grammar#model|hubungan antar kelas]] adalah dengan menerapkan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' dan ''[[Three-tier_architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'' seperti terlihat pada gambar berikut.
+Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]].  
+
+Namun guna mengeksplorasi tentang sifat-sifat abstrak object secara sederhana maka sesuai yang telah dijelaskan sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul.  Output berupa [[visualisasi|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[Grammar#model|hubungan antar kelas]]
+
+Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' dan ''[[Three-tier_architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'' seperti terlihat pada gambar berikut.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71280712-9461ff80-238e-11ea-87f3-a877d006df13.png>|https://id.wikipedia.org/wiki/MVC]]  
 
@@ -335,11 +339,9 @@ Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari seti
 ===Implementasi===
 Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Grammar#struktur|struktur]] yang dilakukan untuk menerapkan [[Grammar#konsep|konsep]] dan [[Grammar#metode|metode]] yang diuraikan di atas ke dalam bahasa pemrograman.
 
+[[Grammar#realisasi|Realisasi]] dari uraian berikut ini dapat dilihat pada file script ''[[Grammar.js|https://chetabahana.github.io/skema/js/draw/Grammar.js]]''.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71640783-4cfb3d80-2cc3-11ea-8a96-eedd88d49d03.png width=600>|https://helloacm.com/model-view-controller-explained-in-c/]]
-
-Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]].  
-
-Namun guna mengeksplorasi tentang sifat-sifat abstrak object secara sederhana maka sesuai yang telah dijelaskan sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul.
 
 ====Delivery====
 Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
