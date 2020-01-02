@@ -323,7 +323,13 @@ Form disusun mengikuti konsep ''[[Three-tier_architecture|https://en.wikipedia.o
 # <code>form1</code>: presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
 # <code>form2</code>: bussines logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
 # <code>form3</code>: data , mencakup ''Database'', ''Tree bank'' dan ''Storage''  
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
+
+Hubungan antar tiap ''tier''dapat diuraikan sebagi berikut:
+# Komunikasi antar tier <code>form1</code> dan <code>form2</code> adalah via ''controller''.
+# ''Model'' merupakan presentasi data dari ''Library'' yang diproses via ''controller''. 
+# Baik ''Model'' maupun '' Library''tidak mencakup ''process'' seperti halnya ''controller''. 
 
 ====Model====
 Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data:
