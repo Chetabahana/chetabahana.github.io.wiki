@@ -303,7 +303,7 @@ Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#dele
 
 Namun guna mengeksplorasi tentang sifat-sifat abstrak object secara sederhana maka sesuai yang telah dijelaskan sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul.  Output berupa [[visualisasi|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[Grammar#model|hubungan antar kelas]]
 
-Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' dan ''[[Three-tier_architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'' seperti terlihat pada gambar berikut.
+Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' seperti terlihat pada gambar berikut.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71280712-9461ff80-238e-11ea-87f3-a877d006df13.png>|https://id.wikipedia.org/wiki/MVC]]  
 
@@ -314,7 +314,7 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 # ''Controller'' merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
 ====Form====
-Form disusun mengikuti konsep ''Three-tier_architecture'':
+Form disusun mengikuti konsep ''[[Three-tier_architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'':
 # <code>form1</code>: presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
 # <code>form2</code>: bussines logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
 # <code>form3</code>: data , mencakup ''Database'', ''Tree bank'' dan ''Storage''  
