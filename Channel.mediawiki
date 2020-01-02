@@ -165,7 +165,7 @@ Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung 
 ====Basic====
 Sesuai [[Channel#metode|Pola Polymorpism]] yang menekankan penurunan terhadap <code>object</code> yang sama namun berbeda <code>class</code>  maka seperti [[Channel#model|model]] yang digambarkan di atas, <code>form1,2,3</code> disetel untuk penurunan dasar (Pola Basic) yaitu: [[Channel#single|Single]], [[Channel#multilevel|Multilevel]] dan [[Channel#multiple|Multiple]].
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
+[[<img src=https://user-images.githubusercontent.com/36441664/71640123-b1fc6680-2cb6-11ea-89ca-fbf6a57ccac9.png>|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]
 
 ====Paralel====
 Dengan demikian maka <code>model1,2,3,4</code> dari [[Channel#multipath|Multipath]] akan menjadi basis untuk semua jenis penurunan (termasuk penurunan terhadap <code>object</code> yang berlainan). 
