@@ -337,7 +337,7 @@ Hubungan antar tiap ''tier''dapat diuraikan sebagi berikut:
 Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'':
 [[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70704661-0be7bd00-1d05-11ea-9056-5faad2b21c91.png>]]
 
-Dengan demikian Model disusun berdasarkan pola dari ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data:
+Dengan demikian Model disusun berdasarkan pola dari yang mewakili struktur data:
 # <code>model1</code>: hanya proses alir atau simpan data (<code>start</code> / <code>end</code>)
 # <code>model2</code>: proses satu input dan satu output (<code>input</code> / <code>output</code>)
 # <code>model3</code>: dua input dan satu output (<code>sub input</code> / <code>sub output</code> / <code>fix input</code>)
