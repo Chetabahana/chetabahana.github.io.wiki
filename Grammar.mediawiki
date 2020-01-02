@@ -334,13 +334,16 @@ Hubungan antar tiap ''tier''dapat diuraikan sebagi berikut:
 * Baik ''Model'' maupun '' Library'' tidak mencakup ''process'' seperti halnya ''controller''. 
 
 ====Model====
-Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data:
+Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'':
+[[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70704661-0be7bd00-1d05-11ea-9056-5faad2b21c91.png>]]
+
+Dengan demikian Model disusun berdasarkan pola dari ''[[Flowchart|Diagram Flowchart]]'' yang mewakili struktur data:
 # <code>model1</code>: hanya proses alir atau simpan data (<code>start</code> / <code>end</code>)
 # <code>model2</code>: proses satu input dan satu output (<code>input</code> / <code>output</code>)
 # <code>model3</code>: dua input dan satu output (<code>sub input</code> / <code>sub output</code> / <code>fix input</code>)
 # <code>model4</code>: satu input dan dua output (<code>uji input</code> / <code>uji hasil</code> / <code>fix output</code>)
 
-[[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70704661-0be7bd00-1d05-11ea-9056-5faad2b21c91.png>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
 
 ====Viewer====
 Viewer disusun mengikuti konsep ''Model-View-Controller'':
