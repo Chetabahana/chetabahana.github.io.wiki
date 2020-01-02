@@ -324,7 +324,7 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 Form disusun mengikuti konsep ''[[Three-tier_architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'':
 # <code>form1</code>: presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
 # <code>form2</code>: bussines logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
-# <code>form3</code>: data , mencakup ''Database'', ''Tree bank'' dan ''Storage''  
+# <code>form3</code>: data layer, mencakup ''Database'', ''Tree bank'' dan ''Storage''  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71648257-021a0e00-2d35-11ea-9ce9-a52cdcd2d1ef.jpg>|https://www.codeguru.com/cpp/cpp/implementing-an-mvc-model-with-the-qt-c-framework.html]]
 
