@@ -309,15 +309,15 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 
 ''Model-View-Controller'' atau MVC adalah sebuah metode untuk membuat sebuah aplikasi dengan memisahkan data (Model) dari tampilan (View) dan cara bagaimana memprosesnya (Controller).
 
-# Model mewakili struktur data. Biasanya model berisi fungsi-fungsi yang membantu seseorang dalam pengelolaan basis data seperti memasukkan data ke basis data, pembaruan data dll
-# Viewers adalah bagian yang mengatur tampilan ke pengguna berupa halaman web.
-# Controller merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
+# ''Model'' mewakili struktur data. Biasanya model berisi fungsi-fungsi yang membantu seseorang dalam pengelolaan basis data seperti memasukkan data ke basis data, pembaruan data dll
+# ''Viewers'' adalah bagian yang mengatur tampilan ke pengguna berupa halaman web.
+# ''Controller'' merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
 ====Form====
 Form disusun mengikuti konsep ''Three-tier_architecture'':
-# <code>form1</code>: presentation tier
-# <code>form2</code>: logic tier
-# <code>form3</code>: data tier  
+# <code>form1</code>: presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
+# <code>form2</code>: logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
+# <code>form3</code>: data , mencakup ''Database'', ''Tree bank'' dan ''Storage''  
 [[<img src=https://user-images.githubusercontent.com/36441664/71640123-b1fc6680-2cb6-11ea-89ca-fbf6a57ccac9.png>|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]
 
 ====Model====
