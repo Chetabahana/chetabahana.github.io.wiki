@@ -335,8 +335,8 @@ Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari seti
 Viewer disusun mengikuti konsep ''Model-View-Controller'':
 # <code>viewer1</code>: hanya proses alir atau simpan data (<code>start</code> / <code>end</code>)
 # <code>viewer2</code>: proses data dari/ke <code>model2</code> (<code>input</code> / <code>output</code>)
-# <code>viewer3</code>: proses data dari/ke <code>model3</code>
-# <code>viewer4</code>: proses data dari/ke <code>model4</code>
+# <code>viewer3</code>: proses data dari/ke <code>model3</code> dan <code>controller3</code>
+# <code>viewer4</code>: proses data dari/ke <code>model4</code> dan <code>controller4</code>
 # <code>viewer5</code>: proses data dari/ke <code>controller5</code>
 # <code>viewer6</code>: proses data dari/ke <code>controller6</code>
 
@@ -346,9 +346,9 @@ Viewer disusun mengikuti konsep ''Model-View-Controller'':
 Controller juga disusun mengikuti konsep ''Model-View-Controller'':
 # <code>controller1</code>: hanya proses alir atau simpan data (<code>start</code> / <code>end</code>)
 # <code>controller2</code>: proses data dari/ke <code>model2</code> (<code>input</code> / <code> output</code>)
-# <code>controller3</code>: proses data dari/ke <code>model3</code>
-# <code>controller4</code>: proses data dari/ke <code>model4</code>
-# <code>controller5</code>: proses data dari/ke <code>viewer5</code>
+# <code>controller3</code>: proses data dari/ke <code>model3</code>, <code>viewer3</code> dan <code>form2</code>
+# <code>controller4</code>: proses data dari/ke <code>model4</code>, <code>viewer4</code> dan <code>form1</code>
+# <code>controller5</code>: proses data dari/ke <code>viewer5</code> dan <code>form3</code>
 # <code>controller6</code>: proses data dari/ke <code>viewer6</code>
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
