@@ -372,14 +372,9 @@ Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.
 
 Pada bagan  ini, Kelas dasar adalah ''[[form|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/form.md]]''. Sedangkan ''[[form1,2,3|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel/form]]'' dan ''[[model1,2,3,4|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel/model]]'' adalah kelas turunan yang telah mewarisi [[Channel#prinsip|hubungan]] serta [[Channel#terapan|pemisahan]] dengan kelas dasar.  
 
-Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Channel#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''model1,2,3,4'' adalah pemisahan [[Tipe-Diagram#class|class]] terhadap bentuk (''[[model|https://en.wikipedia.org/wiki/Conceptual_model]]'') dari ''[[property|https://en.wikipedia.org/wiki/Property_(programming)]]'' dan ''[[method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' yang dimilikinya. 
-
 [[<img src=https://user-images.githubusercontent.com/36441664/71661338-7af28780-2d80-11ea-8ae1-eb8799bcc393.jpg>|https://www.cisco.com/c/en/us/td/docs/solutions/CVD/Campus/sda-sdg-2019oct.html]]  
 
-Bagan di bawah ini menjelaskan ''[[Channel#implementasi|fungsionalitas]]'' setiap peran, bagaimana peran tersebut ''[[Route#implementasi|dipetakan]]'' ke topologi fisik yang diperlukan untuk manajemen solusi, integrasi nirkabel, dan aplikasi kebijakan. Model ini dipilih karena umumnya lebih mewakili tren dan ''[[Tree#collections|relevansi penyebaran]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71661311-69a97b00-2d80-11ea-8736-b348752af34a.jpg>|https://www.cisco.com/c/en/us/td/docs/solutions/Enterprise/Data_Center/VMDC/3-0/DG/VMDC_3-0_DG/VMDC3_DG2.html]]  
-
+Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Channel#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''model1,2,3,4'' adalah pemisahan [[Tipe-Diagram#class|class]] terhadap bentuk (''[[model|https://en.wikipedia.org/wiki/Conceptual_model]]'') dari ''[[property|https://en.wikipedia.org/wiki/Property_(programming)]]'' dan ''[[method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' yang dimilikinya. 
 ====Collections====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
@@ -443,9 +438,9 @@ Sesuai ''[[Grammar#pola|pola]]'' maka [[Sequence#identifikasi|identifikasi]] dal
 <tr align="center"><td>[[End|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Tree|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/tree.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 </table>
 
-Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):  
+Bagan di bawah ini menjelaskan ''[[Channel#implementasi|fungsionalitas]]'' setiap peran, bagaimana peran tersebut ''[[Route#implementasi|dipetakan]]'' ke topologi fisik yang diperlukan untuk manajemen solusi, integrasi nirkabel, dan aplikasi kebijakan. Model ini dipilih karena umumnya lebih mewakili tren dan ''[[Tree#collections|relevansi penyebaran]]''.
 
-[[Channel#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71661311-69a97b00-2d80-11ea-8736-b348752af34a.jpg>|https://www.cisco.com/c/en/us/td/docs/solutions/Enterprise/Data_Center/VMDC/3-0/DG/VMDC_3-0_DG/VMDC3_DG2.html]]  
 
 Berikutnya kita akan melakukan [[Grammar#pewarisan|pewarisan]] ini dengan menggunakan  ''[[Channel|Diagram Channel]]''.  
 
