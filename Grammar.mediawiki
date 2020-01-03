@@ -308,8 +308,9 @@ Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang 
 Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]].  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71638159-fd991b00-2c8a-11ea-8126-2def9dc3eb92.png width=400>|https://www.semanticscholar.org/paper/Automatic-Source-Code-Generation-for-Web-based-Hoyos-Restrepo-Calle/230e742c0b36d0dbc9bf547bc5a708ce3dbcffb0]]<br>
-Namun guna mengeksplorasi tentang sifat-sifat abstrak object secara sederhana maka sesuai yang telah dijelaskan sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul.  Output berupa [[visualisasi|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[Grammar#model|hubungan antar kelas]]
+Namun guna mengeksplorasi tentang sifat-sifat abstrak object secara sederhana maka sesuai yang telah dijelaskan sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul secara ''[[Monomorphism|https://en.wikipedia.org/wiki/Monomorphism]]''.
 
+[[<img src=https://user-images.githubusercontent.com/36441664/71700233-e32f8080-2df5-11ea-9221-f5475da9a8ef.jpg width=500>|https://slideplayer.com/slide/4550296/]]<br>
 Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' seperti terlihat pada gambar berikut.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71280712-9461ff80-238e-11ea-87f3-a877d006df13.png>|https://id.wikipedia.org/wiki/MVC]]  
