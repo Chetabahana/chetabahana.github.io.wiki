@@ -307,8 +307,7 @@ Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang 
 * [[MVC-3DC: Software architecture model for designing collaborative augmented reality|https://www.sciencedirect.com/science/article/pii/S1319157819302320]]
 Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]].  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71700233-e32f8080-2df5-11ea-9221-f5475da9a8ef.jpg width=500>|https://slideplayer.com/slide/4550296/]]
-
+[[<img src=https://user-images.githubusercontent.com/36441664/71700233-e32f8080-2df5-11ea-9221-f5475da9a8ef.jpg width=500>|https://slideplayer.com/slide/4550296/]]<br>
 Guna mengeksplorasi tentang sifat-sifat abstrak instance secara lebih sederhana maka sesuai yang telah dijelaskan, sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul secara ''[[Monomorphism|https://en.wikipedia.org/wiki/Monomorphism]]''.
 ====MVC====
 Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' seperti terlihat pada gambar berikut.
