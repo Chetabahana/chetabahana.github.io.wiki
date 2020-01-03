@@ -312,6 +312,14 @@ Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#dele
 Guna mengeksplorasi tentang sifat-sifat abstrak instance secara lebih sederhana maka sesuai yang telah dijelaskan, sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul secara ''[[Monomorphism|https://en.wikipedia.org/wiki/Monomorphism]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71700233-e32f8080-2df5-11ea-9221-f5475da9a8ef.jpg width=500>|https://slideplayer.com/slide/4550296/]]<br>
+====Tier====
+Cakupan dari masing² ''Tier'' dapat diuraikan sebagai berikut:
+# Presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
+# Bussines Logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
+# Data layer atau library, mencakup ''Database'', ''Tree bank'' dan ''Storage''  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
+
 ====MVC====
 Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' seperti terlihat pada gambar berikut.
 
@@ -330,13 +338,6 @@ Layer disusun mengikuti konsep ''[[Three Tier Architecture|https://en.wikipedia.
 # <code>tier3</code>: data access layer atau library, direpresentasikan oleh ''Model''  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71648257-021a0e00-2d35-11ea-9ce9-a52cdcd2d1ef.jpg>|https://www.codeguru.com/cpp/cpp/implementing-an-mvc-model-with-the-qt-c-framework.html]]
-
-Cakupan dari masing² ''Layer'' dapat diuraikan sebagai berikut:
-# Presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
-# Bussines Logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
-# Data layer atau library, mencakup ''Database'', ''Tree bank'' dan ''Storage''  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
 
 Hubungan antar tiap ''Layer'' dapat diuraikan sebagai berikut:
 * ''Viewer'' hanya mengatur tampilan via logic/rules, prosesnya dilakukan via ''Controller''
