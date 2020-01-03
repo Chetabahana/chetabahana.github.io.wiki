@@ -151,13 +151,13 @@ Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip den
 ====Delivery====
 Sesuai yang telah dijelaskan sebelumnya, pada [[Route#metode|Pola Inheritance]] dapat menggunakan kembali suatu <code>object</code> pewarisan atau juga dengan fungsi dari satu <code>class</code> bilamana mendapatkan situasi lain yang serupa. 
 
-Konsep [[Route#instance|Pola Class]] menekankan instance untuk menerima atau mewarisi properti dan metode kelas yang ada. Dengan demikian maka pada ''Diagram Route'' disetel agar dapat menggunakan kembali pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' yaitu <code>form</code>, <code>model</code>, <code>view</code> dan <code>module</code>. 
+Konsep [[Route#instance|Pola Class]] menekankan instance untuk menerima atau mewarisi properti dan metode kelas yang ada. Dengan demikian maka pada ''Diagram Route'' disetel agar dapat menggunakan kembali pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' yaitu <code>tier</code>, <code>controller</code>, <code>viewer</code> dan <code>model</code>. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
 
 Untuk menghindari duplikasi dalam [[Route#identifikasi|identifikasi]] serta membedakan dengan <code>class</code> baru yang bukan berasal dari pewarisan maka pelabelan dilakukan secara ''[[kumulatif|https://id.wiktionary.org/wiki/kumulatif]]''.
 
-Nama pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' juga dibedakan. Contoh: <code>forms</code> adalah penggunaan kembali dari <code>form</code>, kemudian <code>models</code> adalah penggunaan kembali dari <code>model</code> dst.  
+Nama pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' juga dibedakan. Contoh: <code>tiers</code> adalah penggunaan kembali dari <code>tier</code>, kemudian <code>models</code> adalah penggunaan kembali dari <code>model</code> dst.  
 
 ====Collections====
 Berdasarkan hal di atas maka [[Tipe-Diagram#piramida|Piramida data]] disusun [[Route#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
@@ -200,13 +200,13 @@ Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.gi
 ├── modles/
 │   ├── models1.md
 │   ├── models2.md
-│   ├── modles3.md
-│   ├── modles4.md
-│   ├── modles5.md
-│   ├── modles6.md
-│   ├── modles7.md
-│   ├── modles8.md
-│   └── modles9.md
+│   ├── models3.md
+│   ├── models4.md
+│   ├── models5.md
+│   ├── models6.md
+│   ├── models7.md
+│   ├── models8.md
+│   └── models9.md
 └── tree.md
 ```
 
@@ -220,7 +220,7 @@ Sesuai ''[[Route#pola|pola]]'' maka [[Channel#identifikasi|identifikasi]] dalam 
 <tr align="center"><td rowspan="4">[[Start|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[tiers|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer8.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>7</td></tr>
 <tr align="center"><td align="left">[[controllers|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>20</td></tr>
 <tr align="center"><td align="left">[[viewers|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>40</td></tr>
-<tr align="center"><td align="left">[[modles|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>68</td></tr>
+<tr align="center"><td align="left">[[models|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>68</td></tr>
 <tr align="center"><td rowspan="4">[[Input|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[tiers1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer2.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">[[tiers2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser2.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">[[tiers3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax2.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
@@ -257,7 +257,7 @@ Sesuai ''[[Route#pola|pola]]'' maka [[Channel#identifikasi|identifikasi]] dalam 
 </table>
 
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):  
-# Agar mengacu ke ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka pewarisan dipasangkan dengan turunan dari object lain yang berkaitan mengikuti pola ''[[Flowchart#metode|Diagram Flowchart]]''. Contoh: 4 <code>forms</code> dari <code>Input</code> dipasangkan dengan 4 <code>array</code> dari <code>Fix Input</code> via <code>models1</code> dan <code>models2</code> dari <code>Sub Input</code>.  
+# Agar mengacu ke ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka pewarisan dipasangkan dengan turunan dari object lain yang berkaitan mengikuti pola ''[[Flowchart#metode|Diagram Flowchart]]''. Contoh: 4 <code>tiers</code> dari <code>Input</code> dipasangkan dengan 4 <code>array</code> dari <code>Fix Input</code> via <code>models1</code> dan <code>models2</code> dari <code>Sub Input</code>.  
 # Baik <code>Uji Input</code> maupun <code>Uji Hasil</code> memiliki tiga (3) turunan. Karena <code>Fix Output</code> mempunyai koneksi [[Channel#multipath|paralel]] maka tiap <code>Uji Hasil</code> disetel triple (total 9). Dengan demikian <code>Sub Output</code> dan <code>Fix Intput</code> memiliki 4 pewarisan: 1 dari <code>Uji Input</code> dan 3 dari <code>Fix Output</code>.
 
 [[Tree#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
