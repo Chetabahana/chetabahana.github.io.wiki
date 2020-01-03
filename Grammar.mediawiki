@@ -321,10 +321,10 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 # ''Controller'' merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
 ====Layer====
-Form disusun mengikuti konsep ''[[Three-tier_architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'':
-# <code>form1</code>: presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
-# <code>form2</code>: bussines logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
-# <code>form3</code>: data layer, mencakup ''Database'', ''Tree bank'' dan ''Storage''  
+Layer disusun mengikuti konsep ''[[Three Tier Architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'':
+# <code>tier1</code>: presentation layer, direpresentasikan oleh ''Viewer''
+# <code>tier2</code>: bussines logic layer, direpresentasikan oleh ''Controller''
+# <code>tier3</code>: data access layer atau library, direpresentasikan oleh ''Model''  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71648257-021a0e00-2d35-11ea-9ce9-a52cdcd2d1ef.jpg>|https://www.codeguru.com/cpp/cpp/implementing-an-mvc-model-with-the-qt-c-framework.html]]
 
@@ -344,6 +344,10 @@ Dengan demikian Model disusun berdasarkan pola dari yang mewakili struktur data:
 # <code>model4</code>: satu input dan dua output (<code>uji input</code> / <code>uji hasil</code> / <code>fix output</code>)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
+
+# <code>tier1</code>: presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
+# <code>tier2</code>: bussines logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
+# <code>tier3</code>: data layer, mencakup ''Database'', ''Tree bank'' dan ''Storage''  
 
 ====Viewer====
 Viewer disusun mengikuti konsep ''Model-View-Controller'':
