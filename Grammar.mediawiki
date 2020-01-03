@@ -370,8 +370,8 @@ Viewer disusun mengikuti konsep ''Model-View-Controller'':
 ====Controller====
 Controller juga disusun mengikuti konsep ''Model-View-Controller'':
 # <code>controller1</code>: hanya proses alir atau simpan data
-# <code>controller2</code>: proses data dari/ke <code>tier3</code> (via <code>model2</code>)
-# <code>controller3</code>: proses data dari/ke <code>tier1</code> (via <code>viewer2</code>)
+# <code>controller2</code>: proses data dari <code>module1</code> ke <code>tier3</code> (via <code>model2</code>)
+# <code>controller3</code>: proses data dari <code>module2</code> ke <code>tier1</code> (via <code>viewer2</code>)
 # <code>controller4</code>: proses data dari/ke <code>tier2</code>
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
