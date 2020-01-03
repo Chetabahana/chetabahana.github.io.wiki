@@ -404,8 +404,8 @@ Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.
 ```js
 ├── tier.md
 ├── controller.md
-├── model.md
 ├── view.md
+├── model.md
 ├── tier/
 │   ├── tier1.md
 │   ├── tier2.md
@@ -415,13 +415,6 @@ Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.
 │   ├── controller2.md
 │   ├── controller3.md
 │   ├── controller4.md
-├── model/
-│   ├── model1.md
-│   ├── model2.md
-│   ├── model3.md
-│   └── model4.md
-│   ├── model5.md
-│   └── model6.md
 ├── view/
 │   ├── view1.md
 │   ├── view2.md
@@ -429,6 +422,13 @@ Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.
 │   ├── view4.md
 │   ├── view5.md
 │   └── view6.md
+├── model/
+│   ├── model1.md
+│   ├── model2.md
+│   ├── model3.md
+│   └── model4.md
+│   ├── model5.md
+│   └── model6.md
 └── tree.md
 ```
 ====Identifikasi====
@@ -445,18 +445,18 @@ Sesuai ''[[Grammar#pola|pola]]'' maka [[Sequence#identifikasi|identifikasi]] dal
 <tr align="center"><td align="left">[[controller2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/model/model2.md]]</td><td>10</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>20</td><td>30</td></tr>
 <tr align="center"><td align="left">[[controller3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/model/model3.md]]</td><td>-</td><td>10</td><td>10</td><td>-</td><td>10</td><td>-</td><td>-</td><td>-</td><td>30</td></tr>
 <tr align="center"><td align="left">[[controller4*|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/model/model4.md]]</td><td>-</td><td>-</td><td>-</td><td>1</td><td>-</td><td>1</td><td>1</td><td>1,1</td><td>5</td></tr>
-<tr align="center"><td rowspan="6">[[Grammar#viewer|model]]</td><td align="left">[[model1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view1.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>
-<tr align="center"><td align="left">[[model2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view2.md]]</td><td>10</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>20</td><td>30</td></tr>
-<tr align="center"><td align="left">[[model3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view3.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-<tr align="center"><td align="left">[[model4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view4.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-<tr align="center"><td align="left">[[model5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view5.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
-<tr align="center"><td align="left">[[model6|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view6.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td rowspan="6">[[Grammar#controller|viewer]]</td><td align="left">[[view1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/module/module1.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>
 <tr align="center"><td align="left">[[view2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/module/module2.md]]</td><td>10</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>20</td><td>30</td></tr>
 <tr align="center"><td align="left">[[view3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/module/module3.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">[[view4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/module/module4.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">[[view5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/module/module5.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td align="left">[[view6|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/module/module6.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr align="center"><td rowspan="6">[[Grammar#viewer|model]]</td><td align="left">[[model1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view1.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>1</td><td>1</td></tr>
+<tr align="center"><td align="left">[[model2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view2.md]]</td><td>10</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>20</td><td>30</td></tr>
+<tr align="center"><td align="left">[[model3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view3.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr align="center"><td align="left">[[model4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view4.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr align="center"><td align="left">[[model5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view5.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr align="center"><td align="left">[[model6|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/view/view6.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 <tr align="center"><td>[[End|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[tree|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/tree.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
 </table>
 
