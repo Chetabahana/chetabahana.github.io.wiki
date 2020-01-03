@@ -318,13 +318,6 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 # ''Viewers'' adalah bagian yang mengatur tampilan ke pengguna berupa halaman web.
 # ''Controller'' merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
-
-Cakupan dari masing² ''tier''dapat diuraikan sebagai berikut:
-# Presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
-# Bussines Logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
-# Data layer atau library, mencakup ''Database'', ''Tree bank'' dan ''Storage''  
-
 ====Layer====
 Layer disusun mengikuti konsep ''[[Three Tier Architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'':
 # <code>tier1</code>: presentation layer, direpresentasikan oleh ''Viewer''
@@ -333,10 +326,17 @@ Layer disusun mengikuti konsep ''[[Three Tier Architecture|https://en.wikipedia.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71648257-021a0e00-2d35-11ea-9ce9-a52cdcd2d1ef.jpg>|https://www.codeguru.com/cpp/cpp/implementing-an-mvc-model-with-the-qt-c-framework.html]]
 
-Hubungan antar tiap ''tier''dapat diuraikan sebagai berikut:
+Hubungan antar tiap ''Layer'' dapat diuraikan sebagai berikut:
 * ''Viewer'' hanya mengatur tampilan via logic/rules, prosesnya dilakukan via ''Controller''
 * ''Model'' hanya mewakili data atau library, tidak mencakup ''process'' seperti halnya ''Controller''
 * Interaksi antara ''Viewer'' dan ''Model'' ke masing² <code>tier1</code>, <code>tier2</code>, dan <code>tier3</code> adalah via ''Controller'' 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
+
+Cakupan dari masing² ''Layer'' dapat diuraikan sebagai berikut:
+# Presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
+# Bussines Logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
+# Data layer atau library, mencakup ''Database'', ''Tree bank'' dan ''Storage''  
 
 ====Model====
 Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'':
