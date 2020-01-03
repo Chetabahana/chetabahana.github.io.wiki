@@ -368,7 +368,7 @@ Viewer disusun mengikuti konsep ''Model-View-Controller'':
 [[<img src=https://user-images.githubusercontent.com/36441664/71640799-a1062200-2cc3-11ea-801f-661b722ee3c3.jpg width=600>|https://www.sciencedirect.com/science/article/pii/S1319157819302320]]
 
 ====Controller====
-Controller juga disusun mengikuti konsep ''Model-View-Controller'':
+Controller disusun berdasarkan ''Module'':
 # <code>controller1</code>: hanya proses alir atau simpan data
 # <code>controller2</code>: proses data dari <code>module1</code> ke <code>tier3</code> (via <code>model2</code>)
 # <code>controller3</code>: proses data dari <code>module2</code> ke <code>tier1</code> (via <code>viewer2</code>)
