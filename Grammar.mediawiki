@@ -353,8 +353,8 @@ Dengan demikian Model disusun berdasarkan pola dari yang mewakili struktur data:
 # <code>model2</code>: proses satu input dan satu output (<code>input</code> / <code>output</code>)
 # <code>model3</code>: dua input dan satu output (<code>sub input</code> / <code>sub output</code> / <code>fix input</code>)
 # <code>model4</code>: satu input dan dua output (<code>uji input</code> / <code>uji hasil</code> / <code>fix output</code>)
-# <code>model5</code>: proses data dari/ke <code>viewer</code>
-# <code>model6</code>: proses data dari/ke <code>controler</code>
+# <code>model5</code>: proses data dari/ke ''Viewer''
+# <code>model6</code>: proses data dari/ke ''Controller''
 
 ====Viewer====
 Viewer disusun mengikuti konsep ''Model-View-Controller'':
@@ -363,7 +363,7 @@ Viewer disusun mengikuti konsep ''Model-View-Controller'':
 # <code>viewer3</code>: proses data dari/ke <code>model3</code>
 # <code>viewer4</code>: proses data dari/ke <code>model4</code>
 # <code>viewer5</code>: proses data dari/ke <code>model5</code>
-# <code>viewer6</code>: proses data dari/ke <code>model6</code>
+# <code>viewer6</code>: proses data dari/ke ''Controller''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71640799-a1062200-2cc3-11ea-801f-661b722ee3c3.jpg width=600>|https://www.sciencedirect.com/science/article/pii/S1319157819302320]]
 
