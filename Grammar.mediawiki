@@ -327,8 +327,8 @@ Layer disusun mengikuti konsep ''[[Three Tier Architecture|https://en.wikipedia.
 [[<img src=https://user-images.githubusercontent.com/36441664/71648257-021a0e00-2d35-11ea-9ce9-a52cdcd2d1ef.jpg>|https://www.codeguru.com/cpp/cpp/implementing-an-mvc-model-with-the-qt-c-framework.html]]
 
 Hubungan antar tiap ''tier''dapat diuraikan sebagi berikut:
+* ''Model'' hanya mewakili data atau library, tidak mencakup ''process'' seperti halnya ''controller''. 
 * Interaksi antara ''Viewer'' dan ''Model'' ke masing² <code>tier1</code>, <code>tier2</code>, dan <code>tier3</code> adalah via ''Controller'' 
-* Baik ''Model'' hanya mewakili data atau library, tidak mencakup ''process'' seperti halnya ''controller''. 
 
 ====Model====
 Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'':
