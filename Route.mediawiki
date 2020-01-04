@@ -154,7 +154,7 @@ Sesuai yang telah dijelaskan sebelumnya, pada [[Route#metode|Pola Inheritance]] 
 Konsep [[Route#instance|Pola Class]] menekankan instance untuk menerima atau mewarisi properti dan metode kelas yang ada. Dengan demikian maka pada ''Diagram Route'' disetel dengan menggunakan instantiation pada pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' dan ''[[Grammar#pewarisan|Diagram Grammar]]''. 
 
 
-Untuk menghindari duplikasi dalam [[Route#identifikasi|identifikasi]]serta untuk membedakan <code>class</code> baru maka nama dan pelabelan dari pelabelan dilakukan secara ''[[kumulatif|https://id.wiktionary.org/wiki/kumulatif]]''.  
+Untuk menghindari duplikasi dalam [[Route#identifikasi|identifikasi]] serta untuk indikasi <code>class</code> maka nama pewarisan dibedakan dan pelabelan dilakukan secara ''[[kumulatif|https://id.wiktionary.org/wiki/kumulatif]]''.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
 
