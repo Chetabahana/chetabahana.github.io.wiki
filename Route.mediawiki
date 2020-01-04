@@ -175,11 +175,11 @@ Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.gi
 │   ├── tiers2.md
 │   ├── tiers2.md
 │   └── tiers3.md
-├── array/
-│   ├── array1.md
-│   ├── array2.md
-│   ├── array3.md
-│   └── array4.md
+├── lexers/
+│   ├── lexers1.md
+│   ├── lexers2.md
+│   ├── lexers3.md
+│   └── lexers4.md
 ├── controllers/
 │   ├── controllers1.md
 │   └── controllers2.md
@@ -188,14 +188,14 @@ Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.gi
 │   ├── viewers2.md
 │   └── viewers3.md
 ├── scale/
-│   ├── scale1.md
-│   ├── scale2.md
-│   ├── scale3.md
-│   └── scale4.md
+│   ├── parsers1.md
+│   ├── parsers2.md
+│   ├── parsers3.md
+│   └── parsers4.md
 ├── selection/
-│   ├── selection1.md
-│   ├── selection2.md
-│   └── selection3.md
+│   ├── syntaxes1.md
+│   ├── syntaxes2.md
+│   └── syntaxes3.md
 ├── modles/
 │   ├── models1.md
 │   ├── models2.md
@@ -256,7 +256,7 @@ Sesuai ''[[Route#pola|pola]]'' maka [[Channel#identifikasi|identifikasi]] dalam 
 </table>
 
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):  
-# Agar mengacu ke ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka pewarisan dipasangkan dengan turunan dari object lain yang berkaitan mengikuti pola ''[[Flowchart#metode|Diagram Flowchart]]''. Contoh: 4 <code>tiers</code> dari <code>Input</code> dipasangkan dengan 4 <code>array</code> dari <code>Fix Input</code> via <code>models1</code> dan <code>models2</code> dari <code>Sub Input</code>.  
+# Agar mengacu ke ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka pewarisan dipasangkan dengan turunan dari object lain yang berkaitan mengikuti pola ''[[Flowchart#metode|Diagram Flowchart]]''. Contoh: 4 <code>tiers</code> dari <code>Input</code> dipasangkan dengan 4 <code>array</code> dari <code>Fix Input</code> via <code>controllers1</code> dan <code>controllers2</code> dari <code>Sub Input</code>.  
 # Baik <code>Uji Input</code> maupun <code>Uji Hasil</code> memiliki tiga (3) turunan. Karena <code>Fix Output</code> mempunyai koneksi [[Channel#multipath|paralel]] maka tiap <code>Uji Hasil</code> disetel triple (total 9). Dengan demikian <code>Sub Output</code> dan <code>Fix Intput</code> memiliki 4 pewarisan: 1 dari <code>Uji Input</code> dan 3 dari <code>Fix Output</code>.
 
 [[Tree#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
