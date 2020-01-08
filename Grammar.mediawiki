@@ -440,9 +440,9 @@ Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.
 Sesuai ''[[Grammar#pola|pola]]'' maka [[Sequence#identifikasi|identifikasi]] dalam [[Grammar#pewarisan|pewarisan]] dari [[Sequence#Instantiate|instance]] yang [[Grammar#visual-abstraction|dimodelkan]] pada [[implementasi|https://github.com/chetabahana/grammar/actions]] untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[diagram|https://chetabahana.github.io/grammar/playground/]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]] di [[Grammar#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Grammar.js]] dengan [[konfigurasi|https://github.com/chetabahana/grammar/blob/gh-pages/package.json]] berikut:
 
 <table>
-<tr><th rowspan="3">Instance</th><th rowspan="3">Pewarisan</th><th>Eksternal</th><th colspan="6">Internal</th><th>Eksternal</th><th rowspan="3">Sum</th></tr>
-<tr><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th></tr>
-<tr><th>Fix</th><th>Sub</th><th>Uji</th><th>Sub</th><th>Uji</th><th>Fix*</th></tr>
+<tr><th rowspan="3">Instance</th><th rowspan="3">Pewarisan</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
+<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
+<tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
 <tr align="center"><td rowspan="3">[[Grammar#lexer|tier]]</td><td align="left">[[tier1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/form/form1.md]]</td><td title="Start">1</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>1</td><td>2</td></tr>
 <tr align="center"><td align="left">[[tier2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/channel/form/form2.md]]</td><td>-</td><td>-</td><td>30</td><td>-</td><td>30</td><td>-</td><td>-</td><td>-</td><td>60</td></tr>
 <tr align="center"><td align="left">[[tier3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>10</td><td>-</td><td>10</td><td>10</td><td>10</td><td>40</td></tr>
