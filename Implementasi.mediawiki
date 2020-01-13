@@ -1,0 +1,78 @@
+Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelumnya menjadi proses pemrograman
+
+==Pola==
+[[<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>|https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
+
+===Induk===
+[[<img src="https://chetabahana.files.wordpress.com/2018/07/bagan-eksekusi.png">|https://chetabahana.github.io/sequence]]
+
+===Dasar===
+<source>
+              |              |              |              |              |
+   Object-1 --|-> Object-2 --|-> Object-3 --|-> Object-4 --|-> Object-5 --|-> Object-6
+    Input   --|-> f(Input) --|->   Data   --|->  f(Data) --|->  Result  --|->  Output
+              |              |              |              |              |
+           Method-6       Method-1       Method-2       Method-3       Method-5      
+            Input        Sub Input      Uji Input      Sub Output       Output
+              |              |              |              |              |
+              |            <-|--         Method-4        <-|--            |
+              |              |          Uji Output         |              |
+              |              |              |              |              |
+</source>
+
+===Internal===
+[[<img src="https://chetabahana.files.wordpress.com/2018/07/pola-flowchart-diagram.png">|https://chetabahana.github.io/flowchart#demo2]]
+
+==Kaidah==
+* [[Find all the prime factors of 1729 and arrange them in ascending order. |https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
+Yang dimaksud dengan ''[[Kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dalam project ini adalah susunan instruksi yang diuraikan dari [[Diagram-Alir#Algoritma|Algorirma]] yang kita pakai untuk menyusun penguraian bagan dan diagram. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72174012-572be300-340b-11ea-974c-0ec3fdc6e699.jpg>|https://favpng.com/png_view/mathematics-ulam-spiral-prime-number-mathematics-png/tm44CnsK]]
+
+===Proses===
+Yang perlu diingat bahwa penguraian bagan dan diagram terjadi secara multi dimensi sedangkan penguraian bahasa program hanya bisa dilakukan secara dua dimensi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg>|https://www.primesdemystified.com/magicmatrix.html]]
+
+Contoh logisnya adalah seperti Anda membuat rumah. Bagaimana Anda menerangkan detil dari rumah Anda inginkan mulai dari pondasi sampai atapnya? 
+
+Anda bisa menjelaskan dengan miniatur akan tetapi Anda disitu Anda akan kesulitan sewaktu menjabarkan detil. Contoh paling sederhana adalah misalkan ketika coba jelaskan mengenai ukurannya atau sudut dari bagian rumah Anda.
+
+Yang paling logis adalah Anda menjelaskan nya dalam bentuk gambar yang diidentifikasi dengan nomer gambar dan [[koordinat baris/kolom|https://id.wikipedia.org/wiki/Sistem_koordinat]]. 
+
+Dengan identifikasi ini maka dia akan bisa menjelaskan satu persatu dari semua bagian rumah Anda sampai sedetil apapun yang Anda perlukan. 
+
+Nah dalam pemrograman juga sama seperti itu.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif>|https://oeis.org/A003215]]
+
+===Matriks===
+Jadi dalam proses pemrograman ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
+
+Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72175410-a9bace80-340e-11ea-9ab1-e714c0c99f2d.jpg>|https://primesdemystified.com/magicmatrix]]
+===Faktorisasi===
+* [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
+* [[What is Prime Factorization – Calculating Prime Factors|http://www.puzzles9.com/how-to-find-prime-numbers-how-to-check-if-a-number-is-prime/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72173893-1e8c0980-340b-11ea-92bf-b119d592f4ec.jpg>|https://www.primesdemystified.com/#factorization]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72171736-2a290180-3406-11ea-8c64-bfbf41d34336.jpg>|https://www.primesdemystified.com/#factorization]]
+
+==Implementasi==
+Untuk implementasi dari kaidah proses kita bisa visualisasikan dalam bentuk ''Diagram Proses'' istilah kerennya: ''[[Railroad|https://en.wikipedia.org/wiki/Syntax_diagram]]''. Dari sekian banyak [[project diagram |https://github.com/search?q=railroad]] type ini di GitHub kita ambil salah satu.
+
+===Tipe Diagram===
+* Sumber: https://github.com/tabatkins/railroad-diagrams
+* Fork URL: https://github.com/chetabahana/railroad
+[[<img src='https://chetabahana.files.wordpress.com/2018/06/railroad-diagram.png' alt='Kaidah Bagan (Railroad)'>|https://chetabahana.github.io/railroad/]]
+
+===Target & Hasil Ukur===
+Dengan penetapan pada ''[[Diagram-Proses#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa pemrograman.
+
+Dalam pemrograman ini kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. Detilnya akan kita bahas di halaman berikut ini:
+* [[Attribute]]
+* [[Artifacts]]
+* [[Method]]
+* [[Model]]
+* [[Track]]
+* [[Trace]]
