@@ -1,12 +1,15 @@
 Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelumnya menjadi proses pemrograman
 
-==Pola==
+==Arsitektur==
+===Konsep===
+====Pola====
 [[<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>|https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
-
-===Induk===
+====Skema====
+===Metode===
+====Induk====
 [[<img src="https://chetabahana.files.wordpress.com/2018/07/bagan-eksekusi.png">|https://chetabahana.github.io/sequence]]
 
-===Dasar===
+====Dasar====
 <source>
               |              |              |              |              |
    Object-1 --|-> Object-2 --|-> Object-3 --|-> Object-4 --|-> Object-5 --|-> Object-6
@@ -19,11 +22,12 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
               |              |          Uji Output         |              |
               |              |              |              |              |
 </source>
-
-===Internal===
+===Korelasi===
+====Internal====
 [[<img src="https://chetabahana.files.wordpress.com/2018/07/pola-flowchart-diagram.png">|https://chetabahana.github.io/flowchart#demo2]]
+====Eksternal====
 
-==Kaidah==
+==Konfigurasi==
 * [[Find all the prime factors of 1729 and arrange them in ascending order. |https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
 Yang dimaksud dengan ''[[Kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dalam project ini adalah susunan instruksi yang diuraikan dari [[Diagram-Alir#Algoritma|Algorirma]] yang kita pakai untuk menyusun penguraian bagan dan diagram. 
 
@@ -58,7 +62,7 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 [[<img src=https://user-images.githubusercontent.com/36441664/72173893-1e8c0980-340b-11ea-92bf-b119d592f4ec.jpg>|https://www.primesdemystified.com/#factorization]]
 [[<img src=https://user-images.githubusercontent.com/36441664/72171736-2a290180-3406-11ea-8c64-bfbf41d34336.jpg>|https://www.primesdemystified.com/#factorization]]
 
-==Implementasi==
+==Pengembangan==
 Untuk implementasi dari kaidah proses kita bisa visualisasikan dalam bentuk ''Diagram Proses'' istilah kerennya: ''[[Railroad|https://en.wikipedia.org/wiki/Syntax_diagram]]''. Dari sekian banyak [[project diagram |https://github.com/search?q=railroad]] type ini di GitHub kita ambil salah satu.
 
 ===Tipe Diagram===
