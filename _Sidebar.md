@@ -62,6 +62,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Tree]]
 * [[Implementasi]]
     * [[Attribute]]
+      * [[1729]]
     * [[Artifacts]]
     * [[Method]]
     * [[Model]]
