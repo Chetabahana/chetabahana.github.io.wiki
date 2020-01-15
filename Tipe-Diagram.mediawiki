@@ -253,6 +253,7 @@ Dalam setiap penurunan dari ''Metoda OOP'' kita akan mendapatkan turunan² baru.
 Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada setiap jenjang penurunan sehingga memudahkan dalam konstruksi data yang dialirkan maupun rekonstruki pewarisan. 
 
 Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda lakukan dengan berbagai macam pola dan style. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
+
 ====Hirarki====
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
 
@@ -261,7 +262,7 @@ Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda la
 
 ====Piramida====
 
-Hasil yang diharapkan akan berupa piramida data dengan formasi ''[[Bagan-Json]]'' berikut ''[[Tipe-Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk diimplementasikan kedalam tujuan yang lebih spesifik.
+Hasil yang diharapkan akan berupa piramida data dengan formasi ''[[Bagan-Json]]'' berikut ''[[Tipe-Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk [[Implementasi|diimplementasikan]] kedalam tujuan yang lebih spesifik.
 
 [[Bagan-Json|<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>]]
 
@@ -274,6 +275,7 @@ Berdasarkan [[spesifikasinya|https://en.wikipedia.org/wiki/Unified_Modeling_Lang
 [[<img src=https://user-images.githubusercontent.com/36441664/70845627-8dfdf000-1e83-11ea-84ff-3c371d50cf04.png>|https://en.wikipedia.org/wiki/Unified_Modeling_Language#Diagrams]]  
 
 Pada project ini akan diimplementasikan sejumlah diagram untuk merekonstruksi penelusuran. Diantaranya seperti yang terlihat dalam [[diagram sintaks|http://en.wikipedia.org/wiki/Syntax_diagram]] di bawah ini.
+
 ====Sintaks====
 Diagram ini adalah alat untuk menggambarkan [[sintaks|https://en.wikipedia.org/wiki/Syntax]], juga dikenal sebagai [[diagram rel|https://www.bottlecaps.de/rr/ui]], dibangun dari [[tata bahasa bebas konteks|http://en.wikipedia.org/wiki/Context-free_grammar]] yang ditentukan dalam [[EBNF|http://en.wikipedia.org/wiki/EBNF]]. 
 
