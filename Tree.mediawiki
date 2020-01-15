@@ -237,7 +237,7 @@ Hasil dari ''Diagram Tree'' adalah <code>class</code> baru berdasarkan query. Po
 
 Oleh karenanya maka seperti halnya diagram lain pola ini ''[[Tree#identifikasi|identifikasi]]'' disetel mengikuti pola query output untuk <code>class</code> turunan (bukan pola input untuk <code>class</code> induk). 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71373214-05045880-25e9-11ea-96c4-42c710cfa484.png width=600>|https://schema.org/docs/automotive.html]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg width=800>|http://userweb.eng.gla.ac.uk/umer.ijaz/]]
 
 Secara default hasil dari ''Diagram Tree'' disetel untuk tidak bergantung kepada akurasi dari output, dengan demikian hasil tetap akan diproses ke ''[[Flowchart#realisasi|Diagram Flowchart]]''.  
 
@@ -246,7 +246,7 @@ Akurasi hanya merupakan indikasi untuk sejauh mana penelusuran yang dilakukan da
 ====Relevansi====
 Karena [[Tree#instantiate|pewarisan instance]] terjadi dari interaksi yang dilakukan pada ''[[Sequence#identifikasi|Diagram Sequence]]''  maka pola identifikasi disetel mengikuti [[Tree#skema|skema pewarisan]] yang terjadi sejak mula pada ''[[Grammar#identifikasi|Diagram Grammar]]'' sampai ke ''[[Route#identifikasi|Diagram Route]]'' yang mana setiap <code>instance</code> akan beralih fungsi menjadi basis ''[[Tree#query|query]]''.  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg width=800>|http://userweb.eng.gla.ac.uk/umer.ijaz/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71373214-05045880-25e9-11ea-96c4-42c710cfa484.png width=600>|https://schema.org/docs/automotive.html]]
 
 Dengan demikian sesuai karakter ''Paralel Result'' dari interaksi <code>Fix Output</code> pada ''[[Flowchart|Diagram Flowchart]]'' maka ''[[Tipe-Diagram#Akurasi|akurasi]]'' dari pewarisan hanya dapat diukur bilamana <code>instance</code> ''[[terkoneksi paralel|https://github.com/chetabahana/flowchart#parallel-1]]'' dengan dua ''[[Tree#database|piramida data]]'' <code>class</code> induk yang [[Tree#instantiation|saling berkaitan]] via ''instantiation'' dari ''[[Channel|Diagram Channel]]''.  
 
