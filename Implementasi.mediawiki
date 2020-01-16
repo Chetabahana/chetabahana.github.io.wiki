@@ -136,17 +136,22 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
 │ 
 └── 4 + 8 =12
            └── 1 + 2 = 3
+                       └── 3 x 37 = 111
 
 60 = dr(6)
 │ 
 └── 6 + 0 = 6
+            └── 6 x 37 = 222
 
 108 = dr(9)
 │ 
 └── 1 + 0 + 8 = 9
+                └── 9 x 37 = 333
 
 3 + 6 + 9 = 18
             └── 18 x 37 = 666
+
+111 + 222 + 333 = 666
 ```
 ===Realisasi===
 [[<img src="https://chetabahana.files.wordpress.com/2018/07/bagan-eksekusi.png">|https://chetabahana.github.io/sequence]]
