@@ -154,11 +154,6 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
 111 + 222 + 333 = 666
 ```
 ===Realisasi===
-[[<img src="https://chetabahana.files.wordpress.com/2018/07/bagan-eksekusi.png">|https://chetabahana.github.io/sequence]]
-
-====Proses====
-Yang perlu diingat bahwa penguraian bagan dan diagram terjadi secara multi dimensi sedangkan penguraian bahasa program hanya bisa dilakukan secara dua dimensi.
-
 <source>
               |              |              |              |              |
    Object-1 --|-> Object-2 --|-> Object-3 --|-> Object-4 --|-> Object-5 --|-> Object-6
@@ -171,6 +166,12 @@ Yang perlu diingat bahwa penguraian bagan dan diagram terjadi secara multi dimen
               |              |          Uji Output         |              |
               |              |              |              |              |
 </source>
+
+
+====Proses====
+Yang perlu diingat bahwa penguraian bagan dan diagram terjadi secara multi dimensi sedangkan penguraian bahasa program hanya bisa dilakukan secara dua dimensi.
+
+[[<img src="https://chetabahana.files.wordpress.com/2018/07/bagan-eksekusi.png">|https://chetabahana.github.io/sequence]]
 
 Contoh logisnya adalah seperti Anda membuat rumah. Bagaimana Anda menerangkan detil dari rumah Anda inginkan mulai dari pondasi sampai atapnya? 
 
