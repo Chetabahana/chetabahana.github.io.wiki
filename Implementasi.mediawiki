@@ -155,6 +155,7 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
                           └── 111 + 222 + 333
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/72317098-c8e58480-36ca-11ea-9e5c-5b36c18e39dd.png width=300>|https://en.wikipedia.org/wiki/Mind_map]]
+
 ```
 1
 └── 1 + 6 = 7
@@ -166,6 +167,7 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
 13
 └──13 + 6 = 19
             └── 1 + 9 = 10
+                        └── 1 + 0 = 1
 --
 19
 └── 1 + 9 = 10
@@ -242,6 +244,25 @@ Dengan penetapan pada ''[[Diagram-Proses#identifikasi|Identifikasi]]'' maka kita
 [[<img src=https://user-images.githubusercontent.com/36441664/72318027-b0c33480-36cd-11ea-86bd-dca07c385513.png>|https://www.primesdemystified.com/magicmatrix.html]]
 
 ===Validasi===
+```
+--
+13
+└──13 + 6 = 19
+            └── 1 + 9 = 10
+                        └── 1 + 0 = 1
+--
+19
+└── 1 + 9 = 10
+            └── 10 + 19 = 29
+--
+29
+└── 2 + 9 = 11
+            └── 1 + 1 = 2
+--
+37
+└── 3 + 7 = 10
+            └── 1 + 0 = 1
+```
 [[<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=400>|https://www.researchgate.net/publication/1879239_Criticality_in_quantum_triangular_antiferromagnets_via_fermionized_vortices]]
 
 ====Interaksi====
