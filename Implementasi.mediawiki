@@ -95,8 +95,6 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
 
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png>|https://oeis.org/A003215]]
-
 ====Internal====
 ```
 1729
@@ -179,31 +177,7 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
 48 = dr(3)
 ```
 ====Hirarki====
-* [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg>|https://www.primesdemystified.com/magicmatrix.html]]
-
-```
-48 = dr(3)
-│ 
-└── 4 + 8 =12
-           └── 1 + 2 = 3
-                       └── 3 x 37 = 111
-
-60 = dr(6)
-│ 
-└── 6 + 0 = 6
-            └── 6 x 37 = 222
-
-108 = dr(9)
-│ 
-└── 1 + 0 + 8 = 9
-                └── 9 x 37 = 333
-
-3 + 6 + 9 = 18
-            └── 18 x 37 = 666
-                          └── 111 + 222 + 333
-```
+[[<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png>|https://oeis.org/A003215]]
 
 ===Realisasi===
 [[<img src=https://user-images.githubusercontent.com/36441664/72610344-b16ffb00-3959-11ea-9cb4-babd94260772.png width=300>|https://en.wikipedia.org/wiki/Mind_map]]
@@ -265,10 +239,35 @@ Yang dimaksud dengan ''[[Kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dalam p
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72319879-f8988a80-36d2-11ea-9ff1-1143c2b44962.png>|https://www.primesdemystified.com/magicmatrix.html]]
 
 ====Korelasi====
-[[<img src=https://user-images.githubusercontent.com/36441664/72317966-85d8e080-36cd-11ea-8046-7b4e68c031d9.png>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=400>|https://www.researchgate.net/publication/1879239_Criticality_in_quantum_triangular_antiferromagnets_via_fermionized_vortices]]
 
 ====Delivery====
-[[<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=400>|https://www.researchgate.net/publication/1879239_Criticality_in_quantum_triangular_antiferromagnets_via_fermionized_vortices]]
+* [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg>|https://www.primesdemystified.com/magicmatrix.html]]
+
+```
+48 = dr(3)
+│ 
+└── 4 + 8 =12
+           └── 1 + 2 = 3
+                       └── 3 x 37 = 111
+
+60 = dr(6)
+│ 
+└── 6 + 0 = 6
+            └── 6 x 37 = 222
+
+108 = dr(9)
+│ 
+└── 1 + 0 + 8 = 9
+                └── 9 x 37 = 333
+
+3 + 6 + 9 = 18
+            └── 18 x 37 = 666
+                          └── 111 + 222 + 333
+```
+
 
 ==Pengembangan==
 Untuk implementasi dari kaidah proses kita bisa visualisasikan dalam bentuk ''Diagram Proses'' istilah kerennya: ''[[Railroad|https://en.wikipedia.org/wiki/Syntax_diagram]]''. Dari sekian banyak [[project diagram |https://github.com/search?q=railroad]] type ini di GitHub kita ambil salah satu.
