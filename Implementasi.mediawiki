@@ -156,6 +156,7 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/72317098-c8e58480-36ca-11ea-9e5c-5b36c18e39dd.png width=300>|https://en.wikipedia.org/wiki/Mind_map]]
 
+===Realisasi===
 ```
 1
 └── 1 + 6 = 7
@@ -181,7 +182,10 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
 └── 3 + 7 = 10
             └── 1 + 0 = 1
 ```
-===Realisasi===
+
+====Proses====
+Yang perlu diingat bahwa penguraian bagan dan diagram terjadi secara multi dimensi sedangkan penguraian bahasa program hanya bisa dilakukan secara dua dimensi.
+
 <source>
               |              |              |              |              |
    Object-1 --|-> Object-2 --|-> Object-3 --|-> Object-4 --|-> Object-5 --|-> Object-6
@@ -195,12 +199,6 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
               |              |              |              |              |
 </source>
 
-
-====Proses====
-Yang perlu diingat bahwa penguraian bagan dan diagram terjadi secara multi dimensi sedangkan penguraian bahasa program hanya bisa dilakukan secara dua dimensi.
-
-[[<img src="https://chetabahana.files.wordpress.com/2018/07/bagan-eksekusi.png">|https://chetabahana.github.io/sequence]]
-
 Contoh logisnya adalah seperti Anda membuat rumah. Bagaimana Anda menerangkan detil dari rumah Anda inginkan mulai dari pondasi sampai atapnya? 
 
 Anda bisa menjelaskan dengan miniatur akan tetapi Anda disitu Anda akan kesulitan sewaktu menjabarkan detil. Contoh paling sederhana adalah misalkan ketika coba jelaskan mengenai ukurannya atau sudut dari bagian rumah Anda.
@@ -210,6 +208,8 @@ Yang paling logis adalah Anda menjelaskan nya dalam bentuk gambar yang diidentif
 Dengan identifikasi ini maka dia akan bisa menjelaskan satu persatu dari semua bagian rumah Anda sampai sedetil apapun yang Anda perlukan. 
 
 Nah dalam pemrograman juga sama seperti itu.
+
+[[<img src="https://chetabahana.files.wordpress.com/2018/07/bagan-eksekusi.png">|https://chetabahana.github.io/sequence]]
 
 ====Matriks====
 Jadi dalam proses pemrograman ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
@@ -243,6 +243,12 @@ Dengan penetapan pada ''[[Diagram-Proses#identifikasi|Identifikasi]]'' maka kita
 ====Delivery====
 [[<img src=https://user-images.githubusercontent.com/36441664/72318027-b0c33480-36cd-11ea-86bd-dca07c385513.png>|https://www.primesdemystified.com/magicmatrix.html]]
 
+====Faktorisasi====
+* [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
+* [[Calculating Prime Factors|http://www.puzzles9.com/how-to-find-prime-numbers-how-to-check-if-a-number-is-prime/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=400>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
 ===Validasi===
 ```
 --
@@ -266,11 +272,6 @@ Yang dimaksud dengan ''[[Kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dalam p
 
 ===Identifikasi===
 [[<img src="https://chetabahana.github.io/images/skema/flowchart.png">|https://chetabahana.github.io/flowchart#demo2]]
-
-====Faktorisasi====
-* [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
-* [[Calculating Prime Factors|http://www.puzzles9.com/how-to-find-prime-numbers-how-to-check-if-a-number-is-prime/]]
-[[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=400>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
 ====Penelusuran====
 [[<img src=https://user-images.githubusercontent.com/36441664/72317475-039bec80-36cc-11ea-85dc-bdb25737684f.jpg width =500>|https://www.primesdemystified.com/magicmatrix.html]]
