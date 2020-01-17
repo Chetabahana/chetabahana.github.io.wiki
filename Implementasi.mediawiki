@@ -161,12 +161,23 @@ Pada bagian ini kita akan jabarkan bagan dan diagram yang sudah diuraikan sebelu
 --
 7
 └── 7 + 6 = 13
+            └── 1 + 3 = 4
 --
 13
-└── 13 + 6 = 19
+└──13 + 6 = 19
+            └── 1 + 9 = 10
 --
 19
-└── 1 + 6 + 6 + 6
+└── 1 + 9 = 10
+            └── 10 + 19 = 29
+--
+29
+└── 2 + 9 = 11
+            └── 1 + 1 = 2
+--
+37
+└── 3 + 7 = 10
+            └── 1 + 0 = 1
 ```
 ===Realisasi===
 <source>
@@ -203,6 +214,14 @@ Jadi dalam proses pemrograman ini kita perlu suatu ilmu yang bisa menjabarkan se
 
 Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
 
+```
+1
+└── 1 + 6 = 7
+--
+7
+└── 7 + 6 = 13
+            └── 1 + 3 = 4
+```
 [[<img src=https://user-images.githubusercontent.com/36441664/72175410-a9bace80-340e-11ea-9ab1-e714c0c99f2d.jpg>|https://primesdemystified.com/magicmatrix]]
 
 
