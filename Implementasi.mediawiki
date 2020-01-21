@@ -369,11 +369,20 @@ Dalam pemrograman ini kita bisa menentukan target dan mendapatkan hasil ukur dar
 [[Akun-Personal|<img src=https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png>]]
 
 Detilnya akan kita bahas di halaman berikut ini:
-* [[Attribute]]
-* [[Artifacts]]
-* [[Method]]
-* [[Model]]
-* [[Track]]
-* [[Trace]]
+<table>
+<tr><th rowspan="3">Object</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
+<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
+<tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
+<tr align="center"><td align="left">[[Attribute]]</td><td>-</td><td>-</td><td>-
+</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td rowspan="3">-</td></tr>
+<tr align="center"><td align="left">[[Artifacts]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr align="center"><td align="left">[[Method]]</td><td>-</td><td>-</td><td>-
+</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td rowspan="3">-</td></tr>
+<tr align="center"><td align="left">[[Model]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+<tr align="center"><td align="left">[[Track]]</td><td>-</td><td title="Start">-</td><td>-
+</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td rowspan="3">-</td></tr>
+<tr align="center"><td align="left">[[Trace]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>
+</table>
+
 
 ==''Referensi''==
