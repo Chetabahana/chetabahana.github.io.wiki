@@ -42,16 +42,46 @@ Sifat khusus dari ''[[angka enam|https://en.m.wikipedia.org/wiki/6]]'' (6) yang 
 ```
 Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari hexagonal dalam tiga (3) layar:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>|https://en.wikipedia.org/wiki/Mind_map]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>|https://en.wikipedia.org/wiki/Mind_map]]
 
+Penjumlahan node pada masing² layar akan menghasilkan tiga (3) angka yang kesemuanya merupakan bilangan prima:
 ```
 Layer1 => 1 + 6 = 7
 Layer2 => 7 + 6 = 13 
 Layer3 => 13 + 6 = 19
+```
+Perkalian tiga bilangan tersebut akan menghasilkan angka berikut:
+```
 ----------------------- x
 ∑Nodes => 7 x 13 x 19 = 1729
 ```
+Karena 7, 13, dan 19 kesemuanya merupakan bilangan prima maka  faktor dari angka ini hanyalah tiga (3) angka tersebut:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>|https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
+
+Seperti halnya angka enam (6), angka ini merupakan satu²nya angka yang mempunyai persamaan penjumlahan dari dua (2) Cubes yang berbeda:
+
+```
+1729 = 1 + 1728 = 1³ + 12³
+1728 = 1000 + 728 = 10³ + 9³
+```
+
+Keistimewaan dari angka ''[[1729]]'' ini ditemukan pertama kali oleh Hardy Ramanujan, seorang jenius matematik asal India. 
+
+Jika kita telaah lebih lanjut:
+```
+1 + 12 = 13
+10 + 9 = 19
+```
+Angka 13 dan 19 merupakan faktor dari tiga (3) angka di atas, menyisakan angka tujuh ([[7]]).
+
+Dengan demikian angka tujuh ini tidak bisa diambil oleh hasil matematik angka enam (6). Maka timbul pemeo yang cukup dikenal dalam dunia matematik:
+
+```
+Why 6 is affraid of 7?
+```
+
+Kita akan bahas angka tujuh ini pada bagian lain. 
 
 ===Konsep===
 * [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
