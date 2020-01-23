@@ -461,6 +461,25 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 </source>
 [[<img src="https://chetabahana.files.wordpress.com/2018/07/bagan-eksekusi.png">|https://chetabahana.github.io/sequence]]
 
+<table>
+<tr><th rowspan="3">Abstraction</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
+<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
+<tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
+<tr align="center"><td rowspan="2">[[Object1|https://github.com/MarketLeader/marketleader.github.io/wiki/Toko-ke-Stok]]</td><td align="left">[[Method1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>1</td><td>-</td><td>2</td><td>3</td><td>4</td><td>5</td><td>-</td><td>-</td><td>-</td><td rowspan="2">9</td></tr>
+<tr align="center"><td align="left">[[Property1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property1.md]]</td><td>-</td><td>8</td><td>-</td><td>-</td><td>-</td><td>-</td><td>6,7</td><td>-</td><td title="End">9</td><td>-</td></tr>
+<tr align="center"><td rowspan="2">[[Object2|https://github.com/MarketLeader/marketleader.github.io/wiki/Stok-ke-Merchant]]</td><td align="left">[[Method2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method2.md]]</td><td title="Start">-</td><td>10</td><td>18</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>-</td><td>-</td><td rowspan="2">16</td></tr>
+<tr align="center"><td align="left">[[Property2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property2.md]]</td><td>-</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>16,17</td><td title="End">25</td><td>-</td></tr>
+<tr align="center"><td rowspan="2">[[Object3|https://github.com/MarketLeader/marketleader.github.io/wiki/Merchant-ke-Peluang]]</td><td align="left">[[Method3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method3.md]]</td><td title="Start">-</td><td>26</td><td>-</td><td>27</td><td>28</td><td>29</td><td>30</td><td>-</td><td>-</td><td>-</td><td rowspan="2">9</td></tr>
+<tr align="center"><td align="left">[[Property3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property3.md]]</td><td>-</td><td>33</td><td>-</td><td>-</td><td>-</td><td>-</td><td>31,32</td><td title="End">34</td><td>-</td><td>-</td></tr>
+<tr align="center"><td rowspan="2">[[Object4|https://github.com/MarketLeader/marketleader.github.io/wiki/Peluang-ke-Portfolio]]</td><td align="left">[[Method4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method4.md]]</td><td title="Start">-</td><td>35</td><td>43</td><td>36</td><td>37</td><td>38</td><td>39</td><td>40</td><td>-</td><td>-</td><td rowspan="2">16</td></tr>
+<tr align="center"><td align="left">[[Property4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property4.md]]</td><td>-</td><td>44</td><td>45</td><td>46</td><td>47</td><td>48</td><td>49</td><td>41,42</td><td title="End">50</td><td>-</td></tr>
+<tr align="center"><td rowspan="2">[[Object5|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Stok]]</td><td align="left">[[Method5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method5.md]]</td><td title="Start">-</td><td>51</td><td>59</td><td>52</td><td>53</td><td>54</td><td>55</td><td>56</td><td>-</td><td>-</td><td rowspan="2">16</td></tr>
+<tr align="center"><td align="left">[[Property5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property5.md]]</td><td>-</td><td>60</td><td>61</td><td>62</td><td>63</td><td>64</td><td>65</td><td>57,58</td><td title="End">66</td><td>-</td></tr>
+<tr align="center"><td rowspan="3">[[Object6*|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Method6|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method6.md]]</td><td title="Start">-</td><td>67,68</td><td>83,84</td><td>69,70</td><td>71,72</td><td>73,74</td><td>75,76</td><td>77,78</td><td>-</td><td>-</td><td rowspan="3">48</td></tr>
+<tr align="center"><td align="left">[[Property6(1)|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property6.md]]</td><td>-</td><td>85,86</td><td>87,88</td><td>89,90</td><td>91,92</td><td>93,94</td><td>95,96</td><td>79~82</td><td>-</td><td>-</td></tr>
+<tr align="center"><td align="left">[[Property6(2)|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property6.md]]</td><td>-</td><td>101,102</td><td>103,104</td><td>105,106</td><td>107,108</td><td>109,110</td><td>111,112</td><td>97~100</td><td title="End">113,114</td><td>-</td></tr>
+</table>
+
 ====Eksternal====
 ```
 13
@@ -477,6 +496,18 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 [[<img src=https://user-images.githubusercontent.com/36441664/73024312-e996a280-3e5f-11ea-8ccb-5c58dfb0cf17.jpg>|https://www.primesdemystified.com/]]
 
 [[<img src=https://chetabahana.github.io/images/skema/flowchart.png>|https://oeis.org/A003215]]
+
+<table>
+<tr><th rowspan="3">Enkapsulasi</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
+<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
+<tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
+<tr align="center"><td>[[Flowchart#variable|variable]]</td><td align="left">[[start|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">1</td><td>18</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>19</td></tr>
+<tr align="center"><td rowspan="5">[[Flowchart#method|method]]</td><td align="left">[[operation|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>8</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>9</td><td>-</td><td>17</td></tr>
+<tr align="center"><td align="left">[[subroutine|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td>-</td><td title="Start">-</td><td>-</td><td>3</td><td>-</td><td>9</td><td>-</td><td>-</td><td>-</td><td>-</td><td>12</td></tr>
+<tr align="center"><td align="left">[[inputoutput|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>-</td><td>11</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>11</td></tr>
+<tr align="center"><td align="left">[[condition|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>9</td><td>-</td><td>10</td><td>-</td><td>-</td><td>-</td><td>19</td></tr>
+<tr align="center"><td align="left">[[parallel|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>18</td><td>-</td><td>-</td><td>18</td></tr>
+<tr align="center"><td>[[Flowchart#variable|variable]]</td><td align="left">[[end|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>-</td><td>20</td><td>-</td><td>-</td><td>-</td><td>-</td><td>20</td><td>-</td><td>3</td><td>43</td></tr></table>
 
 
 ==Pengembangan==
