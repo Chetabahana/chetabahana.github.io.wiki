@@ -29,6 +29,8 @@ Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
 .
 .   1      7          19             37
 ```
+[[<img src=https://user-images.githubusercontent.com/36441664/72318822-f54fcf80-36cf-11ea-9ebf-01a8b5630f9e.jpg width=500>|https://en.wikipedia.org/wiki/Mind_map]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/72533380-a9f01980-38a7-11ea-8609-6cb6f37645d1.jpg width=500>|https://www.primesdemystified.com/#factorization]]
 
 ====Node====
@@ -157,10 +159,26 @@ Why did 7 eat 9?
 * [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
 * [[Calculating Prime Factors|http://www.puzzles9.com/how-to-find-prime-numbers-how-to-check-if-a-number-is-prime/]]
 
-[[Channel#skema|<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png width=300>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>|https://oeis.org/A003215]]
+
 
 ====Logics====
-[[<img src=https://user-images.githubusercontent.com/36441664/72174012-572be300-340b-11ea-974c-0ec3fdc6e699.jpg>|https://favpng.com/png_view/mathematics-ulam-spiral-prime-number-mathematics-png/tm44CnsK]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72419640-ca3cad00-37af-11ea-851a-2fb21de374d2.jpg width=400>|https://www.primesdemystified.com/magicmatrix.html]]
+
+```
+1
+└──7
+--
+13
+└──19
+   └── 1 + 9 = 10
+               └── 1 + 0 = 1
+```
+
+
+====Pattern====
+[[Channel#skema|<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png width=300>]]
+
 
 ```
 1
@@ -174,22 +192,6 @@ Why did 7 eat 9?
    └── 3 + 7 = 10
                └── 1 + 0 = 1
 ```
-
-====Pattern====
-[[<img src=https://user-images.githubusercontent.com/36441664/72318822-f54fcf80-36cf-11ea-9ebf-01a8b5630f9e.jpg width=400>|https://en.wikipedia.org/wiki/Mind_map]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72317196-0813d580-36cb-11ea-8a4f-1f45a76d0371.png width=300>|https://favpng.com/png_view/mathematics-ulam-spiral-prime-number-mathematics-png/tm44CnsK]]
-
-```
-1
-└──7
---
-13
-└──19
-   └── 1 + 9 = 10
-               └── 1 + 0 = 1
-```
-
 ===Metode===
 * [[Prime Pages' Curiosity - Prime Curios: 1729|https://primes.utm.edu/curios/page.php?number_id=94&submitter=Poo%20Sung]]
 * [[Find all the prime factors of 1729 and arrange them in ascending order. |https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]  
@@ -237,7 +239,7 @@ Why did 7 eat 9?
 [[<img src=https://chetabahana.github.io/images/skema/flowchart.png>|https://oeis.org/A003215]]
 
 ==Konfigurasi==
-[[<img src=https://user-images.githubusercontent.com/36441664/72689645-2869e700-3b46-11ea-938c-9baf64132756.gif>|https://124875fractal.com/tag/ciencia/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72317098-c8e58480-36ca-11ea-9e5c-5b36c18e39dd.png width=300>|https://en.wikipedia.org/wiki/Mind_map]]
 
 <source>
               |              |              |              |              |
@@ -252,7 +254,7 @@ Why did 7 eat 9?
               |              |              |              |              |
 </source>
 ===Struktur===
-[[<img src=https://user-images.githubusercontent.com/36441664/72317098-c8e58480-36ca-11ea-9e5c-5b36c18e39dd.png width=300>|https://en.wikipedia.org/wiki/Mind_map]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72317196-0813d580-36cb-11ea-8a4f-1f45a76d0371.png width=300>|https://favpng.com/png_view/mathematics-ulam-spiral-prime-number-mathematics-png/tm44CnsK]]
 
 ```
 1
@@ -283,11 +285,11 @@ Why did 7 eat 9?
 ====Proses====
 Yang perlu diingat bahwa penguraian bagan dan diagram terjadi secara multi dimensi sedangkan penguraian bahasa program hanya bisa dilakukan secara dua dimensi.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>|https://oeis.org/A003215]]
-
 Contoh logisnya adalah seperti Anda membuat rumah. Bagaimana Anda menerangkan detil dari rumah Anda inginkan mulai dari pondasi sampai atapnya? 
 
 Anda bisa menjelaskan dengan miniatur akan tetapi Anda disitu Anda akan kesulitan sewaktu menjabarkan detil. Contoh paling sederhana adalah misalkan ketika coba jelaskan mengenai ukurannya atau sudut dari bagian rumah Anda.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72689645-2869e700-3b46-11ea-938c-9baf64132756.gif>|https://124875fractal.com/tag/ciencia/]]
 
 Yang paling logis adalah Anda menjelaskan nya dalam bentuk gambar yang diidentifikasi dengan nomer gambar dan [[koordinat baris/kolom|https://id.wikipedia.org/wiki/Sistem_koordinat]]. 
 
@@ -356,8 +358,6 @@ Color 6:  6, 12, 18, 24, 30, 36, 42, 48
 [[<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=400>|https://www.researchgate.net/publication/1879239_Criticality_in_quantum_triangular_antiferromagnets_via_fermionized_vortices]]
 
 ===Interaksi===
-[[<img src=https://user-images.githubusercontent.com/36441664/72419640-ca3cad00-37af-11ea-851a-2fb21de374d2.jpg width=400>|https://www.primesdemystified.com/magicmatrix.html]]
-
 Yang dimaksud dengan ''[[Kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dalam project ini adalah susunan instruksi yang diuraikan dari [[Implementasi#Algoritma|Algoritma]] yang kita pakai untuk menyusun penguraian bagan dan diagram. 
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72319879-f8988a80-36d2-11ea-9ff1-1143c2b44962.png>|https://www.primesdemystified.com/magicmatrix.html]]
