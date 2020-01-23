@@ -268,18 +268,6 @@ Yang dimaksud dengan ''[[Kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dalam p
 [[<img src=https://user-images.githubusercontent.com/36441664/72744772-cb6f3f00-3be0-11ea-8972-7937037469d9.jpg>|https://id.pinterest.com/khinen47/mystical-numbers/]]
 
 ==Konfigurasi==
-<source>
-              |              |              |              |              |
-   Object-1 --|-> Object-2 --|-> Object-3 --|-> Object-4 --|-> Object-5 --|-> Object-6
-    Input   --|-> f(Input) --|->   Data   --|->  f(Data) --|->  Result  --|->  Output
-              |              |              |              |              |
-           Method-6       Method-1       Method-2       Method-3       Method-5      
-            Input        Sub Input      Uji Input      Sub Output       Output
-              |              |              |              |              |
-              |            <-|--         Method-4        <-|--            |
-              |              |          Uji Output         |              |
-              |              |              |              |              |
-</source>
 [[<img src=https://user-images.githubusercontent.com/36441664/72317098-c8e58480-36ca-11ea-9e5c-5b36c18e39dd.png width=300>|https://en.wikipedia.org/wiki/Mind_map]]
 
 ===Struktur===
@@ -415,6 +403,18 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>|https://oeis.org/A003215]]
 
+<source>
+              |              |              |              |              |
+   Object-1 --|-> Object-2 --|-> Object-3 --|-> Object-4 --|-> Object-5 --|-> Object-6
+    Input   --|-> f(Input) --|->   Data   --|->  f(Data) --|->  Result  --|->  Output
+              |              |              |              |              |
+           Method-6       Method-1       Method-2       Method-3       Method-5      
+            Input        Sub Input      Uji Input      Sub Output       Output
+              |              |              |              |              |
+              |            <-|--         Method-4        <-|--            |
+              |              |          Uji Output         |              |
+              |              |              |              |              |
+</source>
 [[<img src="https://chetabahana.files.wordpress.com/2018/07/bagan-eksekusi.png">|https://chetabahana.github.io/sequence]]
 
 ====Eksternal====
