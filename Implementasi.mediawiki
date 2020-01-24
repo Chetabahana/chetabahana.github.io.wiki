@@ -1,7 +1,7 @@
 Pada bagian ini kita akan jabarkan ''[[Bagan Json|bagan]]'' dan ''[[Tipe Diagram|diagram]]'' yang sudah diuraikan sebelumnya menjadi proses pemrograman
 
 ==Arsitektur==
-Pada bagian sebelumnya kita sudah membahas tentang ''[[Cara Daftar Akun]]'' di GitHub berupa [[akun personal]] dan [[akun organisasi]] dimana pada kedua akun kita dapat mengembangkan project.
+Kita sudah membahas tentang ''[[Cara Daftar Akun]]'' di GitHub berupa [[akun personal]] dan [[akun organisasi]] dimana pada kedua akun kita dapat mengembangkan project.
 
 [[Akun Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png>]]
 
@@ -48,7 +48,7 @@ Jumlah node akan mengikuti aturan sesuai rumus berikut ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72533380-a9f01980-38a7-11ea-8609-6cb6f37645d1.jpg width=500>|https://en.wikipedia.org/wiki/Centered_hexagonal_number]]
 
-Cara mengatur urutan project seperti konfigurasi ini sudah kita bahas di bagian sebelumnya. Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari pola ini. 
+Cara mengatur urutan project seperti konfigurasi ini sudah kita bahas di [[bagian sebelumnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#metode]]. Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari pola ini. 
 
 ====Node====
 Berdasarkan jumlah bagian dari masing² node nya maka bentuk hexagonal dapat diuraikan sebagai konfigurasi matematik dari angka enam (6) seperti berikut ini:
