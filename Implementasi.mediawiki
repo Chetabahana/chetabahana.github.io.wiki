@@ -12,11 +12,11 @@ GitHub Project (Title) => 1 Subject
 Pinned Repository (6 Repos) => 6 Project
 ```
 ===Skema===
-Sesuai dengan tujuan pemrograman maka apapun bentuk dari setiap project dapat dipastikan hanya mempunyai dua (2) jenis proses yaitu proses internal dan external. Dengan demikian jumlah prosesnya hanya ada dua (2) sub per project:
+Sesuai dengan tujuan pemrograman maka apapun bentuk dari setiap project dapat dipastikan hanya mempunyai dua (2) jenis proses yaitu proses ''[[internal|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Internal]]'' dan ''[[external|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Eksternal]]''. Dengan demikian jumlah prosesnya hanya ada dua (2) sub per project:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>|https://en.wikipedia.org/wiki/Mind_map]]
 
-Bila Anda telah menyetel ke enam (6) projek tersebut sesuai konfigurasi maka secara total akan didapat jumlahnya seperti berikut:
+Bila Anda telah menyetel ke enam (6) projek tersebut sesuai konfigurasi ini maka secara total akan didapat jumlahnya seperti berikut:
 
 ```
 Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
@@ -24,13 +24,11 @@ Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
 ∑Term = ∑Main + ∑Subs = 7 + 12 = 19
 ```
 ====Pola====
-Pemrograman adalah solusi untuk mengelola situasi yang berulang dengan proses secara berurutan. 
-
-Jika urutan proses diberlakukan pada ke enam (6) project maka polanya akan seperti gambar berikut:
+Pada dasarnya suatu program dibuat sebagai solusi untuk mengelola situasi yang berulang dengan proses secara berurutan. Jika proses ini diberlakukan secara pada ''[[hexagonal|https://en.wikipedia.org/wiki/Hexagon]]'' pada enam (6) project maka polanya akan seperti gambar berikut:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72317750-cedc6500-36cc-11ea-9b91-7c3399c47595.png width=350>|https://en.wikipedia.org/wiki/Hexagon]]
 
-Pola ini dikenal dengan istilah ''center hexagon'' dimana jumlah node baik dari object maupun prosesnya akan seperti ini:
+Pola ini dikenal dengan istilah ''[[centered hexagonal|https://en.wikipedia.org/wiki/Centered_hexagonal_number]]'' dimana jumlah node baik dari object maupun prosesnya akan seperti ini:
 
 ```
 .                                 o o o o
