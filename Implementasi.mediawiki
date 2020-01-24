@@ -28,7 +28,7 @@ Pada dasarnya suatu program dibuat sebagai solusi untuk mengelola situasi yang b
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72317750-cedc6500-36cc-11ea-9b91-7c3399c47595.png width=350>|https://en.wikipedia.org/wiki/Hexagon]]
 
-Pola ini dikenal dengan istilah ''[[centered hexagonal|https://en.wikipedia.org/wiki/Centered_hexagonal_number]]'' dimana jumlah node baik dari object maupun prosesnya akan seperti ini:
+Pola ini dikenal dengan istilah ''[[centered hexagonal|https://en.wikipedia.org/wiki/Centered_hexagonal_number]]'' dimana subject berlaku sebagai pola yang terpusat dan merupakan bagian inti dari keseluruhan prosesnya:
 
 ```
 .                                 o o o o
@@ -39,9 +39,8 @@ Pola ini dikenal dengan istilah ''[[centered hexagonal|https://en.wikipedia.org/
 .                   o o o        o o o o o
 .                                 o o o o
 .
-.   1      7          19             37
 ```
-Karakter dari pola ini adalah menyerupai sarang lebah:
+Karakter dari pola ini adalah menyerupai ''[[sarang lebah|https://en.wikipedia.org/wiki/Honeycomb]]''. Bagian dalam dari sarang lebah berupa kumpulan struktur berbentuk ''[[hexagonal|https://en.wikipedia.org/wiki/Hexagon]]'' yang terbuat dari semacam lilin. Lebah menggunakan ruang heksagonal ini untuk menyimpan madu, polen lebah, telur, larva, dan pupa lebah:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72318822-f54fcf80-36cf-11ea-9ebf-01a8b5630f9e.jpg width=500>|https://en.wikipedia.org/wiki/Honeycomb]]
 
