@@ -246,17 +246,28 @@ Bilangan prima ke 33 = 137
 
 [[Channel#skema|<img src=https://user-images.githubusercontent.com/36441664/72616419-7bd30e00-3969-11ea-9abe-f10c0fd81b53.jpg width=300>]]
 ```
-7, 13, 19, ..?
 19, 13, 7, ..?
+7, 13, 19, ..?
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
 
 ```
-3, 7, 13, 19, 29, 37, ..
+19, 13, 7, 3
 
+dibalik:
+3, 7, 13, 19
+│  └──7 - 3 = 4
+└── 3 - 0 = 3
+
+selisih:
+3, 4, 6, 6
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/72780087-779c3e80-3c50-11ea-8e8a-17996ffbfd7b.gif width=350>|https://blog.world-mysteries.com/science/sacred-geometry/]]
+```
+7, 13, 19, 29, 37, 43, 61, ..
 
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif width=400>|https://oeis.org/A003215]]
 ```
 1
 └──7
@@ -269,8 +280,6 @@ Bilangan prima ke 33 = 137
    └── 3 + 7 = 10
                └── 1 + 0 = 1
 ```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif width=400>|https://oeis.org/A003215]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=400>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
