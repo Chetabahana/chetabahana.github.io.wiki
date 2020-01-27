@@ -24,7 +24,7 @@ Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
 ∑Term = ∑Main + ∑Subs = 7 + 12 = 19
 ```
 ====Pola====
-Pada dasarnya suatu program dibuat sebagai solusi untuk mengelola situasi yang berulang dengan proses secara berurutan. Jika urutan proses ini diberlakukan secara ''[[hexagonal|https://en.wikipedia.org/wiki/Hexagon]]'' pada enam (6) project maka polanya akan seperti gambar berikut:
+Pada dasarnya suatu program dibuat sebagai solusi untuk mengelola situasi yang berulang dengan proses secara berurutan. Jika urutan proses ini diberlakukan pada enam (6) project maka polanya akan terbentuk secara ''[[hexagonal|https://en.wikipedia.org/wiki/Hexagon]]'' seperti gambar berikut:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72317750-cedc6500-36cc-11ea-9b91-7c3399c47595.png width=350>|https://en.wikipedia.org/wiki/Hexagon]]
 
@@ -44,7 +44,7 @@ Karakter dari pola ini adalah menyerupai ''[[sarang lebah|https://en.wikipedia.o
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72318822-f54fcf80-36cf-11ea-9ebf-01a8b5630f9e.jpg width=500>|https://en.wikipedia.org/wiki/Honeycomb]]
 
-Lebah menggunakan ruang heksagonal ini untuk menyimpan madu, polen lebah, telur, larva, dan pupa lebah: Jumlah nodenya akan mengikuti pola alami sesuai rumus berikut ini:
+Lebah menggunakan ruang hexagonal ini untuk menyimpan madu, polen lebah, telur, larva, dan pupa lebah: Jumlah bagian dalam atau nodenya akan mengikuti pola alami sesuai rumus berikut ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72533380-a9f01980-38a7-11ea-8609-6cb6f37645d1.jpg width=500>|https://en.wikipedia.org/wiki/Centered_hexagonal_number]]
 
