@@ -180,8 +180,41 @@ Why did 7 eat 9?
 * [[Calculating Prime Factors|http://www.puzzles9.com/how-to-find-prime-numbers-how-to-check-if-a-number-is-prime/]]
 * [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
 
-
 [[<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>|https://oeis.org/A003215]]
+
+```
+1
+└──7
+--
+13
+└──19
+   └── 1 + 9 = 10
+               └── 1 + 0 = 1
+--
+..?
+--
+..?
+--
+```
+
+[[Channel#skema|<img src=https://user-images.githubusercontent.com/36441664/72616419-7bd30e00-3969-11ea-9abe-f10c0fd81b53.jpg width=300>]]
+```
+19, 13, 7, ..?
+7, 13, 19, ..?
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
+
+```
+19, 13, 7, 3
+
+dibalik:
+3, 7, 13, 19
+│  └──7 - 3 = 4
+└── 3 - 0 = 3
+
+selisih:
+3, 4, 6, 6
+```
 
 ====Logics====
 [[<img src=https://user-images.githubusercontent.com/36441664/72419640-ca3cad00-37af-11ea-851a-2fb21de374d2.jpg width=400>|https://www.primesdemystified.com/magicmatrix.html]]
@@ -194,8 +227,6 @@ Why did 7 eat 9?
    └── 1 + 9 = 10
                └── 1 + 0 = 1
 ```
-
-
 [[<img src=https://user-images.githubusercontent.com/36441664/72919838-c0501680-3d7a-11ea-830d-40e1ec9884da.png width=300>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
 ```
@@ -259,43 +290,8 @@ Kita akan bahas sifat khusus dari angka ''[[13]]'' dan ''[[114]]'' ini pada ''[[
    └── 1 + 9 = 10
                └── 1 + 0 = 1
 ```
- 
 [[Channel#skema|<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png width=300>]]
 
-
-```
-1
-└──7
---
-13
-└──19
-   └── 1 + 9 = 10
-               └── 1 + 0 = 1
---
-..?
---
-..?
---
-```
-
-[[Channel#skema|<img src=https://user-images.githubusercontent.com/36441664/72616419-7bd30e00-3969-11ea-9abe-f10c0fd81b53.jpg width=300>]]
-```
-19, 13, 7, ..?
-7, 13, 19, ..?
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
-
-```
-19, 13, 7, 3
-
-dibalik:
-3, 7, 13, 19
-│  └──7 - 3 = 4
-└── 3 - 0 = 3
-
-selisih:
-3, 4, 6, 6
-```
 [[<img src=https://user-images.githubusercontent.com/36441664/72780087-779c3e80-3c50-11ea-8e8a-17996ffbfd7b.gif width=350>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 ```
 7, 13, 19, 29, 37, 43, 61, ..
