@@ -23,7 +23,7 @@ Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
 ∑Main = 1 Subject + ∑Ideas = 1 + 6 = 7
 ∑Term = ∑Main + ∑Subs = 7 + 12 = 19
 ```
-====Pola====
+
 Pada dasarnya suatu program dibuat sebagai solusi untuk mengelola situasi yang berulang dengan proses secara berurutan. Jika urutan proses ini diberlakukan pada enam (6) project maka polanya akan terbentuk secara ''[[hexagonal|https://en.wikipedia.org/wiki/Hexagon]]'' seperti gambar berikut:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72317750-cedc6500-36cc-11ea-9b91-7c3399c47595.png width=350>|https://en.wikipedia.org/wiki/Hexagon]]
@@ -50,7 +50,7 @@ Lebah menggunakan ruang hexagonal ini untuk menyimpan madu, polen lebah, telur, 
 
 Cara mengatur urutan project seperti konfigurasi ini sudah kita bahas di [[bagian sebelumnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#metode]]. Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari pola ini. 
 
-====Node====
+====Pola====
 Berdasarkan jumlah bagian dari masing² node nya maka bentuk hexagonal dapat diuraikan sebagai konfigurasi matematik dari angka enam (6) seperti berikut ini:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>|https://en.wikipedia.org/wiki/Mind_map]]
@@ -175,11 +175,8 @@ Why did 7 eat 9?
  Because it needed 3 square meals a day!
 ```
 
-===Konsep===
+====Node====
 * [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
-* [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>|https://oeis.org/A003215]]
 
 ```
 1
@@ -201,8 +198,8 @@ Why did 7 eat 9?
 
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
 ```
 19, 13, 7, 3
 
@@ -214,6 +211,14 @@ dibalik:
 selisih:
 3, 4, 6, 6
 ```
+
+Kita akan bahas sifat khusus dari angka ''[[13]]'' dan ''[[114]]'' ini pada ''[[Artifacts|bagian terpisah]]''. 
+
+
+===Konsep===
+* [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>|https://oeis.org/A003215]]
 
 ====Logics====
 * [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]]
@@ -279,7 +284,7 @@ Bilangan prima ke 33 = 137
 19 = 13 + 6
           └── 1 + 1 + 4
 ```
-Kita akan bahas sifat khusus dari angka ''[[13]]'' dan ''[[114]]'' ini pada ''[[Artifacts|bagian terpisah]]''. 
+Kita akan bahas sifat khusus dari angka ''[[19]]'' dan ''[[786]]'' ini pada ''[[Method|bagian terpisah]]''. 
 
 ====Pattern====
 * [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
