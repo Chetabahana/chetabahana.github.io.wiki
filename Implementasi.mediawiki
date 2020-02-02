@@ -5,7 +5,7 @@ Kita sudah membahas tentang ''[[Cara Daftar Akun]]'' di GitHub berupa [[akun per
 
 [[Akun Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png>]]
 
-Setiap project merupakan pengembangan program yang dikelola kedalam ''[[repository|https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories]]''. Seperti yang telihat pada gambar di atas, untuk setiap [[profile|https://help.github.com/en/enterprise/2.13/user/articles/about-your-profile]] kita dapat ''[[menyematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' sampai enam (6) project:
+Setiap project merupakan pengembangan program yang dikelola kedalam ''[[repository|https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories]]''. Seperti yang telihat pada gambar di atas, untuk setiap [[profile|https://help.github.com/en/enterprise/2.13/user/articles/about-your-profile]] kita dapat ''[[menyematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' sampai ''[[6|enam (6)]]'' project:
 
 ```
 GitHub Project (Title) => 1 Subject
@@ -51,11 +51,11 @@ Lebah menggunakan ruang hexagonal ini untuk menyimpan madu, polen lebah, telur, 
 Cara mengatur urutan project seperti konfigurasi ini sudah kita bahas di [[bagian sebelumnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#metode]]. Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari pola ini. 
 
 ====Pola====
-Berdasarkan jumlah bagian dari masing² node nya maka bentuk hexagonal dapat diuraikan sebagai konfigurasi matematik dari angka enam (6) seperti berikut ini:
+Berdasarkan jumlah bagian dari masing² node nya maka bentuk hexagonal dapat diuraikan sebagai konfigurasi matematik dari ''[[6|angka enam (6)]]'' seperti berikut ini:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>|https://en.wikipedia.org/wiki/Mind_map]]
 
-Sifat khusus dari ''[[angka enam|https://en.m.wikipedia.org/wiki/6]]'' (6) yang tidak dimiliki angka lainnya adalah dia merupakan hasil dari baik penjumlahan maupun perkalian dari tiga (3) angka yang berurut (consecutive positif number) :
+Sifat khusus dari ''[[6|angka enam (6)]]'' yang tidak dimiliki angka lainnya adalah dia merupakan hasil dari baik penjumlahan maupun perkalian dari tiga (3) angka yang berurut (consecutive positif number) :
 ```
 1 x 2 x 3 = 6
             └── 1 + 2 + 3
@@ -85,7 +85,7 @@ Karena ''[[7]]'', ''[[13]]'', dan ''[[19]]'' kesemuanya merupakan bilangan prima
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>|https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
 
-Seperti halnya sifat khusus dari angka enam (6), angka ini juga memiliki keistimewaan tersendiri. 
+Seperti halnya sifat khusus dari ''[[6|angka enam (6)]]'', angka ini juga memiliki keistimewaan tersendiri. 
 
 Dia dikenal dengan istilah ''[[Hardy–Ramanujan number|https://en.wikipedia.org/wiki/1729_(number)]]'' merupakan angka terkecil dengan persamaan penjumlahan terhadap dua jenis (2) kubus yang berbeda:
 
@@ -125,7 +125,7 @@ Selain itu, angka ''[[13]]'' dan ''[[19]]'' tersebut adalah juga merupakan kompo
 
 Dengan demikian dari ketiga faktor tadi tersisa satu faktor saja yaitu angka tujuh ([[7]]).
 
-Jadi dalam kasus ini seolah² angka (7) bukan bagian dari konfigurasi matematik yang berasal dari angka enam (6). 
+Jadi dalam kasus ini seolah² angka (7) bukan bagian dari konfigurasi matematik yang berasal dari ''[[6|angka enam (6)]]''. 
 
 Ada ''[[humor matematik|https://www.google.com/search?q=Why+6+iwas+affraid+of+7]]'' yang cukup dikenal seperti berikut ini:
 
@@ -152,9 +152,9 @@ atau dari angka yang umum digunakan sebagai rumus untuk mendekati bilangan ''[[p
 
 Terlihat bahwa hasilnya tidak pernah habis dan merupakan bilangan berulang yang terdiri dari enam (6) angka yaitu 1, 4, 2, 8, 5, dan 7.
 
-Jadi seperti halnya angka enam (6) yang tidak menyertakan angka tujuh (7), maka angka tujuh (7) juga tidak pernah menyertakan angka enam (6)
+Jadi seperti halnya ''[[6|angka enam (6)]]'' yang tidak menyertakan angka tujuh (7), maka angka tujuh (7) juga tidak pernah menyertakan ''[[6|angka enam (6)]]''.
 
-Selain angka enam (6) maka angka tujuh (7) juga tidak menyertakan angka tiga (3) dan sembilan (9) yang masuk di bilangan ''[[139]]''. Dia hanya mengambil angka satu (1) nya saja. 
+Selain ''[[6|angka enam (6)]]'' maka angka tujuh (7) juga tidak menyertakan angka tiga (3) dan sembilan (9) yang masuk di bilangan ''[[139]]''. Dia hanya mengambil angka satu (1) nya saja. 
 
 Mengapa seperti itu?<br>
 Ada apa dengan bilangan² ini? 
@@ -181,10 +181,9 @@ Why did 7 eat 9?
 * [[Prime Number Key (572481) - A key as part of the pattern of prime numbers.|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
 * [[Using six primes: 5, 7, 11, 13, 17 and 19, how can the sum of any six numbers be 1729?|https://www.quora.com/unanswered/Using-six-prime-numbers-of-5-7-11-13-17-and-19-how-can-the-sum-of-any-six-numbers-be-1729]]
 
-# enam (6) bilangan prima yang berurutan
-# bilangan yg berhubungan dengan angka enam (6)
-# penjumlahan bilangan dapat menghasilkan enam (6) bilangan prima urutan selanjutnya
-# root angka berhubungan dengan enam (6) bilangan yang dari pembagian ke angka tujuh (7)
+# Bilangan berseri yang berhubungan dengan ''[[6|angka enam (6)]]''
+# Menggunakan enam (6) bilangan pertama dari ''[[Prime Number Key (572481)|http://josennead.blogspot.com/2012/07/prime-number-key.html]]''
+# Penjumlahan bilangan dapat menghasilkan enam (6) bilangan prima urutan berikutnya
 ```
 1
 └──7
