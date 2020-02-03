@@ -255,13 +255,15 @@ Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada set
 Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda lakukan dengan berbagai macam pola dan style. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
 
 ====Hirarki====
+[[Situs GitHub]] memungkinkan Anda untuk mengatur proses penampilan ''[[konten html|https://id.wikipedia.org/wiki/HTML]]'' di internet dalam satu waktu yang bersamaan walaupun file² yang Anda gunakan berada di banyak ''repository'' yang berlainan.
+
 Sebagai analogi, pikirkan boneka Rusia yang cocok satu sama lain. Setiap tata letak cocok dengan tata letak lain yang ditentukan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73657512-01bebb00-46c5-11ea-8d2c-0188b6ea075b.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Implementasi#skema]]
 
 Ketika tata letak menentukan tata letak lain, itu berarti konten tata letak pertama akan dimasukkan ke dalam tag <code>{{content}}</code> tata letak kedua. 
 
-Diagram berikut menunjukkan cara kerja tata letak di ''[[Jekyll|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Jekyll]]'' via file ''[[Collections]]'':
+Diagram berikut menunjukkan cara kerja tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
 
@@ -277,7 +279,7 @@ Sebagai contoh, dimungkinkan untuk mengatur tata letak khusus untuk setiap <code
 
 [[<img src=https://user-images.githubusercontent.com/36441664/68163541-5438f000-ff8d-11e9-8402-bcbd762f11b9.png>|https://jekyllrb.com/docs/configuration/front-matter-defaults/#glob-patterns-in-front-matter-defaults]]
 
-Dengan menerapkan ''[[Jekyll|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Jekyll]]'' pada project, maka Anda akan dapat setel semua pengaturan konfigurasi sesuai yang Anda inginkan di bagian default file [[<code>_config.yml</code>|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_config.yml]]. 
+Dengan menerapkan ''[[Jekyll/Liquid]]'' pada project, maka Anda akan dapat setel semua pengaturan konfigurasi sesuai yang Anda inginkan di bagian default file [[<code>_config.yml</code>|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_config.yml]]. 
 
 Anda pun dapat memilih untuk mengabaikan pengaturan dari pasangan lingkup / nilai lain dengan menentukan lintasan yang lebih spesifik untuk lingkup tersebut.
 
