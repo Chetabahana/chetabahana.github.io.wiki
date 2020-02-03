@@ -210,7 +210,7 @@ Pertanyaan berikutnya adalah apakah kita hanya menggunakan ketiga faktor tersebu
 
 ```
 
-Untuk mrnjawabnya maka kita perlu suatu metoda yang dapat menyederhanakan persoalan sehingga memudahkan proses untuk mendapatkan solusi.
+Untuk menjawabnya maka kita perlu suatu metoda yang dapat menyederhanakan persoalan sehingga memudahkan proses untuk mendapatkan solusi.
 
 Anda mungkin masih ingat ada beberapa bilangan yang jika habis dibagi oleh penjumlahan atau tambahkan angkanya maka bilangan itu merupakan faktor dari bilangan tersebut.
 
@@ -224,36 +224,25 @@ Karena 2 + 4 = 6 dan 6 habis dibagi oleh angka 3, maka angka 24 juga akan habis 
 
 Hal ini juga berlaku untuk bilangan yang penjumalahan dari angkanya adalah sembilan (9), karena angka sembilan (9) ini juga habis dibagi oleh angka tiga (3).
 
-Teori penyederhanaan seperti ini dikenal dalam dunia matematik sebagai [[digital root]].
+Teori penyederhanaan seperti ini dikenal dalam dunia matematik sebagai ''[[digital root|https://en.wikipedia.org/wiki/Digital_root]]''.
 
 Bagaimana dengan ketiga faktor: 7, 13 dan 19?
 
-Angka² ini tidak habis dibagi oleh angka yang lebih kecil darinya, dia hanya dapat dibagi oleh angka satu (1) dan dia sendiri. Maka dalam dunia matematik angka² seperti ini dikenal dengan istilah [[bilangan prima]].
+Angka² ini tidak habis dibagi oleh angka yang lebih kecil darinya, dia hanya dapat dibagi oleh angka satu (1) dan dia sendiri. Maka dalam dunia matematik angka² seperti ini dikenal dengan istilah ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]''.
 
 Dengan demikian ketiga faktor ini merupakan dasar yang harus disertakan untuk proses penguraian sepanjutnya. Lalu bagaimana dengan angka² lain?
 
+[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
+
 Beranjak dari karakter dari angka yang habis oleh angka 2 dan 3 maka kita akan coba jejerkan angka sebanyak enam (kolom) sebagai berikut:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
+[[<img src=https://user-images.githubusercontent.com/36441664/73592613-d1451880-452e-11ea-94b2-af4511f61eda.png width=400>|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
 
 Terlihat bahwa angka prima seperti 7, 13, dan 19 ada dibawah angka 1. Bilangan prima lainnya seperti 11, 17, 23 dst ada dibawah angka (5).
 
 Dengan demikian kita bisa abaikan angka dibawah angka 2, 3, 4 dan 6 karena habis dibagi oleh angka 2 dan 3 jadi mereka bukan merupakan bilangan prima. 
 
 Jadi tersisa hanya dua (2) kolom yaitu angka² dibawah angka satu (1) dan lima (5) saja.
-```
-19, 13, 7, 3
-
-dibalik:
-3, 7, 13, 19
-│  └──7 - 3 = 4
-└── 3 - 0 = 3
-
-selisih:
-3, 4, 6, 6
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/73592613-d1451880-452e-11ea-94b2-af4511f61eda.png width=400>|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
-
 ```
 (572481) emerges!
 5 = 5
@@ -273,6 +262,17 @@ selisih:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73592604-c5f1ed00-452e-11ea-8490-49ad5912197b.png width=300>|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
 
+```
+19, 13, 7, 3
+
+dibalik:
+3, 7, 13, 19
+│  └──7 - 3 = 4
+└── 3 - 0 = 3
+
+selisih:
+3, 4, 6, 6
+```
 # Bilangan berseri yang berhubungan dengan ''[[6|angka enam (6)]]''
 # Menggunakan enam (6) bilangan pertama dari ''[[Prime Number Key (572481)|http://josennead.blogspot.com/2012/07/prime-number-key.html]]''
 # Penjumlahan bilangan dapat menghasilkan enam (6) bilangan prima urutan berikutnya
