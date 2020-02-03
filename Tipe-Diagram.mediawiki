@@ -255,11 +255,11 @@ Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada set
 Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda lakukan dengan berbagai macam pola dan style. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
 
 ====Hirarki====
-Ketika tata letak menentukan tata letak lain, itu berarti konten tata letak pertama akan dimasukkan ke dalam tag {{content}} tata letak kedua. 
-
 Sebagai analogi, pikirkan boneka Rusia yang cocok satu sama lain. Setiap tata letak cocok dengan tata letak lain yang ditentukan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73657512-01bebb00-46c5-11ea-8d2c-0188b6ea075b.png width=400>|https://github.com/chetabahana/chetabahana.github.io/wiki/Implementasi#skema]]
+
+Ketika tata letak menentukan tata letak lain, itu berarti konten tata letak pertama akan dimasukkan ke dalam tag <code>{{content}}</code> tata letak kedua. 
 
 Diagram berikut menunjukkan cara kerja tata letak di ''[[Jekyll|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Jekyll]]'':
 
