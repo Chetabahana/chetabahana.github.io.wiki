@@ -261,15 +261,14 @@ Sebagai analogi, pikirkan boneka Rusia yang cocok satu sama lain. Setiap tata le
 
 Ketika tata letak menentukan tata letak lain, itu berarti konten tata letak pertama akan dimasukkan ke dalam tag <code>{{content}}</code> tata letak kedua. 
 
-Diagram berikut menunjukkan cara kerja tata letak di ''[[Jekyll|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Jekyll]]'':
+Diagram berikut menunjukkan cara kerja tata letak di ''[[Jekyll|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Jekyll]]'' via file ''[[Collections]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
 
-Dalam contoh ini, konten dari dokumen ''Markdown'' <code>dokumen.md</code> yang menentukan <code>layout: docs</code> didorong ke tag <code>{{content}}</code> file tata letak <code>docs.html</code>. 
-
-Karena tata letak dokumen itu sendiri menentukan tata letak: halaman, konten dari <code>docs.html</code> didorong ke tag <code>{{content}}</code> di file tata letak <code>page.html</code>. 
-
-Akhirnya karena tata letak halaman menentukan <code>layout: default</code>, konten dari <code>page.html</code> dimasukkan ke tag <code>{{content}}</code> file tata letak <code>default.html</code>.
+Dalam contoh ini didapatkan keteraturan tata letak seperti ini: 
+# Konten dari dokumen ''Markdown'' <code>dokumen.md</code> yang menentukan <code>layout: docs</code> didorong ke tag <code>{{content}}</code> file tata letak <code>docs.html</code>. 
+# Karena tata letak dokumen itu sendiri menentukan tata letak: halaman, konten dari <code>docs.html</code> didorong ke tag <code>{{content}}</code> di file tata letak <code>page.html</code>. 
+# Akhirnya karena tata letak halaman menentukan <code>layout: default</code>, konten dari <code>page.html</code> dimasukkan ke tag <code>{{content}}</code> file tata letak <code>default.html</code>.
 
 ====Korelasi====
 [[<img src=https://user-images.githubusercontent.com/36441664/68163541-5438f000-ff8d-11e9-8402-bcbd762f11b9.png>|https://jekyllrb.com/docs/configuration/front-matter-defaults/#glob-patterns-in-front-matter-defaults]]
