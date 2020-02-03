@@ -277,15 +277,15 @@ Dalam contoh ini didapatkan keteraturan tata letak seperti ini:
 # Akhirnya karena tata letak halaman menentukan <code>layout: default</code>, konten dari <code>page.html</code> dimasukkan ke tag <code>{{content}}</code> file tata letak <code>default.html</code>.
 
 ====Korelasi====
-Dimungkinkan juga untuk menggunakan pola glob (saat ini terbatas pada pola yang mengandung <code>*)</code> saat mencocokkan default. 
+Dimungkinkan juga untuk menentukan identifikasi secara global menggunakan ''[[pola glob|https://en.wikipedia.org/wiki/Glob_(programming)]]'' (berlaku terbatas pada pola yang mengandung <code>*)</code> saat mencocokkan default. 
 
 Sebagai contoh, dimungkinkan untuk mengatur tata letak khusus untuk setiap <code>special-page.html</code> dalam subfolder dari folder <code>section</code> bagian mana saja:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/68163541-5438f000-ff8d-11e9-8402-bcbd762f11b9.png>|https://jekyllrb.com/docs/configuration/front-matter-defaults/#glob-patterns-in-front-matter-defaults]]
 
-Dengan menerapkan ''[[Jekyll/Liquid]]'' pada project, maka Anda akan dapat setel semua pengaturan konfigurasi sesuai ''[[Korelasi|https://en.wikipedia.org/wiki/Correlation_and_dependence]]'' yang Anda inginkan di bagian default file [[<code>_config.yml</code>|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_config.yml]]. 
+Dengan menerapkan ''[[Jekyll/Liquid]]'' pada project, maka Anda akan dapat setel semua pengaturan ''Korelasi'' secara global sesuai yang Anda inginkan di bagian default file [[<code>_config.yml</code>|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_config.yml]]. 
 
-Anda pun dapat memilih untuk mengabaikan pengaturan dari pasangan lingkup / nilai lain dengan menentukan ''Korelasi'' yang lebih spesifik untuk lingkup tersebut.
+Anda pun dapat memilih untuk mengabaikan pengaturan dari pasangan lingkup / nilai lain dengan menentukan ''[[Korelasi yang lebih spesifik|https://en.wikipedia.org/wiki/Correlation_and_dependence]]'' untuk lingkup tersebut.
 
 ====Piramida====
 
