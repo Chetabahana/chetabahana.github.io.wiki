@@ -472,7 +472,19 @@ Hal itu adalah cara untuk mengatur bilangan asli dalam cincin konsentris masing-
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73778588-0adf8300-47be-11ea-99c6-d1c7bcf1b4a3.png width=600>|https://medium.com/@riccardo.disipio/the-prime-numbers-cross-hint-of-a-deeper-pattern-2110c348f03b]]
 
-Bagaimanapun untuk membuat angka berdasarkan ide seperti ini perlu dicoba, berikut ini penampakkan dari hasil yang ditulis dalam [[kode python|https://github.com/rdisipio/prime_numbers/blob/master/primes.py]].
+Bagaimanapun untuk membuat angka berdasarkan ide seperti ini perlu dicoba, berikut ini penampakkan dari hasil pewarnaan dari bilangan prima yang ditulis dalam [[kode python|https://github.com/rdisipio/prime_numbers/blob/master/primes.py]].
+```python
+for x, y, n in zip(th_numbers, r_numbers, n_numbers):
+    ax.scatter( (x,), (y,), color="gray", s=points_size )
+    if C < 30:
+        plt.text(x,y,'%i' % n, fontsize=font_size )
+
+for x, y, n in zip(th_primes, r_primes, n_primes):
+    ax.scatter( (x,), (y,), color="red", s=points_size )
+    if C < 30:
+        plt.text(x,y,'%i' % n, fontsize=font_size )
+
+```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73702507-863e2780-471f-11ea-928b-c2e60920b2eb.gif width=600>|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern/]]
 
