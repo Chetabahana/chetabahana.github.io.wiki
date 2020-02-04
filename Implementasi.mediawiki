@@ -478,15 +478,18 @@ Untuk pasangan bilangan ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]'' di
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72663292-7cc87600-3a23-11ea-88b6-ffb0bd28be86.jpg width=500>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
-Dalam rangka mencari hubungan angka 24 ini dengan bilangan prima ahirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan judul: ''[[The Prime Numbers Cross: Hint of a Deeper Pattern?|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern]]''.
+Dalam rangka mencari hubungan angka 24 ini dengan bilangan prima ahirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan judul: 
+
+# ''[[More Prime Patterns - Prime Circle|http://recmath.org/Magic%20Squares/moreprimes.htm#A%20Prime%20Circle]]''
+# ''[[The Prime Numbers Cross: Hint of a Deeper Pattern?|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern]]''.
 
 Ide nya itu adalah tentang cara untuk mengatur bilangan prima dalam cincin konsentris masing-masing ''[[24|duapuluhempat (24)]]'' angka. 
 
-Seperti ini bentuk distribusinya untuk angka hingga 167:
+<br>Seperti ini bentuk distribusinya untuk angka hingga 167:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72780087-779c3e80-3c50-11ea-8e8a-17996ffbfd7b.gif>|http://recmath.org/Magic%20Squares/moreprimes.htm]]
 
-Bagaimanapun untuk membuat angka berdasarkan ide seperti ini perlu dicoba, berikut ini penampakkan dari hasil pewarnaan dari bilangan prima yang ditulis dalam [[kode python|https://github.com/rdisipio/prime_numbers/blob/master/primes.py]].
+Berikut penampakkan dari hasil pewarnaan dari bilangan prima yang ditulis dalam [[kode python|https://github.com/rdisipio/prime_numbers/blob/master/primes.py]].
 ```python
 for x, y, n in zip(th_numbers, r_numbers, n_numbers):
     ax.scatter( (x,), (y,), color="gray", s=points_size )
