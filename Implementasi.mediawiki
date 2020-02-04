@@ -359,13 +359,39 @@ OEIS: A077800
 # Setiap pasangan utama kembar kecuali (3,5) mengikuti rumus <code>(6n – 1, 6n + 1)</code>
 # Akibatnya, jumlah setiap pasangan bilangan (selain 3 dan 5) dapat habis dibagi 12.
 
+Dari formula ini tertera bahwa angka duabelas (12), dapat membagi habis suatu penjumlahan bilangan prima kembar. 
 
+<br>Jika kita korelasikan dengan keenam angka yang menjadi patokan maka angka duabelas (12) ini diapit oleh bilangan sebelas (11) dan tigabelas (13).
+
+Sekarang kita telusuri kasus yang lebih kompleks.
+
+Gambar di bawah ini menunjukan distribusi untuk angka dibawah 5611:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73706229-809a0f00-472a-11ea-8cb2-b60eb5afa0d1.png>|https://math.stackexchange.com/a/1735396]]
 
+Dan gambar di bawah ini menunjukan distribusi untuk angka dibawah 55227:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/73706650-9b20b800-472b-11ea-9cb6-f05f14cb95be.png>|https://math.stackexchange.com/a/1735396]]
 
+Terlihat bahwa distribusinya acak dan makin berjarak seiring dengan pertambahan jumlah bilangan. Terkesan ada ketidak aturan dalam distribusinya. Hal ini tentu saja menimbulkan pertanyaan apakah sampai bilangan tak terhingga akan begitu seterusnya.
+
+Untuk menyederhanakan kasus bilangan yang besar, dalam dunia matematik semua bilangan dapat direpresentasikan dengan perpangkatan 10 dengan <code>log</code> atau ''Logaritma'' yaitu kebalikan dari suatu perpangkatan. 
+
+Misal jika sebuah perpangkatan:
+
+'''a<sup>c</sup> = b'''
+
+maka dapat dinyatakan dalam logaritma sebagai:
+
+'''<sup>a</sup>log b = c'''
+
+Dengan bantuan komputer distribusi bilangan prima dapat dilihat sampai 10<sup>15</sup> seperti ini:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/73707639-c2c54f80-472e-11ea-9c16-c059df73ba2b.png width=700>|https://www.mdpi.com/2073-8994/11/6/775/htm]]
+
+Terlihat bahwasanya untuk pada bilangan dengan pangkat diatas 12 atau bernilai satu trilyun ke atas maka distribusi bilangan prima tidaklah acak melainkan akan menuju tetap atau konstant.
+
+Hal ini sekali lagi menunjukkan bahwa bilangan² prima yang mulanya acak namun kemudian menjadi konstan ini dapat direpresentasikan dengan bilangan prima kembar ''[[11]]'' dan ''[[13]]'' yang mengapit angka ''[[12]]'' sebagai titik tengahnya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72419640-ca3cad00-37af-11ea-851a-2fb21de374d2.jpg>|https://www.primesdemystified.com/magicmatrix.html]]
 
