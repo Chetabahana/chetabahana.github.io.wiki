@@ -375,7 +375,7 @@ Dan gambar di bawah ini menunjukan distribusi untuk angka dibawah 55227:
 
 Terlihat bahwa distribusinya acak dan makin berjarak seiring dengan pertambahan jumlah bilangan. Terkesan ada ketidak aturan dalam distribusinya. Hal ini tentu saja menimbulkan pertanyaan apakah sampai bilangan tak terhingga akan begitu seterusnya.
 
-Untuk menyederhanakan kasus bilangan yang besar, dalam dunia matematik semua bilangan dapat direpresentasikan dengan perpangkatan 10 dengan <code>log</code> atau ''Logaritma'' yaitu kebalikan dari suatu perpangkatan. 
+Untuk menyederhanakan kasus bilangan yang besar, dalam dunia matematik semua bilangan dapat direpresentasikan dengan <code>log</code> atau ''Logaritma'' yaitu kebalikan dari suatu perpangkatan. 
 
 Misal jika sebuah perpangkatan:
 
@@ -383,13 +383,18 @@ Misal jika sebuah perpangkatan:
 
 maka dapat dinyatakan dalam logaritma sebagai:
 
-'''<sup>a</sup>log b = c'''
+'''log<sub>a</sub> b = c'''
+
+contoh:
+
+'''2<sup>3</sup> = 8''' maka '''log<sub>2</sub> 8 = 3'''<br>
+'''10<sup>2</sup> = 100''' maka '''log<sub>10</sub> 100 = 2'''
 
 Dengan bantuan komputer distribusi bilangan prima dapat dilihat sampai 10<sup>15</sup> seperti ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73707639-c2c54f80-472e-11ea-9c16-c059df73ba2b.png width=700>|https://www.mdpi.com/2073-8994/11/6/775/htm]]
 
-Terlihat bahwasanya untuk pada bilangan dengan pangkat diatas 12 atau bernilai satu trilyun ke atas maka distribusi bilangan prima tidaklah acak melainkan akan menuju tetap atau konstant.
+Terlihat bahwasanya untuk pada bilangan prima terlihat distribusinya secara acak mulai pangkat diatas 4 atau 10.000, namun untuk pangkat diatas 12 atau bernilai satu trilyun ke atas maka kepadatan distribusi bilangan prima tidaklah acak melainkan akan menuju tetap atau konstant.
 
 Hal ini sekali lagi menunjukkan bahwa bilangan² prima yang mulanya acak namun kemudian menjadi konstan ini dapat direpresentasikan dengan bilangan prima kembar ''[[11]]'' dan ''[[13]]'' yang mengapit angka ''[[12]]'' sebagai titik tengahnya.
 
