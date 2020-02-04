@@ -418,7 +418,6 @@ Jika semut-semut lain menemukan jalur tersebut, mereka tidak akan bepergian deng
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317098-c8e58480-36ca-11ea-9e5c-5b36c18e39dd.png width=200>|https://en.wikipedia.org/wiki/Mind_map]]
 
-
 [[Channel#skema|<img src=https://user-images.githubusercontent.com/36441664/72616419-7bd30e00-3969-11ea-9abe-f10c0fd81b53.jpg width=300>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif width=400>|https://oeis.org/A003215]]
@@ -483,17 +482,27 @@ Jika semut-semut lain menemukan jalur tersebut, mereka tidak akan bepergian deng
 
 29 + 37 = 66
 ```
+Hal itu adalah cara untuk mengatur bilangan asli dalam cincin konsentris masing-masing 24 angka. Seperti ini bentuk distribusinya untuk angka hingga 96:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73778588-0adf8300-47be-11ea-99c6-d1c7bcf1b4a3.png width=600>|https://medium.com/@riccardo.disipio/the-prime-numbers-cross-hint-of-a-deeper-pattern-2110c348f03b]]
 
+Bagaimanapun untuk membuat angka berdasarkan ide seperti ini perlu dicoba, berikut ini penampakkan dari hasil yang ditulis dalam [[kode python|https://github.com/rdisipio/prime_numbers/blob/master/primes.py]].
+
 [[<img src=https://user-images.githubusercontent.com/36441664/73702507-863e2780-471f-11ea-928b-c2e60920b2eb.gif width=600>|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern/]]
+
+Sekarang bandingkan garis yang dibentuk olehnya dengan garis radial dari [[sarang laba²|https://en.wikipedia.org/wiki/Spider_silk#Macroscopic_structure_down_to_protein_hierarchy]] (lihat garis merah):
 
 [[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/0.Figure.png/900px-0.Figure.png>|https://en.wikipedia.org/wiki/Spider_silk]]
 
+Disini sekali lagi angka ''[[24|duapuluhempat (24)]]'' memegang peranan.
 ```
 11 + 13 = 24
+          └── 2 + 4 = 6
+```
+Jika dikaitkan dengan angka ''[[7]]'' dan ''[[1729]]'':
+```
+2 + 4 + 7 = 13
 1729 : 7 = 247
-2 + 4 + 7 = 6 + 7 = 13
 ```
 Kita akan bahas sifat khusus dari angka ''[[13]]'' dan ''[[247]]'' ini pada ''[[Method|bagian terpisah]]''. 
 
