@@ -275,23 +275,23 @@ Jadi angka yang berurutan dan berulang ini berjumlah enam (6) yaitu 5, 7, 2, 4, 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73592604-c5f1ed00-452e-11ea-8490-49ad5912197b.png width=300>|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
 
-Walaupun urutannya berlainan namun enam (6) angka² ini sama dengan enam (6) angka yang berulang jika suatu bilangan bulat dibagi dengan angka tujuh (7).
+Walaupun urutannya berlainan namun enam (6) angka² ini sama dengan enam (6) angka yang berulang jika suatu bilangan bulat dibagi dengan angka ''[[7|tujuh (7)]]''.
 ```
 1/7 = 0,142857142857142857..
 8/7 = 1,142857142587142857..
 22/7 = 3,142857142857142857..
 ```
-Dengan demikian bisa dikatakan bahwa angka (7) ini mewakili semua bilangan prima diatasnya.. 
+Dengan demikian bisa dikatakan bahwa angka ''[[7|tujuh (7)]]'' ini mewakili semua bilangan prima diatasnya.. 
 
 <br>Mengapa bisa begitu.. <br>
 Ada apa dengan angka tujuh (7) ini..
 
-Walaupun demikan bisa dipastikan bahwa angka tujuh (7) ini tidak bisa mewakili enam (6) angka dibawahnya. 
+Walaupun demikan bisa dipastikan bahwa angka ''[[7|tujuh (7)]]'' ini tidak bisa mewakili ''[[6|angka enam (6)]]'' angka dibawahnya. 
 
 Oleh karenanya kita tentukan bilangan² yang akan kita ambil sebagai patokan sebagai berikut:
 # Bilangan berseri yang berhubungan dengan ''[[6|angka enam (6)]]''
-# Menggunakan enam (6) bilangan pertama dari ''[[Prime Number Key (572481)|http://josennead.blogspot.com/2012/07/prime-number-key.html]]''
-# Penjumlahan bilangan dapat menghasilkan enam (6) bilangan prima urutan berikutnya
+# Menggunakan ''[[6|angka enam (6)]]'' bilangan pertama dari ''[[Prime Number Key (572481)|http://josennead.blogspot.com/2012/07/prime-number-key.html]]''
+# Penjumlahan bilangan dapat menghasilkan ''[[6|angka enam (6)]]'' bilangan prima urutan berikutnya
 
 Hasilnya dapat diuraikan seperti ini:
 ```
@@ -320,20 +320,20 @@ Berdasarkan [[Implementasi#skema|skema]] dari [[Implementasi#pola|pola]] dan [[I
 6 True Primes:
 5, 7, 11, 13, 17, 19 = Primes(572481) 
 ```
-Jika kita telusuri korelasi di antara ke enam (6) bilangan ini akan terlihat kesamaan sifat dimana mereka merupakan tiga (3) pasang bilangan dengan selisih angka (2):
+Jika kita telusuri korelasi di antara ke ''[[6|enam (6)]]'' bilangan ini akan terlihat kesamaan sifat dimana mereka merupakan ''[[3|tiga (3)]]'' pasang bilangan dengan selisih angka ''[[2|dua (2)]]'':
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/73698608-3443d480-4714-11ea-9c3a-3cad411cc835.png width=200>|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
 
-Dalam dunia matematik pasangan bilangan seperti ini disebut dengan ''[[bilangan prima kembar|https://en.wikipedia.org/wiki/Twin_prime]]'' yaitu bilangan prima yang berbeda dari yang lain oleh dua bilangan prima. Bilangan tersebut bisa Bisa dituliskan <code>p</code> dan <code>p+2</code>, keduanya merupakan bilangan prima dan mempunyai selisih 2.
+Dalam dunia matematik pasangan bilangan seperti ini disebut dengan ''[[bilangan prima kembar|https://en.wikipedia.org/wiki/Twin_prime]]'' yaitu bilangan prima yang berbeda dari yang lain oleh dua bilangan prima. Bilangan tersebut bisa Bisa dituliskan <code>p</code> dan <code>p+2</code>, keduanya merupakan bilangan prima dan mempunyai selisih ''[[2|dua (2)]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73700949-a3242c00-471a-11ea-92b0-2aef6fc8514a.png width=400>|https://www.w3resource.com/java-exercises/method/java-method-exercise-16.php]]
 
 Oleh karenanya keenam bilangan prima yang kita ambil sebagai patokan mempunyai karakter seperti berikut:
 
-# ada tiga (3) pasangan,
-# masing² pasangan mempunyai selisih angka dua (2),
+# ada ''[[3|tiga (3)]]'' pasangan,
+# masing² pasangan mempunyai selisih angka ''[[2|dua (2)]]'',
 # kesemuanya merupakan bipangan prima kembar, jadi macam jenis bilangannya adalah satu(1)
-Dengan demikian unsur sifat dari angka enam (6) yang merupakan hasil baik penjumlahkan maupun perkalian dari tiga (3) bilangan yaitu 1, 2, dan 3 terpenuhi:
+Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil baik penjumlahkan maupun perkalian dari ''[[3|tiga (3)]]'' bilangan yaitu 1, 2, dan 3 terpenuhi:
 
 ```
 1 x 2 x 3 = 6
@@ -355,13 +355,13 @@ Dalam kasus sederhana bilangan prima kembar dapat diformulasikan sebagai berikut
 OEIS: A077800
 (3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43), (59, 61), (71, 73), (101, 103)..
 ```
-# Angka lima (5) adalah satu-satunya prima yang dimiliki oleh dua pasangan.
+# Angka ''[[5|lima (5)]]'' adalah satu-satunya prima yang dimiliki oleh dua pasangan.
 # Setiap pasangan utama kembar kecuali (3,5) mengikuti rumus <code>(6n – 1, 6n + 1)</code>
-# Akibatnya, jumlah setiap pasangan bilangan (selain 3 dan 5) dapat habis dibagi 12.
+# Akibatnya, jumlah setiap pasangan bilangan (selain ''[[3]]'' dan ''[[3]]'') dapat habis dibagi ''[[12|duabelas (12)]]''.
 
-Dari formula ini tertera bahwa angka duabelas (12), dapat membagi habis suatu penjumlahan bilangan prima kembar. 
+Dari formula ini tertera bahwa angka ''[[12|duabelas (12)]]'', dapat membagi habis suatu penjumlahan bilangan prima kembar. 
 
-<br>Jika kita korelasikan dengan keenam angka yang menjadi patokan maka angka duabelas (12) ini diapit oleh bilangan sebelas (11) dan tigabelas (13).
+<br>Jika kita korelasikan dengan keenam angka yang menjadi patokan maka angka ''[[12|duabelas (12)]]'' ini diapit oleh bilangan ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]''.
 
 Sekarang kita telusuri kasus yang lebih kompleks.
 
@@ -375,7 +375,7 @@ Dan gambar di bawah ini menunjukan distribusi untuk angka dibawah 55227:
 
 Terlihat bahwa distribusinya acak dan makin berjarak seiring dengan pertambahan jumlah bilangan. Terkesan ada ketidak aturan dalam distribusinya. Hal ini tentu saja menimbulkan pertanyaan apakah sampai bilangan tak terhingga akan begitu seterusnya.
 
-Untuk menyederhanakan kasus bilangan yang besar, dalam dunia matematik semua bilangan dapat direpresentasikan dengan <code>log</code> atau ''Logaritma'' yaitu kebalikan dari suatu perpangkatan. 
+Untuk menyederhanakan kasus bilangan yang besar, dalam dunia matematik semua bilangan dapat direpresentasikan dengan <code>log</code> atau ''[[logaritma|https://en.wikipedia.org/wiki/Logarithm]]'' yaitu kebalikan dari suatu perpangkatan. 
 
 Misal jika sebuah perpangkatan:
 
