@@ -350,10 +350,16 @@ Namun sebelum kita beranjak lebih jauh ada baiknya kita pelajari terlebih dahulu
 * [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
 * [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]] & [[Greatest Common Factor|https://www.mathsisfun.com/greatest-common-factor.html]]
 
+Dalam kasus sederhana bilangan prima kembar dapat diformulasikan sebagai berikut: 
 ```
-(6n – 1, 6n + 1)
+OEIS: A077800
+(3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43), (59, 61), (71, 73), (101, 103).. … .
+```
+# Setiap pasangan utama kembar kecuali (3,5) mengikuti rumus <code>(6n – 1, 6n + 1)</code>
+# Akibatnya, jumlah setiap pasangan bilangan prima kembar (selain 3 dan 5) dapat habis dibagi 12.
 
-```
+
+
 [[<img src=https://user-images.githubusercontent.com/36441664/73706229-809a0f00-472a-11ea-8cb2-b60eb5afa0d1.png>|https://math.stackexchange.com/a/1735396]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73706650-9b20b800-472b-11ea-9cb6-f05f14cb95be.png>|https://math.stackexchange.com/a/1735396]]
