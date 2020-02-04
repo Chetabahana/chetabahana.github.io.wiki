@@ -313,6 +313,8 @@ Kita akan bahas sifat khusus dari angka ''[[11]]'' dan ''[[113]]'' ini pada ''[[
 * [[Bermatematika: Bilangan Prima Kembar|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
 * [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
 
+Berdasarkan [[Implementasi#skema|skema]] dari [[Implementasi#pola|pola]] dan [[Implementasi#node|node]] seperti yang diuraikan di atas berikut ini kita akan bahas tentang rancangan yang akan digunakan terkait dengan konsep kerja dilihat dari segi [[Implementasi#logics|logics]] dan [[Implementasi#pattern|patternnya]].
+
 ```
 6 True Primes:
 5, 7, 11, 13, 17, 19 = Primes(572481) 
@@ -488,7 +490,9 @@ Kita akan bahas sifat khusus dari angka ''[[17]]'' dan ''[[286]]'' ini pada ''[[
 * [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
 * [[Six positive integers are terms of 5, 7, 11, 13, 17 and 19 respectively, how can the sum be 1729?|https://www.quora.com/Six-integer-numbers-are-using-5-7-11-13-17-and-19-respectively-how-can-the-sum-be-1729]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73604873-ecb13180-45c9-11ea-8a8b-5c63141ced65.png width=200>|https://www.google.com/search?q=metatron&tbm=isch]]
+Berdasarkan [[Implementasi#konsep|konsep]] dari [[Implementasi#logics|logics]] dan [[Implementasi#pattern|pattern]] seperti yang diuraikan di atas berikut ini kita akan bahas tentang realisasi yang akan dikembangkan  kedalam bentuk [[Implementasi#korelasi|korelasi]] guna mencapai hasil yang diinginkan ([[Implementasi#delivery|delivery]]).
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/73604873-ecb13180-45c9-11ea-8a8b-5c63141ced65.png width=200>|https://www.google.com/search?q=metatron&tbm=isch]]
 ```
 1
 └──7
