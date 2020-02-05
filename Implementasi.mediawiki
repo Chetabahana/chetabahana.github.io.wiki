@@ -448,52 +448,22 @@ Sekarang kita coba bicara dengan hexagonal spiral:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif width=400>|https://oeis.org/A003215]]
 
+Bentuk ini pun tidak berhubungan, dia hanya menepatkan bilangan secara hexagonal dan menandai bilangan secara diagonal. 
+
+Sekarang kita coba ambil bentuk yang menempatkan bilangan prima secara hexagonal:
+
 [[<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png>|https://mae.ufl.edu/~uhk/TWIN-PRIMES.pdf]]
 
 [[Channel#skema|<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png width=400>]]
-```
-1
-└──7
---
-13
-└──19
-   └── 1 + 9 = 10
-               └── 1 + 0 = 1
-```
 
-```
-7, 13, 19, 29, 37, 43, 61, ..
-
-```
-```
-1, 7, 19, 37, 61, ..
-1, 4, 13, 28, 49, ..
-
-1, 3, 11, 25, 45, ..
-1, 6, 17, 34, 57, ..
-
-1, 2, 9, 22, 41, ..
-1, 5, 15, 31, 53, ..
-
-```
 [[<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png>|https://blog.world-mysteries.com/science/sacred-geometry/]]
-
-```
-1
-└──7
---
-13
-└──19
---
-29
-└──37
-   └── 3 + 7 = 10
-               └── 1 + 0 = 1
-```
+  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72663292-7cc87600-3a23-11ea-88b6-ffb0bd28be86.jpg width=500>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
-Dalam rangka mencari hubungan angka 24 ini dengan bilangan prima ahirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan judul: 
+Dalam rangka mencari hubungan angka 24 ini dengan bilangan prima sempat membuat vakum selama beberapa waktu.
+
+Akhirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan judul: 
 
 # ''[[More Prime Patterns - Prime Circle|http://recmath.org/Magic%20Squares/moreprimes.htm#A%20Prime%20Circle]]''
 # ''[[The Prime Numbers Cross: Hint of a Deeper Pattern?|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern]]''.
