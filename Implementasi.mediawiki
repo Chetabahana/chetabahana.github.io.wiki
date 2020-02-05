@@ -246,11 +246,11 @@ Beranjak dari karakter dari angka yang habis oleh angka ''[[2|dua (2)]]'' dan ''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73592613-d1451880-452e-11ea-94b2-af4511f61eda.png width=400>|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
 
-Terlihat bahwa angka prima seperti ''[[7]]'', ''[[13]]'', dan ''[[19]]'' ada dibawah angka ''[[1|satu (1)]]''. Bilangan prima lainnya seperti ''[[11]]''11, ''[[17]]'', ''[[23]]'' dst ada dibawah angka ''[[5|luma (5)]]''.
+Terlihat bahwa angka prima seperti ''[[7]]'', ''[[13]]'', dan ''[[19]]'' ada dibawah angka ''[[1|satu (1)]]''. Bilangan prima lainnya seperti ''[[11]]''11, ''[[17]]'', ''[[23]]'' dst ada dibawah angka ''[[5|lima (5)]]''.
 
-Dengan demikian kita bisa abaikan angka dibawah angka 2, 3, 4 dan 6 karena habis dibagi oleh angka 2 dan 3 jadi mereka bukan merupakan bilangan prima. 
+Dengan demikian kita bisa abaikan angka dibawah angka ''[[2]]'', ''[[3]]'', ''[[4]]'' dan ''[[6]]'' karena habis dibagi oleh angka ''[[2]]'' dan ''[[3]]'' jadi mereka bukan merupakan bilangan prima. 
 
-Jadi tersisa hanya dua (2) kolom yaitu angka² dibawah angka satu (1) dan lima (5) saja.
+Jadi tersisa hanya ''[[2|dua (2)]]'' kolom yaitu angka² dibawah angka ''[[1|satu (1)]]'' dan ''[[5|lima (5)]]'' saja.
 
 Sekarang kita jumlahkan angkanya. Maka akan terlihat suatu pengulangan yang berurutan sbb:
 ```
@@ -273,11 +273,11 @@ Sekarang kita jumlahkan angkanya. Maka akan terlihat suatu pengulangan yang beru
 
 ```
 
-Jadi angka yang berurutan dan berulang ini berjumlah enam (6) yaitu 5, 7, 2, 4, 8, dan 1. 
+Jadi angka yang berurutan dan berulang ini berjumlah enam (6) yaitu ''[[5]]'', ''[[7]]'', ''[[2]]'', ''[[4]]'', ''[[8]]'', dan ''[[1]]''. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73592604-c5f1ed00-452e-11ea-8490-49ad5912197b.png width=300>|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
 
-Walaupun urutannya berlainan namun enam (6) angka² ini sama dengan enam (6) angka yang berulang jika suatu bilangan bulat dibagi dengan angka ''[[7|tujuh (7)]]''.
+Walaupun urutannya berlainan namun ''[[6|enam (6)]]'' angka² ini sama dengan ''[[6|enam (6)]]'' angka yang berulang jika suatu bilangan bulat dibagi dengan angka ''[[7|tujuh (7)]]''.
 ```
 1/7 = 0,142857142857142857..
 8/7 = 1,142857142587142857..
@@ -286,7 +286,7 @@ Walaupun urutannya berlainan namun enam (6) angka² ini sama dengan enam (6) ang
 Dengan demikian bisa dikatakan bahwa angka ''[[7|tujuh (7)]]'' ini mewakili semua bilangan prima diatasnya.. 
 
 <br>Mengapa bisa begitu.. <br>
-Ada apa dengan angka tujuh (7) ini..
+Ada apa dengan angka ''[[7|tujuh (7)]]'' ini..
 
 Walaupun demikan bisa dipastikan bahwa angka ''[[7|tujuh (7)]]'' ini tidak bisa mewakili ''[[6|angka enam (6)]]'' angka dibawahnya. 
 
@@ -303,11 +303,11 @@ True Primes:
 6 True Primes:
 5, 7, 11, 13, 17, 19 = Primes(572481) 
 ```
-Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau perantara antara angka dibawah 10 yang menuju angka nol (0) dan angka² diatasnya yang menuju tak terhingga..
+Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau perantara antara angka dibawah ''[[10]]'' yang menuju angka nol (0) dan angka² diatasnya yang menuju tak terhingga..
 
 <br>Angka diatas angka ''[[11|sebelas (11)]]'' berjumlah ''[[3|tiga (3)]]'' yaitu ''[[13]]'', ''[[17]]'', dan ''[[19]]''.
 
-Dengan demikian dapat dikatakan bahwa penggabungan angka sebelas dengan angka tiga (3), yaitu ''[[113]]'' akan menyerupai sifat khas dari angka ''[[7|tujuh (7)]]'' yaitu dapat mewakili semua bilangan prima diatasnya berikut angka ''[[11]]'' itu sendiri.
+Dengan demikian dapat dikatakan bahwa penggabungan angka sebelas dengan angka ''[[3|tiga (3)]]'', yaitu ''[[113]]'' akan menyerupai sifat khas dari angka ''[[7|tujuh (7)]]'' yaitu dapat mewakili semua bilangan prima diatasnya berikut angka ''[[11]]'' itu sendiri.
 
 Kita akan bahas sifat khusus dari angka ''[[11]]'' dan ''[[113]]'' ini pada ''[[Artifacts|bagian terpisah]]''. 
 
@@ -317,7 +317,7 @@ Kita akan bahas sifat khusus dari angka ''[[11]]'' dan ''[[113]]'' ini pada ''[[
 
 Berdasarkan [[Implementasi#skema|skema]] dari [[Implementasi#pola|pola]] dan [[Implementasi#node|node]] seperti yang diuraikan di atas berikut ini kita bahas tentang rancangan terkait dengan konsep kerja dilihat dari segi [[Implementasi#logics|logics]] dan [[Implementasi#pattern|patternnya]].
 
-<br>Kita telah bahas bahwa kita akan mengambil enam (6) bilangan prima sebagai patokan yaitu:
+<br>Kita telah bahas bahwa kita akan mengambil ''[[6|enam (6)]]'' bilangan prima sebagai patokan yaitu:
 ```
 6 True Primes:
 5, 7, 11, 13, 17, 19 = Primes(572481) 
@@ -337,7 +337,7 @@ Oleh karenanya keenam bilangan prima yang kita ambil sebagai patokan mempunyai k
 # ada ''[[3|tiga (3)]]'' pasangan,
 # masing² pasangan mempunyai selisih angka ''[[2|dua (2)]]'',
 # kesemuanya merupakan bipangan prima kembar, jadi macam jenis bilangannya adalah satu(1)
-Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil baik penjumlahkan maupun perkalian dari ''[[3|tiga (3)]]'' bilangan yaitu 1, 2, dan 3 terpenuhi:
+Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil baik penjumlahkan maupun perkalian dari ''[[3|tiga (3)]]'' bilangan yaitu ''[[1]]'', ''[[2]]'', dan ''[[3]]'' terpenuhi:
 
 ```
 1 x 2 x 3 = 6
@@ -360,7 +360,7 @@ OEIS: A077800
 (3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43), (59, 61), (71, 73), (101, 103)..
 ```
 # Angka ''[[5|lima (5)]]'' adalah satu-satunya prima yang dimiliki oleh dua pasangan.
-# Setiap pasangan utama kembar kecuali (3,5) mengikuti rumus <code>(6n – 1, 6n + 1)</code>
+# Setiap pasangan utama kembar kecuali (''[[3]]'', ''[[5]]'') mengikuti rumus <code>(6n – 1, 6n + 1)</code>
 # Akibatnya, jumlah setiap pasangan bilangan (selain ''[[3]]'' dan ''[[5]]'') dapat habis dibagi ''[[12|duabelas (12)]]''.
 
 Dari formula ini tertera bahwa angka ''[[12|duabelas (12)]]'', dapat membagi habis suatu penjumlahan bilangan prima kembar. 
@@ -424,7 +424,7 @@ Sebelumnya sudah kita bahas bahwa jumlah node keseluruhan adalah ''[[1729]]'':
 ```
 1729 = 7 x 13 x 19
 ```
-Demikian juga bahwa penjumlahan dari setiap pasangan bilangan prima kembar (selain 3 dan 5) akan habis dibagi dengan ''[[12|duabelas (12)]]''. 
+Demikian juga bahwa penjumlahan dari setiap pasangan bilangan prima kembar (selain ''[[3]]'' dan ''[[5]]'') akan habis dibagi dengan ''[[12|duabelas (12)]]''. 
 
 <br>Untuk pasangan bilangan ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]'' didapat angka ''[[24|duapuluhempat (24)]]'':
 
@@ -477,7 +477,7 @@ Prinsipnya apa yang kita tetapkan dalam suatu korelasi maka bisa jadi itu benar 
 
 Ibaratnya lagi lapar ingin makan enak dan lahap tapi sakit gigi, kan gak nyambung..
 
-Maka dalam rangka mencari hubungan angka 24 ini dengan bilangan prima sempat membuat vakum selama beberapa waktu.
+Maka dalam rangka mencari hubungan angka ''[[24]]'' ini dengan bilangan prima sempat membuat vakum selama beberapa waktu.
 
 Akhirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan judul: 
 
