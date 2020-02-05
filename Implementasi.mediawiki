@@ -461,7 +461,11 @@ Sekarang kita coba ambil bentuk yang menempatkan bilangan prima secara hexagonal
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72663292-7cc87600-3a23-11ea-88b6-ffb0bd28be86.jpg width=500>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
-Dalam rangka mencari hubungan angka 24 ini dengan bilangan prima sempat membuat vakum selama beberapa waktu.
+Prinsipnya apa yang kita tetapkan dalam suatu korelasi maka bisa jadi itu benar bisa juga salah. Namun apabila kita tidak menetapkan suatu korelasi maka jelas akan salah karena apa yang dilakukan tidak ada hubungan.. 
+
+Ibaratnya lagi lapar ingin makan enak dan lahap tapi sakit gigi, kan gak nyambung..
+
+Maka dalam rangka mencari hubungan angka 24 ini dengan bilangan prima sempat membuat vakum selama beberapa waktu.
 
 Akhirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan judul: 
 
@@ -485,7 +489,6 @@ for x, y, n in zip(th_primes, r_primes, n_primes):
     ax.scatter( (x,), (y,), color="red", s=points_size )
     if C < 30:
         plt.text(x,y,'%i' % n, fontsize=font_size )
-
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73702507-863e2780-471f-11ea-928b-c2e60920b2eb.gif width=600>|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern/]]
