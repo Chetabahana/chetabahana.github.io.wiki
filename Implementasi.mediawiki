@@ -29,7 +29,7 @@ Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
 ∑Term = ∑Main + ∑Subs = 7 + 12 = 19
 ```
 
-Pada dasarnya suatu program dibuat sebagai solusi untuk mengelola situasi yang berulang dengan proses secara berurutan. Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka polanya akan terbentuk secara ''[[hexagonal|https://en.wikipedia.org/wiki/Hexagon]]'' seperti gambar berikut:
+Pada dasarnya suatu [[Implementasi#pemrograman|proses pemrograman]] dibuat sebagai solusi untuk mengelola situasi yang berulang dengan proses secara berurutan. Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka polanya akan terbentuk secara ''[[hexagonal|https://en.wikipedia.org/wiki/Hexagon]]'' seperti gambar berikut:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72317750-cedc6500-36cc-11ea-9b91-7c3399c47595.png width=350>|https://en.wikipedia.org/wiki/Hexagon]]
 
@@ -69,7 +69,7 @@ Sifat khusus dari ''[[6|angka enam (6)]]'' yang tidak dimiliki angka lainnya ada
             └── 1 + 2 + 3
 
 ```
-Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari hexagonal dalam ''[[3|tiga (3)]]'' layar:
+Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari ''hexagonal'' dalam ''[[3|tiga (3)]]'' layar:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>|https://en.wikipedia.org/wiki/Mind_map]]
 
@@ -202,7 +202,7 @@ Berdasarkan angka ''[[1729]]'' dari konfigurasi angka ''[[6|enam (6)]]'' seperti
 
 ```
 
-Untuk menjawabnya maka kita perlu suatu metoda yang dapat menyederhanakan persoalan sehingga memudahkan proses untuk mendapatkan solusi.
+Untuk menjawabnya maka kita perlu suatu metoda yang dapat menyederhanakan persoalan sehingga memudahkan dalam [[Implementasi#pemrograman|proses pemrograman]] untuk mendapatkan solusi.
 
 Anda mungkin masih ingat ada beberapa bilangan yang jika habis dibagi oleh penjumlahan atau tambahkan angkanya maka bilangan itu merupakan faktor dari bilangan tersebut.
 
@@ -315,7 +315,7 @@ Kita akan bahas sifat khusus dari angka ''[[11]]'' dan ''[[113]]'' ini pada ''[[
 * [[Bermatematika: Bilangan Prima Kembar|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
 * [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
 
-Berdasarkan [[Implementasi#skema|skema]] dari [[Implementasi#pola|pola]] dan [[Implementasi#node|node]] seperti yang diuraikan di atas berikut ini kita bahas tentang rancangan terkait dengan konsep kerja dilihat dari segi [[Implementasi#logics|logics]] dan [[Implementasi#pattern|patternnya]].
+Berdasarkan [[Implementasi#skema|skema]] dari [[Implementasi#pola|pola]] dan [[Implementasi#node|node]] seperti yang diuraikan di atas berikut ini kita bahas tentang rancangan dalam [[Implementasi#pemrograman|proses pemrograman]] dilihat dari segi [[Implementasi#logics|logics]] dan [[Implementasi#pattern|patternnya]].
 
 <br>Kita telah bahas bahwa kita akan mengambil ''[[6|enam (6)]]'' bilangan prima sebagai patokan yaitu:
 ```
@@ -336,7 +336,7 @@ Oleh karenanya keenam bilangan prima yang kita ambil sebagai patokan mempunyai k
 
 # ada ''[[3|tiga (3)]]'' pasangan,
 # masing² pasangan mempunyai selisih angka ''[[2|dua (2)]]'',
-# kesemuanya merupakan bipangan prima kembar, jadi macam jenis bilangannya adalah ''[[1|satu (1)]]''
+# kesemuanya merupakan bilangan prima kembar, jadi macam jenis bilangannya adalah ''[[1|satu (1)]]''
 Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil baik penjumlahkan maupun perkalian dari ''[[3|tiga (3)]]'' bilangan yaitu ''[[1]]'', ''[[2]]'', dan ''[[3]]'' terpenuhi:
 
 ```
@@ -402,7 +402,7 @@ Terlihat bahwasanya distribusi secara acak akan berangsur teratur mulai 10 pangk
 
 Disini sekali lagi angka ''[[12|duabelas (12)]]'' memegang peranan.
 
-Hal ini sekaligus juga menunjukkan bahwa bilangan² prima yang mulanya acak namun kemudian menjadi konstan ini dapat direpresentasikan dengan bilangan prima kembar ''[[11]]'' dan ''[[13]]'' yang mengapit angka ''[[12]]'' sebagai titik tengahnya.
+Hal ini sekaligus juga menunjukkan bahwa bilangan² prima yang mulanya acak namun kemudian menjadi konstan ini dapat [[Implementasi#pemrograman|direpresentasikan]] dengan bilangan prima kembar ''[[11]]'' dan ''[[13]]'' yang mengapit angka ''[[12]]'' sebagai titik tengahnya.
 
 Pada fenomena alam hal seperti ini dikenal dengan ''[[algoritma semut|https://id.wikipedia.org/wiki/Algoritme_semut]]''. 
 
@@ -436,7 +436,7 @@ Yang menjadi persoalan adalah tentang bagaimana bentuk (''pattern'') dari hubung
 
 <br>Sementara ini kita hanya mendapatkan angka yang mengandung angka ''[[24]]'' adalah hanya angka ''[[247]]'' yaitu pembagian dari ''[[1729]]'' dengan angka ''[[7]]''.
 
-Namun sejauh ini kita tidak mendapatkan hubungan dengan angka ''[[11]]'' dan ''[[13]]'' seharusnya dapat digunakan sebagai representasi dari bilangan prima kembar yang ada diantara node yang berjumlah ''[[1729]]''.
+Namun sejauh ini kita tidak mendapatkan hubungan dengan angka ''[[11]]'' dan ''[[13]]'' seharusnya dapat digunakan sebagai [[Implementasi#pemrograman|representasi]] dari bilangan prima kembar yang ada diantara node yang berjumlah ''[[1729]]''.
 
 Sebagai contoh, kasus kita coba ambil bentuk penyebarannya seperti ini:
 
@@ -448,9 +448,9 @@ Sekarang kita coba bicara dengan hexagonal spiral:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif width=400>|https://oeis.org/A003215]]
 
-Bentuk ini pun tidak berhubungan, dia hanya menepatkan bilangan secara hexagonal dan menandai bilangan secara diagonal. 
+Bentuk ini pun tidak berhubungan, dia hanya menepatkan bilangan secara ''hexagonal'' dan menandai bilangan secara diagonal. 
 
-Sekarang kita coba ambil bentuk yang menempatkan bilangan prima secara hexagonal:
+Sekarang kita coba ambil bentuk yang menempatkan bilangan prima secara ''hexagonal'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png>|https://mae.ufl.edu/~uhk/TWIN-PRIMES.pdf]]
 
@@ -515,7 +515,7 @@ Disini barulah angka yang kita ambil yaitu: angka ''[[24|duapuluhempat (24)]]'' 
           └── 2 + 4 = 6
 ```
 
-Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'' bagian. Padahal angka yang mebangunnya yaitu ''[[24|duapuluhempat (24)]]'' adalah kelipatan ''[[6|angka 6 (6)]]''.
+Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'' bagian. Padahal angka yang membangunnya yaitu ''[[24|duapuluhempat (24)]]'' adalah kelipatan ''[[6|angka 6 (6)]]''.
 
 ```
 8 = 2 x 4
@@ -525,9 +525,9 @@ Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'
 24 = 4 x 6 = 2 x 12
 ```
 
-Hal ini juga sekaligus memberikan kesimpulan bahwasanya tata letak atau formasi dari struktur bangunan heksagonal tidak harus selalu heksagonal. 
+Hal ini juga sekaligus memberikan kesimpulan bahwasanya tata letak atau formasi dari struktur bangunan ''heksagonal'' itu tidak harus selalu ''heksagonal''. 
 
-Hal inilah yang sebenarnya membuat saya sempat vakum karena terlalu fokus ke formasi heksagonal padahal jika kita amati walaupun ada keteraturan pada ''[[Channel#skema|sarang lebah]]'' tapi dia juga tidak selalu berbentuk heksagonal.
+Hal inilah yang sebenarnya membuat saya sempat vakum karena terlalu fokus ke formasi ''heksagonal'' padahal jika kita amati walaupun ada keteraturan pada ''[[Channel#skema|sarang lebah]]'' tapi dia juga tidak selalu berbentuk ''heksagonal''.
 
 Dengan demikian tidaklah berlebihan bila angka ''[[24]]'' ini dapat dikaitkan dengan angka ''[[7]]'' dan ''[[1729]]'':
 
@@ -537,19 +537,19 @@ Dengan demikian tidaklah berlebihan bila angka ''[[24]]'' ini dapat dikaitkan de
 1729 / 7 = 247
            └── 2 + 4 + 7 = 6 + 7 = 13
 ```
-Kita akan bahas sifat khusus dari angka ''[[13]]'' dan ''[[247]]'' ini pada ''[[Method|bagian terpisah]]''. 
+Kita akan bahas [[Implementasi#pemrograman|sifat khusus]] dari angka ''[[13]]'' dan ''[[247]]'' ini pada ''[[Method|bagian terpisah]]''. 
 
 ===Realisasi===
 * [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
 * [[Six positive integers are terms of 5, 7, 11, 13, 17 and 19 respectively, how can the sum be 1729?|https://www.quora.com/Six-integer-numbers-are-using-5-7-11-13-17-and-19-respectively-how-can-the-sum-be-1729]]
 
-Berdasarkan [[Implementasi#konsep|konsep]] dari [[Implementasi#logics|logics]] dan [[Implementasi#pattern|pattern]] seperti yang diuraikan di atas berikut ini kita akan bahas tentang realisasi yang akan dikembangkan  kedalam bentuk [[Implementasi#korelasi|korelasi]] guna mencapai hasil yang diinginkan ([[Implementasi#delivery|delivery]]).
+Berdasarkan [[Implementasi#konsep|konsep]] dari [[Implementasi#logics|logics]] dan [[Implementasi#pattern|pattern]] seperti yang diuraikan di atas berikut ini kita akan bahas tentang [[Implementasi#pemrograman|realisasi]] yang akan dikembangkan kedalam bentuk [[Implementasi#korelasi|korelasi]] guna mencapai hasil yang diinginkan ([[Implementasi#delivery|delivery]]).
 
 <br>Dari pembahasan yang sudah disampaikan sebelumnya tentu Anda sedikit banyak sudah dapat menduga bahwa topik berikutnya adalah tentang ''[[3|tiga (3)]]'' angka lainnya yang belum tersentuh yaitu ''[[17|tujuhbelas (17)]]'', ''[[19|sembilan belas (19)]]'', dan ''[[5|lima (5)]]''.
 
 Angka ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' merupakan bilangan prima kembar yang berpasangan. Mereka mengapit angka ''[[18|delapanbelas (18)]]''. 
 
-Ide pembahasan untuk korelasinya bisa kita kaitkan dengan angka ''[[8|delapan (8)]]'' yang berasal dari penyebaran bilangan prima kembar yang dibangun oleh angka ''[[24|duapuluhempat (24)]]'' sebagai penjumlahan dari angka ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]''.
+Ide pembahasan untuk [[Implementasi#pemrograman|korelasinya=]] bisa kita kaitkan dengan angka ''[[8|delapan (8)]]'' yang berasal dari penyebaran bilangan prima kembar yang dibangun oleh angka ''[[24|duapuluhempat (24)]]'' sebagai penjumlahan dari angka ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]''.
 
 ```
 17
@@ -573,7 +573,7 @@ Dia juga yang membangun angka² berbasis 10 sebagai dasar semua bilangan yang di
 
 Bisa Anda bayangkan bila jumlah jari itu ada ''[[3|tiga (3)]]'' atau ''[[4|empat (4)]]'' atau ''[[6|enam (6)]]'' atau ''[[7|tujuh (7)]]'', tentu semua yang sudah kita bahas akan lain lagi ceritanya. 
 
-Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini boleh dikatakan sebagai patokan yang paling rumit. Itu sebabnya saya tempatkan setelah ke ''[[5|lima (5)]]'' angka lainnya dibahas.
+Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini boleh dikatakan sebagai patokan yang paling rumit. Itu sebabnya saya [[Implementasi#pemrograman|tempatkan]] setelah ke ''[[5|lima (5)]]'' angka lainnya dibahas.
 
 ====Korelasi====
 ```
@@ -711,7 +711,7 @@ Color 6:  6, 12, 18, 24, 30, 36, 42, 48
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72744772-cb6f3f00-3be0-11ea-8972-7937037469d9.jpg width=300>|https://id.pinterest.com/khinen47/mystical-numbers/]]
 
-Kita akan bahas sifat khusus dari angka ''[[17]]'' dan ''[[286]]'' ini pada ''[[Model|bagian terpisah]]''. 
+Kita akan bahas [[Implementasi#pemrograman|sifat khusus]] dari angka ''[[17]]'' dan ''[[286]]'' ini pada ''[[Model|bagian terpisah]]''. 
 
 ==Konfigurasi==
 [[<img src=https://user-images.githubusercontent.com/36441664/73032473-c4129480-3e71-11ea-9d2b-6aa717290f88.png width=200>|https://en.wikipedia.org/wiki/Stanis%C5%82aw_Knapowski]]
@@ -735,7 +735,7 @@ Kita akan bahas sifat khusus dari angka ''[[17]]'' dan ''[[286]]'' ini pada ''[[
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73029570-5b73e980-3e6a-11ea-9ea5-8ae3872def18.jpg width=800>|https://www.primesdemystified.com/]]
 
-Kita akan bahas sifat khusus dari angka ''[[19]]'' dan ''[[235]]'' ini pada ''[[Track|bagian terpisah]]''. 
+Kita akan bahas [[Implementasi#pemrograman|sifat khusus]] dari angka ''[[19]]'' dan ''[[235]]'' ini pada ''[[Track|bagian terpisah]]''. 
 
 ===Metode===
 ```
@@ -777,10 +777,10 @@ Yang paling logis adalah Anda menjelaskan nya dalam bentuk gambar yang diidentif
 
 Dengan identifikasi ini maka dia akan bisa menjelaskan satu persatu dari semua bagian rumah Anda sampai sedetil apapun yang Anda perlukan. 
 
-Nah dalam pemrograman juga sama seperti itu.
+Nah dalam [[Implementasi#pemrograman|pemrograman]] juga sama seperti itu.
 
 ====Matriks====
-Jadi dalam proses pemrograman ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
+Jadi dalam proses [[Implementasi#pemrograman|pemrograman]] ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
 
 Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
 
@@ -945,7 +945,7 @@ Untuk implementasi dari kaidah proses kita bisa visualisasikan dalam bentuk ''Di
 [[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
 ===Target===
-Dengan penetapan pada ''[[Implementasi#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa pemrograman.
+Dengan penetapan pada ''[[Implementasi#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Implementasi#pemrograman|pemrograman]].
 
 [[<img src="https://user-images.githubusercontent.com/36441664/72535094-8d091580-38aa-11ea-88dc-f16aa199f0fb.png" width=250>|https://chetabahana.github.io/flowchart#demo2]]
 
@@ -995,7 +995,7 @@ Dengan penetapan pada ''[[Implementasi#identifikasi|Identifikasi]]'' maka kita a
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73057664-ab7f9a00-3ec4-11ea-9ed2-374039005aee.png>|https://en.wikipedia.org/wiki/Square_root_of_2#Record_progression]]
 
-Hal ini memberikan kesimpulan bahwa secanggih apapun komputer yang sudah dan akan dibuat dia pasti dibatasi. Ada titk² tertentu dimana suatu proses perhitungan tidak akan pernah bisa selesai jika tidak dilakukan pembatasan yang disepakati bersama.
+Hal ini memberikan kesimpulan bahwa secanggih apapun komputer yang sudah dan akan dibuat dia pasti dibatasi. Ada titk² tertentu dimana suatu proses perhitungan atau [[Implementasi#pemrograman|proses pemrograman]] tidak akan pernah bisa selesai jika tidak dilakukan pembatasan yang disepakati bersama.
 
 ===Algoritma===
 Yang dimaksud dengan ''[[Kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dalam project ini adalah susunan instruksi yang diuraikan dari [[Implementasi#Algoritma|Algoritma]] yang kita pakai untuk menyusun penguraian bagan dan diagram. 
@@ -1003,7 +1003,7 @@ Yang dimaksud dengan ''[[Kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dalam p
 [[<img src=https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg width=500>|https://oeis.org/A003215]]
 
 ====Penelusuran====
-Dalam pemrograman ini kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses.  
+Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses.  
 
 [[Akun-Personal|<img src=https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png>]]
 
