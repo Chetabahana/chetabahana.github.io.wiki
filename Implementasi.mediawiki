@@ -901,6 +901,7 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 </table>
 
 ====Eksternal====
+[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72823430-49494e00-3ca6-11ea-93d0-9cc2be10a1be.jpg width=300>]]
 ```
 13
 │
@@ -941,11 +942,14 @@ Bilangan blok:
 • 7 = 7 • 8 = 2 * 2 * 2 • 9 = 3 * 3 • 29 = 29 • 51 = 3 * 17 • 139 = 139
 • 12 = 2 * 2 * 3 • 91 = 7 * 13
 ```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/73066339-49c92b00-3ed8-11ea-9921-58ca64948007.png width=500>|https://www.picuki.com/tag/mdecmaths]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73879041-52cddb00-488e-11ea-816b-04dcb0573dad.png width=500>|https://www.picuki.com/tag/mdecmaths]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg>|https://rationalwiki.org/wiki/Vortex-based_math]]
+[[<img src=https://user-images.githubusercontent.com/36441664/73958409-79e1e680-493a-11ea-9939-d434b683fbdb.png width=500>|http://www.linux-host.org/energy/srodin.html]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73068061-db3a9c00-3edc-11ea-8e72-6ac7532c9539.jpg>|https://math.stackexchange.com/questions/3297805/all-prime-numbers-within-2-columns-of-number-pyramid-proof]]
 
@@ -1052,12 +1056,12 @@ Detilnya akan kita bahas di halaman sesuai tabel berikut ini:
 <tr><th rowspan="3">Object</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
 <tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
 <tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
-<tr align="center"><td align="left">[[Attribute]]</td><td align="left">[[Flowchart]]</td><td>[[5]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#Node|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=50>]]</td><td>[[7]]</td><td>-</td></tr>
-<tr align="center"><td align="left">[[Artifacts]]</td><td align="left">[[Sequence]]</td><td>[[6]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#Node|<img src=https://user-images.githubusercontent.com/36441664/72825211-35ebb200-3ca9-11ea-8a95-064ccdbbbff1.jpg width=50>]]</td><td>[[11]]<td>-</td></td></tr>
-<tr align="center"><td align="left">[[Method]]</td><td align="left">[[Grammar]]</td><td>[[7]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#Node|<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=50>]]</td><td>[[13]]</td><td>-</td></tr>
-<tr align="center"><td align="left">[[Model]]</td><td align="left">[[Channel]]</td><td>[[8]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#Node|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=50>]]</td><td>[[17]]</td><td>-</td></tr>
-<tr align="center"><td align="left">[[Track]]</td><td align="left">[[Route]]</td><td>[[9]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#Node|<img src=https://user-images.githubusercontent.com/36441664/72823430-49494e00-3ca6-11ea-93d0-9cc2be10a1be.jpg width=50>]]</td><td>[[19]]</td><td>-</td></tr>
-<tr align="center"><td align="left">[[Trace]]</td><td align="left">[[Tree]]</td><td>[[4]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#Node|<img src=https://user-images.githubusercontent.com/36441664/72662977-e6468580-3a1f-11ea-8a11-5f9c5cabcc8e.gif width=50>]]</td><td>[[5]]</td><td>-</td></tr>
+<tr align="center"><td align="left">[[Attribute]]</td><td align="left">[[Flowchart]]</td><td>[[5]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#model|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=50>]]</td><td>[[7]]</td><td>-</td></tr>
+<tr align="center"><td align="left">[[Artifacts]]</td><td align="left">[[Sequence]]</td><td>[[6]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#hirarki|<img src=https://user-images.githubusercontent.com/36441664/72825211-35ebb200-3ca9-11ea-8a95-064ccdbbbff1.jpg width=50>]]</td><td>[[11]]<td>-</td></td></tr>
+<tr align="center"><td align="left">[[Method]]</td><td align="left">[[Grammar]]</td><td>[[7]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#proses|<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=50>]]</td><td>[[13]]</td><td>-</td></tr>
+<tr align="center"><td align="left">[[Model]]</td><td align="left">[[Channel]]</td><td>[[8]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#matriks|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=50>]]</td><td>[[17]]</td><td>-</td></tr>
+<tr align="center"><td align="left">[[Track]]</td><td align="left">[[Route]]</td><td>[[9]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#internal|<img src=https://user-images.githubusercontent.com/36441664/72823430-49494e00-3ca6-11ea-93d0-9cc2be10a1be.jpg width=50>]]</td><td>[[19]]</td><td>-</td></tr>
+<tr align="center"><td align="left">[[Trace]]</td><td align="left">[[Tree]]</td><td>[[4]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#eksternal|<img src=https://user-images.githubusercontent.com/36441664/72662977-e6468580-3a1f-11ea-8a11-5f9c5cabcc8e.gif width=50>]]</td><td>[[5]]</td><td>-</td></tr>
 </table>
 
 ==''Referensi''==
