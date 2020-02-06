@@ -264,19 +264,19 @@ Jadi tersisa hanya ''[[2|dua (2)]]'' kolom yaitu angka² dibawah angka ''[[1|sat
 
 Sekarang kita jumlahkan angkanya. Maka akan terlihat suatu pengulangan yang berurutan sbb:
 ```
-5 = 5
-7 = 7
-2 = 11 = 1+1
-4 = 13 = 1+3
-8 = 17 = 1+7
-1 = 19 = 1+9 = 10 = 1+0
+5 ... 5
+7 ... 7
+2 ... 11 = 1+1
+4 ... 13 = 1+3
+8 ... 17 = 1+7
+1 ... 19 = 1+9 = 10 = 1+0
 ---
-5 = 23 = 2+3
-7 = 25 = 2+5
-2 = 29 = 2+9 = 11 = 1+1
-4 = 31 = 3+1
-8 = 35 = 3+5
-1 = 37 = 3+7  = 10 = 1+0
+5 ... 23 = 2+3
+7 ... 25 = 2+5
+2 ... 29 = 2+9 = 11 = 1+1
+4 ... 31 = 3+1
+8 ... 35 = 3+5
+1 ... 37 = 3+7  = 10 = 1+0
 
 (572481) emerges!
 ...and this pattern repeats to INFINITY!
@@ -1043,19 +1043,19 @@ Dengan penetapan pada ''[[Implementasi#identifikasi|Identifikasi]]'' maka kita a
 [[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png width=250>|https://en.wikipedia.org/wiki/Square_root_of_2]]
 
 ```
-1 = 1
-2 = 2
-4 = 4
-8 = 8
-16 = 7
-32 = 5
+1 ... 1
+2 ... 2
+4 ... 4
+8 ... 8
+7 ... 16 = 1 + 6
+5 ... 32 = 3 + 5
 --
-64 = 1
-128 = 2
-256 = 4
-512 = 8
-1024 = 7
-2048 = 5
+1 ... 64 = 6 + 4 = 10 = 1 + 0
+2 ... 128 = 1 + 2 + 8 = 11 = 1 + 1
+4 ... 256 = 2 + 5 + 6 = 13 = 1 + 4
+8 ... 512 = 5 + 1 + 2
+7 ....1024 = 1 + 0 + 2 + 4 = 7
+5 ....2048 = 2 + 0 + 4 + 8 = 14 = 1 + 4
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
