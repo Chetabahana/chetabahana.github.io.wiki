@@ -1043,18 +1043,19 @@ Dengan penetapan pada ''[[Implementasi#identifikasi|Identifikasi]]'' maka kita a
 [[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png width=250>|https://en.wikipedia.org/wiki/Square_root_of_2]]
 
 ```
+1 = 1
+2 = 2
+4 = 4
+8 = 8
+16 = 7
+32 = 5
 --
-19
-└── 1 + 9 = 10
-            └── 1 + 0 = 1
---
-29
-└── 2 + 9 = 11
-            └── 1 + 1 = 2
---
-37
-└── 3 + 7 = 10
-            └── 1 + 0 = 1
+64 = 1
+128 = 2
+256 = 4
+512 = 8
+1024 = 7
+2048 = 5
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
@@ -1079,7 +1080,7 @@ Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan t
 ```
 7:Primes(142857)
 └── 8:Primes(572481)
-    └── 9:Primes(124875)
+    └── 6:Primes(124875)
 ```
 [[Implementasi#node|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
 
