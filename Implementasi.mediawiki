@@ -365,14 +365,18 @@ Namun sebelum kita beranjak lebih jauh ada baiknya kita pelajari terlebih dahulu
 * [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
 * [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]] & [[Greatest Common Factor|https://www.mathsisfun.com/greatest-common-factor.html]]
 
-Dalam kasus sederhana bilangan prima kembar dapat diformulasikan sebagai berikut: 
+Biasanya pasangan (2, 3) tidak dianggap sebagai pasangan bilangan prima kembar. Karena 2 adalah satu-satunya bilangan prima genap.
 
+<br>Beberapa [[pasangan utama kembar|https://oeis.org/A077800]] adalah:
 ```
 OEIS: A077800
 (3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43), (59, 61), (71, 73), (101, 103)..
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73946420-7cd3db80-4928-11ea-8cdf-1859c18a6c94.png width=300>|https://en.wikipedia.org/wiki/Twin_prime]]
+
+Dalam kasus sederhana bilangan prima kembar dapat diformulasikan sebagai berikut: 
+
 # Angka ''[[5|lima (5)]]'' adalah satu-satunya prima yang dimiliki oleh dua pasangan.
 # Setiap pasangan utama kembar kecuali (''[[3]]'', ''[[5]]'') mengikuti rumus <code>(6n – 1, 6n + 1)</code>
 # Akibatnya, jumlah setiap pasangan bilangan (selain ''[[3]]'' dan ''[[5]]'') dapat habis dibagi ''[[12|duabelas (12)]]''.
