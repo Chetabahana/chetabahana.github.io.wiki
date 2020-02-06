@@ -343,8 +343,6 @@ Dalam dunia matematik pasangan bilangan seperti ini disebut dengan ''[[bilangan 
 
 Bilangan tersebut bisa Bisa dituliskan <code>p</code> dan <code>p+2</code>, keduanya merupakan bilangan prima dan mempunyai selisih ''[[2|dua (2)]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73946420-7cd3db80-4928-11ea-8cdf-1859c18a6c94.png width=300>|https://en.wikipedia.org/wiki/Twin_prime]]
-
 Oleh karenanya keenam bilangan prima yang kita ambil sebagai [[Implementasi#pemrograman|patokan proses pemrograman]] mempunyai karakter seperti berikut:
 
 # ada ''[[3|tiga (3)]]'' pasangan,
@@ -368,10 +366,13 @@ Namun sebelum kita beranjak lebih jauh ada baiknya kita pelajari terlebih dahulu
 * [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]] & [[Greatest Common Factor|https://www.mathsisfun.com/greatest-common-factor.html]]
 
 Dalam kasus sederhana bilangan prima kembar dapat diformulasikan sebagai berikut: 
+
 ```
 OEIS: A077800
 (3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43), (59, 61), (71, 73), (101, 103)..
 ```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73946420-7cd3db80-4928-11ea-8cdf-1859c18a6c94.png width=300>|https://en.wikipedia.org/wiki/Twin_prime]]
 # Angka ''[[5|lima (5)]]'' adalah satu-satunya prima yang dimiliki oleh dua pasangan.
 # Setiap pasangan utama kembar kecuali (''[[3]]'', ''[[5]]'') mengikuti rumus <code>(6n – 1, 6n + 1)</code>
 # Akibatnya, jumlah setiap pasangan bilangan (selain ''[[3]]'' dan ''[[5]]'') dapat habis dibagi ''[[12|duabelas (12)]]''.
