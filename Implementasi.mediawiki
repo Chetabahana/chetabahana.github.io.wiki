@@ -56,21 +56,23 @@ Berdasarkan jumlah bagian dari masing² node nya maka bentuk hexagonal dapat diu
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>|https://en.wikipedia.org/wiki/Mind_map]]
 
-Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian sebelumnya. Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari pola ini. 
+Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian sebelumnya.
+
+Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari pola ini. 
 
 ====Pola====
 * [[Mathematics amazing number 1729|https://id.scribd.com/document/393849441/Mathematics-amazing-number-1729]]
 * [[Numbers from 1 to 1729 Written in Terms of 1729-1729|https://www.researchgate.net/publication/316997853_Numbers_from_1_to_1729_Written_in_Terms_of_1729-1729]]
 
-Sifat khusus dari ''[[6|angka enam (6)]]'' yang tidak dimiliki angka lainnya adalah dia merupakan hasil dari baik penjumlahan maupun perkalian dari ''[[3|tiga (3)]]'' angka yang berurut ([[consecutive positif number|https://simple.wikipedia.org/wiki/Consecutive_integer]]) :
+Sifat khusus dari ''[[6|angka enam (6)]]'' yang tidak dimiliki angka lainnya adalah dia merupakan hasil dari baik penjumlahan maupun perkalian dari ''[[3|tiga (3)]]'' angka yang berurut ([[consecutive positif number|https://simple.wikipedia.org/wiki/Consecutive_integer]]):<br><br>
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>|https://hexnet.org/content/hexagonal-geometry]]
-
+# Enam adalah angka yang sangat ''komposit'', angka gabungan terkecil, dan angka sempurna pertama.
+# Dalam masalah terkait, enam adalah satu-satunya angka yang merupakan jumlah dan produk dari tiga bilangan alami berturut-turut (1, 2, dan 3).
+# Enam adalah bilangan bulat ''squarefree'' terkecil terkecil, dan dengan ekstensi, bilangan alami pertama dengan dua faktor prima yang berbeda (2 dan 3).
 ```
-1 x 2 x 3 = 6
-            └── 1 + 2 + 3
-
+6 = 1 x 2 x 3 = 1 + 2 + 3
 ```
+
 Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari ''hexagonal'' dalam ''[[3|tiga (3)]]'' layar:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>|https://en.wikipedia.org/wiki/Mind_map]]
@@ -718,6 +720,8 @@ Kita akan bahas [[Implementasi#pemrograman|sifat khusus]] dari angka ''[[17]]'' 
 ==Konfigurasi==
 * [[Teori bilangan (Diktat Kuliah)|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
 * [[Introduction to Arithmetic Operations|https://courses.lumenlearning.com/boundless-algebra/chapter/introduction-to-arithmetic-operations/]]
+
+[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
 [[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/73032473-c4129480-3e71-11ea-9d2b-6aa717290f88.png>]]
 
