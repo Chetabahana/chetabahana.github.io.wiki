@@ -50,11 +50,11 @@ Karakter dari pola ini adalah menyerupai ''[[sarang lebah|https://en.wikipedia.o
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72318822-f54fcf80-36cf-11ea-9ebf-01a8b5630f9e.jpg width=500>|https://en.wikipedia.org/wiki/Honeycomb]]
 
-Lebah memakai ruang hexagonal ini untuk menyimpan madu, polen lebah, telur, larva, dan pupa lebah. Jumlah bagian dalam atau nodenya akan mengikuti ''[[pola alami|https://commons.wikimedia.org/wiki/Category:Honeycombs]]'' sesuai rumus berikut ini:
+Lebah memakai ruang [[Implementasi#Skema|hexagonal]] ini untuk menyimpan madu, polen lebah, telur, larva, dan pupa lebah. Jumlah bagian dalam atau nodenya akan mengikuti ''[[pola alami|https://commons.wikimedia.org/wiki/Category:Honeycombs]]'' sesuai rumus berikut ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72533380-a9f01980-38a7-11ea-8609-6cb6f37645d1.jpg width=500>|https://en.wikipedia.org/wiki/Centered_hexagonal_number]]
 
-Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian sebelumnya.
+Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''[[Implementasi#Skema|hexagonal]]'' ini sudah kita bahas di bagian sebelumnya.
 
 Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari pola ini. 
 
@@ -62,7 +62,7 @@ Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari po
 * [[Mathematics amazing number 1729|https://id.scribd.com/document/393849441/Mathematics-amazing-number-1729]]
 * [[Numbers from 1 to 1729 Written in Terms of 1729-1729|https://www.researchgate.net/publication/316997853_Numbers_from_1_to_1729_Written_in_Terms_of_1729-1729]]
 
-Berdasarkan jumlah bagian dari masing² node nya maka bentuk hexagonal dapat diuraikan sebagai konfigurasi matematik dari ''[[6|angka enam (6)]]'' seperti berikut ini:
+Berdasarkan jumlah bagian dari masing² node nya maka bentuk [[Implementasi#Skema|hexagonal]] dapat diuraikan sebagai konfigurasi matematik dari ''[[6|angka enam (6)]]'' seperti berikut ini:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>|https://en.wikipedia.org/wiki/Mind_map]]
 
@@ -75,7 +75,7 @@ Sifat khusus dari ''[[6|angka enam (6)]]'' yang tidak dimiliki angka lainnya ada
 # ''[[6|Enam (6)]]'' adalah angka yang sangat ''komposit'' dan angka sempurna pertama.
 # ''[[6|Enam (6)]]'' adalah angka gabungan terkecil dan ''satu-satunya'' angka yang merupakan jumlah dan produk dari ''[[3|tiga (3)]]'' bilangan alami berturut-turut (''[[1]]'', ''[[2]]'', dan ''[[3]]'').
 # ''[[6|Enam (6)]]'' adalah bilangan bulat ''squarefree'' terkecil terkecil, dan dengan ekstensi, bilangan alami pertama dengan dua faktor prima yang berbeda (''[[2]]'' dan ''[[3]]'').
-Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari ''hexagonal'' dalam ''[[3|tiga (3)]]'' layar:
+Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari ''[[Implementasi#Skema|hexagonal]]'' dalam ''[[3|tiga (3)]]'' layar:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>|https://en.wikipedia.org/wiki/Mind_map]]
 
@@ -466,7 +466,7 @@ Sekarang kita coba bicara dengan hexagonal spiral:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif width=400>|https://oeis.org/A003215]]
 
-Bentuk ini pun tidak berhubungan, dia hanya menepatkan bilangan secara ''hexagonal'' dan menandai bilangan secara diagonal. 
+Bentuk ini pun tidak berhubungan, dia hanya menepatkan bilangan secara ''[[Implementasi#Skema|hexagonal]]'' dan menandai bilangan secara diagonal. 
 
 Sekarang kita coba ambil bentuk yang menempatkan bilangan prima secara ''hexagonal'':
 
@@ -604,7 +604,7 @@ Angka ''[[5|lima (5)]]'' yang tersisa ini adalah pasangan bilangan prima kembar 
 
 Jadi dia adalah satu²nya angka yang berpasangan dengan ''[[2|dua (2)]]'' bilangan kembar lainnya yaitu ''[[3|tiga (3)]]'' dan ''[[7|tujuh (7)]]'' dimana angka ''[[7|tujuh (7)]]'' sendiri adalah representasi bilangan prima tak berbatas. 
 
-Uniknya angka ''[[5|lima (5)]]'' lebih dekat di kehidupan kita dibandingkan dengan ''[[6|enam (6)]]'' dan ''[[7|tujuh (7)]]''. Perhatikan bahwa jumlah jari itu ada ''[[5|lima (5)]]'' dimana masing² jari mempunyai karakter sendiri. Tidak homogen seperti halnya formasi ''hexagonal'' yang dibangun dari angka ''[[6|enam (6)]]''
+Uniknya angka ''[[5|lima (5)]]'' lebih dekat di kehidupan kita dibandingkan dengan ''[[6|enam (6)]]'' dan ''[[7|tujuh (7)]]''. Perhatikan bahwa jumlah jari itu ada ''[[5|lima (5)]]'' dimana masing² jari mempunyai karakter sendiri. Tidak homogen seperti halnya formasi ''[[Implementasi#Skema|hexagonal]]'' yang dibangun dari angka ''[[6|enam (6)]]''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72318572-34315580-36cf-11ea-8de4-28e63d174cba.jpg width=300>|http://www.earth360.com/math-naturesnumbers.html]]
 
@@ -1103,7 +1103,7 @@ Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
 
 Jadi tidak seperti halnya formasi '''''P(142857)''''' dari angka ''[[7|tujuh (7)]]'' dan '''''P(572481)''''' dari angka ''[[8|delapan (8)]]'' maka '''''P(124875)''''' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
 
-Konsekuensi nya '''''P(124875)''''' ini tidak dapat disebut sebagai formasi dari salah satu dari ''[[3|tiga (3)]]'' angka tersebut karena sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''heksagonal'' dari angka  ''[[6|enam (6)]]''.
+Konsekuensi nya '''''P(124875)''''' ini tidak dapat disebut sebagai formasi dari salah satu dari ''[[3|tiga (3)]]'' angka tersebut karena sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''[[Implementasi#Skema|hexagonal]]'' dari angka  ''[[6|enam (6)]]''.
 
 [[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png>]]
 
