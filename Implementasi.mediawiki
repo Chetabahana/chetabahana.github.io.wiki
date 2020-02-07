@@ -1039,9 +1039,7 @@ Dengan penetapan pada ''[[Implementasi#identifikasi|Identifikasi]]'' maka kita a
 
 Sebelumnya kita sudah bahas tentang urutan P(124875) pada kaidah ''vortex''. 
 
-Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'' dimana terjadi proses regenerasi. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'': 
 
 ```
 1 ... 1
@@ -1062,6 +1060,11 @@ Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'' dimana terjad
 ...and this pattern repeats to INFINITY!
 
 ```
+
+Pada fenomena alam hal ini merupakan proses regenerasi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
 Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
 ```
 5 ... 5
@@ -1084,6 +1087,20 @@ Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka
 
 ```
 
+Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
+```
+0.5 = 1 / 2
+0.25 = 0.5 / 2
+0.125 = 0.25 / 2
+0.0625 = 0.125 / 2
+0.03125 = 0.0625 / 2
+0.015625 = 0.03125 / 2
+--
+
+(578421) emerges!
+...and this pattern repeats to INFINITY!
+```
+
 Jadi tidak seperti halnya formasi P(142857) dari angka ''[[7|tujuh (7)]]'' dan P(572481) dari angka ''[[8|delapan (8)]]'' maka P(142875) muncul sebagai formasi dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
 
 Konsekuensi nya P(142875) ini tidak dapat disebut sebagai formasi dari salah satu dari ''[[3|tiga (3)]]'' tersebut. 
@@ -1096,6 +1113,7 @@ dari ''[[3|tiga (3)]]'' angka yang berlainan  yaitu ''[[1]]'', ''[[2]]'' dan ''[
 └── 8:Primes(572481)
     └── 6:Primes(124875)
 ```
+
 Kita akan bahas [[Implementasi#pemrograman|sifat khusus]] dari angka ''[[5]]'' dan ''[[786]]'' ini pada ''[[Trace|bagian terpisah]]''. 
 
 ===Algoritma===
