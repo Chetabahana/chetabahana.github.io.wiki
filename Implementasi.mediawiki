@@ -50,11 +50,11 @@ Karakter dari pola ini adalah menyerupai ''[[sarang lebah|https://en.wikipedia.o
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72318822-f54fcf80-36cf-11ea-9ebf-01a8b5630f9e.jpg width=500>|https://en.wikipedia.org/wiki/Honeycomb]]
 
-Lebah memakai ruang [[Implementasi#Skema|hexagonal]] ini untuk menyimpan madu, polen lebah, telur, larva, dan pupa lebah. Jumlah bagian dalam atau nodenya akan mengikuti ''[[pola alami|https://commons.wikimedia.org/wiki/Category:Honeycombs]]'' sesuai rumus berikut ini:
+Lebah memakai ruang ''hexagonal'' ini untuk menyimpan madu, polen lebah, telur, larva, dan pupa lebah. Jumlah bagian dalam atau nodenya akan mengikuti ''[[pola alami|https://commons.wikimedia.org/wiki/Category:Honeycombs]]'' sesuai rumus berikut ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72533380-a9f01980-38a7-11ea-8609-6cb6f37645d1.jpg width=500>|https://en.wikipedia.org/wiki/Centered_hexagonal_number]]
 
-Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''[[Implementasi#Skema|hexagonal]]'' ini sudah kita bahas di bagian sebelumnya.
+Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian sebelumnya.
 
 Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari pola ini. 
 
@@ -462,7 +462,7 @@ Sebagai contoh, kasus kita coba ambil bentuk penyebarannya seperti ini:
 
 Bentuk ini hanya menandai dimana saja bilangan prima berada dan dilakukan secara spiral. Tidak nampak ada bentuk hubungannya dengan bilangan prima kembar. 
 
-Sekarang kita coba bicara dengan hexagonal spiral:
+Sekarang kita coba bicara dengan ''[[hexagonal spiral|https://stackoverflow.com/questions/2142431/algorithm-for-creating-cells-by-spiral-on-the-hexagonal-field]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif width=400>|https://oeis.org/A003215]]
 
@@ -543,9 +543,9 @@ Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'
 24 = 4 x 6 = 2 x 12
 ```
 
-Hal ini juga sekaligus memberikan kesimpulan bahwasanya tata letak atau formasi dari struktur bangunan ''heksagonal'' itu tidak harus selalu ''heksagonal''. 
+Hal ini juga sekaligus memberikan kesimpulan bahwasanya tata letak atau formasi dari struktur bangunan ''[[Implementasi#Skema|hexagonal]]'' itu tidak harus selalu ''hexagonal''. 
 
-Hal inilah yang sebenarnya membuat saya sempat vakum karena terlalu fokus ke formasi ''heksagonal'' padahal jika kita amati walaupun ada keteraturan pada ''[[Channel#skema|sarang lebah]]'' tapi dia juga tidak selalu berbentuk ''heksagonal''.
+Hal inilah yang sebenarnya membuat saya sempat vakum karena terlalu fokus ke formasi ''hexagonal'' padahal jika kita amati walaupun ada keteraturan pada ''[[Channel#skema|sarang lebah]]'' tapi dia juga tidak selalu berbentuk ''hexagonal''.
 
 Dengan demikian tidaklah berlebihan bila angka ''[[24]]'' ini dapat dikaitkan dengan angka ''[[7]]'' dan ''[[1729]]'':
 
@@ -665,7 +665,7 @@ Kubus Metatron adalah sosok geometris dua dimensi yang dibuat dari 13 lingkaran 
 
 Bentuknya 12 bola di sekitar 1, yang mencerminkan 12 jam dari sebuah jam
 
-* 6 lingkaran ditempatkan dalam pola heksagonal di sekitar lingkaran pusat 
+* 6 lingkaran ditempatkan dalam pola [[Implementasi#Skema|hexagonal]] di sekitar lingkaran pusat 
 * 6 lebih memanjang sepanjang garis radial yang sama. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
