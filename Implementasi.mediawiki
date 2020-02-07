@@ -1001,9 +1001,6 @@ Bilangan blok:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73878876-f8cd1580-488d-11ea-8b41-0671f71cffb7.png width=500>|https://www.picuki.com/tag/mdecmaths]]
 
-Kita akan bahas [[Implementasi#pemrograman|sifat khusus]] dari angka ''[[5]]'' dan ''[[286]]'' ini pada ''[[Trace|bagian terpisah]]''. 
-
-
 ==Pengembangan==
 Untuk implementasi dari kaidah proses kita bisa visualisasikan dalam bentuk ''Diagram Proses'' istilah kerennya: ''[[Railroad|https://en.wikipedia.org/wiki/Syntax_diagram]]''. Dari sekian banyak [[project diagram |https://github.com/search?q=railroad]] type ini di GitHub kita ambil salah satu.
 
@@ -1051,39 +1048,62 @@ Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'' dimana terjad
 2 ... 2
 4 ... 4
 8 ... 8
-7 ... 16 = 1 + 6
-5 ... 32 = 3 + 5
+7 ... 16 ... 1 + 6
+5 ... 32 ... 3 + 5
 --
-1 ... 64 = 6 + 4 = 10 = 1 + 0
-2 ... 128 = 1 + 2 + 8 = 11 = 1 + 1
-4 ... 256 = 2 + 5 + 6 = 13 = 1 + 4
-8 ... 512 = 5 + 1 + 2
-7 ....1024 = 1 + 0 + 2 + 4 = 7
-5 ....2048 = 2 + 0 + 4 + 8 = 14 = 1 + 4
+1 ... 64 ... 6 + 4 = 10 ... 1 + 0
+2 ... 128 ... 1 + 2 + 8 = 11 ... 1 + 1
+4 ... 256 ... 2 + 5 + 6 = 13 ... 1 + 4
+8 ... 512 ... 5 + 1 + 2
+7 ....1024 ... 1 + 0 + 2 + 4 = 7
+5 ....2048 ... 2 + 0 + 4 + 8 = 14 ... 1 + 4
+
+(124875) emerges!
+...and this pattern repeats to INFINITY!
+
 ```
-Karena angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan inipun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
+Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
 ```
 5 ... 5
-7 ... 25 = 2 + 5
-8 ... 125 = 1 + 2 + 5
-4 ... 625 = 6 + 2 + 5 = 13
-2 ... 3125 = 3 + 1 + 2 + 5 = 11
-1 ... 15625 = 1 + 5 + 6 + 2 + 5 = 19 = 1 + 9 = 10
+7 ... 25 ... 2 + 5
+8 ... 125 ... 1 + 2 + 5
+4 ... 625 ... 6 + 2 + 5 = 13
+2 ... 3125 ... 3 + 1 + 2 + 5 = 11
+1 ... 15625 ... 1 + 5 + 6 + 2 + 5 = 19 ... 1 + 9 = 10 ... 1 + 0
+--
+5 ... 78125 ... 7 + 8 + 1 + 2 + 5 = 23 ... 2 + 3
+7 ... 390625 ... 3 + 9 + 6 + 2 + 5 = 25 ... 2 + 5
+8 ... 1953125 ... 1 + 9 + 5 + 3 + 1 + 2 + 5 = 26 ... 2 + 6
+4 ... 9765625 ... 9 + 7 + 6 + 5 + 6 + 2 + 5 = 40 ... 4 + 0
+2 ... 48828125 ... 4 + 8 + 8 + 2 + 8 + 1 + 2 + 5 = 38 ... 3 + 8 = 11 ... 1 + 1
+1 ... 244140625 ... 2 + 4 + 4 + 1 + 4 + 0 + 6 + 2 + 5 = 28 ... 2 + 8 = 10 ... 1 + 0
+--
+
+(578421) emerges!
+...and this pattern repeats to INFINITY!
+
 ```
 
-Tidak seperti formasi P(142857)  dari angka ''[[7|tujuh (7)]]'' dan P(572481) dari angka ''[[8|delapan (8)]]'' maka P(142875) muncul sebagai formasi dari ''[[3|tiga (3)]]'' angka yang berlainan yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
+Jadi tidak seperti halnya formasi P(142857) dari angka ''[[7|tujuh (7)]]'' dan P(572481) dari angka ''[[8|delapan (8)]]'' maka P(142875) muncul sebagai formasi dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
 
-Konsekuensinya P(142875) ini tidak dapat disebut sebagai formasi dari salah satu dari ''[[3|tiga (3)]]'' tersebut. 
+Konsekuensi nya P(142875) ini tidak dapat disebut sebagai formasi dari salah satu dari ''[[3|tiga (3)]]'' tersebut. 
 
 Lebih tepat jika disebut sebagai formasi bayangan dari angka ''[[6|enam (6)]]'' mengingat angka ini merupakan produk 
 dari ''[[3|tiga (3)]]'' angka yang berlainan  yaitu ''[[1]]'', ''[[2]]'' dan ''[[3]]''. 
+
+```
+7:Primes(142857)
+└── 8:Primes(572481)
+    └── 6:Primes(124875)
+```
+Kita akan bahas [[Implementasi#pemrograman|sifat khusus]] dari angka ''[[5]]'' dan ''[[786]]'' ini pada ''[[Trace|bagian terpisah]]''. 
 
 ===Algoritma===
 * [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
 
 Yang dimaksud dengan ''[[Kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dalam project ini adalah susunan instruksi yang diuraikan dari [[Implementasi#Algoritma|Algoritma]] yang kita pakai untuk menyusun penguraian bagan dan diagram. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg width=500>|https://oeis.org/A003215]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg width=500>|https://oeis.org/A003215]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png width=250>|https://en.wikipedia.org/wiki/Square_root_of_2]]
 
