@@ -1185,8 +1185,10 @@ Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan t
 ```
 [[Implementasi#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
 ```
-1st cycle (2-4-8): 139 + 114 + 248 + 285 = 786
-2nd cycle (1-5-7): 786 + 157 + 786 = 1729
+(1-2): 139 (3 cycles)
+(8-7): 114 + 285 = 399 (4 cycles)
+(2-4-8): 139 + 248 + 399 = 786 (6 cycles)
+(1-5-7): 786 + 157 + 786 = 1729 (6 cycles)
 ```
 Detilnya akan kita bahas di halaman sesuai tabel berikut ini:
 <table>
