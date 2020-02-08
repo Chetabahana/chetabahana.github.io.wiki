@@ -1184,6 +1184,9 @@ Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan t
     └── 6:Primes(124875)
 ```
 [[Implementasi#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
+
+Meliputi ''[[4|empat (4)]]'' siklus berikut:
+
 ```
 (1-2): 139 (3 cycles)
 (8-7): 114 + 285 = 399 (4 cycles)
@@ -1191,7 +1194,8 @@ Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan t
 (1-5-7): 786 + 157 + 786 = 1729 (6 cycles)
 ```
 Detilnya akan kita bahas di halaman sesuai tabel berikut ini:
-<table>
+
+<br><table>
 <tr><th rowspan="3">Object</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
 <tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
 <tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
