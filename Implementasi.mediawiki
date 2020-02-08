@@ -734,17 +734,16 @@ Bentuknya 12 bola di sekitar 1, yang mencerminkan 12 jam dari sebuah jam
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
+```
+48
+└── 4 + 8 = 12
+            └── 1 + 2 = 3
+---
+48 = dr(3)
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=250>|https://www.researchgate.net/publication/1879239_Criticality_in_quantum_triangular_antiferromagnets_via_fermionized_vortices]]
 
-```
-1
-└──7
---
-13
-└──19
-   └── 1 + 9 = 10
-               └── 1 + 0 = 1
-```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73610068-40da0700-4606-11ea-85e7-f2f8d6e0fb2a.jpg width=350>|https://www.laetusinpraesens.org/musings/numb37x.php]]
 
@@ -758,30 +757,6 @@ Color 6:  6, 12, 18, 24, 30, 36, 42, 48
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72320957-48785100-36d5-11ea-8db7-a0fde08ad53f.png width=500>|http://www.iris-folding.com/HexagonTemplate.html]]
-
-```
-48
-└── 4 + 8 = 12
-            └── 1 + 2 = 3
----
-48 = dr(3)
-```
-
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=300>]]
-
-Yang perlu diingat bahwa penguraian bagan dan diagram terjadi secara multi dimensi sedangkan penguraian bahasa program hanya bisa dilakukan secara dua dimensi.
-
-Contoh logisnya adalah seperti Anda membuat rumah. Bagaimana Anda menerangkan detil dari rumah Anda inginkan mulai dari pondasi sampai atapnya? 
-
-Anda bisa menjelaskan dengan miniatur akan tetapi Anda disitu Anda akan kesulitan sewaktu menjabarkan detil. Contoh paling sederhana adalah misalkan ketika coba jelaskan mengenai ukurannya atau sudut dari bagian rumah Anda.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72689645-2869e700-3b46-11ea-938c-9baf64132756.gif>|https://124875fractal.com/tag/ciencia/]]
-
-Yang paling logis adalah Anda menjelaskan nya dalam bentuk gambar yang diidentifikasi dengan nomer gambar dan [[koordinat baris/kolom|https://id.wikipedia.org/wiki/Sistem_koordinat]]. 
-
-Dengan identifikasi ini maka dia akan bisa menjelaskan satu persatu dari semua bagian rumah Anda sampai sedetil apapun yang Anda perlukan. 
-
-Nah dalam [[Implementasi#pemrograman|pemrograman]] juga sama seperti itu.
 
 ====Matriks====
 [[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=300>]]
