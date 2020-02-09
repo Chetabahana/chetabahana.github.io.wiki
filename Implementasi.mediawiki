@@ -1162,20 +1162,24 @@ Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan t
 
 ====Pemrograman====
 
+Berdasarkan penjelasan tentang [[Implementasi|penelusuran]] yang sudah dipaparkan maka secara garis besar pemrograman yang dilakukan pada ''Project Chetabahana'' ini dapat diuraikan seperti berikut ini:
+
 Struktur utama:
 
 [[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
-Urutan proses oleh ''[[2|dua (2)]]'' siklus:
+diproses oleh ''[[2|dua (2)]]'' siklus:
+
+[[Implementasi#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
+
+yang terbentuk dari ''[[3|tiga (3)]]'' formasi:
 
 ```
 7:Primes(142857)
 └── 8:Primes(157248)
     └── 6:Primes(124875)
 ```
-[[Implementasi#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=250>]]
-
-Masing² terdiri dari ''[[4|empat (4)]]'' tahap berikut:
+dimana masing² terdiri dari ''[[4|empat (4)]]'' tahap:
 ```
 (1-2): 139 (3 layers)
 (8-7): 114 + 285 = 399 (4 layers)
@@ -1184,7 +1188,7 @@ Masing² terdiri dari ''[[4|empat (4)]]'' tahap berikut:
 ```
 Detilnya bisa Anda ikuti di halaman² dengan tautan sesuai tabel berikut ini:
 
-<br><table>
+<table>
 <tr><th rowspan="3">Object</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
 <tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">&nbsp;Input&nbsp;</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
 <tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
