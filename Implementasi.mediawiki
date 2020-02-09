@@ -318,7 +318,7 @@ True Primes:
 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, etc.
 
 6 True Primes:
-5, 7, 11, 13, 17, 19 = Primes(572481) 
+5, 7, 11, 13, 17, 19 = Primes(572481) = Primes(157248)
 ```
 Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau perantara antara angka dibawah ''[[10]]'' yang menuju angka nol (0) dan angka² diatasnya yang menuju tak terhingga..
 
@@ -335,7 +335,7 @@ Berdasarkan [[Implementasi#skema|skema]] dari [[Implementasi#pola|pola]] dan [[I
 <br>Kita telah bahas bahwa kita akan mengambil ''[[6|enam (6)]]'' bilangan prima sebagai patokan yaitu:
 ```
 6 True Primes:
-5, 7, 11, 13, 17, 19 = Primes(572481) 
+5, 7, 11, 13, 17, 19 = Primes(157248) 
 ```
 Jika kita telusuri korelasi di antara ke ''[[6|enam (6)]]'' bilangan ini akan terlihat kesamaan sifat dimana mereka merupakan ''[[3|tiga (3)]]'' pasang bilangan dengan selisih angka ''[[2|dua (2)]]'':
 
@@ -545,7 +545,7 @@ Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'
 24 = 4 x 6 = 2 x 12
 ```
 
-Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[Implementasi#node|8:Primes(572481)]]'''''.
+Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[Implementasi#node|8:Primes(157248)]]'''''.
 
 Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[13]]'' dan ''[[248]]'' ini pada ''[[Method|bagian terpisah]]''. 
 
@@ -1079,7 +1079,7 @@ Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka
 1 ... 244140625 ... 2 + 4 + 4 + 1 + 4 + 0 + 6 + 2 + 5 = 28 ... 2 + 8 = 10 ... 1 + 0
 --
 
-(578421) emerges!
+(578421) vs(124875) emerges!
 ...and this pattern repeats to INFINITY!
 
 ```
@@ -1094,13 +1094,13 @@ Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
 0.015625 = 0.03125 / 2
 --
 
-(578421) emerges!
+(157842) emerges!
 ...and this pattern repeats to INFINITY!
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
 
-Jadi tidak seperti halnya formasi ''[[Implementasi#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Implementasi#node|P(572481)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Implementasi#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
+Jadi tidak seperti halnya formasi ''[[Implementasi#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Implementasi#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Implementasi#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
 
 Konsekuensi nya ''[[Implementasi#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
 
@@ -1114,7 +1114,7 @@ Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
 
 ```
 7:Primes(142857)
-└── 8:Primes(572481)
+└── 8:Primes(157248)
     └── 6:Primes(124875)
 ```
 
@@ -1169,7 +1169,7 @@ Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan t
 Urutan proses:
 ```
 7:Primes(142857)
-└── 8:Primes(572481)
+└── 8:Primes(157248)
     └── 6:Primes(124875)
 ```
 Dibentuk oleh ''[[2|dua (2)]]'' siklus:
