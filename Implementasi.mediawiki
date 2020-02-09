@@ -1160,17 +1160,18 @@ Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan t
 
 ====Pemrograman====
 
-[[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif>]]
+Struktur utama:
 
-Urutan proses:
+[[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+
+Urutan proses oleh ''[[2|dua (2)]]'' siklus:
+
 ```
 7:Primes(142857)
 └── 8:Primes(157248)
     └── 6:Primes(124875)
 ```
-Dibentuk oleh ''[[2|dua (2)]]'' siklus:
-
-<br>[[Implementasi#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=250>]]
+[[Implementasi#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=250>]]
 
 Masing² terdiri dari ''[[4|empat (4)]]'' tahap berikut:
 ```
