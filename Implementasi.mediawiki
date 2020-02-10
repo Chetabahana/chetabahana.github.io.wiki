@@ -262,7 +262,7 @@ Beranjak dari karakter dari angka yang habis oleh angka ''[[2|dua (2)]]'' dan ''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73592613-d1451880-452e-11ea-94b2-af4511f61eda.png width=400>|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
 
-Terlihat bahwa angka prima seperti ''[[7]]'', ''[[13]]'', dan ''[[19]]'' ada dibawah angka ''[[1|satu (1)]]''. Bilangan prima lainnya seperti ''[[11]]''11, ''[[17]]'', ''[[23]]'' dst ada dibawah angka ''[[5|lima (5)]]''.
+Terlihat bahwa angka prima seperti ''[[7]]'', ''[[13]]'', dan ''[[19]]'' ada dibawah angka ''[[1|satu (1)]]''. Bilangan prima lainnya seperti ''[[11]]'', ''[[17]]'', ''[[23]]'' dst ada dibawah angka ''[[5|lima (5)]]''.
 
 Dengan demikian kita bisa abaikan angka dibawah angka ''[[2]]'', ''[[3]]'', ''[[4]]'' dan ''[[6]]'' karena habis dibagi oleh angka ''[[2]]'' dan ''[[3]]'' jadi mereka bukan merupakan bilangan prima. 
 
@@ -306,8 +306,6 @@ Ada apa dengan angka ''[[7|tujuh (7)]]'' ini..
 
 Walaupun demikan bisa dipastikan bahwa angka ''[[7|tujuh (7)]]'' ini tidak bisa mewakili ''[[6|angka enam (6)]]'' dibawahnya. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74104225-1697c480-4b85-11ea-8819-870981638baf.png width=300>|http://vbm369.ning.com/forum/topics/toroidal-movement-of-primes?id=3514905%3ATopic%3A5923&page=3]]
-
 Oleh karenanya kita tentukan bilangan² yang akan kita ambil sebagai patokan sebagai berikut:
 # Bilangan berseri yang berhubungan dengan ''[[6|angka enam (6)]]''
 # Menggunakan ''[[6|angka enam (6)]]'' bilangan pertama dari ''[[Prime Number Key (572481)|http://josennead.blogspot.com/2012/07/prime-number-key.html]]''
@@ -322,15 +320,17 @@ True Primes:
 6 True Primes:
 5, 7, 11, 13, 17, 19 = Primes(572481) = Primes(157248)
 ```
-Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau perantara antara angka dibawah ''[[10]]'' yang menuju angka nol (0) dan angka² diatasnya yang menuju tak terhingga..
-
-<br>Berikut angka ''[[11|sebelas (11)]]'' berjumlah ''[[4|empat (4)]]'' yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''.
+[[<img src=https://user-images.githubusercontent.com/36441664/74104225-1697c480-4b85-11ea-8819-870981638baf.png width=300>|http://vbm369.ning.com/forum/topics/toroidal-movement-of-primes?id=3514905%3ATopic%3A5923&page=3]]
 
 Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.
 
 Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
 ''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise.</blockquote>''
 ''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system..</blockquote>''
+
+Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau perantara antara angka dibawah ''[[10]]'' yang menuju angka nol (0) dan angka² diatasnya yang menuju tak terhingga..
+
+Berikut angka ''[[11|sebelas (11)]]'' berjumlah ''[[4|empat (4)]]'' yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''.
 
 Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[11]]'' dan ''[[114]]'' ini pada ''[[Artifacts|bagian terpisah]]''. 
 
