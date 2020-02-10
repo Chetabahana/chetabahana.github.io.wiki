@@ -473,7 +473,20 @@ Demikian juga bahwa penjumlahan dari setiap pasangan bilangan prima kembar (sela
 ```
 Yang menjadi persoalan adalah tentang bagaimana bentuk (''pattern'') dari hubungan antara angka ''[[24]]'' ini dengan node yang berjumah ''[[1729]]''?
 
-<br>Namun sejauh ini kita tidak mendapatkan hubungan dengan angka ''[[11]]'' dan ''[[13]]'' seharusnya dapat digunakan sebagai [[Implementasi#pemrograman|representasi]] dari bilangan prima kembar yang ada diantara node yang berjumlah ''[[1729]]''.
+<br>Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''.
+
+Simak kalimat² berikut:  
+
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise.</blockquote>''
+''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise.</blockquote>''
+''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system.</blockquote>''
+''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
+
+Selain tidak ada menyebut spesifik tentang  angka ''[[24]]'', klaim ''the top right prime'' untuk angka ''[[13|tigabelas (13)]]'' ini saya kurang sependapat karena jika berpijak ke formasi angka maka jumlah banyaknya nya selalu ada ''[[6|enam (6)]]''.
+
+Jadi angka ''[[13]]'' tidak berada di ujung kanan, karena jika ''[[5]]'' ada di posisi pertama dan ''[[7]]'' di posisi kedua maka setelah ''[[5]]'', ''[[7]]'', ''[[11]]'' dan ''[[13]]'' masih ada ''[[2|dua (2)]]'' angka lagi yaitu ''[[17]]'' dan ''[[19]]''.
+
+Namun sejauh ini kita tidak mendapatkan hubungan dengan angka ''[[11]]'' dan ''[[13]]'' seharusnya dapat digunakan sebagai [[Implementasi#pemrograman|representasi]] dari bilangan prima kembar yang ada diantara node yang berjumlah ''[[1729]]''.
 
 Sebagai contoh, kasus kita coba ambil bentuk penyebarannya seperti ini:
 
@@ -563,16 +576,6 @@ Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'
 ```
 
 Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[Implementasi#node|8:Primes(157248)]]'''''.
-
-Berikutnya kita lihat lagi ''[[12#khusus|peta composite & prime]]''.
-
-Coba simak kalimat berikut tentang angka ''[[13]]'':  
-
-''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
-
-Klaim ''the top right prime'' ini saya kurang sependapat karena jika berpijak ke formasi angka maka jumlahnya selalu ada ''[[6|enam (6)]]''.
-
-Jadi angka ''[[13]]'' tidak berada di ujung kanan, karena setelah ''[[5]]'', ''[[7]]'', ''[[11]]'' dan ''[[13]]'' masih ada ''[[2|dua (2)]]'' angka lagi yaitu ''[[17]]'' dan ''[[19]]''.
 
 Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[13]]'' dan ''[[248]]'' ini pada ''[[Method|bagian terpisah]]''. 
 
