@@ -1212,17 +1212,17 @@ Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan t
 ====Pemrograman====
 * [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
 
-Berdasarkan penjelasan tentang [[Implementasi#penelusuran|penelusuran]] yang sudah dipaparkan maka secara garis besar pemrograman yang dilakukan pada ''[[Project Chetabahana|https://github.com/MarketLeader]]'' dapat diuraikan seperti berikut:
+Berdasarkan penjelasan tentang [[Implementasi#penelusuran|penelusuran]] yang sudah dipaparkan maka secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' dapat diuraikan seperti berikut:
 
 <br>Struktur utama:
 
 [[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
-diproses oleh ''[[2|dua (2)]]'' siklus:
+diproses oleh '''''[[2|dua (2)]]''''' siklus:
 
 [[Implementasi#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
 
-terbentuk dari ''[[3|tiga (3)]]'' formasi:
+terbentuk dari '''''[[3|tiga (3)]]''''' formasi:
 
 ```
 7:Primes(142857)
@@ -1230,7 +1230,7 @@ terbentuk dari ''[[3|tiga (3)]]'' formasi:
     └── 6:Primes(124875)
 
 ```
-masing² terdiri dari ''[[4|empat (4)]]'' grup:
+masing² terdiri dari '''''[[4|empat (4)]]''''' grup:
 ```
 (1-2): 139 (3 layers)
 (8-7): 114 + 285 = 399 (4 layers)
@@ -1238,7 +1238,7 @@ masing² terdiri dari ''[[4|empat (4)]]'' grup:
 (1-5-7): 786 + 157 + 786 = 1729 (6 layers)
 ```
 
-dan diterapkan dalam ''[[6|enam (6)]]'' tahap:
+dan diterapkan dalam '''''[[6|enam (6)]]''''' tahap:
 ```
 6 Primes: (5,7), (11,13), (17,19)
 
