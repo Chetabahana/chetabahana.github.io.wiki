@@ -1045,6 +1045,16 @@ Dengan penetapan pada ''[[Implementasi#identifikasi|Identifikasi]]'' maka kita a
 
 [[<img src="https://user-images.githubusercontent.com/36441664/72535094-8d091580-38aa-11ea-88dc-f16aa199f0fb.png" width=250>|https://chetabahana.github.io/flowchart#demo2]]
 
+```
+6 Primes: (5,7), (11,13), (17,19)
+
+5: 7 → 8 → 6 ≡ 786 ᵾ 19
+7: 1 → 5 → 7 ≡ 157 ᵾ 17
+11: 11 → 4 ≡ 114 ᵾ 13
+13: 24 → 8 ≡ 248 ᵾ 11
+17: 13 → 9 ≡ 139 ᵾ 7
+19: 28 → 5 ≡ 285 ᵾ 5
+```
 ====Relevansi====
 ```
 6 Primes:
@@ -1058,7 +1068,7 @@ P(5, 7), (11, 13), (17, 19)
           └──    11 + 7 = 18
              └── 12 + 13 + 18 = 43
 
-19 + 17 + 12 + 11 + 18 + 43 = 139
+19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317966-85d8e080-36cd-11ea-8046-7b4e68c031d9.png>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
