@@ -1091,46 +1091,6 @@ Pada fenomena alam hal ini merupakan proses regenerasi.
 [[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
 
-```
-2 Primes:  (2, 3), (3, 5) 
-
-2 = 2
-2 + 3 = 5
-3 + 3 = 6
-2 + 5 = 7
-3 + 5 = 8
-
-3 Primes:  (3, 5), (5, 7)
-
-3 = 3
-3 + 5 = 8
-5 + 5 = 10
-3 + 7 = 10
-5 + 7 = 12
-
-6 Primes: (5, 7), (11, 13), (17, 19)
-
-5 = 5
-5 + 7 = 12
-11 + 17 = 28
-12 + 28 = 40
-
-11 + 13 = 24
-17 + 19 = 36
-24 + 36 = 60
-
-11 + 19 = 30
-13 + 17 = 30
-30 + 30 = 60
-
-40 + 10 = 50
-60 + 40 = 100
-50 + 50 = 100
-100 + 100 = 200
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74345942-696db800-4de1-11ea-81a8-c8be25732af1.png width=500>|https://www.primesdemystified.com/magicmatrix.html]]
-
 ====Relevansi====
 Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
 ```
@@ -1184,6 +1144,47 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[5]]'' dan ''[[786]]'' ini pada ''[[Trace|bagian terpisah]]''. 
 
 ====Identifikasi====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74345942-696db800-4de1-11ea-81a8-c8be25732af1.png width=500>|https://www.primesdemystified.com/magicmatrix.html]]
+
+```
+2 Primes:  (2, 3), (3, 5) 
+
+2 = 2
+2 + 3 = 5
+3 + 3 = 6
+2 + 5 = 7
+3 + 5 = 8
+
+3 Primes:  (3, 5), (5, 7)
+
+3 = 3
+3 + 5 = 8
+5 + 5 = 10
+3 + 7 = 10
+5 + 7 = 12
+
+6 Primes: (5, 7), (11, 13), (17, 19)
+
+5 = 5
+5 + 7 = 12
+11 + 17 = 28
+12 + 28 = 40
+
+11 + 13 = 24
+17 + 19 = 36
+24 + 36 = 60
+
+11 + 19 = 30
+13 + 17 = 30
+30 + 30 = 60
+
+40 + 10 = 50
+60 + 40 = 100
+50 + 50 = 100
+100 + 100 = 200
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/72318027-b0c33480-36cd-11ea-86bd-dca07c385513.png>|https://www.primesdemystified.com/magicmatrix.html]]
 
 ===Validasi===
