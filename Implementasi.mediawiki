@@ -1040,80 +1040,8 @@ Untuk implementasi dari kaidah proses kita bisa visualisasikan dalam bentuk ''Di
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
-```
-7:Primes(142857)
-└── 8:Primes(157248)
-    └── 6:Primes(124875)
-```
 ===Target===
-Dengan penetapan pada ''[[Implementasi#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Implementasi#pemrograman|pemrograman]].
-
 [[<img src="https://user-images.githubusercontent.com/36441664/72535094-8d091580-38aa-11ea-88dc-f16aa199f0fb.png" width=250>|https://chetabahana.github.io/flowchart#demo2]]
-
-```
-6 Primes: (5,7), (11,13), (17,19)
-
-5: 7 → 8 → 6 ≡ 786 ᵾ 19
-7: 1 → 5 → 7 ≡ 157 ᵾ 17
-11: 11 → 4 ≡ 114 ᵾ 13
-13: 24 → 8 ≡ 248 ᵾ 11
-17: 13 → 9 ≡ 139 ᵾ 7
-19: 28 → 5 ≡ 285 ᵾ 5
-```
-====Relevansi====
-```
-6 Primes:
-P(5, 7), (11, 13), (17, 19)
-│    │    │
-5:19 │    │
-│    7:17 │
-└──  5 + 7 = 12
-          11 │
-          │  └── 12 + 7 = 19
-          └──    11 + 7 = 18
-             └── 12 + 13 + 18 = 43
-
-19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72317966-85d8e080-36cd-11ea-8046-7b4e68c031d9.png>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-====Identifikasi====
-```
-6 Primes: (5,7), (11,13), (17,19)
-
-5
-
-1 + 7 = 8
-2 + 8 = 10
-
-5 + 7 = 12
-11 + 17 = 28
-12 + 28 = 40
-
-11 + 13 = 24
-17 + 19 = 36
-24 + 36 = 60
-
-11 + 19 = 30
-13 + 17 = 30
-30 + 30 = 60
-
-40 + 10 = 50
-60 + 40 = 100
-50 + 50 = 100
-100 + 100 = 200
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72318027-b0c33480-36cd-11ea-86bd-dca07c385513.png>|https://www.primesdemystified.com/magicmatrix.html]]
-
-===Validasi===
-[[Tipe-Diagram#akurasi|<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>]]
-
-====Faktorisasi====
-[[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-====Regenerasi====
 
 Sebelumnya kita sudah bahas tentang urutan ''[[Implementasi#metode|P(124875)]]'' pada kaidah ''vortex''. 
 
@@ -1181,6 +1109,54 @@ Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
 
+====Relevansi====
+[[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+====Identifikasi====
+```
+6 Primes: (5,7), (11,13), (17,19)
+
+5
+
+1 + 7 = 8
+2 + 8 = 10
+
+5 + 7 = 12
+11 + 17 = 28
+12 + 28 = 40
+
+11 + 13 = 24
+17 + 19 = 36
+24 + 36 = 60
+
+11 + 19 = 30
+13 + 17 = 30
+30 + 30 = 60
+
+40 + 10 = 50
+60 + 40 = 100
+50 + 50 = 100
+100 + 100 = 200
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72318027-b0c33480-36cd-11ea-86bd-dca07c385513.png>|https://www.primesdemystified.com/magicmatrix.html]]
+
+===Validasi===
+Dengan penetapan pada ''[[Implementasi#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Implementasi#pemrograman|pemrograman]].
+
+[[Tipe-Diagram#akurasi|<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>]]
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.
+
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
+
+Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[5]]'' dan ''[[786]]'' ini pada ''[[Trace|bagian terpisah]]''. 
+
+====Faktorisasi====
 Jadi tidak seperti halnya formasi ''[[Implementasi#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Implementasi#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Implementasi#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
 
 Konsekuensi nya ''[[Implementasi#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
@@ -1198,15 +1174,34 @@ Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
 └── 8:Primes(157248)
     └── 6:Primes(124875)
 ```
-Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.
+```
+6 Primes: (5,7), (11,13), (17,19)
 
-Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+5: 7 → 8 → 6 ≡ 786 ᵾ 19
+7: 1 → 5 → 7 ≡ 157 ᵾ 17
+11: 11 → 4 ≡ 114 ᵾ 13
+13: 24 → 8 ≡ 248 ᵾ 11
+17: 13 → 9 ≡ 139 ᵾ 7
+19: 28 → 5 ≡ 285 ᵾ 5
+```
+====Regenerasi====
 
-''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
-''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
-''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
+```
+6 Primes:
+P(5, 7), (11, 13), (17, 19)
+│    │    │
+5:19 │    │
+│    7:17 │
+└──  5 + 7 = 12
+          11 │
+          │  └── 12 + 7 = 19
+          └──    11 + 7 = 18
+             └── 12 + 13 + 18 = 43
 
-Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[5]]'' dan ''[[786]]'' ini pada ''[[Trace|bagian terpisah]]''. 
+19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72317966-85d8e080-36cd-11ea-8046-7b4e68c031d9.png>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
 ===Algoritma===
 * [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
