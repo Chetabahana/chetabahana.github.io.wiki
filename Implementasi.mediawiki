@@ -1037,48 +1037,13 @@ Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[19]]
 Untuk implementasi dari kaidah proses kita bisa visualisasikan dalam bentuk ''Diagram Proses'' istilah kerennya: ''[[Railroad|https://en.wikipedia.org/wiki/Syntax_diagram]]''. Dari sekian banyak [[project diagram |https://github.com/search?q=railroad]] type ini di GitHub kita ambil salah satu.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
 ```
 2 Primes:  (2, 3), (3, 5) 
-
-2 = 2
-2 + 3 = 5
-3 + 3 = 6
-2 + 5 = 7
-3 + 5 = 8
-
 3 Primes:  (3, 5), (5, 7)
-
-3 = 3
-3 + 5 = 8
-5 + 5 = 10
-3 + 7 = 10
-5 + 7 = 12
-
 6 Primes: (5, 7), (11, 13), (17, 19)
-
-5 = 5
-5 + 7 = 12
-11 + 17 = 28
-12 + 28 = 40
-
-11 + 13 = 24
-17 + 19 = 36
-24 + 36 = 60
-
-11 + 19 = 30
-13 + 17 = 30
-30 + 30 = 60
-
-40 + 10 = 50
-60 + 40 = 100
-50 + 50 = 100
-100 + 100 = 200
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74345942-696db800-4de1-11ea-81a8-c8be25732af1.png width=500>|https://www.primesdemystified.com/magicmatrix.html]]
+[[2|<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=800>]]
 
 ===Target===
 Sebelumnya kita sudah bahas tentang urutan ''[[Implementasi#metode|P(124875)]]'' pada kaidah ''vortex''. 
@@ -1123,7 +1088,48 @@ Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
 
 Pada fenomena alam hal ini merupakan proses regenerasi.
 
-[[2|<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=800>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+
+```
+2 Primes:  (2, 3), (3, 5) 
+
+2 = 2
+2 + 3 = 5
+3 + 3 = 6
+2 + 5 = 7
+3 + 5 = 8
+
+3 Primes:  (3, 5), (5, 7)
+
+3 = 3
+3 + 5 = 8
+5 + 5 = 10
+3 + 7 = 10
+5 + 7 = 12
+
+6 Primes: (5, 7), (11, 13), (17, 19)
+
+5 = 5
+5 + 7 = 12
+11 + 17 = 28
+12 + 28 = 40
+
+11 + 13 = 24
+17 + 19 = 36
+24 + 36 = 60
+
+11 + 19 = 30
+13 + 17 = 30
+30 + 30 = 60
+
+40 + 10 = 50
+60 + 40 = 100
+50 + 50 = 100
+100 + 100 = 200
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74345942-696db800-4de1-11ea-81a8-c8be25732af1.png width=500>|https://www.primesdemystified.com/magicmatrix.html]]
 
 ====Relevansi====
 Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
