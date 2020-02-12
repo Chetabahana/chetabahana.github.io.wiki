@@ -1076,6 +1076,8 @@ Untuk implementasi dari kaidah proses kita bisa visualisasikan dalam bentuk ''Di
 100 + 100 = 200
 ```
 
+[[2|<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=800>]]
+
 ===Target===
 Sebelumnya kita sudah bahas tentang urutan ''[[Implementasi#metode|P(124875)]]'' pada kaidah ''vortex''. 
 
@@ -1161,19 +1163,21 @@ Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
 └── 8:Primes(157248)
     └── 6:Primes(124875)
 ```
-Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.
-
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
 Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
 
 ''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
 ''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
-''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
+
+[[6|<img src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73878876-f8cd1580-488d-11ea-8b41-0671f71cffb7.png width=500>|https://www.picuki.com/tag/mdecmaths]]
 
 Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[5]]'' dan ''[[786]]'' ini pada ''[[Trace|bagian terpisah]]''. 
 
 ====Identifikasi====
+[[6|<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/72318027-b0c33480-36cd-11ea-86bd-dca07c385513.png>|https://www.primesdemystified.com/magicmatrix.html]]
 
 ===Validasi===
@@ -1204,6 +1208,11 @@ P(5, 7), (11, 13), (17, 19)
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317966-85d8e080-36cd-11ea-8046-7b4e68c031d9.png>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
 
 ====Regenerasi====
 
