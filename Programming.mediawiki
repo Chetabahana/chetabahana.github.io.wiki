@@ -1149,7 +1149,9 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[5]]'
 ====Identifikasi====
 * [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74345942-696db800-4de1-11ea-81a8-c8be25732af1.png width=400>|https://en.wikipedia.org/wiki/DNA]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72318027-b0c33480-36cd-11ea-86bd-dca07c385513.png>|https://en.wikipedia.org/wiki/DNA]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74345942-696db800-4de1-11ea-81a8-c8be25732af1.png width=500>|https://en.wikipedia.org/wiki/DNA]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74488154-ec7f3300-4ef3-11ea-99e3-196266c25533.png width=400>|https://en.wikipedia.org/wiki/DNA]]
 
@@ -1190,30 +1192,6 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[5]]'
 50 + 50 = 100
 100 + 100 = 200
 ```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72318027-b0c33480-36cd-11ea-86bd-dca07c385513.png>|https://en.wikipedia.org/wiki/DNA]]
-
-```
-5 layers:
-(2, 3), (3, 5), (5, 7), (11, 13), (17, 19)
-
-4 layers:
-1 = 1
-11 + 19 = 30
-13 + 17 = 30
-2 + 3 = 5
-
-3 layers:
-2 = 2
-(11 + 13) + (17 + 19) = 24 + 36 = 60
-(5 + 7) + (11 + 17) = 12 + 28 = 40
-
-layers 34:
-1 + 30 + 30 + 5 + 2 + 60 + 40 =
-66 + 102 =
-168
-```
-[[168|<img src=https://user-images.githubusercontent.com/36441664/74457291-a48fea00-4eba-11ea-96a6-b106a77c9bb3.png width=300>]]
 
 ===Validasi===
 * [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
@@ -1320,6 +1298,26 @@ Sifat khusus dari ''[[6|angka enam (6)]]'':
 
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=300>]]
 
+```
+5 layers:
+(2, 3), (3, 5), (5, 7), (11, 13), (17, 19)
+
+4 layers:
+1 = 1
+11 + 19 = 30
+13 + 17 = 30
+2 + 3 = 5
+
+3 layers:
+2 = 2
+(11 + 13) + (17 + 19) = 24 + 36 = 60
+(5 + 7) + (11 + 17) = 12 + 28 = 40
+
+layers 34:
+1 + 30 + 30 + 5 + 2 + 60 + 40 =
+66 + 102 =
+168
+```
 [[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
 
 ```
