@@ -1,4 +1,4 @@
-Pada bagian ini kita akan ''[[implementasikan|https://id.wiktionary.org/wiki/implementasi]]'' penjabaran tentang [[konsep|https://marketleader.github.io/]] kedalam ''[[Bagan Json|bagan]]'' dan ''[[Tipe Diagram|diagram]]'' yang sudah diuraikan sebelumnya menjadi [[Implementasi#pemrograman|proses pemrograman]].
+Pada bagian ini kita akan ''[[implementasikan|https://id.wiktionary.org/wiki/implementasi]]'' penjabaran tentang [[konsep|https://marketleader.github.io/]] kedalam ''[[Bagan Json|bagan]]'' dan ''[[Tipe Diagram|diagram]]'' yang sudah diuraikan sebelumnya menjadi [[Programming#implementasi|proses pemrograman]].
 
 ==Arsitektur==
 Kita sudah membahas tentang ''[[Cara Daftar Akun]]'' di GitHub berupa [[akun personal]] dan [[akun organisasi]] dimana pada kedua akun kita dapat mengembangkan project.
@@ -14,11 +14,11 @@ Pinned Repository (6 Repos) => 6 Project
 ===Skema===
 * [[An Introduction to Hexagonal Geometry|https://hexnet.org/content/hexagonal-geometry]]
 
-Sesuai dengan tujuan suatu proses [[Implementasi#pemrograman|pemrograman]] maka apapun bentuk dari setiap project dapat dipastikan semuanya hanya terdiri dari ''[[2|dua (2)]]'' jenis proses saja yaitu proses ''[[internal|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Internal]]'' dan ''[[external|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Eksternal]]''. 
+Sesuai dengan tujuan suatu proses [[Programming#implementasi|pemrograman]] maka apapun bentuk dari setiap project dapat dipastikan semuanya hanya terdiri dari ''[[2|dua (2)]]'' jenis proses saja yaitu proses ''[[internal|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Internal]]'' dan ''[[external|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Eksternal]]''. 
 
 <br>[[Mind map|https://id.wikipedia.org/wiki/Pemetaan_pikiran]] adalah diagram yang digunakan untuk mengatur informasi secara visual. Dalam pemetaan jumlah turunan untuk setiap bagian akan berlaku sama yaitu ''[[2|dua (2)]]'' sub:
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
 
 Bila Anda sematkan ke ''[[6|enam (6)]]'' projek tersebut sesuai konfigurasi ini maka secara total akan didapat jumlah bagian² dari strukturnya seperti berikut:
 
@@ -28,7 +28,7 @@ Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
 ∑Term = ∑Main + ∑Subs = 7 + 12 = 19
 ```
 
-Pada dasarnya suatu [[Implementasi#pemrograman|proses pemrograman]] dibuat sebagai solusi untuk mengelola situasi yang berulang dengan proses secara berurutan. 
+Pada dasarnya suatu [[Programming#implementasi|proses pemrograman]] dibuat sebagai solusi untuk mengelola situasi yang berulang dengan proses secara berurutan. 
 
 Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka polanya akan terbentuk secara ''[[hexagonal|https://en.wikipedia.org/wiki/Hexagon]]'' seperti gambar berikut:
 
@@ -62,9 +62,9 @@ Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari po
 * [[Mathematics amazing number 1729|https://id.scribd.com/document/393849441/Mathematics-amazing-number-1729]]
 * [[Numbers from 1 to 1729 Written in Terms of 1729-1729|https://www.researchgate.net/publication/316997853_Numbers_from_1_to_1729_Written_in_Terms_of_1729-1729]]
 
-Berdasarkan jumlah bagian dari masing² node nya maka bentuk [[Implementasi#Skema|hexagonal]] dapat diuraikan sebagai konfigurasi matematik dari ''[[6|angka enam (6)]]'' seperti berikut ini:
+Berdasarkan jumlah bagian dari masing² node nya maka bentuk [[Programming#skema|hexagonal]] dapat diuraikan sebagai konfigurasi matematik dari ''[[6|angka enam (6)]]'' seperti berikut ini:
 
-<br>[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
 
 Sifat khusus dari ''[[6|angka enam (6)]]'' yang tidak dimiliki angka lainnya adalah dia merupakan hasil dari baik penjumlahan maupun perkalian dari ''[[3|tiga (3)]]'' angka yang berurut ([[consecutive positif number|https://simple.wikipedia.org/wiki/Consecutive_integer]]):<br>
 
@@ -75,9 +75,9 @@ Sifat khusus dari ''[[6|angka enam (6)]]'' yang tidak dimiliki angka lainnya ada
 # ''[[6|Enam (6)]]'' adalah angka yang sangat ''komposit'' dan angka sempurna pertama.
 # ''[[6|Enam (6)]]'' adalah angka gabungan terkecil dan ''satu-satunya'' angka yang merupakan jumlah dan produk dari ''[[3|tiga (3)]]'' bilangan alami berturut-turut (''[[1]]'', ''[[2]]'', dan ''[[3]]'').
 # ''[[6|Enam (6)]]'' adalah bilangan bulat ''squarefree'' terkecil terkecil, dan dengan ekstensi, bilangan alami pertama dengan dua faktor prima yang berbeda (''[[2]]'' dan ''[[3]]'').
-Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari ''[[Implementasi#Skema|hexagonal]]'' dalam ''[[3|tiga (3)]]'' layar:
+Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari ''[[Programming#skema|hexagonal]]'' dalam ''[[3|tiga (3)]]'' layar:
 
-<br>[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 Penjumlahan node pada masing² layar akan menghasilkan ''[[3|tiga (3)]]'' angka yang kesemuanya merupakan ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]'':
 ```
@@ -174,9 +174,9 @@ Terlihat bahwa hasilnya tidak pernah habis dan merupakan bilangan berulang yang 
 
 Sekilas formasi ini seperti barisan angka di barcode:
 
-<br>[[Implementasi#model|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
+<br>[[Programming#model|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
 
-Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Implementasi#model|7:Primes(142857)]]'''''.
+Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#model|7:Primes(142857)]]'''''.
 
 Jadi seperti halnya ''[[6|angka enam (6)]]'' yang tidak menyertakan angka ''[[7|tujuh (7)]]'', maka angka ''[[7|tujuh (7)]]'' juga tidak pernah menyertakan ''[[6|angka enam (6)]]''.
 
@@ -185,7 +185,7 @@ Selain ''[[6|angka enam (6)]]'' maka angka ''[[7|tujuh (7)]]'' juga tidak menyer
 Mengapa seperti itu?<br>
 Ada apa dengan bilangan² ini? 
 
-Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[7]]'' dan ''[[139]]'' ini pada ''[[Attribute|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[7]]'' dan ''[[139]]'' ini pada ''[[Attribute|bagian terpisah]]''. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72891147-279fa380-3d46-11ea-9c58-5e27537cb7f1.jpg width=500>|https://ell.stackexchange.com/questions/115903/why-is-7-the-most-feared-number]]
 
@@ -216,7 +216,7 @@ Berdasarkan angka ''[[1729]]'' dari konfigurasi angka ''[[6|enam (6)]]'' seperti
 
 ```
 
-Untuk menjawabnya maka kita perlu suatu metoda yang dapat menyederhanakan persoalan sehingga memudahkan dalam [[Implementasi#pemrograman|proses pemrograman]] untuk mendapatkan solusi.
+Untuk menjawabnya maka kita perlu suatu metoda yang dapat menyederhanakan persoalan sehingga memudahkan dalam [[Programming#implementasi|proses pemrograman]] untuk mendapatkan solusi.
 
 Anda mungkin masih ingat ada beberapa bilangan yang jika habis dibagi oleh penjumlahan atau tambahkan angkanya maka bilangan itu merupakan faktor dari bilangan tersebut.
 
@@ -232,7 +232,7 @@ Hal ini juga berlaku untuk bilangan yang penjumlahan dari angkanya adalah ''[[9|
 
 Teori penyederhanaan seperti ini dikenal dalam dunia matematik sebagai ''[[digital root|https://en.wikipedia.org/wiki/Digital_root]]''.
 
-[[Implementasi#realisasi|<img src=https://user-images.githubusercontent.com/36441664/74062609-357d4600-4a21-11ea-8dff-a7b00d383a77.png width=400>]]
+[[Programming#realisasi|<img src=https://user-images.githubusercontent.com/36441664/74062609-357d4600-4a21-11ea-8dff-a7b00d383a77.png width=400>]]
 
 Bagaimana dengan ketiga faktor: ''[[7]]'', ''[[13]]'' dan ''[[19]]''?
 
@@ -332,13 +332,13 @@ Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau p
 
 Berikut angka ''[[11|sebelas (11)]]'' berjumlah ''[[4|empat (4)]]'' yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''.
 
-Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[11]]'' dan ''[[114]]'' ini pada ''[[Artifacts|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[11]]'' dan ''[[114]]'' ini pada ''[[Artifacts|bagian terpisah]]''. 
 
 ===Konsep===
 * [[Bermatematika: Bilangan Prima Kembar|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
 * [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
 
-Berdasarkan [[Implementasi#skema|skema]] dari [[Implementasi#pola|pola]] dan [[Implementasi#node|node]] seperti yang diuraikan di atas berikut ini kita bahas tentang rancangan dalam [[Implementasi#pemrograman|proses pemrograman]] dilihat dari segi [[Implementasi#logics|logics]] dan [[Implementasi#pattern|patternnya]].
+Berdasarkan [[Programming#skema|skema]] dari [[Programming#pola|pola]] dan [[Programming#node|node]] seperti yang diuraikan di atas berikut ini kita bahas tentang rancangan dalam [[Programming#implementasi|proses pemrograman]] dilihat dari segi [[Programming#logics|logics]] dan [[Programming#pattern|patternnya]].
 
 <br>Kita telah bahas bahwa kita akan mengambil ''[[6|enam (6)]]'' bilangan prima sebagai patokan yaitu:
 ```
@@ -355,7 +355,7 @@ Dalam dunia matematik pasangan bilangan seperti ini disebut dengan ''[[bilangan 
 
 Bilangan tersebut bisa Bisa dituliskan <code>p</code> dan <code>p+2</code>, keduanya merupakan bilangan prima dan mempunyai selisih ''[[2|dua (2)]]''.
 
-Oleh karenanya keenam bilangan prima yang kita ambil sebagai [[Implementasi#pemrograman|patokan proses pemrograman]] mempunyai karakter seperti berikut:
+Oleh karenanya keenam bilangan prima yang kita ambil sebagai [[Programming#implementasi|patokan proses pemrograman]] mempunyai karakter seperti berikut:
 
 # ada ''[[3|tiga (3)]]'' pasangan,
 # masing² pasangan mempunyai selisih angka ''[[2|dua (2)]]'',
@@ -367,9 +367,9 @@ Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil b
             └── 1 + 2 + 3
 
 ```
-Hal ini tentu bisa difungsikan kedalam bentuk [[Implementasi#pemrograman|pemrograman]], misalnya dalam bentuk penjumlahan untuk distribusi secara horizontal atau bentuk perkalian untuk distribusi vertikal.
+Hal ini tentu bisa difungsikan kedalam bentuk [[Programming#implementasi|pemrograman]], misalnya dalam bentuk penjumlahan untuk distribusi secara horizontal atau bentuk perkalian untuk distribusi vertikal.
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>]]
 
 Namun sebelum kita beranjak lebih jauh ada baiknya kita pelajari terlebih dahulu sifat dan karakter dari bilangan prima lainnya, apakah mereka juga mempunyai karakter khusus tersendiri.
 
@@ -440,7 +440,7 @@ Entah kebetulan atau tidak, ada begitu banyak korelasi dengan angka ''[[12|duabe
 ''<blockquote>The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12.</blockquote>''
 ''<blockquote>Exception to the prime position occur when prime interact with each other. The first exception (25) to the prime position is when 5 multiplies by itself or is squared. The second exception (35) is 5 interracting with 7. All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
 
-Hal ini sekaligus juga menunjukkan bahwa bilangan² prima yang mulanya acak namun kemudian menjadi konstan ini dapat [[Implementasi#pemrograman|direpresentasikan]] dengan bilangan prima kembar ''[[11]]'' dan ''[[13]]'' yang mengapit angka ''[[12]]'' sebagai titik tengahnya.
+Hal ini sekaligus juga menunjukkan bahwa bilangan² prima yang mulanya acak namun kemudian menjadi konstan ini dapat [[Programming#implementasi|direpresentasikan]] dengan bilangan prima kembar ''[[11]]'' dan ''[[13]]'' yang mengapit angka ''[[12]]'' sebagai titik tengahnya.
 
 Pada fenomena alam hal seperti ini dikenal dengan ''[[algoritma semut|https://id.wikipedia.org/wiki/Algoritme_semut]]''. 
 
@@ -456,7 +456,7 @@ Jika semut-semut lain menemukan jalur tersebut, mereka tidak akan bepergian deng
 
 Berikutnya kita akan coba telusuri tentang bagaimana penyebaran dari bilangan prima kembar dalam struktur project. 
 
-<br>[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/74103439-940c0680-4b7e-11ea-84a3-9cf0788a02d7.png width=300>]]
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74103439-940c0680-4b7e-11ea-84a3-9cf0788a02d7.png width=300>]]
 
 Sebelumnya sudah kita bahas bahwa jumlah node keseluruhan adalah ''[[1729]]'':
 ```
@@ -485,7 +485,7 @@ Selain tidak ada menyebut spesifik tentang  angka ''[[24|duapuluhempat (24)]]'',
 
 Jadi angka ''[[13]]'' tidak berada di ujung kanan, karena jika ''[[5]]'' ada di posisi pertama dan ''[[7]]'' di posisi kedua maka setelah ''[[5]]'', ''[[7]]'', ''[[11]]'' dan ''[[13]]'' masih ada ''[[2|dua (2)]]'' angka lagi yaitu ''[[17]]'' dan ''[[19]]''.
 
-Namun sejauh ini kita tidak mendapatkan hubungan angka ''[[24|duapuluhempat (24)]]'' dengan penjumlahan dari angka ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]''. Seharusnya dapat digunakan sebagai [[Implementasi#pemrograman|representasi]] dari bilangan prima kembar yang ada diantara node yang berjumlah ''[[1729]]''.
+Namun sejauh ini kita tidak mendapatkan hubungan angka ''[[24|duapuluhempat (24)]]'' dengan penjumlahan dari angka ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]''. Seharusnya dapat digunakan sebagai [[Programming#implementasi|representasi]] dari bilangan prima kembar yang ada diantara node yang berjumlah ''[[1729]]''.
 
 Sebagai contoh, kasus kita coba ambil bentuk penyebarannya seperti ini:
 
@@ -497,7 +497,7 @@ Sekarang kita coba bicara dengan ''[[hexagonal spiral|https://stackoverflow.com/
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif width=400>|https://oeis.org/A003215]]
 
-Bentuk ini pun tidak berhubungan, dia hanya menepatkan bilangan secara ''[[Implementasi#Skema|hexagonal]]'' dan menandai bilangan secara diagonal. 
+Bentuk ini pun tidak berhubungan, dia hanya menepatkan bilangan secara ''[[Programming#Skema|hexagonal]]'' dan menandai bilangan secara diagonal. 
 
 Sekarang kita coba ambil bentuk yang menempatkan bilangan prima secara ''hexagonal'':
 
@@ -574,19 +574,19 @@ Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'
 24 = 4 x 6 = 2 x 12
 ```
 
-Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[Implementasi#node|8:Primes(157248)]]'''''.
+Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[Programming#node|8:Primes(157248)]]'''''.
 
-Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[13]]'' dan ''[[248]]'' ini pada ''[[Method|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[13]]'' dan ''[[248]]'' ini pada ''[[Method|bagian terpisah]]''. 
 
 ===Realisasi===
 * [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
 * [[Six positive integers are terms of 5, 7, 11, 13, 17 and 19 respectively, how can the sum be 1729?|https://www.quora.com/Six-integer-numbers-are-using-5-7-11-13-17-and-19-respectively-how-can-the-sum-be-1729]]
 
-Berdasarkan [[Implementasi#konsep|konsep]] dari [[Implementasi#logics|logics]] dan [[Implementasi#pattern|pattern]] seperti yang diuraikan di atas berikut ini kita akan bahas tentang [[Implementasi#pemrograman|realisasi]] yang akan dikembangkan kedalam bentuk [[Implementasi#korelasi|korelasi]] guna mencapai hasil yang diinginkan ([[Implementasi#delivery|delivery]]).
+Berdasarkan [[Programming#konsep|konsep]] dari [[Programming#logics|logics]] dan [[Programming#pattern|pattern]] seperti yang diuraikan di atas berikut ini kita akan bahas tentang [[Programming#implementasi|realisasi]] yang akan dikembangkan kedalam bentuk [[Programming#korelasi|korelasi]] guna mencapai hasil yang diinginkan ([[Programming#delivery|delivery]]).
 
 <br>Dari pembahasan yang sudah disampaikan sebelumnya tentu Anda sedikit banyak sudah dapat menduga bahwa topik berikutnya adalah tentang ''[[3|tiga (3)]]'' angka lainnya yang belum tersentuh yaitu ''[[17|tujuhbelas (17)]]'', ''[[19|sembilan belas (19)]]'', dan ''[[5|lima (5)]]''.
 
-Pembahasan untuk angka ''[[17|tujuhbelas (17)]]'' terkait dengan angka ''[[8|delapan (8)]]'' sebagai penyebaran  ''[[Implementasi#pattern|formasi oktaf]]'' yang dibangun oleh angka ''[[24|duapuluhempat (24)]]'' yang berasal dari  penjumlahan dari angka ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]''.
+Pembahasan untuk angka ''[[17|tujuhbelas (17)]]'' terkait dengan angka ''[[8|delapan (8)]]'' sebagai penyebaran  ''[[Programming#pattern|formasi oktaf]]'' yang dibangun oleh angka ''[[24|duapuluhempat (24)]]'' yang berasal dari  penjumlahan dari angka ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]''.
 
 Angka ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' merupakan bilangan prima kembar yang berpasangan. Mereka mengapit angka ''[[18|delapanbelas (18)]]''. 
 
@@ -596,7 +596,7 @@ Angka ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' merupakan bil
 19 = 8th prime
 ```
 
-Itu sebabnya maka angka ''[[9|sembilan (9)]]'' memegang peranan yang ''[[Implementasi#delivery|signifikan]]''.
+Itu sebabnya maka angka ''[[9|sembilan (9)]]'' memegang peranan yang ''[[Programming#delivery|signifikan]]''.
 ```
 17 + 19 = 36
           └── 3 + 6 = 9
@@ -604,9 +604,9 @@ Itu sebabnya maka angka ''[[9|sembilan (9)]]'' memegang peranan yang ''[[Impleme
           └── 1 + 8 = 9
 ```
 
-Angka ''[[19|sembilanbelas (19)]]'' merupakan angka paling ujung dari ke ''[[6|enam (6)]]'' angka yang menjadi [[Implementasi#pemrograman|patokan]]. Karena ada di paling ujung maka sifatnya sudah barang tentu adalah sebagai pembatas. 
+Angka ''[[19|sembilanbelas (19)]]'' merupakan angka paling ujung dari ke ''[[6|enam (6)]]'' angka yang menjadi [[Programming#implementasi|patokan]]. Karena ada di paling ujung maka sifatnya sudah barang tentu adalah sebagai pembatas. 
 
-[[Implementasi#eksternal|<img src=https://user-images.githubusercontent.com/36441664/74212397-8d88a680-4cc6-11ea-9340-e971682da2e3.png>]]
+[[Programming#eksternal|<img src=https://user-images.githubusercontent.com/36441664/74212397-8d88a680-4cc6-11ea-9340-e971682da2e3.png>]]
 
 Sederhananya misalkan Anda menempatkan sesuatu di paling ujung dari suatu urusan atau suatu lokasi tentu maksudnya jika bukan sebagai batas maka paling banter adalah sebagai penjaga.
 
@@ -627,7 +627,7 @@ Angka ''[[5|lima (5)]]'' yang tersisa ini adalah pasangan bilangan prima kembar 
 
 Jadi dia adalah satu²nya angka yang berpasangan dengan ''[[2|dua (2)]]'' bilangan kembar lainnya yaitu ''[[3|tiga (3)]]'' dan ''[[7|tujuh (7)]]'' dimana angka ''[[7|tujuh (7)]]'' sendiri adalah representasi bilangan prima tak berbatas. 
 
-Uniknya angka ''[[5|lima (5)]]'' lebih dekat di kehidupan kita dibandingkan dengan ''[[6|enam (6)]]'' dan ''[[7|tujuh (7)]]''. Perhatikan bahwa jumlah jari itu ada ''[[5|lima (5)]]'' dimana masing² jari mempunyai karakter sendiri. Tidak homogen seperti halnya formasi ''[[Implementasi#Skema|hexagonal]]'' yang dibangun dari angka ''[[6|enam (6)]]''
+Uniknya angka ''[[5|lima (5)]]'' lebih dekat di kehidupan kita dibandingkan dengan ''[[6|enam (6)]]'' dan ''[[7|tujuh (7)]]''. Perhatikan bahwa jumlah jari itu ada ''[[5|lima (5)]]'' dimana masing² jari mempunyai karakter sendiri. Tidak homogen seperti halnya formasi ''[[Programming#skema|hexagonal]]'' yang dibangun dari angka ''[[6|enam (6)]]''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72318572-34315580-36cf-11ea-8de4-28e63d174cba.jpg width=300>|http://www.earth360.com/math-naturesnumbers.html]]
 
@@ -635,10 +635,10 @@ Dia juga yang membangun angka² berbasis 10 sebagai dasar semua bilangan yang di
 
 Bisa Anda bayangkan bila jumlah jari itu ada ''[[3|tiga (3)]]'' atau ''[[4|empat (4)]]'' atau ''[[6|enam (6)]]'' atau ''[[7|tujuh (7)]]'', tentu semua yang sudah kita bahas akan lain lagi ceritanya. 
 
-Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini boleh dikatakan sebagai patokan yang paling rumit. Itu sebabnya saya [[Implementasi#pemrograman|tempatkan]] setelah ke ''[[5|lima (5)]]'' angka lainnya dibahas.
+Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini boleh dikatakan sebagai patokan yang paling rumit. Itu sebabnya saya [[Programming#implementasi|tempatkan]] setelah ke ''[[5|lima (5)]]'' angka lainnya dibahas.
 
 ====Korelasi====
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
 
 ```
 17
@@ -681,16 +681,16 @@ Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini b
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>|https://en.wikipedia.org/wiki/12-hour_clock]]
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/74087101-db7d8e80-4abb-11ea-964d-edbb3e950777.png width=400>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74087101-db7d8e80-4abb-11ea-964d-edbb3e950777.png width=400>]]
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/74099029-a459bc80-4b51-11ea-9283-f123c890155e.png width=500>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74099029-a459bc80-4b51-11ea-9283-f123c890155e.png width=500>]]
 
-Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[17]]'' dan ''[[285]]'' ini pada ''[[Model|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[17]]'' dan ''[[285]]'' ini pada ''[[Model|bagian terpisah]]''. 
 
 ====Delivery====
 * [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=300>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=300>]]
 
 [[7|<img src=https://user-images.githubusercontent.com/36441664/74099990-20f19880-4b5c-11ea-88d1-2cc5dc231fe2.png width=300>]]
 
@@ -698,26 +698,26 @@ Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[17]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74100073-58ad1000-4b5d-11ea-93e0-adfeb9706e07.png width=350>|https://math.blogoverflow.com/2014/06/11/when-do-n-and-2n-have-the-same-decimal-digits/]]
 
-[[Implementasi#internal|<img src=https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif width=500>]]
+[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif width=500>]]
 
-[[Implementasi#internal|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
+[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
 
-[[Implementasi#internal|<img src=https://user-images.githubusercontent.com/36441664/74215277-1e657f00-4cd3-11ea-9124-56b2984f953e.png width=600>]]
+[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215277-1e657f00-4cd3-11ea-9124-56b2984f953e.png width=600>]]
 
-[[Implementasi#internal|<img src=https://user-images.githubusercontent.com/36441664/74215419-9c298a80-4cd3-11ea-8332-93c16aa0ec4d.png width=800>]]
+[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215419-9c298a80-4cd3-11ea-8332-93c16aa0ec4d.png width=800>]]
 
 ==Konfigurasi==
 * [[Pythagorean Right-Angled Triangles|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
-Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi yang sangat istimewa pada bilangan prima adalah juga relevan dalam [[Implementasi#pemrograman|proses pemrograman]] suatu project.
+Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi yang sangat istimewa pada bilangan prima adalah juga relevan dalam [[Programming#implementasi|proses pemrograman]] suatu project.
 
-<br>[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73038520-52dcdc80-3e85-11ea-95ed-91a6db884043.png width=300>|https://en.wikipedia.org/wiki/Golden_ratio]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72756291-4fd0ba80-3bff-11ea-96bc-3ccc02802fa3.png width=400>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/73032473-c4129480-3e71-11ea-9d2b-6aa717290f88.png>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73032473-c4129480-3e71-11ea-9d2b-6aa717290f88.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73028213-a809f580-3e67-11ea-9a78-1cd3dea71b33.gif width=500>|https://favpng.com/png_view/mathematics-ulam-spiral-prime-number-mathematics-png/tm44CnsK]]
 
@@ -725,7 +725,7 @@ Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi
 * [[Teori bilangan (Diktat Kuliah)|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
 * [[Introduction to Arithmetic Operations|https://courses.lumenlearning.com/boundless-algebra/chapter/introduction-to-arithmetic-operations/]]
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=200>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=200>]]
 
 [[7|<img src=https://user-images.githubusercontent.com/36441664/73952397-6e3df200-4931-11ea-9d1b-a714df736acc.png>]]
 
@@ -733,7 +733,7 @@ Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi
 * [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
 * [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/73961772-d267b280-493f-11ea-951a-65e19282ef97.png width=300>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73961772-d267b280-493f-11ea-951a-65e19282ef97.png width=300>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73066339-49c92b00-3ed8-11ea-9921-58ca64948007.png width=500>|https://www.picuki.com/tag/mdecmaths]]
 
@@ -753,7 +753,7 @@ Bilangan blok:
 [[<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png>|https://www.primesdemystified.com/twinprimes.html]]
 
 ====Hirarki====
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=300>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=300>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=500>|https://www.primesdemystified.com/]]
 
@@ -764,7 +764,7 @@ Bilangan blok:
 [[<img src=https://user-images.githubusercontent.com/36441664/73029570-5b73e980-3e6a-11ea-9ea5-8ae3872def18.jpg width=800>|https://www.primesdemystified.com/]]
 
 ===Metode===
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=200>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=200>]]
 
 ```
 1
@@ -798,13 +798,13 @@ Kubus Metatron adalah sosok geometris dua dimensi yang dibuat dari 13 lingkaran 
 
 Bentuknya 12 bola di sekitar 1, yang mencerminkan 12 jam dari sebuah jam
 
-* 6 lingkaran ditempatkan dalam pola [[Implementasi#Skema|hexagonal]] di sekitar lingkaran pusat 
+* 6 lingkaran ditempatkan dalam pola [[Programming#skema|hexagonal]] di sekitar lingkaran pusat 
 * 6 lebih memanjang sepanjang garis radial yang sama. 
 
 ====Proses====
 * [[29 Replicant Factorizations|https://www.primesdemystified.com/countingprimes.html]]
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>]]
 
 ```
 48
@@ -833,9 +833,9 @@ Color 6:  6, 12, 18, 24, 30, 36, 42, 48
 
 ====Matriks====
 * [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=300>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=300>]]
 
-Jadi dalam proses [[Implementasi#pemrograman|pemrograman]] ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
+Jadi dalam proses [[Programming#implementasi|pemrograman]] ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
 
 Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
 
@@ -902,7 +902,7 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 [[<img src=https://user-images.githubusercontent.com/36441664/72744772-cb6f3f00-3be0-11ea-8972-7937037469d9.jpg width=300>|https://id.pinterest.com/khinen47/mystical-numbers/]]
 
 ===Interaksi===
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/73923132-f05ff380-48fc-11ea-8b98-a6a3a727f26e.png>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73923132-f05ff380-48fc-11ea-8b98-a6a3a727f26e.png>]]
 
 ```
 1729
@@ -920,7 +920,7 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 * [[The Mystery of The Tesla Hoax|https://www.conquermaths.com/news/post/index/395/The-Mystery-of-The-Tesla-Hoax]]
 * [[Why did Tesla say that 3,6,9 was the key to the universe?|https://blog.world-mysteries.com/science/why-did-tesla-say-that-369-was-the-key-to-the-universe/]]
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72823430-49494e00-3ca6-11ea-93d0-9cc2be10a1be.jpg width=300>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72823430-49494e00-3ca6-11ea-93d0-9cc2be10a1be.jpg width=300>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>|https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
 ```
@@ -970,7 +970,7 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 ====Eksternal====
 * [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
 ```
 13
 │
@@ -1031,7 +1031,7 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 
 [[<img src=https://chetabahana.github.io/images/skema/flowchart.png>|https://oeis.org/A003215]]
 
-Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[19]]'' dan ''[[157]]'' ini pada ''[[Track|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[19]]'' dan ''[[157]]'' ini pada ''[[Track|bagian terpisah]]''. 
 
 ==Pengembangan==
 * [[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/questions/15082/what-does-5-and-3-mean-in-dna-and-rna-strands]]
@@ -1049,7 +1049,7 @@ Untuk implementasi dari kaidah proses kita bisa visualisasikan dalam bentuk ''Di
 [[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=800|https://en.wikipedia.org/wiki/DNA>]]
 
 ===Target===
-Sebelumnya kita sudah bahas tentang urutan ''[[Implementasi#metode|P(124875)]]'' pada kaidah ''vortex''. 
+Sebelumnya kita sudah bahas tentang urutan ''[[Programming#metode|P(124875)]]'' pada kaidah ''vortex''. 
 
 Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'': 
 
@@ -1117,15 +1117,15 @@ Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka
 
 ```
 
-Jadi tidak seperti halnya formasi ''[[Implementasi#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Implementasi#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Implementasi#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
+Jadi tidak seperti halnya formasi ''[[Programming#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
 
-Konsekuensi nya ''[[Implementasi#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
+Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
 
-Mengingat sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''[[Implementasi#Skema|hexagonal]]'' dari angka ''[[6|enam (6)]]'' maka lebih tepat jika disebut sebagai ''[[Implementasi#pemrograman|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
+Mengingat sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''[[Programming#skema|hexagonal]]'' dari angka ''[[6|enam (6)]]'' maka lebih tepat jika disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
 
 [[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png>]]
 
-Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Implementasi#metode|6:Primes(124875)]]'''''.
+Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
 
 Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
 
@@ -1144,7 +1144,7 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73878876-f8cd1580-488d-11ea-8b41-0671f71cffb7.png width=500>|https://www.picuki.com/tag/mdecmaths]]
 
-Kita akan bahas [[Implementasi#pemrograman|algoritma dasar]] dari angka ''[[5]]'' dan ''[[786]]'' ini pada ''[[Trace|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[5]]'' dan ''[[786]]'' ini pada ''[[Trace|bagian terpisah]]''. 
 
 ====Identifikasi====
 * [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
@@ -1256,7 +1256,7 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 ====Faktorisasi====
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
 ```
 1:1:0 - Arsitektur ... 7:Primes(142857)
 1:2:1 -- Skema ... (6)
@@ -1297,11 +1297,11 @@ Sifat khusus dari ''[[6|angka enam (6)]]'':
 ```
 6 = 1 x 2 x 3 = 1 + 2 + 3
 ```
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 [[Reaksi berantai polimerase|https://id.wikipedia.org/wiki/Reaksi_berantai_polimerase]]
 
-[[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=300>]]
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=300>]]
 ```
 layer 1 ... 3:1:0
 └── layer 2 ... 3:2:2, 3:3:3, 3:3:5, 3:4:6, 3:4:8, 3:4:9
@@ -1348,15 +1348,15 @@ layers 123 + layers 34 =
 
 ====Regenerasi====
 * [[Bits of DNA pascals-triangle|https://liorpachter.wordpress.com/tag/pascals-triangle/]]
-[[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
 [[Algoritma Needleman–Wunsch|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]]
 
-[[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>]]
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>]]
 
-[[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74367089-d98d3580-4e03-11ea-83e6-ca8aa6ad4a09.png>]]
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74367089-d98d3580-4e03-11ea-83e6-ca8aa6ad4a09.png>]]
 ```
 (1-2): 139 (3 layers)
 (8-7): 114 + 285 = 399 (4 layers)
@@ -1381,13 +1381,13 @@ Sebagian besar dari paparan ini bukan buah hasil dari pikiran saya melainkan kum
 
 Tidak tertutup kemungkinan bahwa masih begitu banyak karakteristik khusus dari angka² ini yang belum terpetakan atau bahkan bisa jadi memang belum terungkap oleh para ilmuwan sekalipun.
 
-Namun setidaknya sudah bisa kita jadikan sebagai ''[[Implementasi#pemrograman|dasar pemrograman]]''. 
+Namun setidaknya sudah bisa kita jadikan sebagai ''[[Programming#implementasi|dasar pemrograman]]''. 
 
 [[<img src="https://user-images.githubusercontent.com/36441664/72535094-8d091580-38aa-11ea-88dc-f16aa199f0fb.png" width=250>|https://chetabahana.github.io/flowchart#demo2]]
 
-Dengan penetapan pada ''[[Implementasi#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Implementasi#pemrograman|pemrograman]].
+Dengan penetapan pada ''[[Programming#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Programming#implementasi|pemrograman]].
 
-Yang dimaksud dengan ''kaidah'' dalam project ini adalah [[Implementasi#penelusuran|susunan instruksi]] yang diuraikan dari yang kita pakai untuk menyusun ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]'' kedalam [[Bagan-Json|bagan]] dan [[Tipe-Diagram|diagram]]. 
+Yang dimaksud dengan ''kaidah'' dalam project ini adalah [[Programming#penelusuran|susunan instruksi]] yang diuraikan dari yang kita pakai untuk menyusun ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]'' kedalam [[Bagan-Json|bagan]] dan [[Tipe-Diagram|diagram]]. 
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg width=500>|https://oeis.org/A003215]]
 
@@ -1403,7 +1403,7 @@ Pengujian yang sudah dilakukan adalah seperti ini:
 
 Hal ini memberikan kesimpulan bahwa secanggih apapun suatu komputer yang sudah dan akan dibuat oleh manusia maka dia pasti dibatasi. 
 
-Ada titik² tertentu dimana suatu proses perhitungan atau [[Implementasi#pemrograman|proses pemrograman]] tidak akan pernah bisa selesai jika tidak dilakukan pembatasan yang disepakati bersama.
+Ada titik² tertentu dimana suatu proses perhitungan atau [[Programming#implementasi|proses pemrograman]] tidak akan pernah bisa selesai jika tidak dilakukan pembatasan yang disepakati bersama.
 
 ====Penelusuran====
 Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
@@ -1425,7 +1425,7 @@ dan dari semua tahapannya, maka jumlah dari formasi, bentuk, juga prosesnya dido
 
 [[Akun-Personal|<img src=https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png>]]
 
-Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. Anda bisa bayangkan bila keistimewaan bilangan² ini bisa Anda terapkan sampai formasi detil disemua bagian project.
+Dalam [[Programming#implementasi|proses pemrograman]] ini kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. Anda bisa bayangkan bila keistimewaan bilangan² ini bisa Anda terapkan sampai formasi detil disemua bagian project.
 
 ```
 6 Primes: (5,7), (11,13), (17,19)
@@ -1445,18 +1445,18 @@ Maka bukan hanya akan didapatkan suatu harmonisasi yang sempurna melainkan juga 
 
 Dari konsep implementasi ''kecerdasan'' inilah maka project ini lahir. 
 
-====Pemrograman====
+====Implementasi====
 * [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
 
-Berdasarkan penjelasan tentang [[Implementasi#penelusuran|penelusuran]] yang sudah dipaparkan maka secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' dapat diuraikan seperti berikut:
+Berdasarkan penjelasan tentang [[Programming#penelusuran|penelusuran]] yang sudah dipaparkan maka secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' dapat diuraikan seperti berikut:
 
 <br>Struktur utama:
 
-[[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
 diproses oleh '''''[[2|dua (2)]]''''' siklus:
 
-[[Implementasi#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
+[[Programming#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
 
 terbentuk dari '''''[[3|tiga (3)]]''''' formasi:
 
@@ -1492,13 +1492,13 @@ Detilnya bisa Anda ikuti di halaman² dengan tautan sesuai tabel berikut ini:
 <tr><th rowspan="3">Object</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
 <tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">&nbsp;Input&nbsp;</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
 <tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
-<tr align="center"><td align="left">[[Attribute]]</td><td align="left">[[Flowchart]]</td><td>[[6]]</td><td>[[Implementasi#pola|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#struktur|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=50>]]</td><td>[[7]]</td><td>'''''[[139]]'''''</td></tr>
-<tr align="center"><td align="left">[[Artifacts]]</td><td align="left">[[Sequence]]</td><td>[[7]]</td><td>[[Implementasi#struktur|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#model|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=50>]]</td><td>[[11]]<td>'''''[[248]]'''''</td></td></tr>
-<tr align="center"><td align="left">[[Method]]</td><td align="left">[[Grammar]]</td><td>[[8]]</td><td>[[Implementasi#pattern|<img src=https://user-images.githubusercontent.com/36441664/74103439-940c0680-4b7e-11ea-84a3-9cf0788a02d7.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#proses|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=50>]]</td><td>[[13]]</td><td>'''''[[114]]'''''</td></tr>
-<tr align="center"><td align="left">[[Model]]</td><td align="left">[[Channel]]</td><td>[[9]]</td><td>[[Implementasi#korelasi|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#matriks|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=50>]]</td><td>[[17]]</td><td>'''''[[157]]'''''</td></tr>
-<tr align="center"><td align="left">[[Track]]</td><td align="left">[[Route]]</td><td>[[10]]</td><td>[[Implementasi#delivery|<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#eksternal|<img src=https://user-images.githubusercontent.com/36441664/74092091-37630a00-4af2-11ea-9db7-a3dee01764cf.png width=50>]]</td><td>[[19]]</td><td>'''''[[786]]'''''</td></tr>
-<tr align="center"><td align="left">[[Trace]]</td><td align="left">[[Tree]]</td><td>[[11]]</td><td>[[Implementasi#hirarki|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Implementasi#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/72662977-e6468580-3a1f-11ea-8a11-5f9c5cabcc8e.gif width=50>]]</td><td>[[5]]</td><td>'''''[[285]]'''''</td></tr>
-<tr align="center"><th colspan="2">Sum</th><th>51</th><th>[[Implementasi#skema|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=50>]]</th><th>-</th><th>-</th><th>-</th><th>-</th><th>-</th><th>-</th><th>[[Implementasi#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif width=50>]]</th><th>72</th><th>'''''[[1729]]'''''</th></tr>
+<tr align="center"><td align="left">[[Attribute]]</td><td align="left">[[Flowchart]]</td><td>[[6]]</td><td>[[Programming#pola|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#struktur|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=50>]]</td><td>[[7]]</td><td>'''''[[139]]'''''</td></tr>
+<tr align="center"><td align="left">[[Artifacts]]</td><td align="left">[[Sequence]]</td><td>[[7]]</td><td>[[Programming#struktur|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#model|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=50>]]</td><td>[[11]]<td>'''''[[248]]'''''</td></td></tr>
+<tr align="center"><td align="left">[[Method]]</td><td align="left">[[Grammar]]</td><td>[[8]]</td><td>[[Programming#pattern|<img src=https://user-images.githubusercontent.com/36441664/74103439-940c0680-4b7e-11ea-84a3-9cf0788a02d7.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#proses|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=50>]]</td><td>[[13]]</td><td>'''''[[114]]'''''</td></tr>
+<tr align="center"><td align="left">[[Model]]</td><td align="left">[[Channel]]</td><td>[[9]]</td><td>[[Programming#korelasi|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#matriks|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=50>]]</td><td>[[17]]</td><td>'''''[[157]]'''''</td></tr>
+<tr align="center"><td align="left">[[Track]]</td><td align="left">[[Route]]</td><td>[[10]]</td><td>[[Programming#delivery|<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#eksternal|<img src=https://user-images.githubusercontent.com/36441664/74092091-37630a00-4af2-11ea-9db7-a3dee01764cf.png width=50>]]</td><td>[[19]]</td><td>'''''[[786]]'''''</td></tr>
+<tr align="center"><td align="left">[[Trace]]</td><td align="left">[[Tree]]</td><td>[[11]]</td><td>[[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/72662977-e6468580-3a1f-11ea-8a11-5f9c5cabcc8e.gif width=50>]]</td><td>[[5]]</td><td>'''''[[285]]'''''</td></tr>
+<tr align="center"><th colspan="2">Sum</th><th>51</th><th>[[Programming#skema|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=50>]]</th><th>-</th><th>-</th><th>-</th><th>-</th><th>-</th><th>-</th><th>[[Programming#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif width=50>]]</th><th>72</th><th>'''''[[1729]]'''''</th></tr>
 </table>
 
 Anda sudah berada di bagian ahir dari pemaparan yang panjang ini. Jika anda masih ingin lanjut pada sesi berikut maka sudah saya buatkan tabulasinya seperti di atas.. 
