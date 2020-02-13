@@ -1347,9 +1347,11 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 ====Regenerasi====
 * [[Bits of DNA pascals-triangle|https://liorpachter.wordpress.com/tag/pascals-triangle/]]
-[[Algoritma Needleman–Wunsch|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]]
-
 [[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+[[Algoritma Needleman–Wunsch|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]]
 
 [[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>]]
 
@@ -1360,8 +1362,6 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 (2-4-8): 139 + 248 + 399 = 786 (6 layers)
 (1-5-7): 786 + 157 + 786 = 1729 (6 layers)
 ```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
 [[1729|<img src=https://user-images.githubusercontent.com/36441664/74408159-433e2b80-4e66-11ea-9fd5-db2dcbf0f9af.png>]]
 
@@ -1407,16 +1407,6 @@ Ada titik² tertentu dimana suatu proses perhitungan atau [[Implementasi#pemrogr
 ====Penelusuran====
 Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
 
-```
-6 Primes: (5,7), (11,13), (17,19)
-
-5: 7 → 8 → 6 ≡ 786 ᵾ 19
-7: 1 → 5 → 7 ≡ 157 ᵾ 17
-11: 11 → 4 ≡ 114 ᵾ 13
-13: 24 → 8 ≡ 248 ᵾ 11
-17: 13 → 9 ≡ 139 ᵾ 7
-19: 28 → 5 ≡ 285 ᵾ 5
-```
 Anda sudah mengikuti bahwasanya begitu banyak korelasi yang dapat diungkap dengan hanya melakukan pembedahan dari angka '''''[[1729]]'''''. 
 
 ```
@@ -1436,9 +1426,19 @@ dan dari semua tahapannya, maka jumlah dari formasi, bentuk, juga prosesnya dido
 
 Dalam [[Implementasi#pemrograman|proses pemrograman]] ini kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. Anda bisa bayangkan bila keistimewaan bilangan² ini bisa Anda terapkan sampai formasi detil disemua bagian project.
 
+```
+6 Primes: (5,7), (11,13), (17,19)
+
+5: 7 → 8 → 6 ≡ 786 ᵾ 19
+7: 1 → 5 → 7 ≡ 157 ᵾ 17
+11: 11 → 4 ≡ 114 ᵾ 13
+13: 24 → 8 ≡ 248 ᵾ 11
+17: 13 → 9 ≡ 139 ᵾ 7
+19: 28 → 5 ≡ 285 ᵾ 5
+```
 Sepanjang ''[[kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dari karakteristiknya sudah di kelola secara benar maka komputer akan sangat membantu untuk [[Project-Online#metoda|mengembangkan]] detil dari [[konsep|https://marketleader.github.io/]] ke arah yang lebih akurat lagi. 
 
-[[Tipe-Diagram#akurasi|<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>]]
+<br>[[Tipe-Diagram#akurasi|<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>]]
 
 Maka bukan hanya akan didapatkan suatu harmonisasi yang sempurna melainkan juga tidak tertutup kemungkinannya untuk membentuk suatu ''[[Project-Online|kecerdasan]]'' yang bisa mengatur atau bahkan menelusuri dan mengungkap hal yang baru yang belum pernah ditemukan. 
 
