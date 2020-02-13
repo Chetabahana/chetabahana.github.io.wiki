@@ -1211,9 +1211,8 @@ layers 34:
 66 + 102 =
 168
 ```
-[[Reaksi berantai polimerase|https://id.wikipedia.org/wiki/Reaksi_berantai_polimerase]]
-
-[[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=300>]]
+===Validasi===
+[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
 ```
 1:1:0 - Arsitektur ... 7:Primes(142857)
 1:2:1 -- Skema ... (6)
@@ -1249,8 +1248,6 @@ layers 34:
 3:4:9 --- Pemrograman ... 1729
 ```
 
-[[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
-
 Sifat khusus dari ''[[6|angka enam (6)]]'':
 
 ```
@@ -1258,6 +1255,9 @@ Sifat khusus dari ''[[6|angka enam (6)]]'':
 ```
 [[Implementasi#pemrograman|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
+[[Reaksi berantai polimerase|https://id.wikipedia.org/wiki/Reaksi_berantai_polimerase]]
+
+[[Implementasi#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=300>]]
 ```
 layer 1 ... 3:1:0
 └── layer 2 ... 3:2:2, 3:3:3, 3:3:5, 3:4:6, 3:4:8, 3:4:9
@@ -1274,10 +1274,12 @@ layer 1 ... 3:1:0
                     1:4:9 ... 40 + 10 = 50
                     2:4:9 ... 3 + 7 + 13 + 17 = 10 + 30 = 40
 ```
+[[<img src=https://user-images.githubusercontent.com/36441664/72317966-85d8e080-36cd-11ea-8046-7b4e68c031d9.png>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
 
 ```
 layers 123:
-31 + 31 + 208 + 208 + 40 + 10 + 50 + 40=
+31 + 31 + 208 + 208 + 40 + 10 + 50 + 40 =
 31 + 248 + 10 + 31 + 248 + 50 =
 279 + 10 + 279 + 50
 289 + 329 = 
@@ -1297,19 +1299,6 @@ layers 123 + layers 34 =
     └── 8:Primes(157248)
         └── 6:Primes(124875)
 ```
-===Validasi===
-```
-6 Primes: (5,7), (11,13), (17,19)
-
-5: 7 → 8 → 6 ≡ 786 ᵾ 19
-7: 1 → 5 → 7 ≡ 157 ᵾ 17
-11: 11 → 4 ≡ 114 ᵾ 13
-13: 24 → 8 ≡ 248 ᵾ 11
-17: 13 → 9 ≡ 139 ᵾ 7
-19: 28 → 5 ≡ 285 ᵾ 5
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72317966-85d8e080-36cd-11ea-8046-7b4e68c031d9.png>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
 ====Faktorisasi====
 * [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
 ```
@@ -1411,7 +1400,24 @@ Ada titik² tertentu dimana suatu proses perhitungan atau [[Implementasi#pemrogr
 ====Penelusuran====
 Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
 
+```
+6 Primes: (5,7), (11,13), (17,19)
+
+5: 7 → 8 → 6 ≡ 786 ᵾ 19
+7: 1 → 5 → 7 ≡ 157 ᵾ 17
+11: 11 → 4 ≡ 114 ᵾ 13
+13: 24 → 8 ≡ 248 ᵾ 11
+17: 13 → 9 ≡ 139 ᵾ 7
+19: 28 → 5 ≡ 285 ᵾ 5
+```
 Anda sudah mengikuti bahwasanya begitu banyak korelasi yang dapat diungkap dengan hanya melakukan pembedahan dari angka '''''[[1729]]'''''. 
+
+```
+(1-2): 139 (3 layers)
+(8-7): 114 + 285 = 399 (4 layers)
+(2-4-8): 139 + 248 + 399 = 786 (6 layers)
+(1-5-7): 786 + 157 + 786 = 1729 (6 layers)
+```
 
 Jadi jika saya boleh merevisi ''[[12#khusus|kalimat misteri]]'' maka saya akan menyatakan seperti ini:
 
