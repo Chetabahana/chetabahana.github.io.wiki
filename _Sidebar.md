@@ -60,7 +60,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Channel]]
       * [[Route]]
       * [[Tree]]
-* [[Implementasi]]
+* [[Programming]]
     * [[Attribute]]
     * [[Artifacts]]
     * [[Method]]
