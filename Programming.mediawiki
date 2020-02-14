@@ -1404,11 +1404,16 @@ layers 123 + layers 34 =
 └── 7:Primes(142857)
     └── 8:Primes(157248)
         └── 6:Primes(124875)
+
+(5-7) » 139
+(2-4-8) » 786
+(8-7) » 8/7 = 1.14285... 114 & 285
+(1-5-7) » ?
 ```
 
 [[248|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=300>]]
 ```
-3 » (1-2): 139 (3 layers)
+3 » (1-7): 139 (3 layers)
 7 » (8-7): 114 + 285 = 399 (4 layers)
 13 » (2-4-8): 139 + 248 + 399 = 786 (6 layers)
 19 » (1-5-7): 786 + 157 + 786 = 1729 (6 layers)
@@ -1464,7 +1469,7 @@ Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa memb
 Anda sudah mengikuti bahwasanya begitu banyak korelasi yang dapat diungkap dengan hanya melakukan pembedahan dari angka '''''[[1729]]'''''. 
 
 ```
-(1-2): 139 (3 layers)
+(5-7): 139 (3 layers)
 (8-7): 114 + 285 = 399 (4 layers)
 (2-4-8): 139 + 248 + 399 = 786 (6 layers)
 (1-5-7): 786 + 157 + 786 = 1729 (6 layers)
@@ -1517,11 +1522,10 @@ terbentuk dari '''''[[3|tiga (3)]]''''' formasi:
 7:Primes(142857)
 └── 8:Primes(157248)
     └── 6:Primes(124875)
-
 ```
 masing² terdiri dari '''''[[4|empat (4)]]''''' grup:
 ```
-3: (1-2) ... 139
+3: (5-7) ... 139
 7: (8-7) ... 114 + 285 = 399
 13: (2-4-8) ... 139 + 248 + 399 = 786
 19: (1-5-7) ... 786 + 157 + 786 = 1729
