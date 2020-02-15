@@ -1541,6 +1541,18 @@ Ada titik² tertentu dimana suatu proses perhitungan atau [[Programming#implemen
 ====Penelusuran====
 Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
 
+Dalam [[Programming#implementasi|proses pemrograman]] kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. Anda bisa bayangkan bila keistimewaan bilangan² ini bisa Anda terapkan sampai formasi detil disemua bagian project.
+
+```
+6 Primes: (5,7), (11,13), (17,19)
+
+5: 7 - 8 - 6 = 786 » 19
+7: 1 - 5 - 7 = 157 » 17
+11: 11 - 4 = 114 » 13
+13: 24 - 8 = 248 » 11
+17: 13 - 9 = 139 » 7
+19: 28 - 5 = 285 » 5
+```
 Anda sudah mengikuti bahwasanya begitu banyak korelasi yang dapat diungkap dengan hanya melakukan pembedahan dari angka '''''[[1729]]'''''. 
 
 ```
@@ -1573,19 +1585,6 @@ curl --request POST \
   --header 'content-type: application/json' \
   --header 'x-github-otp: OTP' \
   --data '{"scopes": ["public_repo"], "note": "test"}'
-```
-
-Dalam [[Programming#implementasi|proses pemrograman]] ini kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. Anda bisa bayangkan bila keistimewaan bilangan² ini bisa Anda terapkan sampai formasi detil disemua bagian project.
-
-```
-6 Primes: (5,7), (11,13), (17,19)
-
-5: 7 - 8 - 6 = 786 » 19
-7: 1 - 5 - 7 = 157 » 17
-11: 11 - 4 = 114 » 13
-13: 24 - 8 = 248 » 11
-17: 13 - 9 = 139 » 7
-19: 28 - 5 = 285 » 5
 ```
 Sepanjang ''[[kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dari karakteristiknya sudah di kelola secara benar maka komputer akan sangat membantu untuk [[Project-Online#metoda|mengembangkan]] detil dari [[konsep|https://marketleader.github.io/]] ke arah yang lebih akurat lagi. 
 
