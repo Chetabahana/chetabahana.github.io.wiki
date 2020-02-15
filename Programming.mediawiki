@@ -1379,6 +1379,8 @@ layer 1 ... 3:1:0
 
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74367089-d98d3580-4e03-11ea-83e6-ca8aa6ad4a09.png>]]
 
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459606-2c2b2800-4ebe-11ea-99fe-586190ab5031.png width=600>]]
+
 ```
 5 layers:
 (2, 3), (3, 5), (5, 7), (11, 13), (17, 19)
@@ -1404,8 +1406,6 @@ layer 1 ... 3:1:0
                     3:4:8 - 2:4:9 ... 40 + 10 = 50
                     3:4:8 - 1:4:9 ... (3,7), (13,17) » 10 + 30 = 40
 ```
-[[168|<img src=https://user-images.githubusercontent.com/36441664/74459606-2c2b2800-4ebe-11ea-99fe-586190ab5031.png width=600>]]
-
 [[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=400>]]
 
 ```
@@ -1468,7 +1468,11 @@ Formasi (1-5-7) » ?
 
 
 ```
-Formasi (2-4-8) » 786
+XY + XX
+XY = XX + f(X)
+XY + XX = XX + f(X) + XX
+
+Formasi (2-4-8) » 786 = XX
 Formasi (1-5-7) » 786 + 157 + 786 
 ```
 
@@ -1483,7 +1487,6 @@ Formasi (1-5-7) » 786 + 157 + 786
 [[1729|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
 [[1729|<img src=https://user-images.githubusercontent.com/36441664/74408159-433e2b80-4e66-11ea-9fd5-db2dcbf0f9af.png width=200>]]
-
 
 ===Algoritma===
 * [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
