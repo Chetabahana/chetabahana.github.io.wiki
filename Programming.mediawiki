@@ -1367,6 +1367,35 @@ layer 1 ... 3:1:0
     │           3:4:8 ... (3,7), (13,17) » 10 + 30 = 40
     │           3:4:9 ... (13,17), (11,19) » 30 + 30 = 60
     └── layer 3 ... 3:4:6 - 2:2:2 ... 1
+                    3:3:5 - 2:3:3 ... (11,19) » 30
+                    3:3:3 - 2:3:5 ... 60 + 40 + 100 = 200
+                    3:2:2 - 2:4:6 ... (1,7) » 8
+                    3:4:9 - 2:4:8 ... (3,7), (11,19) » 10 + 30 = 40
+                    3:4:8 - 2:4:9 ... 40 + 10 = 50
+```
+[[Algoritma Needleman–Wunsch|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]]
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>]]
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74367089-d98d3580-4e03-11ea-83e6-ca8aa6ad4a09.png>]]
+
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459606-2c2b2800-4ebe-11ea-99fe-586190ab5031.png width=600>]]
+
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=400>]]
+
+```
+5 layers:
+(2, 3), (3, 5), (5, 7), (11, 13), (17, 19)
+
+layer 1 ... 3:1:0
+│
+└── layer 2 ... 3:2:2 ... 5 
+    │           3:3:3 ... (5,7), (7,11) » 12 + 18 = 30
+    │           3:3:5 ... (13,17) » 30 
+    │           3:4:6 ... 1 
+    │           3:4:8 ... (3,7), (13,17) » 10 + 30 = 40
+    │           3:4:9 ... (13,17), (11,19) » 30 + 30 = 60
+    └── layer 3 ... 3:4:6 - 2:2:2 ... 1
                     3:4:6 - 1:2:2 ... 1
                     3:3:5 - 2:3:3 ... (11,19) » 30
                     3:3:5 - 1:3:3 ... (13,17) » = 30
@@ -1379,8 +1408,6 @@ layer 1 ... 3:1:0
                     3:4:8 - 2:4:9 ... 40 + 10 = 50
                     3:4:8 - 1:4:9 ... (3,7), (13,17) » 10 + 30 = 40
 ```
-[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=400>]]
-
 ```
 layers 123:
 31 + 31 + 208 + 208 + 40 + 10 + 50 + 40 =
@@ -1417,14 +1444,6 @@ layers 123 + layers 34 =
 [[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=400>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-[[Algoritma Needleman–Wunsch|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]]
-
-[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>]]
-
-[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74367089-d98d3580-4e03-11ea-83e6-ca8aa6ad4a09.png>]]
-
-[[168|<img src=https://user-images.githubusercontent.com/36441664/74459606-2c2b2800-4ebe-11ea-99fe-586190ab5031.png width=600>]]
 
 Berikutnya kita lihat lagi ''[[12#khusus|peta composite & prime]]''.<br>
 Entah kebetulan atau tidak, ada begitu banyak korelasi dengan angka ''[[12|duabelas (12)]]'':  
