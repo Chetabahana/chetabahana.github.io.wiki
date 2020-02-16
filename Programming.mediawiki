@@ -314,10 +314,10 @@ Oleh karenanya kita tentukan bilangan² yang akan kita ambil sebagai patokan seb
 Hasilnya dapat diuraikan seperti ini:
 
 ```
-True Primes:
+Grab Primes:
 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, etc.
 
-6 True Primes:
+True Primes:
 5, 7, 11, 13, 17, 19 = Primes(572481) = Primes(157248)
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/74104225-1697c480-4b85-11ea-8819-870981638baf.png width=300>|http://vbm369.ning.com/forum/topics/toroidal-movement-of-primes?id=3514905%3ATopic%3A5923&page=3]]
@@ -342,7 +342,7 @@ Berdasarkan [[Programming#skema|skema]] dari [[Programming#pola|pola]] dan [[Pro
 
 <br>Kita telah bahas bahwa kita akan mengambil ''[[6|enam (6)]]'' bilangan prima sebagai patokan yaitu:
 ```
-6 True Primes:
+True Primes:
 5, 7, 11, 13, 17, 19 = Primes(157248) 
 ```
 Jika kita telusuri korelasi di antara ke ''[[6|enam (6)]]'' bilangan ini akan terlihat kesamaan sifat dimana mereka merupakan ''[[3|tiga (3)]]'' pasang bilangan dengan selisih angka ''[[2|dua (2)]]'':
@@ -1262,8 +1262,8 @@ Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tuju
 └── 8:Primes(157248)
     └── 6:Primes(124875)
 
-True Primes:
-(5,7), (11,13), (17,19)= 5-7:Terms
+Twin Primes:
+(5,7), (11,13), (17,19) = 5-7:Terms
 (19, 17, 12, 11, 19, 18, 43) ∑Terms = 139
 
 Pair Primes:
@@ -1526,9 +1526,9 @@ Formasi (1-5-7) » R = 786 + 157 + 786
 * [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
 * [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
 
-Sampai pada tahap ini semua angka patokan sudah selesai kita bahas.
+Sampai pada tahap ini semua angka ''True Primes'' sudah selesai kita bahas.
 ```
-6 True Primes:
+True Primes:
 5, 7, 11, 13, 17, 19
 ```
 Sebagian besar dari paparan ini bukan buah hasil dari pikiran saya melainkan kumpulan sana-sini dari apa yang sudah dipublikasikan di [[dunia internet]].
@@ -1590,7 +1590,8 @@ Dari semua tahapannya, maka jumlah dari formasi, bentuk, juga prosesnya didomina
 Dalam [[Programming#implementasi|proses pemrograman]] kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. Anda bisa bayangkan bila keistimewaan bilangan² ini bisa Anda terapkan sampai formasi detil disemua bagian project.
 
 ```
-6 Primes: (5,7), (11,13), (17,19)
+Twin Primes: 
+(5,7), (11,13), (17,19)
 
 5: 7 - 8 - 6 = 786 » 19
 7: 1 - 5 - 7 = 157 » 17
@@ -1636,6 +1637,7 @@ diproses oleh '''''[[2|dua (2)]]''''' siklus:
 terbentuk dari '''''[[3|tiga (3)]]''''' formasi:
 
 ```
+786:Terms
 7:Primes(142857)
 └── 8:Primes(157248)
     └── 6:Primes(124875)
@@ -1650,7 +1652,8 @@ masing² terdiri dari '''''[[4|empat (4)]]''''' grup:
 
 dan diterapkan dalam '''''[[6|enam (6)]]''''' tahap:
 ```
-6 Primes: (5,7), (11,13), (17,19)
+Twin Primes: 
+(5,7), (11,13), (17,19)
 
 5: 7 - 8 - 6 = 786 » 19
 7: 1 - 5 - 7 = 157 » 17
