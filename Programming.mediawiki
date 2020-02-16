@@ -1252,6 +1252,22 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 ====Faktorisasi====
 * [[How can we get 168 + 618 = 786 using the following numbers: 3, 7, 13, and 19?|https://www.quora.com/How-can-we-get-168-618-786-using-the-following-numbers-3-7-13-and-19]]
 
+```
+786 Primes:
+7:Primes(142857) 
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+
+Twin Primes:
+(5,7), (11,13), (17,19)
+= 7 Formation:
+19, 17, 12, 11, 19, 18, 43
+
+Pair Primes:
+(2, 3), (3, 5), (5, 7), (11, 13), (17, 19)
+= ? Formation
+```
+
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
 
 Sifat khusus dari ''[[6|angka enam (6)]]'':
