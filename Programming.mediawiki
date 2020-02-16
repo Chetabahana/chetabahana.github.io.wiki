@@ -1562,6 +1562,24 @@ curl --request POST \
 
 Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
 
+Anda sudah mengikuti bahwasanya begitu banyak korelasi yang dapat diungkap dengan hanya melakukan pembedahan dari angka 
+'''''[[1729]]'''''. 
+
+```
+3 » (5-7): 139 (3 layers)
+7 » (8-7): 114 + 285 = 399 (7 - 3 = 4 layers)
+13 » (2-4-8): 139 + 248 + 399 = 786 (13 - 7 = 6 layers)
+19 » (1-5-7): 786 + 157 + 786 = 1729 (19 - 13 = 6 layers)
+```
+
+Jadi jika saya boleh merevisi ''[[12#khusus|kalimat misteri]]'' maka saya akan menyatakan seperti ini:
+
+<blockquote>''If you knew the magnificence of 1729 you would have a key to the universe''.</blockquote>
+
+Dari semua tahapannya, maka jumlah dari formasi, bentuk, juga prosesnya didominasi oleh angka ''[[6|enam (6)]]'' yang entah kebetulan atau tidak, angka ''[[6|enam (6)]]'' ini adalah setelan yang sama dengan jumlah project yang dapat Anda ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' pada [[Akun-Personal|profile]] Anda di GitHub:
+
+[[Akun-Personal|<img src=https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png>]]
+
 Anda bisa bayangkan bila keistimewaan bilangan² ini bisa Anda terapkan sampai formasi detil disemua bagian project.
 
 ```
@@ -1585,24 +1603,6 @@ Dengan demikian bukan hanya akan didapatkan suatu harmonisasi yang sempurna mela
 Dari konsep ''[[Programming#implementasi|implementasi kecerdasan]]'' inilah maka project ini lahir. 
 
 ====Penelusuran====
-
-Anda sudah mengikuti bahwasanya begitu banyak korelasi yang dapat diungkap dengan hanya melakukan pembedahan dari angka 
-'''''[[1729]]'''''. 
-
-```
-3 » (5-7): 139 (3 layers)
-7 » (8-7): 114 + 285 = 399 (7 - 3 = 4 layers)
-13 » (2-4-8): 139 + 248 + 399 = 786 (13 - 7 = 6 layers)
-19 » (1-5-7): 786 + 157 + 786 = 1729 (19 - 13 = 6 layers)
-```
-
-Jadi jika saya boleh merevisi ''[[12#khusus|kalimat misteri]]'' maka saya akan menyatakan seperti ini:
-
-<blockquote>''If you knew the magnificence of 1729 you would have a key to the universe''.</blockquote>
-
-Dari semua tahapannya, maka jumlah dari formasi, bentuk, juga prosesnya didominasi oleh angka ''[[6|enam (6)]]'' yang entah kebetulan atau tidak, angka ''[[6|enam (6)]]'' ini adalah setelan yang sama dengan jumlah project yang dapat Anda ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' pada [[Akun-Personal|profile]] Anda di GitHub:
-
-[[Akun-Personal|<img src=https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png>]]
 
 Dengan penetapan pada ''[[Programming#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Programming#implementasi|pemrograman]].
 
