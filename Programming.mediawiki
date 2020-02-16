@@ -1535,30 +1535,6 @@ Sebagian besar dari paparan ini bukan buah hasil dari pikiran saya melainkan kum
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/74016429-05a05500-49c5-11ea-82dc-2257534fb812.png width=500>|https://kumparan.com/lampu-edison/4-fakta-unik-dalam-angka-matematika-1rW1cAkwk21]]
 
-Tidak tertutup kemungkinan bahwa masih begitu banyak karakteristik khusus dari angka² ini yang belum terpetakan atau bahkan bisa jadi memang belum terungkap oleh para ilmuwan sekalipun.
-
-Namun setidaknya sudah bisa kita jadikan sebagai ''[[Programming#implementasi|dasar pemrograman]]'' kedalam [[Bagan-Json|bagan]] dan [[Tipe-Diagram|diagram]]. 
-
-Dalam [[Programming#implementasi|proses pemrograman]] kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. 
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg width=500>|https://oeis.org/A003215]]
-
-Sebagai contoh, ''[[Git Database API|https://developer.github.com/v3/git/]]'' memberi Anda akses untuk membaca dan menulis objek Git ke database Git Anda di GitHub dan membuat daftar dan memperbarui referensi (kepala cabang dan tag).
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74588636-cd39f000-5030-11ea-80d4-dcbb4db193e8.png>|https://developer.github.com/v3/git/]]
-
-Selain itu Anda bisa explore [[Fitur GitHub]] lainnya termasuk mengintegrasikan project Anda dengan ''[[Artifacts]]'' via ''[[Akun-GitHub-Actions|GitHub Actions]]'' sehingga memungkinkan Anda untuk mengelola project secara keseluruhan menggunakan ''[[GitHub-API]]''. 
-
-Sekalipun data yang digunakan bersifat pribadi Anda dapat menggunakan ''[[token OAuth|https://developer.github.com/v3/auth/]]'' untuk mengautentikasi ke API GitHub. Token OAuth termasuk token akses pribadi dan memungkinkan pengguna untuk mencabut akses kapan saja.
-
-```
-curl --request POST \
-  --url https://api.github.com/authorizations \
-  --header 'authorization: Basic PASSWORD' \
-  --header 'content-type: application/json' \
-  --header 'x-github-otp: OTP' \
-  --data '{"scopes": ["public_repo"], "note": "test"}'
-```
 
 Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
 
@@ -1603,6 +1579,31 @@ Dengan demikian bukan hanya akan didapatkan suatu harmonisasi yang sempurna mela
 Dari konsep ''[[Programming#implementasi|implementasi kecerdasan]]'' inilah maka project ini lahir. 
 
 ====Penelusuran====
+
+Tidak tertutup kemungkinan bahwa masih begitu banyak karakteristik khusus dari angka² ini yang belum terpetakan atau bahkan bisa jadi memang belum terungkap oleh para ilmuwan sekalipun.
+
+Namun setidaknya sudah bisa kita jadikan sebagai ''[[Programming#implementasi|dasar pemrograman]]'' kedalam [[Bagan-Json|bagan]] dan [[Tipe-Diagram|diagram]]. 
+
+Dalam [[Programming#implementasi|proses pemrograman]] kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg width=500>|https://oeis.org/A003215]]
+
+Sebagai contoh, ''[[Git Database API|https://developer.github.com/v3/git/]]'' memberi Anda akses untuk membaca dan menulis objek Git ke database Git Anda di GitHub dan membuat daftar dan memperbarui referensi (kepala cabang dan tag).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74588636-cd39f000-5030-11ea-80d4-dcbb4db193e8.png>|https://developer.github.com/v3/git/]]
+
+Selain itu Anda bisa explore [[Fitur GitHub]] lainnya termasuk mengintegrasikan project Anda dengan ''[[Artifacts]]'' via ''[[Akun-GitHub-Actions|GitHub Actions]]'' sehingga memungkinkan Anda untuk mengelola project secara keseluruhan menggunakan ''[[GitHub-API]]''. 
+
+Sekalipun data yang digunakan bersifat pribadi Anda dapat menggunakan ''[[token OAuth|https://developer.github.com/v3/auth/]]'' untuk mengautentikasi ke API GitHub. Token OAuth termasuk token akses pribadi dan memungkinkan pengguna untuk mencabut akses kapan saja.
+
+```
+curl --request POST \
+  --url https://api.github.com/authorizations \
+  --header 'authorization: Basic PASSWORD' \
+  --header 'content-type: application/json' \
+  --header 'x-github-otp: OTP' \
+  --data '{"scopes": ["public_repo"], "note": "test"}'
+```
 
 Dengan penetapan pada ''[[Programming#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Programming#implementasi|pemrograman]].
 
