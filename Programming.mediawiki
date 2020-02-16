@@ -1562,12 +1562,27 @@ Sepanjang ''[[kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dari karakteristik
 
 <br>[[Tipe-Diagram#akurasi|<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>]]
 
+Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
+
+Dalam [[Programming#implementasi|proses pemrograman]] kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. Anda bisa bayangkan bila keistimewaan bilangan² ini bisa Anda terapkan sampai formasi detil disemua bagian project.
+
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+5: 7 - 8 - 6 = 786 » 19
+7: 1 - 5 - 7 = 157 » 17
+11: 11 - 4 = 114 » 13
+13: 24 - 8 = 248 » 11
+17: 13 - 9 = 139 » 7
+19: 28 - 5 = 285 » 5
+```
+
 Maka bukan hanya akan didapatkan suatu harmonisasi yang sempurna melainkan juga tidak tertutup kemungkinannya untuk membentuk suatu ''[[Project-Online|kecerdasan]]'' yang bisa mengatur atau bahkan ''[[Tree#penelusuran|menelusuri]]'' dan mengungkap hal yang baru yang belum pernah ditemukan. 
 
 Dari konsep ''[[Programming#implementasi|implementasi kecerdasan]]'' inilah maka project ini lahir. 
 
 ====Penelusuran====
-Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
 
 Anda sudah mengikuti bahwasanya begitu banyak korelasi yang dapat diungkap dengan hanya melakukan pembedahan dari angka 
 '''''[[1729]]'''''. 
@@ -1586,20 +1601,6 @@ Jadi jika saya boleh merevisi ''[[12#khusus|kalimat misteri]]'' maka saya akan m
 Dari semua tahapannya, maka jumlah dari formasi, bentuk, juga prosesnya didominasi oleh angka ''[[6|enam (6)]]'' yang entah kebetulan atau tidak, angka ''[[6|enam (6)]]'' ini adalah setelan yang sama dengan jumlah project yang dapat Anda ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' pada [[Akun-Personal|profile]] Anda di GitHub:
 
 [[Akun-Personal|<img src=https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png>]]
-
-Dalam [[Programming#implementasi|proses pemrograman]] kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. Anda bisa bayangkan bila keistimewaan bilangan² ini bisa Anda terapkan sampai formasi detil disemua bagian project.
-
-```
-Twin Primes: 
-(5,7), (11,13), (17,19)
-
-5: 7 - 8 - 6 = 786 » 19
-7: 1 - 5 - 7 = 157 » 17
-11: 11 - 4 = 114 » 13
-13: 24 - 8 = 248 » 11
-17: 13 - 9 = 139 » 7
-19: 28 - 5 = 285 » 5
-```
 
 Dengan penetapan pada ''[[Programming#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Programming#implementasi|pemrograman]].
 
