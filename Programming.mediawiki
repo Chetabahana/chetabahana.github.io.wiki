@@ -686,7 +686,7 @@ Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini b
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74099029-a459bc80-4b51-11ea-9283-f123c890155e.png width=500>]]
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[17]]'' dan ''[[285]]'' ini pada ''[[Model|bagian terpisah]]''. 
-
+I
 ====Delivery====
 * [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
 
@@ -1279,31 +1279,6 @@ Sifat khusus dari ''[[6|angka enam (6)]]'':
 ```
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
-```
-1: 2
------
-2: 60 (1,29) (1,29) "doubler"
-3: 40 (1,29) (3,7)
------
-4: 1
-5: 30 (7,23)
-6: 30 (1,29)
-7: 5
------
-8: 1
-9: 30 (11,19)
-10: 200 = "doubler" 2: & 3:
-11: 8
-12: 40 = 3:
-13: 50 = 12: & 18:
------
-14: 1 = 8:
-15: 30 = 9:
-16: 200 = 10:
-17: 8 = 11:
-18: 10 = 17: & 1:
-19: 40 = 3:
-```
 
 [[Reaksi berantai polimerase|https://id.wikipedia.org/wiki/Reaksi_berantai_polimerase]] ''[[248|Formasi 2-4-8]]''
 
@@ -1359,6 +1334,32 @@ Contohnya bisa dijelaskan sbb:
 Dengan demikian dalam struktur ini Anda akan jumpai 3 x 6 = 18 sub. Sub pertama yang membahas angka ''[[2|dua (2)]]'' ada pada sub utama 3:1:0 ''Pengembangan'' yang terkoneksi dengan sub utama 2:1:0 dan 1:1:0.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74369631-41de1600-4e08-11ea-929b-2a7b8a21cb51.png>|https://www.researchgate.net/publication/247851099_New_Method_for_Early_Detection_of_two_Random_Amplified_Polymorphic_DNA_RAPD_Groups_of_Staphylococcus_aureus_Causing_Bovine_Mastitis_Infection_in_Parana_State_Brazil]]
+
+```
+1: 2
+-----
+2: 60 (1,29) (1,29) "doubler"
+3: 40 (1,29) (3,7)
+-----
+4: 1
+5: 30 (7,23)
+6: 30 (1,29)
+7: 5
+-----
+8: 1
+9: 30 (11,19)
+10: 200 = "doubler" 2: & 3:
+11: 8
+12: 40 = 3:
+13: 50 = 12: & 18:
+-----
+14: 1 = 8:
+15: 30 = 9:
+16: 200 = 10:
+17: 8 = 11:
+18: 10 = 17: & 1:
+19: 40 = 3:
+```
 
 Sub dengan judul ''Faktorisasi' ' yang Anda sedang simak ini adalah sub 3:3:5 dimana kita akan mebahas tentang angka ''[[30]]''. Kita akan mulai pembahasannya dengan harmonisasi bilangan prima pada median berimbang seperti terlihat pada gambar berikut:
 
