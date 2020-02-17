@@ -1447,7 +1447,6 @@ layer 1 ... 3:1:0
 
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>]]
 
-[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74367089-d98d3580-4e03-11ea-83e6-ca8aa6ad4a09.png>]]
 
 ```
 5 layers:
@@ -1473,6 +1472,33 @@ layer 1 ... 3:1:0
                     3:4:9 - 1:4:8 ... (3,7) » 10
                     3:4:8 - 2:4:9 ... 40 + 10 = 50
                     3:4:8 - 1:4:9 ... (3,7), (13,17) » 10 + 30 = 40
+```
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74367089-d98d3580-4e03-11ea-83e6-ca8aa6ad4a09.png>]]
+
+```
+1: 2
+-----
+2: 60 (1,29) (1,29) "doubler"
+3: 40 (1,29) (3,7)
+-----
+4: 1
+5: 30 (7,23)
+6: 30 (1,29)
+7: 5
+-----
+8: 1
+9: 30 (11,19)
+10: 200 = "doubler" 2: & 3:
+11: 8
+12: 40 = 3:
+13: 50 = 12: & 18:
+-----
+14: 1 = 8:
+15: 30 = 9:
+16: 200 = 10:
+17: 8 = 11:
+18: 10 = 17: & 1:
+19: 40 = 3:
 ```
 [[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=400>]]
 
