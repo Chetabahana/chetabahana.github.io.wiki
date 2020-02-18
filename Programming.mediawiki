@@ -694,16 +694,26 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[17]]
 ====Delivery====
 * [[29 Replicant Factorizations|https://www.primesdemystified.com/countingprimes.html]]
 
-Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memiliki siklus ''[[6|enam (6)]]'' periodik maka angka ''[[19|sembilanbelas (19)]]'' adalah juga ''[[angka siklus|https://en.m.wikipedia.org/wiki/Transposable_integer]]'' bedanya siklus nya adalah ''[[18|delapanbelas (18)]]'' periodik.<br>
+<br>Pada bagian sebelumnya kita sudah bahas bagaimana hubungan anatara angka ''[[17| tujuhbelas (17)]]'' dengan sistem waktu ''[[12|duabelas (12)]]'' jam.
+
+Sekarang kita coba jumlahkan angka² yang membangun sistem tersebut (lihat siklus Fibonacci):
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73856060-7f223100-4867-11ea-9a81-810901c9d3f6.png width=600>|http://142857-kiv.blogspot.com/2011/09/fibonacci-mod-m.html]]
 
 ```
-1/19 = 0.052631578947368421.. (18 periodik)
-1/399 » LCM (1,6,18) = 18
-399 = 3 x 7 x 19
+8 + 11 + 1 + 4 + 7 + 5 = 36
+9 + 3 + 12 + 9 + 3 + 12 = 48
+2 + 6 + 10 + 2 + 6 + 10 = 36
+```
 
-1/23 = 0.0434782608695652173913 (22 periodik) 
-1/299 » LCM (6,22) = 66
-299 = 13 x 23
+Untuk sistem detik kita pakai sistem ''[[60]]'':
+```
+Sistem 60
+60 = 12 x 5
+
+60 = 36 + 24 » 24 + 5 = 29
+60 = 48 + 12 » 12 + 5 = 17
+60 = 36 + 24 » 24 + 5 = 29
 ```
 
 Hubungan antara ''[[19|sembilanbelas (19)]]'' ke sistem formasi bilangan kelipatan ''[[12|duabelas (12)]]'' dapat digambarkan seperti ''[[2|dua (2)]]'' segitiga yang berbentuk bintang dengan ''[[6|enam (6)]]'' sudut seperti berikut ini:
@@ -732,6 +742,18 @@ Color 6:  6, 12, 18, 24, 30, 36, 42, 48
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72320957-48785100-36d5-11ea-8db7-a0fde08ad53f.png width=500>|http://www.iris-folding.com/HexagonTemplate.html]]
+
+Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memiliki siklus ''[[6|enam (6)]]'' periodik maka angka ''[[19|sembilanbelas (19)]]'' adalah juga ''[[angka siklus|https://en.m.wikipedia.org/wiki/Transposable_integer]]'' bedanya siklus nya adalah ''[[18|delapanbelas (18)]]'' periodik.<br>
+
+```
+1/19 = 0.052631578947368421.. (18 periodik)
+1/399 » LCM (1,6,18) = 18
+399 = 3 x 7 x 19
+
+1/23 = 0.0434782608695652173913 (22 periodik) 
+1/299 » LCM (6,22) = 66
+299 = 13 x 23
+```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>|https://www.primesdemystified.com/countingprimes.html]]
 
