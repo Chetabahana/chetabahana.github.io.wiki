@@ -692,23 +692,34 @@ Dengan demikian hal ini menunjukkan transformasi dari angka ''[[7|tujuh (7)]]'' 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[17]]'' dan ''[[285]]'' ini pada ''[[Model|bagian terpisah]]''. 
 
 ====Delivery====
-* [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
+* [[29 Replicant Factorizations|https://www.primesdemystified.com/countingprimes.html]]
 
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=300>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>]]
 
-[[7|<img src=https://user-images.githubusercontent.com/36441664/74099990-20f19880-4b5c-11ea-88d1-2cc5dc231fe2.png width=300>]]
+```
+48
+└── 4 + 8 = 12
+            └── 1 + 2 = 3
+---
+48 = dr(3)
+```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73604742-36991800-45c8-11ea-9cc1-026e423c9741.png width=300>|https://link.springer.com/article/10.1007/s11042-019-08487-z]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=250>|https://www.researchgate.net/publication/1879239_Criticality_in_quantum_triangular_antiferromagnets_via_fermionized_vortices]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74100073-58ad1000-4b5d-11ea-93e0-adfeb9706e07.png width=350>|https://math.blogoverflow.com/2014/06/11/when-do-n-and-2n-have-the-same-decimal-digits/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/73610068-40da0700-4606-11ea-85e7-f2f8d6e0fb2a.jpg width=350>|https://www.laetusinpraesens.org/musings/numb37x.php]]
 
-[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif width=500>]]
+```
+Color 1:  1, 7, 13, 19, 25, 31, 37, 43
+Color 2:  2, 8, 14, 20, 26, 32, 38, 44
+Color 3:  3, 9, 15, 21, 27, 33, 39, 45
+Color 4:  4, 10, 16, 22, 28, 34, 40, 46
+Color 5:  5, 11, 17, 23, 29, 35, 41, 47
+Color 6:  6, 12, 18, 24, 30, 36, 42, 48
+```
 
-[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72320957-48785100-36d5-11ea-8db7-a0fde08ad53f.png width=500>|http://www.iris-folding.com/HexagonTemplate.html]]
 
-[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215277-1e657f00-4cd3-11ea-9124-56b2984f953e.png width=600>]]
-
-[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215419-9c298a80-4cd3-11ea-8332-93c16aa0ec4d.png width=800>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>|https://www.primesdemystified.com/countingprimes.html]]
 
 ==Konfigurasi==
 * [[Pythagorean Right-Angled Triangles|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
@@ -806,34 +817,23 @@ Bentuknya 12 bola di sekitar 1, yang mencerminkan 12 jam dari sebuah jam
 * 6 lebih memanjang sepanjang garis radial yang sama. 
 
 ====Proses====
-* [[29 Replicant Factorizations|https://www.primesdemystified.com/countingprimes.html]]
+* [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
 
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=300>]]
 
-```
-48
-└── 4 + 8 = 12
-            └── 1 + 2 = 3
----
-48 = dr(3)
-```
+[[7|<img src=https://user-images.githubusercontent.com/36441664/74099990-20f19880-4b5c-11ea-88d1-2cc5dc231fe2.png width=300>]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=250>|https://www.researchgate.net/publication/1879239_Criticality_in_quantum_triangular_antiferromagnets_via_fermionized_vortices]]
+[[<img src=https://user-images.githubusercontent.com/36441664/73604742-36991800-45c8-11ea-9cc1-026e423c9741.png width=300>|https://link.springer.com/article/10.1007/s11042-019-08487-z]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73610068-40da0700-4606-11ea-85e7-f2f8d6e0fb2a.jpg width=350>|https://www.laetusinpraesens.org/musings/numb37x.php]]
+[[<img src=https://user-images.githubusercontent.com/36441664/74100073-58ad1000-4b5d-11ea-93e0-adfeb9706e07.png width=350>|https://math.blogoverflow.com/2014/06/11/when-do-n-and-2n-have-the-same-decimal-digits/]]
 
-```
-Color 1:  1, 7, 13, 19, 25, 31, 37, 43
-Color 2:  2, 8, 14, 20, 26, 32, 38, 44
-Color 3:  3, 9, 15, 21, 27, 33, 39, 45
-Color 4:  4, 10, 16, 22, 28, 34, 40, 46
-Color 5:  5, 11, 17, 23, 29, 35, 41, 47
-Color 6:  6, 12, 18, 24, 30, 36, 42, 48
-```
+[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif width=500>]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72320957-48785100-36d5-11ea-8db7-a0fde08ad53f.png width=500>|http://www.iris-folding.com/HexagonTemplate.html]]
+[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>|https://www.primesdemystified.com/countingprimes.html]]
+[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215277-1e657f00-4cd3-11ea-9124-56b2984f953e.png width=600>]]
+
+[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215419-9c298a80-4cd3-11ea-8332-93c16aa0ec4d.png width=800>]]
 
 ====Matriks====
 * [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
