@@ -694,31 +694,10 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[17]]
 ====Delivery====
 * [[29 Replicant Factorizations|https://www.primesdemystified.com/countingprimes.html]]
 
-Pada bagian sebelumnya kita sudah bahas bagaimana hubungan anatara angka ''[[17| tujuhbelas (17)]]'' dengan sistem waktu ''[[12|duabelas (12)]]'' jam.
-
-<br>Sekarang kita coba jumlahkan angka² yang membangun sistem tersebut (lihat siklus Fibonacci):
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73856060-7f223100-4867-11ea-9a81-810901c9d3f6.png width=600>|http://142857-kiv.blogspot.com/2011/09/fibonacci-mod-m.html]]
-
-```
-8 + 11 + 1 + 4 + 7 + 5 = 36
-9 + 3 + 12 + 9 + 3 + 12 = 48
-2 + 6 + 10 + 2 + 6 + 10 = 36
-```
-
-Untuk sistem detik kita pakai sistem ''[[60]]'':
-```
-Sistem 60
-60 = 12 x 5
-
-60 = 36 + 24 » 24 + 5 = 29
-60 = 48 + 12 » 12 + 5 = 17
-60 = 36 + 24 » 24 + 5 = 29
-```
 
 Hubungan antara ''[[19|sembilanbelas (19)]]'' ke sistem formasi bilangan kelipatan ''[[12|duabelas (12)]]'' dapat digambarkan seperti ''[[2|dua (2)]]'' segitiga yang berbentuk bintang dengan ''[[6|enam (6)]]'' sudut seperti berikut ini:
 
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>]]
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>]]
 
 ```
 48
@@ -742,6 +721,29 @@ Color 6:  6, 12, 18, 24, 30, 36, 42, 48
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72320957-48785100-36d5-11ea-8db7-a0fde08ad53f.png width=500>|http://www.iris-folding.com/HexagonTemplate.html]]
+
+Pada bagian sebelumnya kita sudah bahas bagaimana hubungan anatara angka ''[[17| tujuhbelas (17)]]'' dengan sistem waktu ''[[12|duabelas (12)]]'' jam.
+
+Sekarang kita coba jumlahkan angka² yang membangun sistem tersebut (lihat siklus Fibonacci):
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73856060-7f223100-4867-11ea-9a81-810901c9d3f6.png width=600>|http://142857-kiv.blogspot.com/2011/09/fibonacci-mod-m.html]]
+
+```
+8 + 11 + 1 + 4 + 7 + 5 = 36
+9 + 3 + 12 + 9 + 3 + 12 = 48
+2 + 6 + 10 + 2 + 6 + 10 = 36
+```
+
+Untuk sistem detik kita pakai sistem ''[[60]]'':
+```
+Sistem 60
+60 = 12 x 5
+
+60 = 36 + 24 » 24 + 5 = 29
+60 = 48 + 12 » 12 + 5 = 17
+60 = 36 + 24 » 24 + 5 = 29
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>|https://www.primesdemystified.com/countingprimes.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72610344-b16ffb00-3959-11ea-9cb4-babd94260772.png width=300>|https://www.internalstargate.com/3-6-9.html]]
 
@@ -800,8 +802,6 @@ Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memi
 1/299 » LCM (6,22) = 66
 299 = 13 x 23
 ```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>|https://www.primesdemystified.com/countingprimes.html]]
 
 10<sup>m</sup> - 1
 ```
