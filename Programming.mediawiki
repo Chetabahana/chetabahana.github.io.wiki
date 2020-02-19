@@ -846,9 +846,11 @@ Twin Primes:
 Dengan bilangan yang menjadi patokan ini kita akan telusuri keistimewaan dari konfigurasi yang dapat dipetakan dari susunan seperti ini :<br>
 
 ```
-5-7, 7-11, 11-13, 13-17, 17-19, 19-5,
-5-11, 7-11, 7-13, 11-17, 13-17, 13-19, 17-5, 17-7, 19-7,
-(5,7) - (11,13), (11,13) - (17,19), dan (17,19) - (5,7).
+5-7, 11-13, 17-19, 19-5,
+5-11, 5-13, 5-17, 5-19,
+7-11, 7-13, 7-17, 7-19,
+11-17, 11-19, 13-17, 13-19
+(5,7) - (11,13), (11,13) - (17,19), dan (17,19) - (5,7)
 ```
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
