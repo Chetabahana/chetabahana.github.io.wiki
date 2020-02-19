@@ -838,9 +838,18 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[19]]
 ==Konfigurasi==
 * [[Pythagorean Right-Angled Triangles|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
-Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi yang sangat istimewa pada bilangan prima adalah juga relevan dalam [[Programming#implementasi|proses pemrograman]] suatu project.
+Sebelumnya kita sudah bahas bagaimana sifat dari masing² bilangan prima kembar yang kita ambil sebagai patokan. Pada bagian ini kita akan bahas konfigurasi dari bilangan² tersebut.<br>
+```
+Twin Primes:
+(5,7), (11,13), (17,19)
+```
+Dengan bilangan yang menjadi patokan ini kita akan telusuri keistimewaan dari konfigurasi yang dapat dipetakan dari susunannya:
 
-<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+* 5-7, 7-11, 11-13, 13-17, 17-19, 19-5
+* 5-11, 7-11, 7-13, 11-17, 13-17, 13-19, 17-5, 17-7, 19-7
+* (5,7) - (11,13), (11,13) - (17,19), (17,19) - (5,7)
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73038520-52dcdc80-3e85-11ea-95ed-91a6db884043.png width=300>|https://en.wikipedia.org/wiki/Golden_ratio]]
 
@@ -1105,9 +1114,9 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 * [[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/questions/15082/what-does-5-and-3-mean-in-dna-and-rna-strands]]
 * [[What does prime stands for 5'-3' in DNA? What is the purpose of using a dash ( ' )?|https://www.quora.com/What-does-prime-stands-for-5-3-in-DNA-What-is-the-purpose-of-using-a-dash-What-does-this-dash-represent]]
 
-Untuk implementasi dari kaidah proses kita bisa visualisasikan dalam bentuk ''Diagram Proses'' istilah kerennya: ''[[Railroad|https://en.wikipedia.org/wiki/Syntax_diagram]]''. Dari sekian banyak [[project diagram |https://github.com/search?q=railroad]] type ini di GitHub kita ambil salah satu.
+Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi yang sangat istimewa pada bilangan prima adalah juga relevan dalam [[Programming#implementasi|proses pemrograman]] suatu project.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 ```
 2 Primes:  (2, 3), (3, 5) 
 3 Primes:  (3, 5), (5, 7)
