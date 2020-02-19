@@ -1850,10 +1850,11 @@ Salah satu contoh bagaimana logaritma dari angka ''[[1729]]'' diterapkan dalam s
 ----- +
 1729 = 1 » 7 » 2 » 9 (left)
 
-if 4 exist then quit
+if (0 or 4) exist then quit
 else if flow == left then quit
 else do something.. 
 ```
+
 Hal yang penting untuk menjadi catatan adalah bahwasanya komputer itu juga seperti halnya kita sendiri, dia sampai kapanpun akan berbatas. 
 
 Contoh sederhana saja misanya kita ingin tahu berapa akar dari bilangan ''[[2|dua (2)]]'':
