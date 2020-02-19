@@ -846,13 +846,15 @@ Twin Primes:
 Dengan bilangan yang menjadi patokan ini kita akan banyak kemungkinan untuk telusuri keistimewaan dari konfigurasi yang dapat dipetakan dari susunan seperti ini:<br>
 
 ```
-5-7, 11-13, 17-19, 19-5, 5-11, 5-13, 5-17, 5-19,
-7-11, 7-13, 7-17, 7-19, 11-17, 11-19, 13-17, 13-19
+5-7, 11-13, 17-19, 
+19-5, 5-11, 5-13, 5-17, 5-19,
+7-11, 7-13, 7-17, 7-19, 11-17, 11-19, 13-17, 13-19,
 (5,7) - (11,13), (11,13) - (17,19), (17,19) - (5,7), dan (5-7) - (11,13, 17, 19)
 ```
-Oleh karenanya perlu kita tetapkan skala prioritas dari pemetaan keistimewaan berdasarkan sifat khusus yang berkenaan dengan tujuan dari Project, untuk itu kita akan gunakan ''Piramida Pascal'':
 
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+Oleh karenanya perlu kita tetapkan skala prioritas dari pemetaan keistimewaan berdasarkan sifat khusus yang berkenaan dengan tujuan yang ingin dicapai, untuk itu kita akan gunakan ''Piramida Pascal'':
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73038520-52dcdc80-3e85-11ea-95ed-91a6db884043.png width=300>|https://en.wikipedia.org/wiki/Golden_ratio]]
 
