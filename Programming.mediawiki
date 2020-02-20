@@ -1304,13 +1304,15 @@ P(5, 7), (11, 13), (17, 19)
 └──  5 + 7 = 12
           11 │
           │  └── 12 + 7 = 19
+          │
           └──    11 + 7 = 18
              └── 12 + 13 + 18 = 43
                                 └── 4 + 3 = 7
 
-∑Terms = 19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
-                                            └── 1 + 3 + 9 = 13
-                                                            └── 1 + 3 = 4
+∑Terms = 19 + 17 + 12 + 11 + 19 + 18 + 43
+       = 78 + 61 = 139
+                   └── 1 + 3 + 9 = 13
+                                    └── 1 + 3 = 4
 ```
 
 Disini Anda bisa melihat bahwa angka ''[[7|tujuh (7)]]'', yang juga pasangan dari angka ''[[5|lima (5)]]'' yaitu (5,7), merupakan angka picu terhadap formasi ''[[6|enam (6)]]'' sebagai cermin dari pasangan (3,5) yang mengapit angka ''[[4|empat (4)]]'' seperti terlihat pada konfigurasi dari ''[[prime hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]'' berikut ini:
