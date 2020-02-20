@@ -1809,17 +1809,17 @@ Salah satu contoh bagaimana ''algoritma'' dari angka ''[[1729]]'' diterapkan dal
 
 ```
 1729th Euleur: 0719425863
-left 0-7-1-9-4-2-5-8-6-3 right
+left « 0-7-1-9-4-2-5-8-6-3 » right
 
-168 = 1 » 6 » 8 (left) 
+168 = 8 « 6 « 1 (left) 
 289 = 2 » 8 » 9 (right) 
-329 = 3 » 2 » 9 (left) 
+329 = 9 « 2 « 3 (left) 
 ----- +
 786 = 7 » 8 » 6 (right) 
 157 = 1 » 5 » 7 (right) 
 786 = 7 » 8 » 6 (right) 
 ----- +
-1729 = 1 » 7 » 2 » 9 (left)
+1729 = 9 « 2 « 7 « 1 (left)
 
 if (0 or 4) exist then quit
 else if flow == left then quit
