@@ -1495,13 +1495,6 @@ Anda bisa lihat pada tabel di atas bahwa angka yang memiliki cross di angka ''[[
 
 ''<blockquote>1 or 19 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
 
-```
-19
-1 + 9 = 10
-1 + 0 = 1
-```
-''<blockquote>Exception to the prime position occur when prime interact with each other. The first exception (25) to the prime position is when 5 multiplies by itself or is squared. The second exception (35) is 5 interracting with 7. All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
-
 
 ```
 +---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
@@ -1509,6 +1502,31 @@ Anda bisa lihat pada tabel di atas bahwa angka yang memiliki cross di angka ''[[
 +---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
 | 2 | 60 | ? | 1 | 30 | ? | 5 | 1 | 30 | 200 |  8 |  ? |  ? |  1 | 30 | 200 |  8 | 10 |  ? |  1 | 30 |
 +---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
+```
+''<blockquote>Exception to the prime position occur when prime interact with each other. The first exception (25) to the prime position is when 5 multiplies by itself or is squared. The second exception (35) is 5 interracting with 7. All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
+
+Seharusnya:
+''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 19. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
+
+```
+19
+1 + 9 = 10
+1 + 0 = 1
+```
+
+'''''X<sub>12</sub> = X<sub>19</sub>'''''
+
+''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
+''<blockquote>The number 4 multiplies itself trough the system as a Equilateral Triangles. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions.</blockquote>''
+
+'''''X<sub>3</sub> = X<sub>12</sub> = X<sub>19</sub> = X<sub>22</sub> = x'''''
+
+```
++---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
++---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 2 | 60 | x | 1 | 30 | ? | 5 | 1 | 30 | 200 |  8 |  x |  ? |  1 | 30 | 200 |  8 | 10 |  x |  1 | 30 |  x |
++---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 ```
 
 ```
