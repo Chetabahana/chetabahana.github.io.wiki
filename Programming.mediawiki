@@ -1384,12 +1384,19 @@ Sifat khusus dari ''[[6|angka enam (6)]]'':
 ```
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
-<br>Kita akan mulai pembahasannya dengan melihat ''[[12#khusus|peta composite & prime]]''.<br> 
+<br>Kita mulai pembahasannya dengan melihat ''[[12#khusus|peta composite & prime]]''.<br> 
 Coba simak kalimat paling bawah yang menyatakan seperti berikut:
 
 ''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
 
-Seharusnya:
+Sebelumnya sempat saya singgung bahwa saya kurang sependapat bila angka ''[[13|tigabelas (13)]]'' sebagai ''rather top right'',  tapi saya sependapat untuk angka ''[[11|sebelas (11)]]'' sebagai ''top left''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png width=600>|https://www.primes.tech/3st-chapter/]]
+
+Anda bisa lihat pada tabel di atas bahwa angka yang memiliki cross di angka ''[[1|satu (1)]]'' adalah ''[[1]]'', ''[[11]]'', ''[[19]]'' dan ''[[29]]'' dimana jumlahnya secara pasangan yaitu:(11,19) dan (1,29) adalah ''[[30]]''. Dengan demikian mereka inilah yang menjadi ''top left'' dan ''top right''.
+
+Jadi seharusnya:
+
 ''<blockquote>All other exception are multiplies of 5 and 7 or <b>13 and 19. All squarred primes land in position 1.</b> All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
 
 ```
@@ -1507,11 +1514,7 @@ Jadi jumlah dari banyak angka nya adalah ''[[18|delapanbelas (18)]]'' dimana ang
 ```
 ''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
 
-Sebelumnya sempat saya singgung bahwa sayang kurang sependapat bila angka ''[[13|tigabelas (13)]]'' sebagai ''rather top right'',  tapi saya sependapat untuk angka ''[[11|sebelas (11)]]'' sebagai ''top left''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png width=600>|https://www.primes.tech/3st-chapter/]]
-
-Anda bisa lihat pada tabel di atas bahwa angka yang memiliki cross di angka ''[[1|satu (1)]]'' adalah ''[[1]]'', ''[[11]]'', ''[[19]]'' dan ''[[29]]'' dimana jumlahnya secara pasangan yaitu:(11,19) dan (1,29) adalah ''[[30]]''. Dengan demikian mereka inilah yang menjadi ''top left'' dan ''top right''.
+Seharusnya: 
 
 ''<blockquote><b>1 or 19 is the top right prime position it mirrors 11</b>, cascading out to the right and back around the system.</blockquote>''
 
@@ -1541,7 +1544,7 @@ Anda bisa lihat pada tabel di atas bahwa angka yang memiliki cross di angka ''[[
 ```
 ''<blockquote>1 or 13 is <b>rather</b> the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
 
-Karena [[19]] mirror ''[[11]]'' maka seharusnya:
+Karena yang merupakan ''mirror'' dari  ''[[11]]'' adalah ''[[19]]'' maka seharusnya:
 ''<blockquote><b>13 is rather the top right prime position it mirrors 18</b>, cascading out to the right and back around the system.</blockquote>''
 
 '''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
