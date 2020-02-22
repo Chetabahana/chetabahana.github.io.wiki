@@ -1336,14 +1336,9 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
 
-<br>Sekarang kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol, jadi kita akan sertakan pasangan (2,3) dan (3,5):
+<br>Sekarang kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol, jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
 
 ```
-786:Terms
-7:Primes(142857) 
-└── 8:Primes(157248)
-    └── 6:Primes(124875)
-
 Twin Primes:
 (5,7), (11,13), (17,19) = 5-7:Terms
 (19, 17, 12, 11, 19, 18, 43) ∑Terms = 139
@@ -1362,6 +1357,12 @@ Pair Primes:
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
 ```
 Seperti bisa Anda lihat masing² bagian ini dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal'' sehingga totalnya ada ''[[10|sepuluh (10)]]'' sub dimana terdapat ''[[6|enam (6)]]'' sub untuk masing² bahasan ''[[3|tiga (3)]]'' angka dari ''[[786]]'' yaitu: ''[[7]]'', ''[[8]]'' dan ''[[6]]'' dengan arah putaran ''Prime Hexagon'':
+```
+786:Terms
+7:Primes(142857) 
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+```
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
 
@@ -1557,27 +1558,31 @@ Karena yang merupakan ''mirror'' dari  ''[[11]]'' adalah ''[[19]]'' maka seharus
 | 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
 +---+----+-=--+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 ```
-Sampai tahap ini semua angka sudah terisi, Anda dapat mencatat bahwa urutan awal nya adalah dari angka ''[[2|dua (2)]'' dan berakhir di angka "[[50|limapuluh (50)]]''.
+Sampai tahap ini semua angka sudah terisi, Anda dapat mencatat bahwa urutan awal nya adalah dari angka ''[[2|dua (2)]]'' dan berakhir di angka ''[[50|limapuluh (50)]]''.
 
-Kesistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.m.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  sebanyak ''[[786]]'' kali cara.
+<br>Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.m.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  sebanyak ''[[786]]'' kali cara.
 
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
 Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#realisasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
 
 '''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
 
 Untuk validasi maka kita perlu mengambil suatu konstanta. Dari sekian banyak konstanta maka ada [[3|tiga (3)]] yang sering diambil untuk membuktikan suatu perhitungan seperti digambarkan berikut ini:
 
-Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang dengan digit bisa mencapai trilyunan jumlahnya.
-
 [[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png>|https://www.primesdemystified.com/#factorization]]
+
+Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang dengan digit bisa mencapai trilyunan jumlahnya.
 
 Salah satu contoh bagaimana ''algoritma'' dari angka ''[[1729|1729]]'' :
 
 '''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
 
 [[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
-
-[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75088485-50eb6380-5580-11ea-9d9f-bae987493dda.png>]]
 
 Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari formasi 1-5-7. 
 
@@ -1589,26 +1594,20 @@ Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubu
 
 '''''e<sup>iπ</sup> = 1'''''
 
-Angka Euler juga dimana sistem diawali dengan angka ''[[2|dua (2)]]'' dan angka ''[[71]]'' dimana deretnya menjadi konstant pada kondisi yg berhubungan dengan bilangan ''[[2755]]''.
+Angka Euler juga dimana sistem diawali dengan angka ''[[2|dua (2)]]'' dan angka ''[[71]]'' dimana deretnya menjadi konstant pada kondisi yang berhubungan dengan bilangan ''[[2755]]''.
 
-[[Angja π|https://id.m.wikipedia.org/wiki/Pi]] adalah sangat acak, rumus hiting π= 22/7 atau π = 335/113 hanyalah pendekatan, dan sampai saat ini belum ada ditemukan rumus yang memuaskan.
+[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75088485-50eb6380-5580-11ea-9d9f-bae987493dda.png>]]
+
+[[Angka π|https://id.m.wikipedia.org/wiki/Pi]] adalah sangat acak, rumus hitung π= 22/7 atau π = 335/113 hanyalah pendekatan, dan sampai saat ini belum ada ditemukan rumus yang memuaskan.
 
 Namun beberapa ilmuwan telah membuktikan bahwa bit, diatas 10<sup>15</sup> adalah nol. Perlu seribu komputer dan 23 hari untuk menyelesaikannya! 
+
 Untuk π ini Anda akan jumpai pada deret bilangan diawali dengan ''[[3]]'' bilangan yaitu (1,60,40), deret kedua (1,30,40). Dan dari ''[[19]]'' jenis bilangan yang dipakai adalah ''[[14]]''. 
 
-Sekarang Anda tentu bertanya bagaimana dengan Angka Fibonaci atau ''Golden Ratio''?
+Sekarang Anda tentu bertanya bagaimana dengan ''[[Bilangan Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]''?
 
 ```
-5 layers:
-(2, 3), (3, 5), (5, 7), (11, 13), (17, 19)
-
-4 layers:
-1 = 1
-11 + 19 = 30
-13 + 17 = 30
-2 + 3 = 5
-
-layers 34:
+layers 3:
 1 + 30 + 30 + 5 + 2 + 60 + 40 =
 66 + 102 =
 168
