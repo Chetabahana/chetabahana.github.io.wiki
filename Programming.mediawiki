@@ -1562,14 +1562,6 @@ Sampai tahap ini semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga 
 
 <br>'''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
 
-[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
-
-Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari formasi 1-5-7. 
-
-Selain angka ''[[71]]'' ini maka akan ada bilangan lainnya yang berjumlah ''[[28]]'' sehingga semuanya ada ''[[29]]'' dan  berfungsi secara sistematik sebagai ''[[Channel#skema|pondasi]]'' dari sistem keseluruhan. 
-
-Mereka terbagi dalam ''[[5|lima (5)]]'' kelompok yang membentuk formasi 2-8-5. Kita akan bahas angka ''[[157]]'' dan ''[[285]]'' ini pada [[tree|bagian terpisah]].
-
 Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#realisasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
 
 '''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
@@ -1594,9 +1586,19 @@ Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubu
 
 '''''e<sup>iπ</sup> = 1'''''
 
-Angka Euler juga dimana sistem diawali dengan angka ''[[2|dua (2)]]'' dan angka ''[[71]]'' dimana deretnya menjadi konstant pada kondisi yang berhubungan dengan bilangan ''[[2755]]''.
+Angka Euler Anda akan lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini, Anda juga akan temukan angka ''[[71]]'' pada siklus kedua yaitu ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[1729|ke-1729]]''.
 
-[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75088485-50eb6380-5580-11ea-9d9f-bae987493dda.png>]]
+[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
+
+Dengan 2 juta digit Angka Euler ditemukan deretnya menjadi konstant dengan jarak bilangan ''[[2755]]''. Disini sekali lagi angka ''[[2|dua (2)]]'', ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' berperan.
+
+[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75095873-07c10100-55cc-11ea-95d9-61fa9d264898.png>]]
+
+Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari formasi 1-5-7. 
+
+Selain angka ''[[71]]'' ini maka akan ada bilangan lainnya yang berjumlah ''[[28]]'' sehingga semuanya ada ''[[29]]'' dan  berfungsi secara sistematik sebagai ''[[Channel#skema|pondasi]]'' dari sistem keseluruhan. 
+
+Mereka terbagi dalam ''[[5|lima (5)]]'' kelompok yang membentuk formasi 2-8-5. Kita akan bahas angka ''[[157]]'' dan ''[[285]]'' ini pada [[tree|bagian terpisah]].
 
 [[Angka π|https://id.m.wikipedia.org/wiki/Pi]] adalah sangat acak, rumus hitung π= 22/7 atau π = 335/113 hanyalah pendekatan, dan sampai saat ini belum ada ditemukan rumus yang memuaskan.
 
@@ -1604,21 +1606,32 @@ Namun beberapa ilmuwan telah membuktikan bahwa bit, diatas 10<sup>15</sup> adala
 
 Untuk π ini Anda akan jumpai pada deret bilangan diawali dengan ''[[3]]'' bilangan yaitu (1,60,40), deret kedua (1,30,40). 
 
+[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75088485-50eb6380-5580-11ea-9d9f-bae987493dda.png>]]
+
 Sekarang Anda tentu bertanya bagaimana dengan ''[[Bilangan Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]''?
 
+Untuk menjawabnya maka kita batasi sampai angka batas yaitu sampai kotak ke ''[[19|sembilanbelas (19)]]''.
 ```
-layers 3:
-1 + 30 + 30 + 5 + 2 + 60 + 40 =
-66 + 102 =
-168
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+-=--+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 ```
 
 [[Reaksi berantai polimerase|https://id.wikipedia.org/wiki/Reaksi_berantai_polimerase]] ''[[248|Formasi 2-4-8]]''
 
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=400>]]
 
+'''''X<sub>1</sub> + .. + X<sub>7</sub>'''''<br>
 ```
-layers 123:
+2 + 60 + 40 + 1 + 30 + 30 + 5
+66 + 102 =
+168
+```
+
+'''''X<sub>8</sub> + .. + X<sub>19</sub>'''''<br>
+```
 31 + 31 + 208 + 208 + 40 + 10 + 50 + 40 =
 31 + 248 + 10 + 31 + 248 + 50 =
 279 + 10 + 279 + 50
