@@ -1384,8 +1384,9 @@ Sifat khusus dari ''[[6|angka enam (6)]]'':
 ```
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
+<br>Kita akan mulai pembahasannya dengan melihat ''[[12#khusus|peta composite & prime]]''.<br> 
+Coba simak kalimat paling bawah yang menyatakan seperti berikut:
 
-''<blockquote>Exception to the prime position occur when prime interact with each other. The first exception (25) to the prime position is when 5 multiplies by itself or is squared. The second exception (35) is 5 interracting with 7.</blockquote>''
 ''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
 
 Seharusnya:
@@ -1398,7 +1399,7 @@ Seharusnya:
 | 2 |   |   | 1 |   |   |   | 1 |   |    |    |    |    |  1 |    |    |    |    |    |  1 |
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+----+
 ```
-Kita akan mulai pembahasannya dengan harmonisasi bilangan prima pada median berimbang seperti terlihat pada gambar berikut:
+Selanjutnya kita integrasikan dengan harmonisasi bilangan prima pada median berimbang seperti terlihat pada gambar berikut:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=500>|https://www.primesdemystified.com/]]
 
@@ -1420,8 +1421,6 @@ Kita akan mulai pembahasannya dengan harmonisasi bilangan prima pada median beri
 | 2 | 60 |   | 1 | 30 |   |   | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
 +---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
 ```
-Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''. Coba simak kalimat berikut:<br>
-
 ''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
 ''<blockquote>7 is the second prime position. <b>It mirrors the path of 5</b> touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
 
