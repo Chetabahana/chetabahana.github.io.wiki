@@ -1351,11 +1351,15 @@ Pair Primes:
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
 
 ```
-6 = 1 x 2 x 3 = 1 + 2 + 3
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+|   |   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |    |    |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
 ```
+Seperti bisa Anda lihat masing² bagian ini dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal'' sehingga totalnya ada ''[[10|sepuluh (10)]]'' sub dimana terdapat ''[[6|enam (6)]]'' sub untuk masing² bahasan ''[[3|tiga (3)]]'' angka dari ''[[786]]'' yaitu: ''[[7]]'', ''[[8]]'' dan ''[[6]]'' dengan arah putaran ''Prime Hexagon'':
 
-Sifat khusus dari ''[[6|angka enam (6)]]'':
-
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
 ```
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
@@ -1363,14 +1367,20 @@ Sifat khusus dari ''[[6|angka enam (6)]]'':
 | 2 |   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |    |    |
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
 ```
+
+Sifat khusus dari ''[[6|angka enam (6)]]'':
+
+```
+6 = 1 x 2 x 3 = 1 + 2 + 3
+```
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 ```
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
-| 2 |   |   |   |   |   |   | 1 |   |    |    |    |    |  1 |    |    |    |    |    |
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+----+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+----+
+| 2 |   |   |   |   |   |   | 1 |   |    |    |    |    |  1 |    |    |    |    |    |  1 |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+----+
 ```
 
 
@@ -1467,10 +1477,6 @@ Bila Anda jeli maka Anda akan melihat bahwa saya sudah mengatur bagian dari pema
 3:4:8 --- Penelusuran ... 157
 3:4:9 --- Pemrograman ... 1729
 ```
-
-Seperti bisa Anda lihat masing² bagian ini dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal'' sehingga totalnya ada ''[[10|sepuluh (10)]]'' sub dimana terdapat ''[[6|enam (6)]]'' sub untuk masing² bahasan ''[[3|tiga (3)]]'' angka dari ''[[786]]'' yaitu: ''[[7]]'', ''[[8]]'' dan ''[[6]]'' dengan arah putaran ''Prime Hexagon'':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
 
 Seperti terlihat pada gambar, 
 arah putaran dari ketiga angka tersebut dimulai dengan ''[[6]]'', ''[[12]]'', dan ''[[18]]''. Pada putaran ini angka ''[[2|dua (2)]]'', ''[[3|tiga (3)]]'', ''[[4|empat (4)]] dan ''[[7|tujuh (7)]]'' akan berperan sebagai acuan seperti diuraikan berikut ini:
