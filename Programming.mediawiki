@@ -1564,6 +1564,22 @@ Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]
 
 <br>'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
 
+```
+5 layers:
+(2, 3), (3, 5), (5, 7), (11, 13), (17, 19)
+
+4 layers:
+1 = 1
+11 + 19 = 30
+13 + 17 = 30
+2 + 3 = 5
+
+layers 34:
+1 + 30 + 30 + 5 + 2 + 60 + 40 =
+66 + 102 =
+168
+```
+
 [[Reaksi berantai polimerase|https://id.wikipedia.org/wiki/Reaksi_berantai_polimerase]] ''[[248|Formasi 2-4-8]]''
 
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=400>]]
@@ -1994,22 +2010,6 @@ Dengan demikian dalam struktur ini Anda akan jumpai 3 x 6 = 18 sub. Sub pertama 
 * Angka yg bukan bilangan prima ditentukan oleh sifat bilangan prima yang mengapitnya.
 * Bila angkanya genap (lihat kotak kuning) dan tidak merepresentasikan formasi maka kita tulis ''[[1]]''.
 
-
-```
-5 layers:
-(2, 3), (3, 5), (5, 7), (11, 13), (17, 19)
-
-4 layers:
-1 = 1
-11 + 19 = 30
-13 + 17 = 30
-2 + 3 = 5
-
-layers 34:
-1 + 30 + 30 + 5 + 2 + 60 + 40 =
-66 + 102 =
-168
-```
 ```
 5 layers:
 (2, 3), (3, 5), (5, 7), (11, 13), (17, 19)
