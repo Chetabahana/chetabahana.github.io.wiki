@@ -1403,9 +1403,24 @@ Kita akan mulai pembahasannya dengan harmonisasi bilangan prima pada median beri
 +---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
 | 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 +---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 | 60 |   |   | 30 |   |   | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
+| 2 | 60 |   | 1 | 30 |   |   | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
 +---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
 ```
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''. Coba simak kalimat berikut:<br>
+
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
+
+```
++---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 |   | 5 | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
++---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+```
+
+''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system.</blockquote>''
+
 [[<img src=https://user-images.githubusercontent.com/36441664/72780087-779c3e80-3c50-11ea-8e8a-17996ffbfd7b.gif>|http://recmath.org/Magic%20Squares/moreprimes.htm]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73702507-863e2780-471f-11ea-928b-c2e60920b2eb.gif width=600>|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern/]]
@@ -1414,22 +1429,38 @@ Kita akan mulai pembahasannya dengan harmonisasi bilangan prima pada median beri
 +---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
 | 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 +---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 |   |   | 1 | 30 |    |  8 |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
+| 2 | 60 |   | 1 | 30 |   | 5 | 1 | 30 |    |  8 |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
 +---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/72663292-7cc87600-3a23-11ea-88b6-ffb0bd28be86.jpg width=500>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
-<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74103439-940c0680-4b7e-11ea-84a3-9cf0788a02d7.png width=500>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74103439-940c0680-4b7e-11ea-84a3-9cf0788a02d7.png width=500>]]
 
 ```
 +---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
 | 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 +---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 |   |   | 1 | 30 |    |  8 |    |    |  1 | 30 |    |  8 |    |    |  1 | 30 |
+| 2 | 60 |   | 1 | 30 |   | 5 | 1 | 30 |    |  8 |    |    |  1 | 30 |    |  8 |    |    |  1 | 30 |
 +---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
 ```
 
+<br>Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''.
 
+''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
+
+[[30|<img src=https://user-images.githubusercontent.com/36441664/74990717-97549b80-5476-11ea-82d1-2d03f37fa695.png>]]
+
+```
++---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 |   | 5 | 1 | 30 | 200 |  8 |    |    |  1 | 30 |    |  8 |    |    |  1 | 30 |
++---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
+```
+
+''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
+''<blockquote>The number 4 multiplies itself trough the system as a Equilateral Triangles. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions.</blockquote>''
 ```
 2 » 60
 4 » 66 - 70
@@ -1602,14 +1633,6 @@ Jadi jumlah dari banyak angka nya adalah ''[[18|delapanbelas (18)]]'' dimana ang
 1 + 0 = 1
 ```
 
-<br>Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''.
-
-Simak kalimat² berikut:  
-
-''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
-''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
-''<blockquote>The number 4 multiplies itself trough the system as a Equilateral Triangles. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions.</blockquote>''
-
 ```
 5 layers:
 (2, 3), (3, 5), (5, 7), (11, 13), (17, 19)
@@ -1653,7 +1676,6 @@ layers 34:
 
 Simak kalimat² berikut:  
 
-''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system.</blockquote>''
 ''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
 
 Sebelumnya sempat saya singgung bahwa sayang kurang sependapat bila angka ''[[13|tigabelas (13)]]'' sebagai ''rather top right'',  tapi saya sependapat untuk angka ''[[11|sebelas (11)]]'' sebagai ''top left''.
