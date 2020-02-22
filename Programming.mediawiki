@@ -1469,13 +1469,22 @@ Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''. Coba simak kalim
 ```
 ''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
 ''<blockquote>The number 4 multiplies itself trough the system as a Equilateral Triangles. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions.</blockquote>''
+''<blockquote>The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12.</blockquote>''
+
 ```
 +---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
 | 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 |
 +---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 |   | 5 | 1 | 30 | 200 |  8 |  ? |    |  1 | 30 | 200 |  8 |  ? |    |  1 | 30 |
+| 2 | 60 | ? | 1 | 30 | ? | 5 | 1 | 30 | 200 |  8 |  ? |    |  1 | 30 | 200 |  8 |  ? |    |  1 | 30 |
 +---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
 ```
+''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
+
+Sebelumnya sempat saya singgung bahwa sayang kurang sependapat bila angka ''[[13|tigabelas (13)]]'' sebagai ''rather top right'',  tapi saya sependapat untuk angka ''[[11|sebelas (11)]]'' sebagai ''top left''.
+
+Anda bisa lihat pada tabel di atas bahwa angka yang memiliki cross di angka ''[[1|satu (1)]]'' adalah ''[[1]]'', ''[[11]]'', ''[[19]]'' dan ''[[29]]'' dimana jumlahnya secara pasangan yaitu:(11,19) dan (1,29) adalah ''[[30]]''. Dengan demikian mereka inilah yang menjadi ''top left'' dan ''top right''.
+
+
 ```
 2 » 60
 4 » 66 - 70
@@ -1665,12 +1674,6 @@ Jadi jumlah dari banyak angka nya adalah ''[[18|delapanbelas (18)]]'' dimana ang
 * Angka yg bukan bilangan prima ditentukan oleh sifat bilangan prima yang mengapitnya.
 * Bila angkanya genap (lihat kotak kuning) dan tidak merepresentasikan formasi maka kita tulis ''[[1]]''.
 
-Simak kalimat² berikut:  
-
-''<blockquote>The number 4 multiplies itself trough the system as a Equilateral Triangles. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions.</blockquote>''
-''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise.</blockquote>''
-''<blockquote>The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12.</blockquote>''
-''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise.</blockquote>''
 
 ```
 5 layers:
@@ -1688,14 +1691,6 @@ layers 34:
 168
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png width=600>|https://www.primes.tech/3st-chapter/]]
-
-Simak kalimat² berikut:  
-
-''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
-
-Sebelumnya sempat saya singgung bahwa sayang kurang sependapat bila angka ''[[13|tigabelas (13)]]'' sebagai ''rather top right'',  tapi saya sependapat untuk angka ''[[11|sebelas (11)]]'' sebagai ''top left''.
-
-Anda bisa lihat pada tabel di atas bahwa angka yang memiliki cross di angka ''[[1|satu (1)]]'' adalah ''[[1]]'', ''[[11]]'', ''[[19]]'' dan ''[[29]]'' dimana jumlahnya secara pasangan yaitu:(11,19) dan (1,29) adalah ''[[30]]''. Dengan demikian mereka inilah yang menjadi ''top left'' dan ''top right''.
 
 ```
 5 layers:
