@@ -2024,9 +2024,17 @@ Twin Primes:
 19: 28 - 5 = 285 » 5
 ```
 Bila Anda jeli maka Anda akan melihat bahwa saya sudah mengatur bagian dari pemaparan ini mengikuti formasi ''[[786]]''. Strukturnya dibuat dalam 3 bagian yang masing² mewakili Formasi ''[[7]]'', ''[[8]]'' dan ''[[6]]'':
-
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+-=--+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+Dimana bilangan yang menjadi patokan dari uraian mengikuti modulo 30:
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>|https://www.primes.tech/2st-chapter/]]
 
+Penempatan bilangannya bisa dijelaskan seperti berikut ini:
 ```
 ---
 19:40:6
@@ -2053,13 +2061,13 @@ Bila Anda jeli maka Anda akan melihat bahwa saya sudah mengatur bagian dari pema
 ----
 1:49=7² » 72 (void) 
 ```
-Formasi ini ditempatkan sesuai dengan bagan berikut:
+Formasi ini diatur mengikuti alur sesuai dengan bagan berikut:
 
 <br>[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=600>]]
 
 Dengan demikian dalam paparan ini Anda akan jumpai 3 x 10 = 30 sub dengan bobot per 10 sub yaitu 16 jadi totalnya 3 x 16 = 48. 
 
-Dalam setiap 10 sub ini terdapat 6 sub yang terkoneksi langsung dengan [[Programming#faktorisasi|formasi 19]]:
+Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan [[Programming#faktorisasi|formasi-19]]:
 
 ```
 1:1:0 - Arsitektur ... 7:Primes(142857)
