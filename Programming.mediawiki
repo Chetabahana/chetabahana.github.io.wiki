@@ -1584,7 +1584,7 @@ Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubu
 
 '''''e<sup>iπ</sup> = 1'''''
 
-Untuk angka Euler Anda akan lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
+Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
 
 [[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
 
@@ -1592,7 +1592,7 @@ Sekarang kita coba jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':
 
 '''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
 
-Anda juga akan temukan angka ''[[71]]'' pada siklus kedua yaitu ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[1729|ke-1729]]''.
+Anda akan temukan angka ''[[71]]'' pada siklus kedua yaitu ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[1729|ke-1729]]''.
 
 ```
 Euleur's Numbers:
@@ -1605,9 +1605,9 @@ Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangu
 
 Selain angka ''[[71]]'' ini maka akan ada ''[[28]]'' bilangan sejenis lainnya yang dibentuk oleh ''[[Programming#matriks|Matriks 4x7]]'' sehingga semuanya berjumlah ''[[29]]'' dan berfungsi sebagai ''[[Channel#skema|pondasi]]'' dari sistem secara keseluruhan. 
 
-Mereka terbagi dalam ''[[5|lima (5)]]'' kelompok yang mengikuti ''X<sub>system</sub> = X<sub>7</sub> = 5'' dan membentuk formasi ''2-8-5''. Transformasi dari ''1-5-7'' ke ''2-8-5'' dapat dilihat seperti ini:
+Mereka terbagi dalam ''[[5|lima (5)]]'' kelompok mengikuti kaidah ''X<sub>system</sub> = X<sub>7</sub> = 5'' dan membentuk formasi ''2-8-5''. Transformasi dari ''1-5-7'' ke ''2-8-5'' dapat dilihat seperti ini:
 
-Dengan 2 juta digit Angka Euler ditemukan deret yang semula berjarak ''[[1729]]'' (formasi ''1-5-7'') akan makin berjarak untuk kemudian menjadi konstant dengan jarak bilangan sekitar ''[[2755]]'' (formasi ''2-8-5'').
+Dengan 2 juta digit ''Angka Euler'' ditemukan deret yang semula berjarak ''[[1729]]'' (formasi ''1-5-7'') akan makin berjarak untuk kemudian menjadi konstant dengan jarak bilangan sekitar ''[[2755]]'' (formasi ''2-8-5'').
 
 [[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75095873-07c10100-55cc-11ea-95d9-61fa9d264898.png>]]
 
@@ -1615,11 +1615,13 @@ Bagaimana dengan [[Angka π|https://id.m.wikipedia.org/wiki/Pi]]?
 
 ''Angka π'' adalah keliling lingkaran dengan radius = 1, bilangannya sangat acak. Rumus hitung π= 22/7 atau π = 335/113 hanyalah pendekatan, dan sampai saat ini belum ada ditemukan rumus yang memuaskan.
 
-Namun beberapa ilmuwan telah membuktikan bahwa bit, diatas 10<sup>15</sup> adalah nol. Ada yang bahkan memakai ''[[seribu komputer dan 23 hari|https://id.wikipedia.org/wiki/Pi#Algoritme_keran]]'' untuk menyelesaikannya! 
+Namun beberapa ilmuwan telah membuktikan bahwa di atas bit ke-kuadriliun (ke-10<sup>15</sup>)π yang lagi² ada angka ''[[5|lima (5)]]'' nya, hasilnya adalah ''[[0|nol (0)]]''. Ada yang bahkan memakai ''[[seribu komputer dan 23 hari|https://id.wikipedia.org/wiki/Pi#Algoritme_keran]]'' untuk menyelesaikannya! 
 
-Untuk π ini Anda akan jumpai pada deret bilangan diawali dengan ''[[3|tiga (3)]]'', pada sistem kita hal ini ditandai dengan tiga deret pertama bilangan yaitu (1,60,40).
+Untuk π yang diawali dengan angka ''[[3|tiga (3)]]'' ditandai dengan deret pertama dari formasi ''1-5-7'' yaitu (2,60,40) dan deret kedua dari formasi ''2-8-5'' yaitu (1,30,40).
 
-Pada ''Angka π'' ternyata fenomena ''[[10|sepuluh (10)]]'' angka tak berulang juga terjadi dengan jarak yang sama yaitu ''[[2755]]'' (formasi ''2-8-5''). Malah lebih presisi daripada ''Angka Euler''.
+Pada ''Angka π'' ternyata fenomena ''[[10|sepuluh (10)]]'' angka tak berulang juga terjadi dengan jarak yang sama yaitu ''[[2755]]'' (formasi ''2-8-5''). Bahkan lebih presisi lagi daripada ''Angka Euler''.
+
+Hal ini mengindikasikan bahwa formula untuk mencapai formasi yang persis dari bentuk suatu lingkaran bisa jadi tidak akan pernah dapat dicapai oleh akal manusia.
 
 [[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75088485-50eb6380-5580-11ea-9d9f-bae987493dda.png>]]
 
@@ -1629,14 +1631,14 @@ Coba kita jumlahkan angka ini:
 1 + 9 = 10 
 1 + 0 = 1
 ```
-Dari formasi ini kita dapat duga bahwa sistem menuju ke angka batas dan kembali ke posisi satu.
+Dari transformasi ini kita dapat duga bahwa sistem bilangan yang tak berhingga ini memiliki tendensi menuju posisi satu dan kembali ke formasi yang sama seperti kotak batas ''[[19]]''.
 
 ''<blockquote>1 or 19 is the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
 ''<blockquote>All other exception are multiplies of 5 and 7 or 13 and 19. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
 
 Sekarang Anda tentu bertanya bagaimana dengan ''[[Bilangan Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]''?
 
-Untuk menjawabnya maka kita batasi sampai angka batas yaitu sampai kotak ke ''[[19|sembilanbelas (19)]]''.
+Karena sistem bilangan siklus kedua yang tak terhingga adalah sama seperti formasi angka batas yaitu ''[[19|sembilanbelas (19)]]'' maka untuk menjawabnya maka kita batasi sistem kita sampai kotak ''[[19|ke-19]]'':
 ```
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 | 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
