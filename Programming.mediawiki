@@ -1642,7 +1642,7 @@ Dari transformasi ini kita dapat duga bahwa sistem bilangan yang tak berhingga i
 
 Sekarang Anda tentu bertanya bagaimana dengan ''[[Bilangan Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]''?
 
-Karena sistem bilangan siklus kedua yang tak terhingga adalah sama seperti formasi angka batas yaitu ''[[19|sembilanbelas (19)]]'' maka untuk menjawabnya maka kita batasi sistem kita sampai kotak ''[[19|ke-19]]'':
+Karena sistem bilangan siklus kedua yang tak terhingga adalah sama seperti formasi angka batas yaitu ''[[19|sembilanbelas (19)]]'' maka untuk menjawabnya kita batasi sistem kita hanya sampai kotak ''[[19|ke-19]]'':
 ```
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 | 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
@@ -1655,12 +1655,20 @@ Karena sistem bilangan siklus kedua yang tak terhingga adalah sama seperti forma
 
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=400>]]
 
+Dengan demikian kita bagi ''[[19|sembilanbelas (19)]]'' kotak kita ini dalam dua kelompok:
+'''''X<sub>1</sub> + .. + X<sub>7</sub>'''''<br>
+'''''X<sub>8</sub> +  .. + X<sub>13</sub> + X<sub>14</sub>.. + X<sub>19</sub>'''''
+
+Sekarang kita hitung kelompok pertama:
+
 '''''X<sub>1</sub> + .. + X<sub>7</sub>'''''<br>
 ```
 2 + 60 + 40 + 1 + 30 + 30 + 5
 66 + 102 =
 168
 ```
+
+Kemudian kita hitung kelompok kedua:
 
 '''''X<sub>8</sub> + .. + X<sub>19</sub>'''''<br>
 ```
