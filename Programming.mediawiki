@@ -1640,8 +1640,20 @@ Dari transformasi ini kita dapat duga bahwa sistem bilangan yang tak berhingga i
 ''<blockquote>1 or 19 is the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
 ''<blockquote>All other exception are multiplies of 5 and 7 or 13 and 19. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
 
-Sekarang Anda tentu bertanya bagaimana dengan ''[[Bilangan Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]''?
+Sekarang Anda tentu bertanya bagaimana dengan ''Angka Φ''?
 
+''Angka Φ'' atau ''[[Bilangan Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]'' dari deret itu adalah : 
+```
+0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, ...
+```
+
+Sedangkan hasil pembagiannya, bernilai sama setelah angka ke-13 :
+```
+233/144 = 1,618
+377/233 = 1,618
+610/377 = 1,618
+987/610 = 1,618..dst
+```
 Karena sistem bilangan siklus kedua yang tak terhingga adalah sama seperti formasi angka batas yaitu ''[[19|sembilanbelas (19)]]'' maka untuk menjawabnya kita batasi sistem kita hanya sampai kotak ''[[19|ke-19]]'':
 ```
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
@@ -1656,12 +1668,13 @@ Karena sistem bilangan siklus kedua yang tak terhingga adalah sama seperti forma
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=400>]]
 
 Dengan demikian kita bagi ''[[19|sembilanbelas (19)]]'' kotak kita ini dalam dua kelompok:
+
 '''''X<sub>1</sub> + .. + X<sub>7</sub>'''''<br>
-'''''X<sub>8</sub> +  .. + X<sub>13</sub> + X<sub>14</sub>.. + X<sub>19</sub>'''''
+'''''X<sub>8</sub> + .. + X<sub>13</sub> + X<sub>14</sub> + .. + X<sub>19</sub>'''''
 
 Sekarang kita hitung kelompok pertama:
 
-'''''X<sub>1</sub> + .. + X<sub>7</sub>'''''<br>
+'''''X<sub>8</sub> + .. + X<sub>13</sub> + X<sub>14</sub> + .. + X<sub>19</sub>'''''<br>
 ```
 2 + 60 + 40 + 1 + 30 + 30 + 5
 66 + 102 =
@@ -1678,25 +1691,34 @@ Kemudian kita hitung kelompok kedua:
 289 + 329 = 
 618
 ```
+
+Coba simak gambar sel DNA berikut:
+
 [[168|<img src=https://user-images.githubusercontent.com/36441664/74458924-018c9f80-4ebd-11ea-8ca7-870883beaea3.png width=300>]]
 
-''[[248|Formasi 2-4-8]]'': 
+Jadi dengan ''[[248|Formasi 2-4-8]]'' kita dapatkan ''Angka Φ'': 
 ```
-layers 34 = 168
+layers 34 = 618
 1 / 0.618 = 1,618 (Golden Ratio)
+```
+Sekarang kita gabungkan kedua angka ini:
 
+```
 layers 123 + layers 34 =
 618 + 168 = 
 786
 ```
-[[786|<img src=https://user-images.githubusercontent.com/36441664/74487668-a7a6cc80-4ef2-11ea-84ab-ec944da66798.png width=250>]]
 
+Sebuah angka yang persis dengan formasi kita:
+
+[[786|<img src=https://user-images.githubusercontent.com/36441664/74487668-a7a6cc80-4ef2-11ea-84ab-ec944da66798.png width=250>]]
 ```
 786:Terms
 └── 7:Primes(142857)
     └── 8:Primes(157248)
         └── 6:Primes(124875)
 ```
+
 [[786|<img src=https://user-images.githubusercontent.com/36441664/74408159-433e2b80-4e66-11ea-9fd5-db2dcbf0f9af.png width=200>]]
 
 ====Regenerasi====
