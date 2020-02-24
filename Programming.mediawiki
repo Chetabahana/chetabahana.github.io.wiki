@@ -487,47 +487,6 @@ Jadi angka ''[[13]]'' tidak berada di ujung kanan, karena jika ''[[5]]'' ada di 
 
 Namun sejauh ini kita tidak mendapatkan hubungan angka ''[[24|duapuluhempat (24)]]'' dengan penjumlahan dari angka ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]''. Seharusnya dapat digunakan sebagai [[Programming#implementasi|representasi]] dari bilangan prima kembar yang ada diantara node yang berjumlah ''[[1729]]''.
 
-Sebagai contoh, kasus kita coba ambil bentuk penyebarannya seperti ini:
-
-[[Channel#skema|<img src=https://user-images.githubusercontent.com/36441664/72616419-7bd30e00-3969-11ea-9abe-f10c0fd81b53.jpg width=300>]]
-
-Bentuk ini hanya menandai dimana saja bilangan prima berada dan dilakukan secara spiral. Tidak nampak ada bentuk hubungannya dengan bilangan prima kembar. 
-
-Sekarang kita coba bicara dengan ''[[hexagonal spiral|https://stackoverflow.com/questions/2142431/algorithm-for-creating-cells-by-spiral-on-the-hexagonal-field]]'':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif width=400>|https://oeis.org/A003215]]
-
-Bentuk ini pun tidak berhubungan, dia hanya menepatkan bilangan secara ''[[Programming#Skema|hexagonal]]'' dan menandai bilangan secara diagonal. 
-
-Sekarang kita coba ambil bentuk yang menempatkan bilangan prima secara ''hexagonal'':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png>|https://mae.ufl.edu/~uhk/TWIN-PRIMES.pdf]]
-
-Nah ini mulai ada harapan. Sekilas bentuknya  mengingatkan kita tentang ''[[Channel#skema|sarang laba²]]'' yang pernah dibahas sebelunmya:
-
-[[Channel#skema|<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png width=400>]]
-
-Namun apa hubungannya dengan angka ''[[11]]'', ''[[13]]'', atau ''[[24]]''? Tetap tidak ditemukan suatu hubungan yang spesifik.
-
-Kita coba bentuk lain.. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png>|https://blog.world-mysteries.com/science/sacred-geometry/]]
-
-Atau yang seperti ini.. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72663292-7cc87600-3a23-11ea-88b6-ffb0bd28be86.jpg width=500>|https://blog.world-mysteries.com/science/sacred-geometry/]]
-
-Tetap tidak ada.. <br>
-Stack.. 
-
-Kira² seperti itulah proses yang sering saya alami ketika memetakan suatu korelasi guna merealisasikan suatu rancangan. 
-
-Prinsipnya apa yang kita tetapkan dalam suatu korelasi maka bisa jadi itu benar bisa juga salah. Namun apabila kita tidak menetapkan suatu korelasi maka jelas akan salah karena apa yang dilakukan tidak ada berhubungan.. 
-
-Ibaratnya lagi lapar ingin makan enak dan lahap tapi sakit gigi, kan gak nyambung..
-
-Maka dalam rangka mencari hubungan angka ''[[24]]'' ini dengan bilangan prima sempat membuat vakum selama beberapa waktu.
-
 Akhirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan judul: 
 
 # ''[[More Prime Patterns - Prime Circle|http://recmath.org/Magic%20Squares/moreprimes.htm#A%20Prime%20Circle]]''
