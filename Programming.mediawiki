@@ -494,10 +494,6 @@ Akhirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan jud
 
 Ide nya itu adalah tentang cara untuk mengatur bilangan prima dalam cincin konsentris masing-masing ''[[24|duapuluhempat (24)]]'' angka. 
 
-<br>Seperti ini bentuk distribusinya untuk angka hingga 167:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72780087-779c3e80-3c50-11ea-8e8a-17996ffbfd7b.gif>|http://recmath.org/Magic%20Squares/moreprimes.htm]]
-
 Berikut penampakkan dari hasil pewarnaan dari bilangan prima yang ditulis dalam [[kode python|https://github.com/rdisipio/prime_numbers/blob/master/primes.py]].
 ```python
 for x, y, n in zip(th_numbers, r_numbers, n_numbers):
