@@ -180,7 +180,9 @@ Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#
 
 Jadi seperti halnya ''[[6|angka enam (6)]]'' yang tidak menyertakan angka ''[[7|tujuh (7)]]'', maka angka ''[[7|tujuh (7)]]'' juga tidak pernah menyertakan ''[[6|angka enam (6)]]''.
 
-Selain ''[[6|angka enam (6)]]'' maka angka ''[[7|tujuh (7)]]'' juga tidak menyertakan angka ''[[3|tiga (3)]]'' dan ''[[9|sembilan (9)]]'' yang angkanya ada di bilangan '''''[[139]]'''''. Dia hanya mengambil angka ''[[1|satu (1)]]'' nya saja. 
+Selain ''[[6|angka enam (6)]]'' maka angka ''[[7|tujuh (7)]]'' juga tidak menyertakan angka ''[[3|tiga (3)]]'' dan ''[[9|sembilan (9)]]'' yang angkanya ada di bilangan '''''[[139]]'''''.
+
+Dia hanya mengambil angka ''[[1|satu (1)]]'' nya saja. 
 
 Mengapa seperti itu?<br>
 Ada apa dengan bilangan² ini? 
@@ -882,10 +884,6 @@ Oleh karenanya perlu kita tetapkan skala prioritas dari pemetaan keistimewaan be
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=500>|https://www.primesdemystified.com/]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73029568-5b73e980-3e6a-11ea-9c33-3067dbfe2896.jpg width=800>|https://www.primesdemystified.com/]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73029570-5b73e980-3e6a-11ea-9ea5-8ae3872def18.jpg width=800>|https://www.primesdemystified.com/]]
-
 ===Metode===
 Kubus Metatron adalah sosok geometris dua dimensi yang dibuat dari 13 lingkaran yang sama. 
 
@@ -906,8 +904,6 @@ Bentuknya 12 bola di sekitar 1, yang mencerminkan 12 jam dari sebuah jam
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=200>]]
 
 [[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215277-1e657f00-4cd3-11ea-9124-56b2984f953e.png width=600>]]
-
-[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215419-9c298a80-4cd3-11ea-8332-93c16aa0ec4d.png width=800>]]
 
 ====Matriks====
 * [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
@@ -976,38 +972,6 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>|https://oeis.org/A003215]]
 
-```
-1729 = 1 + 1728 = 1³ + 12³ => 1 + 12 = 13
-1729 = 1000 + 729 = 10³ + 9³ => 10 + 9 = 19
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72317196-0813d580-36cb-11ea-8a4f-1f45a76d0371.png width=300>|https://favpng.com/png_view/mathematics-ulam-spiral-prime-number-mathematics-png/tm44CnsK]]
-
-<source>
-              |              |              |              |              |
-   Object-1 --|-> Object-2 --|-> Object-3 --|-> Object-4 --|-> Object-5 --|-> Object-6
-    Input   --|-> f(Input) --|->   Data   --|->  f(Data) --|->  Result  --|->  Output
-              |              |              |              |              |
-           Method-6       Method-1       Method-2       Method-3       Method-5      
-            Input        Sub Input      Uji Input      Sub Output       Output
-              |              |              |              |              |
-              |            <-|--         Method-4        <-|--            |
-              |              |          Uji Output         |              |
-              |              |              |              |              |
-</source>
-[[<img src="https://chetabahana.files.wordpress.com/2018/07/bagan-eksekusi.png">|https://chetabahana.github.io/sequence]]
-
-[[<img src="https://user-images.githubusercontent.com/36441664/73067809-2f914c00-3edc-11ea-8cef-1d7035c241cb.png" width=800>|https://chetabahana.github.io/sequence]]
-
-<table>
-<tr><th rowspan="3">Object</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
-<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
-<tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
-<tr align="center"><td rowspan="3">[[tree|https://github.com/MarketLeader/marketleader.github.io/wiki/Toko-ke-Stok]]</td><td align="left">[[route|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>7,37
-</td><td>-</td><td>2</td><td>3</td><td>4</td><td>3</td><td>-</td><td>7,37</td><td>-</td><td rowspan="3">140</td></tr>
-<tr align="center"><td align="left">[[channel|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>20,20,28,28</td><td>-</td><td>4</td><td>4</td><td>7</td><td>9</td><td>-</td><td>7,13,20,28,28</td><td>-</td></tr>
-</table>
-
 ====Eksternal====
 * [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
 
@@ -1045,36 +1009,6 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 [[8|<img src=https://user-images.githubusercontent.com/36441664/74058193-10d0a080-4a18-11ea-80f2-ef26e0b50344.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73879041-52cddb00-488e-11ea-816b-04dcb0573dad.png width=500>|https://www.picuki.com/tag/mdecmaths]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73958409-79e1e680-493a-11ea-9939-d434b683fbdb.png width=500>|http://www.linux-host.org/energy/srodin.html]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74097748-85076300-4b42-11ea-811f-51122a392e89.png>|https://www.primesdemystified.com/]]
-
-```
-2: {2, 1, 5, 4, 8, 7}
-4: {4, 2, 1, 8, 7, 5}
-8: {8, 4, 2, 7, 5, 1}
-
-1: {1, 5, 7, 2, 4, 8}
-5: {5, 7, 8, 1, 2, 4}
-7: {7, 8, 4, 5, 1, 2}
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73068061-db3a9c00-3edc-11ea-8e72-6ac7532c9539.jpg>|https://math.stackexchange.com/questions/3297805/all-prime-numbers-within-2-columns-of-number-pyramid-proof]]
-
-<table>
-<tr><th rowspan="3">Enkapsulasi</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
-<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
-<tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
-<tr align="center"><td>[[Flowchart#variable|variable]]</td><td align="left">[[start|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">1</td><td>18</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>19</td></tr>
-<tr align="center"><td rowspan="5">[[Flowchart#method|method]]</td><td align="left">[[operation|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>8</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>9</td><td>-</td><td>17</td></tr>
-<tr align="center"><td align="left">[[subroutine|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td>-</td><td title="Start">-</td><td>-</td><td>3</td><td>-</td><td>9</td><td>-</td><td>-</td><td>-</td><td>-</td><td>12</td></tr>
-<tr align="center"><td align="left">[[inputoutput|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>-</td><td>11</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>11</td></tr>
-<tr align="center"><td align="left">[[condition|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>9</td><td>-</td><td>10</td><td>-</td><td>-</td><td>-</td><td>19</td></tr>
-<tr align="center"><td align="left">[[parallel|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>18</td><td>-</td><td>-</td><td>18</td></tr>
-<tr align="center"><td>[[Flowchart#variable|variable]]</td><td align="left">[[end|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>-</td><td>20</td><td>-</td><td>-</td><td>-</td><td>-</td><td>20</td><td>-</td><td>3</td><td>43</td></tr></table>
-
-[[<img src=https://chetabahana.github.io/images/skema/flowchart.png>|https://oeis.org/A003215]]
 
 ==Pengembangan==
 * [[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/questions/15082/what-does-5-and-3-mean-in-dna-and-rna-strands]]
