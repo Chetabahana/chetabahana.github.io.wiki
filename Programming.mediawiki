@@ -846,6 +846,55 @@ Oleh karenanya perlu kita tetapkan skala prioritas dari pemetaan keistimewaan be
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72756291-4fd0ba80-3bff-11ea-96bc-3ccc02802fa3.png width=400>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
+Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
+```
+5 ... 5
+7 ... 25 ... 2 + 5
+8 ... 125 ... 1 + 2 + 5
+4 ... 625 ... 6 + 2 + 5 = 13
+2 ... 3125 ... 3 + 1 + 2 + 5 = 11
+1 ... 15625 ... 1 + 5 + 6 + 2 + 5 = 19 ... 1 + 9 = 10 ... 1 + 0
+--
+5 ... 78125 ... 7 + 8 + 1 + 2 + 5 = 23 ... 2 + 3
+7 ... 390625 ... 3 + 9 + 6 + 2 + 5 = 25 ... 2 + 5
+8 ... 1953125 ... 1 + 9 + 5 + 3 + 1 + 2 + 5 = 26 ... 2 + 6
+4 ... 9765625 ... 9 + 7 + 6 + 5 + 6 + 2 + 5 = 40 ... 4 + 0
+2 ... 48828125 ... 4 + 8 + 8 + 2 + 8 + 1 + 2 + 5 = 38 ... 3 + 8 = 11 ... 1 + 1
+1 ... 244140625 ... 2 + 4 + 4 + 1 + 4 + 0 + 6 + 2 + 5 = 28 ... 2 + 8 = 10 ... 1 + 0
+--
+
+(578421) vs(124875) emerges!
+...and this pattern repeats to INFINITY!
+
+```
+
+Jadi tidak seperti halnya formasi ''[[Programming#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
+
+Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
+
+Mengingat sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''[[Programming#skema|hexagonal]]'' dari angka ''[[6|enam (6)]]'' maka lebih tepat jika disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
+
+[[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png>]]
+
+Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
+
+Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
+
+```
+7:Primes(142857)
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+```
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+
+[[6|<img src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73878876-f8cd1580-488d-11ea-8b41-0671f71cffb7.png width=500>|https://www.picuki.com/tag/mdecmaths]]
+
 ====Model====
 * [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
 * [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
@@ -1033,207 +1082,6 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 
 ====Internal====
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72823430-49494e00-3ca6-11ea-93d0-9cc2be10a1be.jpg width=300>]]
-
-
-====Eksternal====
-* [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
-
-<br>Seperti halnya angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' yang memiliki siklus periodik maka angka ''[[23|duapuluhtiga (23)]]'' adalah juga ''[[angka siklus|https://en.m.wikipedia.org/wiki/Transposable_integer]]'' bedanya siklus nya adalah ''[[22|duapuluhdua (22)]]'' periodik.
-
-```
-1/23 = 0.0434782608695652173913 (22 periodik) 
-1/299 » LCM (6,22) = 66
-299 = 13 x 23
-```
-Algoritma ini dapat dijumpai pada ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yaitu struktur di dalam sel berupa deret panjang molekul yang terdiri dari satu molekul ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'' dan berbagai protein terkait yang merupakan informasi genetik suatu organisme.
-
-<br>Pada tahun 1955, [[Joe Hin Tjio|https://id.wikipedia.org/wiki/Joe_Hin_Tjio]], seorang ilmuwan Amerika kelahiran Indonesia berhasil membuktikan bahwa kromosom manusia terdiri dari ''[[23]]'' pasang, bukan 24 pasang seperti yang diyakini para ahli genetika sejak lama.
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=400>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-[[168|<img src=https://user-images.githubusercontent.com/36441664/74459606-2c2b2800-4ebe-11ea-99fe-586190ab5031.png width=600>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74587130-56e1c180-5021-11ea-8bb3-a4060cc80eaa.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74587061-79bfa600-5020-11ea-920e-90aef70a561c.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74587067-90fe9380-5020-11ea-8969-ecb0d6850ab3.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
-
-[[157|<img src=https://user-images.githubusercontent.com/36441664/74556668-28b4a100-4f91-11ea-960f-dfc804f76e8a.png>]]
-
-Berikutnya kita lihat lagi ''[[12#khusus|peta composite & prime]]''.<br>
-Entah kebetulan atau tidak, ada kalimat bahwa angka ''[[6|enam (6)]]'' berupa garis lurus:  
-
-''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
-''<blockquote>The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12.</blockquote>''
-
-[[157|<img src=https://user-images.githubusercontent.com/36441664/74586390-8a205280-5019-11ea-92b6-f9ef8fe634b4.png>]]
-
-[[248|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=300>]]
-```
-6:Primes(124875)
-12 = 4 + 8 = 7 + 5
-```
-
-Keseimbangan ini dapat dijumpai pada ''Magic Hexagon''. Anda bisa lihat bahwa angka ''[[5|lima (5)]]'' akan selalu berada di tengah, dimana pada lingkaran tengah terdapat putaran angka yang mengapit angka ''[[6|enam]]'': 5-7, 2-4-8, 1-6-8, 1,5-7.
-
-[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=400>]]
-
-Putaran 1-6-8 dan 2-4-8 yang sekaligus merepresentasikan angka ''[[168]]'' dan ''[[248]]'' sudah kita bahas sebelumnya, tersisa satu putaran lagi yaitu putaran 1,5-7. Dan dia adalah juga satu²nya yang belum terbahas:
-```
-786 Terms:
-└── 7:Primes(142857)
-    └── 8:Primes(157248)
-        └── 6:Primes(124875)
-
-5-7:Terms » 139
-2-4-8:Terms » 786
-8-7:Terms » 8/7 = 1.14285... 114 & 285
-1-5-7:Terms » ?
-```
-Pada kromosom kode XY dan XX ada pada urutan kromosom ke [[23]], jika Anda jumlahkan [[2]] plus [[3]] maka akar digitalnya adalah angka [[5|lima (5)]] dan angka ini di setiap pembahasan selalu berhubungan dengan angka [[7|tujuh (7)]]. 
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=400>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-Kedua angka²: [[5|lima (5)]] dan [[7|tujuh (7)]] ini ada pada putaran 1,5-7, jadi seharusnya angka '''''[[157]]''''' memiliki makna tersendiri. Coba Anda simak persamaan berikut:
-
-```
-R = XY + XX
-XY = XX + f(X)
-R = XX + f(X) + XX
-
-f(X) » (1-5-7) » 157
-Formasi (2-4-8) » 786 = XX 
-Formasi (1-5-7) » R
-```
-
-[[248|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=300>]]
-```
-3 » (5-7): 139
-7 » (8-7): 114 + 285 = 399
-13 » (2-4-8): 139 + 248 + 399 = 786
-19 » (1-5-7): 786 + 157 + 786 = 1729
-```
-
-[[1729|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
-
-==Pengembangan==
-* [[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/questions/15082/what-does-5-and-3-mean-in-dna-and-rna-strands]]
-* [[What does prime stands for 5'-3' in DNA? What is the purpose of using a dash ( ' )?|https://www.quora.com/What-does-prime-stands-for-5-3-in-DNA-What-is-the-purpose-of-using-a-dash-What-does-this-dash-represent]]
-
-Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi yang sangat istimewa pada bilangan prima adalah juga relevan dalam [[Programming#implementasi|proses pemrograman]] suatu project.
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-```
-2 Primes:  (2, 3), (3, 5) 
-3 Primes:  (3, 5), (5, 7)
-6 Primes: (5, 7), (11, 13), (17, 19)
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=800|https://en.wikipedia.org/wiki/DNA>]]
-
-===Target===
-Sebelumnya kita sudah bahas tentang urutan ''[[Programming#metode|P(124875)]]'' pada kaidah ''vortex''. 
-
-Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'': 
-
-```
-1 ... 1
-2 ... 2
-4 ... 4
-8 ... 8
-7 ... 16 ... 1 + 6
-5 ... 32 ... 3 + 5
---
-1 ... 64 ... 6 + 4 = 10 ... 1 + 0
-2 ... 128 ... 1 + 2 + 8 = 11 ... 1 + 1
-4 ... 256 ... 2 + 5 + 6 = 13 ... 1 + 4
-8 ... 512 ... 5 + 1 + 2
-7 ....1024 ... 1 + 0 + 2 + 4 = 7
-5 ....2048 ... 2 + 0 + 4 + 8 = 14 ... 1 + 4
-
-(124875) emerges!
-...and this pattern repeats to INFINITY!
-
-```
-
-Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
-```
-0.5 = 1 / 2
-0.25 = 0.5 / 2
-0.125 = 0.25 / 2
-0.0625 = 0.125 / 2
-0.03125 = 0.0625 / 2
-0.015625 = 0.03125 / 2
---
-
-(157842) emerges!
-...and this pattern repeats to INFINITY!
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
-
-Pada fenomena alam hal ini merupakan proses regenerasi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-====Relevansi====
-Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
-```
-5 ... 5
-7 ... 25 ... 2 + 5
-8 ... 125 ... 1 + 2 + 5
-4 ... 625 ... 6 + 2 + 5 = 13
-2 ... 3125 ... 3 + 1 + 2 + 5 = 11
-1 ... 15625 ... 1 + 5 + 6 + 2 + 5 = 19 ... 1 + 9 = 10 ... 1 + 0
---
-5 ... 78125 ... 7 + 8 + 1 + 2 + 5 = 23 ... 2 + 3
-7 ... 390625 ... 3 + 9 + 6 + 2 + 5 = 25 ... 2 + 5
-8 ... 1953125 ... 1 + 9 + 5 + 3 + 1 + 2 + 5 = 26 ... 2 + 6
-4 ... 9765625 ... 9 + 7 + 6 + 5 + 6 + 2 + 5 = 40 ... 4 + 0
-2 ... 48828125 ... 4 + 8 + 8 + 2 + 8 + 1 + 2 + 5 = 38 ... 3 + 8 = 11 ... 1 + 1
-1 ... 244140625 ... 2 + 4 + 4 + 1 + 4 + 0 + 6 + 2 + 5 = 28 ... 2 + 8 = 10 ... 1 + 0
---
-
-(578421) vs(124875) emerges!
-...and this pattern repeats to INFINITY!
-
-```
-
-Jadi tidak seperti halnya formasi ''[[Programming#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
-
-Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
-
-Mengingat sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''[[Programming#skema|hexagonal]]'' dari angka ''[[6|enam (6)]]'' maka lebih tepat jika disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
-
-[[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png>]]
-
-Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
-
-Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
-
-```
-7:Primes(142857)
-└── 8:Primes(157248)
-    └── 6:Primes(124875)
-```
-Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
-Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
-
-''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
-''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
-
-[[6|<img src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73878876-f8cd1580-488d-11ea-8b41-0671f71cffb7.png width=500>|https://www.picuki.com/tag/mdecmaths]]
-
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[5]]'' dan ''[[786]]'' ini pada ''[[Trace|bagian terpisah]]''. 
-
-====Identifikasi====
-* [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
 
 Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
 
@@ -1460,6 +1308,156 @@ Karena yang merupakan ''mirror'' dari  ''[[11]]'' adalah ''[[19]]'' maka seharus
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 ```
 Sampai tahap ini semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga (3)]]'' kotak setelah ''[[19]]''.
+
+
+====Eksternal====
+* [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
+
+<br>Seperti halnya angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' yang memiliki siklus periodik maka angka ''[[23|duapuluhtiga (23)]]'' adalah juga ''[[angka siklus|https://en.m.wikipedia.org/wiki/Transposable_integer]]'' bedanya siklus nya adalah ''[[22|duapuluhdua (22)]]'' periodik.
+
+```
+1/23 = 0.0434782608695652173913 (22 periodik) 
+1/299 » LCM (6,22) = 66
+299 = 13 x 23
+```
+Algoritma ini dapat dijumpai pada ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yaitu struktur di dalam sel berupa deret panjang molekul yang terdiri dari satu molekul ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'' dan berbagai protein terkait yang merupakan informasi genetik suatu organisme.
+
+<br>Pada tahun 1955, [[Joe Hin Tjio|https://id.wikipedia.org/wiki/Joe_Hin_Tjio]], seorang ilmuwan Amerika kelahiran Indonesia berhasil membuktikan bahwa kromosom manusia terdiri dari ''[[23]]'' pasang, bukan 24 pasang seperti yang diyakini para ahli genetika sejak lama.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=400>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459606-2c2b2800-4ebe-11ea-99fe-586190ab5031.png width=600>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74587130-56e1c180-5021-11ea-8bb3-a4060cc80eaa.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74587061-79bfa600-5020-11ea-920e-90aef70a561c.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74587067-90fe9380-5020-11ea-8969-ecb0d6850ab3.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
+
+[[157|<img src=https://user-images.githubusercontent.com/36441664/74556668-28b4a100-4f91-11ea-960f-dfc804f76e8a.png>]]
+
+Berikutnya kita lihat lagi ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, ada kalimat bahwa angka ''[[6|enam (6)]]'' berupa garis lurus:  
+
+''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
+''<blockquote>The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12.</blockquote>''
+
+[[157|<img src=https://user-images.githubusercontent.com/36441664/74586390-8a205280-5019-11ea-92b6-f9ef8fe634b4.png>]]
+
+[[248|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=300>]]
+```
+6:Primes(124875)
+12 = 4 + 8 = 7 + 5
+```
+
+Keseimbangan ini dapat dijumpai pada ''Magic Hexagon''. Anda bisa lihat bahwa angka ''[[5|lima (5)]]'' akan selalu berada di tengah, dimana pada lingkaran tengah terdapat putaran angka yang mengapit angka ''[[6|enam]]'': 5-7, 2-4-8, 1-6-8, 1,5-7.
+
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=400>]]
+
+Putaran 1-6-8 dan 2-4-8 yang sekaligus merepresentasikan angka ''[[168]]'' dan ''[[248]]'' sudah kita bahas sebelumnya, tersisa satu putaran lagi yaitu putaran 1,5-7. Dan dia adalah juga satu²nya yang belum terbahas:
+```
+786 Terms:
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+
+5-7:Terms » 139
+2-4-8:Terms » 786
+8-7:Terms » 8/7 = 1.14285... 114 & 285
+1-5-7:Terms » ?
+```
+Pada kromosom kode XY dan XX ada pada urutan kromosom ke [[23]], jika Anda jumlahkan [[2]] plus [[3]] maka akar digitalnya adalah angka [[5|lima (5)]] dan angka ini di setiap pembahasan selalu berhubungan dengan angka [[7|tujuh (7)]]. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=400>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+Kedua angka²: [[5|lima (5)]] dan [[7|tujuh (7)]] ini ada pada putaran 1,5-7, jadi seharusnya angka '''''[[157]]''''' memiliki makna tersendiri. Coba Anda simak persamaan berikut:
+
+```
+R = XY + XX
+XY = XX + f(X)
+R = XX + f(X) + XX
+
+f(X) » (1-5-7) » 157
+Formasi (2-4-8) » 786 = XX 
+Formasi (1-5-7) » R
+```
+
+[[248|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=300>]]
+```
+3 » (5-7): 139
+7 » (8-7): 114 + 285 = 399
+13 » (2-4-8): 139 + 248 + 399 = 786
+19 » (1-5-7): 786 + 157 + 786 = 1729
+```
+
+[[1729|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
+==Pengembangan==
+* [[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/questions/15082/what-does-5-and-3-mean-in-dna-and-rna-strands]]
+* [[What does prime stands for 5'-3' in DNA? What is the purpose of using a dash ( ' )?|https://www.quora.com/What-does-prime-stands-for-5-3-in-DNA-What-is-the-purpose-of-using-a-dash-What-does-this-dash-represent]]
+
+Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi yang sangat istimewa pada bilangan prima adalah juga relevan dalam [[Programming#implementasi|proses pemrograman]] suatu project.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+```
+2 Primes:  (2, 3), (3, 5) 
+3 Primes:  (3, 5), (5, 7)
+6 Primes: (5, 7), (11, 13), (17, 19)
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=800|https://en.wikipedia.org/wiki/DNA>]]
+
+===Target===
+Sebelumnya kita sudah bahas tentang urutan ''[[Programming#metode|P(124875)]]'' pada kaidah ''vortex''. 
+
+Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'': 
+
+```
+1 ... 1
+2 ... 2
+4 ... 4
+8 ... 8
+7 ... 16 ... 1 + 6
+5 ... 32 ... 3 + 5
+--
+1 ... 64 ... 6 + 4 = 10 ... 1 + 0
+2 ... 128 ... 1 + 2 + 8 = 11 ... 1 + 1
+4 ... 256 ... 2 + 5 + 6 = 13 ... 1 + 4
+8 ... 512 ... 5 + 1 + 2
+7 ....1024 ... 1 + 0 + 2 + 4 = 7
+5 ....2048 ... 2 + 0 + 4 + 8 = 14 ... 1 + 4
+
+(124875) emerges!
+...and this pattern repeats to INFINITY!
+
+```
+
+Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
+```
+0.5 = 1 / 2
+0.25 = 0.5 / 2
+0.125 = 0.25 / 2
+0.0625 = 0.125 / 2
+0.03125 = 0.0625 / 2
+0.015625 = 0.03125 / 2
+--
+
+(157842) emerges!
+...and this pattern repeats to INFINITY!
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
+
+Pada fenomena alam hal ini merupakan proses regenerasi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+====Relevansi====
+====Identifikasi====
+* [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
 
 ===Validasi===
 * [[What's Special About This Number?|https://www.archimedes-lab.org/numbers/Num201_500.html]]
