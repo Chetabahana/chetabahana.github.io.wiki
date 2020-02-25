@@ -1733,10 +1733,23 @@ Angka Fibonacci yang terdekat dengan ''[[618]]'' adalah ''[[610]]'':
 168 » 618
 618 = 610 + 8
 619 = 114th prime
+114 = 6 x 19
+```
+Disini berlaku formasi hexagon. 
 
+''[[Replikasi DNA|https://id.wikipedia.org/wiki/Replikasi_DNA]]'' dengan reaksi berantai ''[[248|formasi 2-4-8]]'' akan menuju bilangan tak berhingga. 
+
+Namun dengan formasi hexagon dan sifat angka ''[[19|sembilanbelas (19)]]'' sebagai pembatas maka ratio nya terhadap sistem secara keseluruhan akan selalu konstan.
+
+Dengan demikian ''formasi 1-6-8'' ke ''formasi 6-1-8'' mengikuti transformasi dari  ''[[7|angka 7]]'' ke formasi ''[[8|angka 8]]'' dan berujung di formasi ''[[6|angka 6]]'':
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
 ```
 
-Dengan sifat angka ''[[19|sembilanbelas (19)]]'' maka ''[[Replikasi DNA|https://id.wikipedia.org/wiki/Replikasi_DNA]]'' dengan reaksi berantai ''[[248|formasi 2-4-8]]'' akan menuju bilangan tak berhingga namun seperti halnya pada ''Angka Euler'' dan ''Angka π'' maka ratio nya terhadap sistem secara keseluruhan akan menuju konstan. 
+Sekarang kita hitung berapa ratio ini sebenarnya..
 
 Pada sistem kita ini ''formasi 2-4-8'' dari angka ''[[168]]'' direpresentasikan oleh angka ''[[618]]''.  
 
