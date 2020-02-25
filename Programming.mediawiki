@@ -1513,7 +1513,7 @@ Karena yang merupakan ''mirror'' dari  ''[[11]]'' adalah ''[[19]]'' maka seharus
 | 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 | 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
-+---+----+-=--+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 ```
 Sampai tahap ini semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga (3)]]'' kotak setelah ''[[19]]''.
 
@@ -1598,8 +1598,6 @@ Jadi bisa kita anggap mereka sebagai ''[[Channel#skema|pilar]]'' dari sistem sec
 
 Mereka terbagi dalam ''[[5|lima (5)]]'' jenis dan ''[[14]]'' kelompok mengikuti kaidah ''X<sub>system</sub> = X<sub>7</sub> = 5'' yang membentuk formasi ''2-8-5''.
 
-Yang menarik pada tabulasi ini adalah sistem bilangan primanya ada di batas angka ''[[41]]'', jika dijumlahkan dengan ''[[14]]'' muncul angka ''[[55]]'' yang entah kebetulan atau tidak, ada di angka ''[[2755]]''.
-
 ```
 7:Primes(142857)
 14 x 2 = 28
@@ -1607,7 +1605,9 @@ Yang menarik pada tabulasi ini adalah sistem bilangan primanya ada di batas angk
 ```
 [[7|<img src=https://user-images.githubusercontent.com/36441664/75165234-a8422d00-5754-11ea-89a1-e354bed3c9e4.png>]]
 
-Dengan 2 juta digit ''Angka Euler'' ditemukan deret yang semula berjarak ''[[1729]]'' (''formasi 1-5-7'') akan makin berjarak untuk kemudian menjadi konstant dengan jarak bilangan sekitar ''[[2755]]'' (''formasi 2-8-5'').
+Dengan 2 juta digit ''Angka Euler'' ditemukan deret yang semula berjarak ''[[1729]]'' (''formasi 1-5-7'') akan makin melebar untuk kemudian menjadi konstant dengan jarak bilangan sekitar ''[[2755]]'' (''formasi 2-8-5'').
+
+Yang menarik, jika kita cek pada deret angka ''pilar'' di atas, sistem bilangan primanya ada di batas angka ''[[41]]'', dijumlahkan dengan ''[[14]]'' muncul angka ''[[55]]'' yang entah kebetulan atau tidak, ada di angka ''[[2755]]'' ini.
 
 Dengan demikian transformasi dari ''1-5-7'' ke ''2-8-5'' itu tidak lain adalah ''[[Programming#konsep|algoritma semut]]''.
 
