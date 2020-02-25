@@ -878,11 +878,63 @@ Bentuknya 12 bola di sekitar 1, yang mencerminkan 12 jam dari sebuah jam
 [[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
 
 ====Proses====
-* [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
+* [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
+* [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=200>]]
 
-[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215277-1e657f00-4cd3-11ea-9124-56b2984f953e.png width=600>]]
+```
+Rn Rm P+ P P++P-
+---- ---- ---- ---- -----
+1 27 13 167 = 180
+4 24 31 149 = 180
+6 22 43 137 = 180
+10 18 67 113 = 180
+11 17 73 107 = 180
+12 16 79 101 = 180
+15 13 97 83 = 180
+17 11 109 71 = 180
+20 8 127 53 = 180
+22 6 139 41 = 180
+24 4 151 29 = 180
+25 3 157 23 = 180
+26 2 163 17 = 180
+```
+Untuk mendapatkan kombinasi ulang maka kita lakukan pemecahan dan penyatuan kembali seperti peta ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' berikut ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
+
+''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
+
+```
+Twin Primes:
+P(5, 7), (11, 13), (17, 19)
+│    │    │
+5:19 │    │
+│    7:17 │
+└──  5 + 7 = 12
+          11 │
+          │  └── 12 + 7 = 19
+          │
+          └──    11 + 7 = 18
+             └── 12 + 13 + 18 = 43
+                                └── 4 + 3 = 7
+
+∑Terms = 19 + 17 + 12 + 11 + 19 + 18 + 43
+       = 78 + 61 = 139
+                   └── 1 + 3 + 9 = 13
+                                    └── 1 + 3 = 4
+```
+
+Disini Anda bisa melihat bahwa angka ''[[7|tujuh (7)]]'', yang juga pasangan dari angka ''[[5|lima (5)]]'' yaitu (5,7), merupakan angka picu terhadap formasi ''[[6|enam (6)]]'' sebagai cermin dari pasangan (3,5) yang mengapit angka ''[[4|empat (4)]]'' seperti terlihat pada konfigurasi dari ''[[prime hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]'' berikut ini:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
 
 ====Matriks====
 * [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
@@ -1149,69 +1201,11 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[5]]'
 ```
 
 ===Validasi===
-* [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
-* [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
-```
-Rn Rm P+ P P++P-
----- ---- ---- ---- -----
-1 27 13 167 = 180
-4 24 31 149 = 180
-6 22 43 137 = 180
-10 18 67 113 = 180
-11 17 73 107 = 180
-12 16 79 101 = 180
-15 13 97 83 = 180
-17 11 109 71 = 180
-20 8 127 53 = 180
-22 6 139 41 = 180
-24 4 151 29 = 180
-25 3 157 23 = 180
-26 2 163 17 = 180
-```
-Untuk mendapatkan kombinasi ulang maka kita lakukan pemecahan dan penyatuan kembali seperti peta ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' berikut ini:
+* [[What's Special About This Number?|https://www.archimedes-lab.org/numbers/Num201_500.html]]
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
+<br>Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
 
-''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
-
-```
-Twin Primes:
-P(5, 7), (11, 13), (17, 19)
-│    │    │
-5:19 │    │
-│    7:17 │
-└──  5 + 7 = 12
-          11 │
-          │  └── 12 + 7 = 19
-          │
-          └──    11 + 7 = 18
-             └── 12 + 13 + 18 = 43
-                                └── 4 + 3 = 7
-
-∑Terms = 19 + 17 + 12 + 11 + 19 + 18 + 43
-       = 78 + 61 = 139
-                   └── 1 + 3 + 9 = 13
-                                    └── 1 + 3 = 4
-```
-
-Disini Anda bisa melihat bahwa angka ''[[7|tujuh (7)]]'', yang juga pasangan dari angka ''[[5|lima (5)]]'' yaitu (5,7), merupakan angka picu terhadap formasi ''[[6|enam (6)]]'' sebagai cermin dari pasangan (3,5) yang mengapit angka ''[[4|empat (4)]]'' seperti terlihat pada konfigurasi dari ''[[prime hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]'' berikut ini:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
-
-Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
-Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
-
-''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
-''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
-
-[[139|<img src=https://user-images.githubusercontent.com/36441664/74408159-433e2b80-4e66-11ea-9fd5-db2dcbf0f9af.png width=200>]]
-
-====Faktorisasi====
-* [[How can we get 168 + 618 = 786 using the following numbers: 3, 7, 13, and 19?|https://www.quora.com/How-can-we-get-168-618-786-using-the-following-numbers-3-7-13-and-19]]
-
-Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
-
-<br>Sekarang kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol, jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
+Sekarang kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol, jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
 
 ```
 Twin Primes:
@@ -1435,9 +1429,12 @@ Karena yang merupakan ''mirror'' dari  ''[[11]]'' adalah ''[[19]]'' maka seharus
 ```
 Sampai tahap ini semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga (3)]]'' kotak setelah ''[[19]]''.
 
-<br>Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#realisasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
+====Faktorisasi====
+* [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
 
-'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
+Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#realisasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
+
+<br>'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
 
 Seperti yang telah Anda ikuti, untuk mendapatkan angka terakhir yaitu: ''[[50]]'' maka urutannya adalah dengan cara berikut:
 # untuk isi ''[[50]]'' maka angka ''[[5]]'' dan ''[[10]]'' harus sudah masuk. 
@@ -1708,7 +1705,6 @@ Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal:
 
 ====Regenerasi====
 * [[Bits of DNA pascals-triangle|https://liorpachter.wordpress.com/tag/pascals-triangle/]]
-* [[What's Special About This Number?|https://www.archimedes-lab.org/numbers/Num201_500.html]]
 
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
