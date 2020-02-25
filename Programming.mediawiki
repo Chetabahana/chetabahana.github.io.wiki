@@ -180,7 +180,7 @@ Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#
 
 Jadi seperti halnya ''[[6|angka enam (6)]]'' yang tidak menyertakan angka ''[[7|tujuh (7)]]'', maka angka ''[[7|tujuh (7)]]'' juga tidak pernah menyertakan ''[[6|angka enam (6)]]''.
 
-Selain ''[[6|angka enam (6)]]'' maka angka ''[[7|tujuh (7)]]'' juga tidak menyertakan angka ''[[3|tiga (3)]]'' dan ''[[9|sembilan (9)]]'' yang angkanya ada di bilangan ''[[139]]''. Dia hanya mengambil angka ''[[1|satu (1)]]'' nya saja. 
+Selain ''[[6|angka enam (6)]]'' maka angka ''[[7|tujuh (7)]]'' juga tidak menyertakan angka ''[[3|tiga (3)]]'' dan ''[[9|sembilan (9)]]'' yang angkanya ada di bilangan '''''[[139]]'''''. Dia hanya mengambil angka ''[[1|satu (1)]]'' nya saja. 
 
 Mengapa seperti itu?<br>
 Ada apa dengan bilangan² ini? 
@@ -330,7 +330,7 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau perantara antara angka dibawah ''[[10]]'' yang menuju angka nol (0) dan angka² diatasnya yang menuju tak terhingga..
 
-Berikut angka ''[[11|sebelas (11)]]'' berjumlah ''[[4|empat (4)]]'' yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''.
+Berikut angka ''[[11|sebelas (11)]]'' berjumlah ''[[4|empat (4)]]'' yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''. Jadi angka kunci disini adalah gabungan angka ''[[11|sebelas (11)]]'' dan ''[[4|empat (4)]]'' yaitu '''''[[114]]'''''.
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[11]]'' dan ''[[114]]'' ini pada ''[[Artifacts|bagian terpisah]]''. 
 
@@ -519,7 +519,9 @@ Disini barulah angka yang kita ambil yaitu: angka ''[[24|duapuluhempat (24)]]'' 
           └── 2 + 4 = 6
 ```
 
-Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]''). Padahal angka yang membangunnya yaitu ''[[24|duapuluhempat (24)]]'' adalah kelipatan ''[[6|angka (6)]]''.
+Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]''). 
+
+Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[Programming#node|8:Primes(157248)]]'''''.
 
 ```
 8 = 2 x 4
@@ -528,8 +530,7 @@ Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'
 24 = 8 x 3
 24 = 4 x 6 = 2 x 12
 ```
-
-Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[Programming#node|8:Primes(157248)]]'''''.
+Jadi angka kunci disini adalah gabungan angka ''[[24|duapuluhempat (24)]]'' dengan angka ''[[8|delapan (8)]]'' yaitu '''''[[248]]'''''.
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[13]]'' dan ''[[248]]'' ini pada ''[[Method|bagian terpisah]]''. 
 
@@ -551,15 +552,17 @@ Angka ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' merupakan bil
 19 = 8th prime
 ```
 
-Itu sebabnya maka angka ''[[9|sembilan (9)]]'' memegang peranan yang ''[[Programming#delivery|signifikan]]''.
+Itu sebabnya maka angka ''[[9|sembilan (9)]]'' memegang peranan yang ''[[Programming#delivery|signifikan]]''. 
+
 ```
 17 + 19 = 36
           └── 3 + 6 = 9
 36 / 2 = 18 = 3 + 6 + 9
           └── 1 + 8 = 9
 ```
+Disini angka yang merepresentasikan fenomena ini adalah gabungan angka ''[[13|tigabelas (13)]]'' dan ''[[9|sembilan (9)]]'' yaitu '''''[[139]]''''' yang kebetulan sudah kita singgung sebelumnya.
 
-Angka ''[[19|sembilanbelas (19)]]'' merupakan angka paling ujung dari ke ''[[6|enam (6)]]'' angka yang menjadi [[Programming#implementasi|patokan]]. Karena ada di paling ujung maka sifatnya sudah barang tentu adalah sebagai pembatas. 
+<br>Angka ''[[19|sembilanbelas (19)]]'' merupakan angka paling ujung dari ke ''[[6|enam (6)]]'' angka yang menjadi [[Programming#implementasi|patokan]]. Karena ada di paling ujung maka sifatnya sudah barang tentu adalah sebagai pembatas. 
 
 [[Programming#eksternal|<img src=https://user-images.githubusercontent.com/36441664/74212397-8d88a680-4cc6-11ea-9340-e971682da2e3.png>]]
 
@@ -793,6 +796,8 @@ Korelasi ini dikarenakan sifat batas angka ''[[19|sembilanbelas (19)]]'' ke angk
 12/2 = 6
 6 = 1 x 2 x 3 = 1 + 2 + 3
 ```
+
+Jadi angka kunci disini adalah gabungan angka ''[[1|satu (1)]]'' dan ''[[57]]'' yaitu '''''[[157]]'''''.
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[19]]'' dan ''[[157]]'' ini pada ''[[Track|bagian terpisah]]''. 
 
