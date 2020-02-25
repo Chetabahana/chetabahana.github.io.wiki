@@ -1156,54 +1156,7 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[5]]'
 ====Identifikasi====
 * [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72318027-b0c33480-36cd-11ea-86bd-dca07c385513.png>|https://en.wikipedia.org/wiki/DNA]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74345942-696db800-4de1-11ea-81a8-c8be25732af1.png width=500>|https://en.wikipedia.org/wiki/DNA]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74488154-ec7f3300-4ef3-11ea-99e3-196266c25533.png width=400>|https://en.wikipedia.org/wiki/DNA]]
-
-```
-2 Primes:  (2, 3), (3, 5) 
-
-2 = 2
-2 + 3 = 5
-3 + 3 = 6
-2 + 5 = 7
-3 + 5 = 8
-
-3 Primes:  (3, 5), (5, 7)
-
-3 = 3
-3 + 5 = 8
-5 + 5 = 10
-3 + 7 = 10
-5 + 7 = 12
-
-6 Primes: (5, 7), (11, 13), (17, 19)
-
-5 = 5
-5 + 7 = 12
-11 + 17 = 28
-12 + 28 = 40
-
-11 + 13 = 24
-17 + 19 = 36
-24 + 36 = 60
-
-11 + 19 = 30
-13 + 17 = 30
-30 + 30 = 60
-
-40 + 10 = 50
-60 + 40 = 100
-50 + 50 = 100
-100 + 100 = 200
-```
-
-===Validasi===
-* [[What's Special About This Number?|https://www.archimedes-lab.org/numbers/Num201_500.html]]
-
-<br>Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
+Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
 
 Sekarang kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol, jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
 
@@ -1429,8 +1382,8 @@ Karena yang merupakan ''mirror'' dari  ''[[11]]'' adalah ''[[19]]'' maka seharus
 ```
 Sampai tahap ini semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga (3)]]'' kotak setelah ''[[19]]''.
 
-====Faktorisasi====
-* [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
+===Validasi===
+* [[What's Special About This Number?|https://www.archimedes-lab.org/numbers/Num201_500.html]]
 
 Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#realisasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
 
@@ -1471,7 +1424,8 @@ Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus ked
 
 Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama.
 
-Lah terus validasinya gimana?
+====Faktorisasi====
+* [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
 
 Untuk validasinya maka kita perlu mengambil suatu konstanta. Dari sekian banyak konstanta maka ada [[3|tiga (3)]] yang sering diambil untuk membuktikan suatu perhitungan seperti digambarkan berikut ini:
 
