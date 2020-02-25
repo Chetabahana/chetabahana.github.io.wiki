@@ -2052,7 +2052,7 @@ Twin Primes:
 17: 13 - 9 = 139 » 7
 19: 28 - 5 = 285 » 5
 ```
-Strukturnya dibuat dalam 3 bagian yang masing² mewakili Formasi ''[[7]]'', ''[[8]]'' dan ''[[6]]'':
+Strukturnya dibuat dalam 3 bagian yang masing² mewakili Formasi ''[[7]]'', ''[[8]]'' dan ''[[6]]''. Masing² bagian ini akan mempunyai bobot ''1 + 4 + 6 + 4 + 1 = 16'':
 
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=500>]]
 
@@ -2105,7 +2105,7 @@ Penempatan bilangannya bisa dijelaskan seperti berikut ini:
 ----
 1:49=7² » 72 (void) 
 ```
-Dengan demikian dalam paparan ini Anda akan jumpai 3 x 10 = 30 sub dengan bobot per 10 sub yaitu 16 jadi totalnya 3 x 16 = 48. Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
+Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''. Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
 ```
 1:1:0 - Arsitektur ... 7:Primes(142857)
@@ -2141,7 +2141,7 @@ Dengan demikian dalam paparan ini Anda akan jumpai 3 x 10 = 30 sub dengan bobot 
 3:4:8 --- Penelusuran ... 157
 3:4:9 --- Implementasi ... 1729
 ```
-Sub yang sedang Anda baca ini adalah sub '''''[[Programming#implementasi|3:4:9 --- Implementasi]]''''' dengan output berupa sebuah ''Tabulasi 6 x 10 (60)''  yang membahas ''[[1729|formasi 1729]]'' secara keseluruhan.
+Sub yang sedang Anda baca ini adalah sub '''''[[Programming#implementasi|3:4:9 --- Implementasi]]''''' yang membahas ''[[1729|formasi 1729]]'' secara keseluruhan dengan output berupa sebuah ''Tabulasi 6 x 10 (60)''. Tabulasi ini terintegrasi dengan ''48 bobot'' dari rangkaian paparan ini dengan ''formasi 6-48-60''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>|https://www.primes.tech/2st-chapter/]]
 
