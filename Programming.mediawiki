@@ -604,34 +604,9 @@ Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini b
 ====Korelasi====
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
 
-```
-17
-└── 1 + 7 = 8 
-
-8 + (1 x 17) = 25
-8 + (2 x 17) = 42 = 25 + 17
-8 + (3 x 17) = 59 = 42 + 17
-8 + (4 x 17) = 76 = 59 + 17
-8 + (5 x 17) = 93 = 76 + 17
-8 + (6 x 17) = 110 = 93 + 17
-8 + (7 x 17) = 127 = 110 + 17
-8 + (8 x 17) = 144 = 127 + 17
-8 + (9 x 17) = 161 = 144 + 17
-```
-
-[[7|<img src=https://user-images.githubusercontent.com/36441664/74087068-9b1e1080-4abb-11ea-8f29-d831c0890334.png width=160>]]
-
 [[<img src=https://user-images.githubusercontent.com/36441664/73851541-3fa41680-4860-11ea-8332-443ddacf6bc9.png width=300>|https://picturesquephysics.tumblr.com/post/136447630565/mathematical-curiosities]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73853789-079ed280-4864-11ea-8477-430297cc3499.png>|https://demonstrations.wolfram.com/CyclicNumbers/]]
-
-```
-3 ... 5 + 8 + 8 = 21 ... 2 + 1
-1 ... 2 + 3 + 5 = 10 ... 1 + 0
-6 ... 2 + 9 + 4 = 15 ... 1 + 5
-9 ... 1 + 1 + 7 = 9
-8 ... 6 + 4 + 7 = 17 ... 1 + 7
-```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73850138-b855a380-485d-11ea-8f7e-370289658ebf.png>|https://cuhkmath.wordpress.com/2015/03/10/1428572285714-1428573428571/]]
 
@@ -654,6 +629,10 @@ Jika kita gabungkan angka² yang membentuknya mulai dari angka terkecil maka aka
 Dengan demikian hal ini menunjukkan transformasi dari angka ''[[7|tujuh (7)]]'' ke ''[[17|tujuhbelas (17)]]'' via angka² dari ''Formasi Fibonacci'' (yaitu: ''[[1]]'', ''[[2]]'', ''[[3]]'', ''[[5]]'', dan ''[[8]]'') ke putaran waktu  yaitu ''[[12|duabelas (12)]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>|https://en.wikipedia.org/wiki/12-hour_clock]]
+
+[[7|<img src=https://user-images.githubusercontent.com/36441664/74087068-9b1e1080-4abb-11ea-8f29-d831c0890334.png width=160>]]
+
+Jadi angka kunci disini adalah gabungan angka ''[[28|duapuluhdelapan (28)]]'' dan ''[[5|lima (5)]]'' yaitu '''''[[285]]'''''.
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[17]]'' dan ''[[285]]'' ini pada ''[[Model|bagian terpisah]]''. 
 
