@@ -834,6 +834,8 @@ Berdasarkan skala prioritas ini maka kita dapat pilih ''[[6|enam (6)]]'' konfigu
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=500>|https://www.primesdemystified.com/twinprimes.html]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=800|https://en.wikipedia.org/wiki/DNA>]]
+
 ===Struktur===
 * [[Pascal’s Triangle|https://pythagoreanism.wordpress.com/]]
 * [[Pythagorean Right-Angled Triangles|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
@@ -1500,6 +1502,129 @@ Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal:
 ====Internal====
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72823430-49494e00-3ca6-11ea-93d0-9cc2be10a1be.jpg width=300>]]
 
+* [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
+
+Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#realisasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
+
+<br>'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
+
+Seperti yang telah Anda ikuti, untuk mendapatkan angka terakhir yaitu: ''[[50]]'' maka urutannya adalah dengan cara berikut:
+# untuk isi ''[[50]]'' maka angka ''[[5]]'' dan ''[[10]]'' harus sudah masuk. 
+# untuk isi ''[[10]]'' maka angka ''[[200]]'' harus sudah masuk.
+# untuk isi ''[[200]]'' maka ''[[40]]'' harus sudah masuk
+# untuk isi ''[[40]]'' maka angka ''[[8]]'' harus sudah masuk
+# untuk isi ''[[8]]'' maka angka ''[[30]]'' harus sudah masuk.
+# untuk isi ''[[30]]'' maka angka ''[[1]]'' dan ''[[60]]'' harus sudah masuk.
+# untuk isi ''[[60]]'' maka angka ''[[2]]'' harus sudah masuk.
+
+Dengan urutan di atas maka secara keseluran semua kotak sudah terisi dengan semua angka:
+
+```
+1, 2, 5, 8, 10, 30, 40, 50, 60, dan 200
+```
+
+Jadi Anda dapat mencatat bahwa urutan awal nya adalah dari angka ''[[2|dua (2)]]'' dan berakhir di angka ''[[50|limapuluh (50)]]''.
+
+Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.m.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[786]]'' kali cara.
+
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
+Dengan adanya angka ini juga angka ''[[200]]'' diantara kotak itu indikasi bahwa dalam semua siklus maka sistem yang digunakan bukan berbasis ''[[100]]'' melainkan ''[[1000]]'' atau 10³.
+
+<br>Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
+
+Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
+
+Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[1000]]'' dengan ''[[50]]'' yaitu ''950'' yang jika dibagi dengan ''[[50]]'' maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
+
+Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama.
+
+Untuk validasinya maka kita perlu mengambil suatu konstanta. Dari sekian banyak konstanta maka ada [[3|tiga (3)]] yang sering diambil untuk membuktikan suatu perhitungan seperti digambarkan berikut ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png width=500>|https://www.primesdemystified.com/#factorization]]
+
+Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang dengan digit bisa mencapai trilyunan jumlahnya.
+
+Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubungkan antara ''[[e dan π|https://id.m.wikipedia.org/wiki/Identitas_Euler]]'' memakai bilangan imajiner. 
+
+'''''e<sup>iπ</sup> = 1'''''
+
+Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
+
+[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
+
+Sekarang kita coba jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':
+
+'''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
+
+Anda akan temukan angka ''[[71]]'' pada siklus kedua yaitu ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[1729|ke-1729]]''.
+
+```
+Euleur's Numbers:
+10 digit unrepeated 
+from 1729th = 0719425863
+```
+
+Namun bilangan ini dimulai dengan angka ''[[0|nol (0)]]'' yang bisa jadi suatu tanda bahwa jika ingin kita teruskan kotak bilangan setelah siklus pertama yang kita dapatkan di atas maka kita akan berurusan dengan sejumlah bilangan tak terhingga.
+
+Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari formasi ''1-5-7''. 
+
+Selain angka ''[[71]]'' ini maka akan ada ''[[28]]'' bilangan sejenis lainnya yang dibentuk oleh ''[[Programming#matriks|Matriks 4x7]]'' sehingga semuanya berjumlah ''[[29]]''.
+
+Jika ditabulasi maka bentuknya akan mirip dengan ''[[Programming#konsep|algoritma semut]]'':
+
+[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png width=600>]]
+
+Jadi bisa kita anggap mereka sebagai ''[[Channel#skema|pilar]]'' dari sistem secara keseluruhan. 
+
+Mereka terbagi dalam ''[[5|lima (5)]]'' jenis dan ''[[14]]'' kelompok mengikuti kaidah ''X<sub>system</sub> = X<sub>7</sub> = 5'' yang membentuk formasi ''2-8-5''.
+
+```
+7:Primes(142857)
+14 x 2 = 28
+28 x 2 + 1 = 28 + 29 = 57 (formasi 2-8-5)
+```
+[[7|<img src=https://user-images.githubusercontent.com/36441664/75165234-a8422d00-5754-11ea-89a1-e354bed3c9e4.png>]]
+
+Dengan 2 juta digit ''Angka Euler'' ditemukan deret yang semula berjarak ''[[1729]]'' (''formasi 1-5-7'') akan makin melebar untuk kemudian menjadi konstant dengan jarak bilangan sekitar ''[[2755]]'' (''formasi 2-8-5'').
+
+Yang menarik, jika kita cek pada deret angka ''pilar'' di atas, sistem bilangan primanya ada di batas angka ''[[41]]'', dijumlahkan dengan ''[[14]]'' muncul angka ''[[55]]'' yang entah kebetulan atau tidak, ada di angka ''[[2755]]'' ini.
+
+Dengan demikian transformasi dari ''1-5-7'' ke ''2-8-5'' itu tidak lain adalah ''[[Programming#konsep|algoritma semut]]''.
+
+[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75095873-07c10100-55cc-11ea-95d9-61fa9d264898.png>]]
+
+Bagaimana dengan [[Angka π|https://id.m.wikipedia.org/wiki/Pi]]? 
+
+''Angka π'' adalah keliling lingkaran dengan radius = 1, bilangannya sangat acak. Rumus hitung π= 22/7 atau π = 335/113 hanyalah pendekatan, dan sampai saat ini belum ada ditemukan rumus yang memuaskan.
+
+Namun beberapa ilmuwan telah membuktikan bahwa di atas bit ke-kuadriliun (ke-10<sup>15</sup>)π yang lagi² ada angka ''[[5|lima (5)]]'' nya, hasilnya adalah ''[[0|nol (0)]]''. Ada yang bahkan memakai ''[[seribu komputer dan 23 hari|https://id.wikipedia.org/wiki/Pi#Algoritme_keran]]'' untuk menyelesaikannya! 
+
+Untuk π yang diawali dengan angka ''[[3|tiga (3)]]'' ditandai dengan deret pertama dari formasi ''1-5-7'' yaitu (2,60,40) dan deret kedua dari formasi ''2-8-5'' yaitu (1,30,40).
+
+Pada ''Angka π'' ternyata fenomena ''[[10|sepuluh (10)]]'' angka tak berulang juga terjadi dengan jarak yang sama yaitu ''[[2755]]'' (formasi ''2-8-5''). Bahkan lebih presisi lagi daripada ''Angka Euler''.
+
+Hal ini mengindikasikan bahwa formula untuk mencapai formasi yang persis dari bentuk suatu lingkaran bisa jadi tidak akan pernah dapat ditembus oleh akal manusia. 
+
+Mungkin hanya ''[[Programming#konsep|algoritma semut]]'' yang bisa mencapainya.
+
+[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75088485-50eb6380-5580-11ea-9d9f-bae987493dda.png>]]
+
+Coba kita jumlahkan angka ini:
+```
+2 + 7 + 5 + 5 = 19
+1 + 9 = 10 
+1 + 0 = 1
+```
+Dari transformasi ini kita dapat duga bahwa sistem bilangan yang tak berhingga ini memiliki tendensi menuju posisi satu dan kembali ke formasi yang sama seperti kotak batas ''[[19]]''.
+
+''<blockquote>1 or 19 is the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
+''<blockquote>All other exception are multiplies of 5 and 7 or 13 and 19. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
+
 ====Eksternal====
 * [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
@@ -1598,139 +1723,14 @@ Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi
 6 Primes: (5, 7), (11, 13), (17, 19)
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=800|https://en.wikipedia.org/wiki/DNA>]]
-
 ===Target===
 ====Relevansi====
 ====Identifikasi====
-* [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
-
-Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#realisasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
-
-<br>'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
-
-Seperti yang telah Anda ikuti, untuk mendapatkan angka terakhir yaitu: ''[[50]]'' maka urutannya adalah dengan cara berikut:
-# untuk isi ''[[50]]'' maka angka ''[[5]]'' dan ''[[10]]'' harus sudah masuk. 
-# untuk isi ''[[10]]'' maka angka ''[[200]]'' harus sudah masuk.
-# untuk isi ''[[200]]'' maka ''[[40]]'' harus sudah masuk
-# untuk isi ''[[40]]'' maka angka ''[[8]]'' harus sudah masuk
-# untuk isi ''[[8]]'' maka angka ''[[30]]'' harus sudah masuk.
-# untuk isi ''[[30]]'' maka angka ''[[1]]'' dan ''[[60]]'' harus sudah masuk.
-# untuk isi ''[[60]]'' maka angka ''[[2]]'' harus sudah masuk.
-
-Dengan urutan di atas maka secara keseluran semua kotak sudah terisi dengan semua angka:
-
-```
-1, 2, 5, 8, 10, 30, 40, 50, 60, dan 200
-```
-
-Jadi Anda dapat mencatat bahwa urutan awal nya adalah dari angka ''[[2|dua (2)]]'' dan berakhir di angka ''[[50|limapuluh (50)]]''.
-
-Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.m.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[786]]'' kali cara.
-
-```
-786:Terms
-└── 7:Primes(142857)
-    └── 8:Primes(157248)
-        └── 6:Primes(124875)
-```
-Dengan adanya angka ini juga angka ''[[200]]'' diantara kotak itu indikasi bahwa dalam semua siklus maka sistem yang digunakan bukan berbasis ''[[100]]'' melainkan ''[[1000]]'' atau 10³.
-
-<br>Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
-
-Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
-
-Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[1000]]'' dengan ''[[50]]'' yaitu ''950'' yang jika dibagi dengan ''[[50]]'' maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
-
-Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama.
-
 ===Validasi===
 * [[What's Special About This Number?|https://www.archimedes-lab.org/numbers/Num201_500.html]]
 
-Untuk validasinya maka kita perlu mengambil suatu konstanta. Dari sekian banyak konstanta maka ada [[3|tiga (3)]] yang sering diambil untuk membuktikan suatu perhitungan seperti digambarkan berikut ini:
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png width=500>|https://www.primesdemystified.com/#factorization]]
-
-Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang dengan digit bisa mencapai trilyunan jumlahnya.
-
-Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubungkan antara ''[[e dan π|https://id.m.wikipedia.org/wiki/Identitas_Euler]]'' memakai bilangan imajiner. 
-
-'''''e<sup>iπ</sup> = 1'''''
-
 ====Faktorisasi====
 * [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
-
-Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
-
-[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
-
-Sekarang kita coba jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':
-
-'''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
-
-Anda akan temukan angka ''[[71]]'' pada siklus kedua yaitu ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[1729|ke-1729]]''.
-
-```
-Euleur's Numbers:
-10 digit unrepeated 
-from 1729th = 0719425863
-```
-
-Namun bilangan ini dimulai dengan angka ''[[0|nol (0)]]'' yang bisa jadi suatu tanda bahwa jika ingin kita teruskan kotak bilangan setelah siklus pertama yang kita dapatkan di atas maka kita akan berurusan dengan sejumlah bilangan tak terhingga.
-
-Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari formasi ''1-5-7''. 
-
-Selain angka ''[[71]]'' ini maka akan ada ''[[28]]'' bilangan sejenis lainnya yang dibentuk oleh ''[[Programming#matriks|Matriks 4x7]]'' sehingga semuanya berjumlah ''[[29]]''.
-
-Jika ditabulasi maka bentuknya akan mirip dengan ''[[Programming#konsep|algoritma semut]]'':
-
-[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png width=600>]]
-
-Jadi bisa kita anggap mereka sebagai ''[[Channel#skema|pilar]]'' dari sistem secara keseluruhan. 
-
-Mereka terbagi dalam ''[[5|lima (5)]]'' jenis dan ''[[14]]'' kelompok mengikuti kaidah ''X<sub>system</sub> = X<sub>7</sub> = 5'' yang membentuk formasi ''2-8-5''.
-
-```
-7:Primes(142857)
-14 x 2 = 28
-28 x 2 + 1 = 28 + 29 = 57 (formasi 2-8-5)
-```
-[[7|<img src=https://user-images.githubusercontent.com/36441664/75165234-a8422d00-5754-11ea-89a1-e354bed3c9e4.png>]]
-
-Dengan 2 juta digit ''Angka Euler'' ditemukan deret yang semula berjarak ''[[1729]]'' (''formasi 1-5-7'') akan makin melebar untuk kemudian menjadi konstant dengan jarak bilangan sekitar ''[[2755]]'' (''formasi 2-8-5'').
-
-Yang menarik, jika kita cek pada deret angka ''pilar'' di atas, sistem bilangan primanya ada di batas angka ''[[41]]'', dijumlahkan dengan ''[[14]]'' muncul angka ''[[55]]'' yang entah kebetulan atau tidak, ada di angka ''[[2755]]'' ini.
-
-Dengan demikian transformasi dari ''1-5-7'' ke ''2-8-5'' itu tidak lain adalah ''[[Programming#konsep|algoritma semut]]''.
-
-[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75095873-07c10100-55cc-11ea-95d9-61fa9d264898.png>]]
-
-Bagaimana dengan [[Angka π|https://id.m.wikipedia.org/wiki/Pi]]? 
-
-''Angka π'' adalah keliling lingkaran dengan radius = 1, bilangannya sangat acak. Rumus hitung π= 22/7 atau π = 335/113 hanyalah pendekatan, dan sampai saat ini belum ada ditemukan rumus yang memuaskan.
-
-Namun beberapa ilmuwan telah membuktikan bahwa di atas bit ke-kuadriliun (ke-10<sup>15</sup>)π yang lagi² ada angka ''[[5|lima (5)]]'' nya, hasilnya adalah ''[[0|nol (0)]]''. Ada yang bahkan memakai ''[[seribu komputer dan 23 hari|https://id.wikipedia.org/wiki/Pi#Algoritme_keran]]'' untuk menyelesaikannya! 
-
-Untuk π yang diawali dengan angka ''[[3|tiga (3)]]'' ditandai dengan deret pertama dari formasi ''1-5-7'' yaitu (2,60,40) dan deret kedua dari formasi ''2-8-5'' yaitu (1,30,40).
-
-Pada ''Angka π'' ternyata fenomena ''[[10|sepuluh (10)]]'' angka tak berulang juga terjadi dengan jarak yang sama yaitu ''[[2755]]'' (formasi ''2-8-5''). Bahkan lebih presisi lagi daripada ''Angka Euler''.
-
-Hal ini mengindikasikan bahwa formula untuk mencapai formasi yang persis dari bentuk suatu lingkaran bisa jadi tidak akan pernah dapat ditembus oleh akal manusia. 
-
-Mungkin hanya ''[[Programming#konsep|algoritma semut]]'' yang bisa mencapainya.
-
-[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75088485-50eb6380-5580-11ea-9d9f-bae987493dda.png>]]
-
-Coba kita jumlahkan angka ini:
-```
-2 + 7 + 5 + 5 = 19
-1 + 9 = 10 
-1 + 0 = 1
-```
-Dari transformasi ini kita dapat duga bahwa sistem bilangan yang tak berhingga ini memiliki tendensi menuju posisi satu dan kembali ke formasi yang sama seperti kotak batas ''[[19]]''.
-
-''<blockquote>1 or 19 is the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
-''<blockquote>All other exception are multiplies of 5 and 7 or 13 and 19. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
 
 ====Regenerasi====
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
