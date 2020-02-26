@@ -1043,6 +1043,17 @@ Dengan demikian untuk sistem besar dengan bilangan tak terhingga maka deret pert
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73066339-49c92b00-3ed8-11ea-9921-58ca64948007.png width=500>|https://www.picuki.com/tag/mdecmaths]]
 
+Sekarang kita coba jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':
+
+'''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
+
+Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari formasi ''1-5-7''. 
+
+Selain angka ''[[71]]'' ini maka akan ada ''[[28]]'' bilangan sejenis lainnya yang dibentuk oleh ''[[Programming#matriks|Matriks 4x7]]'' sehingga semuanya berjumlah ''[[29]]''.
+
+Jika ditabulasi maka bentuknya akan mirip dengan ''[[Programming#konsep|algoritma semut]]'':
+
+[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png width=600>]]
 
 ```
 Rn Rm P+ P P++P-
@@ -1102,21 +1113,6 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=300>]]
 
-Mereka terbagi dalam ''[[5|lima (5)]]'' jenis dan ''[[14]]'' kelompok mengikuti kaidah ''X<sub>system</sub> = X<sub>7</sub> = 5'' yang membentuk formasi ''2-8-5''.
-
-```
-7:Primes(142857)
-14 x 2 = 28
-28 x 2 + 1 = 28 + 29 = 57 (formasi 2-8-5)
-```
-[[7|<img src=https://user-images.githubusercontent.com/36441664/75165234-a8422d00-5754-11ea-89a1-e354bed3c9e4.png>]]
-
-Jika ditabulasi maka bentuknya akan mirip dengan ''[[Programming#konsep|algoritma semut]]'':
-
-[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png width=600>]]
-
-Jadi bisa kita anggap mereka sebagai ''[[Channel#skema|pilar]]'' dari sistem secara keseluruhan. 
-
 Untuk validasinya maka kita perlu mengambil suatu konstanta. Dari sekian banyak konstanta maka ada [[3|tiga (3)]] yang sering diambil untuk membuktikan suatu perhitungan seperti digambarkan berikut ini:
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png width=500>|https://www.primesdemystified.com/#factorization]]
@@ -1131,11 +1127,7 @@ Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]''
 
 [[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
 
-Sekarang kita coba jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':
-
-'''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
-
-Anda akan temukan angka ''[[71]]'' pada siklus kedua yaitu ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[1729|ke-1729]]''.
+Anda akan temukan angka ''[[71]]'' pada ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[1729|ke-1729]]''.
 
 ```
 Euleur's Numbers:
@@ -1145,11 +1137,18 @@ from 1729th = 0719425863
 
 Namun bilangan ini dimulai dengan angka ''[[0|nol (0)]]'' yang bisa jadi suatu tanda bahwa jika ingin kita teruskan kotak bilangan setelah siklus pertama yang kita dapatkan di atas maka kita akan berurusan dengan sejumlah bilangan tak terhingga.
 
-Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari formasi ''1-5-7''. 
-
-Selain angka ''[[71]]'' ini maka akan ada ''[[28]]'' bilangan sejenis lainnya yang dibentuk oleh ''[[Programming#matriks|Matriks 4x7]]'' sehingga semuanya berjumlah ''[[29]]''.
-
 Dengan 2 juta digit ''Angka Euler'' ditemukan deret yang semula berjarak ''[[1729]]'' (''formasi 1-5-7'') akan makin melebar untuk kemudian menjadi konstant dengan jarak bilangan sekitar ''[[2755]]'' (''formasi 2-8-5'').
+
+Mereka terbagi dalam ''[[5|lima (5)]]'' jenis dan ''[[14]]'' kelompok mengikuti kaidah ''X<sub>system</sub> = X<sub>7</sub> = 5'' yang membentuk formasi ''2-8-5''.
+
+```
+7:Primes(142857)
+14 x 2 = 28
+28 x 2 + 1 = 28 + 29 = 57 (formasi 2-8-5)
+```
+[[7|<img src=https://user-images.githubusercontent.com/36441664/75165234-a8422d00-5754-11ea-89a1-e354bed3c9e4.png>]]
+
+Jadi bisa kita anggap mereka sebagai ''[[Channel#skema|pilar]]'' dari sistem secara keseluruhan. 
 
 Yang menarik, jika kita cek pada deret angka ''pilar'' di atas, sistem bilangan primanya ada di batas angka ''[[41]]'', dijumlahkan dengan ''[[14]]'' muncul angka ''[[55]]'' yang entah kebetulan atau tidak, ada di angka ''[[2755]]'' ini.
 
