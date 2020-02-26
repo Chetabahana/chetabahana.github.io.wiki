@@ -1282,146 +1282,6 @@ Bentuknya 12 bola di sekitar 1, yang mencerminkan 12 jam dari sebuah jam
 * 6 lingkaran ditempatkan dalam pola [[Programming#skema|hexagonal]] di sekitar lingkaran pusat 
 * 6 lebih memanjang sepanjang garis radial yang sama. 
 
-Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
-
-====Proses====
-* [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
-* [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=200>]]
-
-```
-1729
-│
-└── 1 + 7 + 2 + 9 = 19
-
-247
-│
-└── 2 + 4 + 7 = 13                    
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>|https://oeis.org/A003215]]
-```
-13
-│
-└── 1 + 3 = 4                    
-
-19
-│
-└── 1 + 9 = 10
-            └── 1 + 0 = 1
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>|https://oeis.org/A003215]]
-
-```
-7
-7 = 7
-
-139
-1 + 3 + 9 = 13 » 4
-
-1729
-7 = 7
-2 + 9 = 11
-7 + 11 + 13 = 31 »  4
-1 + 7 + 2 + 9 = 19 » 1
-7 + 1 + 4 + 4 + 1 + 1 + 1 = 19 » 1
-
-72 + 19 = 91
-1729 = 19 x 91
-└── »  1 = 1 x 1
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72610344-b16ffb00-3959-11ea-9cb4-babd94260772.png width=300>|https://www.internalstargate.com/3-6-9.html]]
-
-```
-3,6,9
-
-3 x 37 = 111
-6 x 37 = 222
-9 x 37 = 333
------------- +
-         666
-```
-* Senary = 3030<sub>6</sub>
-* Duodesimal = 476<sub>12</sub>
-* Kuaternari = 22122<sub>4</sub>
-* Heksadesimal = 29<sub>A16</sub>
-* Faktorisasi= 2 x 32 x37
-* Squares 7 primes= 2<sup>2</sup> + 3<sup>2</sup> + 5<sup>2</sup> + 7<sup>2</sup> + 11<sup>2</sup> + 13<sup>2</sup> + 17<sup>2</sup> 
-* Pembagi= 1, 2, 3, 6, 9, 18, 37, 74, 111, 222, 333, dan 666
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg>|https://www.primesdemystified.com/magicmatrix.html]]
-
-```
-48
-│ 
-└── 4 + 8 = 12
-            └── 1 + 2 = 3 => dr(3)
-                                └── 3 x 37 = 111
-
-60
-│ 
-└── 6 + 0 = 6 => dr(6)
-                    └── 6 x 37 = 222
-
-108
-│ 
-└── 1 + 0 + 8 = 9 => dr(9)
-                        └── 9 x 37 = 333
-
-3 + 6 + 9 = 18 => dr(18)
-                      └── 18 x 37 = 666
-                                    └── 111 + 222 + 333
-(6+6+6)×37 = 666
-```
-[[8|<img src=https://user-images.githubusercontent.com/36441664/74058193-10d0a080-4a18-11ea-80f2-ef26e0b50344.png>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73879041-52cddb00-488e-11ea-816b-04dcb0573dad.png width=500>|https://www.picuki.com/tag/mdecmaths]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=500>|https://www.primesdemystified.com/twinprimes.html]]
-
-```
-108 = 36 + 36 + 36
-      └── 9:9:9=27
-
-9→81→63→27→45→9
-
-99² = 9801
-      └── 98 + 01 = 99
-
-99 = 124875(142857)
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72744772-cb6f3f00-3be0-11ea-8972-7937037469d9.jpg width=300>|https://id.pinterest.com/khinen47/mystical-numbers/]]
-
-====Matriks====
-* [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=300>]]
-
-Jadi dalam proses [[Programming#implementasi|pemrograman]] ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75158789-78415c80-5749-11ea-9870-7e93b49367f0.png width=400>]]
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74099029-a459bc80-4b51-11ea-9283-f123c890155e.png width=500>]]
-
-Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
-
-```
-139
-└── 1 + 3 + 9 = 13
-                └── 1 + 3 = 4
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72902246-b2d86380-3d5d-11ea-9c49-ceafdaf7b938.jpg width=600>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
-```
-1
-└── 1 + 6 = 7
---
-7
-└── 7 + 6 = 13
-            └── 1 + 3 = 4
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72175410-a9bace80-340e-11ea-9ab1-e714c0c99f2d.jpg width=600>|https://primesdemystified.com/magicmatrix]]
-
 Sekarang Anda tentu bertanya bagaimana dengan ''Angka Φ''?
 
 ''Angka Φ'' atau ''[[Bilangan Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]'' dari deret itu adalah : 
@@ -1567,6 +1427,144 @@ Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal:
     └── 8:Primes(157248)
         └── 6:Primes(124875)
 ```
+
+====Proses====
+* [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
+* [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=200>]]
+
+```
+1729
+│
+└── 1 + 7 + 2 + 9 = 19
+
+247
+│
+└── 2 + 4 + 7 = 13                    
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>|https://oeis.org/A003215]]
+```
+13
+│
+└── 1 + 3 = 4                    
+
+19
+│
+└── 1 + 9 = 10
+            └── 1 + 0 = 1
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>|https://oeis.org/A003215]]
+
+```
+7
+7 = 7
+
+139
+1 + 3 + 9 = 13 » 4
+
+1729
+7 = 7
+2 + 9 = 11
+7 + 11 + 13 = 31 »  4
+1 + 7 + 2 + 9 = 19 » 1
+7 + 1 + 4 + 4 + 1 + 1 + 1 = 19 » 1
+
+72 + 19 = 91
+1729 = 19 x 91
+└── »  1 = 1 x 1
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72610344-b16ffb00-3959-11ea-9cb4-babd94260772.png width=300>|https://www.internalstargate.com/3-6-9.html]]
+
+```
+3,6,9
+
+3 x 37 = 111
+6 x 37 = 222
+9 x 37 = 333
+------------ +
+         666
+```
+* Senary = 3030<sub>6</sub>
+* Duodesimal = 476<sub>12</sub>
+* Kuaternari = 22122<sub>4</sub>
+* Heksadesimal = 29<sub>A16</sub>
+* Faktorisasi= 2 x 32 x37
+* Squares 7 primes= 2<sup>2</sup> + 3<sup>2</sup> + 5<sup>2</sup> + 7<sup>2</sup> + 11<sup>2</sup> + 13<sup>2</sup> + 17<sup>2</sup> 
+* Pembagi= 1, 2, 3, 6, 9, 18, 37, 74, 111, 222, 333, dan 666
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg>|https://www.primesdemystified.com/magicmatrix.html]]
+
+```
+48
+│ 
+└── 4 + 8 = 12
+            └── 1 + 2 = 3 => dr(3)
+                                └── 3 x 37 = 111
+
+60
+│ 
+└── 6 + 0 = 6 => dr(6)
+                    └── 6 x 37 = 222
+
+108
+│ 
+└── 1 + 0 + 8 = 9 => dr(9)
+                        └── 9 x 37 = 333
+
+3 + 6 + 9 = 18 => dr(18)
+                      └── 18 x 37 = 666
+                                    └── 111 + 222 + 333
+(6+6+6)×37 = 666
+```
+[[8|<img src=https://user-images.githubusercontent.com/36441664/74058193-10d0a080-4a18-11ea-80f2-ef26e0b50344.png>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73879041-52cddb00-488e-11ea-816b-04dcb0573dad.png width=500>|https://www.picuki.com/tag/mdecmaths]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=500>|https://www.primesdemystified.com/twinprimes.html]]
+
+```
+108 = 36 + 36 + 36
+      └── 9:9:9=27
+
+9→81→63→27→45→9
+
+99² = 9801
+      └── 98 + 01 = 99
+
+99 = 124875(142857)
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72744772-cb6f3f00-3be0-11ea-8972-7937037469d9.jpg width=300>|https://id.pinterest.com/khinen47/mystical-numbers/]]
+
+====Matriks====
+* [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=300>]]
+
+Jadi dalam proses [[Programming#implementasi|pemrograman]] ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75158789-78415c80-5749-11ea-9870-7e93b49367f0.png width=400>]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74099029-a459bc80-4b51-11ea-9283-f123c890155e.png width=500>]]
+
+Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
+
+```
+139
+└── 1 + 3 + 9 = 13
+                └── 1 + 3 = 4
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72902246-b2d86380-3d5d-11ea-9c49-ceafdaf7b938.jpg width=600>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
+```
+1
+└── 1 + 6 = 7
+--
+7
+└── 7 + 6 = 13
+            └── 1 + 3 = 4
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72175410-a9bace80-340e-11ea-9ab1-e714c0c99f2d.jpg width=600>|https://primesdemystified.com/magicmatrix]]
 
 ===Interaksi===
 * [[The Mystery of The Tesla Hoax|https://www.conquermaths.com/news/post/index/395/The-Mystery-of-The-Tesla-Hoax]]
