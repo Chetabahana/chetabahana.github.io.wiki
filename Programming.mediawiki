@@ -1043,94 +1043,6 @@ Dengan demikian untuk sistem besar dengan bilangan tak terhingga maka deret pert
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73066339-49c92b00-3ed8-11ea-9921-58ca64948007.png width=500>|https://www.picuki.com/tag/mdecmaths]]
 
-Sebelumnya kita sudah bahas tentang urutan ''[[Programming#metode|P(124875)]]'' pada kaidah ''vortex''. 
-
-Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'': 
-
-```
-1 ... 1
-2 ... 2
-4 ... 4
-8 ... 8
-7 ... 16 ... 1 + 6
-5 ... 32 ... 3 + 5
---
-1 ... 64 ... 6 + 4 = 10 ... 1 + 0
-2 ... 128 ... 1 + 2 + 8 = 11 ... 1 + 1
-4 ... 256 ... 2 + 5 + 6 = 13 ... 1 + 4
-8 ... 512 ... 5 + 1 + 2
-7 ....1024 ... 1 + 0 + 2 + 4 = 7
-5 ....2048 ... 2 + 0 + 4 + 8 = 14 ... 1 + 4
-
-(124875) emerges!
-...and this pattern repeats to INFINITY!
-
-```
-
-Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
-```
-0.5 = 1 / 2
-0.25 = 0.5 / 2
-0.125 = 0.25 / 2
-0.0625 = 0.125 / 2
-0.03125 = 0.0625 / 2
-0.015625 = 0.03125 / 2
---
-
-(157842) emerges!
-...and this pattern repeats to INFINITY!
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
-
-Pada fenomena alam hal ini merupakan proses regenerasi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
-```
-5 ... 5
-7 ... 25 ... 2 + 5
-8 ... 125 ... 1 + 2 + 5
-4 ... 625 ... 6 + 2 + 5 = 13
-2 ... 3125 ... 3 + 1 + 2 + 5 = 11
-1 ... 15625 ... 1 + 5 + 6 + 2 + 5 = 19 ... 1 + 9 = 10 ... 1 + 0
---
-5 ... 78125 ... 7 + 8 + 1 + 2 + 5 = 23 ... 2 + 3
-7 ... 390625 ... 3 + 9 + 6 + 2 + 5 = 25 ... 2 + 5
-8 ... 1953125 ... 1 + 9 + 5 + 3 + 1 + 2 + 5 = 26 ... 2 + 6
-4 ... 9765625 ... 9 + 7 + 6 + 5 + 6 + 2 + 5 = 40 ... 4 + 0
-2 ... 48828125 ... 4 + 8 + 8 + 2 + 8 + 1 + 2 + 5 = 38 ... 3 + 8 = 11 ... 1 + 1
-1 ... 244140625 ... 2 + 4 + 4 + 1 + 4 + 0 + 6 + 2 + 5 = 28 ... 2 + 8 = 10 ... 1 + 0
---
-
-(578421) vs(124875) emerges!
-...and this pattern repeats to INFINITY!
-
-```
-
-Jadi tidak seperti halnya formasi ''[[Programming#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
-
-Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
-
-Mengingat sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''[[Programming#skema|hexagonal]]'' dari angka ''[[6|enam (6)]]'' maka lebih tepat jika disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
-
-[[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png>]]
-
-Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
-
-Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
-
-```
-7:Primes(142857)
-└── 8:Primes(157248)
-    └── 6:Primes(124875)
-```
-Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
-Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
-
-''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
-''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
 
 ```
 Rn Rm P+ P P++P-
@@ -1633,6 +1545,95 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 * [[Apa Maksud 5' dan 3' Pada Rantai DNA - YouTube|https://www.youtube.com/watch?v=tnbPy_LuC0Q]]
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72823430-49494e00-3ca6-11ea-93d0-9cc2be10a1be.jpg width=300>]]
+
+Sebelumnya kita sudah bahas tentang urutan ''[[Programming#metode|P(124875)]]'' pada kaidah ''vortex''. 
+
+Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'': 
+
+```
+1 ... 1
+2 ... 2
+4 ... 4
+8 ... 8
+7 ... 16 ... 1 + 6
+5 ... 32 ... 3 + 5
+--
+1 ... 64 ... 6 + 4 = 10 ... 1 + 0
+2 ... 128 ... 1 + 2 + 8 = 11 ... 1 + 1
+4 ... 256 ... 2 + 5 + 6 = 13 ... 1 + 4
+8 ... 512 ... 5 + 1 + 2
+7 ....1024 ... 1 + 0 + 2 + 4 = 7
+5 ....2048 ... 2 + 0 + 4 + 8 = 14 ... 1 + 4
+
+(124875) emerges!
+...and this pattern repeats to INFINITY!
+
+```
+
+Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
+```
+0.5 = 1 / 2
+0.25 = 0.5 / 2
+0.125 = 0.25 / 2
+0.0625 = 0.125 / 2
+0.03125 = 0.0625 / 2
+0.015625 = 0.03125 / 2
+--
+
+(157842) emerges!
+...and this pattern repeats to INFINITY!
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
+
+Pada fenomena alam hal ini merupakan proses regenerasi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
+```
+5 ... 5
+7 ... 25 ... 2 + 5
+8 ... 125 ... 1 + 2 + 5
+4 ... 625 ... 6 + 2 + 5 = 13
+2 ... 3125 ... 3 + 1 + 2 + 5 = 11
+1 ... 15625 ... 1 + 5 + 6 + 2 + 5 = 19 ... 1 + 9 = 10 ... 1 + 0
+--
+5 ... 78125 ... 7 + 8 + 1 + 2 + 5 = 23 ... 2 + 3
+7 ... 390625 ... 3 + 9 + 6 + 2 + 5 = 25 ... 2 + 5
+8 ... 1953125 ... 1 + 9 + 5 + 3 + 1 + 2 + 5 = 26 ... 2 + 6
+4 ... 9765625 ... 9 + 7 + 6 + 5 + 6 + 2 + 5 = 40 ... 4 + 0
+2 ... 48828125 ... 4 + 8 + 8 + 2 + 8 + 1 + 2 + 5 = 38 ... 3 + 8 = 11 ... 1 + 1
+1 ... 244140625 ... 2 + 4 + 4 + 1 + 4 + 0 + 6 + 2 + 5 = 28 ... 2 + 8 = 10 ... 1 + 0
+--
+
+(578421) vs(124875) emerges!
+...and this pattern repeats to INFINITY!
+
+```
+
+Jadi tidak seperti halnya formasi ''[[Programming#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
+
+Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
+
+Mengingat sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''[[Programming#skema|hexagonal]]'' dari angka ''[[6|enam (6)]]'' maka lebih tepat jika disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
+
+[[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png>]]
+
+Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
+
+Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
+
+```
+7:Primes(142857)
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+```
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
 
 ====Eksternal====
 * [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
