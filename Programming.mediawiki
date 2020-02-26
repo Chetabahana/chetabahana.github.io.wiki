@@ -1462,42 +1462,13 @@ Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal:
 9 x 37 = 333
 ------------ +
          666
-```
-* Senary = 3030<sub>6</sub>
-* Duodesimal = 476<sub>12</sub>
-* Kuaternari = 22122<sub>4</sub>
-* Heksadesimal = 29<sub>A16</sub>
-* Faktorisasi= 2 x 32 x37
-* Squares 7 primes= 2<sup>2</sup> + 3<sup>2</sup> + 5<sup>2</sup> + 7<sup>2</sup> + 11<sup>2</sup> + 13<sup>2</sup> + 17<sup>2</sup> 
-* Pembagi= 1, 2, 3, 6, 9, 18, 37, 74, 111, 222, 333, dan 666
+48 => dr(3) 3 x 37 = 111
+60 => dr(6) 6 x 37 = 222
+108 => dr(9) 9 x 37 = 333
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg>|https://www.primesdemystified.com/magicmatrix.html]]
-
-```
-48
-│ 
-└── 4 + 8 = 12
-            └── 1 + 2 = 3 => dr(3)
-                                └── 3 x 37 = 111
-
-60
-│ 
-└── 6 + 0 = 6 => dr(6)
-                    └── 6 x 37 = 222
-
-108
-│ 
-└── 1 + 0 + 8 = 9 => dr(9)
-                        └── 9 x 37 = 333
-
-3 + 6 + 9 = 18 => dr(18)
-                      └── 18 x 37 = 666
-                                    └── 111 + 222 + 333
 (6+6+6)×37 = 666
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/73879041-52cddb00-488e-11ea-816b-04dcb0573dad.png width=500>|https://www.picuki.com/tag/mdecmaths]]
-
-```
+3 + 6 + 9 = 18 => dr(18) 18 x 37 = 666
+                                    └── 111 + 222 + 333
 108 = 36 + 36 + 36
       └── 9:9:9=27
 
@@ -1508,8 +1479,15 @@ Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal:
 
 99 = 124875(142857)
 ```
+* Senary = 3030<sub>6</sub>
+* Duodesimal = 476<sub>12</sub>
+* Kuaternari = 22122<sub>4</sub>
+* Heksadesimal = 29<sub>A16</sub>
+* Faktorisasi= 2 x 32 x37
+* Squares 7 primes= 2<sup>2</sup> + 3<sup>2</sup> + 5<sup>2</sup> + 7<sup>2</sup> + 11<sup>2</sup> + 13<sup>2</sup> + 17<sup>2</sup> 
+* Pembagi= 1, 2, 3, 6, 9, 18, 37, 74, 111, 222, 333, dan 666
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72744772-cb6f3f00-3be0-11ea-8972-7937037469d9.jpg width=300>|https://id.pinterest.com/khinen47/mystical-numbers/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg>|https://www.primesdemystified.com/magicmatrix.html]]
 
 ```
 π(1,000) = 168
@@ -1536,6 +1514,8 @@ Additive Primes:
 114  808 + 6211 = 7019
 ```
 
+[[<img src=https://user-images.githubusercontent.com/36441664/72744772-cb6f3f00-3be0-11ea-8972-7937037469d9.jpg width=300>|https://id.pinterest.com/khinen47/mystical-numbers/]]
+
 ====Matriks====
 * [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
 
@@ -1544,6 +1524,8 @@ Additive Primes:
 Jadi dalam proses [[Programming#implementasi|pemrograman]] ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75158789-78415c80-5749-11ea-9870-7e93b49367f0.png width=400>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73879041-52cddb00-488e-11ea-816b-04dcb0573dad.png width=500>|https://www.picuki.com/tag/mdecmaths]]
 
 Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
 
