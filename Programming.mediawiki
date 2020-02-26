@@ -791,192 +791,6 @@ Oleh karenanya perlu kita tetapkan skala prioritas dari pemetaan keistimewaan be
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
-Sebelumnya kita sudah bahas tentang urutan ''[[Programming#metode|P(124875)]]'' pada kaidah ''vortex''. 
-
-Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'': 
-
-```
-1 ... 1
-2 ... 2
-4 ... 4
-8 ... 8
-7 ... 16 ... 1 + 6
-5 ... 32 ... 3 + 5
---
-1 ... 64 ... 6 + 4 = 10 ... 1 + 0
-2 ... 128 ... 1 + 2 + 8 = 11 ... 1 + 1
-4 ... 256 ... 2 + 5 + 6 = 13 ... 1 + 4
-8 ... 512 ... 5 + 1 + 2
-7 ....1024 ... 1 + 0 + 2 + 4 = 7
-5 ....2048 ... 2 + 0 + 4 + 8 = 14 ... 1 + 4
-
-(124875) emerges!
-...and this pattern repeats to INFINITY!
-
-```
-
-Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
-```
-0.5 = 1 / 2
-0.25 = 0.5 / 2
-0.125 = 0.25 / 2
-0.0625 = 0.125 / 2
-0.03125 = 0.0625 / 2
-0.015625 = 0.03125 / 2
---
-
-(157842) emerges!
-...and this pattern repeats to INFINITY!
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
-
-Pada fenomena alam hal ini merupakan proses regenerasi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
-```
-5 ... 5
-7 ... 25 ... 2 + 5
-8 ... 125 ... 1 + 2 + 5
-4 ... 625 ... 6 + 2 + 5 = 13
-2 ... 3125 ... 3 + 1 + 2 + 5 = 11
-1 ... 15625 ... 1 + 5 + 6 + 2 + 5 = 19 ... 1 + 9 = 10 ... 1 + 0
---
-5 ... 78125 ... 7 + 8 + 1 + 2 + 5 = 23 ... 2 + 3
-7 ... 390625 ... 3 + 9 + 6 + 2 + 5 = 25 ... 2 + 5
-8 ... 1953125 ... 1 + 9 + 5 + 3 + 1 + 2 + 5 = 26 ... 2 + 6
-4 ... 9765625 ... 9 + 7 + 6 + 5 + 6 + 2 + 5 = 40 ... 4 + 0
-2 ... 48828125 ... 4 + 8 + 8 + 2 + 8 + 1 + 2 + 5 = 38 ... 3 + 8 = 11 ... 1 + 1
-1 ... 244140625 ... 2 + 4 + 4 + 1 + 4 + 0 + 6 + 2 + 5 = 28 ... 2 + 8 = 10 ... 1 + 0
---
-
-(578421) vs(124875) emerges!
-...and this pattern repeats to INFINITY!
-
-```
-
-Jadi tidak seperti halnya formasi ''[[Programming#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
-
-Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
-
-Mengingat sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''[[Programming#skema|hexagonal]]'' dari angka ''[[6|enam (6)]]'' maka lebih tepat jika disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
-
-[[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png>]]
-
-Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
-
-Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
-
-```
-7:Primes(142857)
-└── 8:Primes(157248)
-    └── 6:Primes(124875)
-```
-Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
-Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
-
-''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
-''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
-
-====Model====
-* [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
-* [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73961772-d267b280-493f-11ea-951a-65e19282ef97.png width=200>]]
-
-[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png>]]
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74087101-db7d8e80-4abb-11ea-964d-edbb3e950777.png width=400>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73066339-49c92b00-3ed8-11ea-9921-58ca64948007.png width=500>|https://www.picuki.com/tag/mdecmaths]]
-
-```
-Rn Rm P+ P P++P-
----- ---- ---- ---- -----
-1 27 13 167 = 180
-4 24 31 149 = 180
-6 22 43 137 = 180
-10 18 67 113 = 180
-11 17 73 107 = 180
-12 16 79 101 = 180
-15 13 97 83 = 180
-17 11 109 71 = 180
-20 8 127 53 = 180
-22 6 139 41 = 180
-24 4 151 29 = 180
-25 3 157 23 = 180
-26 2 163 17 = 180
-```
-Untuk mendapatkan kombinasi ulang maka kita lakukan pemecahan dan penyatuan kembali seperti peta ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' berikut ini:
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
-
-''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
-
-```
-Twin Primes:
-P(5, 7), (11, 13), (17, 19)
-│    │    │
-5:19 │    │
-│    7:17 │
-└──  5 + 7 = 12
-          11 │
-          │  └── 12 + 7 = 19
-          │
-          └──    11 + 7 = 18
-             └── 12 + 13 + 18 = 43
-                                └── 4 + 3 = 7
-
-∑Terms = 19 + 17 + 12 + 11 + 19 + 18 + 43
-       = 78 + 61 = 139
-                   └── 1 + 3 + 9 = 13
-                                    └── 1 + 3 = 4
-```
-
-Disini Anda bisa melihat bahwa angka ''[[7|tujuh (7)]]'', yang juga pasangan dari angka ''[[5|lima (5)]]'' yaitu (5,7), merupakan angka picu terhadap formasi ''[[6|enam (6)]]'' sebagai cermin dari pasangan (3,5) yang mengapit angka ''[[4|empat (4)]]'' seperti terlihat pada konfigurasi dari ''[[prime hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]'' berikut ini:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
-
-Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
-Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
-
-''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
-''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
-
-====Hirarki====
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=300>]]
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=300>]]
-
-Mereka terbagi dalam ''[[5|lima (5)]]'' jenis dan ''[[14]]'' kelompok mengikuti kaidah ''X<sub>system</sub> = X<sub>7</sub> = 5'' yang membentuk formasi ''2-8-5''.
-
-```
-7:Primes(142857)
-14 x 2 = 28
-28 x 2 + 1 = 28 + 29 = 57 (formasi 2-8-5)
-```
-[[7|<img src=https://user-images.githubusercontent.com/36441664/75165234-a8422d00-5754-11ea-89a1-e354bed3c9e4.png>]]
-
-Jika ditabulasi maka bentuknya akan mirip dengan ''[[Programming#konsep|algoritma semut]]'':
-
-[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png width=600>]]
-
-Jadi bisa kita anggap mereka sebagai ''[[Channel#skema|pilar]]'' dari sistem secara keseluruhan. 
-
-===Metode===
-Kubus Metatron adalah sosok geometris dua dimensi yang dibuat dari 13 lingkaran yang sama. 
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=200>|https://www.google.com/search?q=metatron&tbm=isch]]
-
-Bentuknya 12 bola di sekitar 1, yang mencerminkan 12 jam dari sebuah jam
-
-* 6 lingkaran ditempatkan dalam pola [[Programming#skema|hexagonal]] di sekitar lingkaran pusat 
-* 6 lebih memanjang sepanjang garis radial yang sama. 
-
-Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
-
 Sekarang kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol, jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
 
 ```
@@ -1216,6 +1030,192 @@ Dengan demikian untuk sistem besar dengan bilangan tak terhingga maka deret pert
 [[6|<img src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png width=500>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73878876-f8cd1580-488d-11ea-8b41-0671f71cffb7.png width=375>|https://www.picuki.com/tag/mdecmaths]]
+
+====Model====
+* [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
+* [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73961772-d267b280-493f-11ea-951a-65e19282ef97.png width=200>]]
+
+[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png>]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74087101-db7d8e80-4abb-11ea-964d-edbb3e950777.png width=400>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73066339-49c92b00-3ed8-11ea-9921-58ca64948007.png width=500>|https://www.picuki.com/tag/mdecmaths]]
+
+Sebelumnya kita sudah bahas tentang urutan ''[[Programming#metode|P(124875)]]'' pada kaidah ''vortex''. 
+
+Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'': 
+
+```
+1 ... 1
+2 ... 2
+4 ... 4
+8 ... 8
+7 ... 16 ... 1 + 6
+5 ... 32 ... 3 + 5
+--
+1 ... 64 ... 6 + 4 = 10 ... 1 + 0
+2 ... 128 ... 1 + 2 + 8 = 11 ... 1 + 1
+4 ... 256 ... 2 + 5 + 6 = 13 ... 1 + 4
+8 ... 512 ... 5 + 1 + 2
+7 ....1024 ... 1 + 0 + 2 + 4 = 7
+5 ....2048 ... 2 + 0 + 4 + 8 = 14 ... 1 + 4
+
+(124875) emerges!
+...and this pattern repeats to INFINITY!
+
+```
+
+Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
+```
+0.5 = 1 / 2
+0.25 = 0.5 / 2
+0.125 = 0.25 / 2
+0.0625 = 0.125 / 2
+0.03125 = 0.0625 / 2
+0.015625 = 0.03125 / 2
+--
+
+(157842) emerges!
+...and this pattern repeats to INFINITY!
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
+
+Pada fenomena alam hal ini merupakan proses regenerasi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
+```
+5 ... 5
+7 ... 25 ... 2 + 5
+8 ... 125 ... 1 + 2 + 5
+4 ... 625 ... 6 + 2 + 5 = 13
+2 ... 3125 ... 3 + 1 + 2 + 5 = 11
+1 ... 15625 ... 1 + 5 + 6 + 2 + 5 = 19 ... 1 + 9 = 10 ... 1 + 0
+--
+5 ... 78125 ... 7 + 8 + 1 + 2 + 5 = 23 ... 2 + 3
+7 ... 390625 ... 3 + 9 + 6 + 2 + 5 = 25 ... 2 + 5
+8 ... 1953125 ... 1 + 9 + 5 + 3 + 1 + 2 + 5 = 26 ... 2 + 6
+4 ... 9765625 ... 9 + 7 + 6 + 5 + 6 + 2 + 5 = 40 ... 4 + 0
+2 ... 48828125 ... 4 + 8 + 8 + 2 + 8 + 1 + 2 + 5 = 38 ... 3 + 8 = 11 ... 1 + 1
+1 ... 244140625 ... 2 + 4 + 4 + 1 + 4 + 0 + 6 + 2 + 5 = 28 ... 2 + 8 = 10 ... 1 + 0
+--
+
+(578421) vs(124875) emerges!
+...and this pattern repeats to INFINITY!
+
+```
+
+Jadi tidak seperti halnya formasi ''[[Programming#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
+
+Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
+
+Mengingat sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''[[Programming#skema|hexagonal]]'' dari angka ''[[6|enam (6)]]'' maka lebih tepat jika disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
+
+[[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png>]]
+
+Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
+
+Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
+
+```
+7:Primes(142857)
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+```
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+
+```
+Rn Rm P+ P P++P-
+---- ---- ---- ---- -----
+1 27 13 167 = 180
+4 24 31 149 = 180
+6 22 43 137 = 180
+10 18 67 113 = 180
+11 17 73 107 = 180
+12 16 79 101 = 180
+15 13 97 83 = 180
+17 11 109 71 = 180
+20 8 127 53 = 180
+22 6 139 41 = 180
+24 4 151 29 = 180
+25 3 157 23 = 180
+26 2 163 17 = 180
+```
+Untuk mendapatkan kombinasi ulang maka kita lakukan pemecahan dan penyatuan kembali seperti peta ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' berikut ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
+
+''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
+
+```
+Twin Primes:
+P(5, 7), (11, 13), (17, 19)
+│    │    │
+5:19 │    │
+│    7:17 │
+└──  5 + 7 = 12
+          11 │
+          │  └── 12 + 7 = 19
+          │
+          └──    11 + 7 = 18
+             └── 12 + 13 + 18 = 43
+                                └── 4 + 3 = 7
+
+∑Terms = 19 + 17 + 12 + 11 + 19 + 18 + 43
+       = 78 + 61 = 139
+                   └── 1 + 3 + 9 = 13
+                                    └── 1 + 3 = 4
+```
+
+Disini Anda bisa melihat bahwa angka ''[[7|tujuh (7)]]'', yang juga pasangan dari angka ''[[5|lima (5)]]'' yaitu (5,7), merupakan angka picu terhadap formasi ''[[6|enam (6)]]'' sebagai cermin dari pasangan (3,5) yang mengapit angka ''[[4|empat (4)]]'' seperti terlihat pada konfigurasi dari ''[[prime hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]'' berikut ini:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
+
+====Hirarki====
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=300>]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=300>]]
+
+Mereka terbagi dalam ''[[5|lima (5)]]'' jenis dan ''[[14]]'' kelompok mengikuti kaidah ''X<sub>system</sub> = X<sub>7</sub> = 5'' yang membentuk formasi ''2-8-5''.
+
+```
+7:Primes(142857)
+14 x 2 = 28
+28 x 2 + 1 = 28 + 29 = 57 (formasi 2-8-5)
+```
+[[7|<img src=https://user-images.githubusercontent.com/36441664/75165234-a8422d00-5754-11ea-89a1-e354bed3c9e4.png>]]
+
+Jika ditabulasi maka bentuknya akan mirip dengan ''[[Programming#konsep|algoritma semut]]'':
+
+[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png width=600>]]
+
+Jadi bisa kita anggap mereka sebagai ''[[Channel#skema|pilar]]'' dari sistem secara keseluruhan. 
+
+===Metode===
+Kubus Metatron adalah sosok geometris dua dimensi yang dibuat dari 13 lingkaran yang sama. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=200>|https://www.google.com/search?q=metatron&tbm=isch]]
+
+Bentuknya 12 bola di sekitar 1, yang mencerminkan 12 jam dari sebuah jam
+
+* 6 lingkaran ditempatkan dalam pola [[Programming#skema|hexagonal]] di sekitar lingkaran pusat 
+* 6 lebih memanjang sepanjang garis radial yang sama. 
+
+Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
 
 ====Proses====
 * [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
