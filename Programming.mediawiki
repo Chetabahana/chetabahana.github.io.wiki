@@ -1732,12 +1732,6 @@ Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi
 ====Faktorisasi====
 * [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
 
-====Regenerasi====
-[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
-
-===Algoritma===
-* [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
-
 Sampai pada tahap ini semua angka ''True Primes'' sudah selesai kita bahas.
 ```
 True Primes:
@@ -1789,11 +1783,6 @@ Dengan demikian bukan hanya akan didapatkan suatu harmonisasi yang sempurna mela
 
 Dari konsep ''[[Programming#implementasi|implementasi kecerdasan]]'' inilah maka project ini lahir. 
 
-====Penelusuran====
-
-* [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
-* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
-
 Sejauh yang saya explore ada beberapa acuan yang sedikit banyak menggunakan keistimewaan dari bilangan prima seperti beberapa ''[[Programming#referensi|referensi]]'' yang saya daftarkan di bawah paparan ini.
 
 <br>Kesimpulan saya akhirnya adalah bahwa masih banyak karakteristik khusus dari angka² ini yang belum terpetakan atau bahkan bisa jadi memang belum terungkap oleh para ilmuwan sekalipun.
@@ -1820,6 +1809,9 @@ curl --request POST \
   --header 'x-github-otp: OTP' \
   --data '{"scopes": ["public_repo"], "note": "test"}'
 ```
+
+===Algoritma===
+* [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
 Dengan penetapan pada ''[[Programming#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Programming#implementasi|pemrograman]].
 
@@ -1853,6 +1845,11 @@ else do something..
 Algoritma ini bisa ditemukan pada [[Algoritma Needleman–Wunsch|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]] yang digunakan untuk Mengidentifikasi Mutasi pada Sekuen DNA.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]]
+
+====Penelusuran====
+
+* [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
+* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
 
 Hal yang penting untuk menjadi catatan adalah bahwasanya komputer itu juga seperti halnya kita sendiri, dia sampai kapanpun akan berbatas. 
 
