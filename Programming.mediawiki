@@ -1537,6 +1537,45 @@ Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72744772-cb6f3f00-3be0-11ea-8972-7937037469d9.jpg width=300>|https://id.pinterest.com/khinen47/mystical-numbers/]]
 
+Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#realisasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
+
+<br>'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
+
+Seperti yang telah Anda ikuti, untuk mendapatkan angka terakhir yaitu: ''[[50]]'' maka urutannya adalah dengan cara berikut:
+# untuk isi ''[[50]]'' maka angka ''[[5]]'' dan ''[[10]]'' harus sudah masuk. 
+# untuk isi ''[[10]]'' maka angka ''[[200]]'' harus sudah masuk.
+# untuk isi ''[[200]]'' maka ''[[40]]'' harus sudah masuk
+# untuk isi ''[[40]]'' maka angka ''[[8]]'' harus sudah masuk
+# untuk isi ''[[8]]'' maka angka ''[[30]]'' harus sudah masuk.
+# untuk isi ''[[30]]'' maka angka ''[[1]]'' dan ''[[60]]'' harus sudah masuk.
+# untuk isi ''[[60]]'' maka angka ''[[2]]'' harus sudah masuk.
+
+Dengan urutan di atas maka secara keseluruhan semua kotak sudah terisi dengan semua angka:
+
+```
+1, 2, 5, 8, 10, 30, 40, 50, 60, dan 200
+```
+
+Jadi Anda dapat mencatat bahwa urutan awal nya adalah dari angka ''[[2|dua (2)]]'' dan berakhir di angka ''[[50|limapuluh (50)]]''.
+
+Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.m.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[786]]'' kali cara.
+
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
+Dengan adanya angka ini juga angka ''[[200]]'' diantara kotak itu indikasi bahwa dalam semua siklus maka sistem yang digunakan bukan berbasis ''[[100]]'' melainkan ''[[1000]]'' atau 10³.
+
+<br>Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
+
+Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
+
+Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[1000]]'' dengan ''[[50]]'' yaitu ''950'' yang jika dibagi dengan ''[[50]]'' maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
+
+Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama.
+
 ====Matriks====
 * [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
 
@@ -1588,45 +1627,6 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 [[7|<img src=https://user-images.githubusercontent.com/36441664/73952397-6e3df200-4931-11ea-9d1b-a714df736acc.png width=500>]]
 
 [[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif>]]
-
-Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#realisasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
-
-<br>'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
-
-Seperti yang telah Anda ikuti, untuk mendapatkan angka terakhir yaitu: ''[[50]]'' maka urutannya adalah dengan cara berikut:
-# untuk isi ''[[50]]'' maka angka ''[[5]]'' dan ''[[10]]'' harus sudah masuk. 
-# untuk isi ''[[10]]'' maka angka ''[[200]]'' harus sudah masuk.
-# untuk isi ''[[200]]'' maka ''[[40]]'' harus sudah masuk
-# untuk isi ''[[40]]'' maka angka ''[[8]]'' harus sudah masuk
-# untuk isi ''[[8]]'' maka angka ''[[30]]'' harus sudah masuk.
-# untuk isi ''[[30]]'' maka angka ''[[1]]'' dan ''[[60]]'' harus sudah masuk.
-# untuk isi ''[[60]]'' maka angka ''[[2]]'' harus sudah masuk.
-
-Dengan urutan di atas maka secara keseluran semua kotak sudah terisi dengan semua angka:
-
-```
-1, 2, 5, 8, 10, 30, 40, 50, 60, dan 200
-```
-
-Jadi Anda dapat mencatat bahwa urutan awal nya adalah dari angka ''[[2|dua (2)]]'' dan berakhir di angka ''[[50|limapuluh (50)]]''.
-
-Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.m.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[786]]'' kali cara.
-
-```
-786:Terms
-└── 7:Primes(142857)
-    └── 8:Primes(157248)
-        └── 6:Primes(124875)
-```
-Dengan adanya angka ini juga angka ''[[200]]'' diantara kotak itu indikasi bahwa dalam semua siklus maka sistem yang digunakan bukan berbasis ''[[100]]'' melainkan ''[[1000]]'' atau 10³.
-
-<br>Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
-
-Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
-
-Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[1000]]'' dengan ''[[50]]'' yaitu ''950'' yang jika dibagi dengan ''[[50]]'' maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
-
-Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama.
 
 ====Internal====
 * [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
