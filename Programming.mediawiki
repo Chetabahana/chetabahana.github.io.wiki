@@ -1023,6 +1023,232 @@ Bentuknya 12 bola di sekitar 1, yang mencerminkan 12 jam dari sebuah jam
 
 [[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
 
+Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
+
+Sekarang kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol, jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
+
+```
+Twin Primes:
+(5,7), (11,13), (17,19) = 5-7:Terms
+(19, 17, 12, 11, 19, 18, 43) ∑Terms = 139
+
+Pair Primes:
+(2, 3), (3, 5), (5, 7), (11, 13), (17, 19) = ?:Terms
+```
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+
+```
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+|   |   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |    |    |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+```
+Seperti bisa Anda lihat masing² bagian ini dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal'' sehingga totalnya ada ''[[10|sepuluh (10)]]'' sub dimana terdapat ''[[6|enam (6)]]'' sub untuk masing² bahasan ''[[3|tiga (3)]]'' angka dari ''[[786]]'' yaitu: ''[[7]]'', ''[[8]]'' dan ''[[6]]'' dengan arah putaran ''Prime Hexagon'':
+```
+786:Terms
+7:Primes(142857) 
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+```
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
+
+Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' sesuai yang diterapkan pada ''Prime Hexagon''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>|http://www.hexspin.com/]]
+
+```
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+| 2 |   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |    |    |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+```
+
+Sifat khusus dari ''[[6|angka enam (6)]]'':
+
+```
+6 = 1 x 2 x 3 = 1 + 2 + 3
+```
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+
+<br>Kita mulai pembahasannya dengan melihat ''[[12#khusus|peta composite & prime]]''.<br> 
+Coba simak kalimat paling bawah yang menyatakan seperti berikut:
+
+''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
+
+Sebelumnya sempat saya singgung bahwa saya kurang sependapat bila angka ''[[13|tigabelas (13)]]'' sebagai ''rather top right'',  tapi saya sependapat untuk angka ''[[11|sebelas (11)]]'' sebagai ''top left''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png width=600>|https://www.primes.tech/3st-chapter/]]
+
+Anda bisa lihat pada tabel di atas bahwa angka yang memiliki cross di angka ''[[1|satu (1)]]'' adalah ''[[1]]'', ''[[11]]'', ''[[19]]'' dan ''[[29]]'' dimana jumlahnya secara pasangan yaitu:(11,19) dan (1,29) adalah ''[[30]]''. Dengan demikian mereka inilah yang menjadi ''top left'' dan ''top right''.
+
+Jadi seharusnya:
+
+''<blockquote>All other exception are multiplies of 5 and 7 or <b>13 and 19. All squarred primes land in position 1.</b> All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
+
+```
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+----+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+----+
+| 2 |   |   | 1 |   |   |   | 1 |   |    |    |    |    |  1 |    |    |    |    |    |  1 |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+----+
+```
+Selanjutnya kita integrasikan dengan harmonisasi bilangan prima pada median berimbang seperti terlihat pada gambar berikut:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=500>|https://www.primesdemystified.com/]]
+
+```
++---+---+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 1 | 2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
++---+---+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 2 |   |   | 1 | 30 |   |   | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
++---+---+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png width=600>|https://www.primes.tech/1st-chapter/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74592489-91188680-5054-11ea-9ca2-20de2d3c14ad.png>|https://www.primes.tech/4st-chapter/]]
+
+```
++---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 |   |   | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
++---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+```
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+''<blockquote>7 is the second prime position. <b>It mirrors the path of 5</b> touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
+
+```
++---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 |   | 5 | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
++---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+```
+
+''<blockquote><b>The number 6 multiplies itself trough the system as a straight line.</b> It bounces back and forth between 6 and 12.</blockquote>''
+
+'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
+'''''X<sub>6</sub> = 6 x X<sub>system</sub>= 6 x 5 = 30'''''
+```
++---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
++---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+```
+''<blockquote><b>11 is the top left prime position</b> it cascades out to the left and <b>circles back around the system</b>.</blockquote>''
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72780087-779c3e80-3c50-11ea-8e8a-17996ffbfd7b.gif>|http://recmath.org/Magic%20Squares/moreprimes.htm]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73702507-863e2780-471f-11ea-928b-c2e60920b2eb.gif width=600>|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern/]]
+
+```
++---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 |    |  8 |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
++---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72663292-7cc87600-3a23-11ea-88b6-ffb0bd28be86.jpg width=500>|https://blog.world-mysteries.com/science/sacred-geometry/]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74103439-940c0680-4b7e-11ea-84a3-9cf0788a02d7.png width=500>]]
+
+```
++---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 |    |  8 |    |    |  1 | 30 |    |  8 |    |    |  1 | 30 |
++---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
+```
+
+<br>Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''.
+
+''<blockquote><b>2 and 10 act as "doubler"</b> alternating between the <b>doubling of prime next to them and across.</b> </blockquote>''
+
+[[30|<img src=https://user-images.githubusercontent.com/36441664/74990717-97549b80-5476-11ea-82d1-2d03f37fa695.png>]]
+
+'''''X<sub>10</sub> = 2 x cum (X<sub>9</sub>) = 2 x cum(30) = 2 x 100 = 200'''''
+```
++---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 |   | 5 | 1 | 30 | 200 |  8 |    |    |  1 | 30 |    |  8 |    |    |  1 | 30 |
++---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
+```
+[[16|<img src=https://user-images.githubusercontent.com/36441664/73038520-52dcdc80-3e85-11ea-95ed-91a6db884043.png>]]
+
+Jadi jumlah dari banyak angka nya adalah ''[[18|delapanbelas (18)]]'' dimana angka ''[[19|sembilanbelas (1)]]'' merupakan batas akhir sekaligus representasi arah dari angka ''[[1|satu (1)]]'' ke angka ''[[2|dua (2)]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>|https://www.primesdemystified.com/]]
+
+```
++---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 |    |    |  1 | 30 | 200 |  8 | 10 |    |  1 | 30 |
++---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
+```
+''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
+''<blockquote>The number 4 multiplies itself trough the system as a Equilateral Triangles. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions.</blockquote>''
+```
++---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 |    |    |  1 | 30 | 200 |  8 | 10 |    |  1 | 30 |
++---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
+```
+''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
+
+Seharusnya: 
+
+''<blockquote><b>1 or 19 is the top right prime position it mirrors 11</b>, cascading out to the right and back around the system.</blockquote>''
+
+'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
+'''''X<sub>19</sub> = X<sub>11</sub> x X<sub>system</sub>= 8 x 5 = 40'''''
+
+```
++---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
+| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 |
++---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
+| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 |    |    |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 |
++---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
+```
+
+''<blockquote><b>The number 3 multiplies itself trough the system as a perfect square</b>. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
+''<blockquote><b>The number 4 multiplies itself trough the system as a Equilateral Triangles</b>. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions.</blockquote>''
+''<blockquote>All other exception are multiplies of 5 and 7 or <b>13 and 19</b>. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be <b>a multiplies of 12</b>.</blockquote>''
+
+'''''X<sub>3</sub> = X<sub>12</sub> = X<sub>19</sub> = 40'''''<br>
+'''''X<sub>22</sub> = X<sub>3</sub> = 40'''''
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 |    |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
++---+----+-=--+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+```
+''<blockquote>1 or 13 is <b>rather</b> the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
+
+Karena yang merupakan ''mirror'' dari  ''[[11]]'' adalah ''[[19]]'' maka seharusnya:
+''<blockquote><b>13 is rather the top right prime position it mirrors 18</b>, cascading out to the right and back around the system.</blockquote>''
+
+'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
+'''''X<sub>13</sub> = X<sub>18</sub> x X<sub>system</sub>= 10 x 5 = 50'''''
+
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+```
+Sampai tahap ini semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga (3)]]'' kotak setelah ''[[19]]''.
+
 ====Proses====
 * [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
 * [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
@@ -1273,232 +1499,6 @@ Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal:
 
 ====Internal====
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72823430-49494e00-3ca6-11ea-93d0-9cc2be10a1be.jpg width=300>]]
-
-Pada bagian sebelumnya kita sudah menguraikan ''True Primes'' kedalam ''[[7|tujuh (7)]]'' formasi. 
-
-Sekarang kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol, jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
-
-```
-Twin Primes:
-(5,7), (11,13), (17,19) = 5-7:Terms
-(19, 17, 12, 11, 19, 18, 43) ∑Terms = 139
-
-Pair Primes:
-(2, 3), (3, 5), (5, 7), (11, 13), (17, 19) = ?:Terms
-```
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
-
-```
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
-|   |   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |    |    |
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
-```
-Seperti bisa Anda lihat masing² bagian ini dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal'' sehingga totalnya ada ''[[10|sepuluh (10)]]'' sub dimana terdapat ''[[6|enam (6)]]'' sub untuk masing² bahasan ''[[3|tiga (3)]]'' angka dari ''[[786]]'' yaitu: ''[[7]]'', ''[[8]]'' dan ''[[6]]'' dengan arah putaran ''Prime Hexagon'':
-```
-786:Terms
-7:Primes(142857) 
-└── 8:Primes(157248)
-    └── 6:Primes(124875)
-```
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
-
-Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' sesuai yang diterapkan pada ''Prime Hexagon''. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>|http://www.hexspin.com/]]
-
-```
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
-| 2 |   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |    |    |
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
-```
-
-Sifat khusus dari ''[[6|angka enam (6)]]'':
-
-```
-6 = 1 x 2 x 3 = 1 + 2 + 3
-```
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
-
-<br>Kita mulai pembahasannya dengan melihat ''[[12#khusus|peta composite & prime]]''.<br> 
-Coba simak kalimat paling bawah yang menyatakan seperti berikut:
-
-''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
-
-Sebelumnya sempat saya singgung bahwa saya kurang sependapat bila angka ''[[13|tigabelas (13)]]'' sebagai ''rather top right'',  tapi saya sependapat untuk angka ''[[11|sebelas (11)]]'' sebagai ''top left''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png width=600>|https://www.primes.tech/3st-chapter/]]
-
-Anda bisa lihat pada tabel di atas bahwa angka yang memiliki cross di angka ''[[1|satu (1)]]'' adalah ''[[1]]'', ''[[11]]'', ''[[19]]'' dan ''[[29]]'' dimana jumlahnya secara pasangan yaitu:(11,19) dan (1,29) adalah ''[[30]]''. Dengan demikian mereka inilah yang menjadi ''top left'' dan ''top right''.
-
-Jadi seharusnya:
-
-''<blockquote>All other exception are multiplies of 5 and 7 or <b>13 and 19. All squarred primes land in position 1.</b> All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
-
-```
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+----+
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 |
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+----+
-| 2 |   |   | 1 |   |   |   | 1 |   |    |    |    |    |  1 |    |    |    |    |    |  1 |
-+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+----+
-```
-Selanjutnya kita integrasikan dengan harmonisasi bilangan prima pada median berimbang seperti terlihat pada gambar berikut:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=500>|https://www.primesdemystified.com/]]
-
-```
-+---+---+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 1 | 2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-+---+---+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 |   |   | 1 | 30 |   |   | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
-+---+---+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png width=600>|https://www.primes.tech/1st-chapter/]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74592489-91188680-5054-11ea-9ca2-20de2d3c14ad.png>|https://www.primes.tech/4st-chapter/]]
-
-```
-+---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-+---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 |   |   | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
-+---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-```
-''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
-''<blockquote>7 is the second prime position. <b>It mirrors the path of 5</b> touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
-
-```
-+---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-+---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 |   | 5 | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
-+---+----+---+---+----+---+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-```
-
-''<blockquote><b>The number 6 multiplies itself trough the system as a straight line.</b> It bounces back and forth between 6 and 12.</blockquote>''
-
-'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
-'''''X<sub>6</sub> = 6 x X<sub>system</sub>= 6 x 5 = 30'''''
-```
-+---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-+---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 |    |    |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
-+---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-```
-''<blockquote><b>11 is the top left prime position</b> it cascades out to the left and <b>circles back around the system</b>.</blockquote>''
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72780087-779c3e80-3c50-11ea-8e8a-17996ffbfd7b.gif>|http://recmath.org/Magic%20Squares/moreprimes.htm]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73702507-863e2780-471f-11ea-928b-c2e60920b2eb.gif width=600>|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern/]]
-
-```
-+---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-+---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 |    |  8 |    |    |  1 | 30 |    |    |    |    |  1 | 30 |
-+---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72663292-7cc87600-3a23-11ea-88b6-ffb0bd28be86.jpg width=500>|https://blog.world-mysteries.com/science/sacred-geometry/]]
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74103439-940c0680-4b7e-11ea-84a3-9cf0788a02d7.png width=500>]]
-
-```
-+---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-+---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 |    |  8 |    |    |  1 | 30 |    |  8 |    |    |  1 | 30 |
-+---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
-```
-
-<br>Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''.
-
-''<blockquote><b>2 and 10 act as "doubler"</b> alternating between the <b>doubling of prime next to them and across.</b> </blockquote>''
-
-[[30|<img src=https://user-images.githubusercontent.com/36441664/74990717-97549b80-5476-11ea-82d1-2d03f37fa695.png>]]
-
-'''''X<sub>10</sub> = 2 x cum (X<sub>9</sub>) = 2 x cum(30) = 2 x 100 = 200'''''
-```
-+---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
-| 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-+---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 |   | 5 | 1 | 30 | 200 |  8 |    |    |  1 | 30 |    |  8 |    |    |  1 | 30 |
-+---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
-```
-[[16|<img src=https://user-images.githubusercontent.com/36441664/73038520-52dcdc80-3e85-11ea-95ed-91a6db884043.png>]]
-
-Jadi jumlah dari banyak angka nya adalah ''[[18|delapanbelas (18)]]'' dimana angka ''[[19|sembilanbelas (1)]]'' merupakan batas akhir sekaligus representasi arah dari angka ''[[1|satu (1)]]'' ke angka ''[[2|dua (2)]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>|https://www.primesdemystified.com/]]
-
-```
-+---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
-| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 |
-+---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 |    |    |  1 | 30 | 200 |  8 | 10 |    |  1 | 30 |
-+---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
-```
-''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
-''<blockquote>The number 4 multiplies itself trough the system as a Equilateral Triangles. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions.</blockquote>''
-```
-+---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
-| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 |
-+---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 |    |    |  1 | 30 | 200 |  8 | 10 |    |  1 | 30 |
-+---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
-```
-''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
-
-Seharusnya: 
-
-''<blockquote><b>1 or 19 is the top right prime position it mirrors 11</b>, cascading out to the right and back around the system.</blockquote>''
-
-'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
-'''''X<sub>19</sub> = X<sub>11</sub> x X<sub>system</sub>= 8 x 5 = 40'''''
-
-```
-+---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
-| 1 |  2 | 3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 |
-+---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 |    |    |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 |
-+---+----+---+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+
-```
-
-''<blockquote><b>The number 3 multiplies itself trough the system as a perfect square</b>. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
-''<blockquote><b>The number 4 multiplies itself trough the system as a Equilateral Triangles</b>. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions.</blockquote>''
-''<blockquote>All other exception are multiplies of 5 and 7 or <b>13 and 19</b>. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be <b>a multiplies of 12</b>.</blockquote>''
-
-'''''X<sub>3</sub> = X<sub>12</sub> = X<sub>19</sub> = 40'''''<br>
-'''''X<sub>22</sub> = X<sub>3</sub> = 40'''''
-```
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 |    |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
-+---+----+-=--+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-```
-''<blockquote>1 or 13 is <b>rather</b> the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
-
-Karena yang merupakan ''mirror'' dari  ''[[11]]'' adalah ''[[19]]'' maka seharusnya:
-''<blockquote><b>13 is rather the top right prime position it mirrors 18</b>, cascading out to the right and back around the system.</blockquote>''
-
-'''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
-'''''X<sub>13</sub> = X<sub>18</sub> x X<sub>system</sub>= 10 x 5 = 50'''''
-
-```
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-```
-Sampai tahap ini semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga (3)]]'' kotak setelah ''[[19]]''.
 
 ====Eksternal====
 * [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
