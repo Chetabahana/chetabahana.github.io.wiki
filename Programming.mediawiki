@@ -603,7 +603,13 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[17]]
 
 Angka ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' merupakan bilangan prima kembar yang berpasangan. Mereka mengapit angka ''[[18|delapanbelas (18)]]''. 
 
-<br>Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memiliki siklus ''[[6|enam (6)]]'' periodik maka angka  ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' adalah juga ''[[angka siklus|https://en.wikipedia.org/wiki/Transposable_integer]]'':
+<br>Angka ''[[19|sembilanbelas (19)]]'' merupakan angka paling ujung dari ke ''[[6|enam (6)]]'' angka yang menjadi [[Programming#implementasi|patokan]]. Karena ada di paling ujung maka sifatnya sudah barang tentu adalah sebagai pembatas. 
+
+[[Programming#eksternal|<img src=https://user-images.githubusercontent.com/36441664/74212397-8d88a680-4cc6-11ea-9340-e971682da2e3.png>]]
+
+Sederhananya misalkan Anda menempatkan sesuatu di paling ujung dari suatu urusan atau suatu lokasi tentu maksudnya jika bukan sebagai batas maka paling banter adalah sebagai penjaga.
+
+Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memiliki siklus ''[[6|enam (6)]]'' periodik maka angka  ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' adalah juga ''[[angka siklus|https://en.wikipedia.org/wiki/Transposable_integer]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73851541-3fa41680-4860-11ea-8332-443ddacf6bc9.png width=300>|https://en.wikipedia.org/wiki/Cyclic_number]]
 
@@ -670,19 +676,27 @@ Itu sebabnya maka angka ''[[9|sembilan (9)]]'' akan memegang peranan yang ''[[Pr
           └── 1 + 8 = 9
 ```
 
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
-
 Disini angka kunci yang merepresentasikan fenomena ini adalah gabungan angka ''[[13|tigabelas (13)]]'' dan ''[[9|sembilan (9)]]'' yaitu '''''[[139]]''''' yang kebetulan sudah kita singgung sebelumnya.
-
-Angka ''[[19|sembilanbelas (19)]]'' merupakan angka paling ujung dari ke ''[[6|enam (6)]]'' angka yang menjadi [[Programming#implementasi|patokan]]. Karena ada di paling ujung maka sifatnya sudah barang tentu adalah sebagai pembatas. 
-
-[[Programming#eksternal|<img src=https://user-images.githubusercontent.com/36441664/74212397-8d88a680-4cc6-11ea-9340-e971682da2e3.png>]]
-
-Sederhananya misalkan Anda menempatkan sesuatu di paling ujung dari suatu urusan atau suatu lokasi tentu maksudnya jika bukan sebagai batas maka paling banter adalah sebagai penjaga.
 
 Setelah ''[[19]]'' maka satu siklus formasi yang dibangun dari angka ''[[6]]'', ''[[7]]'', ''[[8]]'', ''[[9]]'' seperti diuraikan di atas selesai dilakukan. Setelahnya adalah formasi angka ''[[10|sepuluh (10)]]'' yang terkait dengan proses terminasi dari ''Angka Fibonacci'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>|https://www.primesdemystified.com/]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73856060-7f223100-4867-11ea-9a81-810901c9d3f6.png width=600>|http://142857-kiv.blogspot.com/2011/09/fibonacci-mod-m.html]]
+
+Dengan demikian hal ini menunjukkan transformasi dari angka ''[[7|tujuh (7)]]'' ke ''[[17|tujuhbelas (17)]]'' via angka² dari ''Formasi Fibonacci'' (yaitu: ''[[1]]'', ''[[2]]'', ''[[3]]'', ''[[5]]'', dan ''[[8]]'') ke putaran waktu  yaitu ''[[12|duabelas (12)]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73859487-b5ae7a80-486c-11ea-86fb-bdd5ce20d921.png width=600>|http://142857-kiv.blogspot.com/2011/10/fibonacci-mod-12-r2.html]]
+
+```
+48:23 » 1 hari = 24 jam
+24:85 » 1 minggu = 7 hari
+36:5 » 1 tahun = 365 hari
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>|https://en.wikipedia.org/wiki/12-hour_clock]]
 
 Disini terjadi proses regenerasi yang terkait dengan angka  ''[[1|satu (1)]]'',''[[2|dua (2)]]'', ''[[3|tiga (3)]]'', dan ''[[4|empat (4)]]'' sehingga formasi beralih ke angka ''[[5|lima (5)]]''. 
 
@@ -726,22 +740,6 @@ Dia juga yang membangun angka² berbasis 10 sebagai dasar semua bilangan yang di
 Bisa Anda bayangkan bila jumlah jari itu ada ''[[3|tiga (3)]]'' atau ''[[4|empat (4)]]'' atau ''[[6|enam (6)]]'' atau ''[[7|tujuh (7)]]'', tentu semua yang sudah kita bahas akan lain lagi ceritanya. 
 
 Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini boleh dikatakan sebagai patokan yang paling rumit. Itu sebabnya saya [[Programming#implementasi|tempatkan]] setelah ke ''[[5|lima (5)]]'' angka lainnya dibahas.
-
-```
-48:23 » 1 hari = 24 jam
-24:85 » 1 minggu = 7 hari
-36:5 » 1 tahun = 365 hari
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73856060-7f223100-4867-11ea-9a81-810901c9d3f6.png width=600>|http://142857-kiv.blogspot.com/2011/09/fibonacci-mod-m.html]]
-
-Jika kita gabungkan angka² yang membentuknya mulai dari angka terkecil maka akan kita dapati angka ''[[2|dua (2)]]'', ''[[8|delapan (8)]]'' dan ''[[9|sembilan (9)]]'', ketiga angka ini membentuk formasi angka ''[[289]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73859487-b5ae7a80-486c-11ea-86fb-bdd5ce20d921.png width=600>|http://142857-kiv.blogspot.com/2011/10/fibonacci-mod-12-r2.html]]
-
-Dengan demikian hal ini menunjukkan transformasi dari angka ''[[7|tujuh (7)]]'' ke ''[[17|tujuhbelas (17)]]'' via angka² dari ''Formasi Fibonacci'' (yaitu: ''[[1]]'', ''[[2]]'', ''[[3]]'', ''[[5]]'', dan ''[[8]]'') ke putaran waktu  yaitu ''[[12|duabelas (12)]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>|https://en.wikipedia.org/wiki/12-hour_clock]]
 
 Hubungan antara ''[[19|sembilanbelas (19)]]'' ke sistem formasi bilangan kelipatan ''[[12|duabelas (12)]]'' dapat digambarkan seperti ''[[2|dua (2)]]'' segitiga yang berbentuk bintang dengan ''[[6|enam (6)]]'' sudut seperti berikut ini:
 
