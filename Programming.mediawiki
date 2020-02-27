@@ -1512,6 +1512,25 @@ Jadi dalam proses [[Programming#implementasi|pemrograman]] ini kita perlu suatu 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73879041-52cddb00-488e-11ea-816b-04dcb0573dad.png width=500>|https://www.picuki.com/tag/mdecmaths]]
 
+
+```
+Rn Rm P+ P P++P-
+---- ---- ---- ---- -----
+1 27 13 167 = 180
+4 24 31 149 = 180
+6 22 43 137 = 180
+10 18 67 113 = 180
+11 17 73 107 = 180
+12 16 79 101 = 180
+15 13 97 83 = 180
+17 11 109 71 = 180
+20 8 127 53 = 180
+22 6 139 41 = 180
+24 4 151 29 = 180
+25 3 157 23 = 180
+26 2 163 17 = 180
+```
+
 Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
 
 ```
@@ -1584,25 +1603,6 @@ Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia
 Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[1000]]'' dengan ''[[50]]'' yaitu ''950'' yang jika dibagi dengan ''[[50]]'' maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
 
 Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama.
-
-```
-Rn Rm P+ P P++P-
----- ---- ---- ---- -----
-1 27 13 167 = 180
-4 24 31 149 = 180
-6 22 43 137 = 180
-10 18 67 113 = 180
-11 17 73 107 = 180
-12 16 79 101 = 180
-15 13 97 83 = 180
-17 11 109 71 = 180
-20 8 127 53 = 180
-22 6 139 41 = 180
-24 4 151 29 = 180
-25 3 157 23 = 180
-26 2 163 17 = 180
-```
-
 ====Eksternal====
 * [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
@@ -1773,6 +1773,8 @@ Sejauh yang saya explore ada beberapa acuan yang sedikit banyak menggunakan keis
 Namun setidaknya sudah bisa kita jadikan sebagai ''[[Programming#implementasi|dasar pemrograman]]'' kedalam [[Bagan-Json|bagan]] dan [[Tipe-Diagram|diagram]]. 
 
 ====Regenerasi====
+* [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
+
 Dalam [[Programming#implementasi|proses pemrograman]] kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. 
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg width=500>|https://oeis.org/A003215]]
@@ -1795,7 +1797,7 @@ curl --request POST \
 ```
 
 ===Algoritma===
-* [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
+* [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
 
 Dengan penetapan pada ''[[Programming#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Programming#implementasi|pemrograman]].
 
@@ -1830,11 +1832,6 @@ Algoritma ini bisa ditemukan pada [[Algoritma Needleman–Wunsch|https://en.wiki
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]]
 
-====Penelusuran====
-
-* [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
-* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
-
 Hal yang penting untuk menjadi catatan adalah bahwasanya komputer itu juga seperti halnya kita sendiri, dia sampai kapanpun akan berbatas. 
 
 Contoh sederhana saja misanya kita ingin tahu berapa akar dari bilangan ''[[2|dua (2)]]'':
@@ -1849,7 +1846,7 @@ Hal ini memberikan kesimpulan bahwa secanggih apapun suatu komputer yang sudah d
 
 Ada titik² tertentu dimana suatu proses perhitungan atau [[Programming#implementasi|proses pemrograman]] tidak akan pernah bisa selesai jika tidak dilakukan pembatasan yang disepakati bersama.
 
-====Implementasi====
+====Penelusuran====
 * [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
 
 Berdasarkan penjelasan tentang [[Programming#penelusuran|penelusuran]] yang sudah dipaparkan maka secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' dapat diuraikan seperti berikut:
@@ -1989,6 +1986,11 @@ Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bo
 3:4:8 --- Penelusuran ... 157
 3:4:9 --- Implementasi ... 1729
 ```
+
+====Implementasi====
+* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
+* [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
+
 Sub yang sedang Anda baca ini adalah sub '''''[[Programming#implementasi|3:4:9 --- Implementasi]]''''' yang membahas ''[[1729|formasi 1729]]'' secara keseluruhan dengan output berupa sebuah ''Tabulasi 6 x 10 (60)''. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>|https://www.primes.tech/2st-chapter/]]
