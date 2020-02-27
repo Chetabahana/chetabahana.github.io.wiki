@@ -238,7 +238,7 @@ Hal ini juga berlaku untuk bilangan yang penjumlahan dari angkanya adalah ''[[9|
 
 Teori penyederhanaan seperti ini dikenal dalam dunia matematik sebagai ''[[digital root|https://en.wikipedia.org/wiki/Digital_root]]''.
 
-[[Programming#realisasi|<img src=https://user-images.githubusercontent.com/36441664/74062609-357d4600-4a21-11ea-8dff-a7b00d383a77.png width=400>]]
+[[Programming#permutasi|<img src=https://user-images.githubusercontent.com/36441664/74062609-357d4600-4a21-11ea-8dff-a7b00d383a77.png width=400>]]
 
 Bagaimana dengan ketiga bilangan: ''[[7]]'', ''[[13]]'' dan ''[[19]]''?
 
@@ -568,17 +568,17 @@ Jadi angka kuncinya adalah gabungan angka ''[[24|duapuluhempat (24)]]'' dengan '
 
 <br>Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[13]]'' dan ''[[248]]'' ini pada ''[[Method|bagian terpisah]]''. 
 
-===Realisasi===
+===Permutasi===
 * [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
 * [[Six positive integers are terms of 5, 7, 11, 13, 17 and 19 respectively, how can the sum be 1729?|https://www.quora.com/Six-integer-numbers-are-using-5-7-11-13-17-and-19-respectively-how-can-the-sum-be-1729]]
-
-Berdasarkan [[Programming#konsep|konsep]] dari [[Programming#logics|logics]] dan [[Programming#pattern|pattern]] seperti yang diuraikan di atas berikut ini kita akan bahas tentang [[Programming#implementasi|realisasi]] yang akan dikembangkan kedalam bentuk [[Programming#korelasi|korelasi]] guna mencapai hasil yang diinginkan ([[Programming#delivery|delivery]]).
 
 <br>Kita telah bahas bahwa bilangan patokan ada ''[[6|enam (6)]]'' yaitu:
 ```
 True Primes:
 5, 7, 11, 13, 17, 19
 ```
+
+Berdasarkan [[Programming#konsep|konsep]] dari [[Programming#logics|logics]] dan [[Programming#pattern|pattern]] seperti yang diuraikan di atas berikut ini kita akan bahas tentang [[Programming#implementasi|implementasi]] yang akan dikembangkan kedalam bentuk [[Programming#korelasi|korelasi]] guna mencapai hasil yang diinginkan ([[Programming#delivery|delivery]]).
 
 Dari pembahasan yang sudah disampaikan sebelumnya tentu Anda sedikit banyak sudah dapat menduga bahwa topik berikutnya adalah tentang ''[[3|tiga (3)]]'' angka lainnya yang belum tersentuh yaitu ''[[17|tujuhbelas (17)]]'', ''[[19|sembilan belas (19)]]'', dan ''[[5|lima (5)]]''.
 
@@ -607,6 +607,10 @@ Bedanya siklus nya bukan ''[[6|enam (6)]]'' melainkan ''[[16|enambelas (16)]]'' 
 Angka ''[[16|enambelas (16)]]'' dan ''[[18|delapanbelas (18)]]'' akan Anda jumpai pada ''[[Angka Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau yang lebih dikenal dengan istilah ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73038520-52dcdc80-3e85-11ea-95ed-91a6db884043.png width=300>|https://en.wikipedia.org/wiki/Golden_ratio]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73033182-cf66bf80-3e73-11ea-8f44-2da30a7d24c6.png width=500>|https://en.wikipedia.org/wiki/Fibonacci_number]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72921775-7bc67a00-3d7e-11ea-8042-c8b8ee0326b8.jpg width=600>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72756291-4fd0ba80-3bff-11ea-96bc-3ccc02802fa3.png width=400>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
@@ -674,10 +678,6 @@ Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini b
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73853789-079ed280-4864-11ea-8477-430297cc3499.png>|https://demonstrations.wolfram.com/CyclicNumbers/]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73033182-cf66bf80-3e73-11ea-8f44-2da30a7d24c6.png width=500>|https://en.wikipedia.org/wiki/Fibonacci_number]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72921775-7bc67a00-3d7e-11ea-8042-c8b8ee0326b8.jpg width=600>|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
 ```
 48:23 » 1 hari = 24 jam
@@ -1589,7 +1589,7 @@ Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, ya
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72823430-49494e00-3ca6-11ea-93d0-9cc2be10a1be.jpg width=300>]]
 
-Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#realisasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
+Seperti sudah dijelaskan sebelumnya Anda lihat bahwasanya angka ''[[5|lima (5)]]'' sangat berperan hampir di ''[[Programming#permutasi|semua lini]]''. Korelasinya tidak hanya bersinggungan dengan formasi angka di atasnya, melainkan juga di bawahnya.
 
 '''''X<sub>system</sub> = X<sub>7</sub> = 5'''''<br>
 
@@ -1984,7 +1984,7 @@ Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bo
 1:3:4 -- Konsep
 1:3:5 --- Logics ... (11)
 1:4:6 --- Pattern ... (13)
-1:4:7 -- Realisasi
+1:4:7 -- Permutasi
 1:4:8 --- Korelasi ... (17)
 1:4:9 --- Delivery ... (19)
 
@@ -2034,7 +2034,7 @@ Tabulasi ini terintegrasi dengan ''48 bobot'' dari rangkaian paparan ini dengan 
 <tr align="center"><th colspan="2">Sum</th><th>51</th><th>[[Programming#skema|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=50>]]</th><th>51</th><th>66</th><th>289</th><th>85</th><th>329</th><th>786</th><th>[[Programming#pengembangan|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif width=50>]]</th><th>72</th><th>'''''[[1729]]'''''</th></tr>
 </table>
 
-Seperti mungkin sudah dapat Anda menduga bahwa dari ''[[Programming#arsitektur|sejak mula]]'' masih begitu banyak skema dari angka² istimewa ini yang belum ''[[Programming#skema|terpetakan]]''. Dengan demikian tentunya uraian dari ''[[Programming#konsep|konsep]]'' dan perolehan ''[[Programming#realisasi|hasil akhir]]'' yang didapat bisa jadi benar bisa juga salah. 
+Seperti mungkin sudah dapat Anda menduga bahwa dari ''[[Programming#arsitektur|sejak mula]]'' masih begitu banyak skema dari angka² istimewa ini yang belum ''[[Programming#skema|terpetakan]]''. Dengan demikian tentunya uraian dari ''[[Programming#konsep|konsep]]'' dan perolehan ''[[Programming#permutasi|hasil akhir]]'' yang didapat bisa jadi benar bisa juga salah. 
 
 Perlu dicatat bahwa:
 # Dari sekian ''[[Programming#konfigurasi|konfigurasi]]'' yang ''[[Programming#struktur|dikumpulkan]]'' banyak interpretasi, analisa dan perhitungan komputer yang dipublikasikan oleh para ilmuwan yang bisa juga tidak tepat. Salah satu contohnya adalah tentang jumlah pasangan ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' manusia yang semula diyakini para ilmuwan sebanyak ''[[24]]'' yang ternyata butuh waktu sekian lama untuk kemudian ''[[Programming#regenerasi|terkoreksi]]'' bahwa sebenarnya adalah ''[[23]]''.
