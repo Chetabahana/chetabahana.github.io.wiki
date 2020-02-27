@@ -238,7 +238,7 @@ Teori penyederhanaan seperti ini dikenal dalam dunia matematik sebagai ''[[digit
 
 [[Programming#realisasi|<img src=https://user-images.githubusercontent.com/36441664/74062609-357d4600-4a21-11ea-8dff-a7b00d383a77.png width=400>]]
 
-Bagaimana dengan ketiga faktor: ''[[7]]'', ''[[13]]'' dan ''[[19]]''?
+Bagaimana dengan ketiga bilangan: ''[[7]]'', ''[[13]]'' dan ''[[19]]''?
 
 ```
 1
@@ -256,11 +256,29 @@ Bagaimana dengan ketiga faktor: ''[[7]]'', ''[[13]]'' dan ''[[19]]''?
 ```
 Angka² ini tidak habis dibagi oleh angka yang lebih kecil darinya, dia hanya dapat dibagi oleh angka ''[[1|satu (1)]]'' dan dia sendiri. 
 
-<br>Maka dalam dunia matematik angka² seperti ini dikenal dengan istilah ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]''.
+<br>Maka dalam dunia matematik angka² seperti ini dikenal dengan istilah ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]'' dan yang bukan bilangan prima yaitu ''[[bilangan komposit|https://id.wikipedia.org/wiki/Bilangan_komposit]]''.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73032473-c4129480-3e71-11ea-9d2b-6aa717290f88.png>]]
 
-Dengan demikian ketiga faktor ini merupakan dasar yang harus disertakan untuk proses penguraian sepanjutnya. Lalu bagaimana dengan angka² lain?
+Selain itu ada juga yang disebut bilangan blok:
+```
+Bilangan prima:
+2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43,47, 53, 59, 61, …
+
+Bilangan komposit:
+4, 6, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 22, 24, 25, 26, 27, 28, …
+
+Bilangan blok:
+• 3 = 1 + 1 + 1 • 8 = 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 •
+• 7 = 7 • 8 = 2 * 2 * 2 • 9 = 3 * 3 • 29 = 29 • 51 = 3 * 17 • 139 = 139
+• 12 = 2 * 2 * 3 • 91 = 7 * 13
+```
+
+Maka kemudian angka² itu dikelompokkan bahkan mencapai banyak sekali jenis kelompoknya sehingga  ada organisasinya sendiri yang mengkhususkan pada pengelompokkan ini seperti misalnya ''[[OEIS|https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences]]''. 
+
+Pengelompokkan yang terpenting adalah seperti berikut:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73028213-a809f580-3e67-11ea-9a78-1cd3dea71b33.gif width=500>|https://favpng.com/png_view/mathematics-ulam-spiral-prime-number-mathematics-png/tm44CnsK]]
 
 Beranjak dari karakter dari angka yang habis oleh angka ''[[2|dua (2)]]'' dan ''[[3|tiga (3)]]'' maka kita akan coba jejerkan angka sebanyak ''[[6|enam (6)]]'' kolom sebagai berikut:
 
@@ -595,6 +613,9 @@ Angka ''[[5|lima (5)]]'' yang tersisa ini adalah pasangan bilangan prima kembar 
 True Twin Primes:
 (3,5), (5,7), (11,13), (17,19)
 ```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
+
 Jadi dia adalah satu²nya angka yang berpasangan dengan ''[[2|dua (2)]]'' bilangan kembar lainnya yaitu ''[[3|tiga (3)]]'' dan ''[[7|tujuh (7)]]'' dimana angka ''[[7|tujuh (7)]]'' sendiri adalah representasi bilangan prima tak berbatas. 
 
 <br>Uniknya angka ''[[5|lima (5)]]'' lebih dekat di kehidupan kita dibandingkan dengan ''[[6|enam (6)]]'' dan ''[[7|tujuh (7)]]''. Perhatikan bahwa jumlah jari itu ada ''[[5|lima (5)]]'' dimana masing² jari mempunyai karakter sendiri. Tidak homogen seperti halnya formasi ''[[Programming#skema|hexagonal]]'' yang dibangun dari angka ''[[6|enam (6)]]''
@@ -744,26 +765,9 @@ Sebelumnya kita sudah bahas bagaimana sifat dari masing² bilangan prima kembar 
 Twin Primes:
 (5,7), (11,13), (17,19)
 ```
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73032473-c4129480-3e71-11ea-9d2b-6aa717290f88.png>]]
-
-```
-Bilangan prima:
-2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43,47, 53, 59, 61, …
-
-Bilangan komposit:
-4, 6, 8, 9, 10, 12, 14, 15, 16, 18, 20, 21, 22, 24, 25, 26, 27, 28, …
-
-Bilangan blok:
-• 3 = 1 + 1 + 1 • 8 = 1 + 1 + 1 + 1 + 1 + 1 + 1 + 1 •
-• 7 = 7 • 8 = 2 * 2 * 2 • 9 = 3 * 3 • 29 = 29 • 51 = 3 * 17 • 139 = 139
-• 12 = 2 * 2 * 3 • 91 = 7 * 13
-```
-
 [[<img src=https://user-images.githubusercontent.com/36441664/73038520-52dcdc80-3e85-11ea-95ed-91a6db884043.png width=300>|https://en.wikipedia.org/wiki/Golden_ratio]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72756291-4fd0ba80-3bff-11ea-96bc-3ccc02802fa3.png width=400>|https://blog.world-mysteries.com/science/sacred-geometry/]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73028213-a809f580-3e67-11ea-9a78-1cd3dea71b33.gif width=500>|https://favpng.com/png_view/mathematics-ulam-spiral-prime-number-mathematics-png/tm44CnsK]]
 
 Sebelumnya kita sudah bahas tentang urutan ''[[Programming#metode|P(124875)]]'' pada kaidah ''vortex''. 
 
