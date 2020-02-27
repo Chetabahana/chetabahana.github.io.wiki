@@ -80,6 +80,7 @@ Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari
 <br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 Penjumlahan node pada masing² layar akan menghasilkan ''[[3|tiga (3)]]'' angka yang kesemuanya merupakan ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]'':
+
 ```
 Layer1 => 1 + 6 = 7
 Layer2 => 7 + 6 = 13 
@@ -95,6 +96,7 @@ Perkalian tiga bilangan ini akan menghasilkan angka berikut:
 ---- x
 1729 = ∑Nodes
 ```
+
 Karena ''[[7]]'', ''[[13]]'', dan ''[[19]]'' kesemuanya merupakan ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]'' maka  faktor dari angka ini hanyalah ''[[3|tiga (3)]]'' angka tersebut:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>|https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
@@ -254,6 +256,7 @@ Bagaimana dengan ketiga bilangan: ''[[7]]'', ''[[13]]'' dan ''[[19]]''?
 ..?
 --
 ```
+
 Angka² ini tidak habis dibagi oleh angka yang lebih kecil darinya, dia hanya dapat dibagi oleh angka ''[[1|satu (1)]]'' dan dia sendiri. 
 
 <br>Maka dalam dunia matematik angka² seperti ini dikenal dengan istilah ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]'' dan yang bukan bilangan prima yaitu ''[[bilangan komposit|https://id.wikipedia.org/wiki/Bilangan_komposit]]''.
@@ -274,7 +277,7 @@ Bilangan blok:
 • 12 = 2 * 2 * 3 • 91 = 7 * 13
 ```
 
-Maka kemudian angka² itu dikelompokkan dan ternyata mencapai banyak sekali jenis kelompoknya sehingga bahkan ada organisasinya sendiri yang mengkhususkan pada pengelompokkan ini seperti misalnya ''[[OEIS|https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences]]''. 
+Maka kemudian angka² itu dikelompokkan dan ternyata mencapai banyak sekali jenis kelompoknya sehingga bahkan ada organisasinya sendiri yang mengkhususkan pada pengelompokkan ini seperti misalnya ''[[OEIS|https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences]]'' yang sampai saat ini sudah mengumpulkan lebih dari 300.000 jenis. 
 
 Pengelompokkan yang terpenting adalah seperti berikut:
 
@@ -382,6 +385,7 @@ Oleh karenanya keenam bilangan prima yang kita ambil sebagai [[Programming#imple
 # ada ''[[3|tiga (3)]]'' pasangan,
 # masing² pasangan mempunyai selisih angka ''[[2|dua (2)]]'',
 # kesemuanya merupakan bilangan prima kembar, jadi macam jenis bilangannya adalah ''[[1|satu (1)]]''
+
 Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil baik penjumlahkan maupun perkalian dari ''[[3|tiga (3)]]'' bilangan yaitu ''[[1]]'', ''[[2]]'', dan ''[[3]]'' terpenuhi:
 
 ```
@@ -389,6 +393,8 @@ Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil b
             └── 1 + 2 + 3
 
 ```
+Dengan metoda seperti yang sudah dijelaskan di atas maka sampai tahap ini kita sudah mengumpulan beberapa angka kunci yaitu ''[[1729]]'', ''[[139]]'' dan ''[[114]]'' yang kiranya dapat dipakai untuk merepresentasikan sifat khusus dari distribusi angka².
+
 Hal ini tentu bisa difungsikan kedalam bentuk [[Programming#implementasi|pemrograman]], misalnya dalam bentuk penjumlahan untuk distribusi secara horizontal atau bentuk perkalian untuk distribusi vertikal.
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>]]
