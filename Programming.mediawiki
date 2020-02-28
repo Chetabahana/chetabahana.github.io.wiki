@@ -597,6 +597,8 @@ Untuk karakter bilangan prima pada ''[[30|mod 30]'' maka angka kunci yang menjad
 157 = 37th prime
 ```
 
+Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[248]]'' akan muncul angka ''157248'' persis seperti angka yang tertulis pada formasi ''[[8|P8:157248]]'' yang sudah kita bahas. 
+
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[17]]'' dan ''[[157]]'' ini pada ''[[Programming#eksternal|bagian terpisah]]''. 
 
 ====Korelasi====
@@ -733,7 +735,11 @@ Angka kunci yang muncul adalah gabungan semua angka yang memegang peranan dalam 
 28 = 4 x 7 = 1 + 2 + 3 + 4 + 5 + 6 + 7
 ```
 
-Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[157]]'' akan muncul angka ''157285'' persis seperti angka yang tertulis pada formasi ''[[8|P8:157285]]'' yang sudah kita bahas. 
+Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[114]]'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''[[7|P7:142857]]'' dikalikan dengan angka ''[[8|delapan (8)]]'':
+```
+142857 x 8 = 1142856
+             114:285
+```
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[19]]'' dan ''[[285]]'' ini pada ''[[Programming#internal|bagian terpisah]]''. 
 
