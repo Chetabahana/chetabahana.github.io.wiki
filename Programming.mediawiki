@@ -588,9 +588,9 @@ Diantara angka ''[[17|tujuhbelas (17)]]'' dan ''[[13|tigabelas (13)]]'' ada angk
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=500>|https://www.primesdemystified.com/]]
 
-Sistem penyusunan angka² seperti ini dikenal dalam matematik dengan istilah ''[[modulus|https://en.wikipedia.org/wiki/Modular_arithmetic]]''. Kita sehari² mengunakannya dalam penunjukan waktu dengan modulus ''[[12|duabelas (12)]]'' dimana jam 13 adalah jam 1, jam 22 adalah jam 10 dst. 
+Sistem penyusunan angka² seperti ini dikenal dalam matematik dengan istilah ''[[modulus|https://en.wikipedia.org/wiki/Modular_arithmetic]]'' disingkat dengan ''mod''. Kita sehari² mengunakannya dalam penunjukan waktu dengan ''[[12|mod 12]]'' dimana jam 13 adalah jam 1, jam 22 adalah jam 10 dst. 
 
-Pada modulus 30 di atas angka kunci yang menjadi patokan adalah gabungan antara angka tengah yaitu ''[[15|limabelas (15)]]'' dengan angka prima yang menjadi awalan yaitu ''[[7|tujuh (7)]]'' atau '''''[[157]]'''''.
+Untuk karakter bilangan prima pada ''[[30|mod 30]'' maka angka kunci yang menjadi patokan adalah gabungan antara angka tengah yaitu ''[[15|limabelas (15)]]'' dengan angka prima yang menjadi awalan yaitu ''[[7|tujuh (7)]]'' atau '''''[[157]]'''''.
 
 ```
 157 = 139 + 18
@@ -654,7 +654,7 @@ The Lowest Term:
 ​25⁄273, ​250⁄273, ​43⁄273, ​157⁄273, ​205⁄273, dan ​139⁄273.
 ```
 
-Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan pola yang dikenal dengan istilah ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. Untuk m=9 akan terdapat pola simetris terhadap ''[[Programming#pola|7:Primes(142857)|]]''. Hal ini terjadi karena pola ini ada korelasinya dengan angka ''[[9|sembilan (9)]]'':
+Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan pola yang dikenal dengan istilah ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[Programming#pola|7:Primes(142857)|]]''. Hal ini terjadi karena pola ini ada korelasinya dengan angka ''[[9|sembilan (9)]]'':
 
 [[7|<img src=https://user-images.githubusercontent.com/36441664/74099990-20f19880-4b5c-11ea-88d1-2cc5dc231fe2.png width=300>]]
 ```
@@ -680,7 +680,7 @@ Itu sebabnya maka angka ''[[9|sembilan (9)]]'' akan memegang peranan yang ''[[Pr
           └── 1 + 8 = 9
 ```
 
-Formasi ''[[9|angka (9)]]'' ini dikenal dengan istilah ''[[enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]'' yang berasal dari dua kata Yunani, ennea (sembilan) dan gramma (sesuatu yang ditulis atau digambar), dan diciptakan oleh [[George Gurdjieff|https://en.wikipedia.org/wiki/George_Gurdjieff]] pada periode sebelum 1940-an.
+Formasi ''[[9|mod 9]]'' ini dikenal dengan istilah ''[[enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]'' yang berasal dari dua kata Yunani, ''ennea'' (sembilan) dan ''gramma'' (sesuatu yang ditulis atau digambar), dan diciptakan oleh [[George Gurdjieff|https://en.wikipedia.org/wiki/George_Gurdjieff]] pada periode sebelum 1940-an.
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
 
@@ -696,7 +696,7 @@ Sosok bertulis yang menyerupai jaring menghubungkan enam titik lainnya dalam sua
 
 [[8|<img src=https://user-images.githubusercontent.com/36441664/74058193-10d0a080-4a18-11ea-80f2-ef26e0b50344.png>]]
 
-Penelusuran ''Pisano Period'' dengan m = 6, tidak ada pola menarik yang muncul. Untuk m = 12 akan terbentuk seperti ini:
+Penelusuran ''Pisano Period'' dengan ''[[6|mod 6]]'', tidak ada pola menarik yang muncul. Untuk ''[[12|mod 12]]'' akan terbentuk seperti ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73856060-7f223100-4867-11ea-9a81-810901c9d3f6.png width=600>|http://142857-kiv.blogspot.com/2011/09/fibonacci-mod-m.html]]
 
@@ -732,6 +732,9 @@ Angka kunci yang muncul adalah gabungan semua angka yang memegang peranan dalam 
 
 28 = 4 x 7 = 1 + 2 + 3 + 4 + 5 + 6 + 7
 ```
+
+Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[157]]'' akan muncul angka ''157285'' persis seperti angka yang tertulis pada formasi ''[[8|P8:157285]]'' yang sudah kita bahas. 
+
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[19]]'' dan ''[[285]]'' ini pada ''[[Programming#internal|bagian terpisah]]''. 
 
 ====Delivery====
