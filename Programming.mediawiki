@@ -784,25 +784,28 @@ Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini b
 * [[Teori bilangan (Diktat Kuliah)|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
 * [[Introduction to Arithmetic Operations|https://courses.lumenlearning.com/boundless-algebra/chapter/introduction-to-arithmetic-operations/]]
 
+Pada bagian ini kita akan bahas lebih detil tentang angka² kunci.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
 Kita sudah bahas bagaimana sifat dari masing² bilangan prima kembar yang kita ambil sebagai patokan dan menetapkan angka² kunci yang mewakili karakter pendistribusian bilangan prima:
 
 ```
-Key Primes:
-P7:Primes(142857) & P8:Primes(157248)
+Key Twins:
+(5,7), (11,13), (17,19)
 
 Key Numbers:
 1729, 139, 114, 248, 157, 285
-```
-Pada bagian ini kita akan bahas lebih detil tentang konfigurasi dari bilangan² tersebut.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+Key Primes:
+P7:Primes(142857) & P8:Primes(157248)
 ```
-Twin Primes:
-(5,7), (11,13), (17,19)
-```
-Sebelumnya kita sudah bahas tentang urutan ''[[Programming#korelasi|P(124875)]]'' pada kaidah ''vortex''. 
 
-Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'': 
+Bagaimana tentang ''P(124875)''?
+
+Sebelumnya kita sudah bahas bahwa urutan ini terdapat pada konfigurasi dari ''[[Programming#korelasi|enneagram]]'' yaitu ''[[9|sembilan]]'' titik lingkaran dengan segitiga didalamnya. 
+
+Urutan ini akan Anda jumpai pula pada formasi angka ''[[2|dua (2)]]'': 
 
 ```
 1 ... 1
@@ -844,7 +847,7 @@ Pada fenomena alam hal ini merupakan proses ''regenerasi pada sel''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
-Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
+Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka ''[[10|sepuluh (10)]]'' maka urutan ini pun dijumpai secara terbalik pada formasi angka ''[[5|lima (5)]]'':
 ```
 5 ... 5
 7 ... 25 ... 2 + 5
@@ -866,7 +869,13 @@ Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka
 
 ```
 
-Jadi tidak seperti halnya formasi ''[[Programming#pola|P(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#metode|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+
+Jadi tidak seperti halnya formasi ''[[Programming#pola|P7:(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P8:(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#korelasi|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
 
 Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
 
@@ -892,13 +901,11 @@ Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
     └── 6:Primes(124875)
 ```
 
-Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
-Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+Karena distribusi bilangan prima dari ''(2,5,9)'' sudah diwakili oleh angka ''[[6|P6:Primes(124875)]]'' maka sampai disini saya anggap kunci dengan satu digit bilangan sudah semua terwakili.
 
-''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
-''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+Bahasa angka² adalah bahasa yang sudah ada dan bukan diciptakan oleh akal manusia. Jadi untuk membuktikannya maka perlu kita bandingkan dengan ''[[fenomena alam|https://id.wikipedia.org/wiki/Fenomena_alam]]''.
 
-Untuk membuktikannya maka perlu kita bandingkan dengan ''[[fenomena alam|https://id.wikipedia.org/wiki/Fenomena_alam]]''. Yaitu peristiwa atau bahasa ''non [[artifisial|https://id.wikipedia.org/wiki/Bahasa_buatan]]'' dalam pandangan fisika, yang tidak diciptakan oleh manusia sehingga lepas pengaruhnya sama sekali terhadap akal dan kemampuan manusia.
+Yaitu peristiwa atau bahasa ''non [[artifisial|https://id.wikipedia.org/wiki/Bahasa_buatan]]'' dalam pandangan fisika, yang tidak diciptakan oleh manusia sehingga lepas pengaruhnya sama sekali terhadap akal dan kemampuan manusia.
 
 Seperti yang sudah saya singgung tentang hal ''regenerasi pada sel'' maka dari sekian bahasa alam saya pilih konfigurasi dari ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'', singkatan dari ''Deoxyribonucleic Acid''.
 
