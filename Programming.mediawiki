@@ -180,7 +180,7 @@ Sekilas formasi ini seperti barisan angka di barcode:
 
 <br>[[Programming#model|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
 
-Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#model|7:Primes(142857)]]'''''.
+Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[7|P7:Primes(142857)]]'''''.
 
 Jadi seperti halnya ''[[6|angka enam (6)]]'' yang tidak menyertakan angka ''[[7|tujuh (7)]]'', maka angka ''[[7|tujuh (7)]]'' juga tidak pernah menyertakan ''[[6|angka enam (6)]]''.
 
@@ -555,7 +555,7 @@ Disini barulah angka yang kita ambil yaitu: angka ''[[24|duapuluhempat (24)]]'' 
 
 Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]''). 
 
-Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[Programming#node|8:Primes(157248)]]'''''.
+Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[8|P8:Primes(157248)]]'''''.
 
 ```
 8 = 2 x 4
@@ -656,7 +656,7 @@ The Lowest Term:
 ​25⁄273, ​250⁄273, ​43⁄273, ​157⁄273, ​205⁄273, dan ​139⁄273.
 ```
 
-Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan pola yang dikenal dengan istilah ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[Programming#pola|7:Primes(142857)|]]''. Hal ini terjadi karena pola ini ada korelasinya dengan angka ''[[9|sembilan (9)]]'':
+Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan pola yang dikenal dengan istilah ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|P7:Primes(142857)|]]''. Hal ini terjadi karena pola ini ada korelasinya dengan angka ''[[9|sembilan (9)]]'':
 
 [[7|<img src=https://user-images.githubusercontent.com/36441664/74099990-20f19880-4b5c-11ea-88d1-2cc5dc231fe2.png width=300>]]
 ```
@@ -690,7 +690,7 @@ Enneagram ini biasanya ditunjukkan dengan ''[[9|sembilan (9)]]'' titik yang terb
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73961772-d267b280-493f-11ea-951a-65e19282ef97.png width=300>]]
 
-Sosok bertulis yang menyerupai jaring menghubungkan enam titik lainnya dalam suatu angka siklik 1-4-2-8-5-7. Angka ini berasal dari atau sesuai dengan ''[[6|enam (6)]]'' angka pada pola ''[[Programming#pola|7:Primes(142857)|]]''
+Sosok bertulis yang menyerupai jaring menghubungkan enam titik lainnya dalam suatu angka siklik 1-4-2-8-5-7. Angka ini berasal dari atau sesuai dengan ''[[6|enam (6)]]'' angka pada pola ''[[7|7:Primes(142857)|]]''
 
 [[7|<img src=https://user-images.githubusercontent.com/36441664/73952397-6e3df200-4931-11ea-9d1b-a714df736acc.png width=500>]]
 
@@ -716,11 +716,13 @@ Hal ini menunjukkan transformasi pola ''[[7|tujuh (7)]]'' ke pola ''[[17|tujuhbe
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>|https://en.wikipedia.org/wiki/12-hour_clock]]
 
-Dengan adanya sifat siklik pada yang berujung di angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi enam angka dari ''(P7:142857)'' dan  ''(P8:157248)'' seperti misalnya yang dikenal dengan ''kaidah vortex'' yaitu ''P(124875)'', atau pada ''kaidah jarum jam'' yaitu ''P(1-8-7-5-4-11)'', dst.
+Dengan adanya sifat siklik pada yang berujung di angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi enam angka dari ''[[7|(P7:142857)]]'' dan  ''[[8|(P8:157248)]]''.
+
+Anda akan jumpai seperti misalnya yang dikenal dengan ''kaidah vortex'' yaitu ''P(124875)'', atau pada ''kaidah jarum jam'' yaitu ''P(1-8-7-5-4-11)'', dst.
 
 Supaya tidak bersifat ganda atau tertukar antara satu sama lain maka kita perlu telusuri darimana urutan itu berasal. 
 
-Jika hal ini terjadi pada penggabungan formasi ''[[6|enam (6)]]'' angka ''142857'' dengan angka ''(3,6,9)'' yang merupakan ''[[9|sembilan (9)]]'' titik ennegram atau ''[[12|duabelas (12)]]'' titik jarum jam maka mereka itu sebenarnya satu karakter yang semuanya terkait dengan sifat ''modulus''. 
+Jika hal ini terjadi pada penggabungan formasi ''[[6|enam (6)]]'' yaitu angka ''(1,4,2,8,5,7)'' dengan angka ''(3,6,9)'' yang merupakan ''[[9|sembilan (9)]]'' titik ennegram atau ''[[12|duabelas (12)]]'' titik jarum jam maka mereka itu sebenarnya satu karakter yang semuanya terkait dengan sifat ''modulus''. 
 
 Kita akan bahas detil mengenai hal ini ''[[Programming#konfigurasi|secara terpisah]]''.
 
@@ -782,14 +784,23 @@ Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini b
 * [[Teori bilangan (Diktat Kuliah)|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
 * [[Introduction to Arithmetic Operations|https://courses.lumenlearning.com/boundless-algebra/chapter/introduction-to-arithmetic-operations/]]
 
-Sebelumnya kita sudah bahas bagaimana sifat dari masing² bilangan prima kembar yang kita ambil sebagai patokan. Pada bagian ini kita akan bahas konfigurasi dari bilangan² tersebut.
+Kita sudah bahas bagaimana sifat dari masing² bilangan prima kembar yang kita ambil sebagai patokan dan menetapkan angka² kunci yang mewakili karakter pendistribusian bilangan prima:
+
+```
+Key Primes:
+P7:Primes(142857) & P8:Primes(157248)
+
+Key Numbers:
+1729, 139, 114, 248, 157, 285
+```
+Pada bagian ini kita akan bahas lebih detil tentang konfigurasi dari bilangan² tersebut.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 ```
 Twin Primes:
 (5,7), (11,13), (17,19)
 ```
-Sebelumnya kita sudah bahas tentang urutan ''[[Programming#metode|P(124875)]]'' pada kaidah ''vortex''. 
+Sebelumnya kita sudah bahas tentang urutan ''[[Programming#korelasi|P(124875)]]'' pada kaidah ''vortex''. 
 
 Urutan ini akan dijumpai pula pada formasi angka ''[[2|dua (2)]]'': 
 
@@ -889,7 +900,9 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 Untuk membuktikannya maka perlu kita bandingkan dengan ''[[fenomena alam|https://id.wikipedia.org/wiki/Fenomena_alam]]''. Yaitu peristiwa atau bahasa ''non [[artifisial|https://id.wikipedia.org/wiki/Bahasa_buatan]]'' dalam pandangan fisika, yang tidak diciptakan oleh manusia sehingga lepas pengaruhnya sama sekali terhadap akal dan kemampuan manusia.
 
-Seperti yang sudah saya singgung tentang hal ''regenerasi pada sel'' maka dari sekian bahasa alam saya pilih konfigurasi dari ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'', singkatan dari ''Deoxyribonucleic Acid'' yaitu satu unit bagian sel yang merepresentasikan sel lainnya secara satu unit keseluruhan yang mana pengetahuan soal ini sudah dikenal luas oleh publik.
+Seperti yang sudah saya singgung tentang hal ''regenerasi pada sel'' maka dari sekian bahasa alam saya pilih konfigurasi dari ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'', singkatan dari ''Deoxyribonucleic Acid''.
+
+''DNA'' adalah satu unit bagian biomolekul yang menyimpan dan menyandi instruksi-instruksi [[genetika|https://id.wikipedia.org/wiki/Genetika]] setiap ''[[organisme|https://id.wikipedia.org/wiki/Organisme]]'' yang merepresentasikan sel lainnya secara satu unit keseluruhan yang mana pengetahuan soal ini sudah dikenal luas oleh publik.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=800|https://en.wikipedia.org/wiki/DNA>]]
 
@@ -2003,7 +2016,7 @@ Penempatan bilangannya bisa dijelaskan seperti berikut ini:
 Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''. Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
 ```
-1:1:0 - Arsitektur ... 7:Primes(142857)
+1:1:0 - Arsitektur ... P7:Primes(142857)
 1:2:1 -- Skema ... (6)
 1:2:2 --- Pola ... (7)
 1:3:3 --- Kode ... (8)
