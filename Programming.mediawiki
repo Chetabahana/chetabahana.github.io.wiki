@@ -1164,28 +1164,35 @@ Sekarang kita coba jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':
 
 '''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
 
-Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari formasi ''1-5-7''. 
+Sekarang kita mulai interpretasikan angka ini. Karena tidak ada rumus baku yang dapat ditemukan maka hal ini sepenuhnya tergantung masing² dari cara Anda menyikapi. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73066339-49c92b00-3ed8-11ea-9921-58ca64948007.png width=500>|https://www.picuki.com/tag/mdecmaths]]
+Pada metoda 19 kotak saya bisa berpijak kepada ''[[peta composite & prime|https://github.com/chetabahana/chetabahana.github.io/wiki/12#khusus]]'', pada tahap ini apa boleh buat kita harus melakukannya sendiri.
 
-Selain angka ''[[71]]'' ini maka akan ada ''[[28]]'' bilangan sejenis lainnya yang dibentuk oleh ''Matriks Ax7'' sehingga semuanya berjumlah ''[[29]]''.
+Namun yang pasti kita harus menentukan suatu metode agar algoritma nya bisa diterapkan dalam ''[[Programming#implementasi|pemrograman]]''. Jika hal ini tidak dilakukan maka prosedurnya tidak dapat berlanjut.
 
-Jika ditabulasi maka bentuknya akan mirip dengan ''[[Programming#konsep|algoritma semut]]'':
+Berikut ini cara saya menyikapi angka ini:
 
-[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
+# Dengan mengambil algoritma ''[[3|tiga (3)]]'' dan ''[[5|lima (5)]]'' pada sel ''DNA'' maka ketiga kotak ini adalah pangkal atau kunci dari sistem deret kedua.
 
-Mereka terbagi dalam ''[[5|lima (5)]]'' jenis dan ''[[14]]'' kelompok mengikuti kaidah ''X<sub>system</sub> = X<sub>7</sub> = 5'' yang membentuk formasi ''2-8-5''.
+# Posisi ''[[3|tiga (3)]]'' dengan jumlah ''[[71]]'' ini ada tepat setelah batas kotak, dengan demikian dia merepresentasikan posisi awal dari sistem.
 
-[[7|<img src=https://user-images.githubusercontent.com/36441664/75165234-a8422d00-5754-11ea-89a1-e354bed3c9e4.png>]]
+# Dia merupakan cerminan terhadap angka ''[[10|sepuluh (10)]]'' yang ada di posisi kotak ''[[18|delapanbelas (18)]]''.
 
-```
-7:Primes(142857)
-14 x 2 = 28
-28 x 2 + 1 = 28 + 29 = 57 (formasi 2-8-5)
-```
-[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png width=200>]]
+# Dia merupakan cerminan terhadap angka ''[[10|sepuluh (10)]]'' yang ada di posisi kotak ''[[18|delapanbelas (18)]]''. Jadi dia ada hubungannya dengan ''golden ratio''.
 
-Jadi bisa kita anggap mereka sebagai ''[[Channel#skema|pilar]]'' dari sistem secara keseluruhan. 
+# Jika kita kalikan angka ''[[10|sepuluh (10)]] dengan ''golden ratio'' maka kita dapatkan angka ''16,18''.
+
+# Jika kita kalikan angka ''[[10|sepuluh (10)]] dengan ''golden ratio'' maka kita dapatkan angka ''16,18''. Kita ambil angka tengahnya yaitu ''[[17|tujuhbelas (17)]]''.
+
+# Karena kita ada di sistem ''[[1000]]'' maka kita gabungkan dengan angka ''[[71]]'' akan kita dapatkan angka ''1771''.
+
+# Angka ''1771'' menandakan cerminan angka prima. Karena baik ''[[17]]'' maupun ''[[71]]'' keduanya adalah bilangan prima.
+
+Dari teori ''DNA'' maka fenomena yang paling cocok dengan uraian di atas adalah ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' yaitu mencakup pemutusan dan penggabungan kembali sel kromososm.
+
+<br><table>
+<tr><td>[[<img src=https://user-images.githubusercontent.com/36441664/75581426-0431ec00-5a9c-11ea-8708-82e1ff2624c6.png width=300>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]</td><td>[[<img src=https://user-images.githubusercontent.com/36441664/75581511-36434e00-5a9c-11ea-8adf-522cb9568c4f.png width=300>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]</td></tr>
+</table>
 
 Untuk mendapatkan kombinasi ulang maka kita lakukan pemecahan dan penyatuan kembali seperti peta ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' berikut ini:
 
@@ -1247,6 +1254,30 @@ Euleur's Numbers:
 10 digit unrepeated 
 from 1729th = 0719425863
 ```
+
+
+Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari formasi ''1-5-7''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73066339-49c92b00-3ed8-11ea-9921-58ca64948007.png width=500>|https://www.picuki.com/tag/mdecmaths]]
+
+Selain angka ''[[71]]'' ini maka akan ada ''[[28]]'' bilangan sejenis lainnya yang dibentuk oleh ''Matriks Ax7'' sehingga semuanya berjumlah ''[[29]]''.
+
+Jika ditabulasi maka bentuknya akan mirip dengan ''[[Programming#konsep|algoritma semut]]'':
+
+[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
+
+Mereka terbagi dalam ''[[5|lima (5)]]'' jenis dan ''[[14]]'' kelompok mengikuti kaidah ''X<sub>system</sub> = X<sub>7</sub> = 5'' yang membentuk formasi ''2-8-5''.
+
+[[7|<img src=https://user-images.githubusercontent.com/36441664/75165234-a8422d00-5754-11ea-89a1-e354bed3c9e4.png>]]
+
+```
+7:Primes(142857)
+14 x 2 = 28
+28 x 2 + 1 = 28 + 29 = 57 (formasi 2-8-5)
+```
+[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png width=200>]]
+
+Jadi bisa kita anggap mereka sebagai ''[[Channel#skema|pilar]]'' dari sistem secara keseluruhan. 
 
 Namun bilangan ini dimulai dengan angka ''[[0|nol (0)]]'' yang bisa jadi suatu tanda bahwa jika ingin kita teruskan kotak bilangan setelah siklus pertama yang kita dapatkan di atas maka kita akan berurusan dengan sejumlah bilangan tak terhingga.
 
