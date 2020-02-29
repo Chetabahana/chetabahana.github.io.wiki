@@ -935,6 +935,8 @@ Kita akan bahas korelasi dari angka² kunci.
 
 <br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
+DNA terbentuk oleh dua rantai polinukleotida. Kedua rantai polinukleotida tersebut memiliki orientasi yang saling berlawanan atau antiparalel, sehingga rantai DNA dimulai dari 3' ke 5' serta rantai pasangannya dimulai dari 5' ke 3'.
+
 Sekarang kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol, jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
 
 ```
@@ -1192,15 +1194,11 @@ Karena yang merupakan ''mirror'' dari  ''[[11|sebelas (11)]]'' adalah ''[[19|sem
 ```
 Sampai tahap ini semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga (3)]]'' kotak setelah ''[[19]]''.
 
-<br>Pada sistem ini kita dapatkan deret pertama diawali ''[[3|tiga (3)]]'' angka yaitu (2,60,40) dan deret kedua yaitu (1,30,40). Secara sistem kedua deret ini sebenarnya berpasangan namun dengan arah saling berlawanan terhadap angka system yaitu ''[[5|lima (5)]]''. 
+<br>Seperti halnya sel DNA yang merupakan representasi dari sel secara keseluruhan maka hal ini akan berlaku sistemik.
 
-Pada fenomena alam hal ini dapat djumpai pada sel DNA.
+Dengan demikian deret pertama ini akan berlaku sebagai cermin representasi dari sistem yang dibentuk oleh deret kedua. Secara sistem kedua deret ini sebenarnya berpasangan namun dengan arah saling berlawanan terhadap angka system yaitu ''[[5|lima (5)]]''. 
 
-DNA terbentuk oleh dua rantai polinukleotida. Kedua rantai polinukleotida tersebut memiliki orientasi yang saling berlawanan atau antiparalel, sehingga rantai DNA dimulai dari 3' ke 5' serta rantai pasangannya dimulai dari 5' ke 3'.
-
-Seperti halnya sel DNA yang merupakan representasi dari sel secara keseluruhan maka hal ini akan berlaku sistemik.
-
-Dengan demikian deret pertama ini akan berlaku sebagai cermin representasi dari sistem yang dibentuk oleh deret kedua seperti terlihat pada gambar berikut:
+Jadi secara sederhananya semua uraian di atas dapat diilustrasikan dengan gambar berikut ini:
 
 [[5|<img src=https://user-images.githubusercontent.com/36441664/75351925-7c9d7f00-58db-11ea-80f5-bf8e6e4138d1.png>]]
 
@@ -1209,11 +1207,13 @@ Dengan demikian deret pertama ini akan berlaku sebagai cermin representasi dari 
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=200>]]
 
-Sekarang kita coba jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':
+Sekarang kita coba bedah lebih lanjut sistem pada sel DNA.
+
+Pada sistem ini kita dapatkan deret pertama diawali ''[[3|tiga (3)]]'' angka yaitu (2,60,40) dan deret kedua yaitu (1,30,40). Jadi kita mulai dengan jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':
 
 '''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
 
-Kita mulai interpretasikan angka ini. 
+Bagaimana cara interpretasi-kan angka ini? 
 
 Pada metoda 19 kotak saya bisa berpijak kepada ''[[peta composite & prime|https://github.com/chetabahana/chetabahana.github.io/wiki/12#khusus]]'', pada tahap ini apa boleh buat kita harus melakukannya sendiri.
 
@@ -1297,7 +1297,6 @@ Euleur's Numbers:
 10 digit unrepeated 
 from 1729th = 0719425863
 ```
-
 
 Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari formasi ''1-5-7''. 
 
