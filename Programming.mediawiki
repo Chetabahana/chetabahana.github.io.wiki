@@ -1067,20 +1067,6 @@ Selanjutnya kita integrasikan dengan harmonisasi bilangan prima pada median beri
 +---+----+---+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+
 ```
 
-<br>Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''.
-
-''<blockquote><b>2 and 10 act as "doubler"</b> alternating between the <b>doubling of prime next to them and across.</b> </blockquote>''
-
-[[30|<img src=https://user-images.githubusercontent.com/36441664/74990717-97549b80-5476-11ea-82d1-2d03f37fa695.png>]]
-
-'''''X<sub>10</sub> = 2 x cum (X<sub>9</sub>) = 2 x cum(30) = 2 x 100 = 200'''''
-```
-+---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
-| 1 |  2 | 3 | 4 |  5 | 6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-+---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
-| 2 | 60 |   | 1 | 30 |   | 5 | 1 | 30 | 200 |  8 |    |    |  1 | 30 |    |  8 |    |    |  1 | 30 |
-+---+----+---+---+----+---+---+---+----+-----+----+----+----+----+----+----+----+----+----+----+----+
-```
 [[16|<img src=https://user-images.githubusercontent.com/36441664/73038520-52dcdc80-3e85-11ea-95ed-91a6db884043.png>]]
 
 Jadi jumlah dari banyak angka nya adalah ''[[18|delapanbelas (18)]]'' dimana angka ''[[19|sembilanbelas (1)]]'' merupakan batas akhir sekaligus representasi arah dari angka ''[[1|satu (1)]]'' ke angka ''[[2|dua (2)]]''.
@@ -1136,12 +1122,34 @@ Demikian juga untuk kotak ketiga dari deret kedua, yaitu kotak ''[[22|duapuluhdu
 
 '''''X<sub>22</sub> = X<sub>3</sub> = 40'''''
 ```
++---+----+----+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
++---+----+----+---+----+----+---+---+----+----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 |    |  8 | 40 |    |  1 | 30 |    |  8 |    | 40 |  1 | 30 | 40 |
++---+----+----+---+----+----+---+---+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+```
+
+''<blockquote><b>2 and 10 act as "doubler"</b> alternating between the <b>doubling of prime next to them and across.</b> </blockquote>''
+
+'''''X<sub>10</sub> = X<sub>11</sub> x X<sub>system</sub> x X<sub>system</sub> = 8 x 5 x 5 = 200'''''
+
+
+'''''X<sub>19</sub> = X<sub>11</sub> x X<sub>system</sub>= 8 x 5 = 40'''''<br>
+'''''X<sub>10</sub> = X<sub>19</sub> x X<sub>system</sub> = 40 x 5 = 200'''''
+
+'''''X<sub>15</sub> = X<sub>9</sub> X<sub>17</sub> = X<sub>11</sub>'''''<br>
+'''''X<sub>16</sub> = X<sub>10</sub>'''''
+```
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 | 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 | 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 |    |  1 | 30 | 200 |  8 |    | 40 |  1 | 30 | 40 |
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 ```
+
+'''''X<sub>2</sub> = 2 x X<sub>21</sub> = 2 x 30 = 60'''''
+
+[[30|<img src=https://user-images.githubusercontent.com/36441664/74990717-97549b80-5476-11ea-82d1-2d03f37fa695.png width=300>]]
 
 Sebelum sistem berada di ambang batas yaitu pada kotak  ''[[19|sembilanbelas (19)]]'' maka pada kotak ''[[18|delapanbelas (18)]]'' terjadi proses ''[[Programming#korelasi|terminating digits]]'' terkait dengan angka ''[[10|sepuluh (10)]]'' :
 
