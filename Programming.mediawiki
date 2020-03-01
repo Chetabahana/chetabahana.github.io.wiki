@@ -1279,3 +1279,58 @@ Disini Anda bisa melihat bahwa angka ''[[7|tujuh (7)]]'', yang juga pasangan dar
 
 Sampai disini kita sudah menentukan metoda untuk kunci pertama yaitu '''''[[139]]'''''.
 
+====Hirarki====
+
+```
+Rn Rm P+ P P++P-
+---- ---- ---- ---- -----
+1 27 13 167 = 180
+4 24 31 149 = 180
+6 22 43 137 = 180
+10 18 67 113 = 180
+11 17 73 107 = 180
+12 16 79 101 = 180
+15 13 97 83 = 180
+17 11 109 71 = 180
+20 8 127 53 = 180
+22 6 139 41 = 180
+24 4 151 29 = 180
+25 3 157 23 = 180
+26 2 163 17 = 180
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/75611063-980dc180-5b49-11ea-996b-64eeaba0f2b2.png width=400|https://en.wikipedia.org/wiki/Gene_duplication>]]
+
+```
+139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
+           |                        |
+           17 +                     43 = 17 + 43 = 60
+                     |    |    |
+                     11 + 19 + 18      = 11 + 19 + 18 = 48
+      |         |
+248 = 19 + 1 + 12 + 48 + 60 + 60 + 48
+248 = 19 + 1 + 12 + 2 x (48 + 60)
+248 = 19 + 1 + 12 + 48 + 168
+```
+Jumlahnya ''[[248]]'' cocok dengan angka kunci kedua..
+
+<br>Anda lihat ''[[Artifacts|formasi 2-4-8]]'' pada kombinasi ini dibentuk dari angka ''[[12|duabelas (12)]]'' yang berfungsi sebagai angka picu.
+
+Pada Sistem DNA hal ini dapat dijumpai pada ''[[Duplikasi Genetik|https://en.wikipedia.org/wiki/Gene_duplication]]'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/75610014-2f6e1700-5b40-11ea-97bb-0465b8f30b4a.png width=400|https://en.wikipedia.org/wiki/Gene_duplication>]]
+
+Seperti yang sudah diuraikan sebelumnya formasi di atas ini berasal dari angka hasil interpretasi penjumlahan ''[[3|tiga (3)]]'' angka deret kedua yaitu ''[[71]]'' ke angka ''1771''.
+
+Angka ''1771'' ini akan dapat Anda jumpai pada tabel berikut:
+
+[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
+
+Maka selain angka ''1771'' ini akan ada ''[[28]]'' bilangan sejenis lainnya sehingga semuanya berjumlah ''[[29]]''. 
+
+Anda lihat jika ditabulasi maka bentuknya akan mirip dengan ''[[Programming#konsep|algoritma semut]]''. Jadi mereka ini dibentuk oleh formasi angka ''[[12|duabelas (12)]]'' yang mulanya melebar lalu konstan.
+
+Karena angka ''1771'' sendiri sifatnya adalah basis dari kombinasi ulang maka dapat kita anggap mereka ini sebagai ''[[Channel#skema|pilar]]'' yang membentuk ''hirarki'' dari ''[[Artifacts|formasi 2-4-8]]'' secara keseluruhan. 
+
+Sampai disini kita sudah menentukan metoda untuk kunci kedua yaitu '''''[[248]]'''''.
+
