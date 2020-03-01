@@ -58,3 +58,148 @@ Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suat
 
 Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari pola ini. 
 
+====Pola====
+* [[Mathematics amazing number 1729|https://id.scribd.com/document/393849441/Mathematics-amazing-number-1729]]
+* [[Numbers from 1 to 1729 Written in Terms of 1729-1729|https://www.researchgate.net/publication/316997853_Numbers_from_1_to_1729_Written_in_Terms_of_1729-1729]]
+
+Berdasarkan jumlah bagian dari masing² node nya maka bentuk [[Programming#skema|hexagonal]] dapat diuraikan sebagai konfigurasi matematik dari ''[[6|angka enam (6)]]'' seperti berikut ini:
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+
+Sifat khusus dari ''[[6|angka enam (6)]]'' yang tidak dimiliki angka lainnya adalah dia merupakan hasil dari baik penjumlahan maupun perkalian dari ''[[3|tiga (3)]]'' angka yang berurut ([[consecutive positif number|https://simple.wikipedia.org/wiki/Consecutive_integer]]):<br>
+
+```
+6 = 1 x 2 x 3 = 1 + 2 + 3
+```
+
+# ''[[6|Enam (6)]]'' adalah angka yang sangat ''komposit'' dan angka sempurna pertama.
+# ''[[6|Enam (6)]]'' adalah angka gabungan terkecil dan ''satu-satunya'' angka yang merupakan jumlah dan produk dari ''[[3|tiga (3)]]'' bilangan alami berturut-turut (''[[1]]'', ''[[2]]'', dan ''[[3]]'').
+# ''[[6|Enam (6)]]'' adalah bilangan bulat ''squarefree'' terkecil terkecil, dan dengan ekstensi, bilangan alami pertama dengan dua faktor prima yang berbeda (''[[2]]'' dan ''[[3]]'').
+
+Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari ''[[Programming#skema|hexagonal]]'' dalam ''[[3|tiga (3)]]'' layar:
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+
+Penjumlahan node pada masing² layar akan menghasilkan ''[[3|tiga (3)]]'' angka yang kesemuanya merupakan ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]'':
+
+```
+Layer1 => 1 + 6 = 7
+Layer2 => 7 + 6 = 13 
+Layer3 => 13 + 6 = 19
+```
+
+Perkalian tiga bilangan ini akan menghasilkan angka berikut:
+```
+7
+13
+19
+---- x
+1729 = ∑Nodes
+```
+
+Karena ''[[7]]'', ''[[13]]'', dan ''[[19]]'' kesemuanya merupakan ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]'' maka  faktor dari angka ini hanyalah ''[[3|tiga (3)]]'' angka tersebut:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>|https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
+
+Seperti halnya sifat khusus dari ''[[6|angka enam (6)]]'', maka angka ''[[1729]]'' ini ternyata juga memiliki keistimewaan khusus tersendiri. 
+
+Dia dikenal dengan istilah ''[[Hardy–Ramanujan number|https://en.wikipedia.org/wiki/1729_(number)]]'' yang merupakan angka terkecil dari penjumlahan terhadap ''[[2|dua (2)]]'' jenis kubus yang berbeda:
+
+```
+1729 = 1 + 1728 = 1³ + 12³
+1729 = 1000 + 729 = 10³ + 9³
+```
+Keistimewaan dari angka ''[[1729]]'' ini pertama kali dikemukakan pada tahun 1918 di Inggris oleh ''[[Srinivasa Ramanujan|https://id.m.wikipedia.org/wiki/Srinivasa_Ramanujan]]'', seorang otodidak jenius di bidang matematik asal India yang juga menemukan keistimewaan angka ''[[139]]''. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72972356-dd79f900-3dfd-11ea-8f29-f9a7479e4c06.jpg>|https://medium.com/cantors-paradise/the-hardy-ramanujan-number-1729-929766161647]]
+
+Penemuan keistimewaan baik dari angka ''[[1729]]'' maupun angka ''[[139]]'' ini telah menjadi hal yang paling menarik di bidang matematik dengan jumlah pemilih terbanyak di ''[[Quora|https://www.quora.com/What-are-some-amazing-coincidences-in-mathematics]]'' dan masih terus bertahan sampai saat ini. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72899200-11024800-3d58-11ea-93ed-1093fc73659d.jpg>|https://www.quora.com/What-are-some-amazing-coincidences-in-mathematics/answer/Shreyans-Nahata-3]]
+
+Mungkin diantara Anda ada yang bertanya: apakah ada hubungan matematis pada kedua angka ini? Jawabannya tidak ada karena masing² ditemukan dengan maksud dan tujuan yang berbeda. 
+
+Namun coba kita telaah angka kubus dari ''[[1729]]'' ini lebih lanjut:
+```
+1729 = 1 + 1728 = 1³ + 12³ 
+                  └── 1 + 12 = 13
+
+1729 = 1000 + 729 = 10³ + 9³ 
+                    └── 10 + 9 = 19
+```
+
+Angka ''[[13]]'' dan ''[[19]]'' merupakan dua faktor dari ke-''[[3|tiga (3)]]'' faktor angka ''[[1729]]'' yaitu ''[[7]]'', ''[[13]]'' dan ''[[19]]'' seperti yang dijelaskan sebelumnya:
+
+Selain itu, angka ''[[13]]'' dan ''[[19]]'' tersebut adalah juga merupakan komposisi dari ''[[3|tiga (3)]]'' angka pada angka ''[[139]]'' yaitu: ''[[1|satu (1)]]'', ''[[3|tiga (3)]]'' dan ''[[9|sembilan (9)]]'':
+
+```
+13
+ 1|3
+19
+ 1|9
+139
+ 1|3|9
+```
+
+Dengan demikian dari ketiga faktor tadi tersisa ''[[1|satu (1)]]'' faktor saja yaitu angka ([[7|tujuh (7)]]).
+
+Jadi dalam kasus ini seolah² ''[[7|angka (7)]]'' bukan bagian dari konfigurasi matematik yang berasal dari ''[[6|angka enam (6)]]''. 
+
+Ada ''[[humor matematik|https://www.google.com/search?q=Why+6+iwas+affraid+of+7]]'' yang cukup dikenal seperti berikut ini:
+
+```
+Why was 6 afraid of 7?
+```
+
+[[6|<img src=https://user-images.githubusercontent.com/36441664/73933687-8f8de680-490f-11ea-8446-2b040e8534f6.png width=600>]]
+
+Ini seperti humor biasa tapi mungkin ada juga benarnya. 
+
+Coba kita bagi suatu bilangan bulat dengan angka ''[[7]]'', contoh angka ''[[1|satu (1)]]'': 
+
+```
+1/7 = 0,142857142857142857..
+```
+
+atau  angka ''[[8|delapan (8)]]'':
+```
+8/7 = 1,142857142587142857..
+```
+atau dari angka yang umum digunakan sebagai rumus untuk mendekati bilangan ''[[pi|https://en.m.wikipedia.org/wiki/Pi]]'' yaitu angka 22:
+```
+22/7 = 3,142857142857142857..
+```
+
+Terlihat bahwa hasilnya tidak pernah habis dan merupakan bilangan berulang yang terdiri dari ''[[6|enam (6)]]'' angka yaitu ''[[1|satu (1)]]'', ''[[4|empat (4)]]'', ''[[2|dua (2)]]'', ''[[8|delapan (8)]]'', ''[[5|lima (5)]]'', dan ''[[7|tujuh (7)]]''.
+
+Sekilas formasi ini seperti barisan angka di barcode:
+
+<br>[[Programming#model|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
+
+Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[7|P7:Primes(142857)]]'''''.
+
+Jadi seperti halnya ''[[6|angka enam (6)]]'' yang tidak menyertakan angka ''[[7|tujuh (7)]]'', maka angka ''[[7|tujuh (7)]]'' juga tidak pernah menyertakan ''[[6|angka enam (6)]]''.
+
+Selain ''[[6|angka enam (6)]]'' maka angka ''[[7|tujuh (7)]]'' juga tidak menyertakan angka ''[[3|tiga (3)]]'' dan ''[[9|sembilan (9)]]'' yang angkanya ada di bilangan '''''[[139]]'''''.
+
+Mengapa seperti itu?<br>
+Ada apa dengan bilangan² ini? 
+
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[7]]'' dan ''[[139]]'' ini pada ''[[Programming#model|bagian terpisah]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72891147-279fa380-3d46-11ea-9c58-5e27537cb7f1.jpg width=500>|https://ell.stackexchange.com/questions/115903/why-is-7-the-most-feared-number]]
+
+```
+Why was 6 afraid of 7?
+ Because 7 8 9!
+
+Why was six afraid of seven?
+ Because seven eight nine!
+
+Why was six afraid of seven?
+ Because seven ate nine!
+
+Why did 7 eat 9?
+ Because it needed 3 square meals a day!
+```
+
