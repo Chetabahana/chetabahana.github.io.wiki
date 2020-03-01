@@ -1790,3 +1790,131 @@ Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal:
 ```
 Sampai disini kita sudah menentukan metoda untuk kunci kelima yaitu '''''[[786]]'''''.
 
+====Eksternal====
+* [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
+
+```
+1729
+│
+└── 1 + 7 + 2 + 9 = 19
+
+247
+│
+└── 2 + 4 + 7 = 13                    
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>|https://oeis.org/A003215]]
+```
+13
+│
+└── 1 + 3 = 4                    
+
+19
+│
+└── 1 + 9 = 10
+            └── 1 + 0 = 1
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>|https://oeis.org/A003215]]
+
+```
+7
+7 = 7
+
+139
+1 + 3 + 9 = 13 » 4
+
+1729
+7 = 7
+2 + 9 = 11
+7 + 11 + 13 = 31 »  4
+1 + 7 + 2 + 9 = 19 » 1
+7 + 1 + 4 + 4 + 1 + 1 + 1 = 19 » 1
+
+72 + 19 = 91
+1729 = 19 x 91
+└── »  1 = 1 x 1
+```
+Seperti halnya angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' yang memiliki siklus periodik maka angka ''[[23|duapuluhtiga (23)]]'' adalah juga ''[[angka siklus|https://en.m.wikipedia.org/wiki/Transposable_integer]]'' bedanya siklus nya adalah ''[[22|duapuluhdua (22)]]'' periodik.
+
+```
+1/23 = 0.0434782608695652173913 (22 periodik) 
+1/299 » LCM (6,22) = 66
+299 = 13 x 23
+```
+Algoritma ini dapat dijumpai pada ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yaitu struktur di dalam sel berupa deret panjang molekul yang terdiri dari satu molekul ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'' dan berbagai protein terkait yang merupakan informasi genetik suatu organisme.
+
+<br>Pada tahun 1955, [[Joe Hin Tjio|https://id.wikipedia.org/wiki/Joe_Hin_Tjio]], seorang ilmuwan Amerika kelahiran Indonesia berhasil membuktikan bahwa kromosom manusia terdiri dari ''[[23]]'' pasang, bukan 24 pasang seperti yang diyakini para ahli genetika sejak lama.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=400>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459606-2c2b2800-4ebe-11ea-99fe-586190ab5031.png width=600>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74587130-56e1c180-5021-11ea-8bb3-a4060cc80eaa.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74587061-79bfa600-5020-11ea-920e-90aef70a561c.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74587067-90fe9380-5020-11ea-8969-ecb0d6850ab3.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=400>|https://www.primesdemystified.com/twinprimes.html]]
+
+[[157|<img src=https://user-images.githubusercontent.com/36441664/74556668-28b4a100-4f91-11ea-960f-dfc804f76e8a.png>]]
+
+Berikutnya kita lihat lagi ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, ada kalimat bahwa angka ''[[6|enam (6)]]'' berupa garis lurus:  
+
+''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
+''<blockquote>The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12.</blockquote>''
+
+[[157|<img src=https://user-images.githubusercontent.com/36441664/74586390-8a205280-5019-11ea-92b6-f9ef8fe634b4.png>]]
+
+```
+6:Primes(124875)
+12 = 4 + 8 = 7 + 5
+```
+
+Keseimbangan ini dapat dijumpai pada ''Magic Hexagon''. Anda bisa lihat bahwa angka ''[[5|lima (5)]]'' akan selalu berada di tengah, dimana pada lingkaran tengah terdapat putaran angka yang mengapit angka ''[[6|enam]]'': 5-7, 2-4-8, 1-6-8, 1,5-7.
+
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=400>]]
+
+Formasi 1-6-8 dan ''[[Artifacts|formasi 2-4-8]]'' yang sekaligus merepresentasikan angka ''[[168]]'' dan ''[[248]]'' sudah kita bahas sebelumnya, tersisa satu putaran lagi yaitu putaran 1,5-7. Dan dia adalah juga satu²nya yang belum terbahas:
+```
+786 Terms:
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+
+5-7:Terms » 139
+2-4-8:Terms » 786
+8-7:Terms » 8/7 = 1.14285... 114 & 285
+1-5-7:Terms » ?
+```
+Pada kromosom kode XY dan XX ada pada urutan kromosom ke [[23]], jika Anda jumlahkan [[2]] plus [[3]] maka akar digitalnya adalah angka [[5|lima (5)]] dan angka ini di setiap pembahasan selalu berhubungan dengan angka [[7|tujuh (7)]]. 
+
+<br>Kedua angka²: [[5|lima (5)]] dan [[7|tujuh (7)]] ini ada pada putaran 1,5-7, jadi seharusnya angka '''''[[157]]''''' memiliki makna tersendiri. Coba Anda simak persamaan berikut:
+
+```
+R = XY + XX
+XY = XX + f(X)
+R = XX + f(X) + XX
+
+f(X) » (1-5-7) » 157
+Formasi (2-4-8) » 786 = XX 
+Formasi (1-5-7) » R
+```
+
+[[248|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=300>]]
+```
+3 » (5-7): 139
+7 » (8-7): 114 + 285 = 399
+13 » (2-4-8): 139 + 248 + 399 = 786
+19 » (1-5-7): 786 + 157 + 786 = 1729
+```
+
+[[1729|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
+Sampai disini kita sudah menentukan metoda untuk kunci terakhir yaitu '''''[[157]]''''' dan '''''[[1729]]'''''.
+
+Dengan demikian konsep ini lengkap untuk bisa masuk ke ''[[Programming#implementasi|pemrograman]]''.
+
