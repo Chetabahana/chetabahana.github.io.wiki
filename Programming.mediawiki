@@ -103,8 +103,6 @@ Karena ''[[7]]'', ''[[13]]'', dan ''[[19]]'' kesemuanya merupakan ''[[bilangan p
 
 Seperti halnya sifat khusus dari ''[[6|angka enam (6)]]'', maka angka ''[[1729]]'' ini ternyata juga memiliki keistimewaan khusus tersendiri. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73604434-419d7980-45c3-11ea-8ad0-b62d8a27c5b0.png width =400>|https://en.wikipedia.org/wiki/1729_(number)]]
-
 Dia dikenal dengan istilah ''[[Hardy–Ramanujan number|https://en.wikipedia.org/wiki/1729_(number)]]'' yang merupakan angka terkecil dari penjumlahan terhadap ''[[2|dua (2)]]'' jenis kubus yang berbeda:
 
 ```
@@ -173,8 +171,6 @@ atau dari angka yang umum digunakan sebagai rumus untuk mendekati bilangan ''[[p
 ```
 
 Terlihat bahwa hasilnya tidak pernah habis dan merupakan bilangan berulang yang terdiri dari ''[[6|enam (6)]]'' angka yaitu ''[[1|satu (1)]]'', ''[[4|empat (4)]]'', ''[[2|dua (2)]]'', ''[[8|delapan (8)]]'', ''[[5|lima (5)]]'', dan ''[[7|tujuh (7)]]''.
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74087101-db7d8e80-4abb-11ea-964d-edbb3e950777.png width=400>]]
 
 Sekilas formasi ini seperti barisan angka di barcode:
 
@@ -405,11 +401,7 @@ Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil b
 ```
 Dengan metoda seperti yang sudah dijelaskan di atas maka sampai tahap ini kita sudah mengumpulan beberapa angka kunci yaitu ''[[1729]]'', ''[[139]]'' dan ''[[114]]'' yang kiranya dapat dipakai untuk merepresentasikan sifat khusus dari distribusi angka².
 
-<br>Hal ini tentu bisa difungsikan kedalam bentuk [[Programming#implementasi|pemrograman]], misalnya dalam bentuk penjumlahan untuk distribusi secara horizontal atau bentuk perkalian untuk distribusi vertikal.
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>]]
-
-Namun sebelum kita beranjak lebih jauh ada baiknya kita pelajari terlebih dahulu sifat dan karakter dari bilangan prima lainnya, apakah mereka juga mempunyai karakter khusus tersendiri.
+<br>Namun sebelum kita beranjak lebih jauh ada baiknya kita pelajari terlebih dahulu sifat dan karakter dari bilangan prima lainnya, apakah mereka juga mempunyai karakter khusus tersendiri.
 
 ====Logics====
 * [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
@@ -434,10 +426,6 @@ Sekarang kita telusuri kasus yang lebih kompleks.
 Gambar di bawah ini menunjukan distribusi untuk angka dibawah 5611:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73706229-809a0f00-472a-11ea-8cb2-b60eb5afa0d1.png>|https://math.stackexchange.com/a/1735396]]
-
-Dan gambar di bawah ini menunjukan distribusi untuk angka dibawah 55227:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73706650-9b20b800-472b-11ea-9cb6-f05f14cb95be.png>|https://math.stackexchange.com/a/1735396]]
 
 Terlihat bahwa distribusinya acak dan makin berjarak seiring dengan pertambahan jumlah bilangan. Terkesan ada ketidak aturan dalam distribusinya. Hal ini tentu saja menimbulkan pertanyaan apakah sampai bilangan tak terhingga akan begitu seterusnya.
 
@@ -619,8 +607,6 @@ Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memi
 [[<img src=https://user-images.githubusercontent.com/36441664/73851541-3fa41680-4860-11ea-8332-443ddacf6bc9.png width=300>|https://en.wikipedia.org/wiki/Cyclic_number]]
 
 Bedanya siklus nya bukan ''[[6|enam (6)]]'' melainkan ''[[16|enambelas (16)]]'' dan ''[[18|delapanbelas (18)]]'' periodik.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73853789-079ed280-4864-11ea-8477-430297cc3499.png>|https://demonstrations.wolfram.com/CyclicNumbers/]]
 
 ```
 1/17 = 0.0588235294117647.. (16 digits)
@@ -953,8 +939,12 @@ Twin Primes:
 Pair Primes:
 (2, 3), (3, 5), (5, 7), (11, 13), (17, 19) = ?:Terms
 ```
+Sifat khusus dari ''[[6|angka enam (6)]]'':
 
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+```
+6 = 1 x 2 x 3 = 1 + 2 + 3
+```
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 ```
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
@@ -964,9 +954,7 @@ Pair Primes:
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
 ```
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
-
-Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' sesuai yang diterapkan pada ''Prime Hexagon''. 
+<br>Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' sesuai yang diterapkan pada ''[[Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]''. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>|http://www.hexspin.com/]]
 
@@ -977,13 +965,6 @@ Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' sesuai yang di
 | 2 |   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |    |    |
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
 ```
-
-Sifat khusus dari ''[[6|angka enam (6)]]'':
-
-```
-6 = 1 x 2 x 3 = 1 + 2 + 3
-```
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 <br>Kita mulai pembahasannya dengan melihat ''[[12#khusus|peta composite & prime]]''.<br> 
 Coba simak kalimat paling bawah yang menyatakan seperti berikut:
@@ -1534,15 +1515,13 @@ Sampai disini kita sudah menentukan metoda untuk kunci ketiga yaitu '''''[[114]]
 
 Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari ''[[Trace|formasi 1-5-7]]''. 
 
-[[7|<img src=https://user-images.githubusercontent.com/36441664/75165234-a8422d00-5754-11ea-89a1-e354bed3c9e4.png>]]
+[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png width=200>]]
 
 ```
 7:Primes(142857)
 14 x 2 = 28
-28 x 2 + 1 = 28 + 29 = 57 (formasi 2-8-5)
+28 x 2 + 1 = 28 + 29 = 57
 ```
-[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png width=200>]]
-
 Jadi dalam proses [[Programming#implementasi|pemrograman]] ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75158789-78415c80-5749-11ea-9870-7e93b49367f0.png width=400>]]
@@ -1552,20 +1531,17 @@ Jadi dalam proses [[Programming#implementasi|pemrograman]] ini kita perlu suatu 
 Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
 
 ```
-139
-└── 1 + 3 + 9 = 13
-                └── 1 + 3 = 4
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72902246-b2d86380-3d5d-11ea-9c49-ceafdaf7b938.jpg width=500>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
-```
 1
 └── 1 + 6 = 7
 --
 7
 └── 7 + 6 = 13
             └── 1 + 3 = 4
+139
+└── 1 + 3 + 9 = 13
+                └── 1 + 3 = 4
 ```
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72175410-a9bace80-340e-11ea-9ab1-e714c0c99f2d.jpg width=500>|https://primesdemystified.com/magicmatrix]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72902246-b2d86380-3d5d-11ea-9c49-ceafdaf7b938.jpg width=500>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
 
 [[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
 
@@ -1892,9 +1868,7 @@ Algoritma ini dapat dijumpai pada ''[[kromosom|https://id.wikipedia.org/wiki/Kro
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74587067-90fe9380-5020-11ea-8969-ecb0d6850ab3.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=500>|https://www.primesdemystified.com/twinprimes.html]]
-
-[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=400>|https://www.primesdemystified.com/twinprimes.html]]
 
 [[157|<img src=https://user-images.githubusercontent.com/36441664/74556668-28b4a100-4f91-11ea-960f-dfc804f76e8a.png>]]
 
@@ -1930,9 +1904,7 @@ Formasi 1-6-8 dan ''[[Artifacts|formasi 2-4-8]]'' yang sekaligus merepresentasik
 ```
 Pada kromosom kode XY dan XX ada pada urutan kromosom ke [[23]], jika Anda jumlahkan [[2]] plus [[3]] maka akar digitalnya adalah angka [[5|lima (5)]] dan angka ini di setiap pembahasan selalu berhubungan dengan angka [[7|tujuh (7)]]. 
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=400>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
-
-Kedua angka²: [[5|lima (5)]] dan [[7|tujuh (7)]] ini ada pada putaran 1,5-7, jadi seharusnya angka '''''[[157]]''''' memiliki makna tersendiri. Coba Anda simak persamaan berikut:
+<br>Kedua angka²: [[5|lima (5)]] dan [[7|tujuh (7)]] ini ada pada putaran 1,5-7, jadi seharusnya angka '''''[[157]]''''' memiliki makna tersendiri. Coba Anda simak persamaan berikut:
 
 ```
 R = XY + XX
@@ -1993,6 +1965,10 @@ Anda sudah mengikuti bahwasanya begitu banyak korelasi dan algoritma yang dapat 
 13 » (2-4-8): 139 + 248 + 399 = 786 (13 - 7 = 6 layers)
 19 » (1-5-7): 786 + 157 + 786 = 1729 (19 - 13 = 6 layers)
 ```
+
+Hal ini tentu bisa difungsikan kedalam bentuk [[Programming#implementasi|pemrograman]], misalnya dalam bentuk penjumlahan untuk distribusi secara horizontal atau bentuk perkalian untuk distribusi vertikal.
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>]]
 
 ====Identifikasi====
 Dari semua tahapannya, maka jumlah dari formasi, bentuk, juga prosesnya didominasi oleh angka '''''[[6|enam (6)]]''''' yang entah kebetulan atau tidak, angka '''''[[6|enam (6)]]''''' ini adalah setelan yang sama dengan jumlah project yang dapat Anda ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' pada [[Akun-Personal|profile]] Anda di GitHub:
