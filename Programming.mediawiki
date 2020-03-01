@@ -419,8 +419,6 @@ Kita akan bahas lebih detil lagi tentang konsep ''[[Programming#konsep|bilangan 
 
 <br>Biasanya pasangan (2, 3) tidak dianggap sebagai pasangan ''bilangan prima kembar''. Karena 2 adalah satu-satunya bilangan prima genap dan juga angka selisih keduanya adalah ''[[1|satu (1)]]'' bukan ''[[2|dua (2)]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73700949-a3242c00-471a-11ea-92b0-2aef6fc8514a.png width=400>|https://www.w3resource.com/java-exercises/method/java-method-exercise-16.php]]
-
 Dalam kasus sederhana bilangan prima kembar dapat diformulasikan sebagai berikut: 
 
 # Angka ''[[5|lima (5)]]'' adalah satu-satunya prima yang dimiliki oleh dua pasangan.
@@ -1237,7 +1235,12 @@ Pada sistem ini kita dapatkan deret pertama diawali ''[[3|tiga (3)]]'' angka yai
 
 '''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
 
-Bagaimana cara interpretasi-kan angka ini? 
+Angka ''[[71]]'' adalah bilangan prima. Tapi bukan sembarang  prima, dia termasuk ''[[bilangan prima kembar|https://id.wikipedia.org/wiki/Prima_kembar]]'' karena berpasangan dengan angka ''[[73]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73700949-a3242c00-471a-11ea-92b0-2aef6fc8514a.png width=400>|https://www.w3resource.com/java-exercises/method/java-method-exercise-16.php]]
+
+Jadi seharusnya dia mengandung arti tertentu.<br>
+Lalu bagaimana cara interpretasi-kan angka ini? 
 
 Pada metoda 19 kotak saya bisa berpijak kepada ''[[peta composite & prime|https://github.com/chetabahana/chetabahana.github.io/wiki/12#khusus]]'', pada tahap ini apa boleh buat kita harus melakukannya sendiri.
 
