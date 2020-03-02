@@ -260,27 +260,36 @@ Walaupun urutannya berlainan namun ''[[6|enam (6)]]'' angka² ini sama dengan ''
 22/7 = 3,142857142857142857..
 ```
 
-Dengan demikian dapat disimpulkan bahwa distribusi bilangan prima dapat diwakili oleh [[6|enam (6)]] bilangan prima yang dimulai dari angka [[5|lima (5)]]:<br><br>
+Dengan demikian dapat disimpulkan bahwa distribusi bilangan prima dapat diwakili oleh [[6|enam (6)]] bilangan prima yang dimulai dari angka [[5|lima (5)]]:<br>
 
 ```
 True Prime:
 5, 7, 11, 13, 17, 19
 ```
 
-Berikutnya saya ingin mengajak Anda untuk menyimak sebuah gambar berupa peta yaitu tentang suatu hubungan dari angka².
+Akhirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan judul: 
 
-Kita namakan saja peta ini sebagai: ''[[12#khusus|peta composite & prime]]''.
+# ''[[More Prime Patterns - Prime Circle|http://recmath.org/Magic%20Squares/moreprimes.htm#A%20Prime%20Circle]]''
+# ''[[The Prime Numbers Cross: Hint of a Deeper Pattern?|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern]]''.
 
-Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+Ide nya itu adalah tentang cara untuk mengatur bilangan prima dalam ''[[Artifacts#node|cincin konsentris|]]'' masing-masing ''[[24|duapuluhempat (24)]]'' angka. 
 
-''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise.</blockquote>''
-''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system..</blockquote>''
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/75695293-6c6f1080-5cdc-11ea-9752-a4ab69756bbb.png width=400>|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
 
-Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau perantara antara angka dibawah ''[[10]]'' yang menuju angka nol (0) dan angka² diatasnya yang menuju tak terhingga..
+Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]''). 
 
-Berikut angka ''[[11|sebelas (11)]]'' berjumlah ''[[4|empat (4)]]'' yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''. Jadi angka kunci disini adalah gabungan angka ''[[11|sebelas (11)]]'' dan ''[[4|empat (4)]]'' yaitu '''''[[114]]'''''.
+Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[8|P8:Primes(157248)]]'''''.
 
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[11]]'' dan ''[[114]]'' ini pada ''[[Programming#proses|bagian terpisah]]''. 
+```
+8 = 2 x 4
+8 = 2 x 2 x 2 = 2³
+
+24 = 8 x 3
+24 = 4 x 6 = 2 x 12
+```
+Jadi angka kuncinya adalah gabungan angka ''[[24|duapuluhempat (24)]]'' dengan ''[[8|delapan (8)]]'' yaitu '''''[[248]]'''''.
+
+<br>Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[13]]'' dan ''[[248]]'' ini pada ''[[Programming#hirarki|bagian terpisah]]''. 
 
 ===Konsep===
 * [[Bermatematika: Bilangan Prima Kembar|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
@@ -383,7 +392,21 @@ Entah kebetulan atau tidak, ada begitu banyak korelasi dengan angka ''[[12|duabe
 
 Hal ini sekaligus juga menunjukkan bahwa distribusi bilangan² prima yang mulanya acak yang kemudian menjadi konstan ini dapat [[Programming#implementasi|direpresentasikan]] dengan bilangan prima kembar ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]'' yang mengapit angka ''[[12|duabelas (12)]]'' sebagai titik tengahnya.
 
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[12|duabelas (12)]]'' ini pada ''[[Programming#hirarki|bagian terpisah]]''. 
+Berikutnya saya ingin mengajak Anda untuk menyimak sebuah gambar berupa peta yaitu tentang suatu hubungan dari angka².
+
+Kita namakan saja peta ini sebagai: ''[[12#khusus|peta composite & prime]]''.
+
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise.</blockquote>''
+''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system..</blockquote>''
+
+Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau perantara antara angka dibawah ''[[10]]'' yang menuju angka nol (0) dan angka² diatasnya yang menuju tak terhingga..
+
+Berikut angka ''[[11|sebelas (11)]]'' berjumlah ''[[4|empat (4)]]'' yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''. Jadi angka kunci disini adalah gabungan angka ''[[11|sebelas (11)]]'' dan ''[[4|empat (4)]]'' yaitu '''''[[114]]'''''.
+
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[11]]'' dan ''[[114]]'' ini pada ''[[Programming#proses|bagian terpisah]]''. 
+
 
 ====Pattern====
 * [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
@@ -412,30 +435,6 @@ Dengan demikian kalimatnya adalah:
 ''<blockquote>1 or 19 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
 
 Namun sejauh ini kita tidak mendapatkan hubungan angka ''[[24|duapuluhempat (24)]]'' dengan penjumlahan dari angka ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]''. Seharusnya dapat digunakan sebagai [[Programming#implementasi|representasi]] dari bilangan prima kembar yang ada diantara node yang berjumlah ''[[1729]]''.
-
-Akhirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan judul: 
-
-# ''[[More Prime Patterns - Prime Circle|http://recmath.org/Magic%20Squares/moreprimes.htm#A%20Prime%20Circle]]''
-# ''[[The Prime Numbers Cross: Hint of a Deeper Pattern?|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern]]''.
-
-Ide nya itu adalah tentang cara untuk mengatur bilangan prima dalam ''[[Artifacts#node|cincin konsentris|]]'' masing-masing ''[[24|duapuluhempat (24)]]'' angka. 
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/75695293-6c6f1080-5cdc-11ea-9752-a4ab69756bbb.png width=400>|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
-
-Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]''). 
-
-Untuk memudahkan ingatan kita tulis saja ''formasi oktaf'' ini sebagai '''''[[8|P8:Primes(157248)]]'''''.
-
-```
-8 = 2 x 4
-8 = 2 x 2 x 2 = 2³
-
-24 = 8 x 3
-24 = 4 x 6 = 2 x 12
-```
-Jadi angka kuncinya adalah gabungan angka ''[[24|duapuluhempat (24)]]'' dengan ''[[8|delapan (8)]]'' yaitu '''''[[248]]'''''.
-
-<br>Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[13]]'' dan ''[[248]]'' ini pada ''[[Programming#hirarki|bagian terpisah]]''. 
 
 ===Permutasi===
 * [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
