@@ -385,7 +385,7 @@ Dengan bantuan komputer distribusi bilangan prima dapat dilihat sampai 10<sup>15
 
 Terlihat bahwasanya distribusi secara acak akan berangsur teratur mulai 10 pangkat diatas ''[[4|empat (4)]]'' atau 10.000. Untuk pangkat diatas ''[[12|duabelas (12)]]'' atau bernilai satu trilyun ke atas maka kepadatan distribusi akan menuju tetap atau konstan.
 
-Disini sekali lagi angka ''[[12|duabelas (12)]]'' memegang peranan.
+Pada fenomena alam hal seperti ini dikenal dengan ''[[27#shape|algoritma semut]]''. 
 
 Berikutnya kita lihat lagi ''[[12#khusus|peta composite & prime]]''.<br>
 Entah kebetulan atau tidak, ada begitu banyak korelasi dengan angka ''[[12|duabelas (12)]]'':  
@@ -396,8 +396,6 @@ Entah kebetulan atau tidak, ada begitu banyak korelasi dengan angka ''[[12|duabe
 ''<blockquote>Exception to the prime position occur when prime interact with each other. The first exception (25) to the prime position is when 5 multiplies by itself or is squared. The second exception (35) is 5 interracting with 7. All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
 
 Hal ini sekaligus juga menunjukkan bahwa distribusi bilangan² prima yang mulanya acak yang kemudian menjadi konstan ini dapat [[Programming#implementasi|direpresentasikan]] dengan bilangan prima kembar ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]'' yang mengapit angka ''[[12|duabelas (12)]]'' sebagai titik tengahnya.
-
-Pada fenomena alam hal seperti ini dikenal dengan ''[[27#shape|algoritma semut]]''. 
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[12|duabelas (12)]]'' ini pada ''[[Programming#hirarki|bagian terpisah]]''. 
 
@@ -413,8 +411,9 @@ Berikutnya kita akan coba telusuri tentang bagaimana penyebaran dari bilangan pr
 11 + 13 = 24
           └── 24 / 12 = 2
 ```
-Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''.<br>
-Simak kalimat² berikut:  
+Apakah ada hal spesifik mengenai angka ''[[24|duapuluhempat (24)]]'' ini?
+
+<br>Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''. Simak kalimat² berikut:  
 
 ''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system.</blockquote>''
 ''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
