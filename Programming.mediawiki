@@ -310,6 +310,10 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[11]]
 * [[Bermatematika: Bilangan Prima Kembar|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
 * [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
 
+Dengan metoda seperti yang sudah dijelaskan di atas maka sampai tahap ini kita sudah mengumpulan beberapa angka kunci yaitu ''[[1729]]'', ''[[139]]'' dan ''[[114]]'' yang kiranya dapat dipakai untuk merepresentasikan sifat khusus dari distribusi angka².
+
+<br>Namun sebelum kita beranjak lebih jauh ada baiknya kita pelajari terlebih dahulu sifat dan karakter dari bilangan prima lainnya, apakah mereka juga mempunyai karakter khusus tersendiri.
+
 Kita telah bahas bahwa kita akan mengambil ''[[6|enam (6)]]'' bilangan prima sebagai patokan yaitu:<br>
 ```
 True Primes:
@@ -321,6 +325,8 @@ Jika kita telusuri korelasi di antara ke ''[[6|enam (6)]]'' bilangan ini akan te
 
 Dalam dunia matematik pasangan bilangan seperti ini disebut dengan ''[[bilangan prima kembar|https://en.wikipedia.org/wiki/Twin_prime]]'' yaitu bilangan prima yang berbeda dari yang lain oleh dua bilangan prima. 
 
+Biasanya pasangan (2, 3) tidak dianggap sebagai pasangan ''bilangan prima kembar''. Karena 2 adalah satu-satunya bilangan prima genap dan juga angka selisih keduanya adalah ''[[1|satu (1)]]'' bukan ''[[2|dua (2)]]''.
+
 Beberapa [[pasangan utama kembar|https://oeis.org/A077800]] adalah:
 ```
 OEIS: A077800
@@ -329,32 +335,26 @@ OEIS: A077800
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73946420-7cd3db80-4928-11ea-8cdf-1859c18a6c94.png width=300>|https://en.wikipedia.org/wiki/Twin_prime]]
 
-Bilangan tersebut bisa dituliskan <code>p</code> dan <code>p+2</code>, keduanya merupakan bilangan prima dan mempunyai selisih ''[[2|dua (2)]]''.
-
 Oleh karenanya keenam bilangan prima yang kita ambil sebagai [[Programming#implementasi|patokan proses pemrograman]] mempunyai karakter seperti berikut:
 
 # ada ''[[3|tiga (3)]]'' pasangan,
 # masing² pasangan mempunyai selisih angka ''[[2|dua (2)]]'',
 # kesemuanya merupakan bilangan prima kembar, jadi macam jenis bilangannya adalah ''[[1|satu (1)]]''
 
-Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil baik penjumlahkan maupun perkalian dari ''[[3|tiga (3)]]'' bilangan yaitu ''[[1]]'', ''[[2]]'', dan ''[[3]]'' terpenuhi:
+Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil baik penjumlahkan maupun perkalian dari ''[[3|tiga (3)]]'' bilangan yaitu ''[[1]]'', ''[[2]]'', dan ''[[3]]'' terpenuhi:<br><br>
 
 ```
 1 x 2 x 3 = 6
             └── 1 + 2 + 3
 
 ```
-Dengan metoda seperti yang sudah dijelaskan di atas maka sampai tahap ini kita sudah mengumpulan beberapa angka kunci yaitu ''[[1729]]'', ''[[139]]'' dan ''[[114]]'' yang kiranya dapat dipakai untuk merepresentasikan sifat khusus dari distribusi angka².
-
-<br>Namun sebelum kita beranjak lebih jauh ada baiknya kita pelajari terlebih dahulu sifat dan karakter dari bilangan prima lainnya, apakah mereka juga mempunyai karakter khusus tersendiri.
-
 ====Logics====
 * [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
 * [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]] & [[Greatest Common Factor|https://www.mathsisfun.com/greatest-common-factor.html]]
 
 Kita akan bahas lebih detil lagi tentang konsep ''[[Programming#konsep|bilangan prima kembar]]''.
 
-<br>Biasanya pasangan (2, 3) tidak dianggap sebagai pasangan ''bilangan prima kembar''. Karena 2 adalah satu-satunya bilangan prima genap dan juga angka selisih keduanya adalah ''[[1|satu (1)]]'' bukan ''[[2|dua (2)]]''.
+<br>Bilangan tersebut bisa dituliskan <code>p</code> dan <code>p+2</code>, keduanya merupakan bilangan prima dan mempunyai selisih ''[[2|dua (2)]]''.
 
 Dalam kasus sederhana bilangan prima kembar dapat diformulasikan sebagai berikut: 
 
