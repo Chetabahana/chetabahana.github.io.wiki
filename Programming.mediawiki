@@ -415,13 +415,7 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[12|d
 * [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
 * [[Calculating Prime Factors|http://www.puzzles9.com/how-to-find-prime-numbers-how-to-check-if-a-number-is-prime/]]
 
-Berikutnya kita akan coba telusuri tentang bagaimana penyebaran dari bilangan prima kembar dalam struktur project. 
-
-<br>Sebelumnya sudah kita bahas bahwa jumlah node keseluruhan adalah ''[[1729]]'':
-```
-1729 = 7 x 13 x 19
-```
-Demikian juga bahwa penjumlahan dari setiap pasangan bilangan prima kembar (selain ''[[3]]'' dan ''[[5]]'') akan habis dibagi dengan ''[[12|duabelas (12)]]''. 
+Berikutnya kita akan coba telusuri tentang bagaimana penyebaran dari bilangan prima kembar. 
 
 <br>Untuk pasangan bilangan ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]'' didapat angka ''[[24|duapuluhempat (24)]]'':
 
@@ -429,8 +423,6 @@ Demikian juga bahwa penjumlahan dari setiap pasangan bilangan prima kembar (sela
 11 + 13 = 24
           └── 24 / 12 = 2
 ```
-Yang menjadi persoalan adalah tentang bagaimana bentuk (''pattern'') dari hubungan antara angka ''[[24]]'' ini dengan node yang berjumah ''[[1729]]''?
-
 <br>Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''.
 
 Simak kalimat² berikut:  
@@ -455,6 +447,8 @@ Akhirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan jud
 # ''[[The Prime Numbers Cross: Hint of a Deeper Pattern?|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern]]''.
 
 Ide nya itu adalah tentang cara untuk mengatur bilangan prima dalam ''[[Artifacts#node|cincin konsentris|]]'' masing-masing ''[[24|duapuluhempat (24)]]'' angka. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/75695293-6c6f1080-5cdc-11ea-9752-a4ab69756bbb.png width=400>|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
 
 Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]''). 
 
