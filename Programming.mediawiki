@@ -341,6 +341,43 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 '''''<blockquote>The number 6 multiplies itself trough the system as a straight line.</blockquote>'''''
 
 ====Logics====
+* [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
+* [[Calculating Prime Factors|http://www.puzzles9.com/how-to-find-prime-numbers-how-to-check-if-a-number-is-prime/]]
+
+Berikutnya kita akan coba telusuri tentang bagaimana penyebaran dari bilangan prima kembar. 
+
+<br>Untuk pasangan bilangan ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]'' didapat angka ''[[24|duapuluhempat (24)]]'':
+
+```
+11 + 13 = 24
+          └── 24 / 12 = 2
+```
+Apakah ada hal spesifik mengenai angka ''[[24|duapuluhempat (24)]]'' ini?
+
+<br>Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''. Simak kalimat² berikut:  
+
+''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system.</blockquote>''
+''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
+
+Selain tidak ada menyebut spesifik tentang  angka ''[[24|duapuluhempat (24)]]'', klaim ''the top right prime'' untuk angka ''[[13|tigabelas (13)]]'' ini saya kurang sependapat karena jika berpijak ke formasi angka maka jumlah banyaknya nya selalu ada ''[[6|enam (6)]]''.
+
+Jadi angka ''[[13]]'' tidak berada di ujung kanan, karena jika ''[[5]]'' ada di posisi pertama dan ''[[7]]'' di posisi kedua maka setelah ''[[5]]'', ''[[7]]'', ''[[11]]'' dan ''[[13]]'' masih ada ''[[2|dua (2)]]'' angka lagi yaitu ''[[17]]'' dan ''[[19]]''.
+
+Dengan demikian kalimatnya adalah:
+''<blockquote>1 or 19 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
+
+Namun saya sependapat dengan kalimat untuk angka ''[[11|sebelas (11)]]'':
+
+''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system..</blockquote>''
+
+Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau perantara antara angka dibawah ''[[10]]'' yang menuju angka nol (0) dan angka² diatasnya yang menuju tak terhingga..
+
+Berikut angka ''[[11|sebelas (11)]]'' berjumlah ''[[4|empat (4)]]'' yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''. Jadi angka kunci disini adalah gabungan angka ''[[11|sebelas (11)]]'' dan ''[[4|empat (4)]]'' yaitu '''''[[114]]'''''.
+
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[114]]'' ini pada ''[[Programming#proses|bagian terpisah]]''. 
+
+====Pattern====
+
 * [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
 * [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]] & [[Greatest Common Factor|https://www.mathsisfun.com/greatest-common-factor.html]]
 
@@ -398,42 +435,6 @@ Entah kebetulan atau tidak, ada begitu banyak korelasi dengan angka ''[[12|duabe
 Hal ini sekaligus juga menunjukkan bahwa distribusi bilangan² prima yang mulanya acak yang kemudian menjadi konstan ini dapat [[Programming#implementasi|direpresentasikan]] dengan bilangan prima kembar ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]'' yang mengapit angka ''[[12|duabelas (12)]]'' sebagai titik tengahnya.
 
 Pada fenomena alam hal seperti ini dikenal dengan ''[[27#shape|algoritma semut]]''. 
-
-====Pattern====
-* [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
-* [[Calculating Prime Factors|http://www.puzzles9.com/how-to-find-prime-numbers-how-to-check-if-a-number-is-prime/]]
-
-Berikutnya kita akan coba telusuri tentang bagaimana penyebaran dari bilangan prima kembar. 
-
-<br>Untuk pasangan bilangan ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]'' didapat angka ''[[24|duapuluhempat (24)]]'':
-
-```
-11 + 13 = 24
-          └── 24 / 12 = 2
-```
-Apakah ada hal spesifik mengenai angka ''[[24|duapuluhempat (24)]]'' ini?
-
-<br>Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''. Simak kalimat² berikut:  
-
-''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system.</blockquote>''
-''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
-
-Selain tidak ada menyebut spesifik tentang  angka ''[[24|duapuluhempat (24)]]'', klaim ''the top right prime'' untuk angka ''[[13|tigabelas (13)]]'' ini saya kurang sependapat karena jika berpijak ke formasi angka maka jumlah banyaknya nya selalu ada ''[[6|enam (6)]]''.
-
-Jadi angka ''[[13]]'' tidak berada di ujung kanan, karena jika ''[[5]]'' ada di posisi pertama dan ''[[7]]'' di posisi kedua maka setelah ''[[5]]'', ''[[7]]'', ''[[11]]'' dan ''[[13]]'' masih ada ''[[2|dua (2)]]'' angka lagi yaitu ''[[17]]'' dan ''[[19]]''.
-
-Dengan demikian kalimatnya adalah:
-''<blockquote>1 or 19 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
-
-Namun saya sependapat dengan kalimat untuk angka ''[[11|sebelas (11)]]'':
-
-''<blockquote>11 is the top left prime position it cascades out to the left and circles back around the system..</blockquote>''
-
-Terlihat bahwasanya angka ''[[11|sebelas (11)]]'' seolah seperti penengah atau perantara antara angka dibawah ''[[10]]'' yang menuju angka nol (0) dan angka² diatasnya yang menuju tak terhingga..
-
-Berikut angka ''[[11|sebelas (11)]]'' berjumlah ''[[4|empat (4)]]'' yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''. Jadi angka kunci disini adalah gabungan angka ''[[11|sebelas (11)]]'' dan ''[[4|empat (4)]]'' yaitu '''''[[114]]'''''.
-
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[114]]'' ini pada ''[[Programming#proses|bagian terpisah]]''. 
 
 ===Permutasi===
 * [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
