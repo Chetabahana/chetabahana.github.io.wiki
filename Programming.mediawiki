@@ -454,32 +454,7 @@ Akhirnya dengan tanpa sengaja didapatkan ide dari artikel di internet dengan jud
 # ''[[More Prime Patterns - Prime Circle|http://recmath.org/Magic%20Squares/moreprimes.htm#A%20Prime%20Circle]]''
 # ''[[The Prime Numbers Cross: Hint of a Deeper Pattern?|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern]]''.
 
-Ide nya itu adalah tentang cara untuk mengatur bilangan prima dalam cincin konsentris masing-masing ''[[24|duapuluhempat (24)]]'' angka. 
-
-Berikut penampakkan dari hasil pewarnaan dari bilangan prima yang ditulis dalam [[kode python|https://github.com/rdisipio/prime_numbers/blob/master/primes.py]].
-```python
-for x, y, n in zip(th_numbers, r_numbers, n_numbers):
-    ax.scatter( (x,), (y,), color="gray", s=points_size )
-    if C < 30:
-        plt.text(x,y,'%i' % n, fontsize=font_size )
-
-for x, y, n in zip(th_primes, r_primes, n_primes):
-    ax.scatter( (x,), (y,), color="red", s=points_size )
-    if C < 30:
-        plt.text(x,y,'%i' % n, fontsize=font_size )
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73702507-863e2780-471f-11ea-928b-c2e60920b2eb.gif width=600>|https://disipio.wordpress.com/2018/12/28/the-prime-numbers-cross-mathematical-oddity-or-hint-of-a-deeper-pattern/]]
-
-Sekarang bandingkan garis yang dibentuk olehnya dengan garis radial dari [[sarang laba²|https://en.wikipedia.org/wiki/Spider_silk#Macroscopic_structure_down_to_protein_hierarchy]] (lihat garis '''Radial Line''' yang berwarna merah):
-
-[[<img src=https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/0.Figure.png/900px-0.Figure.png>|https://en.wikipedia.org/wiki/Spider_silk#Macroscopic_structure_down_to_protein_hierarchy]]
-
-Disini barulah angka yang kita ambil yaitu: angka ''[[24|duapuluhempat (24)]]'' memegang peranan.
-```
-11 + 13 = 24
-          └── 2 + 4 = 6
-```
+Ide nya itu adalah tentang cara untuk mengatur bilangan prima dalam ''[[Artifacts#node|cincin konsentris|]]'' masing-masing ''[[24|duapuluhempat (24)]]'' angka. 
 
 Jika kita amati, penyebaran dari bilangan kembar ini ada di ''[[8|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]''). 
 
