@@ -626,6 +626,807 @@ Bisa Anda bayangkan bila jumlah jari itu ada ''[[3|tiga (3)]]'' atau ''[[4|empat
 
 Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini boleh dikatakan sebagai patokan yang paling rumit. Itu sebabnya saya [[Programming#implementasi|tempatkan]] setelah ke ''[[5|lima (5)]]'' angka lainnya dibahas.
 
+==Konfigurasi==
+* [[Teori bilangan (Diktat Kuliah)|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
+* [[Introduction to Arithmetic Operations|https://courses.lumenlearning.com/boundless-algebra/chapter/introduction-to-arithmetic-operations/]]
+
+Pada bagian ini kita akan bahas lebih detil tentang angka² kunci.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+Kita sudah bahas bagaimana sifat dari masing² bilangan prima kembar yang kita ambil sebagai patokan dan menetapkan angka² kunci yang mewakili karakter pendistribusian bilangan prima:
+
+```
+Key Twins:
+(5,7), (11,13), (17,19)
+
+Key Numbers:
+1729, 139, 114, 248, 157, 285
+
+Key Primes:
+P7:Primes(142857) & P8:Primes(157248)
+```
+
+Bagaimana tentang ''P(124875)''?
+
+Sebelumnya kita sudah bahas bahwa urutan ini terdapat pada konfigurasi dari ''[[Programming#korelasi|enneagram]]'' yaitu ''[[9|sembilan]]'' titik lingkaran dengan segitiga didalamnya. 
+
+Urutan ini akan Anda jumpai pula pada formasi angka ''[[2#khusus|dua (2)]]'' dan ''[[5#khusus|lima (5)]]'': 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+
+Jadi tidak seperti halnya formasi ''[[Programming#pola|P7:(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P8:(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#korelasi|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
+
+Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
+
+Jika kita gambarkan secara animasi maka perubahan ''[[Programming#pola|P(142857)]]'' ke ''[[Programming#metode|P(124875)]]'' akan mengikuti gambar berikut ini:
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif>]]
+
+Jadi sifatnya adalah transformasi dari angka ''[[5|lima (5)]]'' untuk kembali ke formasi ''[[Programming#skema|hexagonal]]'' dari angka ''[[6|enam (6)]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73604742-36991800-45c8-11ea-9cc1-026e423c9741.png width=300>|https://link.springer.com/article/10.1007/s11042-019-08487-z]]
+
+Maka lebih tepat jika disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
+
+[[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png>]]
+
+Untuk memudahkan ingatan kita tulis saja formasi ini sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
+
+Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
+
+```
+7:Primes(142857)
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+```
+
+Karena distribusi bilangan prima dari ''(2,5,9)'' sudah diwakili oleh angka ''[[6|P6:Primes(124875)]]'' maka sampai disini saya anggap kunci dengan satu digit bilangan sudah semua terwakili.
+
+Bagaimana cara membuktikannya?
+
+Bahasa angka² adalah bahasa yang sudah ada dan bukan diciptakan oleh akal manusia. Jadi untuk membuktikannya maka perlu kita bandingkan dengan ''[[fenomena alam|https://id.wikipedia.org/wiki/Fenomena_alam]]''.
+
+Yaitu peristiwa atau bahasa ''non [[artifisial|https://id.wikipedia.org/wiki/Bahasa_buatan]]'' dalam pandangan fisika, yang tidak diciptakan oleh manusia sehingga lepas pengaruhnya sama sekali terhadap akal dan kemampuan manusia.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74016429-05a05500-49c5-11ea-82dc-2257534fb812.png width=500>|https://kumparan.com/lampu-edison/4-fakta-unik-dalam-angka-matematika-1rW1cAkwk21]]
+
+Oleh karenanya perlu kita tetapkan validasi dari pemetaan keistimewaan berdasarkan sifat khusus yang berkenaan dengan tujuan yang ingin dicapai.
+
+Seperti yang sudah saya singgung tentang hal ''regenerasi pada sel'' maka dari sekian bahasa alam saya pilih [[konfigurasi|https://www.zenius.net/blog/5689/matematika-dna-biologi-identitas-manusia]] dari ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'', singkatan dari ''Deoxyribonucleic Acid''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/75617833-29efeb80-5b97-11ea-8b92-fd5659b2bc37.png>|https://www.zenius.net/blog/5689/matematika-dna-biologi-identitas-manusia>]]
+
+''DNA'' adalah satu unit bagian biomolekul yang menyimpan dan menyandi instruksi-instruksi [[genetika|https://id.wikipedia.org/wiki/Genetika]] setiap ''[[organisme|https://id.wikipedia.org/wiki/Organisme]]'' yang merepresentasikan sel lainnya secara satu unit keseluruhan yang mana pengetahuan soal ini sudah dikenal luas oleh publik.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=800|https://en.wikipedia.org/wiki/DNA>]]
+
+===Struktur===
+Sekarang kita coba bedah lebih lanjut ''[[27#khusus|sistem 3’-5’]]'' pada sel DNA.
+
+[[27#khusus|<img src=https://user-images.githubusercontent.com/36441664/75609055-fa5dc680-5b37-11ea-9e2b-d43f3413e341.png width=300>]]
+
+====Model====
+* [[29 Replicant Factorizations|https://www.primesdemystified.com/countingprimes.html]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=200>]]
+
+Pada sistem ini kita dapatkan deret pertama diawali ''[[3|tiga (3)]]'' angka yaitu (2,60,40) dan deret kedua yaitu (1,30,40). Jadi kita mulai dengan jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':
+
+'''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
+
+Angka ''[[71]]'' adalah bilangan prima. Tapi bukan sembarang  prima, dia termasuk ''[[bilangan prima kembar|https://id.wikipedia.org/wiki/Prima_kembar]]'' karena berpasangan dengan angka ''[[73]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73700949-a3242c00-471a-11ea-92b0-2aef6fc8514a.png width=400>|https://www.w3resource.com/java-exercises/method/java-method-exercise-16.php]]
+
+Jadi seharusnya dia mengandung arti tertentu.<br>
+Lalu bagaimana cara interpretasi-kan angka ini? 
+
+Pada metoda 19 kotak saya bisa berpijak kepada ''[[peta composite & prime|https://github.com/chetabahana/chetabahana.github.io/wiki/12#khusus]]'', pada tahap ini apa boleh buat kita harus melakukannya sendiri.
+
+Karena tidak ada rumus baku yang dapat ditemukan maka hal ini sepenuhnya tergantung masing² dari cara Anda menyikapi. 
+
+Namun yang pasti kita harus menentukan suatu metode agar algoritma nya bisa diterapkan dalam ''[[Programming#implementasi|pemrograman]]''. 
+
+Jika hal ini tidak dilakukan maka prosedurnya tidak dapat berlanjut.
+
+Berikut ini cara saya menyikapi angka ini:
+# Dengan mengambil algoritma ''[[3|tiga (3)]]'' dan ''[[5|lima (5)]]'' pada sel ''DNA'' maka ketiga kotak ini adalah pangkal atau kunci dari sistem deret kedua.
+# Posisi ''[[3|tiga (3)]]'' dengan jumlah ''[[71]]'' ini ada tepat setelah batas kotak, dengan demikian dia merepresentasikan posisi awal dari sistem.
+# Dia merupakan cerminan terhadap angka ''[[10|sepuluh (10)]]'' yang ada di posisi kotak ''[[18|delapanbelas (18)]]''. Jadi dia ada hubungannya dengan ''golden ratio''.
+# Jika kita kalikan angka ''[[10|sepuluh (10)]]'' dengan ''golden ratio'' maka kita dapatkan angka ''16,18''. Kita ambil angka tengahnya yaitu ''[[17|tujuhbelas (17)]]''.
+# Karena kita ada di sistem ''[[1000]]'' maka kita gabungkan dengan angka ''[[71]]'' akan kita dapatkan angka ''1771'' yang mengisyaratkan cerminan angka prima. Karena baik ''[[17]]'' maupun ''[[71]]'' keduanya adalah bilangan prima.
+
+Dari teori ''DNA'' maka fenomena yang paling cocok dengan uraian di atas adalah ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' yaitu mencakup pemutusan dan penggabungan kembali sel kromososm.
+
+<br><table>
+<tr><td>[[<img src=https://user-images.githubusercontent.com/36441664/75581426-0431ec00-5a9c-11ea-8708-82e1ff2624c6.png width=300>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]</td><td>[[<img src=https://user-images.githubusercontent.com/36441664/75581511-36434e00-5a9c-11ea-8adf-522cb9568c4f.png width=300>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]</td></tr>
+</table>
+
+Untuk mendapatkan kombinasi ulang maka kita lakukan pemecahan dan penyatuan kembali seperti peta ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' berikut ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
+
+''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
+
+```
+Twin Primes:
+P(5, 7), (11, 13), (17, 19)
+│    │    │
+5:19 │    │
+│    7:17 │
+└──  5 + 7 = 12
+          11 │
+          │  └── 12 + 7 = 19
+          │
+          └──    11 + 7 = 18
+             └── 12 + 13 + 18 = 43
+                                └── 4 + 3 = 7
+
+∑Terms = 19 + 17 + 12 + 11 + 19 + 18 + 43
+       = 78 + 61 = 139
+                   └── 1 + 3 + 9 = 13
+                                    └── 1 + 3 = 4
+```
+Jumlahnya ''[[139]]'' cocok dengan angka kunci pertama..
+
+<br>Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Attribute|formasi 1-3-9]]''.
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
+''<blockquote>7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise..</blockquote>''
+
+Disini Anda bisa melihat bahwa angka ''[[7|tujuh (7)]]'', yang juga pasangan dari angka ''[[5|lima (5)]]'' yaitu (5,7), merupakan angka picu terhadap formasi ''[[6|enam (6)]]'' sebagai cermin dari pasangan (3,5) yang mengapit angka ''[[4|empat (4)]]'' dan secara sistem keseluruhan membentuk ''[[Attribute|formasi 1-3-9]]''.
+
+Sampai disini kita sudah menentukan metoda untuk kunci pertama yaitu '''''[[139]]'''''.
+
+====Hirarki====
+
+```
+Rn Rm P+ P P++P-
+---- ---- ---- ---- -----
+1 27 13 167 = 180
+4 24 31 149 = 180
+6 22 43 137 = 180
+10 18 67 113 = 180
+11 17 73 107 = 180
+12 16 79 101 = 180
+15 13 97 83 = 180
+17 11 109 71 = 180
+20 8 127 53 = 180
+22 6 139 41 = 180
+24 4 151 29 = 180
+25 3 157 23 = 180
+26 2 163 17 = 180
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/75611063-980dc180-5b49-11ea-996b-64eeaba0f2b2.png width=400|https://en.wikipedia.org/wiki/Gene_duplication>]]
+
+```
+139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
+           |                        |
+           17 +                     43 = 17 + 43 = 60
+                     |    |    |
+                     11 + 19 + 18      = 11 + 19 + 18 = 48
+      |         |
+248 = 19 + 1 + 12 + 48 + 60 + 60 + 48
+248 = 19 + 1 + 12 + 2 x (48 + 60)
+248 = 19 + 1 + 12 + 48 + 168
+```
+Jumlahnya ''[[248]]'' cocok dengan angka kunci kedua..
+
+<br>Anda lihat ''[[Artifacts|formasi 2-4-8]]'' pada kombinasi ini dibentuk dari angka ''[[12|duabelas (12)]]'' yang berfungsi sebagai angka picu.
+
+Pada Sistem DNA hal ini dapat dijumpai pada ''[[Duplikasi Genetik|https://en.wikipedia.org/wiki/Gene_duplication]]'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/75610014-2f6e1700-5b40-11ea-97bb-0465b8f30b4a.png width=400|https://en.wikipedia.org/wiki/Gene_duplication>]]
+
+Seperti yang sudah diuraikan sebelumnya formasi di atas ini berasal dari angka hasil interpretasi penjumlahan ''[[3|tiga (3)]]'' angka deret kedua yaitu ''[[71]]'' ke angka ''1771''.
+
+Angka ''1771'' ini akan dapat Anda jumpai pada tabel berikut:
+
+[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
+
+Maka selain angka ''1771'' ini akan ada ''[[28]]'' bilangan sejenis lainnya sehingga semuanya berjumlah ''[[29]]''. 
+
+Anda lihat jika ditabulasi maka bentuknya akan mirip dengan ''[[27#shape|algoritma semut]]''. Jadi mereka ini dibentuk oleh formasi angka ''[[12|duabelas (12)]]'' yang mulanya melebar lalu konstan.
+
+Karena angka ''1771'' sendiri sifatnya adalah basis dari kombinasi ulang maka dapat kita anggap mereka ini sebagai ''[[Channel#skema|pilar]]'' yang membentuk ''hirarki'' dari ''[[Artifacts|formasi 2-4-8]]'' secara keseluruhan. 
+
+Sampai disini kita sudah menentukan metoda untuk kunci kedua yaitu '''''[[248]]'''''.
+
+===Metode===
+* [[Pascal’s Triangle|https://pythagoreanism.wordpress.com/]]
+* [[Pythagorean Right-Angled Triangles|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+Kubus Metatron adalah sosok geometris dua dimensi yang dibuat dari 13 lingkaran yang sama. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=200>|https://www.google.com/search?q=metatron&tbm=isch]]
+
+Bentuknya 12 bola di sekitar 13, yang mencerminkan 12 jam dari sebuah jam
+
+* 6 lingkaran ditempatkan dalam pola [[Programming#skema|hexagonal]] di sekitar lingkaran pusat 
+* 6 lebih memanjang sepanjang garis radial yang sama. 
+
+```
+π(1,000) = 168
+
+Correlations:
+114 = 6 x 19
+619 = 618 + 1
+619 = 114th prime
+
+Additive Primes:
+#    Index + Prime
+1    1 + 2 = 3
+2    2 + 3 = 5
+3    4 + 7 = 11
+4    6 + 13 = 19
+5    18 + 61 = 79
+6    22 + 79 = 101
+7    24 + 89 = 113
+8    26 + 101 = 127
+9    32 + 181 = 223
+..
+19   98 + 521 = 619
+..
+114  808 + 6211 = 7019
+```
+
+```
+108 = 36 + 36 + 36
+      └── 9:9:9=27
+
+9→81→63→27→45→9
+
+99² = 9801
+      └── 98 + 01 = 99
+
+99 = 124875(142857)
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72744772-cb6f3f00-3be0-11ea-8972-7937037469d9.jpg width=300>|https://id.pinterest.com/khinen47/mystical-numbers/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73610068-40da0700-4606-11ea-85e7-f2f8d6e0fb2a.jpg width=350>|https://www.laetusinpraesens.org/musings/numb37x.php]]
+
+```
+Color 1:  1, 7, 13, 19, 25, 31, 37, 43
+Color 2:  2, 8, 14, 20, 26, 32, 38, 44
+Color 3:  3, 9, 15, 21, 27, 33, 39, 45
+Color 4:  4, 10, 16, 22, 28, 34, 40, 46
+Color 5:  5, 11, 17, 23, 29, 35, 41, 47
+Color 6:  6, 12, 18, 24, 30, 36, 42, 48
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72320957-48785100-36d5-11ea-8db7-a0fde08ad53f.png width=500>|http://www.iris-folding.com/HexagonTemplate.html]]
+
+Dari sekian banyak literatur tentang hubungan ''Sistem DNA'' dengan angka sebelas (11), duabelas (12) atau tigabelas (13) saya temukan sebuah artikel yang menarik untuk dibahas.
+
+Artikel ini berjudul:<br>
+''[[Quantum DNA Activation & Attunement|https://www.universallifetools.com/2015/10/article-4-quantum-dna-activation-attunement/]]''
+
+Yang menarik adalam bahwa dalam artikelnya itu dibahas tentang angka prima kembar (11, 13). 
+
+Secara tema sepertinya tidak dipublikasikan di wikipedia atau di suatu badan organisasi lainnya, jadi menurut saya ini adalah hasil interpretasi.
+
+Seperti halnya ''[[12#Khusus|peta composite dan prime]]'' apapun suatu interpretasi dari suatu bilangan buat saya penting dibahas, tinggal bagaimana kita menyikapinya, karena tetap akan ketahuan benar tidaknya, hal ini sama seperti orang Barat yang sering mengatakan:
+
+'''''<blockquote><b>Numbers Never Lie.</b><blockquote>'''''
+
+Artikel ini menyertakan gambar seperti ini:
+
+[[13#Khusus|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg width=600>>]]
+
+====Proses====
+* [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
+
+Hubungan antara ''[[19|sembilanbelas (19)]]'' ke sistem formasi bilangan ''[[12|duabelas (12)]]'' dapat digambarkan seperti ''[[2|dua (2)]]'' segitiga yang berbentuk bintang dengan ''[[6|enam (6)]]'' sudut seperti berikut ini:
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>]]
+
+```
+48
+└── 4 + 8 = 12
+            └── 1 + 2 = 3
+---
+48 = dr(3)
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=250>|https://www.researchgate.net/publication/1879239_Criticality_in_quantum_triangular_antiferromagnets_via_fermionized_vortices]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72610344-b16ffb00-3959-11ea-9cb4-babd94260772.png width=300>|https://www.internalstargate.com/3-6-9.html]]
+
+```
+3,6,9
+
+3 x 37 = 111
+6 x 37 = 222
+9 x 37 = 333
+------------ +
+         666
+
+48 => dr(3) 3 x 37 = 111
+60 => dr(6) 6 x 37 = 222
+108 => dr(9) 9 x 37 = 333
+
+(6+6+6)×37 = 666 = 111 + 222 + 333
+3 + 6 + 9 = 18 => dr(18) 18 x 37 = 666
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg>|https://www.primesdemystified.com/magicmatrix.html]]
+
+<br>Pada ''Sistem DNA'' konfigurasi ini dapat ditunjukkan dengan proses dari bangun [[strukturnya|https://en.wikipedia.org/wiki/Nucleic_acid_double_helix]] sendiri.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png>|http://wanenoor.blogspot.com/2011/11/sentral-dogma-biologi-pengertian-gen.html#.XlsKdiH7Tcc]]
+
+Warna kuning mewakili gugus ''[[Nitrogen|https://en.wikipedia.org/wiki/Nitrogenous_base]]'' yang dinamakan [[Adenine (A)|https://en.wikipedia.org/wiki/Adenine]], [[Guanine (G)|https://en.wikipedia.org/wiki/Guanine]], [[Cytosin (C)|https://en.wikipedia.org/wiki/Cytosine]],  dan [[Thymin (T)|https://en.wikipedia.org/wiki/Thymine]]. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/75627425-9b18b880-5c02-11ea-97e5-7beb774079a7.png>|https://kamriantiramli.wordpress.com/2011/04/19/struktur-dna/]]
+
+Struktur ''C'' dan ''T'' yang berbentuk hexagon dibangun dengan ''[[6|enam (6)]]'' ikatan:
+
+<table>
+<tr><td>[[<img src=https://user-images.githubusercontent.com/36441664/75627356-fac29400-5c01-11ea-9502-6da84f8966ba.png>|https://en.wikipedia.org/wiki/Cytosine]]</td><td>[[<img src=https://user-images.githubusercontent.com/36441664/75627361-001fde80-5c02-11ea-8e0a-e6cf1f480265.png>|https://en.wikipedia.org/wiki/Thymine]]</td></tr>
+</table>
+
+Struktur ''A'' dan ''G'' dengan bentuk gabungan hexagon dan segilima dibangun dengan ''[[9|sembilan (9)]]'' ikatan:
+
+<table>
+<tr><td>[[<img src=https://user-images.githubusercontent.com/36441664/75627334-c353e780-5c01-11ea-864c-ea4c50525394.png>|https://en.wikipedia.org/wiki/Adenine]]</td><td>[[<img src=https://user-images.githubusercontent.com/36441664/75627348-e7afc400-5c01-11ea-94be-c536e4becedc.png>|https://en.wikipedia.org/wiki/Guanine]]</td></tr>
+</table>
+
+Warna merah mewakili gugus yang dinamakan polinukletida. Strukturnya dibangun dengan kombinasi gula dengan ''[[5|lima (5)]]'' ikatan berbentuk segilima dan fosfat dengan ''[[1|satu (1)]]'' grup ikatan tanpa bentuk khusus.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/75627553-b7692500-5c03-11ea-8b1b-5a04d76a3931.png>|https://fikrikamal.com/struktur-dna/]]
+
+Semua gugus ini membentuk ''Sistem DNA'' masing² dalam konfigurasi ''[[4|empat (4)]]'' pasang dengan struktur utama ''[[3|tiga (3)]]'' layar hexagon:
+```
+Bases (yellow) :
+60 = 9 x 4 + 6 x 4 = 36 + 24
+
+Sugar (red):
+48 = 8 x 5 + 8 x 1 = 40 + 8
+
+Sistem (center layers hexagon):
+114 = 6 + 48 + 60
+```
+
+Jumlahnya ''[[114]]'' cocok dengan angka kunci ketiga..<br>
+Selanjutnya kita sebut saja formasi ini sebagai ''[[Method|formasi 1-1-4]]''
+
+Anda lihat ''[[Method|formasi 1-1-4]]'' pada kombinasi ini dibentuk dari gabungan angka ''[[48]]'' dan ''[[60]]'' dengan angka ''[[6|enam (6)]]'' yang disini berfungsi secara unit hexagon sebagai pengatur dan penyimpan informasi genetik dari semua proses.
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote><b>The number 4 multiplies itself trough the system as a Equilateral Triangles</b>. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions (Red: illustrated by a triangle covering number 4).</blockquote>''
+''<blockquote><b>The number 6 multiplies itself trough the system as a straight line.</b> It bounces back and forth between 6 and 12 (Red: illustrated by a straight line).</blockquote>''
+
+Disini Anda bisa melihat bahwa angka ''[[4|empat (4)]]'' disebar dalam bentuk sebagai segitiga yang pada proses di atas ini dibentuk secara keseluruhan dengan ''[[Method|formasi 1-1-4]]''.
+
+Sampai disini kita sudah menentukan metoda untuk kunci ketiga yaitu '''''[[114]]'''''.
+
+====Matriks====
+* [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
+
+<br>Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari ''[[Trace|formasi 1-5-7]]''. 
+
+[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png width=200>]]
+
+```
+7:Primes(142857)
+14 x 2 = 28
+28 x 2 + 1 = 28 + 29 = 57
+```
+Jadi dalam proses [[Programming#implementasi|pemrograman]] ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75158789-78415c80-5749-11ea-9870-7e93b49367f0.png width=400>]]
+
+Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
+
+```
+1
+└── 1 + 6 = 7
+--
+7
+└── 7 + 6 = 13
+            └── 1 + 3 = 4
+139
+└── 1 + 3 + 9 = 13
+                └── 1 + 3 = 4
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72902246-b2d86380-3d5d-11ea-9c49-ceafdaf7b938.jpg width=500>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
+
+[[19#khusus|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
+
+Sampai disini kita sudah menentukan metoda untuk kunci keempat yaitu '''''[[285]]'''''.
+
+===Interaksi===
+* [[The Mystery of The Tesla Hoax|https://www.conquermaths.com/news/post/index/395/The-Mystery-of-The-Tesla-Hoax]]
+* [[Why did Tesla say that 3,6,9 was the key to the universe?|https://blog.world-mysteries.com/science/why-did-tesla-say-that-369-was-the-key-to-the-universe/]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73923132-f05ff380-48fc-11ea-8b98-a6a3a727f26e.png>]]
+
+Seperti yang telah Anda ikuti, untuk mendapatkan angka terakhir yaitu: ''[[50]]'' maka urutannya adalah dengan cara berikut:
+# untuk isi ''[[50]]'' maka angka ''[[5]]'' dan ''[[10]]'' harus sudah masuk. 
+# untuk isi ''[[10]]'' maka angka ''[[200]]'' harus sudah masuk.
+# untuk isi ''[[200]]'' maka angka ''[[40]]'' harus sudah masuk
+# untuk isi ''[[40]]'' maka angka ''[[8]]'' harus sudah masuk
+# untuk isi ''[[8]]'' maka angka ''[[30]]'' harus sudah masuk.
+# untuk isi ''[[30]]'' maka angka ''[[1]]'' dan ''[[60]]'' harus sudah masuk.
+# untuk isi ''[[60]]'' maka angka ''[[2]]'' harus sudah masuk.
+
+Dengan urutan di atas maka secara keseluruhan semua kotak sudah terisi dengan semua angka:
+
+```
+1, 2, 5, 8, 10, 30, 40, 50, 60, dan 200
+```
+
+Jadi Anda dapat mencatat bahwa urutan awal nya adalah dari angka ''[[2|dua (2)]]'' dan berakhir di angka ''[[50|limapuluh (50)]]''.
+
+Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.m.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[786]]'' kali cara.
+
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
+Dengan adanya angka ini juga angka ''[[200]]'' diantara kotak itu indikasi bahwa dalam semua siklus maka sistem yang digunakan bukan berbasis ''[[100]]'' melainkan ''[[1000]]'' atau 10³.
+
+<br>Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
+
+Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
+
+Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[1000]]'' dengan ''[[50]]'' yaitu ''950'' yang jika dibagi dengan ''[[50]]'' maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
+
+Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama.
+
+Untuk validasinya maka kita perlu mengambil suatu konstanta. Dari sekian banyak konstanta maka ada [[3|tiga (3)]] yang sering diambil untuk membuktikan suatu perhitungan seperti digambarkan berikut ini:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png width=500>|https://www.primesdemystified.com/#factorization]]
+
+Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang dengan digit bisa mencapai trilyunan jumlahnya.
+
+Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubungkan antara ''[[e dan π|https://id.m.wikipedia.org/wiki/Identitas_Euler]]'' memakai bilangan imajiner. 
+
+'''''e<sup>iπ</sup> = 1'''''
+
+Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
+
+[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
+
+Anda akan temukan angka ''[[71]]'' pada ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[1729|ke-1729]]''.
+
+```
+Euleur's Numbers:
+10 digit unrepeated 
+from 1729th = 0719425863
+```
+
+Namun bilangan ini dimulai dengan angka ''[[0|nol (0)]]'' yang bisa jadi suatu tanda bahwa jika ingin kita teruskan kotak bilangan setelah siklus pertama yang kita dapatkan di atas maka kita akan berurusan dengan sejumlah bilangan tak terhingga.
+
+Dengan 2 juta digit ''Angka Euler'' ditemukan deret yang semula berjarak ''[[1729]]'' (''[[Trace|formasi 1-5-7]]'') akan makin melebar untuk kemudian menjadi konstant dengan jarak bilangan sekitar ''[[2755]]'' (''[[Model|formasi 2-8-5]]'').
+
+Yang menarik, jika kita cek pada deret angka ''pilar'' di atas, sistem bilangan primanya ada di batas angka ''[[41]]'', dijumlahkan dengan ''[[14]]'' muncul angka ''[[55]]'' yang entah kebetulan atau tidak, ada di angka ''[[2755]]'' ini.
+
+Dengan demikian transformasi dari ''[[Trace|formasi 1-5-7]]'' ke ''[[Model|formasi 2-8-5]]'' itu tidak lain adalah ''[[27#shape|algoritma semut]]''.
+
+[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75095873-07c10100-55cc-11ea-95d9-61fa9d264898.png>]]
+
+Bagaimana dengan [[Angka π|https://id.m.wikipedia.org/wiki/Pi]]? 
+
+''Angka π'' adalah keliling lingkaran dengan radius = 1, diawali dengan ''[[3|tiga (3)]]''. 
+
+Bilangannya sangat acak. Rumus hitung π= 22/7 atau π = 335/113 hanyalah pendekatan, dan sampai saat ini belum ada ditemukan rumus yang memuaskan.
+
+Namun beberapa ilmuwan telah membuktikan bahwa di atas bit ke-kuadriliun (ke-10<sup>15</sup>)π yang lagi² ada angka ''[[5|lima (5)]]'' nya, hasilnya adalah ''[[0|nol (0)]]''. Ada yang bahkan memakai ''[[seribu komputer dan 23 hari|https://id.wikipedia.org/wiki/Pi#Algoritme_keran]]'' untuk menyelesaikannya! 
+
+Pada ''Angka π'' ternyata fenomena ''[[10|sepuluh (10)]]'' angka tak berulang juga terjadi dengan jarak yang sama yaitu ''[[2755]]'' (''[[Model|formasi 2-8-5]]''). Bahkan lebih presisi lagi daripada ''Angka Euler''.
+
+Hal ini mengindikasikan bahwa formula untuk mencapai formasi yang persis dari bentuk suatu lingkaran bisa jadi tidak akan pernah dapat ditembus oleh akal manusia. 
+
+Mungkin hanya ''[[27#shape|algoritma semut]]'' yang bisa mencapainya.
+
+[[1729#program|<img src=https://user-images.githubusercontent.com/36441664/75088485-50eb6380-5580-11ea-9d9f-bae987493dda.png>]]
+
+Coba kita jumlahkan angka ini:
+```
+2 + 7 + 5 + 5 = 19
+1 + 9 = 10 
+1 + 0 = 1
+```
+Dari transformasi ini kita dapat duga bahwa sistem bilangan yang tak berhingga ini memiliki tendensi menuju posisi satu dan kembali ke formasi yang sama seperti kotak batas ''[[19]]''.
+
+''<blockquote>1 or 19 is the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
+''<blockquote>All other exception are multiplies of 5 and 7 or 13 and 19. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
+
+====Internal====
+* [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
+* [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
+
+Sekarang Anda tentu bertanya bagaimana dengan ''Angka Φ''?
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=300>]]
+
+''Angka Φ'' atau ''[[Bilangan Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]'' dari deret itu adalah : 
+```
+0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, ...
+```
+
+Sedangkan hasil pembagiannya, bernilai sama setelah angka ke-13 :
+```
+233/144 = 1,618
+377/233 = 1,618
+610/377 = 1,618
+987/610 = 1,618..dst
+```
+
+Karena sistem bilangan siklus kedua yang tak terhingga adalah sama seperti formasi angka batas yaitu ''[[19|sembilanbelas (19)]]'' maka untuk menjawabnya kita batasi sistem kita hanya sampai kotak ''[[19|ke-19]]'':
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+-=--+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+
+Yang menarik adalah kotak ke-8 sampai -13 mirip kotak ke-14 sampai -19.
+
+Jumlah kotak dari kedua formasi ini adalah sama yaitu  ''[[6|enam (6)]]''. 
+
+Seperti berpasangan.
+
+Jika dihitung formasi kotak nya adalah ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' ke ''[[6|enam (6)]]'' dan ke ''[[6|enam (6)]]'' dimana kedua enam nya saling berpasangan sehingga jumlahnya ada ''[[12|duabelas (12)]]''.
+
+Kesimpulannya angka ''[[4|empat (4)]]'' membuat transformasi ''[[3|tiga (3)]]'' ke ''[[12|duabelas (12)]]''.  Dimana ''[[12|duabelas (12)]]'' adalah ''[[3|tiga (3)]]'' dikali ''[[4|empat (4)]]''. Jadi bentuk formasinya adalah formasi ''3-4-12''.
+
+Fenomena ini mirip dengan [[Reaksi berantai polimerase|https://id.wikipedia.org/wiki/Reaksi_berantai_polimerase]] yaitu suatu metode ''[[Replikasi DNA|https://id.wikipedia.org/wiki/Replikasi_DNA]]'' secara enzimatik tanpa menggunakan organisme untuk melipatgandakan secara eksponensial suatu sekuen nukleotida tertentu dengan cara in vitro yang membentuk ''[[Artifacts|formasi 2-4-8]]''. 
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=300>]]
+
+Dengan demikian kita bagi ''[[19|sembilanbelas (19)]]'' kotak kita ini dalam dua kelompok:
+
+'''''X<sub>1</sub> + .. + X<sub>7</sub>'''''<br>
+'''''X<sub>8</sub> + .. + X<sub>13</sub> + X<sub>14</sub> + .. + X<sub>19</sub>'''''
+
+Sekarang kita hitung kelompok pertama:
+
+'''''X<sub>1</sub> + .. + X<sub>7</sub>'''''<br>
+```
+2 + 60 + 40 + 1 + 30 + 30 + 5
+66 + 102 =
+168
+```
+
+Kemudian kita hitung kelompok kedua:
+
+'''''X<sub>8</sub> + .. + X<sub>13</sub> + X<sub>14</sub> + .. + X<sub>19</sub>'''''
+```
+31 + 31 + 208 + 208 + 40 + 10 + 50 + 40 =
+31 + 248 + 10 + 31 + 248 + 50 =
+279 + 10 + 279 + 50
+289 + 329 = 
+618
+```
+
+Angka ''[[168]]'' pada hakikatnya adalah jumlah bilangan prima antara ''[[1]]'' dan ''[[1000]]''
+
+Disini dia seperti cermin dari ''[[Artifacts|formasi 2-4-8]]'' terhadap ''[[faktorisasi|https://www.primesdemystified.com/countingprimes.html]]'' dari formasi ''[[7|angka 7]]'' yang merupakan representasi bilangan sampai tak berhingga ke formasi ''[[8|angka 8]]'' yang membentuk ''[[618|formasi 618]]''. 
+```
+π(1,000) = 168
+π(2099) = 317
+π(89²) = 1000
+π(10,000) = 1229
+
+89² = 7921
+Index #7921 = 2113
+(89 * 8/30 + 1) * (89 + 1)/2 = 1113
+2113 - 1113 = 1000
+```
+Jadi ini identik dengan transformasi ''[[Trace|formasi 1-5-7]]'' yaitu ''[[1729]]'' ke ''[[Model|formasi 2-8-5]]'' yaitu ''[[2755]]'' dari formasi ''[[7|angka (7)]]''. Bedanya disini yang terjadi bukan ''[[27#shape|algoritma semut]]'' melainkan ''[[Channel#skema|skema jaring laba²]]'' 
+
+<br>Laba² dalam membuat sarang setelah pondasinya selesai dia mengikat jaring sarang tidak berputar secara acak melainkan bergerak spiral seperti ''[[9|angka (9)]]'' yang pada akhirnya akan menuju bentuk yang mendekati bentuk sebuah lingkaran.
+
+Dengan kata lain ''Angka Φ'' sampai kapanpun tidak akan dapat mencapai formasi penuh dari sebuah lingkaran. Sama seperti halnya laba² yang mengikat jaring, akhirnya akan berhenti dan membiarkannya terputus pada ujungnya.
+
+<br>[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png width=300>]]
+
+Lalu apa korelasinya dengan Angka ''Fibonacci'?
+
+Baik angka ''[[168]]'' maupun ''[[618]]'' bukan angka Fibonacci.
+
+Angka Fibonacci yang terdekat dengan ''[[618]]'' adalah ''[[610]]'':
+
+```
+168 » 618
+618 = 610 + 8
+619 = 114th prime
+114 = 6 x 19
+```
+Disini berlaku formasi hexagon. 
+
+<br>Dengan demikian ''formasi 1-6-8'' ke ''formasi 6-1-8'' mengikuti transformasi dari  ''[[7|angka 7]]'' ke formasi ''[[8|angka 8]]'' dan berujung di formasi ''[[6|angka 6]]'':
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
+
+''[[Replikasi DNA|https://id.wikipedia.org/wiki/Replikasi_DNA]]'' dengan reaksi berantai ''[[Artifacts|formasi 2-4-8]]'' akan menuju bilangan tak berhingga. 
+
+Namun dengan formasi hexagon dan sifat angka ''[[19|sembilanbelas (19)]]'' sebagai pembatas maka ratio nya terhadap sistem secara keseluruhan akan selalu konstan.
+
+Sekarang kita hitung berapa ratio ini sebenarnya..
+
+Pada sistem kita ini ''[[Artifacts|formasi 2-4-8]]'' dari angka ''[[168]]'' direpresentasikan oleh angka ''[[618]]''.  
+
+Seperti sudah dijelaskan sebelumnya, sistem keseluruhan ada dalam lingkup angka ''[[1000]]'' atau 10³.
+
+Disini kita akan dapatkan ''Angka Φ'': 
+```
+618 / 1000  = 0,618
+1 / 0.618 = 1,618 (Golden Ratio)
+```
+Dan ratio ini akan berlaku secara sistemik pada ''Replikasi DNA'' baik untuk jumlah yang tak berhingga maupun satu ''[[DNA|https://en.wikipedia.org/wiki/DNA]]'' sekalipun:
+
+<br>[[168|<img src=https://user-images.githubusercontent.com/36441664/74458924-018c9f80-4ebd-11ea-8ca7-870883beaea3.png width=250>]]
+
+Sampai tahap ini kita sudah dapatkan validasi dari sistem yang kita hitung terhadap semua konstanta yang kita ambil.
+
+Sekarang kita gabungkan kedua angka ini:
+
+```
+layers 123 + layers 34 =
+618 + 168 = 
+786
+```
+
+Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal:
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
+Sampai disini kita sudah menentukan metoda untuk kunci kelima yaitu '''''[[786]]'''''.
+
+====Eksternal====
+* [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
+
+```
+1729
+│
+└── 1 + 7 + 2 + 9 = 19
+
+247
+│
+└── 2 + 4 + 7 = 13                    
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>|https://oeis.org/A003215]]
+```
+13
+│
+└── 1 + 3 = 4                    
+
+19
+│
+└── 1 + 9 = 10
+            └── 1 + 0 = 1
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>|https://oeis.org/A003215]]
+
+```
+7
+7 = 7
+
+139
+1 + 3 + 9 = 13 » 4
+
+1729
+7 = 7
+2 + 9 = 11
+7 + 11 + 13 = 31 »  4
+1 + 7 + 2 + 9 = 19 » 1
+7 + 1 + 4 + 4 + 1 + 1 + 1 = 19 » 1
+
+72 + 19 = 91
+1729 = 19 x 91
+└── »  1 = 1 x 1
+```
+Seperti halnya angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' yang memiliki siklus periodik maka angka ''[[23|duapuluhtiga (23)]]'' adalah juga ''[[angka siklus|https://en.m.wikipedia.org/wiki/Transposable_integer]]'' bedanya siklus nya adalah ''[[22|duapuluhdua (22)]]'' periodik.
+
+```
+1/23 = 0.0434782608695652173913 (22 periodik) 
+1/299 » LCM (6,22) = 66
+299 = 13 x 23
+```
+Algoritma ini dapat dijumpai pada ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yaitu struktur di dalam sel berupa deret panjang molekul yang terdiri dari satu molekul ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'' dan berbagai protein terkait yang merupakan informasi genetik suatu organisme.
+
+<br>Pada tahun 1955, [[Joe Hin Tjio|https://id.wikipedia.org/wiki/Joe_Hin_Tjio]], seorang ilmuwan Amerika kelahiran Indonesia berhasil membuktikan bahwa kromosom manusia terdiri dari ''[[23]]'' pasang, bukan 24 pasang seperti yang diyakini para ahli genetika sejak lama.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=400>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=300>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459606-2c2b2800-4ebe-11ea-99fe-586190ab5031.png width=600>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74587130-56e1c180-5021-11ea-8bb3-a4060cc80eaa.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74587061-79bfa600-5020-11ea-920e-90aef70a561c.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74587067-90fe9380-5020-11ea-8969-ecb0d6850ab3.png>|https://perceivebelieve.tumblr.com/post/150675559031/an-analysis-of-the-prime-number-cross-and-its/amp]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=400>|https://www.primesdemystified.com/twinprimes.html]]
+
+[[157|<img src=https://user-images.githubusercontent.com/36441664/74556668-28b4a100-4f91-11ea-960f-dfc804f76e8a.png>]]
+
+Berikutnya kita lihat lagi ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, ada kalimat bahwa angka ''[[6|enam (6)]]'' berupa garis lurus:  
+
+''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
+''<blockquote>The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12.</blockquote>''
+
+[[157|<img src=https://user-images.githubusercontent.com/36441664/74586390-8a205280-5019-11ea-92b6-f9ef8fe634b4.png>]]
+
+```
+6:Primes(124875)
+12 = 4 + 8 = 7 + 5
+```
+
+Keseimbangan ini dapat dijumpai pada ''Magic Hexagon''. Anda bisa lihat bahwa angka ''[[5|lima (5)]]'' akan selalu berada di tengah, dimana pada lingkaran tengah terdapat putaran angka yang mengapit angka ''[[6|enam]]'': 5-7, 2-4-8, 1-6-8, 1,5-7.
+
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=400>]]
+
+Formasi 1-6-8 dan ''[[Artifacts|formasi 2-4-8]]'' yang sekaligus merepresentasikan angka ''[[168]]'' dan ''[[248]]'' sudah kita bahas sebelumnya, tersisa satu putaran lagi yaitu putaran 1,5-7. Dan dia adalah juga satu²nya yang belum terbahas:
+```
+786 Terms:
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+
+5-7:Terms » 139
+2-4-8:Terms » 786
+8-7:Terms » 8/7 = 1.14285... 114 & 285
+1-5-7:Terms » ?
+```
+Pada kromosom kode XY dan XX ada pada urutan kromosom ke [[23]], jika Anda jumlahkan [[2]] plus [[3]] maka akar digitalnya adalah angka [[5|lima (5)]] dan angka ini di setiap pembahasan selalu berhubungan dengan angka [[7|tujuh (7)]]. 
+
+<br>Kedua angka²: [[5|lima (5)]] dan [[7|tujuh (7)]] ini ada pada putaran 1,5-7, jadi seharusnya angka '''''[[157]]''''' memiliki makna tersendiri. Coba Anda simak persamaan berikut:
+
+```
+R = XY + XX
+XY = XX + f(X)
+R = XX + f(X) + XX
+
+f(X) » (1-5-7) » 157
+Formasi (2-4-8) » 786 = XX 
+Formasi (1-5-7) » R
+```
+
+[[248|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=300>]]
+```
+3 » (5-7): 139
+7 » (8-7): 114 + 285 = 399
+13 » (2-4-8): 139 + 248 + 399 = 786
+19 » (1-5-7): 786 + 157 + 786 = 1729
+```
+
+[[1729|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
+Sampai disini kita sudah menentukan metoda untuk kunci terakhir yaitu '''''[[157]]''''' dan '''''[[1729]]'''''.
+
+Dengan demikian konsep ini lengkap untuk bisa masuk ke ''[[Programming#implementasi|pemrograman]]''.
+
 ==Pengembangan==
 * [[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/questions/15082/what-does-5-and-3-mean-in-dna-and-rna-strands]]
 * [[What does prime stands for 5'-3' in DNA? What is the purpose of using a dash ( ' )?|https://www.quora.com/What-does-prime-stands-for-5-3-in-DNA-What-is-the-purpose-of-using-a-dash-What-does-this-dash-represent]]
