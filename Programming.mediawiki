@@ -500,10 +500,6 @@ Sebelum itu terjadi maka sistem melewati formasi angka ''[[10|sepuluh (10)]]'' y
 
 Disini terjadi proses regenerasi yang terkait dengan angka  ''[[1|satu (1)]]'',''[[2|dua (2)]]'', ''[[3|tiga (3)]]'', dan ''[[4|empat (4)]]'' sehingga beralih ke formasi angka ''[[5|lima (5)]]''. 
 
-[[7|<img src=https://user-images.githubusercontent.com/36441664/74087068-9b1e1080-4abb-11ea-8f29-d831c0890334.png width=160>]]
-
-Angka kunci yang muncul adalah gabungan semua angka yang memegang peranan dalam proses yaitu angka ''[[28]]'' dengan angka ''[[5|lima (5)]]'' atau '''''[[285]]''''':
-
 ```
 7, 11, 13, 19, 23
                └── 2 + 3 = 5
@@ -515,13 +511,15 @@ Angka kunci yang muncul adalah gabungan semua angka yang memegang peranan dalam 
 
 [[28|<img src=https://user-images.githubusercontent.com/36441664/74991882-e4863c80-5479-11ea-9dfc-f00822fe952d.png width=500>]]
 
+Angka kunci yang muncul adalah gabungan semua angka yang memegang peranan dalam proses yaitu angka ''[[28]]'' dengan angka ''[[5|lima (5)]]'' atau '''''[[285]]''''':
+
 Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[114]]'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''[[7|P7:142857]]'' dikalikan dengan angka ''[[8|delapan (8)]]'':
 ```
 142857 x 8 = 1142856
              114:285
 ```
 
-Setelah ''[[19]]'' maka satu siklus formasi yang dibangun dari angka ''[[6]]'', ''[[7]]'', ''[[8]]'', ''[[9]]'', dan ''[[10]]''seperti diuraikan di atas selesai dilakukan. 
+Setelah ''[[19]]'' maka satu siklus formasi yang dibangun dari angka ''[[6]]'', ''[[7]]'', ''[[8]]'', ''[[9]]'', dan ''[[10]]'' seperti diuraikan di atas selesai dilakukan. 
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[285]]'' ini pada ''[[Programming#matriks|bagian terpisah]]''. 
 
