@@ -17,6 +17,43 @@ __TOC__
 
 
 ====Khusus====
+Urutan yang muncul pada perkalian dari angka ''[[2|dua (2)]]''
+```
+1 ... 1
+2 ... 2
+4 ... 4
+8 ... 8
+7 ... 16 ... 1 + 6
+5 ... 32 ... 3 + 5
+--
+1 ... 64 ... 6 + 4 = 10 ... 1 + 0
+2 ... 128 ... 1 + 2 + 8 = 11 ... 1 + 1
+4 ... 256 ... 2 + 5 + 6 = 13 ... 1 + 4
+8 ... 512 ... 5 + 1 + 2
+7 ....1024 ... 1 + 0 + 2 + 4 = 7
+5 ....2048 ... 2 + 0 + 4 + 8 = 14 ... 1 + 4
+
+(124875) emerges!
+...and this pattern repeats to INFINITY!
+
+```
+
+Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
+```
+0.5 = 1 / 2
+0.25 = 0.5 / 2
+0.125 = 0.25 / 2
+0.0625 = 0.125 / 2
+0.03125 = 0.0625 / 2
+0.015625 = 0.03125 / 2
+--
+
+(157842) emerges!
+...and this pattern repeats to INFINITY!
+```
+
+
+
 ===Node===
 ====Shape====
 [[<img src=https://user-images.githubusercontent.com/36441664/72920854-bfb87f80-3d7c-11ea-947f-1ee15af3a944.jpg width=400>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
