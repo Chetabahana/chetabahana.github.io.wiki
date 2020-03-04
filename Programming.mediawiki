@@ -225,14 +225,6 @@ Jika kita telusuri korelasi di antara ke ''[[6|enam (6)]]'' bilangan ini akan te
 
 Dalam dunia matematik pasangan bilangan seperti ini disebut dengan ''[[bilangan prima kembar|https://en.wikipedia.org/wiki/Twin_prime]]'' yaitu bilangan prima yang berbeda dari yang lain oleh dua bilangan prima. 
 
-Biasanya pasangan (2, 3) tidak dianggap sebagai pasangan ''bilangan prima kembar''. Karena 2 adalah satu-satunya bilangan prima genap dan juga angka selisih keduanya adalah ''[[1|satu (1)]]'' bukan ''[[2|dua (2)]]''.
-
-Beberapa [[pasangan utama kembar|https://oeis.org/A077800]] adalah:
-```
-OEIS: A077800
-(3, 5), (5, 7), (11, 13), (17, 19), (29, 31), (41, 43), (59, 61), (71, 73), (101, 103)..
-```
-
 [[<img src=https://user-images.githubusercontent.com/36441664/73946420-7cd3db80-4928-11ea-8cdf-1859c18a6c94.png width=300>|https://en.wikipedia.org/wiki/Twin_prime]]
 
 Oleh karenanya keenam bilangan prima yang kita ambil sebagai [[Programming#implementasi|patokan proses pemrograman]] mempunyai karakter seperti berikut:
@@ -241,14 +233,7 @@ Oleh karenanya keenam bilangan prima yang kita ambil sebagai [[Programming#imple
 # masing² pasangan mempunyai selisih angka ''[[2|dua (2)]]'',
 # kesemuanya merupakan bilangan prima kembar, jadi macam jenis bilangannya adalah ''[[1|satu (1)]]''
 
-Dengan demikian unsur sifat dari angka ''[[6|enam (6)]]'' yang merupakan hasil baik penjumlahkan maupun perkalian dari ''[[3|tiga (3)]]'' bilangan yaitu ''[[1]]'', ''[[2]]'', dan ''[[3]]'' terpenuhi:<br><br>
-
-```
-1 x 2 x 3 = 6
-            └── 1 + 2 + 3
-
-```
-Jadi semua formasi dari distribusi dari angka² itu secara sistem didominasi oleh angka ''[[6|enam (6)]]'' dia seolah seperti berlaku ada terus menerus dan menempuh keseluruhan sistem secara kostan.
+Jadi semua formasi dari distribusi dari angka² itu secara sistem didominasi oleh formasi dari angka ''[[6|enam (6)]]'' dia seolah seperti berlaku terus menerus secara kostan.
 
 <br>Berikutnya saya ingin mengajak Anda untuk menyimak sebuah gambar berupa peta yaitu tentang suatu hubungan dari angka².
 
