@@ -11,3 +11,192 @@ Setiap project merupakan pengembangan program yang dikelola kedalam ''[[reposito
 GitHub Project (Title) => 1 Subject
 Pinned Repository (6 Repos) => 6 Project
 ```
+===Skema===
+* [[An Introduction to Hexagonal Geometry|https://hexnet.org/content/hexagonal-geometry]]
+
+Sesuai dengan tujuan suatu proses [[Programming#implementasi|pemrograman]] maka apapun bentuk dari setiap project dapat dipastikan semuanya hanya terdiri dari ''[[2|dua (2)]]'' jenis proses saja yaitu proses ''[[internal|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Internal]]'' dan ''[[external|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Eksternal]]''. 
+
+<br>[[Mind map|https://id.wikipedia.org/wiki/Pemetaan_pikiran]] adalah diagram yang digunakan untuk mengatur informasi secara visual. Dalam pemetaan jumlah turunan untuk setiap bagian akan berlaku sama yaitu ''[[2|dua (2)]]'' sub:
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
+
+Bila Anda sematkan ke ''[[6|enam (6)]]'' projek tersebut sesuai konfigurasi ini maka secara total akan didapat jumlah bagian² dari strukturnya seperti berikut:
+
+```
+Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
+∑Main = 1 Subject + ∑Ideas = 1 + 6 = 7
+∑Term = ∑Main + ∑Subs = 7 + 12 = 19
+```
+
+Pada dasarnya suatu [[Programming#implementasi|proses pemrograman]] dibuat sebagai solusi untuk mengelola situasi yang berulang dengan proses secara berurutan. 
+
+Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka polanya akan terbentuk secara ''[[hexagonal|https://en.wikipedia.org/wiki/Hexagon]]'' seperti gambar berikut:
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+
+Pola ini dikenal dengan istilah ''[[6#shape|centered hexagonal]]'' dimana subject berlaku sebagai pola yang terpusat dan merupakan bagian inti dari keseluruhan prosesnya:
+
+Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian sebelumnya.
+
+Oleh karenanya kita akan langsung membahas lebih lanjut tentang karakter dari pola ini. 
+
+====Pola====
+* [[Mathematics amazing number 1729|https://id.scribd.com/document/393849441/Mathematics-amazing-number-1729]]
+* [[Numbers from 1 to 1729 Written in Terms of 1729-1729|https://www.researchgate.net/publication/316997853_Numbers_from_1_to_1729_Written_in_Terms_of_1729-1729]]
+
+Sifat khusus dari angka ''[[6#skema|enam (6)]]'' yang tidak dimiliki angka lainnya adalah dia merupakan hasil dari baik penjumlahan maupun perkalian dari ''[[3|tiga (3)]]'' angka yang berurut ([[consecutive positif number|https://simple.wikipedia.org/wiki/Consecutive_integer]]):<br><br>
+
+```
+6 = 1 x 2 x 3 = 1 + 2 + 3
+```
+
+Dengan menggunakan sifat istimewa ini maka kita dapat membagi apapun bentuk dari ''[[Programming#skema|hexagonal]]'' dalam ''[[3|tiga (3)]]'' layar:
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+
+Penjumlahan node pada masing² layar akan menghasilkan ''[[3|tiga (3)]]'' angka yang kesemuanya merupakan ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]'':
+
+```
+Layer1 => 1 + 6 = 7
+Layer2 => 7 + 6 = 13 
+Layer3 => 13 + 6 = 19
+```
+
+Perkalian tiga bilangan ini akan menghasilkan angka '''''[[1729#skema|1729]]''''':
+```
+7
+13
+19
+---- x
+1729 = ∑Nodes
+```
+
+Karena ''[[7]]'', ''[[13]]'', dan ''[[19]]'' kesemuanya merupakan ''[[bilangan prima|https://id.wikipedia.org/wiki/Bilangan_prima]]'' maka  faktor dari angka ini hanyalah ''[[3|tiga (3)]]'' angka tersebut:
+
+[[1729#skema|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
+Angka ''[[1729]]'' ini ternyata juga memiliki keistimewaan khusus tersendiri. 
+
+Dia dikenal dengan istilah ''[[Hardy–Ramanujan number|https://en.wikipedia.org/wiki/1729_(number)]]'' yang merupakan angka terkecil dari penjumlahan terhadap ''[[2|dua (2)]]'' jenis kubus yang berbeda:
+
+```
+1729 = 1 + 1728 = 1³ + 12³
+1729 = 1000 + 729 = 10³ + 9³
+```
+
+Keistimewaan dari angka ''[[1729]]'' ini pertama kali dikemukakan pada tahun 1918 di Inggris oleh ''[[1729#umum|Srinivasa Ramanujan]]'', seorang otodidak jenius di bidang matematik asal India yang juga menemukan keistimewaan angka ''[[139]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72899200-11024800-3d58-11ea-93ed-1093fc73659d.jpg>|https://www.quora.com/What-are-some-amazing-coincidences-in-mathematics/answer/Shreyans-Nahata-3]]
+
+Penemuan keistimewaan baik dari angka ''[[1729]]'' maupun angka ''[[139]]'' ini telah menjadi hal yang paling menarik di bidang matematik dengan jumlah pemilih terbanyak di ''[[Quora|https://www.quora.com/What-are-some-amazing-coincidences-in-mathematics]]'' dan masih terus bertahan sampai saat ini. 
+
+Mungkin diantara Anda ada yang bertanya: apakah ada hubungan matematis pada kedua angka ini? Jawabannya tidak ada karena masing² ditemukan dengan maksud dan tujuan yang berbeda. 
+
+Namun coba kita telaah angka kubus dari ''[[1729]]'' ini lebih lanjut:
+```
+1729 = 1 + 1728 = 1³ + 12³ 
+                  └── 1 + 12 = 13
+
+1729 = 1000 + 729 = 10³ + 9³ 
+                    └── 10 + 9 = 19
+```
+
+Angka ''[[13]]'' dan ''[[19]]'' merupakan dua faktor dari ke-''[[3|tiga (3)]]'' faktor angka ''[[1729]]'' yaitu ''[[7]]'', ''[[13]]'' dan ''[[19]]'' seperti yang dijelaskan sebelumnya:
+
+Selain itu, angka ''[[13]]'' dan ''[[19]]'' tersebut adalah juga merupakan komposisi dari ''[[3|tiga (3)]]'' angka pada angka ''[[139]]'' yaitu: ''[[1|satu (1)]]'', ''[[3|tiga (3)]]'' dan ''[[9|sembilan (9)]]'':
+
+```
+13
+ 1|3
+19
+ 1|9
+139
+ 1|3|9
+```
+
+Dengan demikian dari ketiga faktor tadi tersisa ''[[1|satu (1)]]'' faktor saja yaitu angka ([[7|tujuh (7)]]).
+
+Jadi dalam kasus ini seolah² ''[[7|angka (7)]]'' bukan bagian dari konfigurasi matematik yang berasal dari ''[[6|angka enam (6)]]''. 
+
+Ada ''[[humor matematik|https://www.google.com/search?q=Why+6+iwas+affraid+of+7]]'' yang cukup dikenal seperti berikut ini:
+
+```
+Why was 6 afraid of 7?
+```
+
+[[6#umum|<img src=https://user-images.githubusercontent.com/36441664/73933687-8f8de680-490f-11ea-8446-2b040e8534f6.png width=350>]]
+
+Ini seperti humor biasa tapi mungkin ada juga benarnya. 
+
+Coba kita bagi suatu bilangan bulat dengan angka ''[[7]]'', contoh angka ''[[1|satu (1)]]'': 
+
+```
+1/7 = 0,142857142857142857..
+```
+
+atau  angka ''[[8|delapan (8)]]'':
+```
+8/7 = 1,142857142587142857..
+```
+atau dari angka yang umum digunakan sebagai rumus untuk mendekati bilangan ''[[pi|https://en.m.wikipedia.org/wiki/Pi]]'' yaitu angka 22:
+```
+22/7 = 3,142857142857142857..
+```
+
+Terlihat bahwa hasilnya tidak pernah habis dan merupakan bilangan berulang yang terdiri dari ''[[6|enam (6)]]'' angka yaitu ''[[1|satu (1)]]'', ''[[4|empat (4)]]'', ''[[2|dua (2)]]'', ''[[8|delapan (8)]]'', ''[[5|lima (5)]]'', dan ''[[7|tujuh (7)]]''.
+
+Selanjutnya kita sebut saja formasi ini sebagai '''''[[7|P7:Primes(142857)]]'''''.
+
+[[Programming#model|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
+
+Jadi seperti halnya ''[[6|angka enam (6)]]'' yang tidak menyertakan angka ''[[7|tujuh (7)]]'', maka angka ''[[7|tujuh (7)]]'' juga tidak pernah menyertakan ''[[6|angka enam (6)]]''.
+
+Selain ''[[6|angka enam (6)]]'' maka angka ''[[7|tujuh (7)]]'' juga tidak menyertakan angka ''[[3|tiga (3)]]'' dan ''[[9|sembilan (9)]]'' yang angkanya ada di bilangan '''''[[139]]'''''.
+
+Mengapa seperti itu?<br>
+Ada apa dengan bilangan² ini? 
+
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[139]]'' ini pada ''[[Programming#model|bagian terpisah]]''. 
+
+====Node====
+* [[Digital root|https://en.wikipedia.org/wiki/Digital_root]]
+* [[Prime Number Key (572481)|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
+
+Berdasarkan angka ''[[1729]]'' dari konfigurasi angka ''[[6|enam (6)]]'' seperti yang diuraikan di atas kita sudah dapatkan ''[[3|tiga (3)]]'' faktor penguraian yaitu ''[[7]]'', ''[[13]]'', ''[[19]]''.
+
+<br>Pertanyaan berikutnya adalah apakah kita hanya menggunakan ketiga faktor tersebut atau ada faktor angka lain yang akan kita butuhkan.
+```
+19, 13, 7, ..?
+7, 13, 19, ..?
+```
+
+Untuk menjawabnya maka kita perlu suatu metoda yang dapat menyederhanakan persoalan sehingga memudahkan dalam [[Programming#implementasi|proses pemrograman]] untuk mendapatkan solusi.
+
+Anda mungkin masih ingat ada beberapa bilangan yang jika habis dibagi oleh penjumlahan atau tambahkan angkanya maka bilangan itu merupakan faktor dari bilangan tersebut.
+
+Angka ''[[12]]'':<br>
+Tambahkan ''[[1]]'' dan ''[[2]]''<br>
+Karena 1 + 2 = 3 maka angka ''[[12|duabelas (12)]]'' akan habis dibagi ''[[3|tiga (3)]]''. 
+
+Atau angka ''[[24]]'':<br>
+Tambahkan ''[[2]]'' dan ''[[4]]''<br>
+Karena 2 + 4 = 6 dan ''[[6|enam (6)]]'' habis dibagi oleh angka ''[[3|tiga (3)]]'', maka angka ''[[24|duapuluhempat (24)]]'' juga akan habis dibagi ''[[3|tiga (3)]]''.
+
+Hal ini juga berlaku untuk bilangan yang penjumlahan dari angkanya adalah ''[[9|sembilan (9)]]'', karena angka ''[[9|sembilan (9)]]'' ini juga habis dibagi oleh angka ''[[3|tiga (3)]]''.
+
+Teori penyederhanaan seperti ini dikenal dalam dunia matematik sebagai ''[[digital root|https://en.wikipedia.org/wiki/Digital_root]]''.
+
+[[Programming#permutasi|<img src=https://user-images.githubusercontent.com/36441664/74062609-357d4600-4a21-11ea-8dff-a7b00d383a77.png width=400>]]
+
+Setelah ditelusuri dengan ''[[digital root|https://en.wikipedia.org/wiki/Digital_root]]'' distribusi bilangan prima ini ada di ''[[8#khusus|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]'') dalam ''[[8#khusus|cincin konsentris|]]'' dengan periode ''[[24|duapuluhempat (24)]]'' angka dimulai dari angka ''[[5|lima (5)]]''. 
+
+Formasi ini mengikuti formasi Primes (157248).
+
+Oleh karenanya kita tulis saja formasi oktaf ini sebagai '''''[[8#khusus|P8:Primes(157248)]]'''''.
+
+[[8#khusus|<img src=https://user-images.githubusercontent.com/36441664/75695293-6c6f1080-5cdc-11ea-9752-a4ab69756bbb.png width=400>]]
+
+Jadi angka kuncinya adalah gabungan angka ''[[24|duapuluhempat (24)]]'' dengan ''[[8#khusus|delapan (8)]]'' yaitu '''''[[248]]'''''.
+
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[248]]'' ini pada ''[[Programming#hirarki|bagian terpisah]]''. 
+
