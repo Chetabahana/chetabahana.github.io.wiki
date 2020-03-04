@@ -575,7 +575,7 @@ Untuk itu kita mulai dari perihal yang paling mendasar dari ''Sistem DNA''.
 
 DNA terbentuk oleh dua rantai polinukleotida. Kedua rantai polinukleotida tersebut memiliki orientasi yang saling berlawanan atau antiparalel, sehingga rantai DNA dimulai dari 3' ke 5' serta rantai pasangannya dimulai dari 5' ke 3'.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>|https://www.youtube.com/watch?v=tnbPy_LuC0Q]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>|https://www.youtube.com/watch?v=tnbPy_LuC0Q]]
 
 Pada sistem ''DNA'' hal ini dikenal dengan istilah ''[[Replication Fork|https://en.wikipedia.org/wiki/DNA_replication#Replication_fork]]'' yang sistemnya sendiri masih belum terpecahkan hingga kini:
 
@@ -592,8 +592,6 @@ Sekarang kita coba bedah lebih lanjut ''[[27#khusus|sistem 3’-5’]]'' pada se
 
 Kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol. 
 
-Jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
-
 ```
 Twin Primes:
 (5,7), (11,13), (17,19) = 5-7:Terms
@@ -602,12 +600,14 @@ Twin Primes:
 Pair Primes:
 (2, 3), (3, 5), (5, 7), (11, 13), (17, 19) = ?:Terms
 ```
-Sifat khusus dari ''[[6|angka enam (6)]]'':
+Kita mulai dari ''[[Programming#pola|pola centered hexagon]]'' yaitu terkait sifat khusus dari ''[[6|angka enam (6)]]'':<br><br>
 
 ```
 6 = 1 x 2 x 3 = 1 + 2 + 3
 ```
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+
+<br>Jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
 
 ```
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
@@ -617,7 +617,9 @@ Sifat khusus dari ''[[6|angka enam (6)]]'':
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
 ```
 
-Karena prosesnya cukup rumit maka saya bahas pada ''[[27#Khusus|bagian lain]]''. Anda bisa ikuti dimana hasil akhir setelah semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga (3)]]'' kotak setelah ''[[19]]'':
+Karena prosesnya cukup rumit maka saya bahas khusus pada ''[[27#Khusus|bagian tersendiri]]''.
+
+Anda bisa ikuti dimana hasil akhir setelah semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga (3)]]'' kotak setelah ''[[19|sembilanbelas (19)]]'' yaitu sampai kotak ke-''[[22|duapuluhdua (22)]]'':
 
 ```
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
@@ -1113,7 +1115,7 @@ Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal..
 
 Jadi apa makna dari formasi angka ''[[157]]'' disini?
 
-Karena formasi ini merupakan titik tengah dari replikasi maka formasi ini tidak lain adalah formasi dari: ''Replication Fork!''
+Karena formasi ini merupakan titik tengah dari replikasi maka formasi ini tidak lain adalah formasi dari: ''[[Programming#struktur|Replication Fork!]]''
 
 [[27#khusus|<img src=https://user-images.githubusercontent.com/36441664/75351925-7c9d7f00-58db-11ea-80f5-bf8e6e4138d1.png>|
 
