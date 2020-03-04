@@ -284,69 +284,6 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[114]
 * [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
 * [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]] & [[Greatest Common Factor|https://www.mathsisfun.com/greatest-common-factor.html]]
 
-Kita akan bahas lebih detil lagi tentang konsep ''[[Programming#konsep|bilangan prima kembar]]''.<br><br>
-
-Dalam kasus sederhana bilangan prima kembar dapat diformulasikan sebagai berikut: 
-
-# Bilangan tersebut bisa dituliskan <code>p</code> dan <code>p+2</code>.
-# Keduanya merupakan bilangan prima dan mempunyai selisih ''[[2|dua (2)]]''.
-# Angka ''[[5|lima (5)]]'' adalah satu-satunya prima yang dimiliki oleh dua pasangan.
-# Setiap pasangan utama kembar kecuali (''[[3]]'', ''[[5]]'') mengikuti rumus <code>(6n – 1, 6n + 1)</code>
-# Akibatnya, jumlah setiap pasangan bilangan (selain ''[[3]]'' dan ''[[5]]'') dapat habis dibagi ''[[12|duabelas (12)]]''.
-
-Dari formula ini tertera bahwa angka ''[[12|duabelas (12)]]'', dapat membagi habis suatu penjumlahan bilangan prima kembar. 
-
-<br>Jika kita korelasikan dengan keenam angka yang menjadi patokan maka angka ''[[12|duabelas (12)]]'' ini diapit oleh bilangan ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]''.
-
-Sekarang kita telusuri kasus yang lebih kompleks.
-
-Gambar di bawah ini menunjukan distribusi untuk angka dibawah 5611:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73706229-809a0f00-472a-11ea-8cb2-b60eb5afa0d1.png>|https://math.stackexchange.com/a/1735396]]
-
-Terlihat bahwa distribusinya acak dan makin berjarak seiring dengan pertambahan jumlah bilangan. Terkesan ada ketidak aturan dalam distribusinya. Hal ini tentu saja menimbulkan pertanyaan apakah sampai bilangan tak terhingga akan begitu seterusnya.
-
-Untuk menyederhanakan kasus bilangan yang besar, dalam dunia matematik semua bilangan dapat direpresentasikan dengan <code>log</code> atau ''[[logaritma|https://en.wikipedia.org/wiki/Logarithm]]'' yaitu kebalikan dari suatu perpangkatan. 
-
-Misal jika sebuah perpangkatan:
-
-'''a<sup>c</sup> = b'''
-
-maka dapat dinyatakan dalam logaritma sebagai:
-
-'''log<sub>a</sub> b = c'''
-
-contoh:
-
-'''2<sup>3</sup> = 8''' maka '''log<sub>2</sub> 8 = 3'''<br>
-'''10<sup>12</sup> = 1.000.000.000.000''' maka '''log<sub>10</sub> 1.000.000.000.000 = 12'''
-
-Dengan bantuan komputer distribusi bilangan prima dapat dilihat sampai 10<sup>15</sup> seperti ini:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73707639-c2c54f80-472e-11ea-9c16-c059df73ba2b.png width=700>|https://www.mdpi.com/2073-8994/11/6/775/htm]]
-
-Terlihat bahwasanya distribusi secara acak akan berangsur teratur mulai 10 pangkat diatas ''[[4|empat (4)]]'' atau 10.000. Untuk pangkat diatas ''[[12|duabelas (12)]]'' atau bernilai satu trilyun ke atas maka kepadatan distribusi akan menuju tetap atau konstan.
-
-Berikutnya kita lihat lagi ''[[12#khusus|peta composite & prime]]''.<br>
-Entah kebetulan atau tidak, ada begitu banyak korelasi dengan angka ''[[12|duabelas (12)]]'':  
-
-''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
-''<blockquote>The number 4 multiplies itself trough the system as a Equilateral Triangles. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions.</blockquote>''
-''<blockquote>The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12.</blockquote>''
-''<blockquote>Exception to the prime position occur when prime interact with each other. The first exception (25) to the prime position is when 5 multiplies by itself or is squared. The second exception (35) is 5 interracting with 7. All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.</blockquote>''
-
-Hal ini sekaligus juga menunjukkan bahwa distribusi bilangan² prima yang mulanya acak yang kemudian menjadi konstan ini dapat [[Programming#implementasi|direpresentasikan]] dengan bilangan prima kembar ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]'' yang mengapit angka ''[[12|duabelas (12)]]'' sebagai titik tengahnya.
-
-Pada fenomena alam hal seperti ini dikenal dengan ''[[27#shape|algoritma semut]]''. 
-
-Angka kunci disini adalah transformasi exponensial dari angka kunci sebelumnya yaitu formasi oktaf ''[[248]]'' ke angka gabungan dari ''[[27]]'' dan ''[[55]]'' yaitu ''[[2755]]''.
-
-Angka ini ''[[2755]]'' ini terkait dengan ''[[27#shape|algoritma semut]]'', prinsipnya sudah makin rumit karena adanya karakter acak, kita akan bahas secara terpisah.
-
-===Permutasi===
-* [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
-* [[Six positive integers are terms of 5, 7, 11, 13, 17 and 19 respectively, how can the sum be 1729?|https://www.quora.com/Six-integer-numbers-are-using-5-7-11-13-17-and-19-respectively-how-can-the-sum-be-1729]]
-
 Kita telah bahas bahwa bilangan patokan ada ''[[6|enam (6)]]'' yaitu:<br><br>
 ```
 True Primes:
@@ -381,9 +318,9 @@ Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[248]]''
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[157]]'' ini pada ''[[Programming#eksternal|bagian terpisah]]''. 
 
-====Korelasi====
-* [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
-* [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
+===Permutasi===
+* [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
+* [[Six positive integers are terms of 5, 7, 11, 13, 17 and 19 respectively, how can the sum be 1729?|https://www.quora.com/Six-integer-numbers-are-using-5-7-11-13-17-and-19-respectively-how-can-the-sum-be-1729]]
 
 Angka ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' merupakan bilangan prima kembar yang berpasangan. Mereka mengapit angka ''[[18|delapanbelas (18)]]''. 
 
@@ -446,6 +383,10 @@ Jika hal ini terjadi pada penggabungan formasi ''[[6|enam (6)]]'' yaitu angka ''
 
 Kita akan bahas detil mengenai hal ini ''[[Programming#delivery|secara terpisah]]''.
 
+====Korelasi====
+* [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
+* [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
+
 Selanjutnya sistem akan menuju angka ''[[19|sembilanbelas (19)]]'' yang merupakan ambang batas untuk landing ke angka ''[[1|satu (1)]]''. 
 
 ''<blockquote>1 or 19 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
@@ -494,7 +435,7 @@ Key Primes:
 P7:Primes(142857) & P8:Primes(157248)
 ```
 
-Bagaimana tentang ''P(124875)''?
+Bagaimana tentang angka ''[[5|lima (5)]]'' dan ''P(124875)''?
 
 Sebelumnya kita sudah bahas bahwa urutan ini terdapat pada konfigurasi dari ''[[Programming#korelasi|enneagram]]'' yaitu ''[[9|sembilan]]'' titik lingkaran dengan segitiga didalamnya. 
 
