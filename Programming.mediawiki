@@ -996,47 +996,7 @@ Sampai disini kita sudah menentukan metoda untuk kunci kelima yaitu '''''[[786]]
 * [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
 
-```
-1729
-│
-└── 1 + 7 + 2 + 9 = 19
-
-247
-│
-└── 2 + 4 + 7 = 13                    
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>|https://oeis.org/A003215]]
-```
-13
-│
-└── 1 + 3 = 4                    
-
-19
-│
-└── 1 + 9 = 10
-            └── 1 + 0 = 1
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>|https://oeis.org/A003215]]
-
-```
-7
-7 = 7
-
-139
-1 + 3 + 9 = 13 » 4
-
-1729
-7 = 7
-2 + 9 = 11
-7 + 11 + 13 = 31 »  4
-1 + 7 + 2 + 9 = 19 » 1
-7 + 1 + 4 + 4 + 1 + 1 + 1 = 19 » 1
-
-72 + 19 = 91
-1729 = 19 x 91
-└── »  1 = 1 x 1
-```
-Seperti halnya angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' yang memiliki siklus periodik maka angka ''[[23|duapuluhtiga (23)]]'' adalah juga ''[[angka siklus|https://en.m.wikipedia.org/wiki/Transposable_integer]]'' bedanya siklus nya adalah ''[[22|duapuluhdua (22)]]'' periodik.<br><br>
+Seperti halnya angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' yang memiliki siklus periodik maka angka ''[[23|duapuluhtiga (23)]]'' adalah juga ''[[angka siklus|https://en.m.wikipedia.org/wiki/Transposable_integer]]'' bedanya siklus nya adalah ''[[22|duapuluhdua (22)]]'' periodik.
 
 ```
 1/23 = 0.0434782608695652173913 (22 periodik) 
@@ -1258,6 +1218,40 @@ Sejauh yang saya explore ada beberapa acuan yang sedikit banyak menggunakan keis
 <br>Kesimpulan saya akhirnya adalah bahwa masih banyak karakteristik khusus dari angka² ini yang belum terpetakan atau bahkan bisa jadi memang belum terungkap oleh para ilmuwan sekalipun.
 
 Namun setidaknya sudah bisa kita jadikan sebagai ''[[Programming#implementasi|dasar pemrograman]]'' kedalam [[Bagan-Json|bagan]] dan [[Tipe-Diagram|diagram]]. 
+
+Dalam menetapkan bagan yang menjadi patokan maka perlu kita telusuri akar digital dari sistem yang akan kita buat. 
+
+```
+1729
+│
+└── 1 + 7 + 2 + 9 = 19
+
+247
+│
+└── 2 + 4 + 7 = 13
+```
+<br>Disini terlihat bahwa angka ''[[13|tigabelas (13)]]'' dan ''[[19|sembilan belas (19)]'' akan memiliki peranan terpenting. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>|https://oeis.org/A003215]]
+
+<br>Kemudian kita lanjutkan akar digital sampai ke bilangan paling dasar.
+
+```
+13
+│
+└── 1 + 3 = 4
+
+19
+│
+└── 1 + 9 = 10
+            └── 1 + 0 = 1
+```
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>|https://oeis.org/A003215]]
+
+<br>Terlihat bahwa angka ''1, 4, dan 7'' merupakan akar paling dasar. 
+
+<br>Dengan demikian angka ''[[Artifacts|formasi 1-1-4]]'' yang memiliki angka dasar paling mendekati kita pilih sebagai dasar dari bagan untuk faktorisasi.
 
 ====Regenerasi====
 * [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
