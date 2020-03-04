@@ -1082,7 +1082,18 @@ Ini persis pola yang sama seperti yang telah diketahui sejauh ini dalam 24-kode 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=400>|https://www.primesdemystified.com/twinprimes.html]]
 
-[[157|<img src=https://user-images.githubusercontent.com/36441664/74556668-28b4a100-4f91-11ea-960f-dfc804f76e8a.png>]]
+Bilangan yang mewakili 3 urutan numerik yang berbeda:
+
+```
+1  —>  5, 7, 11, 13, 17, 19, 23, 25, 29, 31 … (divisible by 1)
+2  —>  4, 8, 10, 14, 16, 20, 22, 26, 28, 32 … (divisible by 2)
+3  —>  6, 9, 12, 15, 18, 21, 24, 27, 30, 33 … (divisible by 3)
+```
+
+Angka-angka dalam dua kolom (1 dan 2) ditambahkan bersamaan akan membuat urutan berikut;
+9,6,3,9,6,3,9,6,3,9.
+
+[[157|<img src=https://user-images.githubusercontent.com/36441664/74556668-28b4a100-4f91-11ea-960f-dfc804f76e8a.png>|]]
 
 Berikutnya kita lihat lagi ''[[12#khusus|peta composite & prime]]''.<br>
 Entah kebetulan atau tidak, ada kalimat bahwa angka ''[[6|enam (6)]]'' berupa garis lurus:  
@@ -1090,12 +1101,14 @@ Entah kebetulan atau tidak, ada kalimat bahwa angka ''[[6|enam (6)]]'' berupa ga
 ''<blockquote>The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions.</blockquote>''
 ''<blockquote>The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12.</blockquote>''
 
-[[157|<img src=https://user-images.githubusercontent.com/36441664/74586390-8a205280-5019-11ea-92b6-f9ef8fe634b4.png width=300>]]
+Dengan demikian secara implisit terbentuk urutan ''[[6|6:Primes(124875)]]'' dari tiga urutan bilangan prima:
 
 ```
 6:Primes(124875)
 12 = 4 + 8 = 7 + 5
 ```
+
+[[248|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=250>]]
 
 Keseimbangan ini dapat dijumpai pada ''Magic Hexagon''. Anda bisa lihat bahwa angka ''[[5|lima (5)]]'' akan selalu berada di tengah, dimana pada lingkaran tengah terdapat putaran angka yang mengapit angka ''[[6|enam]]'': 5-7, 2-4-8, 1-6-8, 1,5-7.
 
@@ -1126,15 +1139,18 @@ f(X) » (1-5-7) » 157
 Formasi (2-4-8) » 786 = XX 
 Formasi (1-5-7) » R
 ```
+Sekarang masukkan angkanya kedalam putaran:
 
 [[248|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=250>]]
+
 ```
 3 » (5-7): 139
 7 » (8-7): 114 + 285 = 399
 13 » (2-4-8): 139 + 248 + 399 = 786
 19 » (1-5-7): 786 + 157 + 786 = 1729
 ```
-Sebuah angka yang persis sama dengan formasi yang kita diskusikan sejak awal..
+Jumlahnya persis ''[[1729]]''..<br>
+Sebuah angka kita diskusikan sejak awal..
 
 [[1729|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
