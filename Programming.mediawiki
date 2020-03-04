@@ -445,44 +445,21 @@ The Lowest Term:
 ​25⁄273, ​250⁄273, ​43⁄273, ​157⁄273, ​205⁄273, dan ​139⁄273.
 ```
 
-Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan pola yang dikenal dengan istilah ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|P7:Primes(142857)|]]''. Hal ini terjadi karena pola ini ada korelasinya dengan angka ''[[9|sembilan (9)]]'':
+Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan pola yang dikenal dengan istilah ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. 
 
-[[7|<img src=https://user-images.githubusercontent.com/36441664/74099990-20f19880-4b5c-11ea-88d1-2cc5dc231fe2.png width=300>]]
-```
-1 x 142857 = 142857
-3 x 142857 = 428571
-2 x 142857 = 285714
-6 x 142857 = 857142
-4 x 142857 = 571428
-5 x 142857 = 714285
-6 × 142857 = 857142
-7 × 142857 = 999999
-```
-Itu sebabnya maka angka ''[[9|sembilan (9)]]'' akan memegang peranan yang ''[[Programming#delivery|signifikan]]''. 
-```
-17
-1 + 7 = 8
-19 = 8th prime
+Penelusuran dengan ''[[6|mod 6]]'', tidak ada pola menarik yang muncul. 
 
-17 + 19 = 36
-          └── 3 + 6 = 9
-36 / 2 = 18 = 3 + 6 + 9
-          └── 1 + 8 = 9
-```
-
-Formasi ''[[9|mod 9]]'' ini dikenal dengan istilah ''[[9#shape|enneagram]]''.
+Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|P7:Primes(142857)|]]''. Formasi ''[[9|mod 9]]'' ini dikenal dengan istilah ''[[9#shape|enneagram]]''.
 
 [[9#shape|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
 
-Disini angka kunci yang merepresentasikan fenomena ini adalah gabungan angka ''[[13|tigabelas (13)]]'' dan ''[[9|sembilan (9)]]'' yaitu '''''[[139]]''''' yang kebetulan sudah kita singgung sebelumnya.
-
-Penelusuran ''Pisano Period'' dengan ''[[6|mod 6]]'', tidak ada pola menarik yang muncul. Untuk ''[[12|mod 12]]'' akan terbentuk urutan ''[[12#shape|jarum jam]]'':
+Untuk ''[[12|mod 12]]'' akan terbentuk urutan ''[[12#shape|jarum jam]]'':
 
 [[12#shape|<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>]]
 
 Dengan adanya sifat siklik pada yang berujung di angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi enam angka dari ''[[7|(P7:142857)]]'' dan  ''[[8|(P8:157248)]]''.
 
-Anda akan jumpai seperti misalnya yang dikenal dengan ''kaidah vortex'' yaitu ''P(124875)'', atau pada ''kaidah jarum jam'' yaitu ''P(1-8-7-5-4-11)'', dst.
+Anda akan jumpai seperti misalnya yang dikenal dengan ''kaidah vortex'' yaitu ''P(124875)''.
 
 Supaya tidak bersifat ganda atau tertukar antara satu sama lain maka kita perlu telusuri darimana urutan itu berasal. 
 
