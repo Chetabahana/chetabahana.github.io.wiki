@@ -444,7 +444,7 @@ Supaya tidak bersifat ganda atau tertukar antara satu sama lain maka kita perlu 
 
 Jika hal ini terjadi pada penggabungan formasi ''[[6|enam (6)]]'' yaitu angka ''(1,4,2,8,5,7)'' dengan angka ''(3,6,9)'' yang merupakan ''[[9|sembilan (9)]]'' titik ennegram atau ''[[12|duabelas (12)]]'' titik jarum jam maka mereka itu sebenarnya satu karakter yang semuanya terkait dengan sifat ''modulus''. 
 
-Kita akan bahas detil mengenai hal ini ''[[Programming#konfigurasi|secara terpisah]]''.
+Kita akan bahas detil mengenai hal ini ''[[Programming#delivery|secara terpisah]]''.
 
 Selanjutnya sistem akan menuju angka ''[[19|sembilanbelas (19)]]'' yang merupakan ambang batas untuk landing ke angka ''[[1|satu (1)]]''. 
 
@@ -480,39 +480,6 @@ Setelah ''[[19]]'' maka satu siklus formasi yang dibangun dari angka ''[[6]]'', 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[285]]'' ini pada ''[[Programming#matriks|bagian terpisah]]''. 
 
 ====Delivery====
-
-Secara geometri proses yang diuraikan di atas berujung di angka ''[[5|lima (5)]]''. Hal ini ini dapat diilustrasikan seperti berikut: 
-
-[[5|<img src=https://user-images.githubusercontent.com/36441664/73968735-bcacba00-494c-11ea-9933-916709044393.png>]]
-
-Angka ''[[5|lima (5)]]'' yang tersisa ini adalah pasangan bilangan prima kembar dari ''[[7|tujuh (7)]]''. Namun seperti yang sudah sempat dibahas, dia juga berpasangan dengan angka ''[[3|tiga (3)]]''. 
-
-```
-True Twin Primes:
-(3,5), (5,7), (11,13), (17,19)
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
-
-Jadi dia adalah satu²nya angka yang berpasangan dengan ''[[2|dua (2)]]'' bilangan kembar lainnya yaitu ''[[3|tiga (3)]]'' dan ''[[7|tujuh (7)]]'' dimana angka ''[[7|tujuh (7)]]'' sendiri adalah representasi bilangan prima tak berbatas. 
-
-Uniknya angka ''[[5|lima (5)]]'' lebih dekat di kehidupan kita dibandingkan dengan ''[[6|enam (6)]]'' dan ''[[7|tujuh (7)]]''. Perhatikan bahwa jumlah jari itu ada ''[[5|lima (5)]]'' dimana masing² jari mempunyai karakter sendiri. Tidak homogen seperti halnya formasi ''[[Programming#skema|hexagonal]]'' yang dibangun dari angka ''[[6|enam (6)]]''
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72318572-34315580-36cf-11ea-8de4-28e63d174cba.jpg width=300>|http://www.earth360.com/math-naturesnumbers.html]]
-
-Dia juga yang membangun angka² berbasis 10 sebagai dasar semua bilangan yang dipakai manusia karena jumlah jari di kedua tangan ada ''[[10|sepuluh (10)]]''. Angka ''[[1|satu (1)]]'' dan ''[[0|nol (0)]]'' dari ''[[10|angka 10]]'' ini jugalah yang dipakai dalam ''[[sistem biner|https://id.wikipedia.org/wiki/Sistem_bilangan_biner]]'' untuk komunikasi ''[[Dunia-Internet#bit-dan-byte|dunia internet]]''.
-
-Bisa Anda bayangkan bila jumlah jari itu ada ''[[3|tiga (3)]]'' atau ''[[4|empat (4)]]'' atau ''[[6|enam (6)]]'' atau ''[[7|tujuh (7)]]'', tentu semua yang sudah kita bahas akan lain lagi ceritanya. 
-
-Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini boleh dikatakan sebagai patokan yang paling rumit. Itu sebabnya saya [[Programming#implementasi|tempatkan]] setelah ke ''[[5|lima (5)]]'' angka lainnya dibahas.
-
-==Konfigurasi==
-* [[Teori bilangan (Diktat Kuliah)|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
-* [[Introduction to Arithmetic Operations|https://courses.lumenlearning.com/boundless-algebra/chapter/introduction-to-arithmetic-operations/]]
-
-Pada bagian ini kita akan bahas lebih detil tentang angka² kunci.
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
 Kita sudah bahas bagaimana sifat dari masing² bilangan prima kembar yang kita ambil sebagai patokan dan menetapkan angka² kunci yang mewakili karakter pendistribusian bilangan prima:
 
@@ -570,7 +537,13 @@ Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
 
 Karena distribusi bilangan prima dari ''(2,5,9)'' sudah diwakili oleh angka ''[[6|P6:Primes(124875)]]'' maka sampai disini saya anggap kunci dengan satu digit bilangan sudah semua terwakili.
 
-Bagaimana cara membuktikannya?
+==Konfigurasi==
+* [[Teori bilangan (Diktat Kuliah)|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
+* [[Introduction to Arithmetic Operations|https://courses.lumenlearning.com/boundless-algebra/chapter/introduction-to-arithmetic-operations/]]
+
+Pada bagian ini kita akan bahas lebih detil tentang angka² kunci.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
 Bahasa angka² adalah bahasa yang sudah ada dan bukan diciptakan oleh akal manusia sehingga lepas pengaruhnya sama sekali terhadap akal dan kemampuan manusia, hal ini sama seperti orang Barat yang sering mengatakan:
 
