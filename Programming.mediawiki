@@ -1033,3 +1033,180 @@ Sampai disini kita sudah menentukan metoda untuk kunci terakhir yaitu '''''[[157
 
 Dengan demikian konsep ini lengkap untuk bisa masuk ke ''[[Programming#implementasi|pemrograman]]''.
 
+====Proses====
+* [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
+
+Hubungan antara ''[[19|sembilanbelas (19)]]'' ke sistem formasi bilangan ''[[12|duabelas (12)]]'' dapat digambarkan seperti ''[[2|dua (2)]]'' segitiga yang berbentuk bintang dengan ''[[6|enam (6)]]'' sudut seperti berikut ini:
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>]]
+
+```
+48
+└── 4 + 8 = 12
+            └── 1 + 2 = 3
+---
+48 = dr(3)
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72343976-be46e180-3702-11ea-9ee7-7702885113ee.png width=250>|https://www.researchgate.net/publication/1879239_Criticality_in_quantum_triangular_antiferromagnets_via_fermionized_vortices]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72610344-b16ffb00-3959-11ea-9cb4-babd94260772.png width=300>|https://www.internalstargate.com/3-6-9.html]]
+
+```
+3,6,9
+
+3 x 37 = 111
+6 x 37 = 222
+9 x 37 = 333
+------------ +
+         666
+
+48 => dr(3) 3 x 37 = 111
+60 => dr(6) 6 x 37 = 222
+108 => dr(9) 9 x 37 = 333
+
+(6+6+6)×37 = 666 = 111 + 222 + 333
+3 + 6 + 9 = 18 => dr(18) 18 x 37 = 666
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg>|https://www.primesdemystified.com/magicmatrix.html]]
+
+<br>Pada ''Sistem DNA'' konfigurasi ini dapat ditunjukkan dengan proses dari bangun [[Method#korelasi|strukturnya]] sendiri.
+
+[[Method#korelasi|<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png>]]
+
+Semua gugus ini membentuk ''Sistem DNA'' masing² dalam konfigurasi ''[[4|empat (4)]]'' pasang dengan struktur utama ''[[3|tiga (3)]]'' layar hexagon:
+```
+Bases (yellow) :
+60 = 9 x 4 + 6 x 4 = 36 + 24
+
+Sugar (red):
+48 = 8 x 5 + 8 x 1 = 40 + 8
+
+Sistem (center layers hexagon):
+114 = 6 + 48 + 60
+```
+
+Jumlahnya ''[[114]]'' cocok dengan angka kunci ketiga..<br>
+Selanjutnya kita sebut saja formasi ini sebagai ''[[Method#korelasi|formasi 1-1-4]]''
+
+Anda lihat ''[[Method#korelasi|formasi 1-1-4]]'' pada kombinasi ini dibentuk dari gabungan angka ''[[48]]'' dan ''[[60]]'' dengan angka ''[[6|enam (6)]]'' yang disini berfungsi secara unit hexagon sebagai pengatur dan penyimpan informasi genetik dari semua proses.
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
+
+''<blockquote><b>The number 4 multiplies itself trough the system as a Equilateral Triangles</b>. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions (Red: illustrated by a triangle covering number 4).</blockquote>''
+''<blockquote><b>The number 6 multiplies itself trough the system as a straight line.</b> It bounces back and forth between 6 and 12 (Red: illustrated by a straight line).</blockquote>''
+
+Disini Anda bisa melihat bahwa angka ''[[4|empat (4)]]'' disebar dalam bentuk sebagai segitiga yang pada proses di atas ini dibentuk secara keseluruhan dengan ''[[Method#korelasi|formasi 1-1-4]]''.
+
+Sampai disini kita sudah menentukan metoda untuk kunci ketiga yaitu '''''[[114]]'''''.
+
+====Matriks====
+* [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
+
+Angka ''[[71]]'' juga akan merupakan angka yang akan kita gunakan untuk membangun algoritma dari pemrograman yang dibangun dari ''[[Trace|formasi 1-5-7]]''. 
+
+<br>[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png width=200>]]
+
+```
+7:Primes(142857)
+14 x 2 = 28
+28 x 2 + 1 = 28 + 29 = 57
+```
+Jadi dalam proses [[Programming#implementasi|pemrograman]] ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75158789-78415c80-5749-11ea-9870-7e93b49367f0.png width=400>]]
+
+Dalam matematika, ''Matriks'' adalah susunan bilangan, simbol, atau ekspresi, yang disusun dalam baris dan kolom sehingga membentuk suatu bangun persegi. Bangun persegi ini bisa dipakai untuk menjabarkan masing sisi dari bangun tiga dimensi ''[[secara linear|https://id.wikipedia.org/wiki/Aljabar_linear]]''.
+
+```
+1
+└── 1 + 6 = 7
+--
+7
+└── 7 + 6 = 13
+            └── 1 + 3 = 4
+139
+└── 1 + 3 + 9 = 13
+                └── 1 + 3 = 4
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72902246-b2d86380-3d5d-11ea-9c49-ceafdaf7b938.jpg width=500>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
+
+[[19#khusus|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
+
+==Pengembangan==
+* [[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/questions/15082/what-does-5-and-3-mean-in-dna-and-rna-strands]]
+* [[What does prime stands for 5'-3' in DNA? What is the purpose of using a dash ( ' )?|https://www.quora.com/What-does-prime-stands-for-5-3-in-DNA-What-is-the-purpose-of-using-a-dash-What-does-this-dash-represent]]
+
+Berdasarkan [[Programming#skema|skema]] dari [[Programming#pola|pola]] dan [[Programming#node|node]] seperti yang diuraikan di atas berikut ini kita bahas tentang rancangan dalam [[Programming#implementasi|proses pemrograman]] dilihat dari segi [[Programming#logics|logics]] dan [[Programming#pattern|patternnya]].
+
+<br>Berikutnya kita akan coba untuk mengetahui bila penggunaan sifat dan konfigurasi yang sangat istimewa pada bilangan prima adalah juga relevan dalam [[Programming#implementasi|proses pemrograman]] suatu project.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74100073-58ad1000-4b5d-11ea-93e0-adfeb9706e07.png width=350>|https://math.blogoverflow.com/2014/06/11/when-do-n-and-2n-have-the-same-decimal-digits/]]
+
+```
+2 Primes:  (2, 3), (3, 5) 
+3 Primes:  (3, 5), (5, 7)
+6 Primes: (5, 7), (11, 13), (17, 19)
+```
+
+===Target===
+Sampai pada tahap ini semua angka ''True Primes'' sudah selesai kita bahas.
+```
+True Primes:
+5, 7, 11, 13, 17, 19
+```
+Sebagian besar dari paparan ini bukan buah hasil dari pikiran saya melainkan kumpulan sana-sini dari apa yang sudah dipublikasikan di [[dunia internet]].
+
+
+====Relevansi====
+Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
+
+Anda sudah mengikuti bahwasanya begitu banyak korelasi dan algoritma yang dapat kita ungkap dengan hanya melakukan pembedahan terhadap angka 
+'''''[[1729]]'''''. 
+
+```
+3 » (5-7): 139 (3 layers)
+7 » (8-7): 114 + 285 = 399 (7 - 3 = 4 layers)
+13 » (2-4-8): 139 + 248 + 399 = 786 (13 - 7 = 6 layers)
+19 » (1-5-7): 786 + 157 + 786 = 1729 (19 - 13 = 6 layers)
+```
+
+Hal ini tentu bisa difungsikan kedalam bentuk [[Programming#implementasi|pemrograman]], misalnya dalam bentuk penjumlahan untuk distribusi secara horizontal atau bentuk perkalian untuk distribusi vertikal.
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>]]
+
+====Identifikasi====
+Dari semua tahapannya, maka jumlah dari formasi, bentuk, juga prosesnya didominasi oleh angka '''''[[6|enam (6)]]''''' yang entah kebetulan atau tidak, angka '''''[[6|enam (6)]]''''' ini adalah setelan yang sama dengan jumlah project yang dapat Anda ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' pada [[Akun-Personal|profile]] Anda di GitHub:
+
+[[Akun-Personal|<img src=https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png>]]
+
+Pada pembahasan di atas Anda akan jumpai bahwa ''[[fenomena 3-6-9|https://www.google.com/search?q=tesla+369&tbm=isch]]'' sudah [[Programming#regenerasi|terintegrasi]] dalam ''[[Programming#pola|formasi 1729]]''. Jadi jika saya boleh merevisi sebuah pernyataan yang sekian lama menjadi ''[[12#khusus|kalimat misteri]]'' buat sebagian orang maka saya akan menyatakan seperti ini:
+
+<blockquote><b>''[[1729|If you knew the magnificence of 1729 you would have a key to the universe.]]''</b></blockquote>
+
+Jika Anda sependapat maka Anda bisa bayangkan bila keistimewaan dari bilangan ini beserta dengan turunannya bisa Anda terapkan sampai formasi detil disemua bagian project.
+
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+5: 7 - 8 - 6 = 786 » 19
+7: 2 - 4 - 8 = 248 » 17
+11: 1 - 1 - 4 = 114 » 13
+13: 2 - 8 - 5 = 285 » 11
+17: 1 - 3 - 9 = 139 » 7
+19: 1 - 5 - 7 = 157 » 5
+```
+
+===Validasi===
+* [[What's Special About This Number?|https://www.archimedes-lab.org/numbers/Num201_500.html]]
+
+Sepanjang ''[[kaidah|https://id.wikipedia.org/wiki/Kaidah]]'' dari karakteristiknya sudah di kelola secara benar maka komputer akan sangat membantu untuk [[Project-Online#metoda|mengembangkan]] detil dari [[konsep|https://marketleader.github.io/]] ke arah yang ''[[Tipe-Diagram#akurasi|lebih akurat]]''. 
+
+<br>[[Tipe-Diagram#akurasi|<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>]]
+
+Dengan demikian bukan hanya akan didapatkan suatu harmonisasi yang sempurna melainkan juga tidak tertutup kemungkinannya untuk membentuk suatu ''[[Project-Online|kecerdasan]]'' yang bisa mengatur atau bahkan ''[[Tree#penelusuran|menelusuri]]'' dan mengungkap hal yang baru yang belum pernah ditemukan. 
+
+Dari konsep ''[[Programming#implementasi|implementasi kecerdasan]]'' inilah maka project ini lahir. 
+
