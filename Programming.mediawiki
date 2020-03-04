@@ -1254,3 +1254,268 @@ Terlihat bahwa angka ''1, 4, dan 7'' merupakan akar paling dasar.
 
 Dengan demikian angka ''[[Artifacts|formasi 1-1-4]]'' yang memiliki angka dasar paling mendekati kita pilih sebagai dasar dari bagan untuk faktorisasi.
 
+====Regenerasi====
+* [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
+
+Dalam [[Programming#implementasi|proses pemrograman]] kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg width=500>|https://oeis.org/A003215]]
+
+Sebagai contoh, ''[[Git Database API|https://developer.github.com/v3/git/]]'' memberi Anda akses untuk membaca dan menulis objek Git ke database Git Anda di GitHub dan membuat daftar dan memperbarui referensi (kepala cabang dan tag).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74588636-cd39f000-5030-11ea-80d4-dcbb4db193e8.png>|https://developer.github.com/v3/git/]]
+
+Selain itu Anda bisa explore [[Fitur GitHub]] lainnya termasuk mengintegrasikan project Anda dengan ''[[Artifacts]]'' via ''[[Akun-GitHub-Actions|GitHub Actions]]'' sehingga memungkinkan Anda untuk mengelola project secara keseluruhan menggunakan ''[[GitHub-API]]''. 
+
+Sekalipun data yang digunakan bersifat pribadi Anda dapat menggunakan ''[[token OAuth|https://developer.github.com/v3/auth/]]'' untuk mengautentikasi ke API GitHub. ''Token OAuth'' termasuk token akses pribadi dan memungkinkan pengguna untuk mencabut akses kapan saja.
+
+```
+curl --request POST \
+  --url https://api.github.com/authorizations \
+  --header 'authorization: Basic PASSWORD' \
+  --header 'content-type: application/json' \
+  --header 'x-github-otp: OTP' \
+  --data '{"scopes": ["public_repo"], "note": "test"}'
+```
+
+===Algoritma===
+* [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
+
+Dengan penetapan pada ''[[Programming#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan di masing² proses kedalam bentuk bahasa [[Programming#implementasi|pemrograman]].
+
+Yang dimaksud dengan ''kaidah'' dalam project ini adalah [[Programming#penelusuran|susunan instruksi]] yang diuraikan dari yang kita pakai untuk menyusun ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''. 
+
+[[<img src="https://user-images.githubusercontent.com/36441664/72535094-8d091580-38aa-11ea-88dc-f16aa199f0fb.png" width=250>|https://chetabahana.github.io/flowchart#demo2]]
+
+Salah satu contoh bagaimana ''algoritma'' dari angka ''[[1729|1729]]'' diterapkan dalam suatu proses dari pemrograman dapat diuraikan sebagai berikut:
+
+[[1729#shape|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png>]]
+
+```
+1729th Euleur: 0719425863
+left « 0-7-1-9-4-2-5-8-6-3 » right
+
+168 = 8 « 6 « 1 (left) 
+289 = 2 » 8 » 9 (right) 
+329 = 9 « 2 « 3 (left) 
+----- +
+786 = 7 » 8 » 6 (right) 
+157 = 1 » 5 » 7 (right) 
+786 = 7 » 8 » 6 (right) 
+----- +
+1729 = 9 « 2 « 7 « 1 (left)
+
+if (0 or 4) exist then quit
+else if flow == left then quit
+else do something.. 
+```
+
+Algoritma ini bisa ditemukan pada [[Algoritma Needleman–Wunsch|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]] yang digunakan untuk Mengidentifikasi Mutasi pada Sekuen DNA.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]]
+
+Hal yang penting untuk menjadi catatan adalah bahwasanya komputer itu juga seperti halnya kita sendiri, dia sampai kapanpun akan berbatas. 
+
+Contoh sederhana saja misanya kita ingin tahu berapa akar dari bilangan ''[[2|dua (2)]]'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png width=250>|https://en.wikipedia.org/wiki/Square_root_of_2]]
+
+Pengujian yang sudah dilakukan adalah seperti ini:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73057664-ab7f9a00-3ec4-11ea-9ed2-374039005aee.png>|https://en.wikipedia.org/wiki/Square_root_of_2#Record_progression]]
+
+Hal ini memberikan kesimpulan bahwa secanggih apapun suatu komputer yang sudah dan akan dibuat oleh manusia maka dia pasti dibatasi. 
+
+Ada titik² tertentu dimana suatu proses perhitungan atau [[Programming#implementasi|proses pemrograman]] tidak akan pernah bisa selesai jika tidak dilakukan pembatasan yang disepakati bersama.
+
+====Penelusuran====
+* [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
+
+Berdasarkan penjelasan tentang [[Programming#penelusuran|penelusuran]] yang sudah dipaparkan maka secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' dapat diuraikan seperti berikut:
+
+<br>Struktur utama:
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+
+diproses oleh '''''[[2|dua (2)]]''''' siklus:
+
+[[Programming#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
+
+terbentuk dari '''''[[3|tiga (3)]]''''' formasi:
+
+```
+786:Terms
+7:Primes(142857)
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+```
+masing² terdiri dari '''''[[4|empat (4)]]''''' grup:
+```
+3: (5-7) ... 139
+7: (8-7) ... 114 + 285 = 399
+13: (2-4-8) ... 139 + 248 + 399 = 786
+19: (1-5-7) ... 786 + 157 + 786 = 1729
+```
+
+dan diterapkan dalam '''''[[6|enam (6)]]''''' tahap:
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74954332-859ed400-5435-11ea-921a-909cb438a0b5.png>]]
+
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+5: 7 - 8 - 6 = 786 » 19
+7: 2 - 4 - 8 = 248 » 17
+11: 1 - 1 - 4 = 114 » 13
+13: 2 - 8 - 5 = 285 » 11
+17: 1 - 3 - 9 = 139 » 7
+19: 1 - 5 - 7 = 157 » 5
+```
+
+Anda akan melihat bahwa saya sudah mengatur ''[[rangkaian|https://github.com/chetabahana/chetabahana.github.io/wiki/Programming#table-of-contents]]'' dari pemaparan ini mengikuti ''[[786|formasi 786]]'':
+```
+7:5-7:139 » 13+9 = 22 » 4 (key) 
+8:6-5:248 » 24+8 = 32 » 5 (form) 
+6:8-6:114 » 11+4 = 15 » 6 (frame) 
+
+5:7-8:285 » 28+5 = 33 » 6 (generate)
+4:139+285+114+248 = 786 » 3 (guardian)
+3:786+157+786 = 1729 » 19 » 1 (guidance)
+```
+Dengan arah mengikuti putaran ''Prime Hexagon'':
+
+<br>[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=350>]]
+
+Strukturnya dibuat dalam 3 bagian yang masing² mewakili Formasi ''[[7]]'', ''[[8]]'' dan ''[[6]]''. 
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=500>]]
+
+Seperti bisa Anda lihat masing² bagian ini dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal'' sehingga totalnya ada ''[[10|sepuluh (10)]]'' sub yang masing² bagian ini akan mempunyai bobot ''1 + 4 + 6 + 4 + 1 = 16''. 
+
+Dimana bilangan yang menjadi patokan dari uraian mengikuti ''[[Programming#faktorisasi|modulo 30]]'':
+
+[[Programming#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png  width=600>]]
+
+Formasi ini diatur mengikuti alur sesuai ''[[Programming#faktorisasi|formasi-19]]'' berikut:
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+Penempatan bilangannya bisa dijelaskan seperti berikut ini:
+```
+---
+19:40:6
+18:10:7
+17:8:8
+16:200:9
+15:30:10
+14:1:11
+---
+13:40:7 = 17»43 = 139 (7)
+12:50:11 = 285 (11)
+11:8:13 = 114 (13)
+10:200:17 = 248 (17)
+9:30:19 = 786 (19)
+8:1:5:23= 157 (5)
+---
+7:5:27=51
+6:30:29=66
+5:30:37=289
+4:1:41= 32 + 9 » 329 » 9:23:9
+---
+3:40:43 » 86 » 786
+2:60:47= 2:3»4»6»6 = 85
+----
+1:49=7² » 72 (void) 
+```
+Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''. Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
+
+```
+1:1:0 - Arsitektur ... P7:Primes(142857)
+1:2:1 -- Skema ... (6)
+1:2:2 --- Pola ... (7)
+1:3:3 --- Kode ... (8)
+1:3:4 -- Konsep
+1:3:5 --- Logics ... (11)
+1:4:6 --- Pattern ... (13)
+1:4:7 -- Permutasi
+1:4:8 --- Korelasi ... (17)
+1:4:9 --- Delivery ... (19)
+
+2:1:0 - Konfigurasi ... 8:Primes(157248)
+2:2:1 -- Struktur ... (8)
+2:2:2 --- Model ... 8:(11)
+2:3:3 --- Hirarki ... 8:(13)
+2:3:4 -- Metode ... (9)
+2:3:5 --- Proses ... 9:(17)
+2:4:6 --- Matriks ... 9:(19)
+2:4:7 -- Interaksi ... (10)
+2:4:8 --- Internal ... 10:(11,13)
+2:4:9 --- Eksternal ... 10:(11,13), (17, 19)
+
+3:1:0 - Pengembangan ... 6:Primes(124875)
+3:2:1 -- Target ... 6:(2,3)
+3:2:2 --- Relevansi ... 6:(2,3), (3,5)
+3:3:3 --- Identifikasi ... 6:(2,3), (3,5), (5,7), (11,13), (17,19): 248
+3:3:4 -- Validasi ... 7:139
+3:3:5 --- Faktorisasi ... 7:285
+3:4:6 --- Regenerasi ... 7:114
+3:4:7 -- Algoritma ... 786
+3:4:8 --- Penelusuran ... 157
+3:4:9 --- Implementasi ... 1729
+```
+
+====Implementasi====
+* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
+* [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
+
+Sub yang sedang Anda baca ini adalah sub '''''[[Programming#implementasi|3:4:9 --- Implementasi]]''''' yang membahas ''[[1729|formasi 1729]]'' secara keseluruhan dengan output berupa sebuah ''Tabulasi 6 x 10 (60)''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>|https://www.primes.tech/2st-chapter/]]
+
+Tabulasi ini terintegrasi dengan ''48 bobot'' dari rangkaian paparan ini dengan ''formasi 6-48-60''. Detilnya bisa Anda ikuti pada halaman² dengan tautan sesuai tabel berikut ini:
+
+<table>
+<tr><th rowspan="3">Object</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
+<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">&nbsp;Input&nbsp;</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
+<tr><th>[[Programming#relevansi|Fix]]</th><th>[[Programming#identifikasi|Let]]</th><th>[[Programming#faktorisasi|Uji]]</th><th>[[Programming#regenerasi|Let]]</th><th>[[Programming#penelusuran|Uji]]</th><th>[[Programming#implementasi|Fix*]]</th></tr>
+<tr align="center"><td align="left">[[Attribute]]</td><td align="left">[[Flowchart]]</td><td>[[6]]</td><td>[[Programming#pola|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#model|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=50>]]</td><td>[[7]]</td><td>'''''[[139]]'''''</td></tr>
+<tr align="center"><td align="left">[[Artifacts]]</td><td align="left">[[Sequence]]</td><td>[[7]]</td><td>[[Programming#node|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=50>]]</td><td>[[11]]<td>'''''[[248]]'''''</td></td></tr>
+<tr align="center"><td align="left">[[Method]]</td><td align="left">[[Grammar]]</td><td>[[8]]</td><td>[[Programming#logics|<img src=https://user-images.githubusercontent.com/36441664/74103439-940c0680-4b7e-11ea-84a3-9cf0788a02d7.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#proses|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=50>]]</td><td>[[13]]</td><td>'''''[[114]]'''''</td></tr>
+<tr align="center"><td align="left">[[Model]]</td><td align="left">[[Channel]]</td><td>[[9]]</td><td>[[Programming#pattern|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#matriks|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=50>]]</td><td>[[17]]</td><td>'''''[[285]]'''''</td></tr>
+<tr align="center"><td align="left">[[Track]]</td><td align="left">[[Route]]</td><td>[[10]]</td><td>[[Programming#korelasi|<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/74092091-37630a00-4af2-11ea-9db7-a3dee01764cf.png width=50>]]</td><td>[[19]]</td><td>'''''[[786]]'''''</td></tr>
+<tr align="center"><td align="left">[[Trace]]</td><td align="left">[[Tree]]</td><td>[[11]]</td><td>[[Programming#delivery|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#eksternal|<img src=https://user-images.githubusercontent.com/36441664/72662977-e6468580-3a1f-11ea-8a11-5f9c5cabcc8e.gif width=50>]]</td><td>[[5]]</td><td>'''''[[157]]'''''</td></tr>
+<tr align="center"><th colspan="2">Sum</th><th>51</th><th>[[Programming#skema|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=50>]]</th><th>51</th><th>66</th><th>289</th><th>85</th><th>329</th><th>786</th><th>[[Programming#pengembangan|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif width=50>]]</th><th>72</th><th>'''''[[1729]]'''''</th></tr>
+</table>
+
+Seperti mungkin sudah dapat Anda menduga bahwa dari ''[[Programming#arsitektur|sejak mula]]'' masih begitu banyak skema dari angka² istimewa ini yang belum ''[[Programming#skema|terpetakan]]''. Dengan demikian tentunya uraian dari ''[[Programming#konsep|konsep]]'' dan perolehan ''[[Programming#permutasi|hasil akhir]]'' yang didapat bisa jadi benar bisa juga salah. 
+
+Perlu dicatat bahwa:
+# Dari sekian ''[[Programming#konfigurasi|konfigurasi]]'' yang ''[[Programming#struktur|dikumpulkan]]'' banyak interpretasi, analisa dan perhitungan komputer yang dipublikasikan oleh para ilmuwan yang bisa juga tidak tepat. Salah satu contohnya adalah tentang jumlah pasangan ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' manusia yang semula diyakini para ilmuwan sebanyak ''[[24]]'' yang ternyata butuh waktu sekian lama untuk kemudian ''[[Programming#regenerasi|terkoreksi]]'' bahwa sebenarnya adalah ''[[23]]''.
+
+# Jadi untuk maju ke pemrograman maka kita harus menentukan suatu ''[[Programming#metode|metode]]'' khususnya pada proses ''[[Programming#interaksi|interaksi]]'' yang belum diyakini benar atau salahnya. ''[[Programming#pengembangan|Pengembangan]]'' dengan bantuan komputer akan membantu dalam hal menentukan ''[[Programming#target|target]]'' dan melakukan ''[[Programming#validasi|validasi]]'' sehingga pada gilirannya dapat kita gunakan untuk menetapkan ''[[Programming#algoritma|algoritma]]'' yang lebih tepat dan lebih akurat lagi.
+
+Anda sudah berada di bagian akhir dari ''[[Home|pemaparan]]'' yang panjang ini. Jika Anda masih ingin lanjut pada sesi berikutnya maka sudah saya buatkan ''[[Programming#implementasi|tabulasi]]'' seperti di atas.. 
+
+<br>Kata akhirnya saya hanya bisa menyimpulkan bahwa alam ini dibuat mengikuti suatu kaidah yang sudah ditentukan. Kita tidak perlu repot klaim sesuatu. Cukup mensyukuri apa yang ada pada kita. 
+
+Sekian.
+
+Tak lupa saya ucapkan terimakasih atas waktunya.
+
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+
+==''Referensi''==
+* [[Series analysis of the two-dimensional step model|https://www.researchgate.net/publication/231007505_Series_analysis_of_the_two-dimensional_step_model]]
+* [[Research on Quantitative Assessment of Cyberspace Security Status|https://www.researchgate.net/publication/320745573_Research_on_Quantitative_Assessment_of_Cyberspace_Security_Status_Based_on_AHP_and_Optimized_ERM_Mix_Algorithm]]
+* [[Heuristic approaches for the multiperiod location-transportation problem|https://www.researchgate.net/publication/287505700_Heuristic_approaches_for_the_multiperiod_location-transportation_problem_with_reuse_of_vehicles_in_emergency_logistics]]
+* [[Detecting critical node structures on graphs: A mathematical programming approach|https://onlinelibrary.wiley.com/doi/full/10.1002/net.21834]]
+* [[Hierarchical Model: Clustering of Large Datasets Through Fractionation and Refractionation|https://www.slideserve.com/aglaia/hierarchical-model-based-clustering-of-large-datasets-through-fractionation-and-refractionation]]
+* [[Determination of moment, shear and ductility capacities of spiral columns by intelligent system|https://www.researchgate.net/publication/231007505_Series_analysis_of_the_two-dimensional_step_model]]
+* [[A new invention: Cyclic Addition Mathematics that repairs & perfects An old invention: Number|https://id.scribd.com/document/273971563/A-New-Invention-Cyclic-Addition-Maths]]
