@@ -1,9 +1,11 @@
 Pada bagian ini kita akan ''[[implementasikan|https://id.wiktionary.org/wiki/implementasi]]'' penjabaran tentang [[konsep|https://marketleader.github.io/]] kedalam ''[[Bagan Json|bagan]]'' dan ''[[Tipe Diagram|diagram]]'' yang sudah diuraikan menjadi [[Programming#implementasi|proses pemrograman]].
 
 ==Arsitektur==
+* [[Teori bilangan (Diktat Kuliah)|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
+
 Kita sudah membahas tentang ''[[Cara Daftar Akun]]'' di GitHub berupa [[akun personal]] dan [[akun organisasi]] dimana pada kedua akun kita dapat mengembangkan projek.
 
-[[Akun Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png>]]
+<br>[[Akun Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png>]]
 
 Setiap project merupakan pengembangan program yang dikelola kedalam ''[[repository|https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories]]''. Seperti yang telihat pada gambar, untuk setiap [[profile|https://help.github.com/en/enterprise/2.13/user/articles/about-your-profile]] kita dapat ''[[menyematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' sampai '''''[[6|enam (6)]]''''' project:
 
@@ -182,7 +184,7 @@ Hal ini juga berlaku untuk bilangan yang penjumlahan dari angkanya adalah ''[[9|
 
 Teori penyederhanaan seperti ini dikenal dalam dunia matematik sebagai ''[[digital root|https://en.wikipedia.org/wiki/Digital_root]]''.
 
-[[Programming#permutasi|<img src=https://user-images.githubusercontent.com/36441664/74062609-357d4600-4a21-11ea-8dff-a7b00d383a77.png width=400>]]
+[[Programming#realisasi|<img src=https://user-images.githubusercontent.com/36441664/74062609-357d4600-4a21-11ea-8dff-a7b00d383a77.png width=400>]]
 
 Setelah ditelusuri dengan ''[[digital root|https://en.wikipedia.org/wiki/Digital_root]]'' distribusi bilangan prima ini ada di ''[[8#khusus|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]'') dalam ''[[8#khusus|cincin konsentris|]]'' dengan periode ''[[24|duapuluhempat (24)]]'' angka dimulai dari angka ''[[5|lima (5)]]''. 
 
@@ -198,7 +200,6 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[248]
 
 ===Konsep===
 * [[Bermatematika: Bilangan Prima Kembar|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
-* [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
 
 Sekarang kita bahas lebih detil lagi tentang ''[[7|7:Primes(142857)]]'' dan ''[[8|8:Primes(157248)]]''.
 
@@ -275,9 +276,7 @@ Berikut angka ''[[11|sebelas (11)]]'' seluruhnya terdistribusi dalam ''[[4|empat
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[114]]'' ini pada ''[[Programming#proses|bagian terpisah]]''. 
 
 ====Pattern====
-
 * [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
-* [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]] & [[Greatest Common Factor|https://www.mathsisfun.com/greatest-common-factor.html]]
 
 Kita telah bahas bahwa bilangan patokan ada ''[[6|enam (6)]]'' yaitu:<br><br>
 ```
@@ -313,9 +312,8 @@ Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[248]]''
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[157]]'' ini pada ''[[Programming#eksternal|bagian terpisah]]''. 
 
-===Permutasi===
-* [[What is your next number in this sequence: 3, 7, 13, 19, __?|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
-* [[Six positive integers are terms of 5, 7, 11, 13, 17 and 19 respectively, how can the sum be 1729?|https://www.quora.com/Six-integer-numbers-are-using-5-7-11-13-17-and-19-respectively-how-can-the-sum-be-1729]]
+===Realisasi===
+* [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
 
 Angka ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' merupakan bilangan prima kembar yang berpasangan. Mereka mengapit angka ''[[18|delapanbelas (18)]]''. 
 
@@ -380,7 +378,6 @@ Kita akan bahas detil mengenai hal ini ''[[Programming#delivery|secara terpisah]
 
 ====Korelasi====
 * [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
-* [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
 
 Selanjutnya sistem akan menuju angka ''[[19|sembilanbelas (19)]]'' yang merupakan ambang batas untuk landing ke angka ''[[1|satu (1)]]''. 
 
@@ -416,6 +413,7 @@ Setelah ''[[19]]'' maka satu siklus formasi yang dibangun dari angka ''[[6]]'', 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[285]]'' ini pada ''[[Programming#matriks|bagian terpisah]]''. 
 
 ====Delivery====
+* [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
 
 Kita sudah bahas bagaimana sifat dari masing² bilangan prima kembar yang kita ambil sebagai patokan dan menetapkan angka² kunci yang mewakili karakter pendistribusian bilangan prima:
 
@@ -477,7 +475,7 @@ Dengan demikian disini angka kuncinya adalah '''''[[786]]'''''.
 Karena distribusi bilangan prima sudah diwakili oleh angka² maka sampai disini saya anggap kunci dengan bilangan sudah semua terwakili.
 
 ==Konfigurasi==
-* [[Teori bilangan (Diktat Kuliah)|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
+* [[Pascal’s Triangle|https://pythagoreanism.wordpress.com/]]
 
 Pada bagian ini kita akan bahas lebih detil tentang angka² kunci.
 
@@ -681,7 +679,6 @@ Karena angka ''1771'' sendiri sifatnya adalah basis dari kombinasi ulang maka da
 Sampai disini kita sudah menentukan metoda untuk kunci kedua yaitu '''''[[248]]'''''.
 
 ===Metode===
-* [[Pascal’s Triangle|https://pythagoreanism.wordpress.com/]]
 * [[Pythagorean Right-Angled Triangles|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
 Sekarang kita bahas tentang bagaimana struktur pada ''[[19|sembilanbelas (19)]]'' formasi itu..<br><br>
@@ -773,6 +770,7 @@ Kita akan telusuri lebih lanjut pada bagian berikutnya..
 
 ====Proses====
 * [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
+* [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
 
 Berikut ini kita bahas hubungan ''[[114]]'' dengan ''[[168]]'' dan ''[[618]]''.
 
@@ -958,7 +956,6 @@ Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan y
 
 ====Internal====
 * [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
-* [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
 
 Lalu apa korelasinya dengan Angka ''Fibonacci'?
 
@@ -1185,6 +1182,8 @@ Berdasarkan [[Programming#skema|skema]] dari [[Programming#pola|pola]] dan [[Pro
 ```
 
 ===Target===
+* [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]]
+
 Sampai pada tahap ini semua angka ''True Primes'' sudah selesai kita bahas.
 ```
 True Primes:
@@ -1195,6 +1194,8 @@ Sebagian besar dari paparan ini bukan buah hasil dari pikiran saya melainkan kum
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/74016429-05a05500-49c5-11ea-82dc-2257534fb812.png width=500>|https://kumparan.com/lampu-edison/4-fakta-unik-dalam-angka-matematika-1rW1cAkwk21]]
 
 ====Relevansi====
+* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
+
 Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
 
 Anda sudah mengikuti bahwasanya begitu banyak korelasi dan algoritma yang dapat kita ungkap dengan hanya melakukan pembedahan terhadap angka 
@@ -1212,6 +1213,8 @@ Hal ini tentu bisa difungsikan kedalam bentuk [[Programming#implementasi|pemrogr
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>]]
 
 ====Identifikasi====
+* [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
+
 Dari semua tahapannya, maka jumlah dari formasi, bentuk, juga prosesnya didominasi oleh angka '''''[[6|enam (6)]]''''' yang entah kebetulan atau tidak, angka '''''[[6|enam (6)]]''''' ini adalah setelan yang sama dengan jumlah project yang dapat Anda ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' pada [[Akun-Personal|profile]] Anda di GitHub:
 
 [[Akun-Personal|<img src=https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png>]]
@@ -1246,7 +1249,7 @@ Dengan demikian bukan hanya akan didapatkan suatu harmonisasi yang sempurna mela
 Dari konsep ''[[Programming#implementasi|implementasi kecerdasan]]'' inilah maka project ini lahir. 
 
 ====Faktorisasi====
-* [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
+* [[Greatest Common Factor|https://www.mathsisfun.com/greatest-common-factor.html]]
 
 Sejauh yang saya explore ada beberapa acuan yang sedikit banyak menggunakan keistimewaan dari bilangan prima seperti beberapa ''[[Programming#referensi|referensi]]'' yang saya daftarkan di bawah paparan ini.
 
@@ -1477,7 +1480,7 @@ Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bo
 1:3:4 -- Konsep
 1:3:5 --- Logics ... (11)
 1:4:6 --- Pattern ... (13)
-1:4:7 -- Permutasi
+1:4:7 -- Realisasi
 1:4:8 --- Korelasi ... (17)
 1:4:9 --- Delivery ... (19)
 
@@ -1505,7 +1508,6 @@ Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bo
 ```
 
 ====Implementasi====
-* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
 * [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
 
 Sub yang sedang Anda baca ini adalah sub '''''[[Programming#implementasi|3:4:9 --- Implementasi]]''''' yang membahas ''[[1729|formasi 1729]]'' secara keseluruhan dengan output berupa sebuah ''Tabulasi 6 x 10 (60)''. 
@@ -1527,7 +1529,7 @@ Tabulasi ini terintegrasi dengan ''48 bobot'' dari rangkaian paparan ini dengan 
 <tr align="center"><th colspan="2">Sum</th><th>51</th><th>[[Programming#skema|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=50>]]</th><th>51</th><th>66</th><th>289</th><th>85</th><th>329</th><th>786</th><th>[[Programming#pengembangan|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif width=50>]]</th><th>72</th><th>'''''[[1729]]'''''</th></tr>
 </table>
 
-Seperti mungkin sudah dapat Anda menduga bahwa dari ''[[Programming#arsitektur|sejak mula]]'' masih begitu banyak skema dari angka² istimewa ini yang belum ''[[Programming#skema|terpetakan]]''. Dengan demikian tentunya uraian dari ''[[Programming#konsep|konsep]]'' dan perolehan ''[[Programming#permutasi|hasil akhir]]'' yang didapat bisa jadi benar bisa juga salah. 
+Seperti mungkin sudah dapat Anda menduga bahwa dari ''[[Programming#arsitektur|sejak mula]]'' masih begitu banyak skema dari angka² istimewa ini yang belum ''[[Programming#skema|terpetakan]]''. Dengan demikian tentunya uraian dari ''[[Programming#konsep|konsep]]'' dan perolehan ''[[Programming#realisasi|hasil akhir]]'' yang didapat bisa jadi benar bisa juga salah. 
 
 Perlu dicatat bahwa:
 # Dari sekian ''[[Programming#konfigurasi|konfigurasi]]'' yang ''[[Programming#struktur|dikumpulkan]]'' banyak interpretasi, analisa dan perhitungan komputer yang dipublikasikan oleh para ilmuwan yang bisa juga tidak tepat. Salah satu contohnya adalah tentang jumlah pasangan ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' manusia yang semula diyakini para ilmuwan sebanyak ''[[24]]'' yang ternyata butuh waktu sekian lama untuk kemudian ''[[Programming#regenerasi|terkoreksi]]'' bahwa sebenarnya adalah ''[[23]]''.
