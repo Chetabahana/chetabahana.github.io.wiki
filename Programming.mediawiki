@@ -910,13 +910,53 @@ Sampai disini kita sudah menentukan metoda untuk kunci keempat yaitu '''''[[285]
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73923132-f05ff380-48fc-11ea-8b98-a6a3a727f26e.png>]]
 
+Bila Anda ikuti ''[[27#khusus|formasi 19 kotak]]'', angka terakhirnya bukan berada di kotak ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]'' dengan angka yaitu ''[[50|limapuluh (50)]]''.
+
+Untuk mendapatkan angka terakhir yaitu: ''[[50|limapuluh (50)]]'' pada kotak ''[[13|tigabelas (13)]]'' maka urutannya adalah dengan cara berikut:
+
+# untuk isi ''[[50]]'' maka angka ''[[5]]'' dan ''[[10]]'' harus sudah masuk. 
+# untuk isi ''[[10]]'' maka angka ''[[200]]'' harus sudah masuk.
+# untuk isi ''[[200]]'' maka angka ''[[40]]'' harus sudah masuk
+# untuk isi ''[[40]]'' maka angka ''[[8]]'' harus sudah masuk
+# untuk isi ''[[8]]'' maka angka ''[[30]]'' harus sudah masuk.
+# untuk isi ''[[30]]'' maka angka ''[[1]]'' dan ''[[60]]'' harus sudah masuk.
+# untuk isi ''[[60]]'' maka angka ''[[2]]'' harus sudah masuk.
+
+Dengan urutan di atas maka secara keseluruhan semua kotak sudah terisi dengan semua angka:
+
+```
+1, 2, 5, 8, 10, 30, 40, 50, 60, dan 200
+```
+
+Jadi Anda dapat mencatat bahwa urutan awal nya adalah dari angka ''[[2|dua (2)]]'' dan berakhir di angka ''[[50|limapuluh (50)]]''.
+
+Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.m.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[786]]'' kali cara.
+
+Angka ini persis cocok dengan kunci kelima yaitu '''''[[786]]'''''.
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
+
+Dengan adanya angka ''[[786]]'' ini juga angka ''[[200]]'' diantara kotak itu indikasi bahwa dalam semua siklus maka  sesuai π(1000) = 168, sistem yang digunakan bukan berbasis ''[[10|sepuluh (10)]]'' ataupun ''[[100|seratus (100)]]'' melainkan ''[[1000|seribu (1000)]]'' atau 10³.
+
+Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
+
+Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
+
+Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[1000]]'' dengan ''[[50]]'' yaitu ''950'' yang jika dibagi dengan ''[[50|limapuluh (50)]]'' maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
+
+Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama yaitu ''[[19|sembilanbelas (19)]]''.
+
 ====Internal====
 * [[6 DNA backbone scheme|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
 * [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
 
 Lalu apa korelasinya dengan Angka ''Fibonacci'?
 
-Baik angka ''[[168]]'' maupun ''[[618]]'' bukan angka Fibonacci.
+<br>Baik angka ''[[168]]'' maupun ''[[618]]'' bukan angka Fibonacci.
 
 Angka Fibonacci yang terdekat dengan ''[[618]]'' adalah ''[[610]]'':
 
@@ -955,8 +995,6 @@ Dan ratio ini akan berlaku secara sistemik pada ''Replikasi DNA'' baik untuk jum
 
 <br>[[168|<img src=https://user-images.githubusercontent.com/36441664/74458924-018c9f80-4ebd-11ea-8ca7-870883beaea3.png width=250>]]
 
-Sampai tahap ini kita sudah dapatkan validasi dari sistem yang kita hitung terhadap semua konstanta yang kita ambil.
-
 Sekarang kita gabungkan kedua angka ini:
 
 ```
@@ -965,7 +1003,7 @@ layers 123 + layers 34 =
 786
 ```
 
-Jumlahnya 786 cocok dengan angka kunci kelima:
+Jumlahnya ''[[786]]'' cocok dengan angka kunci kelima:
 ```
 786:Terms
 └── 7:Primes(142857)
