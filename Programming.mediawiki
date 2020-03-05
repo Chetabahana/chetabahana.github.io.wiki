@@ -491,13 +491,13 @@ Oleh karenanya perlu kita tetapkan validasi dari pemetaan keistimewaan berdasark
 
 Seperti yang sudah saya singgung tentang hal ''regenerasi pada sel'' maka dari sekian bahasa alam saya pilih [[konfigurasi|https://www.zenius.net/blog/5689/matematika-dna-biologi-identitas-manusia]] dari ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'', singkatan dari ''Deoxyribonucleic Acid'' yang mana pengetahuan soal ini sudah dikenal luas oleh publik.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/75617833-29efeb80-5b97-11ea-8b92-fd5659b2bc37.png>|https://www.zenius.net/blog/5689/matematika-dna-biologi-identitas-manusia>]]
-
 ''DNA'' adalah satu unit bagian dari ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yang menyimpan dan menyandi instruksi-instruksi [[genetika|https://id.wikipedia.org/wiki/Genetika]] sehingga dapat merepresentasikan setiap ''[[organisme|https://id.wikipedia.org/wiki/Organisme]]'' secara keseluruhan.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=600|https://en.wikipedia.org/wiki/DNA>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/75617833-29efeb80-5b97-11ea-8b92-fd5659b2bc37.png>|https://www.zenius.net/blog/5689/matematika-dna-biologi-identitas-manusia>]]
 
 Kita akan bahas korelasi dari angka² kunci kita dengan ''Sistem DNA''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=600|https://en.wikipedia.org/wiki/DNA>]]
 
 Untuk itu kita mulai dari perihal yang paling mendasar dari ''Sistem DNA''.
 
@@ -514,24 +514,32 @@ Pada sistem ''DNA'' hal ini dikenal dengan istilah ''[[Replication Fork|https://
 ===Struktur===
 * [[Introduction to Arithmetic Operations|https://courses.lumenlearning.com/boundless-algebra/chapter/introduction-to-arithmetic-operations/]]
 
-Kita akan masuk ke bagian yang paling rumit dimana kita akan membedah pasangan bilangan prima dari titik nol. 
+Pada bagian ini kita akan coba bedah ''Sistem DNA''.
 
-```
-Twin Primes:
-(5,7), (11,13), (17,19) = 5-7:Terms
-(19, 17, 12, 11, 19, 18, 43) ∑Terms = 139
+<br>Filosofinya adalah bahwasanya semua fenomena alam termasuk ''Sistem DNA'' itu seharusnya ada dalam struktur angka².
 
-Pair Primes:
-(2, 3), (3, 5), (5, 7), (11, 13), (17, 19) = ?:Terms
-```
-Kita mulai dari ''[[Programming#pola|pola centered hexagon]]'' yaitu terkait sifat khusus dari ''[[6|angka enam (6)]]'':<br><br>
+Kita mulai dari ''[[Programming#pola|pola centered hexagon]]'' yaitu terkait sifat khusus dari angka ''[[6|enam (6)]]'':
 
 ```
 6 = 1 x 2 x 3 = 1 + 2 + 3
 ```
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
-<br>Jadi kita akan sertakan pasangan (2,3) dan (3,5), kedalam ''[[19|sembilanbelas (19)]]'' formasi:
+Kita sudah dapatkan bilangan prima dari formasi angka ''[[6|enam (6)]]'':
+```
+True Primes:
+5, 7, 11, 13, 17,19
+
+True Pairs:
+(5, 7), (11, 13), (17, 19), (29, 31), (41, 43), (59, 61)
+```
+
+Untuk itu saya ingin mengajak Anda untuk telusuri kaidah ''[[prime hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]'' dimana teorinya adalah bahwasanya angka² itu terdistribusi mengikuti alur berikut:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=350>|http://www.hexspin.com/defining-the-prime-hexagon/]]
+
+Sesuai yang sudah saya jelaskan sebelumnya, disini terlihat bahwa distribusinya terjadi secara siklus dengan angka batas yaitu ''[[19|sembilanbelas (19)]]''.
+
+Jadi kita akan coba representasikan distribusi ini kedalam ''[[19|sembilanbelas (19)]]'' formasi:
 
 ```
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
@@ -1407,7 +1415,7 @@ Anda akan melihat bahwa saya sudah mengatur ''[[rangkaian|https://github.com/che
 ```
 Dengan arah mengikuti putaran ''Prime Hexagon'':
 
-<br>[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=350>]]
+<br>[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=350>]]
 
 Strukturnya dibuat dalam 3 bagian yang masing² mewakili Formasi ''[[7]]'', ''[[8]]'' dan ''[[6]]''. 
 
