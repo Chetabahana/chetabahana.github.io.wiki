@@ -168,8 +168,6 @@ Berdasarkan angka ''[[1729]]'' dari konfigurasi angka ''[[6|enam (6)]]'' seperti
 7, 13, 19, ..?
 ```
 
-Untuk menjawabnya maka kita perlu suatu metoda yang dapat menyederhanakan persoalan sehingga memudahkan dalam [[Programming#implementasi|proses pemrograman]] untuk mendapatkan solusi.
-
 Anda mungkin masih ingat ada beberapa bilangan yang jika habis dibagi oleh penjumlahan atau tambahkan angkanya maka bilangan itu merupakan faktor dari bilangan tersebut.
 
 Angka ''[[12]]'':<br>
@@ -356,7 +354,7 @@ The Lowest Term:
 
 Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan pola yang dikenal dengan istilah ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. 
 
-Penelusuran dengan ''[[6|mod 6]]'', tidak ada pola menarik yang muncul. 
+Penelusuran terhadap ''[[6|mod 6]]'', tidak ada pola menarik yang muncul. 
 
 Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|7:Primes(142857)|]]''. Formasi ''[[9|mod 9]]'' ini dikenal dengan istilah ''[[9#shape|enneagram]]''.
 
@@ -459,7 +457,7 @@ Jadi sifatnya adalah transformasi dari formasi ''[[9|sembilan (9)]]'' ke  formas
 
 Karena formasi ''[[Programming#skema|hexagonal]]'' adalah formasi dari angka ''[[6|enam (6)]]'' maka lebih tepat jika formasi ini disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
 
-Untuk selanjutnya formasi diluar ''[[Programming#pola|7:(142857)]]'' dan ''[[Programming#node|8:(157248)]]'' ini kita sebut sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
+Untuk selanjutnya formasi diluar ''[[Programming#pola|7:Primes(142857)]]'' dan ''[[Programming#node|8:Primes(157248)]]'' ini kita sebut sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
 
 Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
 
@@ -878,17 +876,9 @@ Kita bahas korelasi ''[[Method#korelasi|formasi 1-1-4]]'' dengan ''[[Model|forma
 
 <br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
 
-Akar digital dari angka kunci ''[[285]]'' adalah sama dengan angka kunci ''[[114]]'' yaitu ''[[6|enam (6)]]'', dengan kata lain ''[[Model|formasi 2-8-5]]'' ini prinsipnya sebangun atau berpasangan dengan ''[[Method|formasi 1-1-4]]'' yaitu berupa ''[[matriks|https://www.primesdemystified.com/magicmatrix.html]]'' namun dalam arah yang berlawanan. 
+Akar digital dari angka kunci ''[[285]]'' adalah sama dengan angka kunci ''[[114]]'' yaitu ''[[6|enam (6)]]''.
 
-Apa yang dimaksud dengan ''matriks''?
-
-Jadi dalam proses [[Programming#implementasi|pemrograman]] ini kita perlu suatu ilmu yang bisa menjabarkan secara detil tentang apapun proses yang terjadi dalam dua dimensi. Nah ilmu ini disebut ''[[Matriks|https://id.wikipedia.org/wiki/Matriks_(matematika)]]''.
-
-```
-7P:(142857)
-14 x 2 = 28
-28 x 2 + 1 = 28 + 29 = 57
-```
+Dengan kata lain ''[[Model|formasi 2-8-5]]'' ini prinsipnya sebangun atau berpasangan dengan ''[[Method|formasi 1-1-4]]'' yaitu berupa ''[[matriks|https://www.primesdemystified.com/magicmatrix.html]]'' namun dalam arah yang berlawanan. 
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75158789-78415c80-5749-11ea-9870-7e93b49367f0.png width=400>]]
 
