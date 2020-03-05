@@ -145,7 +145,7 @@ atau dari angka yang umum digunakan sebagai rumus untuk mendekati bilangan ''[[p
 
 Terlihat bahwa hasilnya tidak pernah habis dan merupakan bilangan berulang yang terdiri dari ''[[6|enam (6)]]'' angka yaitu ''[[1|satu (1)]]'', ''[[4|empat (4)]]'', ''[[2|dua (2)]]'', ''[[8|delapan (8)]]'', ''[[5|lima (5)]]'', dan ''[[7|tujuh (7)]]''.
 
-Selanjutnya kita sebut saja formasi ini sebagai '''''[[7|P7:Primes(142857)]]'''''.
+Selanjutnya kita sebut saja formasi ini sebagai '''''[[7|7:Primes(142857)]]'''''.
 
 [[Programming#model|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
 
@@ -192,7 +192,7 @@ Setelah ditelusuri dengan ''[[digital root|https://en.wikipedia.org/wiki/Digital
 
 Formasi ini mengikuti formasi Primes (157248).
 
-Oleh karenanya kita tulis saja formasi oktaf ini sebagai '''''[[8#khusus|P8:Primes(157248)]]'''''.
+Oleh karenanya kita tulis saja formasi oktaf ini sebagai '''''[[8#khusus|8:Primes(157248)]]'''''.
 
 [[8#khusus|<img src=https://user-images.githubusercontent.com/36441664/75695293-6c6f1080-5cdc-11ea-9752-a4ab69756bbb.png width=400>]]
 
@@ -204,13 +204,13 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[248]
 * [[Bermatematika: Bilangan Prima Kembar|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
 * [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
 
-Sekarang kita bahas lebih detil lagi tentang ''[[7|P7:Primes(142857)]]'' dan ''[[8|P8:Primes(157248)]]''.
+Sekarang kita bahas lebih detil lagi tentang ''[[7|7:Primes(142857)]]'' dan ''[[8|8:Primes(157248)]]''.
 
-<br>Baik ''[[7|P7:Primes(142857)]]'' maupun ''[[8|P8:Primes(157248)]]'' jumlah banyak angkanya sama yaitu ''[[6|enam (6)]]'' angka.
+<br>Baik ''[[7|7:Primes(142857)]]'' maupun ''[[8|8:Primes(157248)]]'' jumlah banyak angkanya sama yaitu ''[[6|enam (6)]]'' angka.
 
 Dilain pihak seperti yang telah diuraikan Anda bisa lihat bahwa dari sejak awal angka ''[[6|enam (6)]]'' selalu berada dalam formasi.
 
-Dari uraian ''[[Programming#node|P8:Primes(157248)]]'' kita dapati bahwa distribusi bilangan prima dimulai dari angka ''[[5|lima (5)]]''.
+Dari uraian ''[[Programming#node|8:Primes(157248)]]'' kita dapati bahwa distribusi bilangan prima dimulai dari angka ''[[5|lima (5)]]''.
 
 Dengan demikian dapat disimpulkan bahwa distribusi bilangan prima itu kuncinya ada pada ''[[6|enam (6)]]'' bilangan prima yang dimulai dari angka ''[[5|lima (5)]]'':<br>
 
@@ -313,7 +313,7 @@ Maka angka kunci yang menjadi patokan disini adalah gabungan antara angka ''[[15
 157 = 37th prime
 ```
 
-Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[248]]'' akan muncul angka ''157248'' persis seperti angka yang tertera pada formasi ''[[8|P8:157248]]'' yang sudah kita bahas. 
+Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[248]]'' akan muncul angka ''157248'' persis seperti angka yang tertera pada formasi ''[[8|8:157248]]'' yang sudah kita bahas. 
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[157]]'' ini pada ''[[Programming#eksternal|bagian terpisah]]''. 
 
@@ -364,7 +364,7 @@ Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan pola yang dikena
 
 Penelusuran dengan ''[[6|mod 6]]'', tidak ada pola menarik yang muncul. 
 
-Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|P7:Primes(142857)|]]''. Formasi ''[[9|mod 9]]'' ini dikenal dengan istilah ''[[9#shape|enneagram]]''.
+Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|7:Primes(142857)|]]''. Formasi ''[[9|mod 9]]'' ini dikenal dengan istilah ''[[9#shape|enneagram]]''.
 
 [[9#shape|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
 
@@ -372,7 +372,7 @@ Untuk ''[[12|mod 12]]'' akan terbentuk urutan ''[[12#shape|jarum jam]]'':
 
 [[12#shape|<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>]]
 
-Dengan adanya sifat siklik pada yang berujung di angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi enam angka dari ''[[7|(P7:142857)]]'' dan  ''[[8|(P8:157248)]]''.
+Dengan adanya sifat siklik pada yang berujung di angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi enam angka dari ''[[7|(7:142857)]]'' dan  ''[[8|(8:157248)]]''.
 
 Anda akan jumpai seperti misalnya ''P(124578)'' pada metoda yang dikenal dengan ''[[verdix square|https://en.wikipedia.org/wiki/Vedic_square]]'' atau ''P(124875)'' pada  ''[[9#vortex|kaidah vortex]]'' dll.
 
@@ -409,7 +409,7 @@ Disini terjadi proses regenerasi yang terkait dengan angka  ''[[1|satu (1)]]'','
 
 Angka kunci yang muncul adalah gabungan semua angka yang memegang peranan dalam proses yaitu angka ''[[28]]'' dengan angka ''[[5|lima (5)]]'' atau '''''[[285]]''''':
 
-Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[114]]'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''[[7|P7:142857]]'' dikalikan dengan angka ''[[8|delapan (8)]]'':
+Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[114]]'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''[[7|7:142857]]'' dikalikan dengan angka ''[[8|delapan (8)]]'':
 ```
 142857 x 8 = 1142856
              114:285
@@ -431,7 +431,7 @@ Key Numbers:
 1729, 139, 114, 248, 157, 285
 
 Key Primes:
-P7:Primes(142857) & P8:Primes(157248)
+7:Primes(142857) & 8:Primes(157248)
 ```
 
 Bagaimana tentang angka ''[[5|lima (5)]]'' dan ''P(124875)/P(124578)''?
@@ -448,11 +448,11 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 ''<blockquote>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across.</blockquote>''
 ''<blockquote>5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise''</blockquote>''
 
-Jadi tidak seperti halnya formasi ''[[Programming#pola|P7:(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|P8:(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#korelasi|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
+Jadi tidak seperti halnya formasi ''[[Programming#pola|7:(142857)]]'' dari angka ''[[7|tujuh (7)]]'' dan ''[[Programming#node|8:(157248)]]'' dari angka ''[[8|delapan (8)]]'' maka ''[[Programming#korelasi|P(124875)]]'' muncul dari jalan yang berlainan dari ''[[3|tiga (3)]]'' angka yaitu ''[[2]]'', ''[[5]]'' dan ''[[9]]''.
 
 Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi dari salah satu dari yang manapun dari ''[[3|tiga (3)]]'' angka tersebut.
 
-Jika kita gambarkan maka perubahan ''[[Programming#pola|P7:(142857)]]'' ke ''[[Programming#metode|P(124875)]]'' akan mengikuti korelasi berikut:
+Jika kita gambarkan maka perubahan ''[[Programming#pola|7:(142857)]]'' ke ''[[Programming#metode|P(124875)]]'' akan mengikuti korelasi berikut:
 
 <table><tr>
 <td>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif>]]</td>
@@ -465,7 +465,7 @@ Jadi sifatnya adalah transformasi dari formasi ''[[9|sembilan (9)]]'' ke  formas
 
 Karena formasi ''[[Programming#skema|hexagonal]]'' adalah formasi dari angka ''[[6|enam (6)]]'' maka lebih tepat jika formasi ini disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
 
-Untuk selanjutnya kita tulis saja formasi ini sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
+Untuk selanjutnya sebut saja formasi diluar ''[[Programming#pola|7:(142857)]]'' dan ''[[Programming#node|8:(157248)]]'' ini sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
 
 Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
 
@@ -1409,7 +1409,7 @@ Penempatan bilangannya bisa dijelaskan seperti berikut ini:
 Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''. Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
 ```
-1:1:0 - Arsitektur ... P7:Primes(142857)
+1:1:0 - Arsitektur ... 7:Primes(142857)
 1:2:1 -- Skema ... (6)
 1:2:2 --- Pola ... (7)
 1:3:3 --- Kode ... (8)
