@@ -510,34 +510,20 @@ Pada ''Sistem DNA'' hal ini dikenal dengan istilah ''[[Replication Fork|https://
 ===Struktur===
 * [[Introduction to Arithmetic Operations|https://courses.lumenlearning.com/boundless-algebra/chapter/introduction-to-arithmetic-operations/]]
 
-Sekarang kita coba bedah lebih lanjut ''[[27#khusus|sistem 3’-5’]]'' pada sel DNA.
+Sekarang kita coba bedah lebih lanjut ''[[27#khusus|Sistem 3’-5’]]'' pada sel DNA.
 
 <br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75609055-fa5dc680-5b37-11ea-9e2b-d43f3413e341.png width=300>]]
 
 Filosofinya adalah bahwasanya semua fenomena alam termasuk ''Sistem DNA'' itu seharusnya ada dalam struktur angka².
 
-Kita mulai dari ''[[Programming#pola|pola centered hexagon]]'' yaitu terkait sifat khusus dari angka ''[[6|enam (6)]]'':
+Sesuai yang sudah saya jelaskan sebelumnya, sesuai dengan formasi formasi angka ''[[6|enam (6)]]'' distribusi angka² terjadi secara siklus dengan angka batas yaitu ''[[19|sembilanbelas (19)]]''.
 
-```
-6 = 1 x 2 x 3 = 1 + 2 + 3
-```
-
-Kita sudah dapatkan bilangan prima dari formasi angka ''[[6|enam (6)]]'':
 ```
 True Primes:
 5, 7, 11, 13, 17,19
-
-True Pairs:
-(5, 7), (11, 13), (17, 19), (29, 31), (41, 43), (59, 61)
 ```
 
-Untuk itu saya ingin mengajak Anda untuk telusuri kaidah ''[[prime hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]'' dimana teorinya adalah bahwasanya angka² itu terdistribusi mengikuti alur berikut:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=350>|http://www.hexspin.com/defining-the-prime-hexagon/]]
-
-Sesuai yang sudah saya jelaskan sebelumnya, disini terlihat bahwa distribusinya terjadi secara siklus dengan angka batas yaitu ''[[19|sembilanbelas (19)]]''.
-
-Jadi kita akan coba representasikan distribusi ini kedalam ''[[19|sembilanbelas (19)]]'' formasi:
+Jadi kita akan coba representasikan distribusi angka² kedalam ''[[19|sembilanbelas (19)]]'' formasi:
 
 ```
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
@@ -546,6 +532,18 @@ Jadi kita akan coba representasikan distribusi ini kedalam ''[[19|sembilanbelas 
 |   |   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |    |    |
 +---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
 ```
+
+Kita mulai dari ''[[Programming#pola|pola centered hexagon]]'' yaitu terkait sifat khusus dari angka ''[[6|enam (6)]]'':
+
+```
+6 = 1 x 2 x 3 = 1 + 2 + 3
+```
+
+Untuk itu saya ingin mengajak Anda untuk telusuri kaidah ''[[prime hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]'' dimana teorinya adalah bahwasanya angka² itu terdistribusi mengikuti alur berikut:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=350>|http://www.hexspin.com/defining-the-prime-hexagon/]]
+
+Disini terlihat bahwa distribusinya terjadi secara siklus dengan angka batas yaitu ''[[19|sembilanbelas (19)]]''.
 
 Karena prosesnya cukup rumit maka saya bahas khusus pada ''[[27#Khusus|bagian tersendiri]]''.
 
@@ -558,7 +556,13 @@ Anda bisa ikuti dimana hasil akhir setelah semua kotak sudah terisi, kita bahkan
 | 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 ```
-Pada sistem ini kita dapatkan deret pertama diawali ''[[3|tiga (3)]]'' angka yaitu (2,60,40) dan deret kedua yaitu (1,30,40). Jadi kita mulai dengan jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':<br><br>
+Pada sistem ini kita dapatkan deret pertama diawali ''[[3|tiga (3)]]'' angka yaitu (2,60,40) dan deret kedua yaitu (1,30,40). 
+
+Karena formasi satu siklus berakhir di angka ''[[19|sembilanbelas (19)]]'' maka filosofi dari ketiga angka pada deret kedua ini adalah adalah merupakan pecahan dari formasi utuh.
+
+Hal ini bisa dikorelasikan dengan ''[[27#khusus|Sistem 3’-5’]]'' dimana sistem berada di kondisi awal proses duplikasi genetik dengan formasi angka ''[[3|tiga (3)]]''.
+
+Jadi kita mulai dengan jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':<br><br>
 
 '''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
 
