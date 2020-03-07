@@ -608,10 +608,10 @@ P(5, 7), (11, 13), (17, 19)
                    └── 1 + 3 + 9 = 13
                                     └── 1 + 3 = 4
 ```
-Jumlahnya '''''[[139]]''''' cocok dengan angka kunci pertama..<br>
+Jumlahnya '''''[[139]]''''' cocok dengan angka [[Programming#pola|kunci pertama]]..<br>
 Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Attribute|formasi 1-3-9]]''.<br><br>
 
-Sampai disini kita sudah menentukan metoda untuk kunci pertama yaitu '''''[[139]]'''''.
+Sampai disini kita sudah menentukan metoda untuk [[Programming#pola|kunci pertama]] yaitu '''''[[139]]'''''.
 
 ====Hirarki====
 * [[29 Replicant Factorizations|https://www.primesdemystified.com/countingprimes.html]]
@@ -620,11 +620,13 @@ Pada Sistem DNA ''[[Programming#model|Rekombinasi|]]'' berkaitan dengan ''[[Arti
 
 <br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=200>]]
 
-Detilnya saya bahas [[Attribute#konfigurasi|terpisah]] terkait '''''[[29#khusus|29 Faktor Replikasi]]'''''
+Berikut ini skema kromosom sebelum dan sesudah peristiwa duplikasi:
 
 [[Attribute#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/75610014-2f6e1700-5b40-11ea-97bb-0465b8f30b4a.png width=300]]
 
-Ini ditunjukkan oleh variasi dari salinan:
+Detilnya saya bahas [[Attribute#konfigurasi|terpisah]] terkait ''[[28]]'' bilangan lainnya yang berfungsi seperti angka ''[[Attribute#konfigurasi|1771]]'' sehingga semuanya berjumlah '''''[[29#khusus|29 Faktor Replikasi]]'''''.
+
+Bilangan ini merupakan basis dari duplikasi. Ini ditunjukkan oleh variasi dari salinan terhadap angka ''[[Attribute#konfigurasi|1771]]'':
 
 [[Attribute#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/75914207-f1962900-5e86-11ea-8dda-87df0577e707.png width=500]]
 
@@ -639,10 +641,10 @@ Ini ditunjukkan oleh variasi dari salinan:
 248 = 19 + 1 + 12 + 2 x (48 + 60)
 248 = 19 + 1 + 12 + 48 + 168
 ```
-Jumlahnya '''''[[248]]''''' cocok dengan angka kunci kedua..<br>
+Jumlahnya '''''[[248]]''''' cocok dengan angka [[Programming#node|kunci kedua]]..<br>
 Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Artifacts|formasi 2-4-8]]''.<br><br>
 
-Sampai disini kita sudah menentukan metoda untuk kunci kedua yaitu '''''[[248]]'''''.
+Sampai disini kita sudah menentukan metoda untuk [[Programming#node|kunci kedua]] yaitu '''''[[248]]'''''.
 
 ===Metode===
 * [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
@@ -710,7 +712,7 @@ Sistem (center layers hexagon):
 114 = 6 + 48 + 60 = 6 + 108
 ```
 
-Jumlahnya '''''[[114]]''''' cocok dengan angka kunci ketiga..<br>
+Jumlahnya '''''[[114]]''''' cocok dengan angka [[Programming#logics|kunci ketiga]]..<br>
 Selanjutnya kita sebut saja formasi ini sebagai ''[[Method#korelasi|formasi 1-1-4]]''
 
 Anda lihat ''[[Method#korelasi|formasi 1-1-4]]'' pada kombinasi ini dibentuk dari gabungan angka ''[[48]]'' dan ''[[60]]'' dengan angka ''[[6|enam (6)]]'' yang disini berfungsi secara unit hexagon sebagai pengatur dan penyimpan informasi genetik dari semua proses.
@@ -724,7 +726,7 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 Disini Anda bisa melihat bahwa angka ''[[4|empat (4)]]'' disebar dalam '''''bentuk segitiga''''' yang pada proses di atas ini dibentuk secara keseluruhan dengan ''[[Method#korelasi|formasi 1-1-4]]''.
 
-Sampai disini kita sudah menentukan metoda untuk kunci ketiga yaitu '''''[[114]]'''''.
+Sampai disini kita sudah menentukan metoda untuk [[Programming#logics|kunci ketiga]] yaitu '''''[[114]]'''''.
 
 ====Matriks====
 * [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
@@ -769,7 +771,7 @@ Dengan demikian disini akan terjadi transformasi sistem antara angka ''[[5|lima 
 
 Disini formasi angka ''[[3|tiga (3)]]'' menyebar dalam '''''bentuk segiempat''''' dengan korelasi antara formasi angka ''[[4|empat (4)]]'' dan ''[[7|tujuh (7)]]'' yang secara keseluruhan merupakan ''[[Model|formasi 2-8-5]]''.
 
-Sampai disini kita sudah menentukan metoda untuk kunci keempat yaitu '''''[[285]]'''''.
+Sampai disini kita sudah menentukan metoda untuk [[Programming#korelasi|kunci keempat]] yaitu '''''[[285]]'''''.
 
 ===Interaksi===
 * [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
@@ -782,7 +784,7 @@ Sekarang kita gabungkan kedua angka ini:
 
 '''''X<sub>1</sub> + .. + X<sub>19</sub> = 618 + 168 = 786'''''
 
-Jumlahnya ''[[786]]'' cocok dengan angka kunci kelima:
+Jumlahnya ''[[786]]'' cocok dengan angka [[Programming#delivery|kunci kelima]]:
 ```
 786:Terms
 └── 7:Primes(142857)
@@ -906,10 +908,10 @@ Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh 
 
 ''<blockquote><b>50 can be [[partitioned|https://en.wikipedia.org/wiki/Integer_partition]] into powers of two in [[786|https://en.wikipedia.org/wiki/786_(number)]] different ways</b><br>(sequence [[A000123|https://oeis.org/A000123]] in the [[OEIS|https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences]]).</blockquote>''
 
-Angka ini persis cocok dengan kunci kelima yaitu '''''[[786]]'''''.<br>
+Angka ini persis cocok dengan [[Programming#delivery|kunci kelima]] yaitu '''''[[786]]'''''.<br>
 Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Track|formasi 7-8-6]]''.
 
-Sampai disini kita sudah menentukan metoda untuk kunci kelima yaitu '''''[[786]]'''''.
+Sampai disini kita sudah menentukan metoda untuk [[Programming#delivery|kunci kelima]] yaitu '''''[[786]]'''''.
 
 ====Eksternal====
 * [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
@@ -975,7 +977,7 @@ Karena angka ''[[5|lima (5)]]'' merupakan angka dari ''Replikasi Sistem DNA'' ma
 
 [[27#khusus|<img src=https://user-images.githubusercontent.com/36441664/75351925-7c9d7f00-58db-11ea-80f5-bf8e6e4138d1.png>]]
 
-Sampai disini kita sudah menentukan metoda untuk kunci terakhir yaitu '''''[[157]]''''' dan '''''[[1729]]'''''.
+Sampai disini kita sudah menentukan metoda untuk [[Programming#pattern|kunci terakhir]] yaitu '''''[[157]]''''' dan '''''[[1729]]'''''.
 
 Dengan demikian konsep ini lengkap untuk bisa masuk ke ''[[Programming#implementasi|pemrograman]]''.
 
