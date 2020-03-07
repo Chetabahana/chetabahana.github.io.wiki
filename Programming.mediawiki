@@ -777,9 +777,25 @@ Sampai disini kita sudah menentukan metoda untuk kunci keempat yaitu '''''[[285]
 ===Interaksi===
 * [[Parsing Digital Root Factorization Dyads|https://www.primesdemystified.com/twinprimes.html]]
 
-Lalu apa korelasinya dengan angka ''[[618]]''?
+Lalu apa korelasi angka ''[[168]]'' dengan angka ''[[618]]''.
 
 <br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=300>]]
+
+Sekarang kita gabungkan kedua angka ini:
+
+```
+layers 123 + layers 34 =
+618 + 168 = 
+786
+```
+
+Jumlahnya '''''[[786]]''''' cocok dengan angka kunci kelima:
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
 
 Baik angka ''[[168]]'' maupun ''[[618]]'' bukan angka Fibonacci.
 
@@ -831,21 +847,6 @@ Pada bagian ini kita akan bahas lebih detil tentang ''[[27#khusus|formasi 19 kot
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 ```
 
-Sekarang kita gabungkan kedua angka ini:
-
-```
-layers 123 + layers 34 =
-618 + 168 = 
-786
-```
-
-Jumlahnya '''''[[786]]''''' cocok dengan angka kunci kelima:
-```
-786:Terms
-└── 7:Primes(142857)
-    └── 8:Primes(157248)
-        └── 6:Primes(124875)
-```
 Bila Anda ikuti [[27#khusus|proses pengisian]], angka terakhir dari bukan berada di kotak ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]'' dengan angka yaitu ''[[50|limapuluh (50)]]''.
 
 Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' merupakan batas formasi awal dari sistem sebagai picu dalam mebentuk formasi di batas akhir yaitu ''[[19|sembilanbelas (19)]]''. 
