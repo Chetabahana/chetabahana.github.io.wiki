@@ -657,7 +657,7 @@ Sekarang kita bahas tentang bagaimana struktur pada ''[[19|sembilanbelas (19)]]'
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 ```
 
-Detilnya saya bahas terpisah terkait korelasi dari ''[[Artifacts#struktur|formasi 2-4-8]]'' dengan angka '''''[[168]]''''' dan '''''[[618]]''''' hasil penjumlahan kotak ke-1 sampai -7 dan kotak ke-8 sampai -19.
+Detilnya saya bahas [[Artifacts#struktur|terpisah]] terkait korelasi dari ''[[Artifacts#struktur|formasi 2-4-8]]'' dengan angka '''''[[168]]''''' dan '''''[[618]]''''' hasil penjumlahan kotak ke-1 sampai -7 dan kotak ke-8 sampai -19.
 
 ```
 dr(168) = dr(618) = 6
@@ -757,9 +757,11 @@ Hal ini bisa ditunjukkan secara sederhana dengan faktorisasi dari angka ''[[28|d
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75158789-78415c80-5749-11ea-9870-7e93b49367f0.png width=400>]]
 
+Akar digital dari angka ''[[28|duapuluhdelapan (28)]]'' adalah angka ''[[1|satu (1)]]''. Jadi hampir mirip dengan angka batas ''[[19|sembilanbelas (19)]]''.
+
 ''<blockquote>Twenty-eight is the only known number which can be expressed as a sum of the first non negative integers (1 + 2 + 3 + 4 + 5 + 6 + 7), a sum of the first primes (2 + 3 + 5 + 7 + 11) and a sum of the first non primes (1 + 4 + 6 + 8 + 9) and <b>there is probably no other number with this property.</b></blockquote>''
 
-Detilnya saya bahas [[Method#korelasi|terpisah]] terkait korelasi dari ''[[Model#Konfigurasi|formasi 2-8-5]]'' dan ''[[Method|formasi 1-1-4]]'' dengan angka ''[[4|empat (4)]]'' dan ''[[7|tujuh (7)]]'' sebagai faktor dari angka ''[[28|duapuluhdelapan (28)]]''.
+Detilnya saya bahas [[Model#konfigurasi|terpisah]] terkait korelasi dari ''[[Model#Konfigurasi|formasi 2-8-5]]'' dan ''[[Method|formasi 1-1-4]]'' dengan angka ''[[4|empat (4)]]'' dan ''[[7|tujuh (7)]]'' sebagai faktor dari angka ''[[28|duapuluhdelapan (28)]]''.
 
 [[Method#korelasi|<img src=https://user-images.githubusercontent.com/36441664/72175410-a9bace80-340e-11ea-9ab1-e714c0c99f2d.jpg>]]
 
@@ -856,8 +858,11 @@ Dan ini akan berlaku secara sistemik pada ''Replikasi DNA'' baik untuk jumlah ya
 * [[Accurate Estimation of the Number of Binary Partitions|https://oeis.org/A000123/a000123.pdf]]
 * [[How do you explain that 50 can be partitioned into powers of two in 786 different ways?|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways]]
 
-Pada bagian ini kita akan bahas lebih detil tentang ''[[27#khusus|formasi 19 kotak]]''.<br><br>
+Pada bagian ini kita akan bahas formasi angka ''[[786]]'' secara internal.<br><br>
 
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=200>]]
+
+Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|limapuluh (50)]]''.
 ```
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 | 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
@@ -917,9 +922,11 @@ Sampai disini kita sudah menentukan metoda untuk kunci kelima yaitu '''''[[786]]
 * [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
 * [[Nanophotonic Biosensors for Deciphering Gene Regulation Pathways|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
 
-Sekarang kita akan bahas korelasi sistem dengan interaksi genetik.
+Pada bagian ini kita akan bahas angka ''[[Track|formasi 7-8-6]]'' secara external.
 
 <br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73923132-f05ff380-48fc-11ea-8b98-a6a3a727f26e.png>]]
+
+Kita akan bahas korelasi sistem dengan interaksi genetik.
 
 Seperti halnya angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' yang memiliki siklus periodik maka angka ''[[23|duapuluhtiga (23)]]'' adalah juga ''[[angka siklus|https://en.m.wikipedia.org/wiki/Transposable_integer]]'' bedanya siklus nya adalah ''[[22|duapuluhdua (22)]]'' periodik.
 
