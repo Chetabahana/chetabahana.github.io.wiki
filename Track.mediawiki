@@ -9,7 +9,76 @@ __TOC__
 [[<img src=https://user-images.githubusercontent.com/36441664/72419971-72527600-37b0-11ea-9c05-8592aeb3f70d.png>|https://en.wikipedia.org/wiki/Graph_theory]]
 
 ====Pola====
-[[<img src=https://user-images.githubusercontent.com/36441664/72419640-ca3cad00-37af-11ea-851a-2fb21de374d2.jpg width=400>|https://en.wikipedia.org/wiki/Ant_colony_optimization_algorithms]]
+* [[Accurate Estimation of the Number of Binary Partitions|https://oeis.org/A000123/a000123.pdf]]
+* [[How do you explain that 50 can be partitioned into powers of two in 786 different ways?|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways]]
+
+Pada bagian ini kita akan bahas formasi angka ''[[786]]'' secara internal.<br><br>
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=200>]]
+
+Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|limapuluh (50)]]''.
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+
+Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
+
+Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
+
+Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[1000]]'' dengan ''[[50]]'' yaitu ''950'' yang jika dibagi dengan ''[[50|limapuluh (50)]]'' maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
+
+Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama yaitu ''[[19|sembilanbelas (19)]]''.
+
+Namun bila Anda ikuti [[27#khusus|proses pengisian]], angka terakhir dari bukan berada di kotak ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]'' dengan angka yaitu ''[[50|limapuluh (50)]]''.
+
+Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' merupakan batas formasi awal dari sistem sebagai picu dalam mebentuk formasi di batas akhir yaitu ''[[19|sembilanbelas (19)]]''. 
+
+''<blockquote>13 is <b>rather</b> the top right prime position it mirrors <b>18</b>, cascading out to the <b>left</b> and back around the system.</blockquote>''
+''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 13 or <b>17 and 19</b>. All <b>squarred primes</b> land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be <b>a multiplies of 12</b>.</blockquote>''
+
+Hal ini kita akan bahas pada [[13#pola|bagian tersendiri]].
+
+Untuk mendapatkan angka terakhir yaitu: ''[[50|limapuluh (50)]]'' pada kotak ''[[13|tigabelas (13)]]'' maka urutannya adalah dengan cara berikut:
+
+# untuk isi ''[[50]]'' maka angka ''[[5]]'' dan ''[[10]]'' harus sudah masuk. 
+# untuk isi ''[[10]]'' maka angka ''[[200]]'' harus sudah masuk.
+# untuk isi ''[[200]]'' maka angka ''[[40]]'' harus sudah masuk
+# untuk isi ''[[40]]'' maka angka ''[[8]]'' harus sudah masuk
+# untuk isi ''[[8]]'' maka angka ''[[30]]'' harus sudah masuk.
+# untuk isi ''[[30]]'' maka angka ''[[1]]'' dan ''[[60]]'' harus sudah masuk.
+# untuk isi ''[[60]]'' maka angka ''[[2]]'' harus sudah masuk.
+
+Dengan urutan di atas maka secara keseluruhan semua kotak sudah terisi dengan semua angka:<br><br>
+```
+1, 2, 5, 8, 10, 30, 40, 50, 60, dan 200
+```
+
+Jadi Anda dapat mencatat bahwa urutan awal nya adalah dari angka ''[[2|dua (2)]]'' dan berakhir di angka ''[[50|limapuluh (50)]]''.
+
+Anda lihat bahwa penelusuran bertingkat dari angka ''[[2|dua (2)]]'' ke angka ''[[50|limapuluh (50)]]'' seperti ini tidak akan terjadi bila tidak karena struktur ''[[786]]'' yang merupakan gabungan konfigurasi ''[[168]]'' dengan ''[[618]]''.
+
+Lalu apa keistimewaan dari korelasi angka ''[[2|dua (2)]]'' dengan ''[[50|limapuluh (50)]]'' ini?
+
+Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[786]]'' kali cara.
+
+''<blockquote><b>50 can be [[partitioned|https://en.wikipedia.org/wiki/Integer_partition]] into powers of two in [[786|https://en.wikipedia.org/wiki/786_(number)]] different ways</b><br>(sequence [[A000123|https://oeis.org/A000123]] in the [[OEIS|https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences]]).</blockquote>''
+
+[[Metode|https://oeis.org/A000123/a000123.pdf]] yang digunakan adalah seperti berikut:<br>
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76151673-ff97b400-60e9-11ea-952f-7bae8c842ee6.png width=600>|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways/answer/Mo-Nastri]]<br>
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76151683-11795700-60ea-11ea-993a-f4d1b28c26ab.png width=600>|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways/answer/Mo-Nastri]]
+
+[[Tabulasi sampai n = 128|https://oeis.org/A000123/a000123.pdf]]:<br>
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76151833-bba5ae80-60eb-11ea-9d08-6a9ac7ebec63.png>|https://oeis.org/A000123/a000123.pdf]]
+
+Angka ini persis cocok dengan [[Programming#delivery|kunci kelima]] yaitu '''''[[786]]'''''.<br>
+Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Track|formasi 7-8-6]]''.
 
 ====Node====
 [[Route#arsitektur|<img src=https://user-images.githubusercontent.com/36441664/69798579-26e60780-1204-11ea-8607-24eb711a297a.png width=600>]]
