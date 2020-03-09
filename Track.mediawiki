@@ -3,10 +3,16 @@
 __TOC__
 
 ==Arsitektur==
-[[<img src=https://user-images.githubusercontent.com/36441664/72661874-31599c00-3a12-11ea-94c4-1e7d8bbc82c8.jpg width=200>|https://en.wikipedia.org/wiki/Social_network]]
-
-===Skema===
 [[<img src=https://user-images.githubusercontent.com/36441664/72419971-72527600-37b0-11ea-9c05-8592aeb3f70d.png>|https://en.wikipedia.org/wiki/Graph_theory]]
+
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
+===Skema===
+[[<img src=https://user-images.githubusercontent.com/36441664/72661874-31599c00-3a12-11ea-94c4-1e7d8bbc82c8.jpg width=300>|https://en.wikipedia.org/wiki/Social_network]]
 
 ====Pola====
 * [[Accurate Estimation of the Number of Binary Partitions|https://oeis.org/A000123/a000123.pdf]]
@@ -14,7 +20,7 @@ __TOC__
 
 Pada bagian ini kita akan bahas formasi angka ''[[786]]'' secara internal.<br><br>
 
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=200>]]
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=300>]]
 
 Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|limapuluh (50)]]''.
 ```
