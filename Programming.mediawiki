@@ -973,12 +973,9 @@ Sebagian besar dari paparan ini bukan buah hasil dari pikiran saya melainkan kum
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/74016429-05a05500-49c5-11ea-82dc-2257534fb812.png width=500>|https://kumparan.com/lampu-edison/4-fakta-unik-dalam-angka-matematika-1rW1cAkwk21]]
 
-===Target===
-* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
-
 Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
 
-<br>Anda sudah mengikuti bahwasanya begitu banyak korelasi dan algoritma yang dapat kita ungkap dengan hanya melakukan pembedahan terhadap angka 
+Anda sudah mengikuti bahwasanya begitu banyak korelasi dan algoritma yang dapat kita ungkap dengan hanya melakukan pembedahan terhadap angka 
 '''''[[Programming#implementasi|1729]]'''''. 
 
 ```
@@ -988,9 +985,26 @@ Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa memb
 19 » (1-5-7): 786 + 157 + 786 = 1729 (19 - 13 = 6 layers)
 ```
 
+===Target===
+* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
+
 Hal ini tentu bisa difungsikan kedalam bentuk [[Programming#implementasi|pemrograman]], misalnya dalam bentuk penjumlahan untuk distribusi secara horizontal atau bentuk perkalian untuk distribusi vertikal.
 
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>]]
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png width=600>]]
+
+Hal yang penting untuk menjadi catatan adalah bahwasanya komputer itu juga seperti halnya kita sendiri, dia sampai kapanpun akan berbatas. 
+
+Contoh sederhana saja misanya kita ingin tahu berapa akar dari bilangan ''[[2|dua (2)]]'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png width=250>|https://en.wikipedia.org/wiki/Square_root_of_2]]
+
+Pengujian yang sudah dilakukan adalah seperti ini:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73057664-ab7f9a00-3ec4-11ea-9ed2-374039005aee.png>|https://en.wikipedia.org/wiki/Square_root_of_2#Record_progression]]
+
+Hal ini memberikan kesimpulan bahwa secanggih apapun suatu komputer yang sudah dan akan dibuat oleh manusia maka dia pasti dibatasi. 
+
+Ada titik² tertentu dimana suatu proses perhitungan atau [[Programming#implementasi|proses pemrograman]] tidak akan pernah bisa selesai jika tidak dilakukan pembatasan yang disepakati bersama.
 
 ====Relevansi====
 * [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
@@ -1027,20 +1041,6 @@ else do something..
 Algoritma ini bisa ditemukan pada [[Algoritma Needleman–Wunsch|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]] yang digunakan untuk Mengidentifikasi Mutasi pada Sekuen DNA.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]]
-
-Hal yang penting untuk menjadi catatan adalah bahwasanya komputer itu juga seperti halnya kita sendiri, dia sampai kapanpun akan berbatas. 
-
-Contoh sederhana saja misanya kita ingin tahu berapa akar dari bilangan ''[[2|dua (2)]]'':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png width=250>|https://en.wikipedia.org/wiki/Square_root_of_2]]
-
-Pengujian yang sudah dilakukan adalah seperti ini:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73057664-ab7f9a00-3ec4-11ea-9ed2-374039005aee.png>|https://en.wikipedia.org/wiki/Square_root_of_2#Record_progression]]
-
-Hal ini memberikan kesimpulan bahwa secanggih apapun suatu komputer yang sudah dan akan dibuat oleh manusia maka dia pasti dibatasi. 
-
-Ada titik² tertentu dimana suatu proses perhitungan atau [[Programming#implementasi|proses pemrograman]] tidak akan pernah bisa selesai jika tidak dilakukan pembatasan yang disepakati bersama.
 
 ====Identifikasi====
 * [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]]
