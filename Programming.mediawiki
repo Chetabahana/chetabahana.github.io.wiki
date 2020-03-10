@@ -1145,15 +1145,18 @@ Kemudian kita lanjutkan ''akar digital'' sampai ke bilangan paling dasar.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>|https://oeis.org/A003215]]
 
-Terlihat bahwa angka ''1, 4, dan 7'' merupakan akar paling dasar. Dominasinya di angka ''[[1|satu (1)]]'' dan ''[[4|empat (4)]]''. Karenanya ''[[Artifacts|114]]'' adalah angka kunci dasar paling dominan untuk basis faktorisasi.
+Terlihat bahwa angka ''1, 4, dan 7'' merupakan akar paling dasar. 
 
-Dengan demikian angka² dibawah ''[[Artifacts|114]]'' adalah angka kunci pada halaman tersendiri. 
+Karena dominasinya di angka ''[[1|satu (1)]]'' dan ''[[4|empat (4)]]'' maka ''[[Artifacts|114]]'' adalah angka kunci dasar paling dominan untuk basis faktorisasi.
+
+Dengan demikian [[Programming#implementasi|Mapping]] akan dilakukan sesuai [[Programming#proses|format]]: ''6 + 48 + 60 = 114''. Detilnya kita bahas [[Artifacts#penelusuran|terpisah]].
+
+Konsekuensinya angka² dibawah ''[[Artifacts|114]]'' adalah juga merupakan angka kunci, untuk mereka kita buat halaman tersendiri. 
 
 Untuk angka² diatasnya kita atur seperti berikut:
 
 # Angka² diarahkan ke halaman formasi pengumpul yaitu ''[[Track|formasi 7-8-6]]''.
 # Angka ''[[Programming#implementasi|1729]]'' diarahkan hanya ke satu halaman yaitu yang sedang Anda baca ini.
-# [[Programming#implementasi|Mapping]] dilakukan sesuai [[Programming#proses|format]]: ''6 + 48 + 60 = 114''. Detilnya kita bahas [[Artifacts#penelusuran|terpisah]].
 
 ===Algoritma===
 * [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
