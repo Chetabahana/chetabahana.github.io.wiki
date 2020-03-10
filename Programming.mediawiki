@@ -225,7 +225,7 @@ Dalam dunia matematik pasangan bilangan seperti ini disebut dengan '''''[[bilang
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73946420-7cd3db80-4928-11ea-8cdf-1859c18a6c94.png width=300>|https://en.wikipedia.org/wiki/Twin_prime]]
 
-Berikutnya kita akan coba telusuri tentang bagaimana penyebaran dari bilangan prima kembar. 
+Berikutnya kita coba telusuri bagaimana penyebaran dari bilangan prima kembar. 
 
 Untuk pasangan bilangan ''[[11|sebelas (11)]]'' dan ''[[13|tigabelas (13)]]'' didapat angka ''[[24|duapuluhempat (24)]]'':
 
@@ -254,17 +254,9 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Meth
 ====Pattern====
 * [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
 
-Kita telah bahas bahwa bilangan patokan ada ''[[6|enam (6)]]'' yaitu:<br><br>
-```
-True Primes:
-5, 7, 11, 13, 17, 19
-```
-
-Anda sedikit banyak sudah dapat menduga bahwa topik berikutnya adalah tentang ''[[3|tiga (3)]]'' angka lainnya yang belum tersentuh yaitu ''[[17|tujuhbelas (17)]]'', ''[[19|sembilan belas (19)]]'', dan ''[[5|lima (5)]]''.
-
 Diantara angka ''[[17|tujuhbelas (17)]]'' dan ''[[13|tigabelas (13)]]'' ada angka ''[[15|limabelas (15)]]'' berlaku sebagai titik tengah pada bilangan prima diluar ''(2, 3, 5)'' setiap pengulangan basis ''[[30|tigapuluh (30)]]'':
 
-[[<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=500>|https://www.primesdemystified.com/]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=500>|https://www.primesdemystified.com/]]
 
 Disini sekali lagi angka ''[[6|enam (6)]]'' menunjukkan dominasi nya sebagai formasi sistem ''bilangan prima kembar'' sebagai patokan dengan jumlah ''[[6|enam (6)]]'' pasang:
 
@@ -291,11 +283,9 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Trac
 ===Realisasi===
 * [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
 
-Angka ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' merupakan bilangan prima kembar yang berpasangan. Mereka mengapit angka ''[[18|delapanbelas (18)]]''. 
+Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memiliki siklus ''[[6|enam (6)]]'' periodik maka angka  ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' adalah juga ''[[angka siklus|https://en.wikipedia.org/wiki/Transposable_integer]]'':
 
-<br>Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memiliki siklus ''[[6|enam (6)]]'' periodik maka angka  ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' adalah juga ''[[angka siklus|https://en.wikipedia.org/wiki/Transposable_integer]]'':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73851541-3fa41680-4860-11ea-8332-443ddacf6bc9.png width=300>|https://en.wikipedia.org/wiki/Cyclic_number]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/73851541-3fa41680-4860-11ea-8332-443ddacf6bc9.png width=300>|https://en.wikipedia.org/wiki/Cyclic_number]]
 
 Bedanya siklus nya bukan ''[[6|enam (6)]]'' melainkan ''[[16|enambelas (16)]]'' dan ''[[18|delapanbelas (18)]]'' periodik.
 
