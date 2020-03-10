@@ -573,7 +573,7 @@ Detilnya saya bahas [[Attribute#konfigurasi|terpisah]] dimana dari angka ini did
 
 <br>[[Attribute#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>]]
 
-''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
+''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan ''[[2|dua (2)]]'' kromosom yang disusun ulang (C1 dan C2).
 
 ```
 Twin Primes:
@@ -597,6 +597,11 @@ P(5, 7), (11, 13), (17, 19)
 Jumlahnya '''''[[Attribute|139]]''''' cocok dengan angka [[Programming#pola|kunci pertama]]..<br>
 Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Attribute|formasi 1-3-9]]''.<br><br>
 
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, ada korelasi dengan angka '''''[[2|dua (2)]]'''''. Coba simak kalimat berikut:  
+
+''<blockquote><b>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across</b> (Red: illustrated by an <b>[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]</b> covering number <b>2</b>).</blockquote>''
+
 Sampai disini kita sudah menentukan metoda untuk [[Programming#pola|kunci pertama]] yaitu '''''[[Attribute|139]]'''''.
 
 ====Hirarki====
@@ -612,7 +617,7 @@ Berikut ini skema kromosom sebelum dan sesudah peristiwa duplikasi:
 
 Detilnya saya bahas [[Artifacts#konfigurasi|terpisah]] terkait ''[[28]]'' bilangan lainnya yang berfungsi seperti angka ''[[Attribute#konfigurasi|1771]]'' sehingga semuanya berjumlah '''''[[29#khusus|29 Faktor Replikasi]]'''''.
 
-Bilangan ini merupakan basis dari duplikasi.
+Karena angka ''1771'' sendiri sifatnya adalah basis dari kombinasi ulang maka dapat kita anggap ''[[29#khusus|29 Faktor Replikasi]]'' ini sebagai ''[[Channel#skema|pilar]]'' yang membentuk ''hirarki'' dari ''[[Artifacts|formasi 2-4-8]]'' secara keseluruhan. 
 
 Ini ditunjukkan oleh variasi dari ''[[interpolasi|https://id.wikipedia.org/wiki/Interpolasi_(matematika)]]'' terhadap angka ''[[Attribute#konfigurasi|1771]]'':
 
@@ -632,7 +637,12 @@ Ini ditunjukkan oleh variasi dari ''[[interpolasi|https://id.wikipedia.org/wiki/
 Jumlahnya '''''[[Artifacts|248]]''''' cocok dengan angka [[Programming#node|kunci kedua]]..<br>
 Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Artifacts|formasi 2-4-8]]''.<br><br>
 
-Karena angka ''1771'' sendiri sifatnya adalah basis dari kombinasi ulang maka dapat kita anggap ''[[29#khusus|29 Faktor Replikasi]]'' ini sebagai ''[[Channel#skema|pilar]]'' yang membentuk ''hirarki'' dari ''[[Artifacts|formasi 2-4-8]]'' secara keseluruhan. 
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, ada korelasi dengan angka '''''[[4|empat (4)]]'''''. Coba simak kalimat berikut:  
+
+''<blockquote><b>The number 4 multiplies itself trough the system as an [[Equilateral Triangles|https://en.wikipedia.org/wiki/Equilateral_triangle)]]</b>. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions (Red: illustrated by a triangle covering number <b>4</b>).</blockquote>''
+
+Disini Anda bisa melihat bahwa angka ''[[4|empat (4)]]'' disebar dalam bentuk ''Equilateral Triangles'' (bahasa kitanya: '''''empat segitiga sama kaki''''') yang secara unit membentuk ''[[Method#korelasi|formasi 2-4-8]]''.
 
 Sampai disini kita sudah menentukan metoda untuk [[Programming#node|kunci kedua]] yaitu '''''[[Artifacts|248]]'''''.
 
@@ -675,7 +685,7 @@ Anda bisa ikuti bahwa penelusuran [[Method#konfigurasi|berikutnya]] akan sampai 
 
 Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah hasil dari pendistribusian '''''π(89²) = 1000'''''. 
 
-Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empat segitiga sama kaki''''' yang dibuat oleh dua diagonal utama dijumlahkan ''akar digital'' nya:
+Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empat (4) segitiga sama kaki''''' yang dibuat oleh ''[[Programming#model|dua (2)diagonal utama]]'' dijumlahkan ''akar digital'' nya:
 
 ```
 dr(3) + dr(6) = 48 + 60 = 108
@@ -688,7 +698,7 @@ Pada ''Sistem DNA'' konfigurasi ini dapat ditunjukkan dengan proses dari bangun 
 
 [[Method#korelasi|<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png>]]
 
-Semua gugus ini membentuk ''Sistem DNA'' masing² dalam konfigurasi ''[[4|empat (4)]]'' pasang dengan struktur utama ''[[3|tiga (3)]]'' layar hexagon:
+Semua gugus ini membentuk ''Sistem DNA'' masing² dalam konfigurasi '''''[[4|empat (4)]]''''' pasang dengan struktur utama ''[[3|tiga (3)]]'' layar hexagon:
 ```
 Bases (yellow) :
 60 = 9 x 4 + 6 x 4 = 36 + 24
@@ -703,14 +713,7 @@ Sistem (center layers hexagon):
 Jumlahnya '''''[[Method|114]]''''' cocok dengan angka [[Programming#logics|kunci ketiga]]..<br>
 Selanjutnya kita sebut saja formasi ini sebagai ''[[Method#korelasi|formasi 1-1-4]]''
 
-Anda lihat ''[[Method#korelasi|formasi 1-1-4]]'' adalah kombinasi antara angka ''[[6|enam (6)]]'' sebagai sentral unit hexagon dengan ''[[2|dua (2)]]'' angka yaitu ''[[48]]'' dan ''[[60]]'' yang berlaku identik seperti halnya ''Sistem 2 Rantai DNA'':
-
-Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
-Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:  
-
-''<blockquote><b>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across</b> (Red: illustrated by an <b>[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]</b> covering number <b>2</b>).</blockquote>''
-
-''<blockquote><b>The number 4 multiplies itself trough the system as an [[Equilateral Triangles|https://en.wikipedia.org/wiki/Equilateral_triangle)]]</b>. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions (Red: illustrated by a triangle covering number <b>4</b>).</blockquote>''
+Anda lihat ''[[Method#korelasi|formasi 1-1-4]]'' adalah kombinasi antara angka ''[[6|enam (6)]]'' sebagai sentral unit hexagon dengan ''[[2|dua (2)]]'' angka yaitu ''[[48]]'' dan ''[[60]]'' yang berlaku identik seperti halnya ''[[Programming#model|Sistem dua (2) Rantai DNA]]'' membentuk '''''[[Programming#hirarki|empat (4) segitiga sama kaki]]'''''.
 
 Disini Anda bisa melihat bahwa angka ''[[4|empat (4)]]'' disebar dalam bentuk ''Equilateral Triangles'' (bahasa kitanya: '''''empat segitiga sama kaki''''') yang secara keseluruhan membentuk ''[[Method#korelasi|formasi 1-1-4]]''.
 
@@ -755,6 +758,10 @@ Disini transformasi secara imajiner sama persis dengan bentuk aslinya yaitu ''''
 Jadi hal ini identik seperti halnya ''Sistem DNA''. Jika ''[[Method|formasi 1-1-4]]'' dibangun dari ''[[27#node|Sistem 5’-3’]]'' maka ''[[Model|formasi 2-8-5]]'' adalah pasangannya yaitu dibangun dari ''[[29#node|Sistem 3’-5’]]''.
 
 Dengan demikian disini akan terjadi transformasi sistem antara angka ''[[5|lima (5)]]''  dan angka ''[[3|tiga (3)]]'':
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, ada korelasi dengan angka '''''[[3|tiga (3)]]'''''. Coba simak kalimat berikut:  
+
 ''<blockquote><b>The number 3 multiplies itself trough the system as a perfect square.</b>. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a perfect square covering number <b>3</b>).</blockquote>''
 
 Jadi formasi angka ''[[3|tiga (3)]]'' menyebar dalam bentuk [[perfect square|https://en.wikipedia.org/wiki/Quadrilateral]] (bahasa kitanya: '''''segiempat sama sisi''''') dengan korelasi antara formasi angka ''(3, 6, 9, 12)''.
@@ -842,7 +849,7 @@ Pada bagian ini kita akan bahas formasi angka ''[[Track|786]]'' secara internal.
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=200>]]
 
-Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|limapuluh (50)]]''.
+Kita akan bahas posisi angka ''[[50|limapuluh (50)]]'' pada kotak ''[[13|tigabelas (13)]]''.
 ```
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 | 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
@@ -851,17 +858,13 @@ Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|l
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 ```
 
-Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
-
-Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
-
 Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[Track#konfigurasi|1000]]'' dengan ''[[50]]'' yaitu ''950'' yang jika dibagi dengan ''[[50|limapuluh (50)]]'' maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
 
 Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama yaitu ''[[19|sembilanbelas (19)]]''.
 
-Namun bila Anda ikuti [[27#node|proses pengisian]], angka terakhir dari bukan berada di kotak ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]'' dengan angka yaitu ''[[50|limapuluh (50)]]''.
+Namun bila Anda ikuti [[27#node|proses pengisian]], angka terakhir ''[[50|limapuluh (50)]]'' bukan berada di kotak ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]''.
 
-Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' merupakan batas formasi awal dari sistem sebagai picu dalam mebentuk formasi di batas akhir yaitu ''[[19|sembilanbelas (19)]]''. 
+Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' yang akar digitalnya '''''[[4|empat (4)]]''''' merupakan batas formasi awal dari sistem sebagai picu dalam mebentuk formasi di batas akhir yaitu ''[[19|sembilanbelas (19)]]''. 
 
 ''<blockquote>13 is <b>rather</b> the top right prime position it mirrors <b>18</b>, cascading out to the <b>left</b> and back around the system.</blockquote>''
 ''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 13 or <b>17 and 19</b>. All <b>squarred primes</b> land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be <b>a multiplies of 12</b>.</blockquote>''
@@ -932,7 +935,7 @@ Sebuah angka yang kita diskusikan sejak awal..
 
 Jadi apa makna dari formasi angka '''''[[Trace|157]]''''' disini?
 
-Dia mencakup sedikitnya keseluruhan dari fungsi kedua kalimat ini:
+Dia mencakup sedikitnya keseluruhan dari fungsi '''''[[2|dua (2)]]''''' kalimat ini:
 
 ''<blockquote>5 is the first prime position. <b>It functions as a star in some respects bouncing back and forth across the system counter clockwise</b> (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
 ''<blockquote>7 is the second prime position. <b>It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise</b> (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
