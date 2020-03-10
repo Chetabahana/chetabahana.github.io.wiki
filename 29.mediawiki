@@ -21,6 +21,39 @@ __TOC__
 ===Prime===
 ====Diagonal====
 ====Composite====
+* [[Accurate Estimation of the Number of Binary Partitions|https://oeis.org/A000123/a000123.pdf]]
+* [[How do you explain that 50 can be partitioned into powers of two in 786 different ways?|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways]]
+
+Pada bagian ini kita akan bahas formasi angka ''[[Track|786]]'' secara internal.<br><br>
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=300>]]
+
+Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|limapuluh (50)]]''.
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+
+Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
+
+Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
+
+Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem '''''[[Track#konfigurasi|seribu (1000)]]''''' dengan '''''[[50|limapuluh (50)]]''''' yaitu ''[[Track#konfigurasi|950]]'' yang jika dibagi maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
+
+Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama yaitu ''[[19|sembilanbelas (19)]]''.
+
+Namun bila Anda ikuti [[27#khusus|proses pengisian]], angka terakhir dari bukan berada di kotak ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]'' dengan angka yaitu ''[[50|limapuluh (50)]]''.
+
+Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' merupakan batas formasi awal dari sistem sebagai picu dalam mebentuk formasi di batas akhir yaitu ''[[19|sembilanbelas (19)]]''. 
+
+''<blockquote>13 is <b>rather</b> the top right prime position it mirrors <b>18</b>, cascading out to the <b>left</b> and back around the system.</blockquote>''
+''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 13 or <b>17 and 19</b>. All <b>squarred primes</b> land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be <b>a multiplies of 12</b>.</blockquote>''
+
+Hal ini kita akan bahas pada [[13#pola|bagian tersendiri]].
+
 ==Konsep==
 ===Target===
 ====Twin====
