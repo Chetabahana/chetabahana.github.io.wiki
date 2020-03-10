@@ -60,10 +60,6 @@ Anda lihat bahwa penelusuran bertingkat dari angka ''[[2|dua (2)]]'' ke angka ''
 
 Lalu apa keistimewaan dari korelasi angka ''[[2|dua (2)]]'' dengan ''[[50|limapuluh (50)]]'' ini?
 
-Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[Track|786]]'' kali cara.
-
-''<blockquote><b>50 can be [[partitioned|https://en.wikipedia.org/wiki/Integer_partition]] into powers of two in [[786|https://en.wikipedia.org/wiki/786_(number)]] different ways</b><br>(sequence [[A000123|https://oeis.org/A000123]] in the [[OEIS|https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences]]).</blockquote>''
-
 [[Metode|https://oeis.org/A000123/a000123.pdf]] yang digunakan adalah seperti berikut:<br>
 
 [[<img src=https://user-images.githubusercontent.com/36441664/76151673-ff97b400-60e9-11ea-952f-7bae8c842ee6.png width=600>|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways/answer/Mo-Nastri]]<br>
@@ -74,7 +70,37 @@ Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/76151833-bba5ae80-60eb-11ea-9d08-6a9ac7ebec63.png>|https://oeis.org/A000123/a000123.pdf]]
 
+Angka Tabel untuk  ''[[50|limapuluh (50)]]'' adalah ''[[Track|786]]''
+
+'''''T<sub>50</sub> = 786'''''
+
+Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[dipartisi|https://en.wikipedia.org/wiki/786_(number)]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[Track|786]]'' kali cara.
+
+''<blockquote><b>50 can be [[partitioned|https://en.wikipedia.org/wiki/Integer_partition]] into powers of two in [[786|https://en.wikipedia.org/wiki/786_(number)]] different ways</b><br>(sequence [[A000123|https://oeis.org/A000123]] in the [[OEIS|https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences]]).</blockquote>''
+
 Angka ini persis cocok dengan [[Programming#delivery|kunci kelima]] yaitu '''''[[Track|786]]'''''.<br>
+
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
+
+Apa ini kebetulan?<br>
+Kita coba telusuri lagi angka ''[[2|dua (2)]]'' dan ''[[50|limapuluh (50)]]'' ini..
+
+'''''X<sub>2</sub> + X<sub>3</sub> = 100 = 50 x 2'''''<br>
+'''''X<sub>1</sub> + X<sub>2</sub> + X<sub>3</sub> = 2 + 50 x 2 = 102'''''
+
+Angka Tabel untuk  ''[[100]]'' adalah ''[[Track#konfigurasi|9828]]''<br>
+Angka Tabel untuk  ''[[102]]'' adalah ''[[Track#konfigurasi|10614]]''
+
+'''''T<sub>102</sub> - T<sub>100</sub> = 10614 - 9828 = 786'''''
+
+Angka ini persis cocok lagi ''[[Track|786]]''.<br>
+Dimana² juga yang namanya kebetulan jarang sampai 2 kali.
+
 Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Track|formasi 7-8-6]]''.
 
 
