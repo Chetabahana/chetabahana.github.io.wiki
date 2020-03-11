@@ -797,10 +797,6 @@ Pada bagian ini kita akan bahas formasi angka ''[[Track|786]]'' secara internal.
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=200>]]
 
-''Sistem DNA'' berkaitan dengan ''[[Track#skema|Duplikasi Genetik]]''. Berikut ini skema kromosom sebelum dan sesudah peristiwa duplikasi:
-
-[[Attribute#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/75610014-2f6e1700-5b40-11ea-97bb-0465b8f30b4a.png width=300]]
-
 Kita akan bahas posisi angka ''[[50|limapuluh (50)]]'' pada kotak ''[[13|tigabelas (13)]]''.
 ```
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
@@ -810,18 +806,22 @@ Kita akan bahas posisi angka ''[[50|limapuluh (50)]]'' pada kotak ''[[13|tigabel
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 ```
 
-Siklus kedua akan berada pada selisih dari sistem ''[[Track#konfigurasi|1000]]'' dengan ''[[50]]'' yaitu ''950'' yang jika dibagi dengan ''[[50|limapuluh (50)]]'' maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
+Bila Anda ikuti [[27#node|proses pengisian]], angka ''[[2|dua (2)]]'' adalah angka awal berada di kotak pertama.
 
-Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama yaitu ''[[19|sembilanbelas (19)]]''.
+Angka ''[[50|limapuluh (50)]]'' adalah angka terakhir. Tapi posisinya bukan berada di kotak ujung ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]'' yang merupakan titik tengah dari ''[[Track#konfigurasi|618]]''.
 
-Namun bila Anda ikuti [[27#node|proses pengisian]], angka terakhir ''[[50|limapuluh (50)]]'' bukan berada di kotak ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]''.
+Hal ini berkaitan dengan ''[[Track#skema|Duplikasi Genetik]]'' pada ''Sistem DNA'' . Berikut ini skema kromosom sebelum dan sesudah peristiwa duplikasi:
 
-Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' yang akar digitalnya '''''[[4|empat (4)]]''''' merupakan batas formasi awal dari sistem sebagai picu dalam mebentuk formasi di batas akhir yaitu ''[[19|sembilanbelas (19)]]''. 
+[[Attribute#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/75610014-2f6e1700-5b40-11ea-97bb-0465b8f30b4a.png width=300]]
+
+Ini mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' yang akar digitalnya '''''[[4|empat (4)]]''''' merupakan formasi dari sistem dalam membentuk formasi di batas akhir yaitu ''[[19|sembilanbelas (19)]]''. 
 
 ''<blockquote>13 is <b>rather</b> the top right prime position it mirrors <b>18</b>, cascading out to the <b>left</b> and back around the system.</blockquote>''
-''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 13 or <b>17 and 19</b>. All <b>squarred primes</b> land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be <b>a multiplies of 12</b>.</blockquote>''
 
-Hal ini kita akan bahas pada [[50#khusus|bagian tersendiri]] terkait bahwa urutan awal nya adalah dari angka ''[[2|dua (2)]]'' dan berakhir di angka ''[[50|limapuluh (50)]]''.
+Detilnya kita bahas pada [[50#khusus|bagian tersendiri]] terkait korelasi dari angka ''[[2|dua (2)]]'' dan angka ''[[50|limapuluh (50)]]''.
+
+'''''X<sub>2</sub> + X<sub>3</sub> = 60 + 40 = 100 = 50 x 2'''''<br>
+'''''X<sub>1</sub> + X<sub>2</sub> + X<sub>3</sub> = 2 + 100 = 2 + 50 x 2 = 102'''''
 
 Anda lihat bahwa penelusuran bertingkat dari angka ''[[2|dua (2)]]'' ke angka ''[[50|limapuluh (50)]]'' seperti ini tidak akan terjadi bila tidak karena struktur ''[[Track|786]]'' yang merupakan gabungan konfigurasi ''[[Track#konfigurasi|168]]'' dengan ''[[Track#konfigurasi|618]]''.
 
