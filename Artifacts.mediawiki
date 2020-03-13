@@ -278,25 +278,12 @@ Hasil akhirnya adalah seperti berikut:
 
 
 ====Faktorisasi====
-====Regenerasi====
-===Algoritma===
-* [[How to find formula for recursive sequence sum?|https://math.stackexchange.com/questions/1569860/how-to-find-formula-for-recursive-sequence-sum]]
-
-Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72534715-d9a02100-38a9-11ea-9a35-d4480c47430a.png width=400>|https://runestone.academy/runestone/books/published/pythonds/Recursion/pythondsCalculatingtheSumofaListofNumbers.html]]
-
-Dengan arah mengikuti putaran ''Prime Hexagon'':
-
-[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=400>]]
-
-====Penelusuran====
 * [[Pascal’s Triangle: Pythagoreanism|https://pythagoreanism.wordpress.com/]]
 * [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
 Strukturnya dibuat dalam 3 bagian yang masing² mewakili Formasi ''[[7]]'', ''[[8]]'' dan ''[[6]]''. 
 
-<br>[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=500>]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
 Seperti bisa Anda lihat masing² bagian dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal I s/d IV'' sehingga totalnya ada ''[[10|sepuluh (10)]]'' sub seperti ini:
 
@@ -313,13 +300,29 @@ Seperti bisa Anda lihat masing² bagian dipecah lagi menjadi ''[[4|empat (4)]]''
 1:4:9 --- Delivery ... (10)
 ```
 
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=500>]]
+
 Dimana yang setiap bagian ini akan mempunyai bobot:
 
 '''''1 + 4 + 6 + 4 + 1 = 16'''''
 
+====Regenerasi====
+
+===Algoritma===
+* [[How to find formula for recursive sequence sum?|https://math.stackexchange.com/questions/1569860/how-to-find-formula-for-recursive-sequence-sum]]
+
+Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72534715-d9a02100-38a9-11ea-9a35-d4480c47430a.png width=400>|https://runestone.academy/runestone/books/published/pythonds/Recursion/pythondsCalculatingtheSumofaListofNumbers.html]]
+
+Dengan arah mengikuti putaran ''Prime Hexagon'':
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=400>]]
+
+====Penelusuran====
 Dimana bilangan yang menjadi patokan dari uraian mengikuti ''[[Programming#faktorisasi|modulo 30]]'':
 
-[[Programming#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png  width=600>]]
+[[Artifacts#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png  width=600>]]
 
 Formasi ini diatur mengikuti alur sesuai ''[[Programming#faktorisasi|formasi-19]]'' berikut:
 ```
