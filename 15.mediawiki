@@ -186,17 +186,6 @@ Sampai disini kita sudah menentukan metoda untuk kunci pertama yaitu ''[[Attribu
 
 ```
 
-Basis Formasi
-
-```
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-|  19 |  17 |  12 |  11 |  19 |  18 |  43 | 139
-+-----+-----+-----+-----+-----+-----+-----+
-|   4 |   4 |   2 |   3 |   4 |     |     |
-+-----+-----+-----+-----+-----+-----+-----+
-```
 
 Basis Siklus
 
@@ -210,7 +199,20 @@ Basis Siklus
 +-----+-----+-----+-----+-----+-----+-----+
 ```
 
-Siklus Formasi
+Bentuk formasi dasar dari angka kunci ''[[Programming#model|139]]'' sampai ke ''[[Programming#internal|786]]'' adalah urutan ''[[Programming#model|2]]'', ''[[Programming#hirarki|4]]'', ''[[Programming#proses|4]]'', ''[[Programming#matriks|3]]'', ''[[Programming#internal|4]]''. Jika dijumlahkan akan muncul kembali angka ''[[17|tujuhbelas (17)]]'' kombinasi ''[[Programming#struktur|71]]'' dari angka ''[[Programming#model|1771]]''.
+
+
+```
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+|  19 |  17 |  12 |  11 |  19 |  18 |  43 | 139
++-----+-----+-----+-----+-----+-----+-----+
+|         « 4,4,2 | 3,4 »     |   3 |   9 | 29
++-----+-----+-----+-----+-----+-----+-----+
+```
+
+Hasil akhir
 
 ```
 +-----+-----+-----+-----+-----+-----+-----+
@@ -220,7 +222,9 @@ Siklus Formasi
 +-----+-----+-----+-----+-----+-----+-----+
 |   4 |   4 |   2 |   3 |   4 |   3 |   9 | 29
 +-----+-----+-----+-----+-----+-----+-----+
+
 ```
+
 
 ===Eksternal===
 
