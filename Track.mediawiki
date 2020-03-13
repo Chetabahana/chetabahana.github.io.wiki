@@ -285,10 +285,16 @@ Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bo
 
 ```
 Formasi regenerasi:
+# ''[[Programming#pola|7:P(142857)]]'' fokus angka² dasar via ''[[Programming#matriks|formasi 2-8-5]]''
+# ''[[Programming#node|8:Primes(157248)]]'' fokus angka² kunci via ''[[Programming#hirarki|formasi 2-4-8]]''
+# ''[[Programming#delivery|6:Primes(124875)]]'' fokus programing via ''[[Programming#eksternal|formasi 1-5-7]]''
+
 ```
-7 » 248, 8 » 285, 6 » 157
+7:Primes(142857) » 285 (Root 6)
+└── 8:Primes(157248) » 248 (Root 5)
+    └── 6:Primes(124875) » 157 (Root 4)
 ```
-Berikut generasi ''[[Programming#pola|7:P(142857)]]'' sebagai faktorisasi dengan ''[[Artifacts#metode|formasi 2-4-8]]'' dari ''[[Programming#arsitektur|Sub Arsitektur]]''
+Berikut generasi ''[[Programming#pola|7:P(142857)]]'' sebagai faktorisasi dengan ''[[Programming#matriks|formasi 2-8-5]]'' dari ''[[Programming#arsitektur|Sub Arsitektur]]''
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/76627460-a27a8300-656d-11ea-9de8-ec6965cf8df2.png width=400>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
@@ -331,7 +337,7 @@ Fokus dari pembahasan adalah penelusuran angka² dibawah angka ''[[Method|114]]'
 3:4:9 ---  ... 1729
 ```
 
-Berikut generasi ''[[Programming#node|8:Primes(157248)]]'' sebagai faktorisasi dengan ''[[Model#metode|formasi 2-8-5]]'' dari ''[[Programming#konfigurasi|Sub Konfigurasi]]''
+Berikut generasi ''[[Programming#node|8:Primes(157248)]]'' sebagai faktorisasi dengan ''[[Programming#hirarki|formasi 2-4-8]]'' dari ''[[Programming#konfigurasi|Sub Konfigurasi]]''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/76632668-259fd700-6576-11ea-9628-3d2111bb9f2f.png width=400>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
@@ -374,7 +380,7 @@ Fokus dari pembahasan adalah penelusuran angka² kunci ''[[Programming#Model|139
 3:4:9 ---  ... 1729
 ```
 
-Berikut generasi ''[[Programming#delivery|6:Primes(124875)]]'' sebagai faktorisasi dengan ''[[Trace#metode|formasi 1-5-7]]'' dari ''[[Programming#pengembangan|Sub Pengembangan]]''
+Berikut generasi ''[[Programming#delivery|6:Primes(124875)]]'' sebagai faktorisasi dengan ''[[Programming#eksternal|formasi 1-5-7]]'' dari ''[[Programming#pengembangan|Sub Pengembangan]]''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/76632558-fa1cec80-6575-11ea-8ff7-a5ca41db7ab0.png width=400>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
