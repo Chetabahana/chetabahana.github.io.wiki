@@ -249,15 +249,15 @@ Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bo
 1:4:9 --- Delivery ... 
 
 2:1:0 - Konfigurasi ... 8:Primes(157248)
-2:2:1 -- Struktur ... (8)
-2:2:2 --- Model ... 8:(11)
-2:3:3 --- Hirarki ... 8:(13)
-2:3:4 -- Metode ... (9)
-2:3:5 --- Proses ... 9:(17)
-2:4:6 --- Matriks ... 9:(19)
-2:4:7 -- Interaksi ... (10)
-2:4:8 --- Internal ... 10:(11,13)
-2:4:9 --- Eksternal ... 10:(11,13), (17, 19)
+2:2:1 -- Struktur ... 
+2:2:2 --- Model ... 
+2:3:3 --- Hirarki ... 
+2:3:4 -- Metode ... 
+2:3:5 --- Proses ... 
+2:4:6 --- Matriks ... 
+2:4:7 -- Interaksi ... 
+2:4:8 --- Internal ...
+2:4:9 --- Eksternal ...
 
 3:1:0 - Pengembangan ... 6:Primes(124875)
 3:2:1 -- Target ... 
@@ -306,6 +306,7 @@ Berikut generasi ''[[Programming#pola|7:P(142857)]]'' sebagai faktorisasi dengan
 Fokus dari pembahasan adalah penelusuran ''[[Programming#hirarki|Faktor Replikasi]]'' untuk angka² basis faktorisasi dibawah ''[[Method|114]]'' sebagaimana dijelaskan pada ''[[Programming#regenerasi|proses mapping]]''.
 
 ```
+Arsitektur
 7:Primes(142857)
 
 1:1:0 - Skema ... 
@@ -349,6 +350,7 @@ Berikut generasi ''[[Programming#node|8:Primes(157248)]]'' sebagai faktorisasi d
 Fokus dari pembahasan adalah penelusuran ''[[Programming#matriks|Transformasi Sistem]]'' dari angka² kunci ''[[Programming#Model|139]]'', ''[[Programming#hirarki|248]]'', ''[[Programming#proses|114]]'', ''[[Programming#matriks|285]]'', ''[[Programming#internal|786]]'', ''[[Programming#eksternal|157]]'' sebagaimana dijelaskan pada ''[[Programming#regenerasi|proses mapping]]''.
 
 ```
+Konfigurasi
 8:Primes(157248)
 
 1:1:0 - Struktur ...
@@ -392,6 +394,7 @@ Berikut generasi ''[[Programming#delivery|6:Primes(124875)]]'' sebagai faktorisa
 Fokus dari pembahasan adalah penelusuran ''[[Programming#eksternal|Interaksi Sistem]]'' kedalam bagan dan diagram sampai formasi detil disemua bagian project sebagaimana dijelaskan pada ''[[Tipe Diagram]]''.
 
 ```
+Pengembangan
 6:Primes(124875)
 
 1:1:0 - Target ... 
