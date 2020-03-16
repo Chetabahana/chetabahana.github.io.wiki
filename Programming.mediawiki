@@ -130,17 +130,14 @@ Selanjutnya kita sebut saja formasi ini sebagai '''''[[7|7:Primes(142857)]]'''''
 
 [[Programming#model|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
 
-
 ====Pola====
 * [[Ramanujan's magic square 139 - Quora|https://www.quora.com/What-is-Srinivasa-Ramanujans-magic-square]]
 
-Angka ''[[7|tujuh (7)]]'' juga tidak menyertakan angka ''[[3|tiga (3)]]'', ''[[6|angka enam (6)]]'' dan ''[[9|sembilan (9)]]''.
-
-Ada apa dengan bilangan² ini? 
-
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka² ini pada ''[[Programming#model|bagian terpisah]]''. 
+Setelah ditelusuri ternyata angka ''[[Attribute|139]]'' hubungan bilangan prima terdistribusi dengan pola angka ''[[13|tigabelas (13)]]'' secara simetris terhadap ''[[9|sembilan (9)]]'' seperti berikut ini.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>|https://www.primesdemystified.com/]]
+
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Attribute|139]]'' ini pada ''[[Programming#model|bagian terpisah]]''. 
 
 ====Node====
 * [[Digital Root (Akar Digital)|https://en.wikipedia.org/wiki/Digital_root]]
@@ -148,7 +145,7 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka² ini pa
 
 Berdasarkan angka ''[[Programming#implementasi|1729]]'' dari konfigurasi angka ''[[6|enam (6)]]'' seperti yang diuraikan di atas kita sudah dapatkan ''[[3|tiga (3)]]'' faktor penguraian yaitu ''[[7]]'', ''[[13]]'', ''[[19]]''.
 
-Apakah ada angka lain yang akan kita butuhkan?
+Apakah ada angka lain yang akan kita butuhkan?<br><br>
 
 ```
 19, 13, 7, ..?
