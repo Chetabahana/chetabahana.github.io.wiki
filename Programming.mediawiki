@@ -293,18 +293,6 @@ Jadi sifatnya adalah transformasi dari formasi ''[[9#shape|enneagram]]'' kembali
 
 Untuk selanjutnya formasi diluar ''[[Programming#pola|7:Primes(142857)]]'' dan ''[[Programming#node|8:Primes(157248)]]'' ini kita sebut sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
 
-Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
-
-```
-7:Primes(142857)
-└── 8:Primes(157248)
-    └── 6:Primes(124875)
-```
-
-Dengan demikian disini angka kuncinya adalah '''''[[Track|786]]'''''.
-
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Track|786]]'' ini pada ''[[Programming#internal|bagian terpisah]]''.
-
 
 ====Delivery====
 * [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
@@ -360,7 +348,17 @@ Selain ''[[9#shape|enneagram]]'' Anda akan jumpai seperti misalnya ''P(124578)''
 
 Jika hal ini terjadi pada penggabungan formasi ''[[6|enam (6)]]'' yaitu angka ''(1,4,2,8,5,7)'' dengan angka ''(3,6,9)'' yang merupakan ''[[9|sembilan (9)]]'' titik ennegram atau ''[[12|duabelas (12)]]'' titik jarum jam maka mereka itu sebenarnya satu karakter yang semuanya terkait dengan sifat ''[[modulus|https://id.wikipedia.org/wiki/Operasi_modulus]]''. 
 
-Kita akan bahas detil mengenai hal ini ''[[Programming#delivery|secara terpisah]]''.
+Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
+
+```
+7:Primes(142857)
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+```
+
+Dengan demikian disini angka kuncinya adalah '''''[[Track|786]]'''''.
+
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Track|786]]'' ini pada ''[[Programming#internal|bagian terpisah]]''.
 
 ====Realisasi====
 * [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
