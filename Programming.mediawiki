@@ -192,6 +192,37 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 '''''<blockquote>The number 6 multiplies itself trough the system as a straight line.</blockquote>'''''
 
+====Logics====
+* [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
+
+Dari uraian ''[[Programming#node|8:Primes(157248)]]'' kita dapati bahwa distribusi bilangan prima itu kuncinya ada pada ''[[6|enam (6)]]'' bilangan prima yang dimulai dari angka ''[[5|lima (5)]]'':<br><br>
+
+```
+True Primes:
+5, 7, 11, 13, 17, 19
+```
+
+Jika kita telusuri korelasi di antara ke ''[[6|enam (6)]]'' bilangan ini akan terlihat kesamaan sifat dimana mereka merupakan ''[[3|tiga (3)]]'' pasang bilangan dengan selisih angka ''[[2|dua (2)]]'':
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/73698608-3443d480-4714-11ea-9c3a-3cad411cc835.png width=200>|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
+
+Dalam dunia matematik pasangan bilangan seperti ini disebut dengan '''''[[bilangan prima kembar|https://en.wikipedia.org/wiki/Twin_prime]]''''' yaitu bilangan prima yang berbeda dari yang lain oleh dua bilangan prima. 
+
+Jika Anda perhatikan ada yang menarik pada formasi angka² ini yaitu ada ''[[4|empat (4)]]'' angka yang dimulai dari angka ''[[1|satu (1)]]'' yang dimulai dengan angka ''[[11|sebelas (11)]]''.
+
+Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''. 
+
+Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:
+
+''<blockquote><b>11 is the top left prime position</b> it cascades out to the left and circles back around the system.</blockquote>''
+
+Berikut angka ''[[11|sebelas (11)]]'' seluruhnya ada ''[[4|empat (4)]]'' angka prima yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''. Jadi angka kunci disini adalah gabungan angka ''[[11|sebelas (11)]]'' dan ''[[4|empat (4)]]'' yaitu '''''[[Method|114]]'''''.
+
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Method|114]]'' ini pada ''[[Programming#proses|bagian terpisah]]''. 
+
+====Pattern====
+* [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
+
 Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memiliki siklus ''[[6|enam (6)]]'' periodik maka angka  ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' adalah juga ''[[angka siklus|https://en.wikipedia.org/wiki/Transposable_integer]]'':
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/73851541-3fa41680-4860-11ea-8332-443ddacf6bc9.png width=300>|https://en.wikipedia.org/wiki/Cyclic_number]]
@@ -224,37 +255,6 @@ Related Fraction:
 The Lowest Term:
 ​25⁄273, ​250⁄273, ​43⁄273, ​157⁄273, ​205⁄273, dan ​139⁄273.
 ```
-
-====Logics====
-* [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
-
-Dari uraian ''[[Programming#node|8:Primes(157248)]]'' kita dapati bahwa distribusi bilangan prima itu kuncinya ada pada ''[[6|enam (6)]]'' bilangan prima yang dimulai dari angka ''[[5|lima (5)]]'':<br><br>
-
-```
-True Primes:
-5, 7, 11, 13, 17, 19
-```
-
-Jika kita telusuri korelasi di antara ke ''[[6|enam (6)]]'' bilangan ini akan terlihat kesamaan sifat dimana mereka merupakan ''[[3|tiga (3)]]'' pasang bilangan dengan selisih angka ''[[2|dua (2)]]'':
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/73698608-3443d480-4714-11ea-9c3a-3cad411cc835.png width=200>|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
-
-Dalam dunia matematik pasangan bilangan seperti ini disebut dengan '''''[[bilangan prima kembar|https://en.wikipedia.org/wiki/Twin_prime]]''''' yaitu bilangan prima yang berbeda dari yang lain oleh dua bilangan prima. 
-
-Jika Anda perhatikan ada yang menarik pada formasi angka² ini yaitu ada ''[[4|empat (4)]]'' angka yang dimulai dari angka ''[[1|satu (1)]]'' yang dimulai dengan angka ''[[11|sebelas (11)]]''.
-
-Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''. 
-
-Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:
-
-''<blockquote><b>11 is the top left prime position</b> it cascades out to the left and circles back around the system.</blockquote>''
-
-Berikut angka ''[[11|sebelas (11)]]'' seluruhnya ada ''[[4|empat (4)]]'' angka prima yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''. Jadi angka kunci disini adalah gabungan angka ''[[11|sebelas (11)]]'' dan ''[[4|empat (4)]]'' yaitu '''''[[Method|114]]'''''.
-
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Method|114]]'' ini pada ''[[Programming#proses|bagian terpisah]]''. 
-
-====Pattern====
-* [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
 
 Angka ''[[19|sembilanbelas (19)]]'' merupakan angka terakhir dari ''[[6|enam (6)]]'' angka [[Programming#implementasi|patokan]]. Karena ada di paling ujung maka sifatnya sudah barang tentu adalah sebagai ''[[19#khusus|pembatas]]''. 
 
