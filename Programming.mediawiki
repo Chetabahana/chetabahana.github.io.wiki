@@ -192,6 +192,57 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 '''''<blockquote>The number 6 multiplies itself trough the system as a straight line.</blockquote>'''''
 
+Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memiliki siklus ''[[6|enam (6)]]'' periodik maka angka  ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' adalah juga ''[[angka siklus|https://en.wikipedia.org/wiki/Transposable_integer]]'':
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/73851541-3fa41680-4860-11ea-8332-443ddacf6bc9.png width=300>|https://en.wikipedia.org/wiki/Cyclic_number]]
+
+Bedanya siklus nya bukan ''[[6|enam (6)]]'' melainkan ''[[16|enambelas (16)]]'' dan ''[[18|delapanbelas (18)]]'' periodik.
+
+```
+1/17 = 0.0588235294117647.. (16 digits)
+1/19 = 0.052631578947368421.. (18 digits)
+
+1/399 » LCM (1,6,18) = 18
+399 = 3 x 7 x 19
+```
+
+Angka ''[[16|enambelas (16)]]'' dan ''[[18|delapanbelas (18)]]'' akan Anda jumpai pada ''[[16#umum|Angka Fibonacci]]'' atau yang lebih dikenal dengan istilah '''''[[16#umum|Golden Ratio]]''''':
+
+[[16#umum|<img src=https://user-images.githubusercontent.com/36441664/73038520-52dcdc80-3e85-11ea-95ed-91a6db884043.png width=300>]]
+
+Deret ini juga dapat diturunkan via ''[[16#pola|Segitiga Pascal]]'' yaitu suatu aturan geometri pada koefisien binomial dalam sebuah segitiga.
+
+[[16#pola|<img src=https://user-images.githubusercontent.com/36441664/72756291-4fd0ba80-3bff-11ea-96bc-3ccc02802fa3.png width=400>]]
+
+Dapat kita simpulkan bahwa disini terjadi suatu ''[[permutasi|https://id.wikipedia.org/wiki/Permutasi]]'' terhadap hubungan angka². 
+
+Sifat ''[[permutasi siklik|https://en.wikipedia.org/wiki/Transposable_integer]]'' akan terkait dengan desimal berulang, fraksi yang sesuai, dan pembagi 10<sup>m</sup> - 1. Sebagai contoh, fraksi terkait dengan permutasi siklik adalah sebagai berikut:
+```
+Related Fraction:
+​091575⁄999999, ​915750⁄999999, ​157509⁄999999, ​575091⁄999999, ​750915⁄999999, dan ​509157⁄999999.
+
+The Lowest Term:
+​25⁄273, ​250⁄273, ​43⁄273, ​157⁄273, ​205⁄273, dan ​139⁄273.
+```
+
+Penelusuran terhadap ''Deret Fibonacci'' dilakukan dengan pola yang dikenal sebagai ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. 
+
+Penelusuran terhadap ''[[6|mod 6]]'', tidak ada pola menarik yang muncul. 
+
+Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|7:Primes(142857)|]]''. Formasi ''[[9|mod 9]]'' ini dikenal dengan istilah ''[[9#shape|enneagram]]''.
+
+[[9#shape|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
+
+Untuk ''[[12|mod 12]]'' akan terbentuk urutan ''[[12#shape|jarum jam]]'':
+
+[[12#shape|<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>]]
+
+Dengan adanya sifat siklik pada yang berujung di angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi '[[7|(7:142857)]]'' dan ''[[8|(8:157248)]]''.
+
+Selain ''[[9#shape|enneagram]]'' Anda akan jumpai seperti misalnya ''P(124578)'' pada metoda yang dikenal dengan ''[[verdix square|https://en.wikipedia.org/wiki/Vedic_square]]'' atau ''P(124875)'' pada  ''[[9#vortex|kaidah vortex]]'' dll.
+
+Jika hal ini terjadi pada penggabungan formasi ''[[6|enam (6)]]'' yaitu angka ''(1,4,2,8,5,7)'' dengan angka ''(3,6,9)'' yang merupakan ''[[9|sembilan (9)]]'' titik ennegram atau ''[[12|duabelas (12)]]'' titik jarum jam maka mereka itu sebenarnya satu karakter yang semuanya terkait dengan sifat ''[[modulus|https://id.wikipedia.org/wiki/Operasi_modulus]]''. 
+
 ====Logics====
 * [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
 
@@ -290,57 +341,6 @@ Untuk selanjutnya formasi diluar ''[[Programming#pola|7:Primes(142857)]]'' dan '
 
 ====Delivery====
 * [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
-
-Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memiliki siklus ''[[6|enam (6)]]'' periodik maka angka  ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' adalah juga ''[[angka siklus|https://en.wikipedia.org/wiki/Transposable_integer]]'':
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/73851541-3fa41680-4860-11ea-8332-443ddacf6bc9.png width=300>|https://en.wikipedia.org/wiki/Cyclic_number]]
-
-Bedanya siklus nya bukan ''[[6|enam (6)]]'' melainkan ''[[16|enambelas (16)]]'' dan ''[[18|delapanbelas (18)]]'' periodik.
-
-```
-1/17 = 0.0588235294117647.. (16 digits)
-1/19 = 0.052631578947368421.. (18 digits)
-
-1/399 » LCM (1,6,18) = 18
-399 = 3 x 7 x 19
-```
-
-Angka ''[[16|enambelas (16)]]'' dan ''[[18|delapanbelas (18)]]'' akan Anda jumpai pada ''[[16#umum|Angka Fibonacci]]'' atau yang lebih dikenal dengan istilah '''''[[16#umum|Golden Ratio]]''''':
-
-[[16#umum|<img src=https://user-images.githubusercontent.com/36441664/73038520-52dcdc80-3e85-11ea-95ed-91a6db884043.png width=300>]]
-
-Deret ini juga dapat diturunkan via ''[[16#pola|Segitiga Pascal]]'' yaitu suatu aturan geometri pada koefisien binomial dalam sebuah segitiga.
-
-[[16#pola|<img src=https://user-images.githubusercontent.com/36441664/72756291-4fd0ba80-3bff-11ea-96bc-3ccc02802fa3.png width=400>]]
-
-Dapat kita simpulkan bahwa disini terjadi suatu ''[[permutasi|https://id.wikipedia.org/wiki/Permutasi]]'' terhadap hubungan angka². 
-
-Sifat ''[[permutasi siklik|https://en.wikipedia.org/wiki/Transposable_integer]]'' akan terkait dengan desimal berulang, fraksi yang sesuai, dan pembagi 10<sup>m</sup> - 1. Sebagai contoh, fraksi terkait dengan permutasi siklik adalah sebagai berikut:
-```
-Related Fraction:
-​091575⁄999999, ​915750⁄999999, ​157509⁄999999, ​575091⁄999999, ​750915⁄999999, dan ​509157⁄999999.
-
-The Lowest Term:
-​25⁄273, ​250⁄273, ​43⁄273, ​157⁄273, ​205⁄273, dan ​139⁄273.
-```
-
-Penelusuran terhadap ''Deret Fibonacci'' dilakukan dengan pola yang dikenal sebagai ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. 
-
-Penelusuran terhadap ''[[6|mod 6]]'', tidak ada pola menarik yang muncul. 
-
-Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|7:Primes(142857)|]]''. Formasi ''[[9|mod 9]]'' ini dikenal dengan istilah ''[[9#shape|enneagram]]''.
-
-[[9#shape|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
-
-Untuk ''[[12|mod 12]]'' akan terbentuk urutan ''[[12#shape|jarum jam]]'':
-
-[[12#shape|<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>]]
-
-Dengan adanya sifat siklik pada yang berujung di angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi '[[7|(7:142857)]]'' dan ''[[8|(8:157248)]]''.
-
-Selain ''[[9#shape|enneagram]]'' Anda akan jumpai seperti misalnya ''P(124578)'' pada metoda yang dikenal dengan ''[[verdix square|https://en.wikipedia.org/wiki/Vedic_square]]'' atau ''P(124875)'' pada  ''[[9#vortex|kaidah vortex]]'' dll.
-
-Jika hal ini terjadi pada penggabungan formasi ''[[6|enam (6)]]'' yaitu angka ''(1,4,2,8,5,7)'' dengan angka ''(3,6,9)'' yang merupakan ''[[9|sembilan (9)]]'' titik ennegram atau ''[[12|duabelas (12)]]'' titik jarum jam maka mereka itu sebenarnya satu karakter yang semuanya terkait dengan sifat ''[[modulus|https://id.wikipedia.org/wiki/Operasi_modulus]]''. 
 
 Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
 
