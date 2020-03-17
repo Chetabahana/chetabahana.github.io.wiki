@@ -272,33 +272,38 @@ Berikut angka ''[[11|sebelas (11)]]'' seluruhnya ada ''[[4|empat (4)]]'' angka p
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Method|114]]'' ini pada ''[[Programming#proses|bagian terpisah]]''. 
 
 ====Pattern====
-* [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
+* [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
 
-Diantara angka ''[[17|tujuhbelas (17)]]'' dan ''[[13|tigabelas (13)]]'' ada angka ''[[15|limabelas (15)]]'' berlaku sebagai titik tengah pada bilangan prima diluar ''(2, 3, 5)'' setiap pengulangan basis ''[[30|tigapuluh (30)]]'':
+Angka ''[[19|sembilanbelas (19)]]'' merupakan angka terakhir dari ''[[6|enam (6)]]'' angka [[Programming#implementasi|patokan]]. Karena ada di paling ujung maka sifatnya sudah barang tentu adalah sebagai ''[[19#khusus|pembatas]]''. 
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=500>|https://www.primesdemystified.com/]]
+<br>Sederhananya misalkan Anda menempatkan sesuatu di paling ujung dari suatu urusan atau suatu lokasi tentu maksudnya jika bukan sebagai batas maka paling banter adalah sebagai penjaga.
 
-Disini sekali lagi angka ''[[6|enam (6)]]'' menunjukkan dominasi nya sebagai formasi sistem ''bilangan prima kembar'' sebagai patokan dengan jumlah ''[[6|enam (6)]]'' pasang:
+''<blockquote>1 or 19 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
 
-```
-True Pairs:
-(5, 7), (11, 13), (17, 19), (29, 31), (41, 43), (59, 61)
-```
+Sebelum itu terjadi maka sistem melewati formasi angka ''[[10|sepuluh (10)]]'' yang terkait dengan proses terminasi dari ''[[16#khusus|Angka Fibonacci]]'':
 
-Susunan angka² seperti ini dikenal dengan istilah '''''[[modulus|https://en.wikipedia.org/wiki/Modular_arithmetic]]''''' disingkat dengan '''''mod'''''. 
+[[10#khusus|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
 
-Kita sehari² mengunakannya dalam penunjukan waktu dengan ''[[12|mod 12]]'' dimana jam 13 adalah jam 1, jam 22 adalah jam 10 dst. 
-
-Karena distribusi ada dalam ''[[7|tujuh (7)]]'' jenjang angka prima yaitu: ''7, 11, 13, 17, 19, 23, dan 29'' maka angka kunci adalah gabungan antara angka ''[[15|limabelas (15)]]'' dengan ''[[7|tujuh (7)]]'' yaitu '''''[[Trace|157]]'''''.
+Disini terjadi '''''proses regenerasi''''' terkait dengan angka  ''[[1|satu (1)]]'',''[[2|dua (2)]]'', ''[[3|tiga (3)]]'', dan ''[[4|empat (4)]]'' ke formasi angka ''[[5|lima (5)]]''. 
 
 ```
-157 = 139 + 18
-157 = 37th prime
+7, 11, 13, 19, 23
+               └── 2 + 3 = 5
+
+10 = 5 x 2 = 2 + 8 = 1 + 2 + 3 + 4
+
+28 = 4 x 7 = 1 + 2 + 3 + 4 + 5 + 6 + 7
 ```
 
-Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[Artifacts|248]]'' akan muncul angka ''157248'' persis seperti angka yang tertera pada formasi ''[[8|8:157248]]'' yang sudah kita bahas. 
+Angka kunci yang muncul adalah gabungan semua angka yang memegang peranan dalam proses yaitu angka ''[[28]]'' dengan angka ''[[5|lima (5)]]'' atau '''''[[Model|285]]''''':
 
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Trace|157]]'' ini pada ''[[Programming#eksternal|bagian terpisah]]''. 
+Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[Method|114]]'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''[[7|7:142857]]'' dikalikan dengan angka ''[[8|delapan (8)]]'':
+```
+142857 x 8 = 1142856
+             114:285
+```
+
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Model|285]]'' ini pada ''[[Programming#matriks|bagian terpisah]]''. 
 
 ===Korelasi===
 * [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
@@ -355,38 +360,33 @@ Dengan demikian disini angka kuncinya adalah '''''[[Track|786]]'''''.
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Track|786]]'' ini pada ''[[Programming#internal|bagian terpisah]]''.
 
 ====Realisasi====
-* [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
+* [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
 
-Angka ''[[19|sembilanbelas (19)]]'' merupakan angka terakhir dari ''[[6|enam (6)]]'' angka [[Programming#implementasi|patokan]]. Karena ada di paling ujung maka sifatnya sudah barang tentu adalah sebagai ''[[19#khusus|pembatas]]''. 
+Diantara angka ''[[17|tujuhbelas (17)]]'' dan ''[[13|tigabelas (13)]]'' ada angka ''[[15|limabelas (15)]]'' berlaku sebagai titik tengah pada bilangan prima diluar ''(2, 3, 5)'' setiap pengulangan basis ''[[30|tigapuluh (30)]]'':
 
-<br>Sederhananya misalkan Anda menempatkan sesuatu di paling ujung dari suatu urusan atau suatu lokasi tentu maksudnya jika bukan sebagai batas maka paling banter adalah sebagai penjaga.
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=500>|https://www.primesdemystified.com/]]
 
-''<blockquote>1 or 19 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
-
-Sebelum itu terjadi maka sistem melewati formasi angka ''[[10|sepuluh (10)]]'' yang terkait dengan proses terminasi dari ''[[16#khusus|Angka Fibonacci]]'':
-
-[[10#khusus|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
-
-Disini terjadi '''''proses regenerasi''''' terkait dengan angka  ''[[1|satu (1)]]'',''[[2|dua (2)]]'', ''[[3|tiga (3)]]'', dan ''[[4|empat (4)]]'' ke formasi angka ''[[5|lima (5)]]''. 
+Disini sekali lagi angka ''[[6|enam (6)]]'' menunjukkan dominasi nya sebagai formasi sistem ''bilangan prima kembar'' sebagai patokan dengan jumlah ''[[6|enam (6)]]'' pasang:
 
 ```
-7, 11, 13, 19, 23
-               └── 2 + 3 = 5
-
-10 = 5 x 2 = 2 + 8 = 1 + 2 + 3 + 4
-
-28 = 4 x 7 = 1 + 2 + 3 + 4 + 5 + 6 + 7
+True Pairs:
+(5, 7), (11, 13), (17, 19), (29, 31), (41, 43), (59, 61)
 ```
 
-Angka kunci yang muncul adalah gabungan semua angka yang memegang peranan dalam proses yaitu angka ''[[28]]'' dengan angka ''[[5|lima (5)]]'' atau '''''[[Model|285]]''''':
+Susunan angka² seperti ini dikenal dengan istilah '''''[[modulus|https://en.wikipedia.org/wiki/Modular_arithmetic]]''''' disingkat dengan '''''mod'''''. 
 
-Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[Method|114]]'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''[[7|7:142857]]'' dikalikan dengan angka ''[[8|delapan (8)]]'':
+Kita sehari² mengunakannya dalam penunjukan waktu dengan ''[[12|mod 12]]'' dimana jam 13 adalah jam 1, jam 22 adalah jam 10 dst. 
+
+Karena distribusi ada dalam ''[[7|tujuh (7)]]'' jenjang angka prima yaitu: ''7, 11, 13, 17, 19, 23, dan 29'' maka angka kunci adalah gabungan antara angka ''[[15|limabelas (15)]]'' dengan ''[[7|tujuh (7)]]'' yaitu '''''[[Trace|157]]'''''.
+
 ```
-142857 x 8 = 1142856
-             114:285
+157 = 139 + 18
+157 = 37th prime
 ```
 
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Model|285]]'' ini pada ''[[Programming#matriks|bagian terpisah]]''. 
+Angka kunci ini jika digabungkan dengan angka kunci sebelumnya yaitu ''[[Artifacts|248]]'' akan muncul angka ''157248'' persis seperti angka yang tertera pada formasi ''[[8|8:157248]]'' yang sudah kita bahas. 
+
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Trace|157]]'' ini pada ''[[Programming#eksternal|bagian terpisah]]''. 
 
 Sampai disini saya anggap kunci dengan bilangan sudah semua ''[[Programming#Arsitektur|terpetakan]]''.
 
