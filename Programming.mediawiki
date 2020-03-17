@@ -926,7 +926,7 @@ Hal ini memberikan kesimpulan bahwa secanggih apapun suatu komputer yang sudah d
 
 Ada titik² tertentu dimana suatu proses perhitungan atau [[Programming#implementasi|proses pemrograman]] tidak akan pernah bisa selesai jika tidak dilakukan pembatasan yang disepakati bersama.
 
-====Relevansi====
+====Resolusi====
 * [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
 
 Berdasarkan [[Programming#skema|skema]] dari [[Programming#pola|pola]] dan [[Programming#node|node]] seperti yang diuraikan di atas berikut ini kita bahas tentang ''kaidah'' dalam [[Programming#implementasi|proses pemrograman]] dilihat dari segi [[Programming#logics|logics]] dan [[Programming#pattern|patternnya]].
@@ -962,7 +962,7 @@ Algoritma ini bisa ditemukan pada [[Algoritma Needleman–Wunsch|https://en.wiki
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74375468-f2511780-4e12-11ea-8521-15e127c7273d.png>|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]]
 
-====Identifikasi====
+====Assessment====
 * [[Triangular number|https://en.wikipedia.org/wiki/Triangular_number]]
 
 Dalam [[Programming#implementasi|proses pemrograman]] kita bisa menentukan target dan mendapatkan hasil ukur dari tiap proses. 
@@ -1003,7 +1003,7 @@ Analisa manusia bisa salah, mesin bisa ''error'' tapi tidak dengan angka. Karena
 
 Dari konsep ''[[Programming#implementasi|implementasi kecerdasan]]'' inilah maka project ini lahir. 
 
-====Faktorisasi====
+====Susunan====
 * [[The Mystery of The Tesla Hoax|https://www.conquermaths.com/news/post/index/395/The-Mystery-of-The-Tesla-Hoax]]
 * [[Why did Tesla say that 3,6,9 was the key to the universe?|https://blog.world-mysteries.com/science/why-did-tesla-say-that-369-was-the-key-to-the-universe/]]
 
@@ -1082,7 +1082,7 @@ Kemudian kita lanjutkan ''akar digital'' sampai ke bilangan paling dasar.
 
 Terlihat bahwa angka ''1, 4, dan 7'' merupakan akar paling dasar. 
 
-Karena dominasinya di angka ''[[1|satu (1)]]'' dan ''[[4|empat (4)]]'' maka ''[[Method|114]]'' adalah angka dasar paling dominan untuk basis [[Programming#faktorisasi|faktorisasi]].
+Karena dominasinya di angka ''[[1|satu (1)]]'' dan ''[[4|empat (4)]]'' maka ''[[Method|114]]'' adalah angka dasar paling dominan untuk basis [[Programming#susunan|Susunan]].
 
 Realisasinya akan kita lakukan dengan ''[[Programming#implementasi|Proses Mapping]]'' sesuai ''[[Programming#proses|formasi 1-1-4]]'' yaitu: ''6 + 48 + 60 = 114''. 
 
@@ -1159,7 +1159,7 @@ Detilnya bisa Anda ikuti pada halaman² dengan tautan sesuai tabel berikut ini:
 <table>
 <tr><th rowspan="3">Object</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
 <tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">&nbsp;Input&nbsp;</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
-<tr><th>[[Programming#relevansi|Fix]]</th><th>[[Programming#identifikasi|Let]]</th><th>[[Programming#faktorisasi|Uji]]</th><th>[[Programming#regenerasi|Let]]</th><th>[[Programming#penelusuran|Uji]]</th><th>[[Programming#implementasi|Fix*]]</th></tr>
+<tr><th>[[Programming#relevansi|Fix]]</th><th>[[Programming#identifikasi|Let]]</th><th>[[Programming#susunan|Uji]]</th><th>[[Programming#regenerasi|Let]]</th><th>[[Programming#penelusuran|Uji]]</th><th>[[Programming#implementasi|Fix*]]</th></tr>
 <tr align="center"><td align="left">[[Attribute]]</td><td align="left">[[Flowchart]]</td><td>60</td><td>[[Programming#pola|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=50>]]</td><td>-</td><td>-</td><td>-</td><td>31</td><td>48</td><td>-</td><td>[[Programming#model|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=50>]]</td><td>-</td><td>'''''[[Attribute|139]]'''''</td></tr>
 <tr align="center"><td align="left">[[Artifacts]]</td><td align="left">[[Sequence]]</td><td>-</td><td>[[Programming#node|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=50>]]</td><td>-</td><td>31</td><td>48</td><td>-</td><td>-</td><td>168</td><td>[[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=50>]]</td><td>1<td>'''''[[Artifacts|248]]'''''</td></td></tr>
 <tr align="center"><td align="left">[[Method]]</td><td align="left">[[Grammar]]</td><td>-</td><td>[[Programming#logics|<img src=https://user-images.githubusercontent.com/36441664/74103439-940c0680-4b7e-11ea-84a3-9cf0788a02d7.png width=50>]]</td><td>66</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>[[Programming#proses|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=50>]]</td><td>48</td><td>'''''[[Method|114]]'''''</td></tr>
