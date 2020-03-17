@@ -290,9 +290,23 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Mode
 ===Korelasi===
 * [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
 
-Bagaimana tentang distribusi angka ''P(124875)/P(124578)''?
+Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan suatu pola yang dikenal sebagai ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. 
 
-Sebelumnya kita sudah bahas bahwa urutan ini terdapat pada konfigurasi dari ''[[Programming#korelasi|enneagram]]'' yaitu ''[[9|sembilan]]'' titik lingkaran dengan segitiga didalamnya. 
+Untuk ''[[6|mod 6]]'', tidak ada pola menarik yang muncul. 
+
+Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|7:Primes(142857)|]]''. Formasi ''[[9|mod 9]]'' ini dikenal dengan istilah ''[[9#shape|enneagram]]''.
+
+[[9#shape|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
+
+Untuk ''[[12|mod 12]]'' akan terbentuk urutan ''[[12#shape|jarum jam]]'':
+
+[[12#shape|<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>]]
+
+Dengan adanya sifat siklik pada yang berujung di angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi ''[[7|(7:142857)]]'' dan ''[[8|(8:157248)]]''.
+
+Selain ''[[9#shape|enneagram]]'' Anda akan jumpai seperti misalnya ''P(124578)'' pada metoda yang dikenal dengan ''[[verdix square|https://en.wikipedia.org/wiki/Vedic_square]]'' atau ''P(124875)'' pada  ''[[9#vortex|kaidah vortex]]'' dll.
+
+Jika hal ini terjadi pada penggabungan formasi ''[[6|enam (6)]]'' yaitu angka ''(1,4,2,8,5,7)'' dengan angka ''(3,6,9)'' yang merupakan ''[[9|sembilan (9)]]'' titik ennegram atau ''[[12|duabelas (12)]]'' titik jarum jam maka mereka itu sebenarnya satu karakter yang semuanya terkait dengan sifat ''[[modulus|https://id.wikipedia.org/wiki/Operasi_modulus]]''. 
 
 Urutan ini akan Anda jumpai pula pada formasi angka ''[[2#khusus|dua (2)]]'' dan ''[[5#khusus|lima (5)]]'': 
 
@@ -312,24 +326,6 @@ Jika kita gambarkan maka perubahan ''[[Programming#pola|7:(142857)]]'' ke ''[[Pr
 Jadi sifatnya adalah transformasi dari formasi ''[[9#shape|enneagram]]'' kembali ke formasi ''[[Programming#skema|hexagonal]]''. Maka lebih tepat disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6|enam (6)]]''. 
 
 Untuk selanjutnya formasi diluar ''[[Programming#pola|7:Primes(142857)]]'' dan ''[[Programming#node|8:Primes(157248)]]'' ini kita sebut sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
-
-Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan suatu pola yang dikenal sebagai ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. 
-
-Untuk ''[[6|mod 6]]'', tidak ada pola menarik yang muncul. 
-
-Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|7:Primes(142857)|]]''. Formasi ''[[9|mod 9]]'' ini dikenal dengan istilah ''[[9#shape|enneagram]]''.
-
-[[9#shape|<img src=https://user-images.githubusercontent.com/36441664/72689893-f312c880-3b48-11ea-9a40-532b8d2a282a.jpg width=300>]]
-
-Untuk ''[[12|mod 12]]'' akan terbentuk urutan ''[[12#shape|jarum jam]]'':
-
-[[12#shape|<img src=https://user-images.githubusercontent.com/36441664/73860848-c233d280-486e-11ea-8d6a-b068b1adab82.png width=300>]]
-
-Dengan adanya sifat siklik pada yang berujung di angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi '[[7|(7:142857)]]'' dan ''[[8|(8:157248)]]''.
-
-Selain ''[[9#shape|enneagram]]'' Anda akan jumpai seperti misalnya ''P(124578)'' pada metoda yang dikenal dengan ''[[verdix square|https://en.wikipedia.org/wiki/Vedic_square]]'' atau ''P(124875)'' pada  ''[[9#vortex|kaidah vortex]]'' dll.
-
-Jika hal ini terjadi pada penggabungan formasi ''[[6|enam (6)]]'' yaitu angka ''(1,4,2,8,5,7)'' dengan angka ''(3,6,9)'' yang merupakan ''[[9|sembilan (9)]]'' titik ennegram atau ''[[12|duabelas (12)]]'' titik jarum jam maka mereka itu sebenarnya satu karakter yang semuanya terkait dengan sifat ''[[modulus|https://id.wikipedia.org/wiki/Operasi_modulus]]''. 
 
 ====Delivery====
 * [[Rosen Elementary Number Theory and Its Applications|https://www.academia.edu/28692946/Rosen_Elementary_Number_Theory_and_Its_Applications_5th_Edition]]
