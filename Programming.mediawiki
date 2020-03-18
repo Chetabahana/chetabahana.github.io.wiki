@@ -262,6 +262,12 @@ Sederhananya misal Anda tempatkan sesuatu di paling ujung suatu urusan atau suat
 
 Disini terjadi '''''proses regenerasi''''' terkait dengan angka  ''[[1|satu (1)]]'',''[[2|dua (2)]]'', ''[[3|tiga (3)]]'', dan ''[[4|empat (4)]]'' ke formasi angka ''[[5|lima (5)]]''. 
 
+Sebelum itu terjadi maka sistem melewati formasi angka ''[[10|sepuluh (10)]]'' yang terkait dengan proses terminasi dari ''[[16#khusus|Angka Fibonacci]]'':
+
+[[10#khusus|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
+
+Diaini akan muncul gabungan dari semua angka yang memegang peranan dalam proses yaitu angka ''[[28|duapuluhdelapan (28)]]'' 
+
 ```
 7, 11, 13, 19, 23
                └── 2 + 3 = 5
@@ -271,11 +277,11 @@ Disini terjadi '''''proses regenerasi''''' terkait dengan angka  ''[[1|satu (1)]
 28 = 4 x 7 = 1 + 2 + 3 + 4 + 5 + 6 + 7
 ```
 
-Sebelum itu terjadi maka sistem melewati formasi angka ''[[10|sepuluh (10)]]'' yang terkait dengan proses terminasi dari ''[[16#khusus|Angka Fibonacci]]'':
+Akar digital dari angka ''[[28|duapuluhdelapan (28)]]'' adalah angka ''[[1|satu (1)]]''. Jadi perannya hampir mirip dengan angka batas ''[[19|sembilanbelas (19)]]''.
 
-[[10#khusus|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
+''<blockquote>Twenty-eight is the only known number which can be expressed as a sum of the first non negative integers (1 + 2 + 3 + 4 + 5 + 6 + 7), a sum of the first primes (2 + 3 + 5 + 7 + 11) and a sum of the first non primes (1 + 4 + 6 + 8 + 9) and <b>there is probably no other number with this property.</b></blockquote>''
 
-Angka kunci yang muncul adalah gabungan semua angka yang memegang peranan dalam proses yaitu angka ''[[28|duapuluhdelapan (28)]]'' dengan angka ''[[5|lima (5)]]'' atau '''''[[Model|285]]'''''.
+Jadi angka kuncinya adalah gabungan angka ini dengan angka ''[[5|lima (5)]]'' atau '''''[[Model|285]]'''''.
 
 Jika digabungkan dengan angka kunci sebelumnya yaitu ''[[Method|114]]'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''[[7|7:142857]]'' dikalikan dengan angka ''[[8|delapan (8)]]'':
 
@@ -668,10 +674,6 @@ Karena berbentuk ''matriks'' maka formasi angka ''[[Method|114]]'' ke ''[[Model|
 Hal ini bisa ditunjukkan secara sederhana dengan faktorisasi dari angka ''[[28|duapuluhdelapan (28)]]'' yang merupakan bilangan komposit ''[[multi faktor|https://en.wikipedia.org/wiki/28_(number)]]''. 
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75158789-78415c80-5749-11ea-9870-7e93b49367f0.png width=400>]]
-
-Akar digital dari angka ''[[28|duapuluhdelapan (28)]]'' adalah angka ''[[1|satu (1)]]''. Jadi hampir mirip dengan angka batas ''[[19|sembilanbelas (19)]]''.
-
-''<blockquote>Twenty-eight is the only known number which can be expressed as a sum of the first non negative integers (1 + 2 + 3 + 4 + 5 + 6 + 7), a sum of the first primes (2 + 3 + 5 + 7 + 11) and a sum of the first non primes (1 + 4 + 6 + 8 + 9) and <b>there is probably no other number with this property.</b></blockquote>''
 
 Detilnya saya bahas [[Model#konfigurasi|terpisah]] terkait transformasi secara imajiner '''''[[29#khusus|tiga (3) segiempat sama sisi]]''''' yaitu: sama persis dengan bentuk aslinya.
 
