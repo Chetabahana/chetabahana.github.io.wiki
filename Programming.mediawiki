@@ -172,11 +172,11 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Arti
 * [[Teori bilangan|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
 * [[Bilangan Prima Kembar|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
 
-Penelusuran [[8#khusus|berikutnya]] didapatkan bahwa akar digital dari distribusi oktaf ini berulang seperti ''[[6|enam (6)]]'' angka pada ''[[7|P7:Primes(142857)]]'' namun berbeda urutan yaitu ''5, 7, 2, 4, 8, 1''.
+Penelusuran [[8#khusus|berikutnya]] didapatkan bahwa akar digital dari distribusi oktaf ini berulang seperti ''[[6|enam (6)]]'' angka pada ''[[7|7:Primes(142857)]]'' namun berbeda urutan yaitu ''5, 7, 2, 4, 8, 1''.
 
 <br>[[8#khusus|<img src=https://user-images.githubusercontent.com/36441664/73592604-c5f1ed00-452e-11ea-8490-49ad5912197b.png width=300>]]
 
-Formasi ini prinsipnya sama jika ditulis dari angka ''[[1|satu (1)]]'' yaitu ''Primes (157248)''. 
+Formasi ini prinsipnya sama jika ditulis dari angka ''[[1|satu (1)]]'' yaitu ''Primes(157248)''. 
 
 Oleh karenanya kita tulis saja formasi oktaf ini sebagai '''''[[8#khusus|8:Primes(157248)]]'''''.
 
@@ -284,7 +284,7 @@ Akar digital dari angka ''[[28|duapuluhdelapan (28)]]'' juga adalah ''[[1|satu (
 
 Angka kuncinya adalah gabungan angka ini dengan angka sentral ''[[5|lima (5)]]'' yaitu '''''[[Model|285]]'''''.
 
-Jika digabungkan dengan angka kunci ''[[Method|114]]'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''[[7|7:142857]]'' dikalikan dengan angka ''[[8|delapan (8)]]'':
+Jika digabungkan dengan angka kunci ''[[Method|114]]'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''[[7|7:Primes(142857)]]'' dikalikan dengan angka ''[[8|delapan (8)]]'':
 
 ```
 142857 x 8 = 1142856
@@ -306,17 +306,17 @@ Untuk ''[[9|mod 9]]'' akan terdapat pola simetris terhadap ''[[7|7:Primes(142857
 
 Hal ini biasanya terkait dengan suatu metode yang menggunakan ''[[operasi modulus|https://id.wikipedia.org/wiki/Operasi_modulus]]'' dengan melibatkan formasi ''[[6|enam (6)]]'' angka² siklus yaitu ''(1,4,2,8,5,7)'' dan ''[[formasi (3,6,9)|https://www.google.com/search?q=tesla+369&tbm=isch]]''.
 
-Dengan adanya sifat siklik pada operasi angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi ''[[7|(7:142857)]]'' dan ''[[8|(8:157248)]]''.
+Dengan adanya sifat siklik pada operasi angka² seperti ini maka akan banyak terdapat urutan bilangan yang menyerupai formasi ''[[7|7:Primes(142857)]]'' dan ''[[8|8:Primes(157248)]]''.
 
-Selain ''[[9#shape|enneagram]]'' Anda akan jumpai seperti misalnya ''P(124578)'' pada metoda yang dikenal dengan ''[[verdix square|https://en.wikipedia.org/wiki/Vedic_square]]'' atau ''P(124875)'' pada  ''[[9#vortex|kaidah vortex]]'' dll.
+Selain ''[[9#shape|enneagram]]'' Anda akan jumpai seperti misalnya ''Primes(124578)'' pada metoda yang dikenal dengan ''[[verdix square|https://en.wikipedia.org/wiki/Vedic_square]]'' atau ''Primes(124875)'' pada  ''[[9#vortex|kaidah vortex]]'' dll.
 
 Padahal urutan ini akan Anda jumpai pula pada formasi angka ''[[2#khusus|dua (2)]]'' dan ''[[5#khusus|lima (5)]]'': 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>|https://rationalwiki.org/wiki/Vortex-based_math]]
 
-Konsekuensi nya ''[[Programming#metode|P(124875)]]'' ini tidak dapat disebut sebagai formasi murni dari salah satu yang manapun dari angka² tersebut.
+Konsekuensi nya ''[[Programming#metode|Primes(124875)]]'' ini tidak dapat disebut sebagai formasi murni dari salah satu yang manapun dari angka² tersebut.
 
-Simak perubahan ''[[Programming#pola|7:(142857)]]'' ke ''[[Programming#metode|P(124875)]]'' berikut:
+Simak perubahan ''[[Programming#pola|7:Primes(142857)]]'' ke ''[[Programming#metode|Primes(124875)]]'' berikut:
 
 <table><tr>
 <td>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif>]]</td>
@@ -384,7 +384,7 @@ Karena distribusi ada dalam ''[[7|tujuh (7)]]'' jenjang angka prima yaitu: ''7, 
 157 = 37th prime
 ```
 
-Jika digabungkan dengan angka kunci ''[[Artifacts|248]]'' akan muncul angka ''157248'' persis seperti angka yang tertera pada formasi ''[[8|8:157248]]'' yang sudah kita bahas. 
+Jika digabungkan dengan angka kunci ''[[Artifacts|248]]'' akan muncul angka ''157248'' persis seperti angka yang tertera pada formasi ''[[8|8:Primes(157248]]'' yang sudah kita bahas. 
 
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Trace|157]]'' ini pada ''[[Programming#eksternal|bagian terpisah]]''. 
 
@@ -666,7 +666,7 @@ Jadi identik seperti halnya ''Sistem DNA''. Jika ''[[Method|formasi 1-1-4]]'' di
 Karena berbentuk ''matriks'' maka formasi angka ''[[Method|114]]'' ke ''[[Model|285]]'' sulit diberikan dalam persamaan tunggal. Namun secara angka² bisa diilustrasikan seperti ini:
 
 ```
-7:P(142857)
+7:Primes(142857)
 
 7 x 2 = 14
 14 x 2 = 28
