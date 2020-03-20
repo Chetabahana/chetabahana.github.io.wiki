@@ -5,6 +5,28 @@ __TOC__
 ==Skema==
 [[<img src=https://user-images.githubusercontent.com/36441664/73612935-059a0100-4623-11ea-9a01-e19533db5d62.png width=200>|https://hexnet.org/content/hexagonal-geometry]]
 
+Sifat khusus dari angka ''[[6#skema|enam (6)]]'' yang tidak dimiliki angka lainnya adalah dia merupakan hasil dari baik penjumlahan maupun perkalian dari ''[[3|tiga (3)]]'' angka yang berurut:<br><br>
+
+```
+6 = 1 x 2 x 3 = 1 + 2 + 3
+```
+
+Dengan demikian bentuk ''[[Programming#skema|hexagonal]]'' terbagi dalam ''[[3|tiga (3)]]'' layar:
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+
+Penjumlahan node pada masing² layar akan menghasilkan ''[[3|tiga (3)]]'' angka:
+
+```
+Layer1 => 1 + 6 = 7
+Layer2 => 7 + 6 = 13 
+Layer3 => 13 + 6 = 19
+```
+
+Perkalian tiga bilangan ini menghasilkan angka '''''[[Programming#implementasi|1729]]''''':
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
 ===Pola===
 ```
 1, 7, 13, 19, 91, 133, 247 dan 1,729
