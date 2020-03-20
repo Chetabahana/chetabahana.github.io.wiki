@@ -16,7 +16,7 @@ Pinned Repository (6 Repos) => 6 Project
 
 Sesuai dengan tujuan setiap project maka apapun bentuknya dapat dipastikan semuanya hanya terdiri dari ''[[2|dua (2)]]'' jenis proses yaitu ''[[internal|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Internal]]'' dan ''[[external|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Eksternal]]''. 
 
-<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
+<br>[[6#skema|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
 
 Bila Anda sematkan ke ''[[6|enam (6)]]'' projek tersebut sesuai konfigurasi ini maka secara total akan didapat jumlah bagian² dari strukturnya seperti berikut:
 
@@ -28,7 +28,7 @@ Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
 
 Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan terbentuk pola secara ''[[hexagonal|https://en.wikipedia.org/wiki/Hexagon]]'' seperti gambar berikut:
 
-<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+<br>[[6#pola|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
 
 Pola ini dikenal dengan istilah '''''[[6#shape|centered hexagonal]]''''' dimana subject berlaku sebagai bagian inti dari keseluruhan prosesnya:
 
@@ -47,7 +47,7 @@ Sifat khusus dari angka ''[[6#skema|enam (6)]]'' yang tidak dimiliki angka lainn
 
 Dengan demikian bentuk ''[[Programming#skema|hexagonal]]'' terbagi dalam ''[[3|tiga (3)]]'' layar:
 
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+[[6#umum|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 Penjumlahan node pada masing² layar akan menghasilkan ''[[3|tiga (3)]]'' angka:
 
@@ -59,7 +59,7 @@ Layer3 => 13 + 6 = 19
 
 Perkalian tiga bilangan ini menghasilkan angka '''''[[Programming#implementasi|1729]]''''':
 
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+[[6#khusus|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
 Namun dalam kasus ini seolah² angka ''[[7|angka (7)]]'' mendominasi konfigurasi matematik yang berasal dari angka ''[[6|angka enam (6)]]''. 
 
