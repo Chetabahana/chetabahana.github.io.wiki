@@ -92,14 +92,14 @@ Terlihat bahwa hasilnya merupakan bilangan berulang ''[[6|enam (6)]]'' angka yai
 
 Selanjutnya kita sebut saja formasi ini sebagai '''''[[7|7:Primes(142857)]]'''''.
 
-[[Programming#model|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
+[[7|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
 
 ====Pola====
 * [[Ramanujan's magic square 139 - Quora|https://www.quora.com/What-is-Srinivasa-Ramanujans-magic-square]]
 
 Angka ''[[Programming#implementasi|1729]]'' ini ternyata juga memiliki keistimewaan khusus tersendiri. 
 
-<br>Dia dikenal dengan istilah ''[[6#konsep|Hardy–Ramanujan number|]]'' yang merupakan angka terkecil dari penjumlahan terhadap ''[[2|dua (2)]]'' jenis kubus yang berbeda:
+<br>Dia dikenal dengan istilah ''[[6#konsep|Hardy–Ramanujan number]]'' yang merupakan angka terkecil dari penjumlahan terhadap ''[[2|dua (2)]]'' jenis kubus yang berbeda:
 
 ```
 1729 = 1 + 1728 = 1³ + 12³
@@ -145,7 +145,7 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Attr
 * [[Digital Root (Akar Digital)|https://en.wikipedia.org/wiki/Digital_root]]
 * [[Prime Number Key (572481)|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
 
-Berdasarkan angka ''[[Programming#implementasi|1729]]'' dari konfigurasi angka ''[[6|enam (6)]]'' seperti yang diuraikan di atas kita sudah dapatkan ''[[3|tiga (3)]]'' faktor penguraian yaitu ''[[7]]'', ''[[13]]'', ''[[19]]''. <br><br>
+Berdasarkan angka ''[[Programming#skema|1729]]'' dari konfigurasi angka ''[[6|enam (6)]]'' seperti yang diuraikan di atas kita sudah dapatkan ''[[3|tiga (3)]]'' faktor penguraian yaitu ''[[7]]'', ''[[13]]'', ''[[19]]''. <br><br>
 
 ```
 19, 13, 7, ..?
@@ -193,7 +193,7 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 '''''<blockquote>The number 6 multiplies itself trough the system as a straight line.</blockquote>'''''
 
 ====Logics====
-* [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
+* [[Bilangan Prima Kembar|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
 
 Dari uraian ''[[Programming#node|8:Primes(157248)]]'' kita dapati bahwa distribusi bilangan prima itu kuncinya ada pada ''[[6|enam (6)]]'' bilangan prima yang dimulai dari angka ''[[5|lima (5)]]'':<br><br>
 
@@ -204,7 +204,7 @@ True Primes:
 
 Korelasi di antara ke ''[[6|enam (6)]]'' bilangan ini ada kesamaan sifat dimana mereka merupakan ''[[3|tiga (3)]]'' pasang bilangan prima dengan selisih ''[[2|dua (2)]]'':
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/73698608-3443d480-4714-11ea-9c3a-3cad411cc835.png width=200>|https://bermatematika.net/2018/08/04/bilangan-prima-kembar/]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/73698608-3443d480-4714-11ea-9c3a-3cad411cc835.png width=200>|https://en.wikipedia.org/wiki/Twin_prime]]
 
 Dalam dunia matematik pasangan bilangan seperti ini disebut dengan '''''[[bilangan prima kembar|https://en.wikipedia.org/wiki/Twin_prime]]'''''.
 
@@ -221,7 +221,7 @@ Jadi angka kunci disini adalah gabungan angka ''[[11|sebelas (11)]]'' dan ''[[4|
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Method|114]]'' ini pada ''[[Programming#proses|bagian terpisah]]''. 
 
 ====Pattern====
-* [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
+* [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
 
 Seperti halnya angka ''[[7|tujuh (7)]]'' dan ''[[13|tigabelas (13)]]'' yang memiliki siklus ''[[6|enam (6)]]'' periodik maka ''[[17|tujuhbelas (17)]]'' dan ''[[19|sembilanbelas (19)]]'' juga memiliki sifat ''[[siklus|https://en.wikipedia.org/wiki/Transposable_integer]]'':
 
@@ -294,7 +294,7 @@ Jika digabungkan dengan angka kunci ''[[Method|114]]'' akan muncul angka ''11428
 Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Model|285]]'' ini pada ''[[Programming#matriks|bagian terpisah]]''. 
 
 ===Korelasi===
-* [[Enneagram as the tool of enumeration|http://www.mitzidewhitt.com/EZ/mdw/mdw/doclibrary/Reality_of_Being_Supplement.pdf]]
+* [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
 
 Penelusuran terhadap ''Deret Fibonacci'' dapat dilakukan dengan pola yang dikenal sebagai ''[[Pisano Period|https://en.m.wikipedia.org/wiki/Pisano_period]]''. Untuk ''[[12|mod 12]]'' akan terbentuk urutan ''[[12#shape|jarum jam]]'':
 
