@@ -107,6 +107,57 @@ Struktur angka² ini diuraikan dengan acuan angka '''''[[14|empatbelas (14)]]'''
 | 1 |---------------------------------------- 18 ------------------------------------------->|
 ```
 
+Dari formasi ini kita urutkan jumlahnya secara kumulatif kedalam ''[[29#form|formasi-29]]'':
+
+```
+  +-----+
+ 1|  2  | 2 
+  +-----+
+ 2|  1  | 3
+  +-----+
+ 3|  4  | 7
+  +-----+
+ 4|  3  | 10
+  +-----+
+ 5|  1* | 11, 12, 13, 14, 15
+  +-----+ 
+ 6|  4  | 19, 20
+  +-----+
+ 7|  6  | 26
+  +-----+
+ 8|  1* | 27, 28, 29, 30, 31, 32
+  +-----+
+ 9|  4  | 36
+  +-----+
+10|  2  | 38
+  +-----+
+11|  2  | 40
+  +-----+
+12|  1* | 41, 42, 43, 44, 45, 46
+  +-----+
+13|  4  | 50
+  +-----+
+14| 18  | 68
+  +-----+
+
+Sum Events:
+2, 3, 
+7, 
+10, 11, 12, 13, 14, 15,
+19, 20,
+26, 27, 28, 29, 30, 31, 32,
+36, 
+38, 
+40, 41, 42, 43, 44, 45, 46,
+50, 
+68
+
+All Events:
+= 2 + 1 + 6 + 2 + 7 + 1 + 1 + 7 + 1 + 1
+= 2 + 7 + 2 + 7 + 2 + 7 + 2
+= 2 + 9 + 9 + 9
+= 29 numbers
+```
 
 Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[29#pola|7:P(142857)]]''.
 
@@ -118,6 +169,43 @@ Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[
 ```
 
 ====Frame====
+
+Dari formasi ini kita urutkan lagi secara parsial kedalam ''[[24#form|formasi-24]]'':
+
+[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
+
+```
+  +-----+
+ 1|  2  | 2 
+  +-----+
+ 2|  1  | 3
+  +-----+
+ 3|  4  | 7
+  +-----+
+ 4|  3  | 10
+  +-----+
+ 5|  1* | 11, 12, 13, 14, 15
+  +-----+ 
+ 6|  4  | 19, 20
+  +-----+
+ 7|  6  | 26
+  +-----+
+ 8|  1* | 27, 28, 29, 30, 31, 32
+  +-----+
+ 9|  4  | 36
+  +-----+
+10|  2  | 38
+  +-----+
+11|  2  | 40
+  +-----+
+12|  1* | 41, 42, 43, 44, 45, 46
+  +-----+
+13|  4  | 50
+  +-----+
+14| 18  | 68
+  +-----+
+```
+
 ====Outline====
 * [[Accurate Estimation of the Number of Binary Partitions|https://oeis.org/A000123/a000123.pdf]]
 * [[How do you explain that 50 can be partitioned into powers of two in 786 different ways?|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways]]
@@ -339,60 +427,6 @@ Jika kita jumlahkan ''[[19|sembilanbelas (19)]]'' dengan ''[[50|limapuluh (50)]]
 ```
 168 = 1 & 68
 69 = 50 + 19
-```
-
-Dari formasi ini kita urutkan jumlahnya secara kumulatif kedalam ''[[29#form|formasi-29]]'':
-
-[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
-
-```
-  +-----+
- 1|  2  | 2 
-  +-----+
- 2|  1  | 3
-  +-----+
- 3|  4  | 7
-  +-----+
- 4|  3  | 10
-  +-----+
- 5|  1* | 11, 12, 13, 14, 15
-  +-----+ 
- 6|  4  | 19, 20
-  +-----+
- 7|  6  | 26
-  +-----+
- 8|  1* | 27, 28, 29, 30, 31, 32
-  +-----+
- 9|  4  | 36
-  +-----+
-10|  2  | 38
-  +-----+
-11|  2  | 40
-  +-----+
-12|  1* | 41, 42, 43, 44, 45, 46
-  +-----+
-13|  4  | 50
-  +-----+
-14| 18  | 68
-  +-----+
-
-Sum Events:
-2, 3, 
-7, 
-10, 11, 12, 13, 14, 15,
-19, 20,
-26, 27, 28, 29, 30, 31, 32,
-36, 
-38, 
-40, 41, 42, 43, 44, 45, 46,
-50, 
-68
-
-All Events:
-= 2 + 1 + 6 + 2 + 7 + 1 + 1 + 7 + 1 + 1
-= 2 + 7 + 2 + 7 + 2 + 7 + 2
-= 2 + 9 + 9 + 9
-= 29 numbers
 ```
 
 ==''Referensi''==
