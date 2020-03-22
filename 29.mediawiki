@@ -56,6 +56,21 @@ Formasi-29
 Peran khusus dari angka ini adalah terkait dengan ''[[29#form|29 Faktor Replikasi]]'' yang merupakan hirarki dari ''[[Programming#hirarki|skema replikasi]]'' yang membentuk struktur dari keseluruhan sistem:
 
 ====Khusus====
+* [[How do you explain that 50 can be partitioned into powers of two in 786 different ways?|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways]]
+
+Pada bagian ini kita akan bahas formasi angka ''[[Track|786]]'' secara internal.<br><br>
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=300>]]
+
+Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|limapuluh (50)]]''.
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+
 ===Form===
 * [[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]
 
@@ -179,20 +194,6 @@ Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[
 
 ====Outline====
 * [[Accurate Estimation of the Number of Binary Partitions|https://oeis.org/A000123/a000123.pdf]]
-* [[How do you explain that 50 can be partitioned into powers of two in 786 different ways?|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways]]
-
-Pada bagian ini kita akan bahas formasi angka ''[[Track|786]]'' secara internal.<br><br>
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=300>]]
-
-Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|limapuluh (50)]]''.
-```
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-```
 
 Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
 
