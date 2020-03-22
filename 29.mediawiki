@@ -3,6 +3,9 @@ Berikut ini akan diuraikan tentang ''[[Programming#skema|Formasi Angka Duapuluh 
 __TOC__
 
 ==Skema==
+
+* [[Accurate Estimation of the Number of Binary Partitions|https://oeis.org/A000123/a000123.pdf]]
+
 Skema dari angka ''[[29|duapuluh sembilan (29)]]'' dibangun dari formasi angka '''''[[2|dua (2)]]''''' dengan acuan angka ''[[17|tujuhbelas (17)]]'' dan ''[[71|tujuhpuluh satu (71)]]'' dari ''[[Programming#model|formasi 1771]]'':
 
 ```
@@ -195,8 +198,6 @@ Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[
 [[7|<img src=https://user-images.githubusercontent.com/36441664/72666164-359dad80-3a42-11ea-873f-f30ee877e6e0.jpg>]]
 
 ====Frame====
-
-* [[Accurate Estimation of the Number of Binary Partitions|https://oeis.org/A000123/a000123.pdf]]
 
 Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[Track#konfigurasi|seribu (1000)]]'' dengan ''[[50|limapuluh (50)]]'' yaitu ''[[Track#konfigurasi|950]]'' yang jika dibagi maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
 
