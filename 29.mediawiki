@@ -37,11 +37,15 @@ Dengan demikian pola dasar yang akan kita telusuri adalah sifat khusus dari angk
 
 [[Programming#matriks|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
 
+====Umum====
 [[71|<img src=https://user-images.githubusercontent.com/36441664/77237821-f46e7900-6bfd-11ea-92a5-477e3920f35f.jpg>]]
 
-[[27#khusus|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
 
-Formasi-29
+====Khusus====
+* [[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]
+
+Peran khusus dari angka ini adalah terkait dengan ''[[29#form|29 Faktor Replikasi]]'' yang merupakan hirarki dari ''[[Programming#hirarki|skema replikasi]]'' yang membentuk struktur dari keseluruhan sistem:
+
 ```
 +-----+-----+-----+-----+
 |  3  |  4  |  6  |  6  | 19
@@ -61,10 +65,9 @@ Formasi-29
    1     2     3     4     5     6     7     8     9
 ```
 
-Peran khusus dari angka ini adalah terkait dengan ''[[29#form|29 Faktor Replikasi]]'' yang merupakan hirarki dari ''[[Programming#hirarki|skema replikasi]]'' yang membentuk struktur dari keseluruhan sistem:
+[[27#khusus|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
 
-====Umum====
-
+===Form===
 * [[How do you explain that 50 can be partitioned into powers of two in 786 different ways?|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways]]
 
 Pada bagian ini kita akan bahas formasi angka ''[[Track|786]]'' secara internal.<br><br>
@@ -149,11 +152,9 @@ Dengan kata lain ''Angka Φ'' sampai kapanpun tidak akan dapat mencapai formasi 
 
 Hal ini dapat diilustrasikan dengan distribusi ''[[29#khusus|29 faktor replikasi]]''.
 
-====Khusus====
-* [[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]
+====Frame====
 
 Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya ''[[29|duapuluh sembilan (29)]]''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
-
 
 <br>[[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
 
@@ -269,10 +270,7 @@ Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[
 
 [[7|<img src=https://user-images.githubusercontent.com/36441664/72666164-359dad80-3a42-11ea-873f-f30ee877e6e0.jpg>]]
 
-===Form===
-
-====Frame====
-
+====Outline====
 Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[Track#konfigurasi|seribu (1000)]]'' dengan ''[[50|limapuluh (50)]]'' yaitu ''[[Track#konfigurasi|950]]'' yang jika dibagi maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
 
 Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama yaitu '''''[[19|sembilanbelas (19)]]'''''.
@@ -327,8 +325,6 @@ Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' merupakan bat
 ''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 13 or <b>17 and 19</b>. All <b>squarred primes</b> land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be <b>a multiplies of 12</b>.</blockquote>''
 
 Hal ini kita akan bahas pada [[13#pola|bagian tersendiri]].
-
-====Outline====
 
 ===Node===
 ====Shape====
