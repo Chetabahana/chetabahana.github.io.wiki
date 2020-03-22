@@ -78,32 +78,6 @@ Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[
 
 Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
 
-Sekarang Anda tentu bertanya bagaimana dengan ''Angka Φ''?
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=300>]]
-
-''Angka Φ'' atau ''[[Bilangan Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]'' dari deret itu adalah : 
-```
-0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, ...
-```
-
-Sedangkan hasil pembagiannya, bernilai sama setelah angka ke-13 :
-```
-233/144 = 1,618
-377/233 = 1,618
-610/377 = 1,618
-987/610 = 1,618..dst
-```
-
-Karena sistem bilangan siklus kedua yang tak terhingga adalah sama seperti formasi angka batas yaitu ''[[19|sembilanbelas (19)]]'' maka untuk menjawabnya kita batasi sistem kita hanya sampai kotak ''[[19|ke-19]]'':
-
-```
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+-=--+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-```
 
 Yang menarik adalah kotak ke-8 sampai -13 mirip kotak ke-14 sampai -19.
 
@@ -474,6 +448,33 @@ Semut berkeliling secara acak, dan ketika menemukan makanan mereka kembali ke [[
 [[<img src=https://user-images.githubusercontent.com/36441664/72419640-ca3cad00-37af-11ea-851a-2fb21de374d2.jpg width=500>|https://en.wikipedia.org/wiki/Ant_colony_optimization_algorithms]]
 
 ===Pattern===
+Sekarang Anda tentu bertanya bagaimana dengan ''Angka Φ''?
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=300>]]
+
+''Angka Φ'' atau ''[[Bilangan Fibonacci|https://en.wikipedia.org/wiki/Fibonacci_number]]'' atau ''[[Golden Ratio|https://en.wikipedia.org/wiki/Golden_ratio]]'' dari deret itu adalah : 
+```
+0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, ...
+```
+
+Sedangkan hasil pembagiannya, bernilai sama setelah angka ke-13 :
+```
+233/144 = 1,618
+377/233 = 1,618
+610/377 = 1,618
+987/610 = 1,618..dst
+```
+
+Karena sistem bilangan siklus kedua yang tak terhingga adalah sama seperti formasi angka batas yaitu ''[[19|sembilanbelas (19)]]'' maka untuk menjawabnya kita batasi sistem kita hanya sampai kotak ''[[19|ke-19]]'':
+
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+-=--+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+
 ====Grounds====
 ====Diagram====
 
