@@ -227,7 +227,7 @@ Dimana yang setiap bagian ini akan mempunyai bobot:
 Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''. Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
 ```
-1:1:0 - Arsitektur ... 289
+1:1:0 - Arsitektur ... 289 (Flowchart) 
 1:2:1 -- Skema ... 7:Primes(142857)
 1:2:2 --- Pola ... 
 1:3:3 --- Node ... 
@@ -238,25 +238,25 @@ Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bo
 1:4:8 --- Delivery ... 
 1:4:9 --- Realisasi ... 
 
-2:1:0 - Konfigurasi ... 329
+2:1:0 - Konfigurasi ... 329 (Sequence) 
 2:2:1 -- Struktur ... 
-2:2:2 --- Model ... 139
-2:3:3 --- Hirarki ... 248
+2:2:2 --- Model ... 139 (Attribute) 
+2:3:3 --- Hirarki ... 248 (Artifacts) 
 2:3:4 -- Metode ... 
-2:3:5 --- Proses ... 114
-2:4:6 --- Matriks ... 285
+2:3:5 --- Proses ... 114 (Method) 
+2:4:6 --- Matriks ... 285 (Model) 
 2:4:7 -- Interaksi ... 
-2:4:8 --- Internal ... 786
-2:4:9 --- Eksternal ... 157
+2:4:8 --- Internal ... 786 (Track) 
+2:4:9 --- Eksternal ... 157 (Trace) 
 
-3:1:0 - Pengembangan ... 168
-3:2:1 -- Target ... 618
+3:1:0 - Pengembangan ... 168 (Grammar) 
+3:2:1 -- Target ... 618 (Channel) 
 3:2:2 --- Susunan ... 
 3:3:3 --- Resolusi ... 
-3:3:4 -- Validasi ... 198
+3:3:4 -- Validasi ... 198 (Route) 
 3:3:5 --- Regenerasi ...
 3:4:6 --- Assessment ... 
-3:4:7 -- Algoritma ... 127
+3:4:7 -- Algoritma ... 127 (Tree) 
 3:4:8 --- Penelusuran ... 
 3:4:9 --- Implementasi ... 1729
                            └── 139+248+114+285+786+157
