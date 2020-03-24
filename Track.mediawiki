@@ -340,7 +340,7 @@ Berdasarkan skema ''[[karakter|https://en.wikipedia.org/wiki/Western_Latin_chara
 1:4:8 --- Delivery ** 
 1:4:9 --- Realisasi ... 
 
-2:1:0 - Konfigurasi ... 329 (Sequence) 
+2:1:0 - Konfigurasi ...168 (Sequence) 
 2:2:1 -- Struktur ¤
 2:2:2 --- Model ... 139 (Attribute) *
 2:3:3 --- Hirarki ... 248 (Artifacts) **
@@ -348,10 +348,10 @@ Berdasarkan skema ''[[karakter|https://en.wikipedia.org/wiki/Western_Latin_chara
 2:3:5 --- Proses ... 114 (Method) °°°
 2:4:6 --- Matriks ... 285 (Model) °
 2:4:7 -- Interaksi √ 
-2:4:8 --- Internal ... 786 (Track) °°
-┌> 2:4:9 --- Eksternal ... 157 (Trace) ••
+┌  2:4:8 --- Internal ... 786 (Track) •
+|  2:4:9 --- Eksternal ... 157 (Trace) ••
 |
-|  3:1:0 - Pengembangan ... 168 (Grammar)
+|  3:1:0 - Pengembangan ... 329 (Grammar)
 |  3:2:1 -- Target ... 618 (Channel) ¤
 |  3:2:2 --- Susunan *
 |  3:3:3 --- Resolusi **
@@ -359,8 +359,8 @@ Berdasarkan skema ''[[karakter|https://en.wikipedia.org/wiki/Western_Latin_chara
 |  3:3:5 --- Regenerasi °°°
 |  3:4:6 --- Assessment °
 |  3:4:7 -- Algoritma ... 129 (Tree) √
-└  3:4:8 --- Penelusuran •
-   3:4:9 --- Implementasi °° 1729
+|  3:4:8 --- Penelusuran •
+└> 3:4:9 --- Implementasi ... 1729 ••
 ```
 
 ====Proporsi====
