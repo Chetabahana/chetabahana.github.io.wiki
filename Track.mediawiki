@@ -342,19 +342,19 @@ Berdasarkan skema ''[[karakter|https://en.wikipedia.org/wiki/Western_Latin_chara
    1:3:5 --- Logics ΦΦΦ ... 114 (Method)
    1:4:6 --- Pattern Φ ... 285 (Model)
    1:4:7 -- Korelasi
-┌  1:4:8 --- Delivery ¤¤ ... 786 (Track)
-|  1:4:9 --- Realisasi ΦΦ ... 157 (Trace)
-|
-|  2:1:0 - Konfigurasi ...168 (Sequence) 
-|  2:2:1 -- Struktur ... 7:Primes(142857)
-|  2:2:2 --- Model ΔΔΔΔ
-|  2:3:3 --- Hirarki ΦΦ
-|  2:3:4 -- Metode ... 8:Primes(157248)
-|  2:3:5 --- Proses •
-|  2:4:6 --- Matriks ΔΔ
-|  2:4:7 -- Interaksi ... 6:Primes(124875)
-|  2:4:8 --- Internal ΔΔ
-|  2:4:9 --- Eksternal ¤
+┌  1:4:8 --- Delivery ¤¤ ... 786 (Track) <---┐
+|  1:4:9 --- Realisasi ΦΦ ... 157 (Trace)    |
+|                                            |
+|  2:1:0 - Konfigurasi ...168 (Sequence)     |
+|  2:2:1 -- Struktur ... 7:Primes(142857)    |
+|  2:2:2 --- Model ΔΔΔΔ                      |
+|  2:3:3 --- Hirarki ΦΦ                      |
+|  2:3:4 -- Metode ... 8:Primes(157248)      |
+|  2:3:5 --- Proses •                        |
+|  2:4:6 --- Matriks ΔΔ                      |
+|  2:4:7 -- Interaksi ... 6:Primes(124875)   |
+|  2:4:8 --- Internal ΔΔ                     |
+|  2:4:9 --- Eksternal ¤ –-------------------┘
 |
 |  3:1:0 - Pengembangan ... 329 (Grammar)
 |  3:2:1 -- Target ... 618 (Channel)
