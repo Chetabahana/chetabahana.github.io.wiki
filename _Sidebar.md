@@ -42,7 +42,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Publishing]]
       * [[Collections]]
       * [[Application]]
-      * [[Sub Module]]
+      * [[Sub Modul]]
     * [[GitHub API]]
       * [[API v3]]
       * [[API v4]]
