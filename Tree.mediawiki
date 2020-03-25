@@ -145,19 +145,21 @@ graphql(schema, '{ hello }', root).then((response) => {
 [[<img src=https://user-images.githubusercontent.com/36441664/71370072-4bed5080-25df-11ea-9502-7a0c5381a8c7.png>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
 ====Hirarki====
 [[<img src=https://user-images.githubusercontent.com/36441664/71595805-ace0cf80-2b6f-11ea-9a46-757f49e2b87e.png width=800>|https://www.cs.ubc.ca/~murphyk/Software/matlabTutorial/html/objectOriented.html]]
-====Korelasi====
+
+==Validasi==
 [[<img src=https://user-images.githubusercontent.com/36441664/71420584-9f77a100-26a8-11ea-9eae-25a596941bb0.png width=800>|https://dev.to/graphqleditor/how-to-visualize-your-graphql-schema-3hk3]]
 
-===Realisasi===
+===Susunan===
 [[<img src=https://user-images.githubusercontent.com/36441664/71418137-8288a100-269b-11ea-9ae6-8f8ec127af8b.png width=500>|https://medium.com/open-graphql/graphql-schema-stitching-in-action-with-apollo-eba04f250588]]
-====Database====
+====Viewers====
 [[<img src=https://user-images.githubusercontent.com/36441664/71418867-6686fe80-269f-11ea-81b2-2442291cebc0.png width=500>|https://www.slideshare.net/ValentinBuryakov/graphql-usage]]
-====Penerapan====
+====Piramida====
 * [[From Taxonomies and Schemas to Knowledge Graphs.pdf|https://github.com/chetabahana/chetabahana.github.io/files/3998649/From.Taxonomies.and.Schemas.to.Knowledge.Graphs.pdf]]
 * [[API Mashup: Combining APIs using GraphQL Schema Stitching|https://noti.st/rwessling/RTxqqA/slides]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png width=600>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Delivery#tampilkan-produk-unggulan]]
-====Custom API====
+
+===Integrasi===
 * [[GraphQL on Cloud Functions for Firebase|https://codeburst.io/graphql-on-cloud-functions-for-firebase-153fe7b02ea5]]  
 * [[Google Gets Serious About Managing APIs|https://www.programmableweb.com/news/google-gets-serious-about-managing-apis-hosted-google-cloud-platform/brief/2016/09/06]]
 
@@ -165,18 +167,18 @@ Saat ini [[GraphQL-API-v4|GitHub API]] sudah beralih dari yang sebelumnya bertum
 
 <br>[[<img src=https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png width=600>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki#kenapa-google-cloud]]
 
-==Pengembangan==
+====Delegasi====
 Pada bagian ini kita akan bahas tentang detil [[Tree#pewarisan|pewarisan]] dari Diagram Tree berikut dengan [[Tree#instantiation|instantiation]] dan [[Tree#implementasi|implementasinya]].  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69289855-8191c900-0c30-11ea-80c0-5c7c8141a027.png>|https://github.com/chetabahana/skema/pull/44]]
 
-===Pewarisan===
-Sesuai dengan tujuan dari [[Tree#metode|metode]] di atas maka Diagram Tree akan berlaku sebagai interface dari ''[[Tipe-Diagram#class|Pola Class]]''. Pewarisan ke ''[[Flowchart#metode|Diagram Flowchart]]'' dilakukan via [[Tree#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#class|Pola Object]]'':  
-[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
+====Pewarisan====
 
-====Object====
 * [[Working with Objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
 * [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]] 
+
+Sesuai dengan tujuan dari [[Tree#metode|metode]] di atas maka Diagram Tree akan berlaku sebagai interface dari ''[[Tipe-Diagram#class|Pola Class]]''. Pewarisan ke ''[[Flowchart#metode|Diagram Flowchart]]'' dilakukan via [[Tree#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#class|Pola Object]]'':  
+[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
 
 Objek adalah dasar penyusun aplikasi dari perspektif berorientasi objek. Anda akan menggunakan banyak objek dari berbagai jenis dalam aplikasi apa pun yang Anda kembangkan. Setiap jenis objek berbeda berasal dari kelas tertentu dari jenis itu.
 
@@ -195,10 +197,15 @@ Mereka juga memungkinkan pelaksanaan tugas yang sebenarnya disembunyikan dan unt
 
 Contoh: [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 
+===Regenerasi===
+====Replikasi====
+====Duplikasi====
 
-====Classes====
-* [[Object-oriented JavaScript for beginners|https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS]]
-[[<img src=https://user-images.githubusercontent.com/36441664/71575838-01109300-2b21-11ea-8b9f-8a9b4b2fbcb1.png width=600>|https://www.educative.io/blog/javascript-oop-primer]]
+
+==Algoritma==
+===Penelusuran===
+====Eksplorer====
+====Controller====
 
 ===Instantiation===
 * [[Big Data Analytics and Deep Learning in Bioinformatics With Hadoop|https://www.sciencedirect.com/science/article/pii/B9780128167182000099]]
@@ -225,6 +232,9 @@ Contoh konkretnya adalah bilamana ''[[Channel#skema|skema jaring laba laba]]'' j
 Demikian juga jika Anda ingin mendapatkan akurasi dari turunan <code>Object2</code> maka Anda perlu membangun ''piramida data'' pada <code>Object3</code>, demikian seterusnya. 
 
 ====Simbolisasi====
+* [[Object-oriented JavaScript for beginners|https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71575838-01109300-2b21-11ea-8b9f-8a9b4b2fbcb1.png width=600>|https://www.educative.io/blog/javascript-oop-primer]]
+
 [[<img src=https://res.cloudinary.com/indepth-dev/image/upload/f_auto,fl_lossy,q_auto/local_media/2019/07/tmp1.mp4>|https://indepth.dev/inside-fiber-in-depth-overview-of-the-new-reconciliation-algorithm-in-react/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71042741-30a5bf80-215f-11ea-81b1-09389646930b.gif>|https://github.com/graphql/graphiql]]
