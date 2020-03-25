@@ -25,7 +25,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
     * [[Kenapa GitHub]]
     * [[Metoda GitHub]]
     * [[Cara Daftar]]
-    * [[Akun Personal]]
+      * [[Personal]]
     * [[Akun Organisasi]]
     * [[Akun GitHub Actions]]
 * [[Fitur GitHub]]
