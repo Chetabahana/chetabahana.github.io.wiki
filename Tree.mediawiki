@@ -404,7 +404,7 @@ Formasi regenerasi:<br><br>
 
 [[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
 
-Antara turunan dari sub ''7:P(142857)'', ''8:Primes(157248)'' dan ''6:Primes(124875)'' perlu kita atur supaya alur dari sub disesuaikan sesuai dengan ''formasi-19'' jika kotak terkait bernilai sama.
+Antara turunan dari sub ''7:P(142857)'', ''8:Primes(157248)'' dan ''6:Primes(124875)'' perlu kita atur supaya alur dari sub disesuaikan sesuai dengan ''formasi-19'' jika kotak ''[[berkarakter|https://en.wikipedia.org/wiki/Western_Latin_character_sets_(computing)]]'' sama.
 
 ```                                                  
 |        168 (Sequence)         |       329 (Grammar)         |       289 (Flowchart)        |
@@ -421,7 +421,9 @@ Note:
 Φ = Mirror
 Δ = Modulus
 ```
-Formasi-29
+
+Alur ini kita sesuaikan dengan Formasi-29:
+
 ```
        1     2     3     4     5     6     7     8     9
 ----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
@@ -441,7 +443,7 @@ Formasi-29
 ----+-----+-----+-----+-----+
 ```
 
-Berdasarkan skema ''[[karakter|https://en.wikipedia.org/wiki/Western_Latin_character_sets_(computing)]]'' ini maka kita akan mendapatkan [[Programming#konfigurasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':
+Berdasarkan kedua formasi ini maka kita akan mendapatkan [[Programming#konfigurasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':
 
 ```
    1:1:0 - Arsitektur ... 289 (Flowchart) 
