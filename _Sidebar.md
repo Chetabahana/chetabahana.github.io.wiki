@@ -34,7 +34,7 @@ You are on the **wiki** of our **[repo](https://github.com/chetabahana/chetabaha
       * [[Big Size]]
       * [[Package]]
       * [[Branching]]
-      * [[Jekyll/Liquid]]
+      * [[Jekyll/liquid]]
     * [[Situs GitHub]]
       * [[Form]]
       * [[Plugin]]
