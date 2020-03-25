@@ -64,15 +64,15 @@ Ada sejumlah konsep yang [[didefinisikan|https://graphql.org/learn/schema/]] dal
 
 Kesimpulannya skema yang dikembangkan lebih ke tujuan percabangan suatu object atau data, jadi seolah seperti dahan dan ranting pohon atau ''[[Tree|https://en.wikipedia.org/wiki/Tree]]'', sesuai dengan nama diagram yang kita bahas.  
 
+[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
+
 Diagram Tree adalah [[Route#pewarisan|pewarisan]] dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''  pada ''[[Route#metode|Diagram Route]]'' merupakan interface dari ''[[Flowchart#Metode|Diagram Flowchart]]'' guna penelusuran ''[[Tipe-Diagram#object|Pola Object]]''. 
 
 Untuk mengatur [[Tree#identifikasi|identifikasi]]  maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Tree ini dilakukan [[Tree#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#class|Pola Class]]''. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
-
 ====Object====
 
-* [[Application of Artificial Intelligence in Modern Healthcare 
+* [[Application of Artificial Intelligence in Modern Healthcare System.pdf|https://github.com/chetabahana/chetabahana.github.io/files/3998650/Application.of.Artificial.Intelligence.in.Modern.Healthcare.System.pdf]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71284945-87490e80-2396-11ea-8ca3-efb0e8ecb15a.png width=600>|https://graphql.github.io/graphql-spec/June2018/#sec-Objects]]
 
@@ -141,8 +141,6 @@ graphql(schema, '{ hello }', root).then((response) => {
 { data: { hello: 'Hello world!' } }
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/71417992-e65e9a00-269a-11ea-8a4c-698886157761.png>|https://grandstack.io/docs/guide-graphql-schema-design.html#a-single-cypher-database-query-is-generated-for-each-graphql-request]]
-
-System.pdf|https://github.com/chetabahana/chetabahana.github.io/files/3998650/Application.of.Artificial.Intelligence.in.Modern.Healthcare.System.pdf]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71375240-21f05a00-25f0-11ea-8259-ebd81a04bf3f.png width=500>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
 
