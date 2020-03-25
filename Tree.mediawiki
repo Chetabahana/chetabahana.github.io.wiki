@@ -422,6 +422,25 @@ Note:
 Δ = Modulus
 ```
 
+```
+   1     2     3     4     5     6     7     8     9
+----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+    |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 7
+    +-----+-----+-----+-----+-----+-----+-----+-----+-----+
+289 |  5  |  5  |  8  |  8
+    +-----+-----+-----+-----+
+    |  4  |  4  |  5  |  6  | 6
+----+-----+-----+-----+-----+
+168 |  3  |  3  |  5  |  5
+----+-----+-----+-----+
+    |  6  |  6  |  6
+    +-----+-----+-----+-----+
+329 |  3  |  3  |  2  |  7  | 7
+    +-----+-----+-----+-----+
+    |  3  |  4  |  6  |  6  | 6
+----+-----+-----+-----+-----+
+```
+
 Berdasarkan skema ''[[karakter|https://en.wikipedia.org/wiki/Western_Latin_character_sets_(computing)]]'' ini maka kita akan mendapatkan [[Programming#konfigurasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':
 
 ```
