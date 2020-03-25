@@ -2,7 +2,7 @@
 
 __TOC__
 
-==Arsitektur==
+==Target==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/tree]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/tree/wiki]] terkait.
 
 [[<img src=https://github.com/chetabahana/tree/raw/gh-pages/test/fixtures/three.graphql/assets/screenshot.png>|https://github.com/chetabahana/tree/tree/gh-pages/test/fixtures/three.graphql]]
@@ -15,14 +15,14 @@ Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga ada
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71287350-bf525080-239a-11ea-9e6c-e3d535a48278.png>|https://www.viralpatel.net/graphql-spring-boot-tutorial/]]
 
-===Konsep===
+===Events===
 Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
-====Pola====
+====Query====
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Route|Diagram Route]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Tree#metode|didefinisikan]] di bawah ini
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Tree#identifikasi|2 pewarisan]]''
 
-====Node====
+====Result====
 * [[GraphQL vs REST - Caching|https://blog.graphqleditor.com/grapqhl-vs-rest-caching/]]
 *[[The Graph Traversal Programming Pattern|https://www.slideshare.net/slidarko/graph-windycitydb2010/28-Dening_a_Graph_Database_A]]  
 
@@ -36,7 +36,7 @@ Keduanya berorientasi ''[[API|https://en.wikipedia.org/wiki/Application_programm
 
 GraphQL adalah [[tren baru|https://habr.com/en/post/476308/]] dan alternatif terbaik untuk arsitektur berbasis ''[[REST|https://en.wikipedia.org/wiki/Representational_state_transfer]]'' yang menarik semua data yang relevan dari beberapa situs dengan satu permintaan. Hal ini meningkatkan interaksi klien-server dan mengurangi latensi yang membuat aplikasi jauh lebih responsif kepada pengguna.
 
-====Skema====
+===Instance===
 * [[GraphQL - Schemas and Types|https://graphql.org/learn/schema/]]
 Pengembangan erangkat lunak tradisional adalah tentang menulis kode yang mengikuti beberapa aturan baku. Tetapi saat ini terjadi perubahan paradigma seiiring dengan kemajuan [[Kecerdasan Buatan|https://en.wikipedia.org/wiki/Artificial_intelligence]], [[Pembelajaran Mesin|https://en.wikipedia.org/wiki/Machine_learning]], dan [[Pembelajaran Jauh Kedalam|https://en.wikipedia.org/wiki/Deep_learning]].  
 
@@ -56,16 +56,20 @@ Ada sejumlah konsep yang [[didefinisikan|https://graphql.org/learn/schema/]] dal
 
 Kesimpulannya skema yang dikembangkan lebih ke tujuan percabangan suatu object atau data, jadi seolah seperti dahan dan ranting pohon atau ''[[Tree|https://en.wikipedia.org/wiki/Tree]]'', sesuai dengan nama diagram yang kita bahas.  
 
-===Metode===
-*[[OOPs: Writing a class|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/writing-classes.html]]
 Diagram Tree adalah [[Route#pewarisan|pewarisan]] dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''  pada ''[[Route#metode|Diagram Route]]'' merupakan interface dari ''[[Flowchart#Metode|Diagram Flowchart]]'' guna penelusuran ''[[Tipe-Diagram#object|Pola Object]]''. Untuk mengatur [[Tree#identifikasi|identifikasi]]  maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Tree ini dilakukan [[Tree#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#class|Pola Class]]''. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
 ====Object====
 [[<img src=https://user-images.githubusercontent.com/36441664/71284945-87490e80-2396-11ea-8ca3-efb0e8ecb15a.png width=600>|https://graphql.github.io/graphql-spec/June2018/#sec-Objects]]
 ====Classes====
+
+* [[OOPs: Writing a class|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/writing-classes.html]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71284372-28cf6080-2395-11ea-8088-344c35c1bd4b.png>|https://exploringjs.com/impatient-js/ch_proto-chains-classes.html]]
-====Instance====
+
+===Resolusi===
+====Syntax====
+====Parsers====
 Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses pembentukan Class akan ditelusuri akurasinya terhadap kaidah kognitif.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71279883-6e3b6000-238c-11ea-94a4-c9822287b20f.png width=600>|https://opendsa-server.cs.vt.edu/ODSA/Exercises/CMP/CMoopMCQload.html]]
@@ -79,6 +83,7 @@ Properti instance dan metode diakses dengan menggunakan sintaks dengan nama vari
 Anda akan melihat bahwa kata kunci ini digunakan untuk referensi contoh itu sendiri. Ini dapat digunakan untuk referensi apa pun yang didefinisikan di tingkat kelas.
 
 Properti dan metode statis milik kelas daripada instance kelas. Properti statis adalah properti yang menggambarkan kelas, bukan hanya contoh spesifik. Dalam versi revisi dari properti ini akan memberi tahu Anda rasa resepnya tanpa harus melalui proses instantiating.
+
 ==Konfigurasi==
 [[<img src=https://user-images.githubusercontent.com/36441664/71416379-b01d1c80-2692-11ea-953e-437f81aef2e1.png>|https://chetabahana.github.io/tree/test/fixtures/three.graphql/index.html]]
 
