@@ -16,7 +16,15 @@ Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga ada
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71287350-bf525080-239a-11ea-9e6c-e3d535a48278.png>|https://www.viralpatel.net/graphql-spring-boot-tutorial/]]
 
 ===Events===
+
+* [[Getting Started With GraphQL.js|https://graphql.org/graphql-js/]]
+* [[GraphQL Schema Language Cheat Sheet|https://wehavefaces.net/graphql-shorthand-notation-cheatsheet-17cd715861b6#.9oztv0a7n]]
+* [[A journey through ReactDOM.render|https://dev.to/carlmungazi/a-journey-through-reactdom-render-302c]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71418768-cf21ab80-269e-11ea-95bc-bb322420d7ad.png>|https://hackernoon.com/creating-a-structured-hot-reloadable-graphql-api-with-express-js-de62c859643]]
+
 Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
+
 ====Query====
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Route|Diagram Route]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Tree#metode|didefinisikan]] di bawah ini
@@ -56,20 +64,23 @@ Ada sejumlah konsep yang [[didefinisikan|https://graphql.org/learn/schema/]] dal
 
 Kesimpulannya skema yang dikembangkan lebih ke tujuan percabangan suatu object atau data, jadi seolah seperti dahan dan ranting pohon atau ''[[Tree|https://en.wikipedia.org/wiki/Tree]]'', sesuai dengan nama diagram yang kita bahas.  
 
-Diagram Tree adalah [[Route#pewarisan|pewarisan]] dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''  pada ''[[Route#metode|Diagram Route]]'' merupakan interface dari ''[[Flowchart#Metode|Diagram Flowchart]]'' guna penelusuran ''[[Tipe-Diagram#object|Pola Object]]''. Untuk mengatur [[Tree#identifikasi|identifikasi]]  maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Tree ini dilakukan [[Tree#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#class|Pola Class]]''. 
+Diagram Tree adalah [[Route#pewarisan|pewarisan]] dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''  pada ''[[Route#metode|Diagram Route]]'' merupakan interface dari ''[[Flowchart#Metode|Diagram Flowchart]]'' guna penelusuran ''[[Tipe-Diagram#object|Pola Object]]''. 
+
+Untuk mengatur [[Tree#identifikasi|identifikasi]]  maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Tree ini dilakukan [[Tree#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#class|Pola Class]]''. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
-====Object====
-[[<img src=https://user-images.githubusercontent.com/36441664/71284945-87490e80-2396-11ea-8ca3-efb0e8ecb15a.png width=600>|https://graphql.github.io/graphql-spec/June2018/#sec-Objects]]
-====Classes====
 
+====Object====
+
+* [[Application of Artificial Intelligence in Modern Healthcare 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71284945-87490e80-2396-11ea-8ca3-efb0e8ecb15a.png width=600>|https://graphql.github.io/graphql-spec/June2018/#sec-Objects]]
+
+====Classes====
 * [[OOPs: Writing a class|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/writing-classes.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71284372-28cf6080-2395-11ea-8088-344c35c1bd4b.png>|https://exploringjs.com/impatient-js/ch_proto-chains-classes.html]]
 
-===Resolusi===
-====Syntax====
-====Parsers====
 Kita telah terapkan metode Encapsulation sampai ke Inheritance, maka pada proses pembentukan Class akan ditelusuri akurasinya terhadap kaidah kognitif.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71279883-6e3b6000-238c-11ea-94a4-c9822287b20f.png width=600>|https://opendsa-server.cs.vt.edu/ODSA/Exercises/CMP/CMoopMCQload.html]]
@@ -84,16 +95,9 @@ Anda akan melihat bahwa kata kunci ini digunakan untuk referensi contoh itu send
 
 Properti dan metode statis milik kelas daripada instance kelas. Properti statis adalah properti yang menggambarkan kelas, bukan hanya contoh spesifik. Dalam versi revisi dari properti ini akan memberi tahu Anda rasa resepnya tanpa harus melalui proses instantiating.
 
-==Konfigurasi==
 [[<img src=https://user-images.githubusercontent.com/36441664/71416379-b01d1c80-2692-11ea-953e-437f81aef2e1.png>|https://chetabahana.github.io/tree/test/fixtures/three.graphql/index.html]]
 
-===Query===
-* [[Getting Started With GraphQL.js|https://graphql.org/graphql-js/]]
-* [[GraphQL Schema Language Cheat Sheet|https://wehavefaces.net/graphql-shorthand-notation-cheatsheet-17cd715861b6#.9oztv0a7n]]
-* [[A journey through ReactDOM.render|https://dev.to/carlmungazi/a-journey-through-reactdom-render-302c]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71418768-cf21ab80-269e-11ea-95bc-bb322420d7ad.png>|https://hackernoon.com/creating-a-structured-hot-reloadable-graphql-api-with-express-js-de62c859643]]
-====Konsep====
+===Resolusi===
 * [[Cant get variables to work|https://github.com/graphql/graphiql/issues/156]]
 * [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 
@@ -114,7 +118,7 @@ query($channel_id: ID!) {
 }
 ```
 
-====Resolver====
+====Syntax====
 * [[When should I use curly braces for ES6 import?|https://stackoverflow.com/a/50736023/4058484]]
 * [[How to return list of files in directory using GraphQL query?|https://stackoverflow.com/questions/58781369/how-to-return-list-of-files-in-directory-using-graphql-query]]
 
@@ -131,19 +135,19 @@ graphql(schema, '{ hello }', root).then((response) => {
 
 ```
 
-====Output====
+====Parsers====
 * [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 ```js
 { data: { hello: 'Hello world!' } }
 ```
 [[<img src=https://user-images.githubusercontent.com/36441664/71417992-e65e9a00-269a-11ea-8a4c-698886157761.png>|https://grandstack.io/docs/guide-graphql-schema-design.html#a-single-cypher-database-query-is-generated-for-each-graphql-request]]
-===Struktur===
-* [[Application of Artificial Intelligence in Modern Healthcare System.pdf|https://github.com/chetabahana/chetabahana.github.io/files/3998650/Application.of.Artificial.Intelligence.in.Modern.Healthcare.System.pdf]]
+
+System.pdf|https://github.com/chetabahana/chetabahana.github.io/files/3998650/Application.of.Artificial.Intelligence.in.Modern.Healthcare.System.pdf]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71375240-21f05a00-25f0-11ea-8259-ebd81a04bf3f.png width=500>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
-====Model====
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71370072-4bed5080-25df-11ea-9502-7a0c5381a8c7.png>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
-====Hirarki====
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71595805-ace0cf80-2b6f-11ea-9a46-757f49e2b87e.png width=800>|https://www.cs.ubc.ca/~murphyk/Software/matlabTutorial/html/objectOriented.html]]
 
 ==Validasi==
@@ -151,8 +155,10 @@ graphql(schema, '{ hello }', root).then((response) => {
 
 ===Susunan===
 [[<img src=https://user-images.githubusercontent.com/36441664/71418137-8288a100-269b-11ea-9ae6-8f8ec127af8b.png width=500>|https://medium.com/open-graphql/graphql-schema-stitching-in-action-with-apollo-eba04f250588]]
+
 ====Viewers====
 [[<img src=https://user-images.githubusercontent.com/36441664/71418867-6686fe80-269f-11ea-81b2-2442291cebc0.png width=500>|https://www.slideshare.net/ValentinBuryakov/graphql-usage]]
+
 ====Piramida====
 * [[From Taxonomies and Schemas to Knowledge Graphs.pdf|https://github.com/chetabahana/chetabahana.github.io/files/3998649/From.Taxonomies.and.Schemas.to.Knowledge.Graphs.pdf]]
 * [[API Mashup: Combining APIs using GraphQL Schema Stitching|https://noti.st/rwessling/RTxqqA/slides]]
