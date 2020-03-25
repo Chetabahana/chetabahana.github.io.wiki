@@ -1,3 +1,36 @@
+==Arsitektur==
+* [[An Introduction to Hexagonal Geometry|https://hexnet.org/content/hexagonal-geometry]]
+
+Kita sudah membahas tentang cara ''[[cara daftar|daftar akun]]'' di GitHub berupa [[personal|akun personal]] dan [[organisasi|akun organisasi]] dimana pada kita dapat mengembangkan projek.
+
+<br>[[Akun Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png>]]
+
+Setiap project merupakan pengembangan program yang dikelola dalam ''[[repository|https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories]]''. Untuk setiap [[profile|https://help.github.com/en/enterprise/2.13/user/articles/about-your-profile]] kita dapat ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' sampai '''''[[6|enam (6)]]''''' project:
+
+```
+GitHub Project (Title) => 1 Subject
+Pinned Repository (6 Repos) => 6 Project
+```
+
+Sesuai dengan tujuan setiap project maka apapun bentuknya dipastikan semuanya hanya terdiri dari ''[[2|dua (2)]]'' jenis proses yaitu ''[[internal|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Internal]]'' dan ''[[external|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Eksternal]]''. 
+
+<br>[[Akun Personal|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
+
+Bila Anda sematkan ke ''[[6|enam (6)]]'' projek tersebut sesuai konfigurasi ini maka secara total akan didapat jumlah bagian² dari strukturnya seperti berikut:
+
+```
+Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
+∑Main = 1 Subject + ∑Ideas = 1 + 6 = 7
+∑Term = ∑Main + ∑Subs = 7 + 12 = 19
+```
+
+Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan terbentuk pola yang dikenal dengan istilah '''''[[6#shape|centered hexagonal]]''''' dimana subject berlaku sebagai bagian inti:
+
+<br>[[6#pola|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+
+Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian tersendiri.
+
+===JSON Format===
 * [[JSON Blob: create, edit, view, format, and share JSON|https://jsonblob.com/]]
 
 ```
