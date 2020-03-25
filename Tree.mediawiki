@@ -224,20 +224,19 @@ Contoh konkretnya adalah bilamana ''[[Channel#skema|skema jaring laba laba]]'' j
 
 Demikian juga jika Anda ingin mendapatkan akurasi dari turunan <code>Object2</code> maka Anda perlu membangun ''piramida data'' pada <code>Object3</code>, demikian seterusnya. 
 
-====DOM====
+====Simbolisasi====
 [[<img src=https://res.cloudinary.com/indepth-dev/image/upload/f_auto,fl_lossy,q_auto/local_media/2019/07/tmp1.mp4>|https://indepth.dev/inside-fiber-in-depth-overview-of-the-new-reconciliation-algorithm-in-react/]]
 
-====Parser====
 [[<img src=https://user-images.githubusercontent.com/36441664/71042741-30a5bf80-215f-11ea-81b1-09389646930b.gif>|https://github.com/graphql/graphiql]]
 
-====Voyager====
+====Interpretasi====
 * [[Top 10 tools & extensions to pimp your GraphQL APIs|https://divante.com/blog/top-10-tools-extensions-pimp-graphql-apis/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/70920109-9b1e0900-2054-11ea-9c6b-2cecc8193dc9.gif>|https://github.com/APIs-guru/graphql-voyager]]
 
 ===Implementasi===
 
 [[<img src=https://camo.githubusercontent.com/3c6d86d6739e35db0bc4b47c919fe821090c64b3/68747470733a2f2f6a6178656e7465722e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30382f636f646566726573682d312d31303234783537382e706e67>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Delivery#project-delivery]]
-====Delivery====
+
 Hasil dari ''Diagram Tree'' adalah <code>class</code> baru berdasarkan query. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari ''[[Flowchart|Diagram Flowchart]]'' dengan dasar hasil query.  
 
 Oleh karenanya maka seperti halnya diagram lain pola ini ''[[Tree#identifikasi|identifikasi]]'' disetel mengikuti pola query output untuk <code>class</code> turunan (bukan pola input untuk <code>class</code> induk). 
@@ -248,14 +247,13 @@ Secara default hasil dari ''Diagram Tree'' disetel untuk tidak bergantung kepada
 
 Akurasi hanya merupakan indikasi untuk sejauh mana penelusuran yang dilakukan dapat diandalkan. Namun untuk penandaan maka akurasi dapat ditunjukkan via symbol dan warna. 
 
-====Relevansi====
 Karena [[Tree#instantiate|pewarisan instance]] terjadi dari interaksi yang dilakukan pada ''[[Sequence#identifikasi|Diagram Sequence]]''  maka pola identifikasi disetel mengikuti [[Tree#skema|skema pewarisan]] yang terjadi sejak mula pada ''[[Grammar#identifikasi|Diagram Grammar]]'' sampai ke ''[[Route#identifikasi|Diagram Route]]'' yang mana setiap <code>instance</code> akan beralih fungsi menjadi basis ''[[Tree#query|query]]''.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71373214-05045880-25e9-11ea-96c4-42c710cfa484.png width=600>|https://schema.org/docs/automotive.html]]
 
 Dengan demikian sesuai karakter ''Paralel Result'' dari interaksi <code>Fix Output</code> pada ''[[Flowchart|Diagram Flowchart]]'' maka ''[[Tipe-Diagram#Akurasi|akurasi]]'' dari pewarisan hanya dapat diukur bilamana <code>instance</code> ''[[terkoneksi paralel|https://github.com/chetabahana/flowchart#parallel-1]]'' dengan dua ''[[Tree#database|piramida data]]'' <code>class</code> induk yang [[Tree#instantiation|saling berkaitan]] via ''instantiation'' dari ''[[Channel|Diagram Channel]]''.  
 
-====Collections====
+====Faktorisasi====
 * [[Window localStorage Property|https://www.w3schools.com/jsref/prop_win_localstorage.asp]]
 * Storing to [[.data()|https://api.jquery.com/data/]] and [[jQuery.data()|https://api.jquery.com/jquery.data/]]
 * [[Storing Objects in HTML5 localStorage|https://stackoverflow.com/questions/2010892/storing-objects-in-html5-localstorage]]
