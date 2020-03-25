@@ -459,15 +459,16 @@ Berdasarkan skema ''[[karakter|https://en.wikipedia.org/wiki/Western_Latin_chara
    3:4:9 --- Implementasi ¤¤¤¤ ... 1729
 ```
 
+Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Tree#instantiation|instantiation]]''.  
+
+Hal ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari [[Tree#instance|<code>instance</code>]] hasil interaksi sebelumnya pada diagram lain sehingga sejatinya sudah siap untuk diproses via [[Tree#query|query]]. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>|https://grandstack.io/docs/guide-graphql-schema-design.html]]  
+
 ====Faktorisasi====
 * [[Window localStorage Property|https://www.w3schools.com/jsref/prop_win_localstorage.asp]]
 * Storing to [[.data()|https://api.jquery.com/data/]] and [[jQuery.data()|https://api.jquery.com/jquery.data/]]
 * [[Storing Objects in HTML5 localStorage|https://stackoverflow.com/questions/2010892/storing-objects-in-html5-localstorage]]
-Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Tree#instantiation|instantiation]]''.  
-
-<br>Hal ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari [[Tree#instance|<code>instance</code>]] hasil interaksi sebelumnya pada diagram lain sehingga sejatinya sudah siap untuk diproses via [[Tree#query|query]]. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>|https://grandstack.io/docs/guide-graphql-schema-design.html]]  
 
 Berikut generasi ''[[Programming#pola|7:P(142857)]]'' sebagai faktorisasi ''[[Programming#arsitektur|Sub Arsitektur]]'' dengan ''[[Programming#matriks|formasi 2-8-5]]''. Kotak-6 sama dengan kotak-5 maka alur turunan ''[[Track#scope|Sub 1:4:8]]'' disesuaikan dengan turunan ''[[Track#scope|Sub 1:4:6]]''. 
 
