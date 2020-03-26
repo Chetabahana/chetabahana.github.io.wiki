@@ -327,23 +327,26 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 # ''Controller'' merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
 ====Interpretasi====
-Layer disusun mengikuti konsep ''[[Three Tier Architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'':
+; Tier
+: Layer disusun mengikuti konsep ''[[Three Tier Architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'':
 # <code>tier1</code>: presentation layer, direpresentasikan oleh ''Viewer''
 # <code>tier2</code>: bussines logic layer, direpresentasikan oleh ''Controller''
 # <code>tier3</code>: data access layer atau library, direpresentasikan oleh ''Model''  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71648257-021a0e00-2d35-11ea-9ce9-a52cdcd2d1ef.jpg>|https://www.codeguru.com/cpp/cpp/implementing-an-mvc-model-with-the-qt-c-framework.html]]
+: [[<img src=https://user-images.githubusercontent.com/36441664/71648257-021a0e00-2d35-11ea-9ce9-a52cdcd2d1ef.jpg>|https://www.codeguru.com/cpp/cpp/implementing-an-mvc-model-with-the-qt-c-framework.html]]
 
-Hubungan antar tiap ''Layer'' dapat diuraikan sebagai berikut:
+; Layer
+: Hubungan antar tiap ''Layer'' dapat diuraikan sebagai berikut:
 * ''Viewer'' hanya mengatur tampilan via logic/rules, prosesnya dilakukan via ''Controller''
 * ''Model'' hanya mewakili data atau library, tidak mencakup ''process'' seperti halnya ''Controller''
 * Interaksi antara ''Viewer'' dan ''Model'' ke masing² <code>tier1</code>, <code>tier2</code>, dan <code>tier3</code> adalah via ''Controller'' 
 
+: Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'':
 
-Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'':
-[[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70704661-0be7bd00-1d05-11ea-9056-5faad2b21c91.png>]]
+: [[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70704661-0be7bd00-1d05-11ea-9056-5faad2b21c91.png>]]
 
-Dengan demikian Model disusun berdasarkan pola dari yang mewakili struktur data:
+; Model
+: Dengan demikian Model disusun berdasarkan pola dari yang mewakili struktur data:
 # <code>model1</code>: hanya proses alir atau simpan data (<code>start</code> / <code>end</code>)
 # <code>model2</code>: proses satu input dan satu output (<code>input</code> / <code>output</code>)
 # <code>model3</code>: dua input dan satu output (<code>sub input</code> / <code>sub output</code> / <code>fix input</code>)
@@ -351,8 +354,8 @@ Dengan demikian Model disusun berdasarkan pola dari yang mewakili struktur data:
 # <code>model5</code>: proses data dari/ke ''Viewer''
 # <code>model6</code>: proses data dari/ke ''Controller''
 
-====Viewer====
-Viewer disusun mengikuti konsep ''Model-View-Controller'':
+; Viewer
+: Viewer disusun mengikuti konsep ''Model-View-Controller'':
 # <code>viewer1</code>: proses data dari/ke <code>model1</code>
 # <code>viewer2</code>: proses data dari/ke <code>model2</code>
 # <code>viewer3</code>: proses data dari/ke <code>model3</code>
@@ -360,16 +363,16 @@ Viewer disusun mengikuti konsep ''Model-View-Controller'':
 # <code>viewer5</code>: proses data dari/ke <code>model5</code>
 # <code>viewer6</code>: proses data dari/ke ''Controller''
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71640799-a1062200-2cc3-11ea-801f-661b722ee3c3.jpg width=600>|https://www.sciencedirect.com/science/article/pii/S1319157819302320]]
+: [[<img src=https://user-images.githubusercontent.com/36441664/71640799-a1062200-2cc3-11ea-801f-661b722ee3c3.jpg width=600>|https://www.sciencedirect.com/science/article/pii/S1319157819302320]]
 
-====Controller====
-Controller disusun berdasarkan ''Module'':
+; Controller
+: Controller disusun berdasarkan ''Module'':
 # <code>controller1</code>: hanya proses alir atau simpan data
 # <code>controller2</code>: proses data dari <code>module1</code> ke <code>tier3</code> (via <code>model2</code>)
 # <code>controller3</code>: proses data dari <code>module2</code> ke <code>tier1</code> (via <code>viewer2</code>)
 # <code>controller4</code>: proses data dari/ke <code>tier2</code>
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
+: [[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
 
 ===Implementasi===
 * [[Matrix Chain Multiplication|https://www.geeksforgeeks.org/matrix-chain-multiplication-dp-8/]]
