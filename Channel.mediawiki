@@ -145,25 +145,26 @@ Jadi, di sini A adalah kelas induk B dan kelas B adalah kelas induk C. Jadi, di 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png>|https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png]]
 
-====Multiple====
+Multiple
 Dalam [[Multiple|https://en.wikipedia.org/wiki/Multiple_inheritance]] ini, kelas turunan dibuat dari lebih dari satu kelas dasar. Dalam contoh ini kelas c mewarisi sifat dan perilaku kelas B dan kelas A pada tingkat yang sama. Jadi, di sini A dan Kelas B keduanya adalah kelas induk untuk Kelas C.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png>|https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png]]
-====Multipath====
+
+Multipath
 Dalam warisan ini, kelas turunan dibuat dari kelas turunan lain dan kelas dasar yang sama dari kelas turunan lainnya.
 
 Dalam contoh yang diberikan, kelas D mewarisi sifat dan perilaku kelas C dan kelas B serta Kelas A. Baik kelas C dan kelas B mewarisi Kelas A. Jadi, Kelas A adalah induk untuk Kelas B dan Kelas C juga. sebagai Kelas D. Jadi membuatnya menjadi warisan Multipath.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811531-54cc6e00-1df8-11ea-8da1-178c3cae689b.png>|https://user-images.githubusercontent.com/36441664/70811531-54cc6e00-1df8-11ea-8da1-178c3cae689b.png]]
 
-====Hierarchical====
+Hierarchical
 Dalam warisan ini, lebih dari satu kelas turunan dibuat dari kelas dasar tunggal dan kelas anak lebih lanjut bertindak sebagai kelas induk untuk lebih dari satu kelas anak.
 
 Dalam contoh yang diberikan, kelas A memiliki dua anak kelas B dan kelas D. Selanjutnya, kelas B dan kelas C keduanya memiliki dua anak - kelas D dan E; kelas F dan G masing-masing.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811553-5f870300-1df8-11ea-950a-1fd099a7e98f.png>|https://user-images.githubusercontent.com/36441664/70811553-5f870300-1df8-11ea-950a-1fd099a7e98f.png]]
 
-====Hybrid====
+Hybrid
 Ini adalah kombinasi dari lebih dari satu warisan. Oleh karena itu, itu mungkin merupakan kombinasi dari warisan Multilevel dan Multiple atau warisan Hirarki dan Multilevel atau warisan Hirarki dan Multipath atau warisan Hirarki, Multilevel, dan Multiple.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png>|https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png]]
@@ -176,22 +177,22 @@ Inheritance  adalah kemampuan untuk menciptakan sebuah kelas baru dari kelas yan
 Kelas yang asli dikenal sebagai kelas dasar, superclass, atau kelas induk. Kelas yang diwarisi disebut subclass, kelas turunan, atau kelas anak. Tentu saja, kelas baru dapat mewarisi dari subclass – subclass yang menjadi superclass.   
 
 Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung metode yang unik untuk kelas turunan. di warisan, biasanya kelas pergi dari umum ke yang lebih spesifik 
+
 ===Instantiation===
 [[<img src=https://user-images.githubusercontent.com/36441664/71638159-fd991b00-2c8a-11ea-8126-2def9dc3eb92.png width=400>|https://www.semanticscholar.org/paper/Automatic-Source-Code-Generation-for-Web-based-Hoyos-Restrepo-Calle/230e742c0b36d0dbc9bf547bc5a708ce3dbcffb0]]  
 
-====Basic====
 Sesuai [[Channel#metode|Pola Polymorpism]] yang menekankan penurunan terhadap <code>object</code> yang sama namun berbeda <code>class</code>  maka seperti [[Channel#model|model]] yang digambarkan di atas, <code>form1,2,3</code> disetel untuk penurunan dasar (Pola Basic) yaitu: [[Channel#single|Single]], [[Channel#multilevel|Multilevel]] dan [[Channel#multiple|Multiple]].
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71640123-b1fc6680-2cb6-11ea-89ca-fbf6a57ccac9.png>|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]
 
-====Paralel====
+====Simbolisasi====
 Dengan demikian maka <code>model1,2,3,4</code> dari [[Channel#multipath|Multipath]] akan menjadi basis untuk semua jenis penurunan (termasuk penurunan terhadap <code>object</code> yang berlainan). 
 
 Dimana <code>model4</code> adalah penurunan dari type [[Channel#multiple|Multiple]] yang tidak lain adalah merupakan representasi dari ''Paralel Result'' pada ''[[Flowchart|Diagram Flowchart]]''.
 
 [[Route#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
 
-====Interface====
+====Interprerasi====
 Pola penurunan type [[Channel#hierarchical|Hierarchical]] dan [[Channel#hybrid|Hybrid]] disetel sebagai interface untuk mendukung implementasi dari ''[[Channel#subtyping|Metode Subtyping]]'' pada ''[[Channel#pewarisan|Pola Inheritance]]'' terhadap pewarisan dari ''[[Grammar#pewarisan|Diagram Grammar]]''.  
 
 Masing² difokuskan guna membangun interface dari ''Interaksi Input (Query)'' dan ''Interaksi Output (Result)'' berdasarkan pola dari ''[[Flowchart|Diagram Flowchart]]''.
@@ -205,10 +206,9 @@ Perhatikan dengan seksama pada baris pertama dari file kelas untuk bentuk :Konse
 ===Implementasi===
 [[<img src=https://user-images.githubusercontent.com/36441664/71642058-34495280-2cd8-11ea-914c-d3899b5c0f2d.png width=800>|http://www.tonymarston.co.uk/php-mysql/infrastructure.html]]  
 
-====Delivery====
+====Faktorisasi====
 [[<img src=https://user-images.githubusercontent.com/36441664/71642381-f569cb80-2cdc-11ea-8645-47c6a8a6d2a0.png width=500>|http://www.tonymarston.co.uk/php-mysql/infrastructure.html]]  
 
-====Collections====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Channel#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
 Path: [[_feeds/section/skema/channel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel]]
