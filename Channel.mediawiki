@@ -138,7 +138,6 @@ Dalam contoh yang diberikan, Kelas A adalah kelas induk dan Kelas B adalah kelas
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png>|https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png]]
 
-====Controller====
 Dalam warisan ini, kelas turunan dibuat dari kelas turunan lainnya. Dalam contoh yang diberikan, kelas c mewarisi sifat dan perilaku kelas B dan kelas B mewarisi sifat dan perilaku kelas B.  
 
 Jadi, di sini A adalah kelas induk B dan kelas B adalah kelas induk C. Jadi, di sini kelas C secara implisit mewarisi sifat-sifat dan perilaku kelas A bersama dengan Kelas B yaitu ada multitingkat warisan.
@@ -169,6 +168,7 @@ Ini adalah kombinasi dari lebih dari satu warisan. Oleh karena itu, itu mungkin 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png>|https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png]]
 
+====Controller====
 * [[Inheritance & Polymorphism - Interface|https://slideplayer.info/slide/3222595/]]
 Inheritance  adalah kemampuan untuk menciptakan sebuah kelas baru dari kelas yang ada . Anda dapat menambahkan perangkat tambahan untuk kelas yang ada tanpa memodifikasi kelas yang asli  dengan  menciptakan kelas baru yang mewarisi dari kelas yang ada.
   
