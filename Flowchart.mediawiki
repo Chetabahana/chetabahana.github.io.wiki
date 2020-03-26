@@ -79,18 +79,22 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 [[<img src=https://user-images.githubusercontent.com/36441664/71575563-fd304100-2b1f-11ea-97b3-abd2eaa06f23.png width=400>|https://www.ntu.edu.sg/home/ehchua/programming/java/J3a_OOPBasics.html]]
 
 ====Piramida====
+
+===Integrasi===
+====Delegasi====
 * [[Ontology Vocabulary sample file|https://github.com/tdwg/vocab/blob/master/version-model.md#competency-questionsl]]
 [[<img src=https://user-images.githubusercontent.com/36441664/71262830-3247d100-2373-11ea-8f50-8d564969ba7e.png width=600>|https://github.com/tdwg/vocab/blob/master/sds/documentation-specification.md#22-standards-components-hierarchy]]
 
-====Hirarki====
+====Pewarisan====
 [[<img src=https://user-images.githubusercontent.com/36441664/70888142-3215a180-2012-11ea-9e30-c0803a8698e9.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
-====Korelasi====
+
+===Regenerasi===
 * [[Metadata model for TDWG standards|https://github.com/tdwg/rs.tdwg.org#model]]
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
 
-===Realisasi===
+====Replikasi====
 [[<img src=https://user-images.githubusercontent.com/36441664/71586759-dd177680-2b4d-11ea-9f6b-164d8f1ef009.png>|https://www.listendata.com/2019/08/python-object-oriented-programming.html]]
-====Penerapan====
+====Duplikasi====
 [[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
 
 ==Algoritma==
@@ -163,7 +167,7 @@ Manfaat tambahan dari fungsi setter adalah menyediakan tempat yang nyaman untuk 
 
 Menggunakan fungsi setter, suatu objek dapat berpotensi memvalidasi data sebelum disimpan secara internal, mengurangi kebutuhan untuk lebih lanjut memeriksa data setiap kali digunakan dan memberikan beberapa ukuran konsistensi untuk keadaan internal objek.
 
-====Interpretasi===
+====Interpretasi====
 Anda sekarang memiliki kemampuan untuk melakukan pekerjaan tambahan ketika salah satu dipanggil. , argumen diperiksa dan metode dipanggil, tetapi sekarang dilakukan secara implisit alih-alih secara eksplisit, menghapus kemungkinan kesalahan pengguna dan menyembunyikan detail implementasi.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260726-286f9f00-236e-11ea-803e-dd9f9ea70882.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
