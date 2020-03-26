@@ -2,7 +2,7 @@
 
 __TOC__
 
-==Target==
+==Struktur==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/sequence]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/sequence/wiki]] terkait.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69912444-f4cee280-145b-11ea-9c5c-1252831dc9fe.png>|https://chetabahana.github.io/sequence]]
@@ -15,7 +15,7 @@ Diagram ini merupakan pustaka javascript untuk mengubah teks menjadi [[UML seque
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70861306-9414cf00-1f5e-11ea-8eb6-e96781a68dd9.png>|http://www.micromouseonline.com/2014/05/05/state-machines-introduction/]]
 
-===Events===
+===Model===
 * [[OMG Systems Modeling Language|http://www.omgsysml.org/INCOSE-OMGSysML-Tutorial-Final-090901.pdf]]
 * [[Sysl System Specification Language|https://pypi.org/project/sysl/]]
 Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/artifacts/sequenceDiagram.htm]]'' sesuai bagan berikut:
@@ -25,29 +25,29 @@ Model penyusunan yang dipakai: ''[[Agile Modelling|http://www.agilemodeling.com/
 # Garis putus-putus yang tergantung dari kotak-kotak disebut garis hidup objek, mewakili rentang hidup objek selama skenario dimodelkan. 
 # Kotak-kotak panjang dan tipis pada garis kehidupan adalah kotak aktivasi, yang menunjukkan pemrosesan sedang dilakukan oleh objek / kelas target untuk memenuhi pesan.
 
-====Query====
+====Limit====
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Sequence mengacu ke ''[[Flowchart|Diagram Flowchart]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] maka [[Tipe-Diagram#object|Object]] memiliki 2 (dua) turunan: ''[[Method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' dan ''[[Property|https://en.wikipedia.org/wiki/Property_(programming)]]''
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki/Implementasi#kaidah]] dengan jumlah total: [[Sequence#identifikasi|13 pewarisan]]
 
 [[Sequence#identifikasi|<img src=https://chetabahana.github.io/images/skema/flowchart.png>]]
-====Result====
+====Range====
 [[<img src=https://user-images.githubusercontent.com/36441664/71183332-65725d80-22aa-11ea-8b3d-98fa0fb7063b.png>|https://koinworks.com/blog/langkah-untuk-membangun-brand-bisnis/]]
 
-===Instance===
+===Layout===
 Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Sequence adalah [[Flowchart#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#object|Pola Object]]'' yang dilakukan pada ''[[Flowchart#metode|Diagram Flowchart]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Grammar#metode|Diagram Grammar]]'' guna penelusuran class dengan ''[[Tipe-Diagram#abstraction|Pola Abstraction]]''. 
 
 Untuk mengatur [[Sequence#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Sequence ini dilakukan [[Sequence#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#encapsulation|Pola Encapsulasi]]''. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 
-====Object====
+====Chart====
 [[Tipe-Diagram#encapsulation|Prinsip dasar]] Enkapsulasi dari suatu [[object|https://en.wikipedia.org/wiki/Object_(computer_science)]] adalah sbb:
 # [[Tipe-diagram#oops|Pemrograman berorientasi objek]] lebih dari sekadar kelas dan objek, ini adalah paradigma pemrograman keseluruhan yang didasarkan pada objek-objek.
 # Sangat penting untuk memahami ini, menggunakan [[Sequence#class|suatu class]] untuk mengatur sekelompok metode yang tidak terkait bersama-sama bukanlah orientasi objek.
 [[<img src=https://user-images.githubusercontent.com/36441664/71580172-2d80db00-2b32-11ea-987b-2562fd893337.png width=600>|https://medium.com/from-the-scratch/oop-everything-you-need-to-know-about-object-oriented-programming-aee3c18e281b]]
 
-====Classes====
+====Format====
 Enkapsulasi menekankan pada antarmuka suatu [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]], atau dengan kata lain bagaimana menggunakan objek kelas tertentu.    
 
 # Kelas merupakan deskripsi abstrak informasi dan tingkah laku dari sekumpulan data.
@@ -55,28 +55,28 @@ Enkapsulasi menekankan pada antarmuka suatu [[class|https://en.wikipedia.org/wik
 # Kelas merupakan tipe data bagi objek yang mengenkapsulasi data dan operasi pada data dalam suatu unit tunggal.
 # Kelas mendefinisikan suatu struktur yang terdiri atas data kelas (data field), prosedur atau fungsi (method), dan sifat kelas (property).   
 
-===Resolusi===
-====Syntax====
-====Parsers====
+===Hirarki===
+====Formasi====
+====Diagram====
 
-==Validasi==
-===Susunan===
-====Viewers====
-====Piramida====
-===Integrasi===
-====Delegasi====
-====Peqarisan====
-===Regenerasi===
-====Replikasi====
-====Duplikasi====
+==Metode==
+===Proses===
+====Scope====
+====Extend====
+===Synergy===
+====Simetri====
+====Typical====
+===Matriks===
+====Layout====
+====Dimensi====
 
-==Algoritma==
-===Penelusuran===
+==Interaksi==
+===Internal===
 [[<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>|http://www.tiem.utk.edu/~gross/c++man/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71587243-7bf0a280-2b4f-11ea-8884-0183f0d2277d.png width=600>|https://rockstarseo.ca/2018/05/introducing-object-oriented-programming-lynda-com-overview/]]
 
-====Explorer====
+====Standar====
 [[<img src=https://user-images.githubusercontent.com/36441664/71371174-e3a06e00-25e2-11ea-9b81-adb19397a687.png width=600>|http://m.simplepie.org/?feed=mattwarren.org%2Fatom.xml]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png>|https://www.softwaretestinghelp.com/encapsulation-in-cpp/]]
@@ -99,7 +99,7 @@ Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada sa
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71259537-44257600-236b-11ea-828d-846b5b8208e4.png width=600>|https://www.computernetworkingnotes.com/ccna-study-guide/data-encapsulation-and-de-encapsulation-explained.html]]
 
-====Controller====
+====Proporsi====
 Pada bagian ini kita akan bahas tentang detil [[Sequence#pewarisan|pewarisan]] dari Diagram Sequence berikut dengan [[Sequence#instantiation|instantiation]] dan [[Sequence#implementasi|implementasinya]].  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
@@ -117,7 +117,7 @@ Misalnya, jika seseorang ingin tahu nama saya maka dia tidak bisa langsung menga
 
 Jika seorang pengemudi ingin mempercepat kendaraan maka ada antarmuka (pedal akselerator, roda gigi, dll) untuk tujuan itu.
 
-===Instantiation===
+===Interface===
 * [[DOM_events|https://en.wikipedia.org/wiki/DOM_events]]
 * [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
 
@@ -133,7 +133,7 @@ Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#dele
 [[<img src=https://user-images.githubusercontent.com/36441664/71574482-71b4b100-2b1b-11ea-857e-28ecc51f4171.png>|http://www.sts.rpi.edu/public_html/lynchm2/Courses/WDB-common/ThreePillars/OOP-5.html]]
 
 
-====Simbolisasi====
+====Kategori====
 * [[The International Journal on Advances in Life Sciencespdf - published by IARIA (pdf) |https://github.com/chetabahana/chetabahana.github.io/files/3995766/The.International.Journal.on.Advances.in.Life.Sciences.pdf]]
 
 Dalam [[Route#korelasi|ontologi]], Anda dapat menentukan hubungan antara properti, instance, dan kelas.  
@@ -141,7 +141,7 @@ Dalam [[Route#korelasi|ontologi]], Anda dapat menentukan hubungan antara propert
 [[<img src=https://user-images.githubusercontent.com/36441664/71368778-6b827a00-25db-11ea-987d-ccace08fddd9.png width=400>|https://fib-dm.com/ontology-class-and-data-model-entity-hierarchy/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71263455-7c7d8200-2374-11ea-8400-4565ff0641d4.png width=500>|https://link.springer.com/chapter/10.1007/978-3-319-72886-5_1]]
-====Interpretasi====
+====Parameter====
 * [[Interaction diagram|https://www.uml-diagrams.org/uml-25-diagrams.html#interaction-diagram]]
 
 [[Diagram interaksi|https://en.wikipedia.org/wiki/Unified_Modeling_Language#Interaction_diagrams]], adalah salah satu jenis dari [[diagram UML|https://en.wikipedia.org/wiki/Unified_Modeling_Language]], yang menekankan [[Sequence#identifikasi|aliran kontrol]] dan data di antara hal-hal dalam sistem yang ''[[Sequence#model|dimodelkan]]'' untuk suatu ''Interaksi''. Sebagai contoh, diagram urutan menunjukkan bagaimana objek berkomunikasi satu sama lain mengenai urutan pesan.  
@@ -152,12 +152,12 @@ Cara untuk menggunakan pada ''Diagram Interaksi'' adalah dengan membuat ''[[Inst
 
 Pembuatan instance objek ini dalam [[Tipe-Diagram#metode-oops|OOPs]] disebut ''Instantiate''. Objek instantiated diberi nama dan dibuat menggunakan struktur yang dijelaskan dalam deklarasi Class. 
 
-===Implementasi===
+===Eksternal===
 [[<img src=https://user-images.githubusercontent.com/36441664/70179129-122bd700-1710-11ea-9d07-37ffcf029189.png>|https://medium.com/coderupa/panduan-komplit-asynchronous-programming-pada-javascript-part-2-callback-3a717df6cfdf]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70179160-25d73d80-1710-11ea-9112-160e6480c9c4.png>|https://medium.com/coderupa/panduan-komplit-asynchronous-programming-pada-javascript-part-4-async-await-fc504c344238]]
 
-====Faktorisasi====
+====Formulasi====
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
 
 Method dan Property untuk [[Sequence#class|setiap class]] disusun [[Sequence#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
@@ -277,7 +277,7 @@ Untuk membangun ''[[Sequence#piramida-data|piramida data]]'' maka [[output feed.
 },
 ```
 
-====Identifikasi====
+====Komposisi====
 Sesuai ''[[Sequence#pola|pola]]'' maka [[Flowchart#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/sequence/actions]] dari [[Sequence#instance|instance]] yang [[Sequence#model|dimodelkan]] pada [[Artifacts|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/sequence.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=2]] dari [[diagram|https://chetabahana.github.io/sequence]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]] di [[Sequence#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Sequence.js]] dengan [[konfigurasi|https://github.com/chetabahana/sequence/blob/gh-pages/package.json]] berikut:
 
 <table>
