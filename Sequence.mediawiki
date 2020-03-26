@@ -60,20 +60,31 @@ Enkapsulasi menekankan pada antarmuka suatu [[class|https://en.wikipedia.org/wik
 ====Parsers====
 
 ==Validasi==
+===Susunan===
+====Viewers====
+====Piramida====
+===Integrasi===
+====Delegasi====
+====Peqarisan====
+===Regenerasi===
+====Replikasi====
+====Duplikasi====
+
+==Algoritma==
+===Penelusuran===
 [[<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>|http://www.tiem.utk.edu/~gross/c++man/]]
 
-===Susunan===
 [[<img src=https://user-images.githubusercontent.com/36441664/71587243-7bf0a280-2b4f-11ea-8884-0183f0d2277d.png width=600>|https://rockstarseo.ca/2018/05/introducing-object-oriented-programming-lynda-com-overview/]]
 
-====Viewers====
+====Explorer====
 [[<img src=https://user-images.githubusercontent.com/36441664/71371174-e3a06e00-25e2-11ea-9b81-adb19397a687.png width=600>|http://m.simplepie.org/?feed=mattwarren.org%2Fatom.xml]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png>|https://www.softwaretestinghelp.com/encapsulation-in-cpp/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71259813-d9c10580-236b-11ea-8c8b-ab70df8f329b.png>|http://chowdpa.blogspot.com/2016/04/object-oriented-programming-oop-in-java_17.html]]
-===Piramida===
+
 [[<img src=https://user-images.githubusercontent.com/36441664/70515089-516e8380-1b67-11ea-8dc4-8b38048d9f33.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
-====Delegasi====
+
 Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada satu entitas yang memberikan sesuatu kepada entitas lain, dan secara sempit ke berbagai [[Sequence#model|model]] hubungan tertentu. Ini termasuk:
 
 # Delegasi (pemrograman berorientasi objek), mengevaluasi [[Sequence#class|class]] dari satu objek (penerima) dalam konteks yang lain, objek asli (pengirim).
@@ -84,17 +95,15 @@ Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada sa
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71585786-5c0ab000-2b4a-11ea-8e43-27511b3c7d0e.png width=500>|https://snarky.ca/deconstructing-xkcd-com-1987/]]
 
-====Penerapan====
 [[<img src=https://user-images.githubusercontent.com/36441664/71259267-a3cf5180-236a-11ea-9f4f-a13670ffaec0.png>|https://www.mdpi.com/1996-1944/11/9/1752]]
-====Custom API====
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71259537-44257600-236b-11ea-828d-846b5b8208e4.png width=600>|https://www.computernetworkingnotes.com/ccna-study-guide/data-encapsulation-and-de-encapsulation-explained.html]]
 
-==Pengembangan==
+====Controller====
 Pada bagian ini kita akan bahas tentang detil [[Sequence#pewarisan|pewarisan]] dari Diagram Sequence berikut dengan [[Sequence#instantiation|instantiation]] dan [[Sequence#implementasi|implementasinya]].  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
 
-===Algoritma===
 Sesuai tujuan dari [[Sequence#metode|metode]] di atas maka Diagram Sequence akan berlaku sebagai interface dari ''[[Tipe-Diagram#encapsulation|Pola Encapsulasi]]''. Pewarisan ke ''[[Grammar#metode|Diagram Grammar]]'' dilakukan via [[Sequence#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#abstraction|Abstraction]]'':  
 [[Tipe-Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]
 
