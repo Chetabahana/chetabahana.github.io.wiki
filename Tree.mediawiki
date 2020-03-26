@@ -522,7 +522,22 @@ Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Programming#konfigur
    3:4:9 --- Implementasi ¤¤¤¤ ... 1729
 ```
 
-Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Tree#instantiation|instantiation]]''.  
+Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Programming#interaksi|instantiation]]''.  
+
+```
+786 = 168 + 618
+618 = 329 + 289
+1729 » 7921 = 89²
+
+168 = π(1000) 
+1000 = π(89²)
+         └── 8 x 2 = 16
+         └── 9 x 2 = 18
+                     └── 16 & 18 = 1618
+                     └── 18th prime = 61
+                     └── 168 | 618 = 1618
+                                     └──1618 / 1000 = 1.618
+```
 
 Ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari [[Tree#instance|<code>instance</code>]] hasil interaksi sebelumnya pada diagram lain sehingga sejatinya siap untuk diproses via [[Tree#query|query]]. 
 
