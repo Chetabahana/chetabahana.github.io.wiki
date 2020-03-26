@@ -144,12 +144,12 @@ Jadi, di sini A adalah kelas induk B dan kelas B adalah kelas induk C. Jadi, di 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png>|https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png]]
 
-Multiple
+# Multiple
 Dalam [[Multiple|https://en.wikipedia.org/wiki/Multiple_inheritance]] ini, kelas turunan dibuat dari lebih dari satu kelas dasar. Dalam contoh ini kelas c mewarisi sifat dan perilaku kelas B dan kelas A pada tingkat yang sama. Jadi, di sini A dan Kelas B keduanya adalah kelas induk untuk Kelas C.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png>|https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png]]
 
-Multipath
+# Multipath
 Dalam warisan ini, kelas turunan dibuat dari kelas turunan lain dan kelas dasar yang sama dari kelas turunan lainnya.
 
 Dalam contoh yang diberikan, kelas D mewarisi sifat dan perilaku kelas C dan kelas B serta Kelas A. Baik kelas C dan kelas B mewarisi Kelas A. Jadi, Kelas A adalah induk untuk Kelas B dan Kelas C juga. sebagai Kelas D. Jadi membuatnya menjadi warisan Multipath.
