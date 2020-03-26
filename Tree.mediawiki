@@ -482,7 +482,7 @@ Berdasarkan kedua formasi ini maka kita akan mendapatkan [[Programming#konfigura
 
 Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Tree#instantiation|instantiation]]''.  
 
-Ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari [[Tree#instance|<code>instance</code>]] hasil interaksi sebelumnya pada diagram lain sehingga sejatinya sudah siap untuk diproses via [[Tree#query|query]]. 
+Ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari [[Tree#instance|<code>instance</code>]] hasil interaksi sebelumnya pada diagram lain sehingga sejatinya siap untuk diproses via [[Tree#query|query]]. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>|https://grandstack.io/docs/guide-graphql-schema-design.html]]  
 
