@@ -127,46 +127,49 @@ Kita kembali lagi pada analogi object dalam kehidupan sehari hari, saya ambil co
 
 Kemudian Child-nya adalah PC dg property (mouse, mother board, keyboard) dan Smartphone dg property (sim card, camera, touchscreen). Nah, Class Barang Elektronik dapat menurunkan property-nya (merek, harga, OS) kepada Class PC dan Smartphone, sehingga Class Child tidak perlu lagi membuat property yang sama secara berulang-ulang.  
 
+====Explorer====
 Metode OOP mendukung enam jenis warisan seperti digambarkan di bawah ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811387-16cf4a00-1df8-11ea-83a3-6832a56ce1c6.png>|https://user-images.githubusercontent.com/36441664/70811387-16cf4a00-1df8-11ea-83a3-6832a56ce1c6.png]]
 
-====Explorer====
-Dalam warisan ini, kelas turunan dibuat dari kelas basis tunggal.
+; Single
+: Dalam warisan ini, kelas turunan dibuat dari kelas basis tunggal.
 
-Dalam contoh yang diberikan, Kelas A adalah kelas induk dan Kelas B adalah kelas anak karena Kelas B mewarisi fitur dan perilaku kelas induk A.
+: Dalam contoh yang diberikan, Kelas A adalah kelas induk dan Kelas B adalah kelas anak karena Kelas B mewarisi fitur dan perilaku kelas induk A.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png>|https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png]]
+: [[<img src=https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png>|https://user-images.githubusercontent.com/36441664/70811451-2f3f6480-1df8-11ea-963f-3a4fb269e5ea.png]]
 
-Dalam warisan ini, kelas turunan dibuat dari kelas turunan lainnya. Dalam contoh yang diberikan, kelas c mewarisi sifat dan perilaku kelas B dan kelas B mewarisi sifat dan perilaku kelas B.  
+; Multipath
 
-Jadi, di sini A adalah kelas induk B dan kelas B adalah kelas induk C. Jadi, di sini kelas C secara implisit mewarisi sifat-sifat dan perilaku kelas A bersama dengan Kelas B yaitu ada multitingkat warisan.
+: Dalam warisan ini, kelas turunan dibuat dari kelas turunan lainnya. Dalam contoh yang diberikan, kelas c mewarisi sifat dan perilaku kelas B dan kelas B mewarisi sifat dan perilaku kelas B.  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png>|https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png]]
+: Jadi, di sini A adalah kelas induk B dan kelas B adalah kelas induk C. Jadi, di sini kelas C secara implisit mewarisi sifat-sifat dan perilaku kelas A bersama dengan Kelas B yaitu ada multitingkat warisan.
 
-# Multiple
-Dalam [[Multiple|https://en.wikipedia.org/wiki/Multiple_inheritance]] ini, kelas turunan dibuat dari lebih dari satu kelas dasar. Dalam contoh ini kelas c mewarisi sifat dan perilaku kelas B dan kelas A pada tingkat yang sama. Jadi, di sini A dan Kelas B keduanya adalah kelas induk untuk Kelas C.  
+: [[<img src=https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png>|https://user-images.githubusercontent.com/36441664/70811470-3bc3bd00-1df8-11ea-86f5-32ae4af5ce7c.png]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png>|https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png]]
+; Multiple
+: Dalam [[Multiple|https://en.wikipedia.org/wiki/Multiple_inheritance]] ini, kelas turunan dibuat dari lebih dari satu kelas dasar. Dalam contoh ini kelas c mewarisi sifat dan perilaku kelas B dan kelas A pada tingkat yang sama. Jadi, di sini A dan Kelas B keduanya adalah kelas induk untuk Kelas C.  
 
-# Multipath
-Dalam warisan ini, kelas turunan dibuat dari kelas turunan lain dan kelas dasar yang sama dari kelas turunan lainnya.
+: [[<img src=https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png>|https://user-images.githubusercontent.com/36441664/70811502-47af7f00-1df8-11ea-8eae-06f7f56c2cfd.png]]
 
-Dalam contoh yang diberikan, kelas D mewarisi sifat dan perilaku kelas C dan kelas B serta Kelas A. Baik kelas C dan kelas B mewarisi Kelas A. Jadi, Kelas A adalah induk untuk Kelas B dan Kelas C juga. sebagai Kelas D. Jadi membuatnya menjadi warisan Multipath.
+; Multipath
+: Dalam warisan ini, kelas turunan dibuat dari kelas turunan lain dan kelas dasar yang sama dari kelas turunan lainnya.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70811531-54cc6e00-1df8-11ea-8da1-178c3cae689b.png>|https://user-images.githubusercontent.com/36441664/70811531-54cc6e00-1df8-11ea-8da1-178c3cae689b.png]]
+: Dalam contoh yang diberikan, kelas D mewarisi sifat dan perilaku kelas C dan kelas B serta Kelas A. Baik kelas C dan kelas B mewarisi Kelas A. Jadi, Kelas A adalah induk untuk Kelas B dan Kelas C juga. sebagai Kelas D. Jadi membuatnya menjadi warisan Multipath.
 
-Hierarchical
-Dalam warisan ini, lebih dari satu kelas turunan dibuat dari kelas dasar tunggal dan kelas anak lebih lanjut bertindak sebagai kelas induk untuk lebih dari satu kelas anak.
+: [[<img src=https://user-images.githubusercontent.com/36441664/70811531-54cc6e00-1df8-11ea-8da1-178c3cae689b.png>|https://user-images.githubusercontent.com/36441664/70811531-54cc6e00-1df8-11ea-8da1-178c3cae689b.png]]
 
-Dalam contoh yang diberikan, kelas A memiliki dua anak kelas B dan kelas D. Selanjutnya, kelas B dan kelas C keduanya memiliki dua anak - kelas D dan E; kelas F dan G masing-masing.
+; Hierarchical
+: Dalam warisan ini, lebih dari satu kelas turunan dibuat dari kelas dasar tunggal dan kelas anak lebih lanjut bertindak sebagai kelas induk untuk lebih dari satu kelas anak.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70811553-5f870300-1df8-11ea-950a-1fd099a7e98f.png>|https://user-images.githubusercontent.com/36441664/70811553-5f870300-1df8-11ea-950a-1fd099a7e98f.png]]
+: Dalam contoh yang diberikan, kelas A memiliki dua anak kelas B dan kelas D. Selanjutnya, kelas B dan kelas C keduanya memiliki dua anak - kelas D dan E; kelas F dan G masing-masing.
 
-Hybrid
-Ini adalah kombinasi dari lebih dari satu warisan. Oleh karena itu, itu mungkin merupakan kombinasi dari warisan Multilevel dan Multiple atau warisan Hirarki dan Multilevel atau warisan Hirarki dan Multipath atau warisan Hirarki, Multilevel, dan Multiple.
+: [[<img src=https://user-images.githubusercontent.com/36441664/70811553-5f870300-1df8-11ea-950a-1fd099a7e98f.png>|https://user-images.githubusercontent.com/36441664/70811553-5f870300-1df8-11ea-950a-1fd099a7e98f.png]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png>|https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png]]
+; Hybrid
+: Ini adalah kombinasi dari lebih dari satu warisan. Oleh karena itu, itu mungkin merupakan kombinasi dari warisan Multilevel dan Multiple atau warisan Hirarki dan Multilevel atau warisan Hirarki dan Multipath atau warisan Hirarki, Multilevel, dan Multiple.
+
+: [[<img src=https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png>|https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png]]
 
 ====Controller====
 * [[Inheritance & Polymorphism - Interface|https://slideplayer.info/slide/3222595/]]
