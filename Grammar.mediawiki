@@ -227,11 +227,12 @@ Output akan berupa visual abstrak yang dikenal dengan istilah [[Abstract syntax 
 
 Dalam ilmu komputer, Abstract syntax tree (AST), atau hanya syntax tree, adalah [[representasi pohon|https://en.wikipedia.org/wiki/Parse_tree]] dari struktur ''[[sintaksis abstrak|https://en.wikipedia.org/wiki/Abstract_syntax]]'' dari [[kode sumber|https://en.wikipedia.org/wiki/Source_code]] yang ditulis dalam [[Grammar#language|bahasa pemrograman]]. Setiap simpul pohon menunjukkan konstruksi yang terjadi dalam kode sumber.
 
-===Integrasi===
+====Piramida====
 * [[Translator notasi algoritmik untuk pengajaran pemrograman-dasar|https://docplayer.info/29818215-Translator-notasi-algoritmik-untuk-pengajaran-pemrograman-dasar.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71577336-51d6ba80-2b26-11ea-9362-ed0d169dc2e2.png width=800>|https://openjfx.io/]]
 
+===Integrasi===
 GAST (Grammar AST) data structure:
 
 * [[Rule|https://sap.github.io/chevrotain/documentation/6_5_0/classes/rule.html]]
@@ -326,7 +327,6 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 # ''Viewers'' adalah bagian yang mengatur tampilan ke pengguna berupa halaman web.
 # ''Controller'' merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
-====Interpretasi====
 ; Tier
 : Layer disusun mengikuti konsep ''[[Three Tier Architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'':
 # <code>tier1</code>: presentation layer, direpresentasikan oleh ''Viewer''
@@ -374,7 +374,7 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 
 : [[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
 
-===Implementasi===
+====Interpretasi====
 * [[Matrix Chain Multiplication|https://www.geeksforgeeks.org/matrix-chain-multiplication-dp-8/]]
 
 Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Grammar#struktur|struktur]] yang dilakukan untuk menerapkan [[Grammar#konsep|konsep]] dan [[Grammar#metode|metode]] yang diuraikan di atas ke dalam bahasa pemrograman.
@@ -383,7 +383,7 @@ Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Grammar#struk
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71640783-4cfb3d80-2cc3-11ea-8a96-eedd88d49d03.png width=600>|https://helloacm.com/model-view-controller-explained-in-c/]]
 
-====Delivery====
+===Implementasi===
 * [[Cisco’s Data Center Architecture|http://ciscorouterswitch.over-blog.com/2018/04/cisco-s-data-center-architecture.html]]
 * [[An SDN Focused Approach for Energy Aware Traffic Engineering in Data Centers|https://www.mdpi.com/1424-8220/19/18/3980/htm]]
 Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
@@ -396,13 +396,12 @@ Pada bagan  ini, Kelas dasar adalah ''[[form|https://github.com/chetabahana/chet
 
 Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Channel#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''model1,2,3,4'' adalah pemisahan [[Tipe-Diagram#class|class]] terhadap bentuk (''[[model|https://en.wikipedia.org/wiki/Conceptual_model]]'') dari ''[[property|https://en.wikipedia.org/wiki/Property_(programming)]]'' dan ''[[method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' yang dimilikinya. 
 
-====Relevansi====
+====Faktorisasi====
 * [[Twin Prime Distribution Algorithms and Symmetries|https://www.primesdemystified.com/twinprimes.html]]
 Bagan di bawah ini menjelaskan ''[[Channel#implementasi|fungsionalitas]]'' setiap peran, bagaimana peran tersebut ''[[Route#implementasi|dipetakan]]'' ke topologi fisik yang diperlukan untuk manajemen solusi, integrasi nirkabel, dan aplikasi kebijakan. Model ini dipilih karena umumnya lebih mewakili tren dan ''[[Tree#collections|relevansi penyebaran]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71661311-69a97b00-2d80-11ea-8736-b348752af34a.jpg>|https://www.cisco.com/c/en/us/td/docs/solutions/Enterprise/Data_Center/VMDC/3-0/DG/VMDC_3-0_DG/VMDC3_DG2.html]]  
 
-====Faktorisasi====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
 Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]]
