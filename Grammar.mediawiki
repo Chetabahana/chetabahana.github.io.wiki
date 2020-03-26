@@ -1,7 +1,7 @@
 ''Diagram Grammar'' adalah interface ''[[Channel|Diagram Channel]]'' yang merupakan pewarisan dari ''[[Sequence|Diagram Sequence]]'', dimana ''Diagram Sequence'' adalah pewarisan dari ''[[Flowchart|Diagram Flowchart]]''.
 
 __TOC__
-==Arsitektur==
+==Target==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.IIcom/chetabahana/grammar]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/grammar/wiki]] terkait.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://sap.github.io/chevrotain/diagrams_samples/json.html]]
@@ -14,20 +14,18 @@ Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://tomassetti.me/parsing-in-javascript/]]
 
-===Konsep===
-====Pola====
+===Events===
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Grammar mengacu ke ''[[Sequence|Diagram Sequence]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki 3 (tiga) turunan: ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'', dan ''[[Grammar#visual-abstraction|Syntax Tree]]''
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Grammar#identifikasi|20 pewarisan]]''
 
 [[Sequence|<img src=https://user-images.githubusercontent.com/36441664/70515089-516e8380-1b67-11ea-8dc4-8b38048d9f33.png>]]
 
-====Skema====
 [[<img src=https://user-images.githubusercontent.com/36441664/71636347-24425c00-2c61-11ea-952c-bd219b086d7a.png width=600>|https://github.com/chetabahana/chetabahana.github.io/files/4013629/Translator.notasi.algoritmik.untuk.pengajaran.pemrograman-dasar.pdf]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71579452-2f956a80-2b2f-11ea-9b02-f86b92a4af1a.png width=800>|https://www.upwork.com/hiring/development/object-oriented-programming/]]
 
-===Metode===
+====Query====
 * [[ Abstraction Introduction to jQuery Syntax|https://www.slideshare.net/bobrenjc93/lesson-203-18-sep131500ay]]
 
 Ketika mengenkapsulasi maka implementasi ke ''[[Sequence|Diagram Sequence]]'' hanya menunjukkan urutan dan definisi dari [[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]], berarti konsep nya adalah menyembunyikan detail.  
@@ -38,7 +36,7 @@ Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram
 
 Untuk mengatur [[Grammar#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Grammar ini dilakukan [[Grammar#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#abstraction|Pola Abstraction]]''. 
 
-====Prinsip====
+====Result====
 
 Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke operasi yang tersedia sehingga membuat ''[[struktur pemrograman|https://en.wikipedia.org/wiki/Software_architecture]]'' lebih sederhana dan lebih abstrak.
 
@@ -46,15 +44,14 @@ Contoh pada ''Diagram Grammar'' sebenarnya ''[[Tipe-Diagram#abstraction|penelusu
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71648180-c599e280-2d33-11ea-94e0-9a8552c72bd7.png width=400>|https://pdfs.semanticscholar.org/1138/2d506fe9065ffc456b0e7aaf4bd4a52315c3.pdf]]
 
-====Bahasa====
+===Instance===
 * [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]  
 
 Bahasa terbagi menjadi dua jenis yaitu ''[[Bahasa Natural|https://en.wikipedia.org/wiki/Natural_language]]'' dan ''[[Bahasa Formal|https://en.wikipedia.org/wiki/Formal_language]]''. Secara [[Tipe-Diagram#terminologi|terminologi]], ''bahasa formal'' dapat diuraikan dengan suatu prosedur berupa aturan ([[metalanguage|https://en.wikipedia.org/wiki/Metalanguage]]) yang terdiri dari dua bagian yang disebut dengan ''[[context-free languages|https://en.wikipedia.org/wiki/Context-free_language]]'' and ''[[regular languages|https://en.wikipedia.org/wiki/Regular_language]]''.   
 
 <br>Produk dari prosedur ini disebut dengan Tata bahasa (''[[Grammar|https://en.wikipedia.org/wiki/Grammar]]''). Dalam ''[[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]]'' produk dari prosedur ini disebut dengan ''[[Syntax|https://en.wikipedia.org/wiki/Syntax]]''. Sedangkan aturannya disebut ''[[Metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]''.    
 
-===Grammar===
-====EBNF====
+====Object====
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]  
 
 Tata bahasa (Grammar) adalah seperangkat aturan untuk dalam menata kata dalam bahasa formal.  
@@ -94,29 +91,29 @@ symbol = "~" | "`" | "!" | "@" | "#" | "$" | "%" | "^" | "&" | "*" | "-" | "+"
 newline = { [ "\r" ], "n" };
 ws = { "\t" | " " };
 ```
-====Bash-utils====
-Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chevrotain|https://github.com/igncp/bash-utils/search?q=chevrotain&unscoped_q=chevrotain]] dan [[eslint-plugin-bashutils|https://github.com/chetabahana/bash-utils/blob/e0f1062a66a02af6b42a6502b0f0d7d9f9a5dc09/package.json#L36]] untuk [[display|https://bash-utils.netlify.com/]] dari [[grammar|https://chetabahana.github.io/bash/grammar.html]] bash.
+; Bash-util
+: Koleksi [[utilitas Bash|https://github.com/igncp/bash-utils]] menggunakan [[chevrotain|https://github.com/igncp/bash-utils/search?q=chevrotain&unscoped_q=chevrotain]] dan [[eslint-plugin-bashutils|https://github.com/chetabahana/bash-utils/blob/e0f1062a66a02af6b42a6502b0f0d7d9f9a5dc09/package.json#L36]] untuk [[display|https://bash-utils.netlify.com/]] dari [[grammar|https://chetabahana.github.io/bash/grammar.html]] bash.
 
-====CoffeScript====
-* [[Implementation Languages Examples|https://github.com/chetabahana/grammar/tree/master/examples/implementation_languages#implementation-languages-examples]]
-====VRML Loader====
-[[VRML|https://en.wikipedia.org/wiki/VRML]] (Virtual Reality Modeling Language, diucapkan vermal atau dengan inisialnya, awalnya — sebelum 1995 — dikenal sebagai Virtual Reality Markup Language) adalah format file standar untuk mewakili [[grafik vektor|https://en.wikipedia.org/wiki/Vector_graphics]] interaktif [[3-dimensi (3D)|https://en.wikipedia.org/wiki/3-D_computer_graphics]], yang dirancang khusus dengan World Wide Web. Saat ini VRML akan digantikan oleh [[X3D|https://en.wikipedia.org/wiki/X3D]].
+; CoffeScript
+: [[Implementation Languages Examples|https://github.com/chetabahana/grammar/tree/master/examples/implementation_languages#implementation-languages-examples]]
 
-==Konfigurasi==
+; VRML Loader
+: [[VRML|https://en.wikipedia.org/wiki/VRML]] (Virtual Reality Modeling Language, diucapkan vermal atau dengan inisialnya, awalnya — sebelum 1995 — dikenal sebagai Virtual Reality Markup Language) adalah format file standar untuk mewakili [[grafik vektor|https://en.wikipedia.org/wiki/Vector_graphics]] interaktif [[3-dimensi (3D)|https://en.wikipedia.org/wiki/3-D_computer_graphics]], yang dirancang khusus dengan World Wide Web. Saat ini VRML akan digantikan oleh [[X3D|https://en.wikipedia.org/wiki/X3D]].
+
+====Classess====
 * [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]] & [[ES2015+ cheatsheet|https://devhints.io/es6]]
 * [[Node.js - ES server applications and services|https://en.wikipedia.org/wiki/Node.js]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71636011-18ed3180-2c5d-11ea-9cf8-e126885df92a.png width=400>|https://www.researchgate.net/publication/329374090_Solon_A_Holistic_Approach_for_Modelling_Managing_and_Mining_Legal_Sources]]
 
-===Lexer===
+===Resolusi===
 * [[Tutorial runnable source code|https://github.com/SAP/chevrotain/tree/master/examples/tutorial#tutorial-runnable-source-code]]
 
-====Syntax====
 ```sql
 SELECT column1 FROM table2
 SELECT name, age FROM persons WHERE age > 10
 ```
-====Define Token====
+====Syntax====
 * [[Custom Token Patterns|https://sap.github.io/chevrotain/docs/guide/custom_token_patterns.html]]
 ```sql
 const createToken = chevrotain.createToken
@@ -139,7 +136,8 @@ const Where = createToken({
 })
 
 ```
-====Jalankan Lexer====
+
+====Parsers====
 ```js
 // note we are placing WhiteSpace first as it is very common thus it will speed up the lexer.
 let allTokens = [
@@ -161,9 +159,7 @@ let inputText = "SELECT column1 FROM table2"
 let lexingResult = SelectLexer.tokenize(inputText)
 ```
 
-===Parser===
-
-====Define Rule====
+==Validasi==
 * [[CONSUME|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#consume]] - ambil Token.
 * [[SUBRULE|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#subrule]]  - referensi ke aturan lain.
 * [[OR|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#or]]  - Alternatif
@@ -191,7 +187,7 @@ $.RULE("selectStatement", () => {
     })
 })
 ```
-====Jalankan Parser====
+===Susunan===
 ```js
 const { CstParser } = require("chevrotain")
 const allTokens = [
@@ -224,14 +220,14 @@ class SelectParser extends CstParser {
     }
 }
 ```
-====Visual Abstraction====
+====Viewers====
 Output akan berupa visual abstrak yang dikenal dengan istilah [[Abstract syntax tree (AST)|https://en.wikipedia.org/wiki/Abstract_syntax_tree]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png>|https://chetabahana.github.io/grammar/playground/]]
 
 Dalam ilmu komputer, Abstract syntax tree (AST), atau hanya syntax tree, adalah [[representasi pohon|https://en.wikipedia.org/wiki/Parse_tree]] dari struktur ''[[sintaksis abstrak|https://en.wikipedia.org/wiki/Abstract_syntax]]'' dari [[kode sumber|https://en.wikipedia.org/wiki/Source_code]] yang ditulis dalam [[Grammar#language|bahasa pemrograman]]. Setiap simpul pohon menunjukkan konstruksi yang terjadi dalam kode sumber.
 
-===Struktur===
+===Integrasi===
 * [[Translator notasi algoritmik untuk pengajaran pemrograman-dasar|https://docplayer.info/29818215-Translator-notasi-algoritmik-untuk-pengajaran-pemrograman-dasar.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71577336-51d6ba80-2b26-11ea-9362-ed0d169dc2e2.png width=800>|https://openjfx.io/]]
@@ -249,35 +245,35 @@ GAST (Grammar AST) data structure:
 * [[RepetitionMandatoryWithSeparator|https://sap.github.io/chevrotain/documentation/6_5_0/classes/repetitionmandatorywithseparator.html]]
 * [[Flat (sequence)|https://sap.github.io/chevrotain/documentation/6_5_0/classes/flat.html]]
 
-====Validasi====
+====Delegasi====
 * [[resolveGrammar|https://sap.github.io/chevrotain/documentation/6_5_0/globals.html#resolvegrammar]]
 * [[validateGrammar|https://sap.github.io/chevrotain/documentation/6_5_0/globals.html#validategrammar]]
 * [[assignOccurrenceIndices|https://sap.github.io/chevrotain/documentation/6_5_0/globals.html#assignoccurrenceindices]]
 
-====Generation====
+====Pewarisan====
 * [[generateParserModule|https://sap.github.io/chevrotain/documentation/6_5_0/globals.html#generateparsermodule]]
 * [[generateParserFactory|https://sap.github.io/chevrotain/documentation/6_5_0/globals.html#generateparserfactory]]
 * [[Automatic Concrete Syntax Tree Creation|https://sap.github.io/chevrotain/docs/guide/concrete_syntax_tree.html]]
 [[<img src=https://user-images.githubusercontent.com/36441664/69477361-f115dd00-0e17-11ea-84fc-a00b711f0299.png>|https://sap.github.io/chevrotain/performance/]]
 
-===Realisasi===
+===Regenerasi===
 * [[Writing your own programming language and compiler with Python|https://blog.usejournal.com/writing-your-own-programming-language-and-compiler-with-python-a468970ae6df]]
 [[<img src=https://user-images.githubusercontent.com/36441664/71188582-ce120800-22b3-11ea-9977-5c1254a687ba.png>|https://www.red-gate.com/simple-talk/blogs/how-to-get-sql-railroad-diagrams-from-msdn-bnf-syntax-notation/]]
 
-====Penerapan====
+====Replikasi====
 [[<img src=https://user-images.githubusercontent.com/36441664/71658656-7f667280-2d77-11ea-865a-4c0008e52bab.png width=800>|https://www.researchgate.net/figure/Typical-architecture-of-web-application-A-typical-three-tier-architecture-of-web_fig6_311066197]]
 
-====Custom API====
+====Duplikasi====
 * [[Creating Custom Parsing APIs|https://sap.github.io/chevrotain/docs/guide/custom_apis.html#grammar-validations]]
 * [[JavaScript Parsing Libraries Benchmark|https://sap.github.io/chevrotain/performance/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/71636056-bc3e4680-2c5d-11ea-81d9-2fd77b0212b5.png width=800>|https://onlinelibrary.wiley.com/doi/full/10.1002/spe.2421]]
 
-==Pengembangan==
+==Algoritma==
 Pada bagian ini kita akan bahas tentang detil [[Grammar#pewarisan|pewarisan]] dari Diagram Grammar berikut dengan [[Grammar#instantiation|instantiation]] dan [[Grammar#implementasi|implementasinya]].  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69475449-ce77ca00-0dff-11ea-964e-cc959db0740a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=3]]
 
-===Pewarisan===
+===Penelusuran===
 * [[What is polymorphism in Javascript?|https://stackoverflow.com/a/40816947/4058484]]
 Sesuai [[Grammar#metode|metode]] di atas maka Diagram Grammar akan berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Abstraction]]''. Pewarisan ke ''[[Channel|Diagram Channel]]'' dilakukan via [[Grammar#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'':  
 
@@ -287,19 +283,18 @@ Polymorphism dapat berarti banyak bentuk, yaitu kita dapat menimpa (override) su
 
 Dalam konsep yang lebih umum sering kali polymorphism disebut dalam istilah satu interface banyak aksi.
 
-====Sub====
+====Eksplorer====
 Dapat menggunakan kelas-kelas yang kita buat (sebagai super kelas) dan membuat subkelas baru berdasar superkelas tersebut dengan karakteristik yang lebih khusus dari behaviour umum yang dimiliki superkelas.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71574482-71b4b100-2b1b-11ea-857e-28ecc51f4171.png width=600>|http://www.sts.rpi.edu/public_html/lynchm2/Courses/WDB-common/ThreePillars/OOP-5.html]]
 
 Subkelas-subkelas dari kelas ini yang disebut kelas konkret, mengimplementasikan behaviuor abstrak tersebut sesuai dengan kebutuhan masing-masing.
 
-====Super====
+====Controller====
 Dapat membuat super kelas yang hanya mendefinisikan behaviuor namun tidak memberikan implementasi dari metode-metode yang ada. Hal ini berguna jika ingin membuat template kelas, kelas ini disebut kelas abstrak karena behaviournya masih abstrak dan belum diimplementasikan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71193012-f271e280-22bb-11ea-94d0-93e69a6e5e41.png width=400>|https://tutorial.eyehunts.com/java/java-polymorphism-definition-type-example/]]
 
-====Interface====
 Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang sudah ada, sehingga tidak perlu menuliskan code dari nol ataupun mengulangnya, namun tetap bisa menambahkan attribute dan atau method unik dari class itu sendiri.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71574882-403ce500-2b1d-11ea-9c3c-71798857e703.png>|https://www.drupal.org/project/oop_examples]]
@@ -312,7 +307,8 @@ Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#dele
 Guna mengeksplorasi tentang sifat-sifat abstrak instance secara lebih sederhana maka sesuai yang telah dijelaskan, sebelumnya perlu dilakukan ''[[Tipe-Diagram#optimasi|optimasi]]'' dengan memodelkan tipe dan struktur modul secara ''[[Monomorphism|https://en.wikipedia.org/wiki/Monomorphism]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71700233-e32f8080-2df5-11ea-9221-f5475da9a8ef.jpg width=500>|https://slideplayer.com/slide/4550296/]]
-====Tier====
+
+====Simbolisasi====
 Cakupan dari masing² ''Tier'' dapat diuraikan sebagai berikut:
 # Presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
 # Bussines Logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
@@ -320,7 +316,6 @@ Cakupan dari masing² ''Tier'' dapat diuraikan sebagai berikut:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
 
-====MVC====
 Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller]]'' seperti terlihat pada gambar berikut.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71280712-9461ff80-238e-11ea-87f3-a877d006df13.png>|https://id.wikipedia.org/wiki/MVC]]  
@@ -331,7 +326,7 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 # ''Viewers'' adalah bagian yang mengatur tampilan ke pengguna berupa halaman web.
 # ''Controller'' merupakan bagian yang menjembatani model dan view. Controller berisi perintah-perintah yang berfungsi untuk memproses suatu data dan mengirimkannya ke halaman web
 
-====Layer====
+====Interpretasi====
 Layer disusun mengikuti konsep ''[[Three Tier Architecture|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]'':
 # <code>tier1</code>: presentation layer, direpresentasikan oleh ''Viewer''
 # <code>tier2</code>: bussines logic layer, direpresentasikan oleh ''Controller''
@@ -344,7 +339,7 @@ Hubungan antar tiap ''Layer'' dapat diuraikan sebagai berikut:
 * ''Model'' hanya mewakili data atau library, tidak mencakup ''process'' seperti halnya ''Controller''
 * Interaksi antara ''Viewer'' dan ''Model'' ke masing² <code>tier1</code>, <code>tier2</code>, dan <code>tier3</code> adalah via ''Controller'' 
 
-====Model====
+
 Sesuai [[Grammar#metode|Pola Abstraction]] yang menekankan visualisasi dari setiap object maka pola identifikasi model diberlakukan untuk setiap object pada pewarisan dari ''[[Sequence#identifikasi|Diagram Sequence]]'' dan disetel untuk fokus ke pola dari ''[[Flowchart|Diagram Flowchart]]'':
 [[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70704661-0be7bd00-1d05-11ea-9056-5faad2b21c91.png>]]
 
@@ -397,13 +392,14 @@ Pada bagan  ini, Kelas dasar adalah ''[[form|https://github.com/chetabahana/chet
 [[<img src=https://user-images.githubusercontent.com/36441664/71661338-7af28780-2d80-11ea-8ae1-eb8799bcc393.jpg>|https://www.cisco.com/c/en/us/td/docs/solutions/CVD/Campus/sda-sdg-2019oct.html]]  
 
 Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Channel#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''model1,2,3,4'' adalah pemisahan [[Tipe-Diagram#class|class]] terhadap bentuk (''[[model|https://en.wikipedia.org/wiki/Conceptual_model]]'') dari ''[[property|https://en.wikipedia.org/wiki/Property_(programming)]]'' dan ''[[method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' yang dimilikinya. 
+
 ====Relevansi====
 * [[Twin Prime Distribution Algorithms and Symmetries|https://www.primesdemystified.com/twinprimes.html]]
 Bagan di bawah ini menjelaskan ''[[Channel#implementasi|fungsionalitas]]'' setiap peran, bagaimana peran tersebut ''[[Route#implementasi|dipetakan]]'' ke topologi fisik yang diperlukan untuk manajemen solusi, integrasi nirkabel, dan aplikasi kebijakan. Model ini dipilih karena umumnya lebih mewakili tren dan ''[[Tree#collections|relevansi penyebaran]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71661311-69a97b00-2d80-11ea-8736-b348752af34a.jpg>|https://www.cisco.com/c/en/us/td/docs/solutions/Enterprise/Data_Center/VMDC/3-0/DG/VMDC_3-0_DG/VMDC3_DG2.html]]  
 
-====Collections====
+====Faktorisasi====
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
 Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]]
