@@ -30,6 +30,35 @@ Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan te
 
 Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian tersendiri.
 
+===Konsep===
+Prinsip dasar dari penggunaan diagram dalam projek ini adalah untuk merekonstruksi informasi. Mengacu ke ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka kaidah penggunaan dapat dijelaskan seperti bagan berikut:  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69503601-dba2cf00-0f4d-11ea-81a3-f00213af0b16.png>|https://en.wikipedia.org/wiki/Cognate]]
+====Etimologi====
+[[Etimologi|https://id.wikipedia.org/wiki/Etimologi]] adalah cabang ilmu linguistik yang mempelajari asal-usul suatu kata. 
+
+Dengan Etimologi, akar bahasa yang telah diketahui dapat ditelusuri jauh ke belakang. Bedanya project ini rekonstruksinya diterapkan bukan bahasa linguistik melainkan bahasa pemrograman. 
+
+====Terminologi====
+[[Terminologi|https://id.wikipedia.org/wiki/Terminologi]] adalah ilmu tentang istilah dan penggunaannya. Kajian terminologi antara lain mencakup pembentukannya serta kaitan istilah dengan suatu budaya. Proses pembentukan istilah dimulai dengan pemadanan atau penerjemahan
+
+Dalam project ini Terminologi diterapkan kedalam pemekaran fungsi ([[produk turunan|https://pintarbahasainggris.com/community/grammar/pengertian-derivative-words-contoh-dan-penggunaannya-pada-kalimat/]]) dari bahasa pemrograman yang sudah tersedia secara umum. Dengan menggabungkan kaidah [[Tipe-Diagram#etimologi|Etimologi]] maka penelusuran dilakukan secara bolak-balik, baik ke belakang maupun kedepan.
+
+====Kaidah Kognitif====
+Dalam linguistik, kata serumpun adalah kata-kata yang memiliki asal etimologis yang sama ([[Kognitif|https://en.wikipedia.org/wiki/Cognate]]). Kaidah ini sering diwariskan dari bahasa induk bersama, tetapi mereka juga mungkin melibatkan pinjaman dari bahasa lain.  
+
+Kognitif mungkin telah berevolusi makna yang serupa, berbeda atau bahkan berlawanan, tetapi dalam kebanyakan kasus ada beberapa bunyi atau huruf yang sama dalam kata-kata, dalam beberapa kasus tampaknya berbeda.  
+
+Beberapa kata terdengar mirip, tetapi tidak berasal dari akar yang sama; ini disebut kognitif palsu, sementara beberapa benar-benar serumpun tetapi berbeda maknanya; ini disebut teman palsu.  
+
+Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapatkan hasil yang menyimpang dari akarnya, oleh karenanya design dan struktur yang digunakan perlu ditelusuri secara detil, disinilah fungsi dari diagram akan memegang peranan yang sangat penting.  
+
+Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga eksekusinya menjadi sangat kompleks.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71576455-59e12b00-2b23-11ea-835e-1dc3beb48abe.png>|https://www.geeksforgeeks.org/oops-object-oriented-design/]]
+
+Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan menggunakan pola penelusuran dengan ''[[Tipe-Diagram#metode-oops|Metode OOP]]''.  
+
 ===Pola===
 Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
 
