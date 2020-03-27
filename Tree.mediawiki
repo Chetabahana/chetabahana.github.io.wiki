@@ -281,6 +281,8 @@ Ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> 
 
 ====Interpretasi====
 
+Golden Ratio
+
 ```
 168 = 139 + 29
 618 = 329 + 289
@@ -298,24 +300,7 @@ Ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> 
 ```
 Posisi awal
 
-```
-   1     2     3     4     5     6     7     8     9
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|  5  |  3  |  2  |  7  | 17
-+-----+-----+-----+-----+
-|  4  |  4  |  5  |  6  | 19
-+-----+-----+-----+-----+
-|  3  |  4  |  6  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  5  |  8  | 18
-+-----+-----+-----+
-|  3  |  3  |  5  | 11
-+-----+-----+-----+
-|  6  |  6  | 12 (M dan F)
-+-----+-----+
-```
+<br>[[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
 
 Hasil akhir
 
@@ -615,10 +600,7 @@ Alur ini kita sesuaikan dengan urutan ''7, 8, 6'' dari angka ''[[Trace|786]]'' d
 
 Selanjutnya kita susun urutan ''[[Trace|786]]'' ini dengan angka ''[[50|limapuluh (50)]]'' pada ''[[29#khusus|29 Faktor Replikasi]]'' sehingga didapatkan transformasi ''[[Sequence|formasi 1-6-8]]'' dari ''[[Flowchart|formasi 2-8-9]]'' via ''[[Grammar|formasi 3-2-9]]''.
 
-'''''X<sub>168</sub> = 139 + 29 = 168'''''
-
-[[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
-
+'''''X<sub>168</sub> = 139 + 29 = 168'''''<br>
 '''''X<sub>168</sub> = 50 x 2 + 68 = 100 + 68 = 168'''''
 
 ```
