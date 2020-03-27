@@ -1,7 +1,7 @@
 ''Diagram Flowchart'' adalah interface ''[[Sequence|Diagram Sequence]]'' yang merupakan pewarisan dari ''[[Tree|Diagram Tree]]'', dimana ''Diagram Tree'' adalah pewarisan dari ''[[Route|Diagram Route]]''.
 __TOC__
 
-==Skema==
+==Struktur==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/flowchart]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/flowchart/wiki]] terkait.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://chetabahana.github.io/flowchart]]
@@ -12,24 +12,24 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 
 [[Flowchart|https://en.wikipedia.org/wiki/Flowchart]] adalah diagram yang umum digunakan untuk menggambar aliran suatu  proses. Dalam project ini digunakan untuk analisa [[Tipe-Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[Tipe-Diagram#object|Object]]'' yang merupakan perwujudan ''[[Tipe-Diagram#class|Class]]'' hasil proses penelusuran via ''[[Tipe-Diagram#metode-oops|Metode OOP]]''.
 
-===Pola===
-====Umum====
-====Khusus====
-===Form===
-====Frame====
-====Outline====
+===Model===
+====Limit====
+====Range====
+===Layout===
+====Chart====
+====Format====
 
-===Node===
-====Shape====
-====Profile====
+===Hirarki===
+====Format====
+====Diagram====
 
-==Konsep==
+==Metode==
 
 Method dalam sebuah class dapat merubah Property yang dimiliki oleh class tersebut. Sebuah class merupakan dasar dari modularitas dan struktur dalam pemrograman berorientasi object. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70871031-63b84980-1fcd-11ea-8379-6df001761e0b.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]  
 
-===Logics===
+===Proses===
 Properti adalah atribut yang menggambarkan data dalam suatu kelas. Misalnya kelas Film memiliki properti seperti judul, MovieId, dan hasMovieBudget. Kelas Kredit Film memiliki properti seperti hasActor dan hasDirector.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70888111-1e6a3b00-2012-11ea-9a15-608b9c1c4275.png width=550>|https://docs.cambridgesemantics.com/anzo/v4.1/userdoc/models-intro.htm]]  
@@ -38,7 +38,7 @@ Penelusuran dilakukan untuk dua jenis properti:
 # Properti data: Menghubungkan kelas ke nilai sederhana. Misalnya, di kelas Film, properti judul dan movieId terkait dengan nilai-nilai sederhana.
 # Properti objek: Menghubungkan kelas ke kelas lain. Misalnya, kelas Movie Person berkaitan dengan kelas Aktor dan Sutradara
 
-====Basis====
+====Scope====
 [[Subkelas|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Subclasses_and_superclasses]] adalah kelas yang berasal dari kelas lain. Subclass mewarisi keadaan dan perilaku dari semua leluhurnya. Istilah superkelas mengacu pada leluhur langsung suatu kelas dan juga semua kelas yang berpengaruh.  
 
 Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh Sub Class yang dapat diindikasikan. Untuk kasus yang sangat abstrak kita juga akan perlu menelaah kasusnya secara ''[[Tree#ontology|ontologi]]''.
@@ -51,33 +51,33 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71575563-fd304100-2b1f-11ea-97b3-abd2eaa06f23.png width=400>|https://www.ntu.edu.sg/home/ehchua/programming/java/J3a_OOPBasics.html]]
 
-====Theory====
+====Extend====
 
-===System===
-====Scheme====
+===Sinergi===
+====Simetri====
 * [[Ontology Vocabulary sample file|https://github.com/tdwg/vocab/blob/master/version-model.md#competency-questionsl]]
 [[<img src=https://user-images.githubusercontent.com/36441664/71262830-3247d100-2373-11ea-8f50-8d564969ba7e.png width=600>|https://github.com/tdwg/vocab/blob/master/sds/documentation-specification.md#22-standards-components-hierarchy]]
 
-====Outlook====
+====Typical====
 [[<img src=https://user-images.githubusercontent.com/36441664/70888142-3215a180-2012-11ea-9e30-c0803a8698e9.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
 
-===Pattern===
+===Matriks===
 * [[Metadata model for TDWG standards|https://github.com/tdwg/rs.tdwg.org#model]]
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
 
-====Grounds====
+====Layout====
 [[<img src=https://user-images.githubusercontent.com/36441664/71586759-dd177680-2b4d-11ea-9f6b-164d8f1ef009.png>|https://www.listendata.com/2019/08/python-object-oriented-programming.html]]
-====Diagram====
+====Dimensi====
 [[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
 
-==Korelasi==
+==Interaksi==
 [[<img src=https://user-images.githubusercontent.com/36441664/71373214-05045880-25e9-11ea-96c4-42c710cfa484.png width=600>|https://schema.org/docs/automotive.html]]
-===Delivery===
+===Internal===
 Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] dari Diagram Flowchart berikut dengan [[Flowchart#instantiation|instantiation]] dan [[Flowchart#implementasi|implementasinya]]. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
-====Analogy====
+====Standar====
 * [[OOPs: Encapsulation|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/encapsulation.html]]
 Sesuai tujuan dari [[Flowchart#metode|metode]] di atas maka Diagram Flowchart akan berlaku sebagai interface dari ''[[Tipe-Diagram#object|Pola Object]]''. Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encapsulasi]]''.  
 
@@ -87,7 +87,7 @@ Sederhananya, enkapsulasi adalah tentang menyembunyikan kompleksitas. Di dunia n
 
 Misalnya, Anda tidak perlu memahami cara kerja mesin pembakaran internal bertenaga bensin untuk mengendarai mobil. Dengan ekstensi, Anda harus dapat mengendarai mobil yang menggunakan sumber bahan bakar lain atau motor listrik tanpa mengetahui bagaimana masing-masing bekerja
 
-====Filosofi====
+====Proporsi====
 Beberapa prinsip pemrograman berorientasi objek adalah prinsip-prinsip desain kelas.  
 
 Menggunakan kelas yang dirancang dengan baik membantu meningkatkan stabilitas dan pemeliharaan aplikasi Anda. Objek yang dirancang dengan baik hanya memiliki satu tanggung jawab dan dapat digunakan kembali, fleksibel, dan dikemas.
@@ -98,7 +98,7 @@ Menggunakan kelas yang dirancang dengan baik membantu meningkatkan stabilitas da
 
 Ini dapat menyebabkan efek domino di aplikasi Anda, menyebabkannya melakukan atau memecah dengan cara yang tidak terduga.
 
-===Template===
+===Interface===
 Saat mendesain objek, ingatlah usabilitas dan fleksibilitas. Anda ingin menulis kelas yang dapat digunakan berulang kali dalam aplikasi Anda, dan mungkin di kelas yang akan datang.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png>|https://www.onlineteachinghub.com/c-encapsulation/]]
@@ -119,7 +119,7 @@ Mobil adalah contoh bagus lainnya. Selama Anda tahu cara menggunakan pedal gas d
 
 Anda tidak perlu memahami bagaimana mesin, atau transmisi, atau sistem kelistrikan bekerja untuk mengendarai mobil. Anda juga tidak perlu tahu sifat-sifat spesifik mobil seperti ukuran mesin, tenaga kuda, atau torsi.
 
-====Package====
+====Kategori====
 Dalam pemrograman berorientasi objek, objek yang dirancang dengan baik merangkum data dan fungsionalitasnya dari objek lain. Anda dapat mempelajari lebih lanjut tentang enkapsulasi dalam konsep pemrograman berorientasi objek: Enkapsulasi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png>|http://www.differencebetween.net/technology/software-technology/difference-between-data-hiding-and-data-encapsulation/]]
@@ -140,7 +140,7 @@ Manfaat tambahan dari fungsi setter adalah menyediakan tempat yang nyaman untuk 
 
 Menggunakan fungsi setter, suatu objek dapat berpotensi memvalidasi data sebelum disimpan secara internal, mengurangi kebutuhan untuk lebih lanjut memeriksa data setiap kali digunakan dan memberikan beberapa ukuran konsistensi untuk keadaan internal objek.
 
-====Updating====
+====Parameter====
 Anda sekarang memiliki kemampuan untuk melakukan pekerjaan tambahan ketika salah satu dipanggil. , argumen diperiksa dan metode dipanggil, tetapi sekarang dilakukan secara implisit alih-alih secara eksplisit, menghapus kemungkinan kesalahan pengguna dan menyembunyikan detail implementasi.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260726-286f9f00-236e-11ea-803e-dd9f9ea70882.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
@@ -153,7 +153,7 @@ Anda tahu menggunakan kunci, shifter (dan mungkin kopling), pedal gas dan pedal 
  
 Menyembunyikan kompleksitas mobil dari pengguna memungkinkan siapa saja, bukan hanya mekanik, untuk mengendarai mobil. 
 
-===Realisasi===
+===Eksternal===
 Dengan cara yang sama, menyembunyikan fungsionalitas kompleks objek Anda dari pengguna memungkinkan siapa saja untuk menggunakannya dan menemukan cara untuk menggunakannya kembali di masa depan terlepas dari pengetahuan mereka tentang cara kerja internal.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71263914-8358c480-2375-11ea-9506-8f5563a5a015.png>|https://accu.org/index.php/journals/246]]
@@ -166,7 +166,7 @@ Namun, ada hibrida gas-listrik, motor listrik murni, dan berbagai mesin pembakar
 
 Ini berarti bahwa, meskipun mekanisme yang mendorong perubahan mobil, sistem itu sendiri berfungsi dengan cara yang sama dari perspektif pengguna.
 
-====Branching====
+====Formulasi====
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-version-model-2015-07-15.png width=500>|https://github.com/tdwg/vocab/blob/master/version-model.md]]
 
 [[Implementasi#interaksi|<img src=https://user-images.githubusercontent.com/36441664/72319879-f8988a80-36d2-11ea-9ff1-1143c2b44962.png>]]
@@ -175,7 +175,7 @@ Ini berarti bahwa, meskipun mekanisme yang mendorong perubahan mobil, sistem itu
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
 
-====Manuscript====
+====Komposisi====
 Sesuai ''[[Flowchart#pola|pola]]'' maka [[Tree#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/flowchart/actions]] dari [[Flowchart#metode|instance]] yang [[Flowchart#model|dimodelkan]] pada [[Attribute|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/flowchart.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=1]] dari [[diagram|https://chetabahana.github.io/flowchart]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/flowchart]] di [[Flowchart#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Flowchart.js]] dengan [[konfigurasi|https://github.com/chetabahana/flowchart/blob/gh-pages/package.json]] berikut:
 
 <table>
