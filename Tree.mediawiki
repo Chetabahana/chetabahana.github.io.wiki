@@ -376,6 +376,27 @@ Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bo
                            └── 139+248+114+285+786+157
                            └── 289+329+168+618+198+127
 ```
+Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Programming#interaksi|instantiation]]''.<br><br>
+
+```
+168 = 139 + 29
+618 = 329 + 289
+786 = 168 + 618
+1729 » 7921 = 89²
+
+168 = π(1000) 
+1000 = π(89²)
+         └── 8 x 2 = 16
+         └── 9 x 2 = 18
+                     └── 16 & 18 = 1618
+                     └── 18th prime = 61
+                     └── 168 | 618 = 1618
+                                     └──1618 / 1000 = 1.618
+```
+
+Ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari [[Tree#instance|<code>instance</code>]] hasil interaksi sebelumnya pada diagram lain sehingga sejatinya siap untuk diproses via [[Tree#query|query]]. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>|https://grandstack.io/docs/guide-graphql-schema-design.html]]  
 
 ===Implementasi===
 * [[Magic hexagon|https://en.wikipedia.org/wiki/Magic_hexagon]]
@@ -554,27 +575,6 @@ Hasil akhir
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
   π  |  1     2     3     4     5     6     7     8     9
 ```
-Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Programming#interaksi|instantiation]]''.<br><br>
-
-```
-168 = 139 + 29
-618 = 329 + 289
-786 = 168 + 618
-1729 » 7921 = 89²
-
-168 = π(1000) 
-1000 = π(89²)
-         └── 8 x 2 = 16
-         └── 9 x 2 = 18
-                     └── 16 & 18 = 1618
-                     └── 18th prime = 61
-                     └── 168 | 618 = 1618
-                                     └──1618 / 1000 = 1.618
-```
-
-Ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari [[Tree#instance|<code>instance</code>]] hasil interaksi sebelumnya pada diagram lain sehingga sejatinya siap untuk diproses via [[Tree#query|query]]. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>|https://grandstack.io/docs/guide-graphql-schema-design.html]]  
 
 ====Faktorisasi====
 * [[Window localStorage Property|https://www.w3schools.com/jsref/prop_win_localstorage.asp]]
