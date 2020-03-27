@@ -259,6 +259,16 @@ Dengan demikian sesuai karakter ''Paralel Result'' dari interaksi <code>Fix Outp
 
 
 ===Instantiation===
+* [[Object-oriented JavaScript for beginners|https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71575838-01109300-2b21-11ea-8b9f-8a9b4b2fbcb1.png width=600>|https://www.educative.io/blog/javascript-oop-primer]]
+
+[[<img src=https://res.cloudinary.com/indepth-dev/image/upload/f_auto,fl_lossy,q_auto/local_media/2019/07/tmp1.mp4>|https://indepth.dev/inside-fiber-in-depth-overview-of-the-new-reconciliation-algorithm-in-react/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71042741-30a5bf80-215f-11ea-81b1-09389646930b.gif>|https://github.com/graphql/graphiql]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70920109-9b1e0900-2054-11ea-9c6b-2cecc8193dc9.gif>|https://github.com/APIs-guru/graphql-voyager]]
+
+====Simbolisasi====
 ```
    1     2     3     4     5     6     7     8     9
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
@@ -299,17 +309,34 @@ Hasil akhir
    1     2     3     4     5     6     7     8     9
 ```
 
-====Simbolisasi====
-* [[Object-oriented JavaScript for beginners|https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS]]
-[[<img src=https://user-images.githubusercontent.com/36441664/71575838-01109300-2b21-11ea-8b9f-8a9b4b2fbcb1.png width=600>|https://www.educative.io/blog/javascript-oop-primer]]
-
-[[<img src=https://res.cloudinary.com/indepth-dev/image/upload/f_auto,fl_lossy,q_auto/local_media/2019/07/tmp1.mp4>|https://indepth.dev/inside-fiber-in-depth-overview-of-the-new-reconciliation-algorithm-in-react/]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71042741-30a5bf80-215f-11ea-81b1-09389646930b.gif>|https://github.com/graphql/graphiql]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/70920109-9b1e0900-2054-11ea-9c6b-2cecc8193dc9.gif>|https://github.com/APIs-guru/graphql-voyager]]
-
 ====Interpretasi====
+* [[Window localStorage Property|https://www.w3schools.com/jsref/prop_win_localstorage.asp]]
+* Storing to [[.data()|https://api.jquery.com/data/]] and [[jQuery.data()|https://api.jquery.com/jquery.data/]]
+* [[Storing Objects in HTML5 localStorage|https://stackoverflow.com/questions/2010892/storing-objects-in-html5-localstorage]]
+
+Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Programming#interaksi|instantiation]]''.<br><br>
+
+```
+168 = 139 + 29
+618 = 329 + 289
+786 = 168 + 618
+1729 » 7921 = 89²
+
+168 = π(1000) 
+1000 = π(89²)
+         └── 8 x 2 = 16
+         └── 9 x 2 = 18
+                     └── 16 & 18 = 1618
+                     └── 18th prime = 61
+                     └── 168 | 618 = 1618
+                                     └──1618 / 1000 = 1.618
+```
+
+Ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari [[Tree#instance|<code>instance</code>]] hasil interaksi sebelumnya pada diagram lain sehingga sejatinya siap untuk diproses via [[Tree#query|query]]. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>|https://grandstack.io/docs/guide-graphql-schema-design.html]]  
+
+===Implementasi===
 * [[Pascal’s Triangle: Pythagoreanism|https://pythagoreanism.wordpress.com/]]
 * [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
@@ -376,33 +403,6 @@ Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bo
                            └── 139+248+114+285+786+157
                            └── 289+329+168+618+198+127
 ```
-
-===Implementasi===
-* [[Window localStorage Property|https://www.w3schools.com/jsref/prop_win_localstorage.asp]]
-* Storing to [[.data()|https://api.jquery.com/data/]] and [[jQuery.data()|https://api.jquery.com/jquery.data/]]
-* [[Storing Objects in HTML5 localStorage|https://stackoverflow.com/questions/2010892/storing-objects-in-html5-localstorage]]
-
-Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Programming#interaksi|instantiation]]''.<br><br>
-
-```
-168 = 139 + 29
-618 = 329 + 289
-786 = 168 + 618
-1729 » 7921 = 89²
-
-168 = π(1000) 
-1000 = π(89²)
-         └── 8 x 2 = 16
-         └── 9 x 2 = 18
-                     └── 16 & 18 = 1618
-                     └── 18th prime = 61
-                     └── 168 | 618 = 1618
-                                     └──1618 / 1000 = 1.618
-```
-
-Ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari [[Tree#instance|<code>instance</code>]] hasil interaksi sebelumnya pada diagram lain sehingga sejatinya siap untuk diproses via [[Tree#query|query]]. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>|https://grandstack.io/docs/guide-graphql-schema-design.html]]  
 
 ; Formasi 289
 Berikut generasi ''[[Programming#pola|7:P(142857)]]'' sebagai faktorisasi ''[[Programming#arsitektur|Sub Arsitektur]]'' dengan ''[[Programming#matriks|formasi 2-8-5]]''. Kotak-6 sama dengan kotak-5 maka alur turunan ''[[Track#scope|Sub 1:4:8]]'' disesuaikan dengan turunan ''[[Track#scope|Sub 1:4:6]]''. 
