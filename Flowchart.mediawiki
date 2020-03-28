@@ -17,11 +17,6 @@ Dalam project ini digunakan untuk analisa [[Tipe-Diagram#akurasi|akurasi]] terha
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
-
-====Limit====
-
-* [[OOPs: Encapsulation|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/encapsulation.html]]
-
 Sesuai tujuan dari [[Flowchart#metode|metode]] di atas maka Diagram Flowchart akan berlaku sebagai interface dari ''[[Tipe-Diagram#object|Pola Object]]''. Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encapsulasi]]''.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]  
@@ -30,21 +25,21 @@ Sederhananya, enkapsulasi adalah tentang menyembunyikan kompleksitas. Di dunia n
 
 Misalnya, Anda tidak perlu memahami cara kerja mesin pembakaran internal bertenaga bensin untuk mengendarai mobil. Dengan ekstensi, Anda harus dapat mengendarai mobil yang menggunakan sumber bahan bakar lain atau motor listrik tanpa mengetahui bagaimana masing-masing bekerja
 
+====Limit====
+
+* [[OOPs: Encapsulation|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/encapsulation.html]]
+
 Beberapa prinsip pemrograman berorientasi objek adalah prinsip-prinsip desain kelas.  
 
-Menggunakan kelas yang dirancang dengan baik membantu meningkatkan stabilitas dan pemeliharaan aplikasi Anda. Objek yang dirancang dengan baik hanya memiliki satu tanggung jawab dan dapat digunakan kembali, fleksibel, dan dikemas.
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/71261750-c19fb500-2370-11ea-8e0c-4c665cb77857.png width=500>|https://www.quora.com/What-is-encapsulation-with-simple-example-in-php]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71261750-c19fb500-2370-11ea-8e0c-4c665cb77857.png width=500>|https://www.quora.com/What-is-encapsulation-with-simple-example-in-php]]
+Menggunakan kelas yang dirancang dengan baik membantu meningkatkan stabilitas dan pemeliharaan aplikasi Anda. Objek yang dirancang dengan baik hanya memiliki satu tanggung jawab dan dapat digunakan kembali, fleksibel, dan dikemas.
 
 [[Single responsibility principle|https://en.wikipedia.org/wiki/Single_responsibility_principle]] (SRP) menyatakan bahwa suatu kelas tidak boleh memiliki lebih dari satu tanggung jawab. Jika memang memiliki banyak tanggung jawab, perubahan satu tanggung jawab dapat secara tidak sengaja melanggar tanggung jawab lainnya di kelas.  
 
 Ini dapat menyebabkan efek domino di aplikasi Anda, menyebabkannya melakukan atau memecah dengan cara yang tidak terduga.
 
-====Range====
-
-Saat mendesain objek, ingatlah usabilitas dan fleksibilitas. Anda ingin menulis kelas yang dapat digunakan berulang kali dalam aplikasi Anda, dan mungkin di kelas yang akan datang.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png>|https://www.onlineteachinghub.com/c-encapsulation/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71580479-72594180-2b33-11ea-83f7-69ad5a681a94.png width=600>|http://xahlee.info/comp/oop.html]]
 
 Tanyakan pada diri Anda apakah objek yang Anda rancang dapat digunakan dalam versi aplikasi berikutnya dengan sedikit perubahan. Apakah bisa berfungsi jika aplikasi dikonfigurasi ulang? Bisakah ini bekerja di aplikasi lain?
 
@@ -56,7 +51,11 @@ Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. 
 
 Anda tidak perlu mengetahui detail internal untuk menggunakan objek selama Anda tahu cara menggunakan antarmuka publiknya.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71580479-72594180-2b33-11ea-83f7-69ad5a681a94.png width=600>|http://xahlee.info/comp/oop.html]]
+====Range====
+
+Saat mendesain objek, ingatlah usabilitas dan fleksibilitas. Anda ingin menulis kelas yang dapat digunakan berulang kali dalam aplikasi Anda, dan mungkin di kelas yang akan datang.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png>|https://www.onlineteachinghub.com/c-encapsulation/]]
 
 Pikirkan tentang sakelar lampu. Untuk menyalakan lampu, Anda cukup beralih sakelar. Anda tidak perlu menjadi tukang listrik atau mengerti apa pun tentang listrik untuk mengerjakan sistem listrik di sebuah ruangan. 
 
@@ -64,13 +63,13 @@ Mobil adalah contoh bagus lainnya. Selama Anda tahu cara menggunakan pedal gas d
 
 Anda tidak perlu memahami bagaimana mesin, atau transmisi, atau sistem kelistrikan bekerja untuk mengendarai mobil. Anda juga tidak perlu tahu sifat-sifat spesifik mobil seperti ukuran mesin, tenaga kuda, atau torsi.
 
-===Layout===
-
 Dalam pemrograman berorientasi objek, objek yang dirancang dengan baik merangkum data dan fungsionalitasnya dari objek lain. Anda dapat mempelajari lebih lanjut tentang enkapsulasi dalam konsep pemrograman berorientasi objek: Enkapsulasi.
+
+Di bawah ini adalah tiga versi kelas persegi panjang yang dirancang untuk menggambar persegi panjang. Setiap versi kelas membawanya lebih dekat untuk mencapai tujuan SRP, usabilitas ulang, fleksibilitas, dan enkapsulasi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png>|http://www.differencebetween.net/technology/software-technology/difference-between-data-hiding-and-data-encapsulation/]]
 
-Di bawah ini adalah tiga versi kelas persegi panjang yang dirancang untuk menggambar persegi panjang. Setiap versi kelas membawanya lebih dekat untuk mencapai tujuan SRP, usabilitas ulang, fleksibilitas, dan enkapsulasi.
+===Layout===
 
 Memiliki konsep getter dan setter implisit yang memungkinkan Anda untuk menyembunyikan detail implementasi lebih lanjut dari pengguna saat mengatur atau membaca properti untuk menyegarkan apa yang ditampilkan di layar.
  
@@ -86,6 +85,8 @@ Manfaat tambahan dari fungsi setter adalah menyediakan tempat yang nyaman untuk 
 
 Menggunakan fungsi setter, suatu objek dapat berpotensi memvalidasi data sebelum disimpan secara internal, mengurangi kebutuhan untuk lebih lanjut memeriksa data setiap kali digunakan dan memberikan beberapa ukuran konsistensi untuk keadaan internal objek.
 
+====Chart====
+
 Anda sekarang memiliki kemampuan untuk melakukan pekerjaan tambahan ketika salah satu dipanggil. , argumen diperiksa dan metode dipanggil, tetapi sekarang dilakukan secara implisit alih-alih secara eksplisit, menghapus kemungkinan kesalahan pengguna dan menyembunyikan detail implementasi.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260726-286f9f00-236e-11ea-803e-dd9f9ea70882.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
@@ -98,7 +99,7 @@ Anda tahu menggunakan kunci, shifter (dan mungkin kopling), pedal gas dan pedal 
  
 Menyembunyikan kompleksitas mobil dari pengguna memungkinkan siapa saja, bukan hanya mekanik, untuk mengendarai mobil. 
 
-====Chart====
+====Format====
 
 Dengan cara yang sama, menyembunyikan fungsionalitas kompleks objek Anda dari pengguna memungkinkan siapa saja untuk menggunakannya dan menemukan cara untuk menggunakannya kembali di masa depan terlepas dari pengetahuan mereka tentang cara kerja internal.  
 
@@ -112,9 +113,8 @@ Namun, ada hibrida gas-listrik, motor listrik murni, dan berbagai mesin pembakar
 
 Ini berarti bahwa, meskipun mekanisme yang mendorong perubahan mobil, sistem itu sendiri berfungsi dengan cara yang sama dari perspektif pengguna.
 
-====Format====
 ===Hirarki===
-====Format====
+====Formasi====
 ====Diagram====
 
 ==Metode==
