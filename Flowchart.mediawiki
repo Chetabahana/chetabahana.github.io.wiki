@@ -18,6 +18,34 @@ Dalam project ini digunakan untuk analisa [[Tipe-Diagram#akurasi|akurasi]] terha
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
 ====Scope====
+* [[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/questions/15082/what-does-5-and-3-mean-in-dna-and-rna-strands]]
+* [[What does prime stands for 5'-3' in DNA? What is the purpose of using a dash ( ' )?|https://www.quora.com/What-does-prime-stands-for-5-3-in-DNA-What-is-the-purpose-of-using-a-dash-What-does-this-dash-represent]]
+
+Kita sudah bahas ''[[Programming#struktur|tentang struktur]]'' dimana kita dapatkan jumlah ''[[3|tiga (3)]]'' deret angka setelah kotak batas adalah ''[[71|tujuhpuluh satu (71)]]''.<br><br>
+
+'''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
+'''''∑ X<sub>19</sub>(1!, 30!, 40!) = 3, 4, 3 » 343 = 7 x 7 x 7'''''
+
+Kita coba korelasikan ''[[3|tiga (3)]]'' deret angka ini lebih lanjut dengan ''[[27#khusus|sistem 3’-5’]]'' pada sel DNA. 
+
+Angka ''[[71|tujuhpuluh satu (71)]]'' adalah bilangan prima. Tapi bukan sembarang  prima, dia termasuk ''[[bilangan prima kembar|https://id.wikipedia.org/wiki/Prima_kembar]]'' karena berpasangan dengan angka ''[[73|tujuhpuluh tiga (73)]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73700949-a3242c00-471a-11ea-92b0-2aef6fc8514a.png width=400>|https://www.w3resource.com/java-exercises/method/java-method-exercise-16.php]]
+
+Jadi seharusnya dia mengandung arti tertentu.<br>
+
+Lalu bagaimana cara interpretasi-kan angka ini? 
+
+Pada metoda 19 kotak saya bisa berpijak kepada ''[[peta composite & prime|https://github.com/chetabahana/chetabahana.github.io/wiki/12#khusus]]'', pada tahap ini apa boleh buat kita harus melakukannya sendiri.
+
+Berikut ini cara saya menyikapi angka ini:
+# Dengan mengambil algoritma ''[[3|tiga (3)]]'' dan ''[[5|lima (5)]]'' pada sel ''DNA'' maka ketiga kotak ini adalah pangkal atau kunci dari sistem deret kedua.
+# Posisi ''[[3|tiga (3)]]'' dengan jumlah ''[[71|tujuhpuluh satu (71)]]'' ini ada tepat setelah batas kotak, dengan demikian dia merepresentasikan posisi awal dari sistem.
+# Dia merupakan cerminan terhadap angka ''[[10|sepuluh (10)]]'' yang ada di posisi kotak ''[[18|delapanbelas (18)]]''. Jadi dia ada hubungannya dengan ''golden ratio''.
+# Jika kita kalikan angka ''[[10|sepuluh (10)]]'' dengan ''golden ratio'' maka kita dapatkan angka ''16,18''. Kita ambil angka tengahnya yaitu ''[[17|tujuhbelas (17)]]''.
+# Baik ''[[17|tujuhbelas (17)]]'' maupun ''[[71|tujuhpuluh satu (71)]]'' keduanya bilangan prima. Jika dijumlahkan muncul angka ''[[88|delapanpuluh delapan (88)]]'' yang mengisyaratkan cerminan angka.
+# Jadi cermin antara ''[[1|satu (1)]]'' dengan '''''[[87|delapanpuluh tujuh (87)]]''''' dan pada titik tengah yaitu '''''[[44|empatpuluh empat (44)]]''''' antara ''[[1|satu (1)]]'' dengan ''[[43|empatpuluh tiga (43)]]''.
+# Karena kita ada di sistem ''[[Track#konfigurasi|1000]]'' maka kita gabungkan ''[[17|tujuhbelas (17)]]'' dengan angka ''[[71|tujuhpuluh satu (71)]]'' akan kita dapatkan angka ''[[29#khusus|1771]]''. 
 
 ====Extend====
 
