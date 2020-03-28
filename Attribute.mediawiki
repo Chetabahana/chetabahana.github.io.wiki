@@ -319,28 +319,7 @@ Dimana yang setiap bagian ini akan mempunyai bobot:
 
 Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''. Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
-
 ====Package====
-====Updating====
-Antara turunan dari sub ''7:P(142857)'', ''8:Primes(157248)'' dan ''6:Primes(124875)'' perlu kita atur supaya alur dari sub disesuaikan sesuai dengan ''formasi-19'' jika kotak ''[[bekarakter|https://www.mediawiki.org/wiki/Help:Formatting#Inserting_symbols]]'' sama.
-
-```                                                  
-|        168 (Artifacts)        |        329 (Model)          |        289 (Attribute)       |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| ° |ΔΔΔΔ  ΦΦ   •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
-
-Note:
-• = Init
-¤ = Terms
-Φ = Mirror
-Δ = Modulus
-```
-
-===Realisasi===
 ; [[Programming|Formasi 1729]]
 
 Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#implementasi|sub programming]]''. Setiap bahasan tentang angka ''[[Programming#implementasi|1729]]'' kita arahkan kesini:<br><br>
@@ -420,6 +399,27 @@ Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Programming#konfigur
 └> 3:4:8 --- Penelusuran ΦΦ ... 678
    3:4:9 --- Implementasi ¤¤¤¤ ... 1729
 ```
+
+====Updating====
+Antara turunan dari sub ''7:P(142857)'', ''8:Primes(157248)'' dan ''6:Primes(124875)'' perlu kita atur supaya alur dari sub disesuaikan sesuai dengan ''formasi-19'' jika kotak ''[[bekarakter|https://www.mediawiki.org/wiki/Help:Formatting#Inserting_symbols]]'' sama.
+
+```                                                  
+|        168 (Artifacts)        |        329 (Model)          |        289 (Attribute)       |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ   •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
+
+===Realisasi===
 
 ====Branching====
 ; [[Attribute|Formasi 289]]
