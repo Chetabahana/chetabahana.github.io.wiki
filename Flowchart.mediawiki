@@ -11,9 +11,9 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Demo: [[Test Page|https://chetabahana.github.io/flowchart]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
 ===Model===
-[[Flowchart|https://en.wikipedia.org/wiki/Flowchart]] adalah diagram yang umum digunakan untuk menggambar aliran suatu  proses. Dalam project ini digunakan untuk analisa [[Tipe-Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[Tipe-Diagram#object|Object]]'' yang merupakan perwujudan ''[[Tipe-Diagram#class|Class]]'' hasil proses penelusuran via ''[[Tipe-Diagram#metode-oops|Metode OOP]]''.
+[[Flowchart|https://en.wikipedia.org/wiki/Flowchart]] adalah diagram yang umum digunakan untuk menggambar aliran suatu  proses. 
 
-Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] dari Diagram Flowchart berikut dengan [[Flowchart#instantiation|instantiation]] dan [[Flowchart#implementasi|implementasinya]]. 
+Dalam project ini digunakan untuk analisa [[Tipe-Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[Tipe-Diagram#object|Object]]'' yang merupakan perwujudan ''[[Tipe-Diagram#class|Class]]'' hasil proses penelusuran via ''[[Tipe-Diagram#metode-oops|Metode OOP]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
@@ -21,7 +21,10 @@ Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] 
 ====Limit====
 
 * [[OOPs: Encapsulation|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/encapsulation.html]]
-Sesuai tujuan dari [[Flowchart#metode|metode]] di atas maka Diagram Flowchart akan berlaku sebagai interface dari ''[[Tipe-Diagram#object|Pola Object]]''. Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encapsulasi]]''.  
+
+Sesuai tujuan dari [[Flowchart#metode|metode]] di atas maka Diagram Flowchart akan berlaku sebagai interface dari ''[[Tipe-Diagram#object|Pola Object]]''. 
+
+Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encapsulasi]]''.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]  
 
@@ -51,7 +54,9 @@ Anda akan dapat menjawab ya untuk setidaknya salah satu dari pertanyaan ini jika
 
 Ketika Anda mulai menggunakan prinsip penyesuaian melalui pewarisan, objek Anda dapat mencapai tingkat usabilitas yang lebih tinggi.
 
-Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Mereka memiliki antarmuka publik yang memungkinkan Anda untuk berhasil menggunakan objek tanpa mengetahui apa pun tentang cara kerjanya. Anda tidak perlu mengetahui detail internal untuk menggunakan objek selama Anda tahu cara menggunakan antarmuka publiknya.
+Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Mereka memiliki antarmuka publik yang memungkinkan Anda untuk berhasil menggunakan objek tanpa mengetahui apa pun tentang cara kerjanya. 
+
+Anda tidak perlu mengetahui detail internal untuk menggunakan objek selama Anda tahu cara menggunakan antarmuka publiknya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71580479-72594180-2b33-11ea-83f7-69ad5a681a94.png width=600>|http://xahlee.info/comp/oop.html]]
 
@@ -115,6 +120,8 @@ Ini berarti bahwa, meskipun mekanisme yang mendorong perubahan mobil, sistem itu
 ====Diagram====
 
 ==Metode==
+
+Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] dari Diagram Flowchart berikut dengan [[Flowchart#instantiation|instantiation]] dan [[Flowchart#implementasi|implementasinya]]. 
 
 ===Proses===
 
