@@ -185,85 +185,6 @@ Dimana yang setiap bagian ini akan mempunyai bobot:
 
 Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''. Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
-; [[Programming|Formasi 1729]]
-
-Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#implementasi|sub programming]]''. Setiap bahasan tentang angka ''[[Programming#implementasi|1729]]'' kita arahkan kesini:<br><br>
-
-```
-1:1:0 - Arsitektur ... 289 
-1:2:1 -- Skema ... 7:Primes(142857)
-1:2:2 --- Pola ... 
-1:3:3 --- Node ... 
-1:3:4 -- Konsep ... 8:Primes(157248)
-1:3:5 --- Logics ... 
-1:4:6 --- Pattern ... 
-1:4:7 -- Korelasi ... 6:Primes(124875)
-1:4:8 --- Delivery ... 
-1:4:9 --- Realisasi ... 
-
-2:1:0 - Konfigurasi ... 168
-2:2:1 -- Struktur ... 
-2:2:2 --- Model ... 139 
-2:3:3 --- Hirarki ... 248 
-2:3:4 -- Metode ... 
-2:3:5 --- Proses ... 114
-2:4:6 --- Matriks ... 285 
-2:4:7 -- Interaksi ... 
-2:4:8 --- Internal ... 786 
-2:4:9 --- Eksternal ... 157
-
-3:1:0 - Pengembangan ... 329
-3:2:1 -- Target ... 618 
-3:2:2 --- Susunan ... 
-3:3:3 --- Resolusi ... 
-3:3:4 -- Validasi ... 198
-3:3:5 --- Regenerasi ...
-3:4:6 --- Assessment ... 
-3:4:7 -- Algoritma ... 127
-3:4:8 --- Penelusuran ... 
-3:4:9 --- Implementasi ... 1729
-                           └── 139+248+114+285+786+157
-                           └── 289+329+168+618+198+127
-```
-
-Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Programming#konfigurasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':
-
-'''''X<sub>198</sub> = 876 - 678 = 198'''''
-
-```
-   1:1:0 - Arsitektur ... 289 (Attribute) 
-   1:2:1 -- Skema 7:√ ... 7:Primes(142857) 
-   1:2:2 --- Pola • ... 139
-   1:3:3 --- Node ΔΔ ... 248
-   1:3:4 -- Konsep 8:Φ ... 8:Primes(157248)
-   1:3:5 --- Logics ΦΦΦ ... 114
-   1:4:6 --- Pattern Φ ... 285
-   1:4:7 -- Korelasi 6:Δ ... 6:Primes(124875)
-   1:4:8 --- Delivery ¤¤ ... 157  <---------- ¤
-┌  1:4:9 --- Realisasi ΦΦ ... 786             |
-|                                             |
-|  2:1:0 - Konfigurasi ... 168 (Artifacts)    |
-|  2:2:1 -- Struktur ... 6:Δ                  |
-|  2:2:2 --- Model ΔΔΔΔ ... 139 (Flowchart)   |
-|  2:3:3 --- Hirarki ΦΦ ... 248 (Sequence)    |
-|  2:3:4 -- Metode ... 5:π                    |
-|  2:3:5 --- Proses • ... 114 (Grammar)       |
-|  2:4:6 --- Matriks ΔΔ ... 285 (Channel)     |
-|  2:4:7 -- Interaksi ... 6:Δ                 |
-|  2:4:8 --- Internal ΔΔ ... 786 (Route)      |
-|  2:4:9 --- Eksternal ¤ ... 157 (Tree) –---- ¤
-|
-|  3:1:0 - Pengembangan ... 329 (Method)
-|  3:2:1 -- Target 6:Δ ... 198 (Model)
-|  3:2:2 --- Susunan • ... 114
-|  3:3:3 --- Resolusi ΔΔ ... 285
-|  3:3:4 -- Validasi 7:√ ... 618 (Track)
-|  3:3:5 --- Regenerasi ΦΦΦ ... 157
-|  3:4:6 --- Assessment Φ ... 248
-|  3:4:7 -- Algoritma 6:Δ ... 127 (Trace)
-└> 3:4:8 --- Penelusuran ΦΦ ... 678
-   3:4:9 --- Implementasi ¤¤¤¤ ... 1729
-```
 
 ===Form===
 * [[Magic hexagon|https://en.wikipedia.org/wiki/Magic_hexagon]]
@@ -419,6 +340,85 @@ Rn Rm P+ P P++P-
 ====Package====
 ====Updating====
 ===Realisasi===
+; [[Programming|Formasi 1729]]
+
+Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#implementasi|sub programming]]''. Setiap bahasan tentang angka ''[[Programming#implementasi|1729]]'' kita arahkan kesini:<br><br>
+
+```
+1:1:0 - Arsitektur ... 289 
+1:2:1 -- Skema ... 7:Primes(142857)
+1:2:2 --- Pola ... 
+1:3:3 --- Node ... 
+1:3:4 -- Konsep ... 8:Primes(157248)
+1:3:5 --- Logics ... 
+1:4:6 --- Pattern ... 
+1:4:7 -- Korelasi ... 6:Primes(124875)
+1:4:8 --- Delivery ... 
+1:4:9 --- Realisasi ... 
+
+2:1:0 - Konfigurasi ... 168
+2:2:1 -- Struktur ... 
+2:2:2 --- Model ... 139 
+2:3:3 --- Hirarki ... 248 
+2:3:4 -- Metode ... 
+2:3:5 --- Proses ... 114
+2:4:6 --- Matriks ... 285 
+2:4:7 -- Interaksi ... 
+2:4:8 --- Internal ... 786 
+2:4:9 --- Eksternal ... 157
+
+3:1:0 - Pengembangan ... 329
+3:2:1 -- Target ... 618 
+3:2:2 --- Susunan ... 
+3:3:3 --- Resolusi ... 
+3:3:4 -- Validasi ... 198
+3:3:5 --- Regenerasi ...
+3:4:6 --- Assessment ... 
+3:4:7 -- Algoritma ... 127
+3:4:8 --- Penelusuran ... 
+3:4:9 --- Implementasi ... 1729
+                           └── 139+248+114+285+786+157
+                           └── 289+329+168+618+198+127
+```
+
+Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Programming#konfigurasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':
+
+'''''X<sub>198</sub> = 876 - 678 = 198'''''
+
+```
+   1:1:0 - Arsitektur ... 289 (Attribute) 
+   1:2:1 -- Skema 7:√ ... 7:Primes(142857) 
+   1:2:2 --- Pola • ... 139
+   1:3:3 --- Node ΔΔ ... 248
+   1:3:4 -- Konsep 8:Φ ... 8:Primes(157248)
+   1:3:5 --- Logics ΦΦΦ ... 114
+   1:4:6 --- Pattern Φ ... 285
+   1:4:7 -- Korelasi 6:Δ ... 6:Primes(124875)
+   1:4:8 --- Delivery ¤¤ ... 157  <---------- ¤
+┌  1:4:9 --- Realisasi ΦΦ ... 786             |
+|                                             |
+|  2:1:0 - Konfigurasi ... 168 (Artifacts)    |
+|  2:2:1 -- Struktur ... 6:Δ                  |
+|  2:2:2 --- Model ΔΔΔΔ ... 139 (Flowchart)   |
+|  2:3:3 --- Hirarki ΦΦ ... 248 (Sequence)    |
+|  2:3:4 -- Metode ... 5:π                    |
+|  2:3:5 --- Proses • ... 114 (Grammar)       |
+|  2:4:6 --- Matriks ΔΔ ... 285 (Channel)     |
+|  2:4:7 -- Interaksi ... 6:Δ                 |
+|  2:4:8 --- Internal ΔΔ ... 786 (Route)      |
+|  2:4:9 --- Eksternal ¤ ... 157 (Tree) –---- ¤
+|
+|  3:1:0 - Pengembangan ... 329 (Method)
+|  3:2:1 -- Target 6:Δ ... 198 (Model)
+|  3:2:2 --- Susunan • ... 114
+|  3:3:3 --- Resolusi ΔΔ ... 285
+|  3:3:4 -- Validasi 7:√ ... 618 (Track)
+|  3:3:5 --- Regenerasi ΦΦΦ ... 157
+|  3:4:6 --- Assessment Φ ... 248
+|  3:4:7 -- Algoritma 6:Δ ... 127 (Trace)
+└> 3:4:8 --- Penelusuran ΦΦ ... 678
+   3:4:9 --- Implementasi ¤¤¤¤ ... 1729
+```
 
 ====Branching====
 ; [[Attribute|Formasi 289]]
