@@ -19,11 +19,7 @@ Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] 
 
 
 ====Limit====
-====Range====
 
-===Layout===
-====Chart====
-====Format====
 * [[OOPs: Encapsulation|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/encapsulation.html]]
 Sesuai tujuan dari [[Flowchart#metode|metode]] di atas maka Diagram Flowchart akan berlaku sebagai interface dari ''[[Tipe-Diagram#object|Pola Object]]''. Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encapsulasi]]''.  
 
@@ -43,7 +39,8 @@ Menggunakan kelas yang dirancang dengan baik membantu meningkatkan stabilitas da
 
 Ini dapat menyebabkan efek domino di aplikasi Anda, menyebabkannya melakukan atau memecah dengan cara yang tidak terduga.
 
-===Hirarki===
+====Range====
+
 Saat mendesain objek, ingatlah usabilitas dan fleksibilitas. Anda ingin menulis kelas yang dapat digunakan berulang kali dalam aplikasi Anda, dan mungkin di kelas yang akan datang.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png>|https://www.onlineteachinghub.com/c-encapsulation/]]
@@ -64,7 +61,8 @@ Mobil adalah contoh bagus lainnya. Selama Anda tahu cara menggunakan pedal gas d
 
 Anda tidak perlu memahami bagaimana mesin, atau transmisi, atau sistem kelistrikan bekerja untuk mengendarai mobil. Anda juga tidak perlu tahu sifat-sifat spesifik mobil seperti ukuran mesin, tenaga kuda, atau torsi.
 
-====Format====
+===Layout===
+
 Dalam pemrograman berorientasi objek, objek yang dirancang dengan baik merangkum data dan fungsionalitasnya dari objek lain. Anda dapat mempelajari lebih lanjut tentang enkapsulasi dalam konsep pemrograman berorientasi objek: Enkapsulasi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png>|http://www.differencebetween.net/technology/software-technology/difference-between-data-hiding-and-data-encapsulation/]]
@@ -97,7 +95,8 @@ Anda tahu menggunakan kunci, shifter (dan mungkin kopling), pedal gas dan pedal 
  
 Menyembunyikan kompleksitas mobil dari pengguna memungkinkan siapa saja, bukan hanya mekanik, untuk mengendarai mobil. 
 
-====Diagram====
+====Chart====
+
 Dengan cara yang sama, menyembunyikan fungsionalitas kompleks objek Anda dari pengguna memungkinkan siapa saja untuk menggunakannya dan menemukan cara untuk menggunakannya kembali di masa depan terlepas dari pengetahuan mereka tentang cara kerja internal.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71263914-8358c480-2375-11ea-9506-8f5563a5a015.png>|https://accu.org/index.php/journals/246]]
@@ -109,6 +108,11 @@ Metode kedua adalah menyembunyikan kompleksitas adalah untuk mengelola perubahan
 Namun, ada hibrida gas-listrik, motor listrik murni, dan berbagai mesin pembakaran internal yang menggunakan bahan bakar alternatif. Masing-masing tipe mesin memiliki mekanisme internal yang berbeda namun kami dapat menggerakkan masing-masing karena kompleksitasnya telah disembunyikan.  
 
 Ini berarti bahwa, meskipun mekanisme yang mendorong perubahan mobil, sistem itu sendiri berfungsi dengan cara yang sama dari perspektif pengguna.
+
+====Format====
+===Hirarki===
+====Format====
+====Diagram====
 
 ==Metode==
 
