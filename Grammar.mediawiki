@@ -530,7 +530,7 @@ Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Grammar#struk
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71640783-4cfb3d80-2cc3-11ea-8a96-eedd88d49d03.png width=600>|https://helloacm.com/model-view-controller-explained-in-c/]]
 
-===Implementasi===
+===Eksternal===
 * [[Cisco’s Data Center Architecture|http://ciscorouterswitch.over-blog.com/2018/04/cisco-s-data-center-architecture.html]]
 * [[An SDN Focused Approach for Energy Aware Traffic Engineering in Data Centers|https://www.mdpi.com/1424-8220/19/18/3980/htm]]
 Berikut ini bagan yang akan digunakan untuk ''[[visualisasi|https://chetabahana.github.io/channel/samples/entityRelationship.html]]'' hubungan antar kelas.  
@@ -543,7 +543,7 @@ Pada bagan  ini, Kelas dasar adalah ''[[form|https://github.com/chetabahana/chet
 
 Disini ''form1,2,3'' merupakan kelas baru yang secara berurut memiliki karakteristik ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'' dan ''[[Grammar#syntax|Syntax]]'' yang diwariskan dari ''[[Channel#prinsip|Prinsip Polimorfism]]'' pada ''[[Grammar|Diagram Grammar]]''. Sedangkan ''model1,2,3,4'' adalah pemisahan [[Tipe-Diagram#class|class]] terhadap bentuk (''[[model|https://en.wikipedia.org/wiki/Conceptual_model]]'') dari ''[[property|https://en.wikipedia.org/wiki/Property_(programming)]]'' dan ''[[method|https://en.wikipedia.org/wiki/Method_(computer_programming)]]'' yang dimilikinya. 
 
-====Faktorisasi====
+====Formulasi====
 * [[Twin Prime Distribution Algorithms and Symmetries|https://www.primesdemystified.com/twinprimes.html]]
 Bagan di bawah ini menjelaskan ''[[Channel#implementasi|fungsionalitas]]'' setiap peran, bagaimana peran tersebut ''[[Route#implementasi|dipetakan]]'' ke topologi fisik yang diperlukan untuk manajemen solusi, integrasi nirkabel, dan aplikasi kebijakan. Model ini dipilih karena umumnya lebih mewakili tren dan ''[[Tree#collections|relevansi penyebaran]]''.
 
@@ -582,7 +582,7 @@ Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.
 │   └── model6.md
 └── tree.md
 ```
-====Identifikasi====
+====Komposisi====
 Sesuai ''[[Grammar#pola|pola]]'' maka [[Sequence#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/grammar/actions]] dari [[Sequence#Instantiate|instance]] yang [[Grammar#visual-abstraction|dimodelkan]] pada [[Method|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/grammar.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=3]] dari [[diagram|https://chetabahana.github.io/grammar/playground/]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]] di [[Grammar#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Grammar.js]] dengan [[konfigurasi|https://github.com/chetabahana/grammar/blob/gh-pages/package.json]] berikut:
 
 <table>
