@@ -1,7 +1,7 @@
 ''Diagram Grammar'' adalah interface ''[[Channel|Diagram Channel]]'' yang merupakan pewarisan dari ''[[Sequence|Diagram Sequence]]'', dimana ''Diagram Sequence'' adalah pewarisan dari ''[[Flowchart|Diagram Flowchart]]''.
 
 __TOC__
-==Target==
+==Struktur==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.IIcom/chetabahana/grammar]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/grammar/wiki]] terkait.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>|https://sap.github.io/chevrotain/diagrams_samples/json.html]]
@@ -14,7 +14,7 @@ Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png>|https://tomassetti.me/parsing-in-javascript/]]
 
-===Events===
+===Model===
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Grammar mengacu ke ''[[Sequence|Diagram Sequence]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki 3 (tiga) turunan: ''[[Grammar#lexer|Lexer]]'', ''[[Grammar#parser|Parser]]'', dan ''[[Grammar#visual-abstraction|Syntax Tree]]''
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Grammar#identifikasi|20 pewarisan]]''
@@ -25,7 +25,7 @@ Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71579452-2f956a80-2b2f-11ea-9b02-f86b92a4af1a.png width=800>|https://www.upwork.com/hiring/development/object-oriented-programming/]]
 
-====Query====
+====Limit====
 * [[ Abstraction Introduction to jQuery Syntax|https://www.slideshare.net/bobrenjc93/lesson-203-18-sep131500ay]]
 
 Ketika mengenkapsulasi maka implementasi ke ''[[Sequence|Diagram Sequence]]'' hanya menunjukkan urutan dan definisi dari [[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]], berarti konsep nya adalah menyembunyikan detail.  
@@ -36,22 +36,22 @@ Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram
 
 Untuk mengatur [[Grammar#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Grammar ini dilakukan [[Grammar#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#abstraction|Pola Abstraction]]''. 
 
-====Result====
-
 Abstraksi adalah konsep pemindahan fokus dari detail dan implementasi konkret ke operasi yang tersedia sehingga membuat ''[[struktur pemrograman|https://en.wikipedia.org/wiki/Software_architecture]]'' lebih sederhana dan lebih abstrak.
 
 Contoh pada ''Diagram Grammar'' sebenarnya ''[[Tipe-Diagram#abstraction|penelusuran]]'' dilakukan menggunakan detail dari ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. Informasi ini ditunjukkan (tidak disembunyikan), tetapi ''[[Grammar#jalankan-parser|dikemas]]'' dan ''[[Grammar#visual-abstraction|diperlihatkan secara Abstrak]]'' dengan menggunakan diagram.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71648180-c599e280-2d33-11ea-94e0-9a8552c72bd7.png width=400>|https://pdfs.semanticscholar.org/1138/2d506fe9065ffc456b0e7aaf4bd4a52315c3.pdf]]
 
-===Instance===
+====Range====
+
 * [[Implementation Languages: ECMAScript, TypeScript, CoffeeScript |https://github.com/SAP/chevrotain/tree/master/examples/implementation_languages#implementation-languages-examples]]  
 
 Bahasa terbagi menjadi dua jenis yaitu ''[[Bahasa Natural|https://en.wikipedia.org/wiki/Natural_language]]'' dan ''[[Bahasa Formal|https://en.wikipedia.org/wiki/Formal_language]]''. Secara [[Tipe-Diagram#terminologi|terminologi]], ''bahasa formal'' dapat diuraikan dengan suatu prosedur berupa aturan ([[metalanguage|https://en.wikipedia.org/wiki/Metalanguage]]) yang terdiri dari dua bagian yang disebut dengan ''[[context-free languages|https://en.wikipedia.org/wiki/Context-free_language]]'' and ''[[regular languages|https://en.wikipedia.org/wiki/Regular_language]]''.   
 
 <br>Produk dari prosedur ini disebut dengan Tata bahasa (''[[Grammar|https://en.wikipedia.org/wiki/Grammar]]''). Dalam ''[[Bahasa Pemrograman|https://en.wikipedia.org/wiki/Programming_language]]'' produk dari prosedur ini disebut dengan ''[[Syntax|https://en.wikipedia.org/wiki/Syntax]]''. Sedangkan aturannya disebut ''[[Metasyntax|https://en.wikipedia.org/wiki/Metasyntax]]''.    
 
-====Object====
+===Layout===
+
 * [[Supported EBNF Grammar|https://github.com/rdking/chevrotain-ebnf#supported-ebnf-grammar]]  
 
 Tata bahasa (Grammar) adalah seperangkat aturan untuk dalam menata kata dalam bahasa formal.  
@@ -100,20 +100,24 @@ ws = { "\t" | " " };
 ; VRML Loader
 : [[VRML|https://en.wikipedia.org/wiki/VRML]] (Virtual Reality Modeling Language, diucapkan vermal atau dengan inisialnya, awalnya — sebelum 1995 — dikenal sebagai Virtual Reality Markup Language) adalah format file standar untuk mewakili [[grafik vektor|https://en.wikipedia.org/wiki/Vector_graphics]] interaktif [[3-dimensi (3D)|https://en.wikipedia.org/wiki/3-D_computer_graphics]], yang dirancang khusus dengan World Wide Web. Saat ini VRML akan digantikan oleh [[X3D|https://en.wikipedia.org/wiki/X3D]].
 
-====Classess====
+====Chart====
+
 * [[ES - ECMAScript|https://en.wikipedia.org/wiki/ECMAScript]] & [[ES2015+ cheatsheet|https://devhints.io/es6]]
 * [[Node.js - ES server applications and services|https://en.wikipedia.org/wiki/Node.js]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71636011-18ed3180-2c5d-11ea-9cf8-e126885df92a.png width=400>|https://www.researchgate.net/publication/329374090_Solon_A_Holistic_Approach_for_Modelling_Managing_and_Mining_Legal_Sources]]
 
-===Resolusi===
+====Format====
+
 * [[Tutorial runnable source code|https://github.com/SAP/chevrotain/tree/master/examples/tutorial#tutorial-runnable-source-code]]
 
 ```sql
 SELECT column1 FROM table2
 SELECT name, age FROM persons WHERE age > 10
 ```
-====Syntax====
+
+===Hirarki===
+
 * [[Custom Token Patterns|https://sap.github.io/chevrotain/docs/guide/custom_token_patterns.html]]
 ```sql
 const createToken = chevrotain.createToken
@@ -136,8 +140,8 @@ const Where = createToken({
 })
 
 ```
+====Formasi====
 
-====Parsers====
 ```js
 // note we are placing WhiteSpace first as it is very common thus it will speed up the lexer.
 let allTokens = [
@@ -158,6 +162,8 @@ let SelectLexer = new Lexer(allTokens)
 let inputText = "SELECT column1 FROM table2"
 let lexingResult = SelectLexer.tokenize(inputText)
 ```
+
+====Diagram====
 
 ==Metode==
 ===Proses===
