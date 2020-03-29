@@ -18,6 +18,14 @@ Dalam project ini digunakan untuk analisa [[Tipe-Diagram#akurasi|akurasi]] terha
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
 ====Scope====
+Sesuai tujuan dari [[Flowchart#metode|metode]] di atas maka Diagram Flowchart akan berlaku sebagai interface dari ''[[Tipe-Diagram#object|Pola Object]]''. Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encapsulasi]]''.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]  
+
+Sederhananya, enkapsulasi adalah tentang menyembunyikan kompleksitas. Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Anda tidak perlu mengetahui detail internal untuk menggunakan objek.  
+
+Misalnya, Anda tidak perlu memahami cara kerja mesin pembakaran internal bertenaga bensin untuk mengendarai mobil. Dengan ekstensi, Anda harus dapat mengendarai mobil yang menggunakan sumber bahan bakar lain atau motor listrik tanpa mengetahui bagaimana masing-masing bekerja
+
 ====Extend====
 * [[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/questions/15082/what-does-5-and-3-mean-in-dna-and-rna-strands]]
 * [[What does prime stands for 5'-3' in DNA? What is the purpose of using a dash ( ' )?|https://www.quora.com/What-does-prime-stands-for-5-3-in-DNA-What-is-the-purpose-of-using-a-dash-What-does-this-dash-represent]]
@@ -593,13 +601,6 @@ Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] 
 
 ===Proses===
 
-Sesuai tujuan dari [[Flowchart#metode|metode]] di atas maka Diagram Flowchart akan berlaku sebagai interface dari ''[[Tipe-Diagram#object|Pola Object]]''. Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encapsulasi]]''.  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]  
-
-Sederhananya, enkapsulasi adalah tentang menyembunyikan kompleksitas. Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Anda tidak perlu mengetahui detail internal untuk menggunakan objek.  
-
-Misalnya, Anda tidak perlu memahami cara kerja mesin pembakaran internal bertenaga bensin untuk mengendarai mobil. Dengan ekstensi, Anda harus dapat mengendarai mobil yang menggunakan sumber bahan bakar lain atau motor listrik tanpa mengetahui bagaimana masing-masing bekerja
 
 ====Scope====
 
