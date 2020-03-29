@@ -268,7 +268,7 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 Disini Anda bisa melihat bahwa angka ''[[4|empat (4)]]'' disebar dalam bentuk sebagai segitiga yang pada proses di atas ini dibentuk secara keseluruhan dengan ''[[Method#korelasi|formasi 1-1-4]]''.
 
 Sampai disini kita sudah menentukan metoda untuk kunci ketiga yaitu '''''[[114]]'''''.
-
+====Scope====
 Pada ''Sistem DNA'' konfigurasi ini dapat ditunjukkan dengan proses dari bangun [[strukturnya|https://en.wikipedia.org/wiki/Nucleic_acid_double_helix]] sendiri.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png>|http://wanenoor.blogspot.com/2011/11/sentral-dogma-biologi-pengertian-gen.html#.XlsKdiH7Tcc]]
@@ -304,8 +304,13 @@ Sugar (red):
 Sistem (center layers hexagon):
 114 = 6 + 48 + 60
 ```
-====Scope====
+
 ====Extend====
+===Synergy===
+====Simetri====
+====Typical====
+
+===Matriks===
 
 * [[CONSUME|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#consume]] - ambil Token.
 * [[SUBRULE|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#subrule]]  - referensi ke aturan lain.
@@ -334,7 +339,8 @@ $.RULE("selectStatement", () => {
     })
 })
 ```
-===Susunan===
+
+====Layout====
 ```js
 const { CstParser } = require("chevrotain")
 const allTokens = [
@@ -367,19 +373,19 @@ class SelectParser extends CstParser {
     }
 }
 ```
-====Viewers====
+
 Output akan berupa visual abstrak yang dikenal dengan istilah [[Abstract syntax tree (AST)|https://en.wikipedia.org/wiki/Abstract_syntax_tree]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69475251-72ac4180-0dfd-11ea-9805-7a5ecdb839a5.png>|https://chetabahana.github.io/grammar/playground/]]
 
 Dalam ilmu komputer, Abstract syntax tree (AST), atau hanya syntax tree, adalah [[representasi pohon|https://en.wikipedia.org/wiki/Parse_tree]] dari struktur ''[[sintaksis abstrak|https://en.wikipedia.org/wiki/Abstract_syntax]]'' dari [[kode sumber|https://en.wikipedia.org/wiki/Source_code]] yang ditulis dalam [[Grammar#language|bahasa pemrograman]]. Setiap simpul pohon menunjukkan konstruksi yang terjadi dalam kode sumber.
 
-====Piramida====
+====Dimensi====
+
 * [[Translator notasi algoritmik untuk pengajaran pemrograman-dasar|https://docplayer.info/29818215-Translator-notasi-algoritmik-untuk-pengajaran-pemrograman-dasar.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71577336-51d6ba80-2b26-11ea-9362-ed0d169dc2e2.png width=800>|https://openjfx.io/]]
 
-===Integrasi===
 GAST (Grammar AST) data structure:
 
 * [[Rule|https://sap.github.io/chevrotain/documentation/6_5_0/classes/rule.html]]
@@ -392,13 +398,6 @@ GAST (Grammar AST) data structure:
 * [[RepetitionMandatory|https://sap.github.io/chevrotain/documentation/6_5_0/classes/repetitionmandatory.html]]
 * [[RepetitionMandatoryWithSeparator|https://sap.github.io/chevrotain/documentation/6_5_0/classes/repetitionmandatorywithseparator.html]]
 * [[Flat (sequence)|https://sap.github.io/chevrotain/documentation/6_5_0/classes/flat.html]]
-
-====Delegasi====
-====Pewarisan====
-===Regenerasi===
-
-====Replikasi====
-====Duplikasi====
 
 ==Interaksi==
 * [[resolveGrammar|https://sap.github.io/chevrotain/documentation/6_5_0/globals.html#resolvegrammar]]
