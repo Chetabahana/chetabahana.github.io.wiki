@@ -159,8 +159,8 @@ let inputText = "SELECT column1 FROM table2"
 let lexingResult = SelectLexer.tokenize(inputText)
 ```
 
-
-==Validasi==
+==Metode==
+===Proses===
 * [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
 * [[Pythagorean Right-Angled Triangles|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
 
@@ -298,6 +298,8 @@ Sugar (red):
 Sistem (center layers hexagon):
 114 = 6 + 48 + 60
 ```
+====Scope====
+====Extend====
 
 * [[CONSUME|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#consume]] - ambil Token.
 * [[SUBRULE|https://sap.github.io/chevrotain/documentation/6_5_0/classes/cstparser.html#subrule]]  - referensi ke aturan lain.
