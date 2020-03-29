@@ -2,7 +2,7 @@
 
 __TOC__
 
-==Target==
+==Struktur==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/tree]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/tree/wiki]] terkait.
 
 [[<img src=https://github.com/chetabahana/tree/raw/gh-pages/test/fixtures/three.graphql/assets/screenshot.png>|https://github.com/chetabahana/tree/tree/gh-pages/test/fixtures/three.graphql]]
@@ -15,7 +15,7 @@ Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga ada
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71287350-bf525080-239a-11ea-9e6c-e3d535a48278.png>|https://www.viralpatel.net/graphql-spring-boot-tutorial/]]
 
-===Events===
+===Model===
 
 * [[Getting Started With GraphQL.js|https://graphql.org/graphql-js/]]
 * [[GraphQL Schema Language Cheat Sheet|https://wehavefaces.net/graphql-shorthand-notation-cheatsheet-17cd715861b6#.9oztv0a7n]]
@@ -25,12 +25,12 @@ Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga ada
 
 Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
 
-====Query====
+====Limit====
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Route|Diagram Route]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Tree#metode|didefinisikan]] di bawah ini
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Tree#identifikasi|2 pewarisan]]''
 
-====Result====
+====Range====
 * [[GraphQL vs REST - Caching|https://blog.graphqleditor.com/grapqhl-vs-rest-caching/]]
 *[[The Graph Traversal Programming Pattern|https://www.slideshare.net/slidarko/graph-windycitydb2010/28-Dening_a_Graph_Database_A]]  
 
@@ -44,7 +44,7 @@ Keduanya berorientasi ''[[API|https://en.wikipedia.org/wiki/Application_programm
 
 GraphQL adalah [[tren baru|https://habr.com/en/post/476308/]] dan alternatif terbaik untuk arsitektur berbasis ''[[REST|https://en.wikipedia.org/wiki/Representational_state_transfer]]'' yang menarik semua data yang relevan dari beberapa situs dengan satu permintaan. Hal ini meningkatkan interaksi klien-server dan mengurangi latensi yang membuat aplikasi jauh lebih responsif kepada pengguna.
 
-===Instance===
+===Layout===
 * [[GraphQL - Schemas and Types|https://graphql.org/learn/schema/]]
 Pengembangan erangkat lunak tradisional adalah tentang menulis kode yang mengikuti beberapa aturan baku. Tetapi saat ini terjadi perubahan paradigma seiiring dengan kemajuan [[Kecerdasan Buatan|https://en.wikipedia.org/wiki/Artificial_intelligence]], [[Pembelajaran Mesin|https://en.wikipedia.org/wiki/Machine_learning]], dan [[Pembelajaran Jauh Kedalam|https://en.wikipedia.org/wiki/Deep_learning]].  
 
@@ -70,13 +70,13 @@ Diagram Tree adalah [[Route#pewarisan|pewarisan]] dari ''[[Tipe-Diagram#inherita
 
 Untuk mengatur [[Tree#identifikasi|identifikasi]]  maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Tree ini dilakukan [[Tree#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#class|Pola Class]]''. 
 
-====Object====
+====Chart====
 
 * [[Application of Artificial Intelligence in Modern Healthcare System.pdf|https://github.com/chetabahana/chetabahana.github.io/files/3998650/Application.of.Artificial.Intelligence.in.Modern.Healthcare.System.pdf]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71284945-87490e80-2396-11ea-8ca3-efb0e8ecb15a.png width=600>|https://graphql.github.io/graphql-spec/June2018/#sec-Objects]]
 
-====Classes====
+====Format====
 * [[OOPs: Writing a class|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/writing-classes.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71284372-28cf6080-2395-11ea-8088-344c35c1bd4b.png>|https://exploringjs.com/impatient-js/ch_proto-chains-classes.html]]
@@ -97,7 +97,7 @@ Properti dan metode statis milik kelas daripada instance kelas. Properti statis 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71416379-b01d1c80-2692-11ea-953e-437f81aef2e1.png>|https://chetabahana.github.io/tree/test/fixtures/three.graphql/index.html]]
 
-===Resolusi===
+===Hirarki===
 * [[Cant get variables to work|https://github.com/graphql/graphiql/issues/156]]
 * [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 
@@ -118,7 +118,7 @@ query($channel_id: ID!) {
 }
 ```
 
-====Syntax====
+====Formasi====
 * [[When should I use curly braces for ES6 import?|https://stackoverflow.com/a/50736023/4058484]]
 * [[How to return list of files in directory using GraphQL query?|https://stackoverflow.com/questions/58781369/how-to-return-list-of-files-in-directory-using-graphql-query]]
 
@@ -135,7 +135,7 @@ graphql(schema, '{ hello }', root).then((response) => {
 
 ```
 
-====Parsers====
+====Diagram====
 * [[Clean up top-level event listeners after unmounting all roots|https://github.com/facebook/react/issues/7128]]
 ```js
 { data: { hello: 'Hello world!' } }
