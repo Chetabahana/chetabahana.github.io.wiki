@@ -2,7 +2,7 @@
 
 __TOC__
 
-==Target==
+==Struktur==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/route]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/route/wiki]] terkait.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69798579-26e60780-1204-11ea-8607-24eb711a297a.png>|http://xliberation.com/googlecharts/d3concept.html]]
@@ -14,23 +14,26 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 Sesuai dengan karakternya sebagai [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] maka berdasarkan ''[[Tipe-Diagram#Inheritance|Konsep Inheritance]]'' diagram ini digunakan untuk [[visualisasi situasi|https://en.wikipedia.org/wiki/UML_state_machine]] antar ''[[Tipe-Diagram#class|Class]]'' dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'':   
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70865620-17034d00-1f92-11ea-9e2d-3226ad7e3ec7.png>|https://www.freecodecamp.org/news/how-to-visually-design-state-in-javascript-3a6a1aadab2b/]]
-===Events===
+
+===Model===
 Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
-====Query====
+
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Route mengacu ke ''[[Channel|Diagram Channel]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Route#prinsip|didefinisikan]] di bawah ini
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki/Implementasi#faktorisasi]] dengan jumlah total: ''[[Route#identifikasi|37 pewarisan]]''
-====Result====
+
+====Limit====
+====Range====
 Diagram Route bertumpu ke penggunaan [[D3.js|https://en.wikipedia.org/wiki/D3.js]] (juga dikenal sebagai D3, kependekan dari Data-Driven Documents) adalah perpustakaan JavaScript untuk menghasilkan [[visualisasi data|https://en.wikipedia.org/wiki/Data_visualization]] interaktif dan dinamis di browser web menggunakan standar SVG, HTML5, dan CSS.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71432191-46405980-270a-11ea-8bfe-8fe57856ee55.png width=800>|https://d3js.org/]]
 
-===Instance===
+===Layout===
 Dalam [[ontologi|https://id.wikipedia.org/wiki/Ontologi]], Anda dapat menentukan hubungan antara properti, instance, dan kelas.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71169194-f5a0aa80-228a-11ea-8c8f-a6453c469900.png width=600>|http://vowl.visualdataweb.org/webvowl.html]]
 
-====Object====
+====Chart====
 * [[Java Inheritance (Subclass and Superclass)|https://www.w3schools.com/java/java_inheritance.asp]]  
 
 Seperti dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'' pada ''[[Channel#metode|Diagram Channel]]''. Untuk mengatur [[Route#identifikasi|identifikasi]] berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Route ini dilakukan [[Route#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
@@ -43,16 +46,16 @@ Konsep ini sangat membantu jika Anda memiliki fitur yang mirip dalam dua kelas. 
 
 Contoh menggunakan kembali kelas bisa menjadi kelas Person, di mana Anda  mungkin memiliki sifat untuk nama, alamat, dan nomor telepon. Kelas Orang bisa kelas dasar, dari mana Anda berasal kelas Karyawan, kelas pelanggan, atau Siswa kelas.  
 
-====Classes====
+====Format====
 Konsep single inheritance hanya memperbolehkan suatu subclass mempunyai satu parent class. Dengan konsep single inheritance ini, masalah pewarisan akan dapat diamati dengan mudah.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70758842-d380c700-1d76-11ea-86a3-01c6c164e810.png width=600>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]  
 
 Anda dapat membuat Anda sendiri hirarki kelas. Anda menempatkan kode yang Anda inginkan menjadi umum di kelas dasar. Anda kemudian membuat kelas lain dari itu, yang mewarisi metode kelas dasar.  
 
-===Resolusi===
-====Syntax====
-====Parsers====
+===Hirarki===
+====Formasi====
+====Diagram====
 Dalam konsep dasar inheritance dikatakan bahwa suatu subclass adalah tidak lain hanya memperluas (extend) parent class-nya.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70758873-eabfb480-1d76-11ea-844d-eab5dd796365.png width=600>|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Types]]
@@ -60,10 +63,10 @@ Dalam konsep dasar inheritance dikatakan bahwa suatu subclass adalah tidak lain 
 
 Dalam bahasa pemrograman dimungkinkan untuk mendaftarkan banyak base class pada satu derived class. Cara penulisanya sama seperti kita mendaftarkan satu base class pada satu derived class.
 
-==Validasi==
+==Metode==
 [[<img src=https://user-images.githubusercontent.com/36441664/69798606-306f6f80-1204-11ea-8f2f-627ca9f09cf6.png>|https://github.com/chetabahana/route/actions]]
 
-===Susunan===
+===Proses===
 [[<img src=https://user-images.githubusercontent.com/36441664/71283307-5d8de880-2392-11ea-903d-61b2e723b66a.png>|http://www.vollmann.com/en/pubs/meta/meta/meta.html]]
 
 ====Viewers====
