@@ -1,7 +1,7 @@
 ''Diagram Channel'' adalah interface ''[[Route|Diagram Route]]'' yang merupakan pewarisan dari ''[[Grammar|Diagram Grammar]]'', dimana ''Diagram Grammar'' adalah pewarisan dari ''[[Sequence|Diagram Sequence]]''. 
 __TOC__
 
-==Target==
+==Struktur==
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/channel]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/channel/wiki]] terkait.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70093176-74260700-1652-11ea-9201-7a83a10fc39c.png>|https://chetabahana.github.io/channel/samples/minimal.html]]
@@ -14,12 +14,11 @@ Sesuai dengan karakternya sebagai [[diagram class|https://en.wikipedia.org/wiki/
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71279671-ed7c6400-238b-11ea-9d98-de85eb5e761a.png width=400>|http://www.expertphp.in/article/basic-concept-of-polymorphism]]
 
-===Events===
+===Model===
 * Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
 * Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
 * Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki/Implementasi#matriks]] dengan jumlah total: ''[[Channel#identifikasi|28 pewarisan]]''
 
-====Query====
 Untuk memudahkan dalam visualisasi proses yang sudah dilakukan sampai ke tahap Diagram Channel ini maka bentuk skemanya dapat digambarkan seperti ''[[jaring laba-laba|https://en.wikipedia.org/wiki/Spider_silk]]'' berikut ini.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png  width=400 align=center>|https://en.wikipedia.org/wiki/Spinneret]]  
@@ -32,7 +31,6 @@ Sebelumnya diduga benang ini adalah tunggal, tetapi rupanya lebih ''[[mirip kabe
 
 Dalam project ini kita analogikan simpul² tersebut sebagai bentuk [[Grammar#delivery|hubungan antar kelas]]. Dengan ''Diagram Channel'' maka kita akan melanjutkan ''[[Programming#faktorisasi|proses penelusuran]]'' terhadap bagian ini.
 
-====Result====
 Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Channel adalah [[Grammar#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#abstraction|Pola Abstraction]]'' yang dilakukan pada ''[[Grammar#metode|Diagram Grammar]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Route#metode|Diagram Route]]'' guna penelusuran class dengan ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
 
 Untuk mengatur [[Channel#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Channel ini dilakukan [[Channel#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. 
@@ -41,19 +39,18 @@ Untuk mengatur [[Channel#identifikasi|identifikasi]] dari proses penelusuran ter
 
 [[Tipe-Diagram#polymorphism|Polimorfism]] merupakan penurunan terhadap objek yang sama namun berbeda kelas tergantung letak objek tersebut pada jenjang ''[[Grammar#pewarisan|pewarisan]]''.
 
+====Limit====
+* [[Inheritance is not Subtyping|https://medium.com/@mattia512maldini/inheritance-is-not-subtyping-b84488eca5ea]]
+* [[Reveal the magic behind subtype polymorphism|https://www.javaworld.com/article/2075223/reveal-the-magic-behind-subtype-polymorphism.html]]  
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71197052-5c41ba80-22c3-11ea-9b25-580b0dce33da.png width=500>|https://www.tedinski.com/2018/06/26/variance.html]]  
 
 Metode ini digunakan untuk memutuskan metode mana yang akan [[Channel#terapan|diterapkan]] ke ''[[Channel#hirarki|hierarki kelas]]'' sehingga memungkinkan ''[[Channel#korelasi|korelasi]]'' guna pemisahan masalah secara [[Channel#terapan|lebih spesifik]].
-
-===Instance===
-* [[Inheritance is not Subtyping|https://medium.com/@mattia512maldini/inheritance-is-not-subtyping-b84488eca5ea]]
-* [[Reveal the magic behind subtype polymorphism|https://www.javaworld.com/article/2075223/reveal-the-magic-behind-subtype-polymorphism.html]]  
 
 Jenis polymorphism meliputi:  [[Universal|https://en.wikibooks.org/wiki/Introduction_to_Programming_Languages/Universal_Polymorphism]] dan [[Ad hoc|https://en.wikipedia.org/wiki/Ad_hoc_polymorphism]].  
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/70860349-3e86f500-1f53-11ea-800d-0bb207b146bc.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
 
-====Object====
 Jenis ''Universal'' terbagi menjadi [[Parametric|https://en.wikipedia.org/wiki/Parametric_polymorphism]] dan [[Subtyping|https://en.wikipedia.org/wiki/Subtyping]]. Jenis ''Subtyping'' ini yang akan digunakan guna mendukung ''[[visualisasi|https://en.wikipedia.org/wiki/Unified_Modeling_Language]]'' pada ''[[Konsep Inheritance|https://en.wikipedia.org/wiki/Subtyping#Relationship_with_inheritance]]'' untuk hal berikut:
 
 * Konversi ''[[Grammar#parser|Syntatic parsing]]'' via ''[[treebank|https://en.wikipedia.org/wiki/Treebank]]'' guna ''[[Grammar#code-generation|code generation]]'' dari algoritma ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Kerja]]''
@@ -61,6 +58,10 @@ Jenis ''Universal'' terbagi menjadi [[Parametric|https://en.wikipedia.org/wiki/P
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71278762-0afcfe00-238b-11ea-8487-7ec7346f90aa.png>|http://roscidus.com/blog/blog/2013/12/20/polymorphism-for-beginners/#subtyping]]
 
+====Result====
+===Instance===
+
+====Object====
 ====Classes====
 
 ===Resolusi===
