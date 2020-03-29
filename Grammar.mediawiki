@@ -422,6 +422,9 @@ Pada bagian ini kita akan bahas tentang detil [[Grammar#pewarisan|pewarisan]] da
 [[<img src=https://user-images.githubusercontent.com/36441664/69475449-ce77ca00-0dff-11ea-964e-cc959db0740a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=3]]
 
 ===Penelusuran===
+====Eksplorer====
+====Controller====
+===Interface===
 * [[What is polymorphism in Javascript?|https://stackoverflow.com/a/40816947/4058484]]
 Sesuai [[Grammar#metode|metode]] di atas maka Diagram Grammar akan berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Abstraction]]''. Pewarisan ke ''[[Channel|Diagram Channel]]'' dilakukan via [[Grammar#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'':  
 
@@ -431,14 +434,13 @@ Polymorphism dapat berarti banyak bentuk, yaitu kita dapat menimpa (override) su
 
 Dalam konsep yang lebih umum sering kali polymorphism disebut dalam istilah satu interface banyak aksi.
 
-====Eksplorer====
 Dapat menggunakan kelas-kelas yang kita buat (sebagai super kelas) dan membuat subkelas baru berdasar superkelas tersebut dengan karakteristik yang lebih khusus dari behaviour umum yang dimiliki superkelas.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71574482-71b4b100-2b1b-11ea-857e-28ecc51f4171.png width=600>|http://www.sts.rpi.edu/public_html/lynchm2/Courses/WDB-common/ThreePillars/OOP-5.html]]
 
 Subkelas-subkelas dari kelas ini yang disebut kelas konkret, mengimplementasikan behaviuor abstrak tersebut sesuai dengan kebutuhan masing-masing.
 
-====Controller====
+
 Dapat membuat super kelas yang hanya mendefinisikan behaviuor namun tidak memberikan implementasi dari metode-metode yang ada. Hal ini berguna jika ingin membuat template kelas, kelas ini disebut kelas abstrak karena behaviournya masih abstrak dan belum diimplementasikan.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71193012-f271e280-22bb-11ea-94d0-93e69a6e5e41.png width=400>|https://tutorial.eyehunts.com/java/java-polymorphism-definition-type-example/]]
@@ -447,7 +449,7 @@ Menghindari duplikasi object, yang dapat menciptakan class baru dari class yang 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71574882-403ce500-2b1d-11ea-9c3c-71798857e703.png>|https://www.drupal.org/project/oop_examples]]
 
-===Instantiation===
+====Kategori====
 * [[MVC-3DC: Software architecture model for designing collaborative augmented reality|https://www.sciencedirect.com/science/article/pii/S1319157819302320]]
 Sesuai ''[[Tipe-Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Grammar akan diproses berdasarkan [[Tipe-Diagram#polymorphism|Konsep Polymorphism]].  
 
@@ -456,7 +458,6 @@ Guna mengeksplorasi tentang sifat-sifat abstrak instance secara lebih sederhana 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71700233-e32f8080-2df5-11ea-9221-f5475da9a8ef.jpg width=500>|https://slideplayer.com/slide/4550296/]]
 
-====Simbolisasi====
 Cakupan dari masing² ''Tier'' dapat diuraikan sebagai berikut:
 # Presentation tier, mencakup ''Model'', ''Viewers'' dan ''Controller''
 # Bussines Logic tier, mencakup ''Lexer'', ''Parser'' dan ''Syntax Tree''
@@ -521,7 +522,7 @@ Pemodelan yang diterapkan adalah dengan metode ''[[Model-View-Controller|https:/
 
 : [[<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]
 
-====Interpretasi====
+====Parameter====
 * [[Matrix Chain Multiplication|https://www.geeksforgeeks.org/matrix-chain-multiplication-dp-8/]]
 
 Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Grammar#struktur|struktur]] yang dilakukan untuk menerapkan [[Grammar#konsep|konsep]] dan [[Grammar#metode|metode]] yang diuraikan di atas ke dalam bahasa pemrograman.
