@@ -66,54 +66,54 @@ Jenis ''Universal'' terbagi menjadi [[Parametric|https://en.wikipedia.org/wiki/P
 
 ===Hirarki===
 ====Formasi====
-====Digaram====
+====Diagram====
 
-==Validasi==
+==Metode==
 Pada bagian ini kita akan masuk ke detil tentang cara penyusunan [[Channel#struktur|struktur]] yang dilakukan untuk menerapkan [[Channel#konsep|konsep]] dan [[Channel#metode|metode]] yang diuraikan di atas ke dalam bahasa pemrograman.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71648223-7d2ef480-2d34-11ea-9b6b-12c4e44b0376.png>|https://medium.com/swlh/a-complete-guide-build-a-scalable-3-tier-architecture-with-mern-stack-es6-ca129d7df805]]
 
 [[Channel#realisasi|Realisasi]] dari uraian berikut ini dapat dilihat pada file script ''[[Channel.js|https://chetabahana.github.io/skema/js/draw/Channel.js]]''. Output berupa [[visualisasi|https://chetabahana.github.io/#chetabahana-skema?pad=4]] dari [[Channel#model|hubungan antar kelas]].
 
-===Susunan===
+===Proses===
 [[<img src=https://user-images.githubusercontent.com/36441664/71648330-7b196580-2d35-11ea-98a6-aedd5e396a7e.png>|https://www.guru99.com/n-tier-architecture-system-concepts-tips.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71641287-cc8d0a80-2ccb-11ea-8f42-1e96f2eb7efd.png width=600>|https://howtodoinjava.com/interview-questions/spring-mvc-interview-questions-with-answers/]]  
 
-====Viewers====
+====Scope====
 ''Arsitektur three-tier'' adalah pola arsitektur perangkat lunak server klien dimana antarmuka pengguna (presentasi), logika proses fungsional, penyimpanan data komputer, dan akses data dikembangkan dan dipelihara sebagai modul independen pada platform terpisah .
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70099582-cd496700-1661-11ea-8f0d-ea8e1cd7c311.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]
 
-====Piramida====
+====Extend====
 [[<img src=https://user-images.githubusercontent.com/36441664/70096389-90797200-1659-11ea-8470-05e2ea6d31f6.png>|https://chetabahana.github.io/channel/samples/entityRelationship.html]]
 
-===Integrasi===
+===Synergy===
 * [[PBS 47 of x – ES6 Polymorphism|https://www.bartbusschots.ie/s/2018/01/06/pbs-47-of-x-es6-polymorphism/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/71277847-96c15b00-2388-11ea-9cd1-9a44b8fdf724.png width=300>|https://www.bartbusschots.ie/s/2018/01/06/pbs-47-of-x-es6-polymorphism/]]
 
-====Delegasi====
+====Simetri====
 [[<img src=https://user-images.githubusercontent.com/36441664/71635873-302b1f80-2c5b-11ea-8d2b-cf586a42a1d4.png width=600>|https://www.researchgate.net/publication/326094953_Fast_Prototyping_of_Web-Based_Information_Systems_Using_a_Restricted_Natural_Language_Specification]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71648643-7eaeeb80-2d39-11ea-822b-3ea28729eb04.png width=600>|https://www.semanticscholar.org/paper/Automatic-Source-Code-Generation-for-Web-based-Hoyos-Restrepo-Calle/230e742c0b36d0dbc9bf547bc5a708ce3dbcffb0]]
 
-====Pewarisan====
+====Typical====
 Dokumentasi [[Custom API|https://chetabahana.github.io/channel/api/index.html]] dapat disimak untuk referensi mendalam tentang properti dan metode semua kelas JavaScript yang dapat digunakan.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659204-50510080-2d79-11ea-8aad-6895b5b436d6.png width=600>|https://www.researchgate.net/figure/Three-tier-topology-with-partition-example_fig2_256090336]]
 
-===Regenerasi===
-====Replikasi====
-====Duplikasi====
+===Matriks===
+====Layout====
+====Dimensi====
 
-==Algoritma==
+==Interaksi==
 * [[Understanding Inheritance and Different Types of Inheritance|https://www.dotnettricks.com/learn/oops/understanding-inheritance-and-different-types-of-inheritance]]
 
 Pada bagian ini kita akan bahas tentang detil [[Channel#pewarisan|pewarisan]] dari Diagram Channel berikut dengan [[Channel#instantiation|instantiation]] dan [[Channel#implementasi|implementasinya]].  
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71577594-59e32a00-2b27-11ea-8e75-9992346cb3b2.png width=500>|https://www.grammatech.com/software-assurance/code-understanding]]
 
-===Penelusuran===
+===Internal===
 Sesuai [[Channel#metode|metode]] di atas maka Diagram Channel berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. Pewarisan ke ''[[Route#metode|Diagram Route]]'' dilakukan via [[Channel#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#inheritance|Pola Inheritance]]'':  
 
 [[Tipe-Diagram#inheritance|<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>]]
@@ -128,7 +128,7 @@ Kita kembali lagi pada analogi object dalam kehidupan sehari hari, saya ambil co
 
 Kemudian Child-nya adalah PC dg property (mouse, mother board, keyboard) dan Smartphone dg property (sim card, camera, touchscreen). Nah, Class Barang Elektronik dapat menurunkan property-nya (merek, harga, OS) kepada Class PC dan Smartphone, sehingga Class Child tidak perlu lagi membuat property yang sama secara berulang-ulang.  
 
-====Explorer====
+====Standar====
 Metode OOP mendukung enam jenis warisan seperti digambarkan di bawah ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70811387-16cf4a00-1df8-11ea-83a3-6832a56ce1c6.png>|https://user-images.githubusercontent.com/36441664/70811387-16cf4a00-1df8-11ea-83a3-6832a56ce1c6.png]]
@@ -172,7 +172,7 @@ Metode OOP mendukung enam jenis warisan seperti digambarkan di bawah ini:
 
 : [[<img src=https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png>|https://user-images.githubusercontent.com/36441664/70811573-6f064c00-1df8-11ea-96d1-2c8935ee82f5.png]]
 
-====Controller====
+====Proporsi====
 * [[Inheritance & Polymorphism - Interface|https://slideplayer.info/slide/3222595/]]
 Inheritance  adalah kemampuan untuk menciptakan sebuah kelas baru dari kelas yang ada . Anda dapat menambahkan perangkat tambahan untuk kelas yang ada tanpa memodifikasi kelas yang asli  dengan  menciptakan kelas baru yang mewarisi dari kelas yang ada.
   
@@ -182,21 +182,21 @@ Kelas yang asli dikenal sebagai kelas dasar, superclass, atau kelas induk. Kelas
 
 Kelas-kelas yang berasal dapat memanggil metode dari kelas dasar dan mengandung metode yang unik untuk kelas turunan. di warisan, biasanya kelas pergi dari umum ke yang lebih spesifik 
 
-===Instantiation===
+===Interface===
 [[<img src=https://user-images.githubusercontent.com/36441664/71638159-fd991b00-2c8a-11ea-8126-2def9dc3eb92.png width=400>|https://www.semanticscholar.org/paper/Automatic-Source-Code-Generation-for-Web-based-Hoyos-Restrepo-Calle/230e742c0b36d0dbc9bf547bc5a708ce3dbcffb0]]  
 
 Sesuai [[Channel#metode|Pola Polymorpism]] yang menekankan penurunan terhadap <code>object</code> yang sama namun berbeda <code>class</code>  maka seperti [[Channel#model|model]] yang digambarkan di atas, <code>form1,2,3</code> disetel untuk penurunan dasar (Pola Basic) yaitu: [[Channel#single|Single]], [[Channel#multilevel|Multilevel]] dan [[Channel#multiple|Multiple]].
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71640123-b1fc6680-2cb6-11ea-89ca-fbf6a57ccac9.png>|https://en.wikipedia.org/wiki/Multitier_architecture#Three-tier_architecture]]
 
-====Simbolisasi====
+====Kategori====
 Dengan demikian maka <code>model1,2,3,4</code> dari [[Channel#multipath|Multipath]] akan menjadi basis untuk semua jenis penurunan (termasuk penurunan terhadap <code>object</code> yang berlainan). 
 
 Dimana <code>model4</code> adalah penurunan dari type [[Channel#multiple|Multiple]] yang tidak lain adalah merupakan representasi dari ''Paralel Result'' pada ''[[Flowchart|Diagram Flowchart]]''.
 
 [[Route#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/70702940-afcf6980-1d01-11ea-8e59-520946e2ce2d.png>]]
 
-====Interprerasi====
+====Parameter====
 Pola penurunan type [[Channel#hierarchical|Hierarchical]] dan [[Channel#hybrid|Hybrid]] disetel sebagai interface untuk mendukung implementasi dari ''[[Channel#subtyping|Metode Subtyping]]'' pada ''[[Channel#pewarisan|Pola Inheritance]]'' terhadap pewarisan dari ''[[Grammar#pewarisan|Diagram Grammar]]''.  
 
 Masing² difokuskan guna membangun interface dari ''Interaksi Input (Query)'' dan ''Interaksi Output (Result)'' berdasarkan pola dari ''[[Flowchart|Diagram Flowchart]]''.
@@ -207,10 +207,10 @@ Karena ''Diagram Flowchart'' mempunyai pola dengan menyertakan 10 instance untuk
 
 Perhatikan dengan seksama pada baris pertama dari file kelas untuk bentuk :Konsep inheritance ini membuat Class lebih terstruktur. Class yang diturunkan dinamakan Parent Class (induk) sedangkan Class yang menerima turunan disebut Child Class (anak).  
 
-===Implementasi===
+===Eksternal===
 [[<img src=https://user-images.githubusercontent.com/36441664/71642058-34495280-2cd8-11ea-914c-d3899b5c0f2d.png width=800>|http://www.tonymarston.co.uk/php-mysql/infrastructure.html]]  
 
-====Faktorisasi====
+====Formulasi====
 [[<img src=https://user-images.githubusercontent.com/36441664/71642381-f569cb80-2cdc-11ea-8645-47c6a8a6d2a0.png width=500>|http://www.tonymarston.co.uk/php-mysql/infrastructure.html]]  
 
 [[Tipe-Diagram#piramida|Piramida data]] disusun [[Channel#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
@@ -249,7 +249,7 @@ Path: [[_feeds/section/skema/channel|https://github.com/chetabahana/chetabahana.
 │   └── syntax8.md
 └── tree.md
 ```
-====Identifikasi====
+====Komposisi====
 Sesuai ''[[Channel#pola|pola]]'' maka [[Grammar#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/channel/actions]] dari [[Channel#Instantiate|instance]] yang [[Channel#model|dimodelkan]] pada [[Model|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/channel.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=4]] dari [[diagram|https://chetabahana.github.io/channel/]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel]] di [[Channel#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Channel.js]] dengan [[konfigurasi|https://github.com/chetabahana/channel/blob/gh-pages/package.json]] berikut:
 
 <table>
