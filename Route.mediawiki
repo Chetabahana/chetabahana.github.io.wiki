@@ -114,11 +114,18 @@ Memiliki hubungan menunjukkan komposisi (lihat konsep pemrograman berorientasi o
 * [[GitHub User insights using GitHub API — Data Collection and Analysis|https://towardsdatascience.com/github-user-insights-using-github-api-data-collection-and-analysis-5b7dca1ab214]]
 [[<img src=https://user-images.githubusercontent.com/36441664/71162248-7658aa00-227d-11ea-8cd4-48ec2a246164.png width=600>|https://blog.argoproj.io/introducing-argo-cd-declarative-continuous-delivery-for-kubernetes-da2a73a780cd]]
 
-==Algoritma==
+==Interaksi==
 Pada bagian ini kita akan bahas tentang detil [[Route#pewarisan|pewarisan]] dari Diagram Route berikut dengan [[Route#instantiation|instantiation]] dan [[Route#implementasi|implementasinya]].  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69799589-23ec1680-1206-11ea-88d1-81528fbceb64.png>|https://chetabahana.github.io/#chetabahana-skema?pad=5]]
-===Penelusuran===
+
+===Internal===
+====Standar====
+====Proporsi====
+===Interface===
+====Kategori====
+====Parameter====
+
 Sesuai dengan tujuan dari [[Route#metode|metode]] di atas maka Diagram Route akan berlaku sebagai interface dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. Pewarisan ke ''[[Tree#metode|Diagram Tree]]'' dilakukan via [[Route#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#class|Pola Class]]'':  
 
 [[Tipe-Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>]]  
@@ -129,12 +136,11 @@ Kelas adalah cetak biru atau templat atau set instruksi untuk membangun tipe obj
 
 Warisan memungkinkan kelas baru untuk menerima — atau mewarisi — properti dan metode kelas yang ada. 
 
-====Eksplorer====
 Dalam bagian sebelumnya, Anda mengetahui bahwa objek adalah komponen mandiri yang berisi properti dan metode yang diperlukan untuk membuat tipe data tertentu berguna. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71281110-b27c2f80-238f-11ea-98f3-3b4c4bc180ba.png>|https://ilmuprabowo.wordpress.com/2011/09/12/pemrograman-berbasis-objek-pbo-ke-1-ringkasan-by-ony-prabowo/]]  
 
-====Conrroller====
+
 Anda juga belajar bahwa suatu kelas adalah cetak biru atau templat untuk membangun jenis objek tertentu dan bahwa setiap objek dibangun dari suatu kelas. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71281357-42ba7480-2390-11ea-834f-9ec83f5dfa7c.png>|https://oopcpp.wordpress.com/2017/03/01/data-member-dan-member-function/]]  
@@ -145,21 +151,22 @@ Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip den
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71283063-adb87b00-2391-11ea-9a35-4acf41797b7d.png width=600>|https://docs.bmc.com/docs/remedyforce/201802/en/managing-models-801357235.html]]  
 
-===Instantiation===
 [[<img src=https://user-images.githubusercontent.com/36441664/71555314-656a1e80-2a5d-11ea-9955-c2854f0f8409.png width=400>|https://www.parthpatel.net/php-oop-classes-objects/]]
-====Simbolisasi====
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71753125-23edcf00-2eb4-11ea-82f4-03cc9b99cb21.gif width=600>|https://github.com/bpmn-io/diagram-js]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71369262-c1a3ed00-25dc-11ea-8fd9-0845528b8f47.png width=600>|https://stackoverflow.com/a/48304561/4058484]]
-====Interpretasi====
+
+
+===Eksternal===
 * [[How to Deploy to DigitalOcean Kubernetes with GitHub Actions|https://blog.digitalocean.com/how-to-deploy-to-digitalocean-kubernetes-with-github-actions/]]
 [[<img src=https://user-images.githubusercontent.com/36441664/70896830-0c919380-2024-11ea-921e-bb58b324b221.png width=600>|https://blog.digitalocean.com/how-to-deploy-to-digitalocean-kubernetes-with-github-actions/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71555436-dc53e700-2a5e-11ea-9075-6b19bd00d6eb.gif>|https://github.com/argoproj/argo-cd]]  
 
-===Implementasi===
 [[<img src=https://user-images.githubusercontent.com/36441664/71371174-e3a06e00-25e2-11ea-9b81-adb19397a687.png>|http://m.simplepie.org/?feed=mattwarren.org%2Fatom.xml]]
-====Faktorisasi====
+
+====Formulasi====
 Sesuai yang telah dijelaskan sebelumnya, pada [[Route#metode|Pola Inheritance]] dapat menggunakan kembali suatu <code>object</code> pewarisan atau juga dengan fungsi dari satu <code>class</code> bilamana mendapatkan situasi lain yang serupa. 
 
 Konsep [[Route#instance|Pola Class]] menekankan instance untuk menerima atau mewarisi properti dan metode kelas yang ada. Dengan demikian maka pada ''Diagram Route'' disetel dengan menggunakan instantiation pada pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' dan ''[[Grammar#pewarisan|Diagram Grammar]]''. 
@@ -218,7 +225,7 @@ Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.gi
 └── tree.md
 ```
 
-====Identifikasi====
+====Komposisi====
 Sesuai ''[[Route#pola|pola]]'' maka [[Channel#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/route/actions]] dari [[Channel#Instantiate|instance]] yang [[Route#model|dimodelkan]] pada [[Track|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/route.json]]'' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=5]] dari [[diagram|https://chetabahana.github.io/route]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/route]] di [[Route#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Route.js]] dengan [[konfigurasi|https://github.com/chetabahana/route/blob/gh-pages/package.json]] berikut:
 
 <table>
