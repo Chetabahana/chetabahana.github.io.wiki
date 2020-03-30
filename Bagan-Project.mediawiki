@@ -30,14 +30,14 @@ Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan te
 
 Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian tersendiri.
 
-===Pola===
+===Assets===
 Untuk memudahkan dalam pemahaman terhadap ''[[Skema Kerja|http://github.com/chetabahana/chetabahana.github.io/wiki]]'' maka Anda dapat asumsi-kan bahwa implementasi dari Diagram Flowchart adalah sebagai antarmuka untuk mendapatkan bentuk detil dari opsi² yang tersedia guna menentukan langkah yang akan diambil pada suatu proses.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>|https://id.wikihow.com/Membuka-Toko]]  
 
 Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
 
-====Umum====
+====Path====
 Dalam istilah pemrograman, objek adalah komponen mandiri yang berisi properti dan metode yang diperlukan untuk membuat tipe data tertentu berguna. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71184073-bfbfee00-22ab-11ea-9545-8eb1416b76e8.png>|https://www.merdeka.com/gaya/5-hal-yang-perlu-dipersiapkan-sebelum-memulai-usaha.html]]
@@ -46,7 +46,7 @@ Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang 
 # Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. 
 # Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
 
-===Konsep===
+===Index===
 Prinsip dasar dari penggunaan diagram dalam projek ini adalah untuk merekonstruksi informasi. Mengacu ke ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka kaidah penggunaan dapat dijelaskan seperti bagan berikut:  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69503601-dba2cf00-0f4d-11ea-81a3-f00213af0b16.png>|https://en.wikipedia.org/wiki/Cognate]]
@@ -76,7 +76,7 @@ Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan m
 
 Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan menggunakan pola penelusuran dengan ''[[Tipe-Diagram#metode-oops|Metode OOP]]''.  
 
-==Konfigurasi==
+==Koleksi==
 * [[OOPs: Objects & Classes|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/objects-and-classes.html]]
 
 Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
