@@ -31,13 +31,20 @@ Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan te
 Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian tersendiri.
 
 ===Assets===
+====Path====
+====Index====
+
+===Koleksi===
+====Filter====
+====Reserve====
+
+===Pemetaan===
 Untuk memudahkan dalam pemahaman terhadap ''[[Skema Kerja|http://github.com/chetabahana/chetabahana.github.io/wiki]]'' maka Anda dapat asumsi-kan bahwa implementasi dari Diagram Flowchart adalah sebagai antarmuka untuk mendapatkan bentuk detil dari opsi² yang tersedia guna menentukan langkah yang akan diambil pada suatu proses.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>|https://id.wikihow.com/Membuka-Toko]]  
 
 Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
 
-====Path====
 Dalam istilah pemrograman, objek adalah komponen mandiri yang berisi properti dan metode yang diperlukan untuk membuat tipe data tertentu berguna. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71184073-bfbfee00-22ab-11ea-9545-8eb1416b76e8.png>|https://www.merdeka.com/gaya/5-hal-yang-perlu-dipersiapkan-sebelum-memulai-usaha.html]]
@@ -46,7 +53,7 @@ Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang 
 # Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. 
 # Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
 
-===Index===
+====Capture====
 Prinsip dasar dari penggunaan diagram dalam projek ini adalah untuk merekonstruksi informasi. Mengacu ke ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka kaidah penggunaan dapat dijelaskan seperti bagan berikut:  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69503601-dba2cf00-0f4d-11ea-81a3-f00213af0b16.png>|https://en.wikipedia.org/wiki/Cognate]]
@@ -76,7 +83,7 @@ Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan m
 
 Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan menggunakan pola penelusuran dengan ''[[Tipe-Diagram#metode-oops|Metode OOP]]''.  
 
-==Koleksi==
+====Konversi====
 * [[OOPs: Objects & Classes|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/objects-and-classes.html]]
 
 Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
@@ -92,7 +99,7 @@ Seperti dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagr
 Object-oriented programming (OOP) adalah gaya pemrograman yang berfokus pada penggunaan objek untuk merancang dan membangun aplikasi sebagai model konsep, proses, atau hal-hal di dunia nyata yang bermakna bagi aplikasi Anda.  
 
 
-===Model===
+==Tipe Diagram==
 Method dalam sebuah class dapat merubah Property yang dimiliki oleh class tersebut. Sebuah class merupakan dasar dari modularitas dan struktur dalam pemrograman berorientasi object. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70871031-63b84980-1fcd-11ea-8379-6df001761e0b.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]  
@@ -105,7 +112,7 @@ Penelusuran dilakukan untuk dua jenis properti:
 # Properti data: Menghubungkan kelas ke nilai sederhana. Misalnya, di kelas Film, properti judul dan movieId terkait dengan nilai-nilai sederhana.
 # Properti objek: Menghubungkan kelas ke kelas lain. Misalnya, kelas Movie Person berkaitan dengan kelas Aktor dan Sutradara
 
-====Limit====
+===Struktur===
 [[Subkelas|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Subclasses_and_superclasses]] adalah kelas yang berasal dari kelas lain. Subclass mewarisi keadaan dan perilaku dari semua leluhurnya. Istilah superkelas mengacu pada leluhur langsung suatu kelas dan juga semua kelas yang berpengaruh.  
 
 Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh Sub Class yang dapat diindikasikan. Untuk kasus yang sangat abstrak kita juga akan perlu menelaah kasusnya secara ''[[Tree#ontology|ontologi]]''.
@@ -114,17 +121,18 @@ Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh 
 
 Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adalah kelas yang lebih umum, atau kelas dasar, untuk Aktor dan Direktur. Dan Aktor dan Direktur adalah subkelas Person
 
-====Range====
+====Model====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71575563-fd304100-2b1f-11ea-97b3-abd2eaa06f23.png width=400>|https://www.ntu.edu.sg/home/ehchua/programming/java/J3a_OOPBasics.html]]
 
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-version-model-2015-07-15.png width=500>|https://github.com/tdwg/vocab/blob/master/version-model.md]]
 
+====Hirarki====
 [[Implementasi#interaksi|<img src=https://user-images.githubusercontent.com/36441664/72319879-f8988a80-36d2-11ea-9ff1-1143c2b44962.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71370072-4bed5080-25df-11ea-9502-7a0c5381a8c7.png>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
 
-===Layout===
+===Metode===
 * [[Ontology Vocabulary sample file|https://github.com/tdwg/vocab/blob/master/version-model.md#competency-questionsl]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
@@ -135,7 +143,7 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
 
-====Chart====
+====Proses====
 * [[Metadata model for TDWG standards|https://github.com/tdwg/rs.tdwg.org#model]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>|http://www.tiem.utk.edu/~gross/c++man/]]
@@ -146,12 +154,24 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71373214-05045880-25e9-11ea-96c4-42c710cfa484.png width=600>|https://schema.org/docs/automotive.html]]
 
-====Piramida====
+====Matriks====
+
+===Interaksi===
 Seperti telah dijelaskan pada bagian ''[[Tipe-Diagram#Konstruksi|Konstruksi Diagram]]'', pembentukan ''[[Tipe-Diagram#piramida|piramida data]]'' pada project ini ''[[Implementasi|dikonfigurasikan]]'' dengan ''[[Tipe-Diagram#paket-npm|Paket NPM]]'' pada setiap repository [[yang terkait|https://github.com/chetabahana/chetabahana.github.io/wiki/Tree#arsitektur]] dan diupdate secara otomatis berdasarkan ''[[Tree#Delivery|progresnya]]'' terhadap ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' via ''[[Tree#custom-api|Custom API]]'' dan ''[[Akun-GitHub-Actions|GitHub Actions]]''.
 
 [[Akun-GitHub-Actions|<img src=https://user-images.githubusercontent.com/36441664/71581711-14c7f380-2b39-11ea-9f61-8cf3df12a100.png>]]
 
-====JSON Format====
+====Internal====
+====Eksternal====
+
+==Programming==
+===Arsitektur===
+====Skema====
+====Korelasi====
+
+===Konfigurasi===
+====Struktur====
+====Interaksi====
 * [[JSON Blob: create, edit, view, format, and share JSON|https://jsonblob.com/]]
 
 ```
@@ -180,13 +200,16 @@ output
 }
 ```
 
-===Metode===
+===Pengembangan===
 [[<img src=https://user-images.githubusercontent.com/36441664/71186381-b33d9480-22af-11ea-898a-11f0b3de129f.png>|https://heartbeat.fritz.ai/automl-the-next-wave-of-machine-learning-5494baac615f]]
 
-====Penelusuran====
+====Target====
 Berikutnya hasil [[Tree#pewarisan|pewarisan]] ''Diagram Tree'' ini akan menjadi semakin spesifik namun polanya kembali sama seperti induk. Dengan demikian kita dapat melanjutkan penelusuran dimulai lagi dengan menggunakan  ''[[Flowchart#metode|Diagram Flowchart]]'' kemudian dengan ''[[Sequence#metode|Diagram Sequence]]'' dan seterusnya.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71578135-88fa9b00-2b29-11ea-8287-c6ac6aae1358.png>|https://www.researchgate.net/figure/Scientometrics-Co-authorship-Network-of-Institutions_fig3_233927862]]
+
+====Algoritma====
+
 ==''Referensi''==
 * [[Spec Compliance: Strict input coercion for scalars|https://github.com/graphql/graphql-js/issues/1324#issuecomment-390011471]]
 * [[GraphQL error: Schema must be an instance of GraphQLSchema|https://github.com/apollographql/react-apollo/issues/742]]
