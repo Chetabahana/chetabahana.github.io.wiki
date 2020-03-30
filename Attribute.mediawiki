@@ -394,10 +394,52 @@ Dimana yang setiap bagian ini akan mempunyai bobot:
 
 Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''. Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
-====Package====
-; [[Programming|Formasi 1729]]
+; [[Bagan Project]]
+```
+1:1:0 - Piramida
+1:2:1 -- Skema ... 7:Primes(142857)
+1:2:2 --- Pola ... 
+1:3:3 --- Node ... 
+1:3:4 -- Konsep ... 8:Primes(157248)
+1:3:5 --- Logics ... 
+1:4:6 --- Pattern ... 
+1:4:7 -- Korelasi ... 6:Primes(124875)
+1:4:8 --- Delivery ... 
+1:4:9 --- Realisasi ... 
 
-Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#implementasi|sub programming]]''. Setiap bahasan tentang angka ''[[Programming#implementasi|1729]]'' kita arahkan kesini:<br><br>
+2:1:0 - Tipe Diagram
+2:2:1 -- Struktur ... 
+2:2:2 --- Model ... 139 
+2:3:3 --- Hirarki ... 248 
+2:3:4 -- Metode ... 
+2:3:5 --- Proses ... 114
+2:4:6 --- Matriks ... 285 
+2:4:7 -- Interaksi ... 
+2:4:8 --- Internal ... 786 
+2:4:9 --- Eksternal ... 157
+
+3:1:0 - Programming
+3:2:1 -- Arsitektur
+3:2:2 --- Skema
+3:3:3 --- Korelasi
+3:3:4 -- Konfigurasi
+3:3:5 --- Struktur
+3:4:6 --- Interaksi
+3:4:7 -- Pengembangan
+3:4:8 --- Target
+3:4:9 --- Algoritma
+```
+====Package====
+; [[Piramida]]
+
+; [[Tipe Diagram]]
+
+; [[Programming]]
+
+Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#implementasi|sub programming]]''. Setiap bahasan tentang angka ''[[Programming#implementasi|1729]]'' kita arahkan kesini:
+
+;1729 = 139+248+114+285+786+157
+;1729 = 289+329+168+618+198+127
 
 ```
 1:1:0 - Arsitektur ... 289 
@@ -432,8 +474,6 @@ Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#i
 3:4:7 -- Algoritma ... 127
 3:4:8 --- Penelusuran ... 
 3:4:9 --- Implementasi ... 1729
-                           └── 139+248+114+285+786+157
-                           └── 289+329+168+618+198+127
 ```
 
 Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Programming#konfigurasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':
