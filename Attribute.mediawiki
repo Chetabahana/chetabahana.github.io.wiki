@@ -565,6 +565,113 @@ Pengembangan
 ```
 
 ====Manuscript====
+* [[How to find formula for recursive sequence sum?|https://math.stackexchange.com/questions/1569860/how-to-find-formula-for-recursive-sequence-sum]]
+
+Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72534715-d9a02100-38a9-11ea-9a35-d4480c47430a.png width=400>|https://runestone.academy/runestone/books/published/pythonds/Recursion/pythondsCalculatingtheSumofaListofNumbers.html]]
+
+Dengan arah mengikuti putaran ''Prime Hexagon'':
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=400>]]
+
+====Formulasi====
+Dimana bilangan yang menjadi patokan dari uraian mengikuti ''[[Programming#faktorisasi|modulo 30]]'':
+
+[[Artifacts#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png  width=600>]]
+
+Formasi ini diatur mengikuti alur sesuai ''[[Programming#faktorisasi|formasi-19]]'' berikut:
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+Penempatan bilangannya bisa dijelaskan seperti berikut ini:
+```
+---
+19:40:6
+18:10:7
+17:8:8
+16:200:9
+15:30:10
+14:1:11
+---
+13:40:7 = 17»43 = 139 (7)
+12:50:11 = 285 (11)
+11:8:13 = 114 (13)
+10:200:17 = 248 (17)
+9:30:19 = 786 (19)
+8:1:5:23= 157 (5)
+---
+7:5:27=51
+6:30:29=66
+5:30:37=289
+4:1:41= 32 + 9 » 329 » 9:23:9
+---
+3:40:43 » 86 » 786
+2:60:47= 2:3»4»6»6 = 85
+----
+1:49=7² » 72 (void) 
+```
+====Komposisi====
+* [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
+
+Berdasarkan penjelasan tentang [[Programming#penelusuran|penelusuran]] yang sudah dipaparkan maka secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' dapat diuraikan seperti berikut:
+
+<br>Struktur utama:
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+
+diproses oleh '''''[[2|dua (2)]]''''' siklus:
+
+[[Programming#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
+
+terbentuk dari '''''[[3|tiga (3)]]''''' formasi:
+
+```
+786:Terms
+7:Primes(142857)
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+```
+masing² terdiri dari '''''[[4|empat (4)]]''''' grup:
+```
+3: (5-7) ... 139
+7: (8-7) ... 114 + 285 = 399
+13: (2-4-8) ... 139 + 248 + 399 = 786
+19: (1-5-7) ... 786 + 157 + 786 = 1729
+```
+
+dan diterapkan dalam '''''[[6|enam (6)]]''''' tahap:
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74954332-859ed400-5435-11ea-921a-909cb438a0b5.png>]]
+
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+5: 7 - 8 - 6 = 786 » 19
+7: 2 - 4 - 8 = 248 » 17
+11: 1 - 1 - 4 = 114 » 13
+13: 2 - 8 - 5 = 285 » 11
+17: 1 - 3 - 9 = 139 » 7
+19: 1 - 5 - 7 = 157 » 5
+```
+
+Anda akan melihat bahwa saya sudah mengatur ''[[rangkaian|https://github.com/chetabahana/chetabahana.github.io/wiki/Programming#table-of-contents]]'' dari pemaparan ini mengikuti ''[[Artifacts#penelusuran|formasi 786]]'':
+```
+7:5-7:139 » 13+9 = 22 » 4 (key) 
+8:6-5:248 » 24+8 = 32 » 5 (form) 
+6:8-6:114 » 11+4 = 15 » 6 (frame) 
+
+5:7-8:285 » 28+5 = 33 » 6 (generate)
+4:139+285+114+248 = 786 » 3 (guardian)
+3:786+157+786 = 1729 » 19 » 1 (guidance)
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>|https://www.primes.tech/2st-chapter/]]
 
 ==''Referensi''==
 * [[9 Mind Blowing Math Equations True Geeks Should Know!|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
