@@ -180,7 +180,7 @@ Formasi regenerasi:
 
 # ''[[Programming#pola|7:P(142857)]]'' fokus '''''[[Programming#arsitektur|angka² dasar]]''''' via ''[[Programming#matriks|formasi 2-8-5]]''
 # ''[[Programming#node|8:P(157248)]]'' fokus '''''[[Programming#konfigurasi|angka² kunci]]''''' via ''[[Programming#hirarki|formasi 2-4-8]]''
-# ''[[Programming#delivery|6:P(124875)]]'' fokus '''''[[Programming#pengembangan|pemrograman]]''''' via ''[[Programming#eksternal|formasi 1-5-7]]''
+# ''[[Programming#delivery|6:P(124875)]]'' fokus '''''[[Programming#development|pemrograman]]''''' via ''[[Programming#eksternal|formasi 1-5-7]]''
 
 ```
 786:Terms
@@ -426,7 +426,7 @@ Dengan demikian dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bo
 3:3:4 -- Konfigurasi
 3:3:5 --- Struktur
 3:4:6 --- Interaksi
-3:4:7 -- Pengembangan
+3:4:7 -- Development
 3:4:8 --- Target
 3:4:9 --- Algoritma
 ```
@@ -465,7 +465,7 @@ Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#i
 2:4:8 --- Internal ... 786 
 2:4:9 --- Eksternal ... 157
 
-3:1:0 - Pengembangan ... 329
+3:1:0 - Development ... 329
 3:2:1 -- Target ... 618 
 3:2:2 --- Susunan ... 
 3:3:3 --- Resolusi ... 
@@ -504,7 +504,7 @@ Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Programming#konfigur
 |  2:4:8 --- Internal ΔΔ ... 786 (Route)      |
 |  2:4:9 --- Eksternal ¤ ... 157 (Tree) –---- ¤
 |
-|  3:1:0 - Pengembangan ... 329 (Method)
+|  3:1:0 - Development ... 329 (Method)
 |  3:2:1 -- Target 6:Δ ... 198 (Model)
 |  3:2:2 --- Susunan • ... 114
 |  3:3:3 --- Resolusi ΔΔ ... 285
@@ -616,14 +616,14 @@ Konfigurasi
 ```
 
 ; [[Method|Formasi 329]]
-Berikut generasi ''[[Programming#delivery|6:Primes(124875)]]'' sebagai faktorisasi ''[[Programming#pengembangan|Sub Pengembangan]]'' dengan ''[[Programming#eksternal|formasi 1-5-7]]''. Alur disesuaikan antara kotak-14, -15, -16, -17, -19 terkait kotak-8, -9, -10, -11, -12.
+Berikut generasi ''[[Programming#delivery|6:Primes(124875)]]'' sebagai faktorisasi ''[[Programming#Development|Sub Pengembangan]]'' dengan ''[[Programming#eksternal|formasi 1-5-7]]''. Alur disesuaikan antara kotak-14, -15, -16, -17, -19 terkait kotak-8, -9, -10, -11, -12.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/76632668-259fd700-6576-11ea-9628-3d2111bb9f2f.png width=400>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
 Fokus dari pembahasan adalah penelusuran ''[[Programming#eksternal|Interaksi Sistem]]'' kedalam bagan dan diagram sampai formasi detil disemua bagian project sebagaimana dijelaskan pada ''[[Tipe Diagram]]''.
 
 ```
-Pengembangan
+Development
 329:Method
 
 1:1:0 - Target ... 
@@ -664,7 +664,7 @@ Pengembangan
 ; [[Model|Formasi 198]]
 
 ```
-Pengembangan
+Development
 329:Method
 
 1:1:0 - Target ... 
