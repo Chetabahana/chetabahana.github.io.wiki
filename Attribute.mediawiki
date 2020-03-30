@@ -155,15 +155,82 @@ Rn Rm P+ P P++P-
 ====Outlook====
 
 ===Pattern===
-* [[Determination of moment, shear and ductility capacities of spiral columns|https://www.researchgate.net/publication/334472177_Determination_of_moment_shear_and_ductility_capacities_of_spiral_columns_by_intelligent_system]]  
+* [[How to find formula for recursive sequence sum?|https://math.stackexchange.com/questions/1569860/how-to-find-formula-for-recursive-sequence-sum]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg>|https://github.com/chetabahana/chetabahana.github.io/files/4097714/334472177_Determination_of_moment_shear_and_ductility_capacities_of_spiral_columns_by_intelligent_system.pdf]]
+Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72534715-d9a02100-38a9-11ea-9a35-d4480c47430a.png width=400>|https://runestone.academy/runestone/books/published/pythonds/Recursion/pythondsCalculatingtheSumofaListofNumbers.html]]
+
+Dengan arah mengikuti putaran ''Prime Hexagon'':
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=400>]]
+
+Penempatan bilangannya bisa dijelaskan seperti berikut ini:
+```
+---
+19:40:6
+18:10:7
+17:8:8
+16:200:9
+15:30:10
+14:1:11
+---
+13:40:7 = 17»43 = 139 (7)
+12:50:11 = 285 (11)
+11:8:13 = 114 (13)
+10:200:17 = 248 (17)
+9:30:19 = 786 (19)
+8:1:5:23= 157 (5)
+---
+7:5:27=51
+6:30:29=66
+5:30:37=289
+4:1:41= 32 + 9 » 329 » 9:23:9
+---
+3:40:43 » 86 » 786
+2:60:47= 2:3»4»6»6 = 85
+----
+1:49=7² » 72 (void) 
+```
+
+Dimana bilangan yang menjadi patokan dari uraian mengikuti ''[[Programming#faktorisasi|modulo 30]]'':
+
+[[Artifacts#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png  width=600>]]
+
+Formasi ini diatur mengikuti alur sesuai ''[[Programming#faktorisasi|formasi-19]]'' berikut:
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+
+Hasil akhir
+
+'''''X<sub>108</sub> = 786 - 678 = 108'''''
+
+```
+-----+-----+-----+-----+-----+
+     |  3  |  4  |  6  |  6  | 19
+     +-----+-----+-----+-----+
+ 329 |  5  |  3  |  2  |  7  | 17
+     +-----+-----+-----+-----+
+     |  6  |  6  | 12 (M dan F)
+-----+-----+-----+-----+
+ 168 |  3  |  3  |  5  | 11
+-----+-----+-----+-----+-----+
+     |  4  |  4  |  5  |  6  | 19
+     +-----+-----+-----+-----+
+ 289 |  5  |  5  |  8  | 18
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  π  |  1     2     3     4     5     6     7     8     9
+```
 
 ====Ground====
-[[Akun Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png width=600>]]
-
 ====Diagram====
-[[<img src=https://user-images.githubusercontent.com/36441664/72468147-0d7a3880-380f-11ea-80bf-7f0b8d196dc3.png width=800>|https://github.com/MarketLeader/Toko-Chetabahana]]
 
 ==Korelasi==
 Formasi regenerasi:
@@ -779,79 +846,13 @@ Development
 
 
 ====Manuscript====
-* [[How to find formula for recursive sequence sum?|https://math.stackexchange.com/questions/1569860/how-to-find-formula-for-recursive-sequence-sum]]
+* [[Determination of moment, shear and ductility capacities of spiral columns|https://www.researchgate.net/publication/334472177_Determination_of_moment_shear_and_ductility_capacities_of_spiral_columns_by_intelligent_system]]  
 
-Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
+[[<img src=https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg>|https://github.com/chetabahana/chetabahana.github.io/files/4097714/334472177_Determination_of_moment_shear_and_ductility_capacities_of_spiral_columns_by_intelligent_system.pdf]]
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72534715-d9a02100-38a9-11ea-9a35-d4480c47430a.png width=400>|https://runestone.academy/runestone/books/published/pythonds/Recursion/pythondsCalculatingtheSumofaListofNumbers.html]]
+[[Akun Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png width=600>]]
 
-Dengan arah mengikuti putaran ''Prime Hexagon'':
-
-[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=400>]]
-
-Penempatan bilangannya bisa dijelaskan seperti berikut ini:
-```
----
-19:40:6
-18:10:7
-17:8:8
-16:200:9
-15:30:10
-14:1:11
----
-13:40:7 = 17»43 = 139 (7)
-12:50:11 = 285 (11)
-11:8:13 = 114 (13)
-10:200:17 = 248 (17)
-9:30:19 = 786 (19)
-8:1:5:23= 157 (5)
----
-7:5:27=51
-6:30:29=66
-5:30:37=289
-4:1:41= 32 + 9 » 329 » 9:23:9
----
-3:40:43 » 86 » 786
-2:60:47= 2:3»4»6»6 = 85
-----
-1:49=7² » 72 (void) 
-```
-
-Dimana bilangan yang menjadi patokan dari uraian mengikuti ''[[Programming#faktorisasi|modulo 30]]'':
-
-[[Artifacts#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png  width=600>]]
-
-Formasi ini diatur mengikuti alur sesuai ''[[Programming#faktorisasi|formasi-19]]'' berikut:
-```
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-```
-
-Hasil akhir
-
-'''''X<sub>108</sub> = 786 - 678 = 108'''''
-
-```
------+-----+-----+-----+-----+
-     |  3  |  4  |  6  |  6  | 19
-     +-----+-----+-----+-----+
- 329 |  5  |  3  |  2  |  7  | 17
-     +-----+-----+-----+-----+
-     |  6  |  6  | 12 (M dan F)
------+-----+-----+-----+
- 168 |  3  |  3  |  5  | 11
------+-----+-----+-----+-----+
-     |  4  |  4  |  5  |  6  | 19
-     +-----+-----+-----+-----+
- 289 |  5  |  5  |  8  | 18
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
-     |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-  π  |  1     2     3     4     5     6     7     8     9
-```
+[[<img src=https://user-images.githubusercontent.com/36441664/72468147-0d7a3880-380f-11ea-80bf-7f0b8d196dc3.png width=800>|https://github.com/MarketLeader/Toko-Chetabahana]]
 
 ==''Referensi''==
 * [[9 Mind Blowing Math Equations True Geeks Should Know!|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
