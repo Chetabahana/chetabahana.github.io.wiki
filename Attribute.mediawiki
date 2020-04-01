@@ -335,7 +335,7 @@ Golden Ratio
                                      └──1618 / 1000 = 1.618
 ```
 
-Dengan demikian pelusuran diawali dengan ''[[Flowchart|formasi 289]]'' berupa kuadrat bilangan² prima yang terdistribusi secara bilateral dengan pola jumlah di angka ''[[9|sembilan (9)]]'' seperti berikut ini.
+Dengan demikian pelusuran ditujukan ke ''[[Method|formasi 289]]'' berupa kuadrat bilangan² prima yang terdistribusi secara bilateral dengan pola jumlah di angka ''[[9|sembilan (9)]]'' seperti berikut ini.
 
 [[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
 
@@ -345,7 +345,7 @@ Dengan demikian pelusuran diawali dengan ''[[Flowchart|formasi 289]]'' berupa ku
 Antara turunan dari sub ''7:P(142857)'', ''8:Primes(157248)'' dan ''6:Primes(124875)'' perlu kita atur supaya alur dari sub disesuaikan sesuai dengan ''formasi-19'' jika kotak ''[[bekarakter|https://www.mediawiki.org/wiki/Help:Formatting#Inserting_symbols]]'' sama.
 
 ```                                                  
-|        168 (Artifacts)        |        329 (Model)          |        289 (Attribute)       |
+|        168 (Artifacts)        |       329 (Attribute)       |         289 (Method)         |
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 | 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
@@ -584,7 +584,7 @@ Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#i
 '''''X<sub>1729</sub> = 139+248+114+285+786+157 = 1729'''''
 
 ```
-1:1:0 - Arsitektur ... 289 
+1:1:0 - Arsitektur ... 329
 1:2:1 -- Skema ... 7:Primes(142857)
 1:2:2 --- Pola ... 
 1:3:3 --- Node ... 
@@ -606,7 +606,7 @@ Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#i
 2:4:8 --- Internal ... 786 
 2:4:9 --- Eksternal ... 157
 
-3:1:0 - Development ... 329
+3:1:0 - Development ... 289
 3:2:1 -- Target ... 618 
 3:2:2 --- Susunan ... 
 3:3:3 --- Resolusi ... 
@@ -624,7 +624,7 @@ Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Programming#konfigur
 '''''X<sub>1729</sub> = 289+329+168+618+198+127 = 1729'''''
 
 ```
-   1:1:0 - Arsitektur ... 289 (Attribute) 
+   1:1:0 - Arsitektur ... 329 (Attribute) 
    1:2:1 -- Skema 7:√ ... 7:Primes(142857) 
    1:2:2 --- Pola • ... 139
    1:3:3 --- Node ΔΔ ... 248
@@ -646,7 +646,7 @@ Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Programming#konfigur
 |  2:4:8 --- Internal ΔΔ ... 786 (Route)      |
 |  2:4:9 --- Eksternal ¤ ... 157 (Tree) –---- ¤
 |
-|  3:1:0 - Development ... 329 (Method)
+|  3:1:0 - Development ... 289 (Method)
 |  3:2:1 -- Target 6:Δ ... 198 (Model)
 |  3:2:2 --- Susunan • ... 114
 |  3:3:3 --- Resolusi ΔΔ ... 285
@@ -684,7 +684,7 @@ X108 = 786 - 678 = 108
 
 ===Realisasi===
 
-; [[Attribute|Formasi 289]]
+; [[Attribute|Formasi 329]]
 Berikut generasi ''[[Programming#pola|7:P(142857)]]'' sebagai faktorisasi ''[[Programming#arsitektur|Sub Arsitektur]]'' dengan ''[[Programming#matriks|formasi 2-8-5]]''. Kotak-6 sama dengan kotak-5 maka alur turunan ''[[Track#scope|Sub 1:4:8]]'' disesuaikan dengan turunan ''[[Track#scope|Sub 1:4:6]]''. 
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/76627460-a27a8300-656d-11ea-9de8-ec6965cf8df2.png width=400>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
@@ -693,7 +693,7 @@ Fokus dari pembahasan adalah penelusuran ''[[Programming#hirarki|Faktor Replikas
 
 ```
 Arsitektur
-289:Attribute
+329:Attribute
 
 1:1:0 - Skema ... 
 1:2:1 -- Pola ... 
@@ -774,7 +774,7 @@ Konfigurasi
 3:4:9 --- Komposisi ... 
 ```
 
-; [[Method|Formasi 329]]
+; [[Method|Formasi 289]]
 Berikut generasi ''[[Programming#delivery|6:Primes(124875)]]'' sebagai faktorisasi ''[[Programming#Development|Sub Pengembangan]]'' dengan ''[[Programming#eksternal|formasi 1-5-7]]''. Alur disesuaikan antara kotak-14, -15, -16, -17, -19 terkait kotak-8, -9, -10, -11, -12.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/76632668-259fd700-6576-11ea-9628-3d2111bb9f2f.png width=400>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
