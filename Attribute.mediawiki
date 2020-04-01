@@ -437,9 +437,23 @@ Selanjutnya kita susun urutan ''[[Trace|786]]'' ini dengan angka ''[[50|limapulu
 * [[Pascal’s Triangle: Pythagoreanism|https://pythagoreanism.wordpress.com/]]
 * [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
-Strukturnya dibuat dalam 3 bagian yang masing² mewakili Formasi ''[[7]]'', ''[[8]]'' dan ''[[6]]''. 
+Sesuai uraian pada [[Artifacts#korelasi|korelasi]] struktur project ini diatur dengan formasi berikut:<br><br>
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
+```
+786:Terms
+7:Primes(142857)
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+
+3: (5-7) ... 139
+7: (8-7) ... 114 + 285 = 399
+13: (2-4-8) ... 139 + 248 + 399 = 786
+19: (1-5-7) ... 786 + 157 + 786 = 1729
+```
+
+Dengan demikian ''[[Bagan Project]]'' strukturnya dibuat dalam 3 bagian yang masing² mewakili Formasi ''[[7]]'', ''[[8]]'' dan ''[[6]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
 Seperti bisa Anda lihat masing² bagian dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal I s/d IV'' sehingga totalnya ada ''[[10|sepuluh (10)]]'' sub seperti ini:
 
