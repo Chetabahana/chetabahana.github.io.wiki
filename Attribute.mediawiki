@@ -444,11 +444,6 @@ Sesuai uraian pada ''[[Attribute#korelasi|sub korelasi]]'', struktur project ini
 7:Primes(142857)
 └── 8:Primes(157248)
     └── 6:Primes(124875)
-
-3: (5-7) ... 139
-7: (8-7) ... 114 + 285 = 399
-13: (2-4-8) ... 139 + 248 + 399 = 786
-19: (1-5-7) ... 786 + 157 + 786 = 1729
 ```
 
 Dengan demikian ''[[Bagan Project]]'' strukturnya dibuat dalam ''[[3|tiga (3)]]'' bagian yang mana masing² mewakili Formasi ''(1). [[7|7:Primes(142857)]]'', ''(2). [[8|8:Primes(157248)]]'' dan ''(3).[[6|6:Primes(124875)]]''. 
@@ -482,38 +477,49 @@ Oleh karenanya dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bob
 
 ; [[Bagan Project]]
 
+Kemudian kita atur mengikuti formasi ini:<br><br>
+
+```
+3: (5-7) ... 139
+7: (8-7) ... 114 + 285 = 399
+13: (2-4-8) ... 139 + 248 + 399 = 786
+19: (1-5-7) ... 786 + 157 + 786 = 1729
+```
+
+Hasilnya akan seperti ini:
+
 ```
 1:1:0 - Piramida ... 7:Primes(142857)
-1:2:1 -- Assets ... 114
+1:2:1 -- Assets ...139
 1:2:2 --- Path
 1:3:3 --- Index
 1:3:4 -- Koleksi ... 
 1:3:5 --- Filter
 1:4:6 --- Reserve
-1:4:7 -- Pemetaan ... 285
+1:4:7 -- Pemetaan ... 248
 1:4:8 --- Capture
 1:4:9 --- Konversi
 
 2:1:0 - Tipe Diagram ... 8:Primes(157248)
-2:2:1 -- Struktur ... 157
+2:2:1 -- Struktur ... 114
 2:2:2 --- Model
 2:3:3 --- Hirarki
 2:3:4 -- Metode
 2:3:5 --- Proses
 2:4:6 --- Matriks
-2:4:7 -- Interaksi ... 248
+2:4:7 -- Interaksi ... 285
 2:4:8 --- Internal
 2:4:9 --- Eksternal
 
 3:1:0 - Programming ... 6:Primes(124875)
-3:2:1 -- Arsitektur ... 329
+3:2:1 -- Arsitektur ... 786
 3:2:2 --- Skema
 3:3:3 --- Korelasi
-3:3:4 -- Konfigurasi ... 289
+3:3:4 -- Konfigurasi ... 
 3:3:5 --- Struktur
 3:4:6 --- Interaksi
-3:4:7 -- Development ... 168
-3:4:8 --- Target
+3:4:7 -- Development ... 157
+3:4:8 --- Target ... 1729
 3:4:9 --- Algoritma
 ```
 
