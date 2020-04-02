@@ -489,38 +489,38 @@ Kemudian kita atur mengikuti formasi ini:<br><br>
 Hasilnya akan seperti ini:
 
 ```
-1:1:0 - Piramida ... 7:Primes(142857)
-1:2:1 -- Assets ...139
-1:2:2 --- Path
-1:3:3 --- Index
-1:3:4 -- Koleksi ... 
-1:3:5 --- Filter
-1:4:6 --- Reserve
-1:4:7 -- Pemetaan ... 248
-1:4:8 --- Capture
-1:4:9 --- Konversi
-
-2:1:0 - Tipe Diagram ... 8:Primes(157248)
-2:2:1 -- Struktur ... 114
-2:2:2 --- Model
-2:3:3 --- Hirarki
-2:3:4 -- Metode
-2:3:5 --- Proses
-2:4:6 --- Matriks
-2:4:7 -- Interaksi ... 285
-2:4:8 --- Internal
-2:4:9 --- Eksternal
-
-3:1:0 - Programming ... 6:Primes(124875)
-3:2:1 -- Arsitektur ... 786
-3:2:2 --- Skema
-3:3:3 --- Korelasi
-3:3:4 -- Konfigurasi ... 
-3:3:5 --- Struktur
-3:4:6 --- Interaksi
-3:4:7 -- Development ... 157
-3:4:8 --- Target ... 1729
-3:4:9 --- Algoritma
+   1:1:0 - Piramida ... 7:Primes(142857)
+   1:2:1 -- Assets ...139
+   1:2:2 --- Path
+   1:3:3 --- Index
+   1:3:4 -- Koleksi ... 
+   1:3:5 --- Filter
+   1:4:6 --- Reserve
+   1:4:7 -- Pemetaan ... 248
+   1:4:8 --- Capture ... 157 <--------------- ¤
+┌  1:4:9 --- Konversi ...                     |
+|                                             |
+|   2:1:0 - Tipe Diagram ... 8:Primes(157248) |
+|  2:2:1 -- Struktur ... 114 ...              |
+|  2:2:2 --- Model ...                        |
+|  2:3:3 --- Hirarki ...                      |
+|  2:3:4 -- Metode ...                        |
+|  2:3:5 --- Proses ...                       |      
+|  2:4:6 --- Matriks ...                      |
+|  2:4:7 -- Interaksi ... 285                 |
+|  2:4:8 --- Internal                         |
+|  2:4:9 --- Eksternal ... 157 -------------- ¤
+|  
+|  3:1:0 - Programming ... 6:Primes(124875)
+|  3:2:1 -- Arsitektur ... 786
+|  3:2:2 --- Skema
+|  3:3:3 --- Korelasi
+|  3:3:4 -- Konfigurasi ... 
+|  3:3:5 --- Struktur
+|  3:4:6 --- Interaksi
+|  3:4:7 -- Development ... 157
+└> 3:4:8 --- Target ... 1729
+   3:4:9 --- Algoritma
 ```
 
 Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
@@ -669,7 +669,7 @@ Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Programming#konfigur
 |  2:4:6 --- Matriks ΔΔ ... 285 (Channel)     |
 |  2:4:7 -- Interaksi ... 6:Δ                 |
 |  2:4:8 --- Internal ΔΔ ... 786 (Route)      |
-|  2:4:9 --- Eksternal ¤ ... 157 (Tree) –---- ¤
+|  2:4:9 --- Eksternal ...         ---------- ¤
 |
 |  3:1:0 - Development ... 168 (Method)
 |  3:2:1 -- Target 6:Δ ... 198 (Model)
