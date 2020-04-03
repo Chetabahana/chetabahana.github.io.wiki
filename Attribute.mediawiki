@@ -483,9 +483,12 @@ Oleh karenanya dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bob
 Kemudian kita atur mengikuti formasi ini:<br><br>
 
 ```
-
 7 + 8 + 6 = 21 
             └── 2 + 1 = 3
+
+3466 = 19 x 29 x ...
+        └── 1 + 9 = 10
+29 = 10th prime
 
 168 = 29 + 139
 786 = 168 + 329 + 289 = 168 + 681
@@ -594,6 +597,10 @@ Tipe Diagram akan mengusung pola ''[[Programming#node|8:P(157248)]]'' fokus ''''
 ; 168 = 139 + 29
 
 ```
+24434 = 17 x 19 x ...
+         └── 1 + 7 = 8
+19 = 8th prime
+
 +-----+-----+-----+-----+-----+-----+-----+
 |   1 |   2 |   3 |   4 |   5 |   6 |   7 |
 +-----+-----+-----+-----+-----+-----+-----+
@@ -601,6 +608,7 @@ Tipe Diagram akan mengusung pola ''[[Programming#node|8:P(157248)]]'' fokus ''''
 +-----+-----+-----+-----+-----+-----+-----+
 |   4 |   4 |   2 |   3 |   4 |   3 |   9 | 29
 +-----+-----+-----+-----+-----+-----+-----+
+          « 2,4,4 | 3,4 »      | 3,9
 ```
 
 Hasilnya akan seperti ini:
