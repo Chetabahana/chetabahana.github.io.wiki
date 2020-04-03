@@ -708,10 +708,29 @@ Hasilnya akan seperti ini:
 
 ====Updating====
 
-Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Programming#konfigurasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':
+Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':
 
 '''''X<sub>198</sub> = 876 - 678 = 198'''''<br>
 '''''X<sub>1729</sub> = 289+329+168+618+198+127 = 1729'''''
+
+```
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  60 |   - |   - |   - |  31 |  48 |   - |   - | 139
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |  31 |  48 |   - |   - | 168 |   1 | 248
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |  66 |   - |   - |   - |   - |   - |  48 | 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - | 228 |  57 | 285
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  40 |   - |   - | 200 |   - | 200 | 295 |  51 | 786
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   2 |   - |   - |  50 |   - |  10 |  95 |   - | 157
++-----+-----+-----+-----+-----+-----+-----+-----+
+  102    66    31   298    31   258   786   157 | 1729
+```
+
+Hasilnya akan seperti ini:
 
 ```
    1:1:0 - Arsitektur ... 329 (Attribute) 
