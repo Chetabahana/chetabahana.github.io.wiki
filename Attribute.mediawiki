@@ -16,6 +16,41 @@ diproses oleh '''''[[2|dua (2)]]''''' siklus:
 [[Route#delivery|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png width=300>]]
 
 ===Pola===
+====Umum====
+* [[Prime Hexagon: 0, 1, and negative numbers|http://www.hexspin.com/0-1-and-negative-numbers/]]
+
+Sifat khusus dari ''[[6|angka enam (6)]]'':<br><br>
+
+```
+6 = 1 x 2 x 3 = 1 + 2 + 3
+```
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+
+Penjumlahan node pada masing² layar akan menghasilkan ''[[3|tiga (3)]]'' angka:
+
+```
+Layer1 => 1 + 6 = 7
+Layer2 => 7 + 6 = 13 
+Layer3 => 13 + 6 = 19
+```
+
+[[19#shape|<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>]]
+
+Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' sesuai yang diterapkan pada ''[[Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]''. 
+
+[[Artifacts#model|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
+
+
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+```
+
+====Khusus====
 * [[Magic hexagon|https://en.wikipedia.org/wiki/Magic_hexagon]]
 
 [[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
@@ -101,41 +136,7 @@ Hasil akhir
    1     2     3     4     5     6     7     8     9
 ```
 
-====Umum====
-* [[Prime Hexagon: 0, 1, and negative numbers|http://www.hexspin.com/0-1-and-negative-numbers/]]
 
-Sifat khusus dari ''[[6|angka enam (6)]]'':<br><br>
-
-```
-6 = 1 x 2 x 3 = 1 + 2 + 3
-```
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
-
-Penjumlahan node pada masing² layar akan menghasilkan ''[[3|tiga (3)]]'' angka:
-
-```
-Layer1 => 1 + 6 = 7
-Layer2 => 7 + 6 = 13 
-Layer3 => 13 + 6 = 19
-```
-
-[[19#shape|<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>]]
-
-Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' sesuai yang diterapkan pada ''[[Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]''. 
-
-[[Artifacts#model|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
-
-
-```
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-```
-
-====Khusus====
 ===Form===
 
 * [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
