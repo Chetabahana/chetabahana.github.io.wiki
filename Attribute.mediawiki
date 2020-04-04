@@ -3,7 +3,47 @@
 __TOC__
 
 ==Skema==
+Struktur utama:
 
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+
+diproses oleh '''''[[2|dua (2)]]''''' siklus:
+
+[[Programming#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
+
+===Pola===
+* [[Magic hexagon|https://en.wikipedia.org/wiki/Magic_hexagon]]
+
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
+
+Formasi regenerasi:
+
+```
+7:Primes(142857) » 285 (Root 6)
+└── 8:Primes(157248) » 248 (Root 5)
+    └── 6:Primes(124875) » 157 (Root 4)
+```
+
+# ''[[Programming#pola|7:P(142857)]]'' fokus '''''[[Programming#arsitektur|angka² dasar]]''''' via ''[[Programming#matriks|formasi 2-8-5]]''
+# ''[[Programming#node|8:P(157248)]]'' fokus '''''[[Programming#konfigurasi|angka² kunci]]''''' via ''[[Programming#hirarki|formasi 2-4-8]]''
+# ''[[Programming#delivery|6:P(124875)]]'' fokus '''''[[Programming#development|pemrograman]]''''' via ''[[Programming#eksternal|formasi 1-5-7]]''
+
+```
+786:Terms
+7:Primes(142857)
+ 8:Primes(157248)
+    └── 6:Primes(124875)
+
+7 + 8 + 6 = 21 
+            └── 2 + 1 = 3
+
+3: (1-2) ... 786
+7: (8-7) ... 114 + 285 = 399
+13: (2-4-8) ... 139 + 248 + 399 = 786
+19: (1-5-7) ... 786 + 157 + 786 = 1729
+```
+
+====Umum====
 * [[Prime Hexagon: 0, 1, and negative numbers|http://www.hexspin.com/0-1-and-negative-numbers/]]
 
 Sifat khusus dari ''[[6|angka enam (6)]]'':<br><br>
@@ -37,7 +77,7 @@ Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' sesuai yang di
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 ```
 
-===Pola===
+====Khusus====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png width=400>|https://en.wikipedia.org/wiki/Graph_theory]]
 
@@ -92,48 +132,6 @@ Hasil akhir
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
    1     2     3     4     5     6     7     8     9
 ```
-
-====Umum====
-Struktur utama:
-
-[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
-
-diproses oleh '''''[[2|dua (2)]]''''' siklus:
-
-[[Programming#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
-
-====Khusus====
-* [[Magic hexagon|https://en.wikipedia.org/wiki/Magic_hexagon]]
-
-[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
-
-Formasi regenerasi:
-
-```
-7:Primes(142857) » 285 (Root 6)
-└── 8:Primes(157248) » 248 (Root 5)
-    └── 6:Primes(124875) » 157 (Root 4)
-```
-
-# ''[[Programming#pola|7:P(142857)]]'' fokus '''''[[Programming#arsitektur|angka² dasar]]''''' via ''[[Programming#matriks|formasi 2-8-5]]''
-# ''[[Programming#node|8:P(157248)]]'' fokus '''''[[Programming#konfigurasi|angka² kunci]]''''' via ''[[Programming#hirarki|formasi 2-4-8]]''
-# ''[[Programming#delivery|6:P(124875)]]'' fokus '''''[[Programming#development|pemrograman]]''''' via ''[[Programming#eksternal|formasi 1-5-7]]''
-
-```
-786:Terms
-7:Primes(142857)
- 8:Primes(157248)
-    └── 6:Primes(124875)
-
-7 + 8 + 6 = 21 
-            └── 2 + 1 = 3
-
-3: (1-2) ... 786
-7: (8-7) ... 114 + 285 = 399
-13: (2-4-8) ... 139 + 248 + 399 = 786
-19: (1-5-7) ... 786 + 157 + 786 = 1729
-```
-
 
 ===Form===
 
