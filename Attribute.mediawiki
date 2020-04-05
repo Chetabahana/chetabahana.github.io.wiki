@@ -775,73 +775,6 @@ Hasilnya akan seperti ini:
 
 ==Korelasi==
 
-Golden Ratio
-
-```
-168 = 29 + 139
-618 = 329 + 289
-786 = 168 + 618
-1729 » 7921 = 89²
-
-168 = π(1000) 
-1000 = π(89²)
-         └── 8 x 2 = 16
-         └── 9 x 2 = 18
-                     └── 16 & 18 = 1618
-                     └── 18th prime = 61
-                     └── 168 | 618 = 1618
-                                     └──1618 / 1000 = 1.618
-```
-
-===Delivery===
-
-Antara turunan dari sub ''7:P(142857)'', ''8:Primes(157248)'' dan ''6:Primes(124875)'' perlu kita atur supaya alur dari sub disesuaikan sesuai dengan ''formasi-19'' jika kotak ''[[bekarakter|https://www.mediawiki.org/wiki/Help:Formatting#Inserting_symbols]]'' sama.
-
-```                                                  
-|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| ° |ΔΔΔΔ  ΦΦ   •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
-
-Note:
-• = Init
-¤ = Terms
-Φ = Mirror
-Δ = Modulus
-```
-
-Alur ini kita sesuaikan dengan urutan ''7, 8, 6'' dari angka ''[[Trace|786]]'' dan angka ''[[5|lima (5)]]'' sebagai sentral yang ditunjukkan berdasarkan angka² terakhir pada ''formasi-29'' berikut ini:
-
-```
-  π  |  1     2     3     4     5     6     7     8     9
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-     |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 7
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 329 |  5  |  5  |  8  |  8
-     +-----+-----+-----+-----+
-     |  4  |  4  |  5  |  6  | 6
------+-----+-----+-----+-----+
- 168 |  3  |  3  |  5  |  5
------+-----+-----+-----+
-     |  6  |  6  |  6
-     +-----+-----+-----+-----+
- 289 |  3  |  3  |  2  |  7  | 7
-     +-----+-----+-----+-----+
-     |  3  |  4  |  6  |  6  | 6
------+-----+-----+-----+-----+
-```
-
-
-[[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
-
-[[27#khusus|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
-
-====Filosofi====
-====Analogy====
-
 ; [[Method|Formasi 168]]
 
 ''[[Method|Formasi 1-6-8]]'' mengusung fungsi multiteral terhadap formasi ''[[2|dua  (2)]]'' angka yaitu ''[[16|enambelas (16)]]'' dan ''[[18|delapanbelas (18)]]'' ke ''[[68|enampuluh delapan (68)]]'' sehingga memiliki korelasi dengan angka ''[[1|satu (1)]]'' sendiri, ''[[5|lima (5)]]'', dan ''[[7|tujuh (7)]]'':<br><br>
@@ -895,6 +828,72 @@ Development
 3:4:9 --- Identifikasi ... 
 ```
 
+===Delivery===
+
+Antara turunan dari sub ''7:P(142857)'', ''8:Primes(157248)'' dan ''6:Primes(124875)'' perlu kita atur supaya alur dari sub disesuaikan sesuai dengan ''formasi-19'' jika kotak ''[[bekarakter|https://www.mediawiki.org/wiki/Help:Formatting#Inserting_symbols]]'' sama.
+
+```                                                  
+|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ   •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
+
+Alur ini kita sesuaikan dengan urutan ''7, 8, 6'' dari angka ''[[Trace|786]]'' dan angka ''[[5|lima (5)]]'' sebagai sentral yang ditunjukkan berdasarkan angka² terakhir pada ''formasi-29'' berikut ini:
+
+```
+  π  |  1     2     3     4     5     6     7     8     9
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 7
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 329 |  5  |  5  |  8  |  8
+     +-----+-----+-----+-----+
+     |  4  |  4  |  5  |  6  | 6
+-----+-----+-----+-----+-----+
+ 168 |  3  |  3  |  5  |  5
+-----+-----+-----+-----+
+     |  6  |  6  |  6
+     +-----+-----+-----+-----+
+ 289 |  3  |  3  |  2  |  7  | 7
+     +-----+-----+-----+-----+
+     |  3  |  4  |  6  |  6  | 6
+-----+-----+-----+-----+-----+
+```
+
+
+[[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
+
+[[27#khusus|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
+
+====Filosofi====
+Golden Ratio
+
+```
+168 = 29 + 139
+618 = 329 + 289
+786 = 168 + 618
+1729 » 7921 = 89²
+
+168 = π(1000) 
+1000 = π(89²)
+         └── 8 x 2 = 16
+         └── 9 x 2 = 18
+                     └── 16 & 18 = 1618
+                     └── 18th prime = 61
+                     └── 168 | 618 = 1618
+                                     └──1618 / 1000 = 1.618
+```
+
+====Analogy====
 ===Template===
 Selanjutnya kita susun urutan ''[[Trace|786]]'' ini dengan angka ''[[50|limapuluh (50)]]'' pada ''[[29#khusus|29 Faktor Replikasi]]'' sehingga didapatkan transformasi ''[[Sequence|formasi 1-6-8]]'' dari ''[[Flowchart|formasi 2-8-9]]'' via ''[[Grammar|formasi 3-2-9]]''.
 
