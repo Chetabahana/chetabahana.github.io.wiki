@@ -317,7 +317,7 @@ Hasilnya akan seperti ini:
    1:4:6 --- Reserve
    1:4:7 -- Pemetaan ... 6:Primes(124875)
    1:4:8 --- Capture ... 157 <--------------- ¤
-┌  1:4:9 --- Konversi ... 943                 |
+┌  1:4:9 --- Konversi ... 157 + 786 (XY)      |
 |                                             |
 |  2:1:0 - Tipe Diagram ...                   |
 |  2:2:1 -- Struktur ...                      |
@@ -337,8 +337,8 @@ Hasilnya akan seperti ini:
 |  3:3:4 -- Konfigurasi ... 
 |  3:3:5 --- Struktur
 |  3:4:6 --- Interaksi
-|  3:4:7 -- Development ... 786
-└> 3:4:8 --- Target ... 943
+|  3:4:7 -- Development ... 786 (XX)
+└> 3:4:8 --- Target ... XY
    3:4:9 --- Algoritma ... 1729
 ```
 
