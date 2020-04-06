@@ -152,6 +152,24 @@ Formasi ini diatur mengikuti alur sesuai ''[[Programming#faktorisasi|formasi-19]
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 ```
 
+Antara turunan dari sub ''7:P(142857)'', ''8:Primes(157248)'' dan ''6:Primes(124875)'' perlu kita atur supaya alur dari sub disesuaikan sesuai dengan ''formasi-19'' jika kotak ''[[bekarakter|https://www.mediawiki.org/wiki/Help:Formatting#Inserting_symbols]]'' sama.
+
+```                                                  
+|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ   •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
+
 Hasilnya akan seperti ini:
 
 ```                                                  
@@ -823,24 +841,6 @@ Hasilnya akan seperti ini:
 ====Diagram====
 
 ==Korelasi==
-Antara turunan dari sub ''7:P(142857)'', ''8:Primes(157248)'' dan ''6:Primes(124875)'' perlu kita atur supaya alur dari sub disesuaikan sesuai dengan ''formasi-19'' jika kotak ''[[bekarakter|https://www.mediawiki.org/wiki/Help:Formatting#Inserting_symbols]]'' sama.
-
-```                                                  
-|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| ° |ΔΔΔΔ  ΦΦ   •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
-
-Note:
-• = Init
-¤ = Terms
-Φ = Mirror
-Δ = Modulus
-```
-
 ; [[Method|Formasi 168]]
 
 ''[[Method|Formasi 1-6-8]]'' mengusung fungsi multiteral terhadap formasi ''[[2|dua  (2)]]'' angka yaitu ''[[16|enambelas (16)]]'' dan ''[[18|delapanbelas (18)]]'' ke ''[[68|enampuluh delapan (68)]]'' sehingga memiliki korelasi dengan angka ''[[1|satu (1)]]'' sendiri, ''[[5|lima (5)]]'', dan ''[[7|tujuh (7)]]'':<br><br>
