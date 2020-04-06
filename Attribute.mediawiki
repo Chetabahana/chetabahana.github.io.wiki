@@ -86,14 +86,6 @@ Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' dan berujung d
 
 [[Artifacts#model|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
 
-```
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-```
-
 ====Umum====
 
 Bilangan yang menjadi patokan dari uraian mengikuti ''[[Programming#faktorisasi|modulo 30]]'':
@@ -228,9 +220,17 @@ Formasi regenerasi:
 19: (1-5-7) ... 786 + 157 + 786 = 1729
 ```
 
+[[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png width=400>|https://en.wikipedia.org/wiki/Graph_theory]]
+
 Detilnya saya bahas [[Flowchart#metode|terpisah]] dimana dari angka ini didapatkan angka '''''[[15#metode|1771]]''''' yang terkait dengan ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' mencakup [[15#internal|pemutusan]] dan [[15#eksternal|penggabungan]] kembali sel kromosom.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png width=400>|https://en.wikipedia.org/wiki/Graph_theory]]
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+```
 
 ''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
 
