@@ -96,7 +96,21 @@ Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' dan berujung d
 
 ====Umum====
 
-Penempatan bilangannya bisa dijelaskan seperti berikut ini:
+; COMPOSITE and PRIMES as a self organized system (12/12/12)
+
+* 2 and 10 act as "doubler" alternating between the doubling of prime next to them and across ''(Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>)''.
+* The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions ''(Red: illustrated by a [[perfect square|https://en.wikipedia.org/wiki/Quadrilateral]] covering number <b>3</b>)''.
+* The number 4 multiplies itself trough the system as a [[Equilateral Triangles|https://en.wikipedia.org/wiki/Equilateral_triangle]]. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions ''(Red: illustrated by a [[triangle|https://en.wikipedia.org/wiki/Triangle]] covering number <b>4</b>)''.
+* 5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise (''Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])''.
+* The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12 ''(Red: illustrated by a [[straight line|https://en.wikipedia.org/wiki/Line_(geometry)]])''.
+* 7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise ''(Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])''.
+* 11 is the top left prime position it cascades out to the left and circles back around the system ''(Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]])''.
+* 1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system (''Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]])''.
+* Exception to the prime position occur when prime interact with each other. The first exception (25) to the prime position is when 5 multiplies by itself or is squared. The second exception (35) is 5 interracting with 7.
+* All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.
+
+Penempatan bilangannya bisa dijelaskan seperti berikut ini:<br><br>
+
 ```
 ---
 19:40:6
@@ -136,6 +150,26 @@ Formasi ini diatur mengikuti alur sesuai ''[[Programming#faktorisasi|formasi-19]
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 | 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+
+Hasilnya akan seperti ini:
+
+```                                                  
+|               168 (Method)              |          329 (Attribute)          |          289 (Artifacts)          |
++-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |  10 |  11 |  12 |  13 |  14 |  15 |  16 |  17 |  18 |  19 |
++-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|   2 |  60 |  40 |   1 |  30 |  30 |   5 |   1 |  30 | 200 |   8 |  40 |  50 |   1 |  30 | 200 |   8 |  10 |  40 |
++-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|     |     |     | 139 |     |     |     | 139 |     |     |     |     |     | 139 |     |     |     |     |     |
++-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  °  | ΔΔΔΔ   ΦΦ    •     ΔΔ    ΔΔ    ¤  |  •     ΔΔ   ΦΦΦ    Φ     ΦΦ  ¤¤¤¤ |  •     ΔΔ   ΦΦΦ    Φ     ¤¤    ΦΦ |  
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
 ```
 
 ====Khusus====
@@ -1068,40 +1102,7 @@ Project Mapping:
 ====Branching====
 * [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
 
-Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':
-
-; COMPOSITE and PRIMES as a self organized system (12/12/12)
-* 2 and 10 act as "doubler" alternating between the doubling of prime next to them and across ''(Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>)''.
-* The number 3 multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions ''(Red: illustrated by a [[perfect square|https://en.wikipedia.org/wiki/Quadrilateral]] covering number <b>3</b>)''.
-* The number 4 multiplies itself trough the system as a [[Equilateral Triangles|https://en.wikipedia.org/wiki/Equilateral_triangle]]. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions ''(Red: illustrated by a [[triangle|https://en.wikipedia.org/wiki/Triangle]] covering number <b>4</b>)''.
-* 5 is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise (''Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])''.
-* The number 6 multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12 ''(Red: illustrated by a [[straight line|https://en.wikipedia.org/wiki/Line_(geometry)]])''.
-* 7 is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise ''(Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])''.
-* 11 is the top left prime position it cascades out to the left and circles back around the system ''(Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]])''.
-* 1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system (''Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]])''.
-* Exception to the prime position occur when prime interact with each other. The first exception (25) to the prime position is when 5 multiplies by itself or is squared. The second exception (35) is 5 interracting with 7.
-* All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.
-
-
-```                                                  
-|               168 (Method)              |          329 (Attribute)          |          289 (Artifacts)          |
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |  10 |  11 |  12 |  13 |  14 |  15 |  16 |  17 |  18 |  19 |
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|   2 |  60 |  40 |   1 |  30 |  30 |   5 |   1 |  30 | 200 |   8 |  40 |  50 |   1 |  30 | 200 |   8 |  10 |  40 |
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|     |     |     | 139 |     |     |     | 139 |     |     |     |     |     | 139 |     |     |     |     |     |
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|  °  | ΔΔΔΔ   ΦΦ    •     ΔΔ    ΔΔ    ¤  |  •     ΔΔ   ΦΦΦ    Φ     ΦΦ  ¤¤¤¤ |  •     ΔΔ   ΦΦΦ    Φ     ¤¤    ΦΦ |  
-
-Note:
-• = Init
-¤ = Terms
-Φ = Mirror
-Δ = Modulus
-```
-
-Hasilnya akan seperti ini:
+Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':<br><br>
 
 ```
    1:1:0 - Arsitektur ... 329 (Attribute) 
