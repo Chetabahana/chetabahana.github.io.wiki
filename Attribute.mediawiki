@@ -200,24 +200,6 @@ Note:
 Detilnya saya bahas [[Flowchart#metode|terpisah]] dimana dari angka ini didapatkan angka '''''[[15#metode|1771]]''''' yang terkait dengan ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' mencakup [[15#internal|pemutusan]] dan [[15#eksternal|penggabungan]] kembali sel kromosom.
 
 ```
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
-```
-
-''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
-
-Sebagai [[15#Relevansi|relevansi]] dengan identitas dari kromosom maka bisa saya uraikan seperti ini:
-
-# Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk (M dan F).  
-# [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk (C1 dan C2).
-
-
-```
 Twin Primes: 
 (5,7), (11,13), (17,19)
 
@@ -246,6 +228,63 @@ Twin Primes:
 +-----+-----+-----+-----+-----+-----+-----+   └── 29 + 139 = 168
           « 2,4,4 | 3,4 »     | 3,9     └── 943 = 786 + 157
 ```
+
+Alur ini kita sesuaikan dengan urutan ''7, 8, 6'' dari angka ''[[Trace|786]]'' dan angka ''[[5|lima (5)]]'' sebagai sentral yang ditunjukkan berdasarkan angka² terakhir pada ''formasi-29'' berikut ini:
+
+; 7865676 = 13 x 7<sup>5</sup> x 3<sup>2</sup> x 2<sup>2</sup>
+
+```
+1729 |  1     2     3     4     5     6     7     8     9
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 7
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 786 |  5  |  5  |  8  |  8
+     +-----+-----+-----+-----+
+     |  4  |  4  |  5  |  6  | 6
+-----+-----+-----+-----+-----+
+     |  3  |  3  |  5  |  5
+     +-----+-----+-----+
+ 157 |  6  |  6  |  6
+     +-----+-----+-----+-----+
+     |  3  |  3  |  2  |  7  | 7
+-----+-----+-----+-----+-----+
+ 786 |  3  |  4  |  6  |  6  | 6
+-----+-----+-----+-----+-----+
+     | 102    66   329   289
+```
+
+''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
+
+Sebagai [[15#Relevansi|relevansi]] dengan identitas dari kromosom maka bisa saya uraikan seperti ini:
+
+# Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk (M dan F).  
+# [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk (C1 dan C2).
+
+Hasil akhir
+
+'''''X<sub>108</sub> = 786 - 678 = 108'''''
+
+```
+-----+-----+-----+-----+-----+
+ 786 |  3  |  4  |  6  |  6  | 19
+-----+-----+-----+-----+-----+
+     |  5  |  3  |  2  |  7  | 17
+     +-----+-----+-----+-----+
+ 157 |  6  |  6  | 12 (M dan F)
+     +-----+-----+-----+
+     |  3  |  3  |  5  | 11
+-----+-----+-----+-----+-----+
+     |  4  |  4  |  5  |  6  | 19
+     +-----+-----+-----+-----+
+ 786 |  5  |  5  |  8  | 18
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+1729 |  1     2     3     4     5     6     7     8     9
+```
+
 
 Golden Ratio
 
@@ -482,29 +521,6 @@ Posisi awal
 +-----+-----+-----+
 |  6  |  6  | 12 (M dan F)
 +-----+-----+
-```
-
-Hasil akhir
-
-'''''X<sub>108</sub> = 786 - 678 = 108'''''
-
-```
------+-----+-----+-----+-----+
-     |  3  |  4  |  6  |  6  | 19
-     +-----+-----+-----+-----+
- 289 |  5  |  3  |  2  |  7  | 17
-     +-----+-----+-----+-----+
-     |  6  |  6  | 12 (M dan F)
------+-----+-----+-----+
- 168 |  3  |  3  |  5  | 11
------+-----+-----+-----+-----+
-     |  4  |  4  |  5  |  6  | 19
-     +-----+-----+-----+-----+
- 329 |  5  |  5  |  8  | 18
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
-     |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-  π  |  1     2     3     4     5     6     7     8     9
 ```
 
 ====Frame====
@@ -1040,29 +1056,6 @@ Arsitektur
 ```
 
 ====Analogy====
-Alur ini kita sesuaikan dengan urutan ''7, 8, 6'' dari angka ''[[Trace|786]]'' dan angka ''[[5|lima (5)]]'' sebagai sentral yang ditunjukkan berdasarkan angka² terakhir pada ''formasi-29'' berikut ini:
-
-; 7865676 = 13 x 7<sup>5</sup> x 3<sup>2</sup> x 2<sup>2</sup>
-
-```
-1729 |  1     2     3     4     5     6     7     8     9
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-     |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 7
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 786 |  5  |  5  |  8  |  8
-     +-----+-----+-----+-----+
-     |  4  |  4  |  5  |  6  | 6
------+-----+-----+-----+-----+
-     |  3  |  3  |  5  |  5
-     +-----+-----+-----+
- 157 |  6  |  6  |  6
-     +-----+-----+-----+-----+
-     |  3  |  3  |  2  |  7  | 7
------+-----+-----+-----+-----+
- 786 |  3  |  4  |  6  |  6  | 6
------+-----+-----+-----+-----+
-     | 102    66   329   289
-```
 
 [[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
 
