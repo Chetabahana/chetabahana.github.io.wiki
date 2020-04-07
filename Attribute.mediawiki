@@ -101,6 +101,161 @@ Formasi ini diatur mengikuti alur sesuai ''[[Programming#faktorisasi|formasi-19]
 ```
 
 ====Umum====
+* [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
+
+Sesuai uraian pada ''[[Attribute#korelasi|sub korelasi]]'', struktur project ini diatur dengan formasi berikut:<br><br>
+
+```
+786:Terms
+7:Primes(142857)
+└── 8:Primes(157248)
+    └── 6:Primes(124875)
+```
+
+Dengan demikian ''[[Bagan Project]]'' strukturnya dibuat dalam ''[[3|tiga (3)]]'' bagian yang mana masing² mewakili Formasi ''(1). [[7|7:Primes(142857)]]'', ''(2). [[8|8:Primes(157248)]]'' dan ''(3).[[6|6:Primes(124875)]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
+
+Masing² bagian dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal I s/d IV'' :
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=500>]]
+
+Sehingga ada ''[[10|sepuluh (10)]]'' sub seperti ini:
+
+```
+1:1:0 - Piramida ... (1)
+1:2:1 -- Assets... (2)
+1:2:2 --- Path ... (3)
+1:3:3 --- Index ... (4)
+1:3:4 -- Koleksi ... (5)
+1:3:5 --- Filter ... (6)
+1:4:6 --- Reserve ... (7)
+1:4:7 -- Pemetaan ... (8)
+1:4:8 --- Capture ... (9)
+1:4:9 --- Konversi ... (10)
+```
+
+Dimana yang setiap bagian ini akan mempunyai bobot:
+
+'''''1 + 4 + 6 + 4 + 1 = 1 + 14 + 1 = 16'''''
+
+Oleh karenanya dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''.
+
+
+; [[Programming]]
+
+Kemudian kita atur mengikuti formasi ini:<br><br>
+
+```
+7 + 8 + 6 = 21 
+            └── 2 + 1 = 3
+
+3466 = 19 x 29 x ...
+        └── 1 + 9 = 10
+29 = 10th prime
+
+168 = 29 + 139
+786 = 168 + 329 + 289 = 168 + 681
+
+3: (1-2) ... 786
+7: (8-7) ... 114 + 285 = 399
+13: (2-4-8) ... 139 + 248 + 399 = 786
+19: (1-5-7) ... 786 + 157 + 786 = 1729
+```
+
+Hasilnya akan seperti ini:
+
+```
+   1:1:0 - Piramida ... 786
+   1:2:1 -- Assets ... 7:Primes(142857)
+   1:2:2 --- Path
+   1:3:3 --- Index
+   1:3:4 -- Koleksi ... 8:Primes(157248)
+   1:3:5 --- Filter
+   1:4:6 --- Reserve
+   1:4:7 -- Pemetaan ... 6:Primes(124875)
+   1:4:8 --- Capture ... 157 <--------------- ¤
+┌  1:4:9 --- Konversi ... 157 + 786 (XY)      |
+|                                             |
+|  2:1:0 - Tipe Diagram ...                   |
+|  2:2:1 -- Struktur ...                      |
+|  2:2:2 --- Model ...                        |
+|  2:3:3 --- Hirarki ...                      |
+|  2:3:4 -- Metode ...                        |
+|  2:3:5 --- Proses ...                       |      
+|  2:4:6 --- Matriks ...                      |
+|  2:4:7 -- Interaksi ...                     |
+|  2:4:8 --- Internal ...                     |
+|  2:4:9 --- Eksternal ... 157 -------------- ¤
+|  
+|  3:1:0 - Bagan Project ... 
+|  3:2:1 -- Arsitektur ... 
+|  3:2:2 --- Skema
+|  3:3:3 --- Korelasi
+|  3:3:4 -- Konfigurasi ... 
+|  3:3:5 --- Struktur
+|  3:4:6 --- Interaksi
+|  3:4:7 -- Development ... 786 (XX)
+└> 3:4:8 --- Target ... XY
+   3:4:9 --- Algoritma ... 1729
+```
+
+Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
+
+====Khusus====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=400>|https://srilalithatripurasundari.wordpress.com/sri-lalitha-tripura-sundari-a-complete-encyclopedia-2/sri-chakra-or-shri-yantra/sri-yantra-drawing-procedure/method/geomentry-of-sri-yantra/]]
+
+; [[Piramida]]
+
+Piramida akan mengusung pola ''[[Programming#pola|7:P(142857)]]'' fokus '''''[[Programming#arsitektur|angka² dasar]]''''' via ''[[Flowchart#simetri|formasi 1-3-9]]'':<br><br>
+
+```
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+|  19 |  17 |  12 |  11 |  19 |  18 |  43 | 139
++-----+-----+-----+-----+-----+-----+-----+
+|               1             |   3 |   9 | 139
++-----+-----+-----+-----+-----+-----+-----+
+```
+
+Hasilnya akan seperti ini:
+
+```
+1:1:0 - Assets ... 7:Primes(142857)
+1:2:1 -- Path ... 
+1:2:2 --- Aspek ...
+1:3:3 --- Setup ... 
+1:3:4 -- Scheme ...
+1:3:5 --- Chart ... 
+1:4:6 --- Custom ... 
+1:4:7 -- Index ...
+1:4:8 --- Kondisi ... 
+1:4:9 --- Element ... 
+
+2:1:0 - Koleksi ... 8:Primes(157248)
+2:2:1 -- Filter ... 
+2:2:2 --- Style ... 
+2:3:3 --- Segmen ... 
+2:3:4 -- Sorting ... 
+2:3:5 --- Section ... 
+2:4:6 --- Alokasi ... 
+2:4:7 -- Reserve ...
+2:4:8 --- Extract ... 
+2:4:9 --- Prosedur ... 
+
+3:1:0 - Pemetaan ... 6:Primes(124875)
+3:2:1 -- Capture ...
+3:2:2 --- Notasi ... 
+3:3:3 --- Posture ...
+3:3:4 -- Quality ...
+3:3:5 --- Measure ...
+3:4:6 --- Prediksi ...
+3:4:7 -- Konversi ...
+3:4:8 --- Resource ... 
+3:4:9 --- Direction ... 
+```
 
 Antara turunan dari sub ''7:P(142857)'', ''8:Primes(157248)'' dan ''6:Primes(124875)'' perlu kita atur supaya alur dari sub disesuaikan sesuai dengan ''formasi-19'' jika kotak ''[[bekarakter|https://www.mediawiki.org/wiki/Help:Formatting#Inserting_symbols]]'' sama.
 
@@ -200,7 +355,7 @@ Anda akan melihat bahwa saya sudah mengatur ''[[rangkaian|https://github.com/che
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>|https://www.primes.tech/2st-chapter/]]
 
-====Khusus====
+===Form===
 * [[Magic hexagon|https://en.wikipedia.org/wiki/Magic_hexagon]]
 
 [[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
@@ -298,163 +453,7 @@ Hasil akhir
   π  |  1     2     3     4     5     6     7     8     9
 ```
 
-===Form===
-
-* [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
-
-Sesuai uraian pada ''[[Attribute#korelasi|sub korelasi]]'', struktur project ini diatur dengan formasi berikut:<br><br>
-
-```
-786:Terms
-7:Primes(142857)
-└── 8:Primes(157248)
-    └── 6:Primes(124875)
-```
-
-Dengan demikian ''[[Bagan Project]]'' strukturnya dibuat dalam ''[[3|tiga (3)]]'' bagian yang mana masing² mewakili Formasi ''(1). [[7|7:Primes(142857)]]'', ''(2). [[8|8:Primes(157248)]]'' dan ''(3).[[6|6:Primes(124875)]]''. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
-
-Masing² bagian dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal I s/d IV'' :
-
-[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=500>]]
-
-Sehingga ada ''[[10|sepuluh (10)]]'' sub seperti ini:
-
-```
-1:1:0 - Piramida ... (1)
-1:2:1 -- Assets... (2)
-1:2:2 --- Path ... (3)
-1:3:3 --- Index ... (4)
-1:3:4 -- Koleksi ... (5)
-1:3:5 --- Filter ... (6)
-1:4:6 --- Reserve ... (7)
-1:4:7 -- Pemetaan ... (8)
-1:4:8 --- Capture ... (9)
-1:4:9 --- Konversi ... (10)
-```
-
-Dimana yang setiap bagian ini akan mempunyai bobot:
-
-'''''1 + 4 + 6 + 4 + 1 = 1 + 14 + 1 = 16'''''
-
-Oleh karenanya dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''.
-
 ====Frame====
-
-; [[Programming]]
-
-Kemudian kita atur mengikuti formasi ini:<br><br>
-
-```
-7 + 8 + 6 = 21 
-            └── 2 + 1 = 3
-
-3466 = 19 x 29 x ...
-        └── 1 + 9 = 10
-29 = 10th prime
-
-168 = 29 + 139
-786 = 168 + 329 + 289 = 168 + 681
-
-3: (1-2) ... 786
-7: (8-7) ... 114 + 285 = 399
-13: (2-4-8) ... 139 + 248 + 399 = 786
-19: (1-5-7) ... 786 + 157 + 786 = 1729
-```
-
-Hasilnya akan seperti ini:
-
-```
-   1:1:0 - Piramida ... 786
-   1:2:1 -- Assets ... 7:Primes(142857)
-   1:2:2 --- Path
-   1:3:3 --- Index
-   1:3:4 -- Koleksi ... 8:Primes(157248)
-   1:3:5 --- Filter
-   1:4:6 --- Reserve
-   1:4:7 -- Pemetaan ... 6:Primes(124875)
-   1:4:8 --- Capture ... 157 <--------------- ¤
-┌  1:4:9 --- Konversi ... 157 + 786 (XY)      |
-|                                             |
-|  2:1:0 - Tipe Diagram ...                   |
-|  2:2:1 -- Struktur ...                      |
-|  2:2:2 --- Model ...                        |
-|  2:3:3 --- Hirarki ...                      |
-|  2:3:4 -- Metode ...                        |
-|  2:3:5 --- Proses ...                       |      
-|  2:4:6 --- Matriks ...                      |
-|  2:4:7 -- Interaksi ...                     |
-|  2:4:8 --- Internal ...                     |
-|  2:4:9 --- Eksternal ... 157 -------------- ¤
-|  
-|  3:1:0 - Bagan Project ... 
-|  3:2:1 -- Arsitektur ... 
-|  3:2:2 --- Skema
-|  3:3:3 --- Korelasi
-|  3:3:4 -- Konfigurasi ... 
-|  3:3:5 --- Struktur
-|  3:4:6 --- Interaksi
-|  3:4:7 -- Development ... 786 (XX)
-└> 3:4:8 --- Target ... XY
-   3:4:9 --- Algoritma ... 1729
-```
-
-Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
-
-====Outline====
-[[<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=400>|https://srilalithatripurasundari.wordpress.com/sri-lalitha-tripura-sundari-a-complete-encyclopedia-2/sri-chakra-or-shri-yantra/sri-yantra-drawing-procedure/method/geomentry-of-sri-yantra/]]
-
-; [[Piramida]]
-
-Piramida akan mengusung pola ''[[Programming#pola|7:P(142857)]]'' fokus '''''[[Programming#arsitektur|angka² dasar]]''''' via ''[[Flowchart#simetri|formasi 1-3-9]]'':<br><br>
-
-```
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-|  19 |  17 |  12 |  11 |  19 |  18 |  43 | 139
-+-----+-----+-----+-----+-----+-----+-----+
-|               1             |   3 |   9 | 139
-+-----+-----+-----+-----+-----+-----+-----+
-```
-
-Hasilnya akan seperti ini:
-
-```
-1:1:0 - Assets ... 7:Primes(142857)
-1:2:1 -- Path ... 
-1:2:2 --- Aspek ...
-1:3:3 --- Setup ... 
-1:3:4 -- Scheme ...
-1:3:5 --- Chart ... 
-1:4:6 --- Custom ... 
-1:4:7 -- Index ...
-1:4:8 --- Kondisi ... 
-1:4:9 --- Element ... 
-
-2:1:0 - Koleksi ... 8:Primes(157248)
-2:2:1 -- Filter ... 
-2:2:2 --- Style ... 
-2:3:3 --- Segmen ... 
-2:3:4 -- Sorting ... 
-2:3:5 --- Section ... 
-2:4:6 --- Alokasi ... 
-2:4:7 -- Reserve ...
-2:4:8 --- Extract ... 
-2:4:9 --- Prosedur ... 
-
-3:1:0 - Pemetaan ... 6:Primes(124875)
-3:2:1 -- Capture ...
-3:2:2 --- Notasi ... 
-3:3:3 --- Posture ...
-3:3:4 -- Quality ...
-3:3:5 --- Measure ...
-3:4:6 --- Prediksi ...
-3:4:7 -- Konversi ...
-3:4:8 --- Resource ... 
-3:4:9 --- Direction ... 
-```
 
 ; [[Tipe Diagram]]
 
@@ -514,6 +513,7 @@ Hasilnya akan seperti ini:
 3:4:9 --- Komposisi ... 
 ```
 
+====Outline====
 ; [[Bagan Project]]
 
 Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#implementasi|sub programming]]''. Setiap bahasan tentang angka ''[[Programming#implementasi|1729]]'' kita arahkan kesini:<br><br>
