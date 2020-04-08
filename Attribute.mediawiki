@@ -13,10 +13,31 @@ diproses oleh '''''[[2|dua (2)]]''''' siklus:
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74100073-58ad1000-4b5d-11ea-93e0-adfeb9706e07.png width=350>]]
 
+Secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' dapat diuraikan seperti berikut:
+
+```
+168 = 29 + 139
+618 = 329 + 289
+786 = 168 + 618
+
+943 = 786 + 157
+1729 = 943 + 786
+1729 » 7921 = 89²
+
+168 = π(1000) 
+1000 = π(89²)
+         └── 8 x 2 = 16
+         └── 9 x 2 = 18
+                     └── 16 & 18 = 1618
+                     └── 18th prime = 61
+                     └── 168 | 618 = 1618
+                                     └──1618 / 1000 = 1.618 = Golden Ratio
+```
+
 ===Pola===
 * [[Prime Hexagon: 0, 1, and negative numbers|http://www.hexspin.com/0-1-and-negative-numbers/]]
 
-Secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' dapat diuraikan seperti berikut:
+Sesuai uraian pada ''[[Programming]]'', struktur project ini diatur dengan formasi berikut:
 
 <br>[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
@@ -339,26 +360,6 @@ Note:
 Δ = Modulus
 ```
 
-Sesuai uraian pada ''[[Attribute#korelasi|sub korelasi]]'', struktur project ini diatur dengan formasi berikut:
-
-```
-168 = 29 + 139
-618 = 329 + 289
-786 = 168 + 618
-
-943 = 786 + 157
-1729 = 943 + 786
-1729 » 7921 = 89²
-
-168 = π(1000) 
-1000 = π(89²)
-         └── 8 x 2 = 16
-         └── 9 x 2 = 18
-                     └── 16 & 18 = 1618
-                     └── 18th prime = 61
-                     └── 168 | 618 = 1618
-                                     └──1618 / 1000 = 1.618 = Golden Ratio
-```
 Untuk itu kita akan telusuri setiap bagian formasi ini lebih lanjut dengan menggunakan Segitiga Pascal.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
