@@ -360,6 +360,36 @@ Note:
 Δ = Modulus
 ```
 
+Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya ''[[29|duapuluh sembilan (29)]]''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
+
+[[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
+
+Tabulasi ini identik dengan korelasi dari ''[[Model#Konfigurasi|formasi 2-8-5]]'' dan ''[[Method|formasi 1-1-4]]'' terhadap transformasi angka ''[[4|empat (4)]]'' dan ''[[7|tujuh (7)]]'' sebagai faktor dari angka ''[[28|duapuluhdelapan (28)]]'':
+
+```
++------+------+------+------+------+------+------+------+
+| 1771 | .... | 1463 | .... | 1309 | 1001 |  847 |  539 | 6 ---------+
++------+------+------+------+------+------+------+------+            |
+| 2093 | 1859 | 1729 | 1578 | 1547 | 1183 | 1001 |  637 | 8 ---+     |
++------+------+------+------+------+------+------+------+      | 13  |
+                     | 2057 | 2023 | 1547 | 1309 |  833 | 5 ---+     |
+                     +------+------+------+------+------+            |
+                                   | 1729 | 1463 |  931 | 3 ---+     |
+                                   +------+------+------+      |     |
+                                   | 2093 | 1771 | 1127 | 3    |     |
+                                   +------+------+------+      |     |
+                                                 | 1421 | 1*   |     | 7
+                                                 +------+      |     |
+                                                 | 1519 | 1    | 4   |
+                                                 +------+      |     |
+                                                 | 1813 | 1 ---+     |
+                                                 +------+            |
+                                                 | 2009 | 1 ---------+
+                                                 +------+
+```
+
+Struktur angka² ini diuraikan dengan acuan angka '''''[[14|empatbelas (14)]]''''' dalam bentuk ''formasi 1-4-2-1'' (lihat symbol ''1*'') seperti yang terlihat pada ''[[29#outline|formasi-19]]'' berikut:
+
 Hasilnya akan berlaku sebagai formasi input ''(M dan F)'' untuk ''(C1 dan C2)''. Untuk itu kita akan telusuri setiap bagian formasi ini lebih lanjut dengan menggunakan Segitiga Pascal.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
