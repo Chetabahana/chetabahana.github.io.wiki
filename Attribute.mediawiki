@@ -285,6 +285,26 @@ Hasil akhir
 1729 |  1     2     3     4     5     6     7     8     9
 ```
 
+Hasilnya sesuai dengan konfigurasi:
+
+```                                                  
+|                168 (Method)              |
++-----+------+-----+-----+-----+-----+-----+
+|   1 |    2 |   3 |   4 |   5 |   6 |   7 |
++-----+------+-----+-----+-----+-----+-----+
+|   2 |   60 |  40 |   1 |  30 |  30 |   5 |
++-----+------+-----+-----+-----+-----+-----+
+| 786 | 1729 | 289 | 139 | 157 | 157 | 168 |
++-----+------+-----+-----+-----+-----+-----+
+|  °  | ΔΔΔΔ    ΦΦ |  •     ΔΔ    ΔΔ    ¤  | 
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
+
 ===Form===
 * [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
