@@ -413,6 +413,8 @@ Note:
 Δ = Modulus
 ```
 
+====Frame====
+
 Selanjutnya kita susun urutan ''[[Trace|786]]'' ini dengan angka ''[[50|limapuluh (50)]]'' pada ''[[29#khusus|29 Faktor Replikasi]]'' sehingga didapatkan transformasi ''[[Sequence|formasi 1-6-8]]'' dari ''[[Flowchart|formasi 2-8-9]]'' via ''[[Grammar|formasi 3-2-9]]''.
 
 [[Programming#internal|<img src=https://user-images.githubusercontent.com/36441664/76411514-90111580-63c4-11ea-8634-876a41810a7b.png>]]
@@ -462,6 +464,8 @@ Selanjutnya kita susun urutan ''[[Trace|786]]'' ini dengan angka ''[[50|limapulu
 
 [[https://user-images.githubusercontent.com/36441664/77237821-f46e7900-6bfd-11ea-92a5-477e3920f35f.jpg]]
 
+====Outline====
+
 ```
 |          329 (Attribute)          |          289 (Artifacts)          |
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
@@ -496,7 +500,38 @@ Dengan demikian pelusuran ditujukan ke ''[[Method|formasi 289]]'' berupa kuadrat
 
 [[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
 
-Hasilnya akan berlaku sebagai formasi input ''(M dan F)'' untuk ''(C1 dan C2)''. Untuk itu kita akan telusuri setiap bagian formasi ini lebih lanjut dengan menggunakan Segitiga Pascal.
+Hasilnya akan berlaku sebagai formasi input ''(M dan F)'' untuk ''(C1 dan C2)''. 
+
+'''''7 + 8 + 6 = 21 » 2 + 1 = 3'''''<br>
+'''''X<sub>786</sub> = 139+248+114+285 = 786'''''<br>
+'''''X<sub>1729</sub> = 139+248+114+285+786+157 = 1729'''''
+
+
+```
+X108 = 786 - 678 = 108
+
+-----+-----+-----+-----+-----+
+     |  3  |  4  |  6  |  6  | 19
+     +-----+-----+-----+-----+
+ 289 |  5  |  3  |  2  |  7  | 17
+     +-----+-----+-----+-----+
+     |  6  |  6  | 12 (M dan F)
+-----+-----+-----+-----+
+ 168 |  3  |  3  |  5  | 11
+-----+-----+-----+-----+-----+
+     |  4  |  4  |  5  |  6  | 19
+     +-----+-----+-----+-----+
+ 329 |  5  |  5  |  8  | 18
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  π  |  1     2     3     4     5     6     7     8     9
+```
+
+===Node===
+* [[Magic hexagon|https://en.wikipedia.org/wiki/Magic_hexagon]]
+
+Kita akan telusuri setiap bagian formasi ini lebih lanjut dengan menggunakan Segitiga Pascal.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
@@ -539,7 +574,6 @@ Anda akan melihat bahwa saya sudah mengatur ''[[rangkaian|https://github.com/che
 
 Oleh karenanya dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''.
 
-====Frame====
 [[<img src=https://user-images.githubusercontent.com/36441664/72535094-8d091580-38aa-11ea-88dc-f16aa199f0fb.png width=300>|https://ux.stackexchange.com/questions/72062/best-way-to-display-code-to-non-programmers]]
 
 ; [[Programming]]
@@ -602,8 +636,6 @@ Hasilnya akan seperti ini:
 
 Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
-====Outline====
-
 Dengan demikian strukturnya dibuat dalam ''[[3|tiga (3)]]'' bagian yang mana masing² mewakili Formasi ''(1). [[7|7:Primes(142857)]]'', ''(2). [[8|8:Primes(157248)]]'' dan ''(3).[[6|6:Primes(124875)]]''. 
 
 ```
@@ -658,10 +690,6 @@ Hasilnya akan seperti ini:
 ```
 
 [[Route#arsitektur|<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png width=800>]]
-
-===Node===
-
-* [[Magic hexagon|https://en.wikipedia.org/wiki/Magic_hexagon]]
 
 [[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
 
