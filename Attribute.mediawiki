@@ -368,6 +368,29 @@ Sekarang kita coba telusuri konfigurasi terhadap formasi input dan output.
 
 Sebelumnya sudah diuraikan bahwa ''[[Programming|formasi-1729]]'' terbentuk dari konfigurasi ''[[Method|168]]''. Hal yang sama akan kita lakukan terhadap konfigurasi ''[[Attribute|329]]'' dan ''[[Artifacts|289]]''.
 
+'''''7 + 8 + 6 = 21 » 2 + 1 = 3'''''<br>
+'''''X<sub>786</sub> = 139+248+114+285 = 786'''''<br>
+'''''X<sub>1729</sub> = 139+248+114+285+786+157 = 1729'''''
+
+```
+|          329 (Attribute)          |          289 (Artifacts)          |
++-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|   8 |   9 |  10 |  11 |  12 |  13 |  14 |  15 |  16 |  17 |  18 |  19 |
++-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|   1 |  30 | 200 |   8 |  40 |  50 |   1 |  30 | 200 |   8 |  10 |  40 |     
++-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+| 139 | 157 | 114 | 248 | 289 | 329 | 139 | 157 | 114 | 248 | 285 | 289 |
++-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  •     ΔΔ   ΦΦΦ    Φ     ΦΦ  ¤¤¤¤ |  •     ΔΔ   ΦΦΦ    Φ     ¤¤ |  ΦΦ |  
+                                    |        786 + 157 » ΦΦ       |
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
+
 Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya ''[[29|duapuluh sembilan (29)]]''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
 
 [[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
@@ -469,30 +492,7 @@ Selanjutnya kita susun urutan ''[[Trace|786]]'' ini dengan angka ''[[50|limapulu
 
 ====Outline====
 
-'''''7 + 8 + 6 = 21 » 2 + 1 = 3'''''<br>
-'''''X<sub>786</sub> = 139+248+114+285 = 786'''''<br>
-'''''X<sub>1729</sub> = 139+248+114+285+786+157 = 1729'''''
-
-```
-|          329 (Attribute)          |          289 (Artifacts)          |
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|   8 |   9 |  10 |  11 |  12 |  13 |  14 |  15 |  16 |  17 |  18 |  19 |
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|   1 |  30 | 200 |   8 |  40 |  50 |   1 |  30 | 200 |   8 |  10 |  40 |     
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-| 139 | 157 | 114 | 248 | 289 | 329 | 139 | 157 | 114 | 248 | 285 | 289 |
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|  •     ΔΔ   ΦΦΦ    Φ     ΦΦ  ¤¤¤¤ |  •     ΔΔ   ΦΦΦ    Φ     ¤¤ |  ΦΦ |  
-                                    |        786 + 157 » ΦΦ       |
-
-Note:
-• = Init
-¤ = Terms
-Φ = Mirror
-Δ = Modulus
-```
-
-Dengan demikian pelusuran ditujukan ke ''[[Method|formasi 289]]'' berupa kuadrat bilangan² prima yang terdistribusi secara bilateral dengan pola jumlah di angka ''[[9|sembilan (9)]]'' seperti berikut ini.
+Penelusuran ditujukan ke ''[[Method|formasi 289]]'' berupa kuadrat bilangan² prima yang terdistribusi secara bilateral dengan pola jumlah di angka ''[[9|sembilan (9)]]'' seperti berikut ini.
 
 ```
 +-----+-----+-----+-----+-----+-----+-----+
