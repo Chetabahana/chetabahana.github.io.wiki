@@ -102,7 +102,7 @@ Object-oriented programming (OOP) adalah gaya pemrograman yang berfokus pada pen
 ==Tipe Diagram==
 Method dalam sebuah class dapat merubah Property yang dimiliki oleh class tersebut. Sebuah class merupakan dasar dari modularitas dan struktur dalam pemrograman berorientasi object. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70871031-63b84980-1fcd-11ea-8379-6df001761e0b.png>|Diagram#class]]  
+[[Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/70871031-63b84980-1fcd-11ea-8379-6df001761e0b.png>]]  
 
 Properti adalah atribut yang menggambarkan data dalam suatu kelas. Misalnya kelas Film memiliki properti seperti judul, MovieId, dan hasMovieBudget. Kelas Kredit Film memiliki properti seperti hasActor dan hasDirector.
 
@@ -135,11 +135,11 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 ===Metode===
 * [[Ontology Vocabulary sample file|https://github.com/tdwg/vocab/blob/master/version-model.md#competency-questionsl]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png>|Diagram#encapsulation]]
+[[Diagram#encapsulation|<img src=https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71262830-3247d100-2373-11ea-8f50-8d564969ba7e.png width=600>|https://github.com/tdwg/vocab/blob/master/sds/documentation-specification.md#22-standards-components-hierarchy]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70888142-3215a180-2012-11ea-9e30-c0803a8698e9.png width=500>|Diagram#object]]
+[[Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/70888142-3215a180-2012-11ea-9e30-c0803a8698e9.png width=500>]]
 
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
 
@@ -150,14 +150,14 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71586759-dd177680-2b4d-11ea-9f6b-164d8f1ef009.png>|https://www.listendata.com/2019/08/python-object-oriented-programming.html]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>|Diagram#object]]
+[[Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71373214-05045880-25e9-11ea-96c4-42c710cfa484.png width=600>|https://schema.org/docs/automotive.html]]
 
 ====Matriks====
 
 ===Interaksi===
-Seperti telah dijelaskan pada bagian ''[[Diagram#Konstruksi|Konstruksi Diagram]]'', pembentukan ''[[Diagram#piramida|piramida data]]'' pada project ini ''[[Implementasi|dikonfigurasikan]]'' dengan ''[[Diagram#paket-npm|Paket NPM]]'' pada setiap repository [[yang terkait|https://github.com/chetabahana/chetabahana.github.io/wiki/Tree#arsitektur]] dan diupdate secara otomatis berdasarkan ''[[Tree#Delivery|progresnya]]'' terhadap ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' via ''[[Tree#custom-api|Custom API]]'' dan ''[[Akun-GitHub-Actions|GitHub Actions]]''.
+Seperti telah dijelaskan pada bagian ''[[Diagram#Konstruksi|Konstruksi Diagram]]'', pembentukan ''[[Diagram#piramida|piramida data]]'' pada project ini ''[[Programming|dikonfigurasikan]]'' dengan ''[[Diagram#paket-npm|Paket NPM]]'' pada setiap repository [[Tree#arsitektur|yang terkait]] dan diupdate secara otomatis berdasarkan ''[[Tree#Delivery|progresnya]]'' terhadap ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' via ''[[Tree#custom-api|Custom API]]'' dan ''[[GitHub Actions]]''.
 
 [[Akun-GitHub-Actions|<img src=https://user-images.githubusercontent.com/36441664/71581711-14c7f380-2b39-11ea-9f61-8cf3df12a100.png>]]
 
