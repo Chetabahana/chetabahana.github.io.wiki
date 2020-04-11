@@ -28,7 +28,7 @@ Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan te
 
 <br>[[6#pola|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
 
-Cara mengatur ''[[Tipe-Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian tersendiri.
+Cara mengatur ''[[Diagram#hirarki|tata letak project]]'' sesuai dengan suatu konfigurasi bentuk apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian tersendiri.
 
 ===Assets===
 ====Path====
@@ -66,7 +66,7 @@ Dengan Etimologi, akar bahasa yang telah diketahui dapat ditelusuri jauh ke bela
 ; Terminologi
 [[Terminologi|https://id.wikipedia.org/wiki/Terminologi]] adalah ilmu tentang istilah dan penggunaannya. Kajian terminologi antara lain mencakup pembentukannya serta kaitan istilah dengan suatu budaya. Proses pembentukan istilah dimulai dengan pemadanan atau penerjemahan
 
-Dalam project ini Terminologi diterapkan kedalam pemekaran fungsi ([[produk turunan|https://pintarbahasainggris.com/community/grammar/pengertian-derivative-words-contoh-dan-penggunaannya-pada-kalimat/]]) dari bahasa pemrograman yang sudah tersedia secara umum. Dengan menggabungkan kaidah [[Tipe-Diagram#etimologi|Etimologi]] maka penelusuran dilakukan secara bolak-balik, baik ke belakang maupun kedepan.
+Dalam project ini Terminologi diterapkan kedalam pemekaran fungsi ([[produk turunan|https://pintarbahasainggris.com/community/grammar/pengertian-derivative-words-contoh-dan-penggunaannya-pada-kalimat/]]) dari bahasa pemrograman yang sudah tersedia secara umum. Dengan menggabungkan kaidah [[Diagram#etimologi|Etimologi]] maka penelusuran dilakukan secara bolak-balik, baik ke belakang maupun kedepan.
 
 ; Kaidah Kognitif
 Dalam linguistik, kata serumpun adalah kata-kata yang memiliki asal etimologis yang sama ([[Kognitif|https://en.wikipedia.org/wiki/Cognate]]). Kaidah ini sering diwariskan dari bahasa induk bersama, tetapi mereka juga mungkin melibatkan pinjaman dari bahasa lain.  
@@ -81,20 +81,20 @@ Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan m
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71576455-59e12b00-2b23-11ea-835e-1dc3beb48abe.png>|https://www.geeksforgeeks.org/oops-object-oriented-design/]]
 
-Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan menggunakan pola penelusuran dengan ''[[Tipe-Diagram#metode-oops|Metode OOP]]''.  
+Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan menggunakan pola penelusuran dengan ''[[Diagram#metode-oops|Metode OOP]]''.  
 
 ====Konversi====
 * [[OOPs: Objects & Classes|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/objects-and-classes.html]]
 
-Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
+Pada bagian ini kita akan bahas mengenai ''[[Diagram#konsep|Konsep]]'' yang diterapkan.
 
-* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
-* Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
-* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Flowchart#identifikasi|7 pewarisan]]''
+* Secara [[Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
+* Secara [[Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
+* Secara [[Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Flowchart#identifikasi|7 pewarisan]]''
 
-Seperti dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Flowchart adalah [[Tree#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#class|Pola Class]]'' pada ''[[Tree#metode|Diagram Tree]]''. Untuk mengatur [[Flowchart#identifikasi|identifikasi]] berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka pada Diagram Flowchart ini dilakukan [[Flowchart#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#object|Pola Object]]''. 
+Seperti dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Flowchart adalah [[Tree#pewarisan|pewarisan]] dari penelusuran ''[[Diagram#class|Pola Class]]'' pada ''[[Tree#metode|Diagram Tree]]''. Untuk mengatur [[Flowchart#identifikasi|identifikasi]] berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka pada Diagram Flowchart ini dilakukan [[Flowchart#konfigurasi|konfigurasi]] terhadap instance dari ''[[Diagram#object|Pola Object]]''. 
 
-[[Tipe-Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]  
+[[Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]  
 
 Object-oriented programming (OOP) adalah gaya pemrograman yang berfokus pada penggunaan objek untuk merancang dan membangun aplikasi sebagai model konsep, proses, atau hal-hal di dunia nyata yang bermakna bagi aplikasi Anda.  
 
@@ -102,7 +102,7 @@ Object-oriented programming (OOP) adalah gaya pemrograman yang berfokus pada pen
 ==Tipe Diagram==
 Method dalam sebuah class dapat merubah Property yang dimiliki oleh class tersebut. Sebuah class merupakan dasar dari modularitas dan struktur dalam pemrograman berorientasi object. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70871031-63b84980-1fcd-11ea-8379-6df001761e0b.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]  
+[[<img src=https://user-images.githubusercontent.com/36441664/70871031-63b84980-1fcd-11ea-8379-6df001761e0b.png>|Diagram#class]]  
 
 Properti adalah atribut yang menggambarkan data dalam suatu kelas. Misalnya kelas Film memiliki properti seperti judul, MovieId, dan hasMovieBudget. Kelas Kredit Film memiliki properti seperti hasActor dan hasDirector.
 
@@ -135,11 +135,11 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 ===Metode===
 * [[Ontology Vocabulary sample file|https://github.com/tdwg/vocab/blob/master/version-model.md#competency-questionsl]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png>|Diagram#encapsulation]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71262830-3247d100-2373-11ea-8f50-8d564969ba7e.png width=600>|https://github.com/tdwg/vocab/blob/master/sds/documentation-specification.md#22-standards-components-hierarchy]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70888142-3215a180-2012-11ea-9e30-c0803a8698e9.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70888142-3215a180-2012-11ea-9e30-c0803a8698e9.png width=500>|Diagram#object]]
 
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
 
@@ -150,14 +150,14 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71586759-dd177680-2b4d-11ea-9f6b-164d8f1ef009.png>|https://www.listendata.com/2019/08/python-object-oriented-programming.html]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>|Diagram#object]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71373214-05045880-25e9-11ea-96c4-42c710cfa484.png width=600>|https://schema.org/docs/automotive.html]]
 
 ====Matriks====
 
 ===Interaksi===
-Seperti telah dijelaskan pada bagian ''[[Tipe-Diagram#Konstruksi|Konstruksi Diagram]]'', pembentukan ''[[Tipe-Diagram#piramida|piramida data]]'' pada project ini ''[[Implementasi|dikonfigurasikan]]'' dengan ''[[Tipe-Diagram#paket-npm|Paket NPM]]'' pada setiap repository [[yang terkait|https://github.com/chetabahana/chetabahana.github.io/wiki/Tree#arsitektur]] dan diupdate secara otomatis berdasarkan ''[[Tree#Delivery|progresnya]]'' terhadap ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' via ''[[Tree#custom-api|Custom API]]'' dan ''[[Akun-GitHub-Actions|GitHub Actions]]''.
+Seperti telah dijelaskan pada bagian ''[[Diagram#Konstruksi|Konstruksi Diagram]]'', pembentukan ''[[Diagram#piramida|piramida data]]'' pada project ini ''[[Implementasi|dikonfigurasikan]]'' dengan ''[[Diagram#paket-npm|Paket NPM]]'' pada setiap repository [[yang terkait|https://github.com/chetabahana/chetabahana.github.io/wiki/Tree#arsitektur]] dan diupdate secara otomatis berdasarkan ''[[Tree#Delivery|progresnya]]'' terhadap ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' via ''[[Tree#custom-api|Custom API]]'' dan ''[[Akun-GitHub-Actions|GitHub Actions]]''.
 
 [[Akun-GitHub-Actions|<img src=https://user-images.githubusercontent.com/36441664/71581711-14c7f380-2b39-11ea-9f61-8cf3df12a100.png>]]
 
