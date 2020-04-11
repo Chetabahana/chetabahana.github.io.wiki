@@ -98,7 +98,7 @@ Pada bagian ini kita akan bahas konfigurasi berdasarkan [[Diagram#metode-oops|Me
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/70870922-f5bf5280-1fcb-11ea-88cf-44f7b02a7232.png>|https://www.freecodecamp.org/news/an-introduction-to-object-oriented-programming-in-javascript-8900124e316a/]]
 
-Prinsip yang disarankan [[Tipe-Diagram#metode-oops|Metode OOPs]] sesuai paradigma pemrograman adalah sbb:
+Prinsip yang disarankan [[Diagram#metode-oops|Metode OOPs]] sesuai paradigma pemrograman adalah sbb:
 # Perluas fungsionalitas kelas setiap kali Anda mendapatkan kesempatan untuk menyelesaikan analisis kompleks menggunakan pewarisan. Ubah mereka menjadi skrip yang dapat dieksekusi dan letakkan di dalam modul kecil. 
 # Bangun kebiasaan memodulasi pekerjaan Anda sehingga dapat dengan mudah digunakan kembali dan diperluas oleh siapa saja, di mana saja.  
 
@@ -112,7 +112,7 @@ Pengertian dari modul:
 * komponen dari suatu sistem yang berdiri sendiri, tetapi menunjang program dari sistem itu
 [[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=500>|http://aosd.net/importance-of-modularity-in-programming/]]  
 ====Node.js====
-[[Node.js|https://en.wikipedia.org/wiki/Node.js]] adalah salah satu bahasa pemrograman yang memungkinkan pembuatan Web Server dan alat jaringan menggunakan JavaScript dan kumpulan [[Tipe-Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.  
+[[Node.js|https://en.wikipedia.org/wiki/Node.js]] adalah salah satu bahasa pemrograman yang memungkinkan pembuatan Web Server dan alat jaringan menggunakan JavaScript dan kumpulan [[Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.  
 
 [[Modul disediakan|https://github.com/chetabahana/tree/tree/master/lib]] untuk sistem file [[I/O|https://en.wikipedia.org/wiki/Input/output]], jaringan ([[DNS|https://en.wikipedia.org/wiki/Domain_Name_System]], [[HTTP|https://en.wikipedia.org/wiki/HTTP]], [[TCP|https://en.wikipedia.org/wiki/Transmission_Control_Protocol]], [[TLS/SSL|https://en.wikipedia.org/wiki/Transport_Layer_Security]], atau [[UDP|https://en.wikipedia.org/wiki/User_Datagram_Protocol]]), [[data biner|https://en.wikipedia.org/wiki/Binary_file]] (buffer), fungsi [[kriptografi|https://en.wikipedia.org/wiki/Cryptography]], [[aliran data|https://en.wikipedia.org/wiki/Stream_(computing)]], dan fungsi inti lainnya yang semuanya dapat difungsikan [[via API|https://nodejs.org/api/modules.html]]. Selain Javascript, Modul Node.js juga support [[CoffeeScript|https://github.com/chetabahana/tree/blob/master/deps/npm/docs/content/using-npm/scripts.md#use-cases]], Dart, TypeScript, ClojureScript dll.  
 
@@ -175,7 +175,7 @@ export const anotherPublicHello = 'hello'; // <- module code (public)
 ====Paket NPM====
 * [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
 * [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
-[[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah salah satu [[pengelola paket|https://en.wikipedia.org/wiki/List_of_software_package_management_systems]] yang berbasis [[modul|https://github.com/chetabahana/tree/tree/master/deps/npm/node_modules]]. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Tipe-Diagram#Nodejs|Node.js]].
+[[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah salah satu [[pengelola paket|https://en.wikipedia.org/wiki/List_of_software_package_management_systems]] yang berbasis [[modul|https://github.com/chetabahana/tree/tree/master/deps/npm/node_modules]]. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Diagram#Nodejs|Node.js]].
 <br /><br />
 [[<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>|https://www.npmjs.com/]]
 
@@ -212,12 +212,12 @@ Instalasi [[node_modules|https://github.com/graphql/graphiql/issues/1090#issueco
 [[<img src=https://user-images.githubusercontent.com/36441664/70690599-915d7400-1ce9-11ea-8f87-f09a9154d4e8.png>|https://medium.com/@jeffrey.allen.lewis/the-ultimate-2018-webpack-4-and-babel-setup-guide-npm-yarn-dependencies-compared-entry-points-866b577da6a]]
 
 ==Pengembangan==
-Tujuan utama dari penelusuran yang akan dilakukan adalah mendapatkan data turunan yang dapat menunjang data yang sudah ada. Object, class dan metode yang sudah diuraikan di atas adalah hanya merupakan bagian dari perangkat berupa ''[[Tipe-Diagram#skema|Skema]]'' yang digunakan untuk meraih tujuan ini.
+Tujuan utama dari penelusuran yang akan dilakukan adalah mendapatkan data turunan yang dapat menunjang data yang sudah ada. Object, class dan metode yang sudah diuraikan di atas adalah hanya merupakan bagian dari perangkat berupa ''[[Diagram#skema|Skema]]'' yang digunakan untuk meraih tujuan ini.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71278135-51e9f400-2389-11ea-85cc-bb286bab6559.png width=500>|http://java.scjp.jobs4times.com/oops.htm]]
 
 ===Metode===
-Dalam setiap penurunan dari ''Metoda OOP'' kita akan mendapatkan turunan² baru. Guna pewarisan dan perekaman interaksi kita perlu menetapkan ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dari masing² turunan tersebut berdasarkan ''[[Tipe-Diagram#hirarki|hirarki]]'' dan ''[[Tipe-Diagram#korelasi|korelasi]]'' nya. 
+Dalam setiap penurunan dari ''Metoda OOP'' kita akan mendapatkan turunan² baru. Guna pewarisan dan perekaman interaksi kita perlu menetapkan ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dari masing² turunan tersebut berdasarkan ''[[Diagram#hirarki|hirarki]]'' dan ''[[Diagram#korelasi|korelasi]]'' nya. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71568527-9c424200-2afa-11ea-8212-4f7282a8dc05.png width=600>|https://kottans.org/csharp-slides/presentations/5-oop-pt1/#/]]
 
@@ -226,7 +226,7 @@ Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada set
 Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda lakukan dengan berbagai macam pola dan style. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
 
 ====Hirarki====
-[[Situs GitHub]] memungkinkan Anda untuk mengatur proses penampilan ''[[konten html|https://id.wikipedia.org/wiki/HTML]]'' di internet dalam satu waktu yang bersamaan walaupun file² atau [[Tipe-Diagram#modul|modul²]] yang Anda gunakan berada di banyak ''repository'' yang berlainan.
+[[Situs GitHub]] memungkinkan Anda untuk mengatur proses penampilan ''[[konten html|https://id.wikipedia.org/wiki/HTML]]'' di internet dalam satu waktu yang bersamaan walaupun file² atau [[Diagram#modul|modul²]] yang Anda gunakan berada di banyak ''repository'' yang berlainan.
 
 Hal ini tentu saja akan sangat membantu kita menampilkan halaman atau data yang dihasilkan oleh project yang berbeda namun dapat diintegrasikan sehingga dapat berkomunikasi satu sama lain. 
 
@@ -260,11 +260,11 @@ Anda pun dapat memilih untuk mengabaikan pengaturan dari pasangan lingkup / nila
 
 ====Piramida====
 
-Hasil yang diharapkan akan berupa [[Diagram#piramida|piramida data]] dengan formasi ''[[Tipe-Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk [[Programming#implementasi|diimplementasikan]] kedalam tujuan yang lebih spesifik.
+Hasil yang diharapkan akan berupa [[Diagram#piramida|piramida data]] dengan formasi ''[[Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk [[Programming#implementasi|diimplementasikan]] kedalam tujuan yang lebih spesifik.
 
 [[Mapping|<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>]]
 
-Untuk project ini tujuan akhir dari penelusuran adalah menentukan metoda ''[[Tipe-Diagram#cicd|CI/CD]]'' yang paling efisien dalam melaksanakan [[Tipe-Diagram#optimasi|Optimasi]]. 
+Untuk project ini tujuan akhir dari penelusuran adalah menentukan metoda ''[[Diagram#cicd|CI/CD]]'' yang paling efisien dalam melaksanakan [[Diagram#optimasi|Optimasi]]. 
 
 ===Diagram===
 * [[10+ JavaScript libraries to draw your own diagrams|https://modeling-languages.com/javascript-drawing-libraries-diagrams]]
@@ -289,7 +289,8 @@ Fitur yang satu ini adalah
 Diagram sintaks telah digunakan selama beberapa dekade sekarang, jadi konsepnya sudah terkenal, dan beberapa alat untuk pembuatan diagram sudah ada. 
 
 ====Pewarisan====
-Berdasarkan [[Tipe-Diagram#konsep|Konsep]] di atas, [[Tipe-Diagram#object|Object]] akan dikembangkan sebagai pengejawantahan dari [[Tipe-Diagram#etimologi|etimologi]], sedangkan untuk [[Tipe-Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Tipe-Diagram#encapsulation|Encapsulation]] sampai ke [[Tipe-Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Tipe-Diagram#class|Class]] akan ''[[Tipe-Diagram#akurasi|ditelusuri]]'' akurasinya terhadap [[Tipe-Diagram#kaidah-kognitif|kaidah kognitif]]. 
+
+Berdasarkan [[Diagram#konsep|Konsep]] di atas, [[Diagram#object|Object]] akan dikembangkan sebagai pengejawantahan dari [[Diagram#etimologi|etimologi]], sedangkan untuk [[Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Diagram#encapsulation|Encapsulation]] sampai ke [[Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Diagram#class|Class]] akan ''[[Diagram#akurasi|ditelusuri]]'' akurasinya terhadap [[Diagram#kaidah-kognitif|kaidah kognitif]]. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71191184-80e46500-22b8-11ea-9f97-5ce856a39820.png>|http://www.allinoneblogs.com/java-tutorials/oops-concept/object-oriented-programming/]]  
 
@@ -297,32 +298,37 @@ Pola penelusuran ini akan dilakukan berdasarkan ''[[Diagram#piramida|piramida]]'
 
 <table>
 <tr><th>No.</th><th>Metode</th><th>Penelusuran</th><th>Implementasi</th><th>Diagram</th></tr>
-<tr><td>[[1.|https://chetabahana.github.io/#chetabahana-skema?pad=1]]</td><td>[[Tipe-Diagram#object|Object]] (parent)</td><td>-</td><td>[[Attribute]] (parent)</td><td>[[Flowchart]]</td></tr>
-<tr><td>[[2.|https://chetabahana.github.io/#chetabahana-skema?pad=2]]</td><td>[[Tipe-Diagram#encapsulation|Encapsulation]]</td><td>[[Pola|https://github.com/MarketLeader/marketleader.github.io/wiki]]</td><td>[[Artifacts]]</td><td>[[Sequence]]</td></tr>
-<tr><td>[[3.|https://chetabahana.github.io/#chetabahana-skema?pad=3]]</td><td>[[Tipe-Diagram#abstraction|Abstraction]]</td><td>[[Tipe-Diagram#Hirarki|Hirarki]]</td><td>[[Method]]</td><td>[[Grammar]]</td></tr>
-<tr><td>[[4.|https://chetabahana.github.io/#chetabahana-skema?pad=4]]</td><td>[[Tipe-Diagram#polymorphism|Polymorphism]]</td><td>[[Tipe-Diagram#korelasi|Korelasi]]</td><td>[[Model]]</td><td>[[Channel]]</td></tr>
-<tr><td>[[5.|https://chetabahana.github.io/#chetabahana-skema?pad=5]]</td><td>[[Tipe-Diagram#inheritance|Inheritance]]</td><td>[[Fitur-GitHub#git|Repository]]</td><td>[[Track]]</td><td>[[Route]]</td></tr>
-<tr><td>[[6.|https://chetabahana.github.io/#chetabahana-skema?pad=6]]</td><td>[[Tipe-Diagram#class|Class]]</td><td>[[Akun-GitHub-Actions|Workflows]]</td><td>[[Trace]]</td><td>[[Tree]]</td></tr>
-<tr><td>[[7.|https://chetabahana.github.io/#chetabahana-skema?pad=1]]</td><td>[[Tipe-Diagram#object|Object]] (child)</td><td>[[Tipe-Diagram#kaidah_kognitif|Kaidah Kognitif]]</td><td>[[Attribute]] (child)</td><td>[[Flowchart]]</td></tr>
+<tr><td>[[1.|https://chetabahana.github.io/#chetabahana-skema?pad=1]]</td><td>[[Diagram#object|Object]] (parent)</td><td>-</td><td>[[Attribute]] (parent)</td><td>[[Flowchart]]</td></tr>
+<tr><td>[[2.|https://chetabahana.github.io/#chetabahana-skema?pad=2]]</td><td>[[Diagram#encapsulation|Encapsulation]]</td><td>[[Pola|https://github.com/MarketLeader/marketleader.github.io/wiki]]</td><td>[[Artifacts]]</td><td>[[Sequence]]</td></tr>
+<tr><td>[[3.|https://chetabahana.github.io/#chetabahana-skema?pad=3]]</td><td>[[Diagram#abstraction|Abstraction]]</td><td>[[Diagram#Hirarki|Hirarki]]</td><td>[[Method]]</td><td>[[Grammar]]</td></tr>
+<tr><td>[[4.|https://chetabahana.github.io/#chetabahana-skema?pad=4]]</td><td>[[Diagram#polymorphism|Polymorphism]]</td><td>[[Diagram#korelasi|Korelasi]]</td><td>[[Model]]</td><td>[[Channel]]</td></tr>
+<tr><td>[[5.|https://chetabahana.github.io/#chetabahana-skema?pad=5]]</td><td>[[Diagram#inheritance|Inheritance]]</td><td>[[Fitur-GitHub#git|Repository]]</td><td>[[Track]]</td><td>[[Route]]</td></tr>
+<tr><td>[[6.|https://chetabahana.github.io/#chetabahana-skema?pad=6]]</td><td>[[Diagram#class|Class]]</td><td>[[Akun-GitHub-Actions|Workflows]]</td><td>[[Trace]]</td><td>[[Tree]]</td></tr>
+<tr><td>[[7.|https://chetabahana.github.io/#chetabahana-skema?pad=1]]</td><td>[[Diagram#object|Object]] (child)</td><td>[[Diagram#kaidah_kognitif|Kaidah Kognitif]]</td><td>[[Attribute]] (child)</td><td>[[Flowchart]]</td></tr>
 </table>
 
 ''Catatan'':
 # Dalam project ini proses penelusuran akan disetel secara berulang dimana targetnya adalah produk turunan (child) dari object yang diuraikan pada [[Konsep Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]].
 # ''[[Sequence|Diagram Sequence]]'' seperti terlihat di bawah ini disetel sebagai titik awal yang diasumsikan sebagai hasil proses penelusuran dari object sebelumnya (parent).
+
 ====Konstruksi====
+
 *[[Module Versions|https://github.com/chetabahana/tree/blob/Chetabahana/doc/abi_version_registry.json]]
 [[<img src=https://user-images.githubusercontent.com/36441664/70066334-1deba080-161f-11ea-884a-9215980b4243.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
 
-* [[Diagram#structure|Struktur]] dan [[Tipe-Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Diagram#Piramida|Piramida Data]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
+* [[Diagram#structure|Struktur]] dan [[Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Diagram#Piramida|Piramida Data]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
 * [[Diagram#tabulasi|Tipe Diagram]] dipilih dan [[dijalankan|https://github.com/chetabahana/skema/tree/gh-pages/js/draw]] berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
-* [[Diagram#diagram|Setiap Diagram]] dikembangkan [[Tipe-Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
-* [[Diagram#piramida|Piramida data]] pada [[Fitur-GitHub#git|repository terkait]] diupdate dengan [[Tipe-Diagram#paket-npm|Paket NPM]] via [[Akun-GitHub-Actions|GitHub Actions]]
-* [[Package|Kendali perubahan]] (versi) [[Listener|diatur]] via [[Tipe-Diagram#scripts-field-handle|scripts-field-handle]] yang [[ditempatkan|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema]] sesuai [[Tipe-Diagram#korelasi|Korelasi]]
+* [[Diagram#diagram|Setiap Diagram]] dikembangkan [[Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
+* [[Diagram#piramida|Piramida data]] pada [[Fitur-GitHub#git|repository terkait]] diupdate dengan [[Diagram#paket-npm|Paket NPM]] via [[Akun-GitHub-Actions|GitHub Actions]]
+* [[Package|Kendali perubahan]] (versi) [[Listener|diatur]] via [[Diagram#scripts-field-handle|scripts-field-handle]] yang [[ditempatkan|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema]] sesuai [[Diagram#korelasi|Korelasi]]
 
 ===Implementasi===
+
 [[<img src=https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png width=600>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Delivery#tampilkan-produk-unggulan]]
+
 ====Optimasi====
-Bahasa berorientasi objek menyediakan kerangka kerja dan motivasi untuk mengeksplorasi interaksi antara ''[[Tipe-Diagram#diagram|konsep tipe]]'' dengan ''[[Tipe-Diagram#abstraction|abstraksi data]]'' dan ''[[Tipe-Diagram#Polymorphism|polimorfism]]'', karena mereka memperluas gagasan tipe ke abstraksi data dan karena ''[[Tipe-Diagram#pewarisan|pewarisan tipe]]'' merupakan bentuk penting polimorfism. 
+
+Bahasa berorientasi objek menyediakan kerangka kerja dan motivasi untuk mengeksplorasi interaksi antara ''[[Diagram#diagram|konsep tipe]]'' dengan ''[[Diagram#abstraction|abstraksi data]]'' dan ''[[Diagram#Polymorphism|polimorfism]]'', karena mereka memperluas gagasan tipe ke abstraksi data dan karena ''[[Diagram#pewarisan|pewarisan tipe]]'' merupakan bentuk penting polimorfism. 
 
 Dengan memodelkan tipe dan struktur modul bahasa pemrograman ke model ''[[berbasis-kalkulus|https://github.com/Mzk-Levi/texts/blob/master/On%20Understanding%20Types%2C%20Data%20Abstraction%2C%20and%20Polymorphism.pdf]]'' memungkinkan untuk mengeksplorasi tentang sifat-sifat abstrak object secara sederhana. 
 
@@ -330,7 +336,8 @@ Dengan memodelkan tipe dan struktur modul bahasa pemrograman ke model ''[[berbas
 
 Secara matematis metode ini dapat berfungsi sebagai dasar desain dengan fasilitas yang lebih ekspresif dan tidak tergantung pada bahasa pemrograman dimana modul tersebut disematkan.
 
-Pemodelan ini menjadi dasar untuk [[Grammar#instantiation|diterapkan]] secara ''monomorfik'' dimana selanjutnya ''[[Channel#terapan|mekanisme polimorfik]]'' seperti ''overloading, koersi, subtyping, dan parameterisasi'' dapat ditinjau. 
+Pemodelan ini menjadi dasar untuk [[Grammar#instantiation|diterapkan]] secara ''monomorfik'' dimana selanjutnya ''[[Channel#terapan|mekanisme polimorfik]]'' seperti ''overloading, koersi, subtyping, dan parameterisasi'' dapat ditinjau.
+
 ====Akurasi====
 * [[Final analytics code — super compact and simple|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd#7f7a]]
 [[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=600>|https://github.com/chetabahana/tree/wiki]]
