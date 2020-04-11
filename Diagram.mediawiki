@@ -10,7 +10,7 @@ __TOC__
 [[OOP (Object Oriented Programming)|https://en.wikipedia.org/wiki/Object-oriented_programming]] adalah suatu metode pemrograman yang berorientasi objek.  
 [[<img src=https://user-images.githubusercontent.com/36441664/70870905-c872a480-1fcb-11ea-9787-f4b655eab46b.png>|https://en.wikipedia.org/wiki/Object-oriented_programming]]
 
-Tujuan dari OOP diciptakan adalah untuk mempermudah dalam membangun [[Tipe-Diagram#konfigurasi|konfigurasi]] dan [[Tipe-Diagram#pengembangan|pengembangan program]] dengan cara mengikuti model yang telah ada di kehidupan sehari-hari.  
+Tujuan dari OOP diciptakan adalah untuk mempermudah dalam membangun [[Diagram#konfigurasi|konfigurasi]] dan [[Diagram#pengembangan|pengembangan program]] dengan cara mengikuti model yang telah ada di kehidupan sehari-hari.  
 
 Jadi setiap bagian dari suatu permasalahan adalah objek, nah objek itu sendiri merupakan gabungan dari beberapa objek yang lebih kecil lagi.  
 
@@ -94,7 +94,7 @@ Prosedur dalam pemrograman berorientasi objek dikenal sebagai metode; variabel j
 ==Konfigurasi==
 * [[Object-oriented programming in C#|https://kottans.org/csharp-slides/presentations/5-oop-pt1/#/]]
 * [[Object-Oriented Programming in JavaScript|https://www.freecodecamp.org/news/an-introduction-to-object-oriented-programming-in-javascript-8900124e316a/]]
-Pada bagian ini kita akan bahas konfigurasi berdasarkan [[Tipe-Diagram#metode-oops|Metode OOPs]].  
+Pada bagian ini kita akan bahas konfigurasi berdasarkan [[Diagram#metode-oops|Metode OOPs]].  
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/70870922-f5bf5280-1fcb-11ea-88cf-44f7b02a7232.png>|https://www.freecodecamp.org/news/an-introduction-to-object-oriented-programming-in-javascript-8900124e316a/]]
 
@@ -260,9 +260,9 @@ Anda pun dapat memilih untuk mengabaikan pengaturan dari pasangan lingkup / nila
 
 ====Piramida====
 
-Hasil yang diharapkan akan berupa [[piramida|piramida data]] dengan formasi ''[[Tipe-Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk [[Programming#implementasi|diimplementasikan]] kedalam tujuan yang lebih spesifik.
+Hasil yang diharapkan akan berupa [[Diagram#piramida|piramida data]] dengan formasi ''[[Tipe-Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk [[Programming#implementasi|diimplementasikan]] kedalam tujuan yang lebih spesifik.
 
-[[Piramida|<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>]]
+[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>]]
 
 Untuk project ini tujuan akhir dari penelusuran adalah menentukan metoda ''[[Tipe-Diagram#cicd|CI/CD]]'' yang paling efisien dalam melaksanakan [[Tipe-Diagram#optimasi|Optimasi]]. 
 
@@ -293,7 +293,7 @@ Berdasarkan [[Tipe-Diagram#konsep|Konsep]] di atas, [[Tipe-Diagram#object|Object
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71191184-80e46500-22b8-11ea-9f97-5ce856a39820.png>|http://www.allinoneblogs.com/java-tutorials/oops-concept/object-oriented-programming/]]  
 
-Pola penelusuran ini akan dilakukan berdasarkan ''[[Tipe-Diagram#piramida|piramida]]'' dari setiap pola dengan menggunakan jenis diagram yang dapat mendukung interaksi dalam proses pewarisan. Berikut ini tabulasi antara pola penelusuran dan jenis diagram yang digunakan. 
+Pola penelusuran ini akan dilakukan berdasarkan ''[[Diagram#piramida|piramida]]'' dari setiap pola dengan menggunakan jenis diagram yang dapat mendukung interaksi dalam proses pewarisan. Berikut ini tabulasi antara pola penelusuran dan jenis diagram yang digunakan. 
 
 <table>
 <tr><th>No.</th><th>Metode</th><th>Penelusuran</th><th>Implementasi</th><th>Diagram</th></tr>
@@ -313,10 +313,10 @@ Pola penelusuran ini akan dilakukan berdasarkan ''[[Tipe-Diagram#piramida|pirami
 *[[Module Versions|https://github.com/chetabahana/tree/blob/Chetabahana/doc/abi_version_registry.json]]
 [[<img src=https://user-images.githubusercontent.com/36441664/70066334-1deba080-161f-11ea-884a-9215980b4243.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
 
-* [[Tipe-Diagram#structure|Struktur]] dan [[Tipe-Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Piramida|Piramida Data]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
-* [[Tipe-Diagram#tabulasi|Tipe Diagram]] dipilih dan [[dijalankan|https://github.com/chetabahana/skema/tree/gh-pages/js/draw]] berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
-* [[Tipe-Diagram#diagram|Setiap Diagram]] dikembangkan [[Tipe-Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
-* [[Tipe-Diagram#piramida|Piramida data]] pada [[Fitur-GitHub#git|repository terkait]] diupdate dengan [[Tipe-Diagram#paket-npm|Paket NPM]] via [[Akun-GitHub-Actions|GitHub Actions]]
+* [[Diagram#structure|Struktur]] dan [[Tipe-Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Diagram#Piramida|Piramida Data]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
+* [[Diagram#tabulasi|Tipe Diagram]] dipilih dan [[dijalankan|https://github.com/chetabahana/skema/tree/gh-pages/js/draw]] berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
+* [[Diagram#diagram|Setiap Diagram]] dikembangkan [[Tipe-Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
+* [[Diagram#piramida|Piramida data]] pada [[Fitur-GitHub#git|repository terkait]] diupdate dengan [[Tipe-Diagram#paket-npm|Paket NPM]] via [[Akun-GitHub-Actions|GitHub Actions]]
 * [[Package|Kendali perubahan]] (versi) [[Listener|diatur]] via [[Tipe-Diagram#scripts-field-handle|scripts-field-handle]] yang [[ditempatkan|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema]] sesuai [[Tipe-Diagram#korelasi|Korelasi]]
 
 ===Implementasi===
