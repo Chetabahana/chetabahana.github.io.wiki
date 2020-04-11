@@ -13,15 +13,15 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 ===Model===
 [[Flowchart|https://en.wikipedia.org/wiki/Flowchart]] adalah diagram yang umum digunakan untuk menggambar aliran suatu  proses. 
 
-Dalam project ini digunakan untuk analisa [[Tipe-Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[Tipe-Diagram#object|Object]]'' yang merupakan perwujudan ''[[Tipe-Diagram#class|Class]]'' hasil proses penelusuran via ''[[Tipe-Diagram#metode-oops|Metode OOP]]''.
+Dalam project ini digunakan untuk analisa [[Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[TiDiagram#object|Object]]'' yang merupakan perwujudan ''[[Diagram#class|Class]]'' hasil proses penelusuran via ''[[Diagram#metode-oops|Metode OOP]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
 ====Scope====
 
-Diagram Flowchart akan berlaku sebagai interface dari ''[[Tipe-Diagram#object|Pola Object]]''. Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#encapsulation|Encapsulasi]]''.  
+Diagram Flowchart akan berlaku sebagai interface dari ''[[Diagram#object|Pola Object]]''. Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#encapsulation|Encapsulasi]]''.  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]  
+[[Diagram#encapsulation|<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>]]  
 
 Sederhananya, enkapsulasi adalah tentang menyembunyikan kompleksitas. Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Anda tidak perlu mengetahui detail internal untuk menggunakan objek.  
 
@@ -722,7 +722,7 @@ Menggunakan fungsi setter, suatu objek dapat berpotensi memvalidasi data sebelum
 
 Anda sekarang memiliki kemampuan untuk melakukan pekerjaan tambahan ketika salah satu dipanggil. , argumen diperiksa dan metode dipanggil, tetapi sekarang dilakukan secara implisit alih-alih secara eksplisit, menghapus kemungkinan kesalahan pengguna dan menyembunyikan detail implementasi.  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71260726-286f9f00-236e-11ea-803e-dd9f9ea70882.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#encapsulation]]
+[[Diagram#encapsulation|<img src=https://user-images.githubusercontent.com/36441664/71260726-286f9f00-236e-11ea-803e-dd9f9ea70882.png>]]
 
 Metode pertama adalah untuk menyediakan cara yang disederhanakan dan dimengerti untuk menggunakan objek Anda tanpa perlu memahami kompleksitas di dalamnya.  
 
@@ -781,7 +781,7 @@ Sesuai ''[[Flowchart#pola|pola]]'' maka [[Tree#identifikasi|identifikasi]] dalam
 <tr align="center"><td>[[Flowchart#variable|variable]]</td><td align="left">[[end|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>-</td><td>20</td><td>-</td><td>-</td><td>-</td><td>-</td><td>20</td><td>-</td><td>3</td><td>43</td></tr></table>
 
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & bagan di bawah):
-# Sesuai [[Flowchart#metode|Pola Object]] maka item pada ''Diagram Flowchart'' yang akan disertakan harus memiliki karakter ''<code>Class</code>''. Oleh karenanya ''[[Tipe-Diagram#encapsulation|Encapsulasi]]'' hanya dilakukan pada enam (6) item yaitu untuk ''item tiga (3) sampai dengan delapan (8)''.
+# Sesuai [[Flowchart#metode|Pola Object]] maka item pada ''Diagram Flowchart'' yang akan disertakan harus memiliki karakter ''<code>Class</code>''. Oleh karenanya ''[[Diagram#encapsulation|Encapsulasi]]'' hanya dilakukan pada enam (6) item yaitu untuk ''item tiga (3) sampai dengan delapan (8)''.
 # Karakter dan pola dari ''Diagram Flowchart'' ini merupakan basis untuk setiap pewarisan lanjutan termasuk karakter dari [[Sequence#instantiate|Interaksi]] ''<code>Fix Output</code>'' yang memiliki dua (2) koneksi ''[[paralel|https://github.com/chetabahana/flowchart#parallel-1]]''.
 
 [[Sequence#identifikasi|<img src=https://chetabahana.github.io/images/skema/flowchart.png>]]
