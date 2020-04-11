@@ -320,7 +320,7 @@ Pola penelusuran ini akan dilakukan berdasarkan ''[[Diagram#piramida|piramida]]'
 * [[Diagram#structure|Struktur]] dan [[Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Diagram#Piramida|Piramida Data]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
 * [[Diagram#tabulasi|Tipe Diagram]] dipilih dan [[dijalankan|https://github.com/chetabahana/skema/tree/gh-pages/js/draw]] berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
 * [[Diagram#diagram|Setiap Diagram]] dikembangkan [[Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
-* [[Diagram#piramida|Piramida data]] pada [[Fitur-GitHub#git|repository terkait]] diupdate dengan [[Diagram#paket-npm|Paket NPM]] via [[Akun-GitHub-Actions|GitHub Actions]]
+* [[Diagram#piramida|Piramida data]] pada [[Fitur-GitHub#git|repository terkait]] diupdate dengan [[Diagram#paket-npm|Paket NPM]] via [[GitHub Actions]]
 * [[Package|Kendali perubahan]] (versi) [[Listener|diatur]] via [[Diagram#scripts-field-handle|scripts-field-handle]] yang [[ditempatkan|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema]] sesuai [[Diagram#korelasi|Korelasi]]
 
 ===Implementasi===
