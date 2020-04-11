@@ -11,7 +11,7 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Case Study: [[GitHub Action|https://github.com/chetabahana/tree/actions]] & [[Wiki|https://github.com/chetabahana/tree/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/tree/test/fixtures/three.graphql/index.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=6]]
 
-Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga adalah [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] namun [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini bukan antar Class melainkan ''[[Tipe-Diagram#class|Class yang ditentukan]]''.  
+Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga adalah [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] namun [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini bukan antar Class melainkan ''[[Diagram#class|Class yang ditentukan]]''.  
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71287350-bf525080-239a-11ea-9e6c-e3d535a48278.png>|https://www.viralpatel.net/graphql-spring-boot-tutorial/]]
 
@@ -23,12 +23,12 @@ Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga ada
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71418768-cf21ab80-269e-11ea-95bc-bb322420d7ad.png>|https://hackernoon.com/creating-a-structured-hot-reloadable-graphql-api-with-express-js-de62c859643]]
 
-Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
+Pada bagian ini kita akan bahas mengenai ''[[Diagram#konsep|Konsep]]'' yang diterapkan.
 
 ====Limit====
-* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Route|Diagram Route]]''
-* Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Tree#metode|didefinisikan]] di bawah ini
-* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Tree#identifikasi|2 pewarisan]]''
+* Secara [[Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Route|Diagram Route]]''
+* Secara [[Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Tree#metode|didefinisikan]] di bawah ini
+* Secara [[Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Tree#identifikasi|2 pewarisan]]''
 
 ====Range====
 * [[GraphQL vs REST - Caching|https://blog.graphqleditor.com/grapqhl-vs-rest-caching/]]
@@ -64,11 +64,11 @@ Ada sejumlah konsep yang [[didefinisikan|https://graphql.org/learn/schema/]] dal
 
 Kesimpulannya skema yang dikembangkan lebih ke tujuan percabangan suatu object atau data, jadi seolah seperti dahan dan ranting pohon atau ''[[Tree|https://en.wikipedia.org/wiki/Tree]]'', sesuai dengan nama diagram yang kita bahas.  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#class]]
 
-Diagram Tree adalah [[Route#pewarisan|pewarisan]] dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''  pada ''[[Route#metode|Diagram Route]]'' merupakan interface dari ''[[Flowchart#Metode|Diagram Flowchart]]'' guna penelusuran ''[[Tipe-Diagram#object|Pola Object]]''. 
+Diagram Tree adalah [[Route#pewarisan|pewarisan]] dari ''[[Diagram#inheritance|Pola Inheritance]]''  pada ''[[Route#metode|Diagram Route]]'' merupakan interface dari ''[[Flowchart#Metode|Diagram Flowchart]]'' guna penelusuran ''[[Diagram#object|Pola Object]]''. 
 
-Untuk mengatur [[Tree#identifikasi|identifikasi]]  maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Tree ini dilakukan [[Tree#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#class|Pola Class]]''. 
+Untuk mengatur [[Tree#identifikasi|identifikasi]]  maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Tree ini dilakukan [[Tree#konfigurasi|konfigurasi]] terhadap instance dari ''[[Diagram#class|Pola Class]]''. 
 
 ====Chart====
 
@@ -175,8 +175,8 @@ Pada bagian ini kita akan bahas tentang detil [[Tree#pewarisan|pewarisan]] dari 
 * [[Working with Objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
 * [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]] 
 
-Sesuai dengan tujuan dari [[Tree#metode|metode]] di atas maka Diagram Tree akan berlaku sebagai interface dari ''[[Tipe-Diagram#class|Pola Class]]''. Pewarisan ke ''[[Flowchart#metode|Diagram Flowchart]]'' dilakukan via [[Tree#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#class|Pola Object]]'':  
-[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#class]]
+Sesuai dengan tujuan dari [[Tree#metode|metode]] di atas maka Diagram Tree akan berlaku sebagai interface dari ''[[Diagram#class|Pola Class]]''. Pewarisan ke ''[[Flowchart#metode|Diagram Flowchart]]'' dilakukan via [[Tree#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#class|Pola Object]]'':  
+[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#class]]
 
 Objek adalah dasar penyusun aplikasi dari perspektif berorientasi objek. Anda akan menggunakan banyak objek dari berbagai jenis dalam aplikasi apa pun yang Anda kembangkan. Setiap jenis objek berbeda berasal dari kelas tertentu dari jenis itu.
 
@@ -202,7 +202,7 @@ Contoh: [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] mob
 
 Dalam pemrograman, [[instantiation|https://en.wiktionary.org/wiki/instantiation]] adalah realisasi [[Tree#instantiate|instantiate]] atau realisasi tertentu dari abstraksi atau dari template seperti kelas objek atau proses komputer.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/70870968-9150c300-1fcc-11ea-9b40-55e3d4731e4f.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#object]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/70870968-9150c300-1fcc-11ea-9b40-55e3d4731e4f.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#object]]
 
 Berbeda dengan penerapan pada diagram lain yang hanya menggunakan konsep ''[[Tree#struktur|Neural Network]]'' maka instantiation yang akan diterapkan pada Diagram Tree adalah juga menggunakan konsep ''[[Pembelajaran Jauh Kedalam|https://en.wikipedia.org/wiki/Deep_learning]]'' atau ''[[Deep Learning Method|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system#F4]]''. 
 
@@ -210,11 +210,11 @@ Konsep ini merupakan pengembangan dari ''Neural Network'' dengan menggandakan ''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71375257-316fa300-25f0-11ea-8177-b7d4066d3b20.png width=500>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
 
-Pada dasarnya, teknik ini berfungsi seperti ''check and recheck'' membantu untuk menyelidiki banyak model kritis nonlinier (misakan akibat adanya peningkatan volume data) termasuk juga untuk mengukur tingkat ''[[Tipe-Diagram#Akurasi|akurasi]]'' output dari ''[[Tree#struktur|Neural Network]]'' terhadap pengaruh ''[[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]]''.
+Pada dasarnya, teknik ini berfungsi seperti ''check and recheck'' membantu untuk menyelidiki banyak model kritis nonlinier (misakan akibat adanya peningkatan volume data) termasuk juga untuk mengukur tingkat ''[[Diagram#Akurasi|akurasi]]'' output dari ''[[Tree#struktur|Neural Network]]'' terhadap pengaruh ''[[Diagram#kaidah-kognitif|Kaidah Kognitif]]''.
 
 Penggunaan konsep ini dimungkinkan karena Diagram Tree dapat digunakan bukan hanya menguji output namun juga input dengan cara [[Tree#query|query]] input dari hasil output. Ini akan berguna untuk mengembangkan implementasi dari ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada struktur dari <code>class</code> induk. 
 
-Contoh konkretnya adalah bilamana ''[[Channel#skema|skema jaring laba laba]]'' juga diterapkan pada ''[[Sequence#identifikasi|Diagram Sequence]]'', dimana jika Anda ingin mendapatkan akurasi dari turunan <code>Object1</code> maka Anda akan perlu terlebih dahulu membangun ''[[Tipe-Diagram#piramida|piramida data]]'' pada <code>Object2</code> agar dapat difungsikan sebagai ''Hidden Data''.
+Contoh konkretnya adalah bilamana ''[[Channel#skema|skema jaring laba laba]]'' juga diterapkan pada ''[[Sequence#identifikasi|Diagram Sequence]]'', dimana jika Anda ingin mendapatkan akurasi dari turunan <code>Object1</code> maka Anda akan perlu terlebih dahulu membangun ''[[Diagram#piramida|piramida data]]'' pada <code>Object2</code> agar dapat difungsikan sebagai ''Hidden Data''.
 
 [[Sequence#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>]]
 
@@ -250,7 +250,7 @@ Karena [[Tree#instantiate|pewarisan instance]] terjadi dari interaksi yang dilak
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71373214-05045880-25e9-11ea-96c4-42c710cfa484.png width=600>|https://schema.org/docs/automotive.html]]
 
-Dengan demikian sesuai karakter ''Paralel Result'' dari interaksi <code>Fix Output</code> pada ''[[Flowchart|Diagram Flowchart]]'' maka ''[[Tipe-Diagram#Akurasi|akurasi]]'' dari pewarisan hanya dapat diukur bilamana <code>instance</code> ''[[terkoneksi paralel|https://github.com/chetabahana/flowchart#parallel-1]]'' dengan dua ''[[Tree#database|piramida data]]'' <code>class</code> induk yang [[Tree#instantiation|saling berkaitan]] via ''instantiation'' dari ''[[Channel|Diagram Channel]]''.  
+Dengan demikian sesuai karakter ''Paralel Result'' dari interaksi <code>Fix Output</code> pada ''[[Flowchart|Diagram Flowchart]]'' maka ''[[Diagram#Akurasi|akurasi]]'' dari pewarisan hanya dapat diukur bilamana <code>instance</code> ''[[terkoneksi paralel|https://github.com/chetabahana/flowchart#parallel-1]]'' dengan dua ''[[Tree#database|piramida data]]'' <code>class</code> induk yang [[Tree#instantiation|saling berkaitan]] via ''instantiation'' dari ''[[Channel|Diagram Channel]]''.  
 
 
 ====Standar====
