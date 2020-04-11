@@ -11,16 +11,16 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Case Study: [[GitHub Action|https://github.com/chetabahana/route/actions]] & [[Wiki|https://github.com/chetabahana/route/wiki]]
 * Demo: [[Web Page|http://xliberation.com/googlecharts/d3concept.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=5]]
 
-Sesuai dengan karakternya sebagai [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] maka berdasarkan ''[[Tipe-Diagram#Inheritance|Konsep Inheritance]]'' diagram ini digunakan untuk [[visualisasi situasi|https://en.wikipedia.org/wiki/UML_state_machine]] antar ''[[Tipe-Diagram#class|Class]]'' dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'':   
+Sesuai dengan karakternya sebagai [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] maka berdasarkan ''[[Diagram#Inheritance|Konsep Inheritance]]'' diagram ini digunakan untuk [[visualisasi situasi|https://en.wikipedia.org/wiki/UML_state_machine]] antar ''[[Diagram#class|Class]]'' dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'':   
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70865620-17034d00-1f92-11ea-9e2d-3226ad7e3ec7.png>|https://www.freecodecamp.org/news/how-to-visually-design-state-in-javascript-3a6a1aadab2b/]]
 
 ===Model===
-Pada bagian ini kita akan bahas mengenai ''[[Tipe-Diagram#konsep|Konsep]]'' yang diterapkan.
+Pada bagian ini kita akan bahas mengenai ''[[Diagram#konsep|Konsep]]'' yang diterapkan.
 
-* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Route mengacu ke ''[[Channel|Diagram Channel]]''
-* Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Route#prinsip|didefinisikan]] di bawah ini
-* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki/Implementasi#faktorisasi]] dengan jumlah total: ''[[Route#identifikasi|37 pewarisan]]''
+* Secara [[Diagram#etimologi|Etimology]] Diagram Route mengacu ke ''[[Channel|Diagram Channel]]''
+* Secara [[Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Route#prinsip|didefinisikan]] di bawah ini
+* Secara [[Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki/Implementasi#faktorisasi]] dengan jumlah total: ''[[Route#identifikasi|37 pewarisan]]''
 
 ====Limit====
 ====Range====
@@ -36,9 +36,9 @@ Dalam [[ontologi|https://id.wikipedia.org/wiki/Ontologi]], Anda dapat menentukan
 ====Chart====
 * [[Java Inheritance (Subclass and Superclass)|https://www.w3schools.com/java/java_inheritance.asp]]  
 
-Seperti dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]'' pada ''[[Channel#metode|Diagram Channel]]''. Untuk mengatur [[Route#identifikasi|identifikasi]] berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Route ini dilakukan [[Route#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
+Seperti dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Diagram#polymorphism|Pola Polymorphism]]'' pada ''[[Channel#metode|Diagram Channel]]''. Untuk mengatur [[Route#identifikasi|identifikasi]] berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Route ini dilakukan [[Route#konfigurasi|konfigurasi]] terhadap instance dari ''[[Diagram#inheritance|Pola Inheritance]]''. 
 
-[[Tipe-Diagram#inheritance|<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>]]
+[[Diagram#inheritance|<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>]]
 
 Sesuai uraian pada topik ''[[Channel#pewarisan|Diagram Channel]]'', tujuan sebenarnya dari inheritance  Anda mungkin perlu untuk menggunakan kembali atau  mendapatkan fungsi dari satu kelas atau objek bila Anda memiliki situasi lain yang serupa.
 
@@ -237,9 +237,9 @@ Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Track|formasi 7-8-6]]'
 ====Kategori====
 ====Parameter====
 
-Sesuai dengan tujuan dari [[Route#metode|metode]] di atas maka Diagram Route akan berlaku sebagai interface dari ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. Pewarisan ke ''[[Tree#metode|Diagram Tree]]'' dilakukan via [[Route#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#class|Pola Class]]'':  
+Sesuai dengan tujuan dari [[Route#metode|metode]] di atas maka Diagram Route akan berlaku sebagai interface dari ''[[Diagram#inheritance|Pola Inheritance]]''. Pewarisan ke ''[[Tree#metode|Diagram Tree]]'' dilakukan via [[Route#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#class|Pola Class]]'':  
 
-[[Tipe-Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>]]  
+[[Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>]]  
 
 Class merupakan model yang berisi kumpulan Method dan Property dalam suatu unit untuk suatu tujuan tertentu. Sebagai contoh class manusia memiliki Method: makan, minum, tidur. Sedangkan Property memiliki berat, tinggi, usia.  
 
@@ -286,7 +286,7 @@ Untuk menghindari duplikasi dalam [[Route#identifikasi|identifikasi]] serta untu
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
 
-Berdasarkan hal di atas maka [[Tipe-Diagram#piramida|Piramida data]] disusun [[Route#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
+Berdasarkan hal di atas maka [[Diagram#piramida|Piramida data]] disusun [[Route#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
 Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/route]]
 ```js
