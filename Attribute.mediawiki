@@ -285,6 +285,10 @@ Dengan mengambil posisi angka pada kotak ''[[3|tiga (3)]]'' yaitu ''[[12|duabela
 
 ; {17,19} x {1,29} x {11,13} = {11,19}
 
+[[Channel#matriks|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
+
+Disini kita melihat transformasi secara imajiner '''''[[29#khusus|tiga (3) segiempat sama sisi]]''''' yaitu: sama persis dengan bentuk aslinya.
+
 ```
 24434 = 17 x 19 x ...
          └── 1 + 7 = 8th prime = 19
@@ -299,29 +303,15 @@ Dengan mengambil posisi angka pada kotak ''[[3|tiga (3)]]'' yaitu ''[[12|duabela
           « 2,4,4 | 3,4 »     | 3,9     └── 943 = 786 + 157 » ΦΦ
 ```
 
-Hal ini identik dengan transformasi ''[[Flowchart|139]]'' pada konfigurasi ''[[Artifacts|168]]'':
+Dengan demikian formasi ini mendistribusikan ''[[9|sembilan (9)]]'' bilangan² kedalam ''[[43|empatpuluh tiga (43)]]'' posisi sehingga kita dapat sebut sebagai ''[[Track|formasi-943]]''.
 
-; X<sub>168</sub> = 29 + 139 = 168
+===Form===
 
-```                                                  
-|                168 (Method)              |
-+-----+------+-----+-----+-----+-----+-----+
-|   1 |    2 |   3 |   4 |   5 |   6 |   7 |
-+-----+------+-----+-----+-----+-----+-----+
-|   2 |   60 |  40 |   1 |  30 |  30 |   5 |
-+-----+------+-----+-----+-----+-----+-----+
-| 786 | 1729 | 289 | 139 | 157 | 157 | 168 |
-+-----+------+-----+-----+-----+-----+-----+
-|  °  | ΔΔΔΔ    ΦΦ |  •     ΔΔ    ΔΔ    ¤  | 
-                |
-                └── 943 = 786 + 157 « ΦΦ
+* [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
-Note:
-• = Init
-¤ = Terms
-Φ = Mirror
-Δ = Modulus
-```
+Sekarang kita coba telusuri konfigurasi dari ''formasi input (M dan F)'' dan ''formasi output (C1 dan C2)'' terhadap ''[[Programming|formasi-1729]]''.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png width=400>|https://en.wikipedia.org/wiki/Graph_theory]]
 
 ''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
 
@@ -377,17 +367,33 @@ Alur ini kita sesuaikan dengan urutan ''7, 8, 6'' dari angka ''[[Trace|786]]'' d
 1729 |  1     2     3     4     5     6     7     8     9
 ```
 
-Dengan demikian formasi ini mendistribusikan ''[[9|sembilan (9)]]'' bilangan² kedalam ''[[43|empatpuluh tiga (43)]]'' posisi sehingga kita dapat sebut sebagai ''[[Track|formasi-943]]''.
+Sebelumnya sudah diuraikan bahwa ''[[Programming|formasi-1729]]'' terbentuk dari konfigurasi ''[[Method|168]]''.
 
-===Form===
+Hal ini identik dengan transformasi ''[[Flowchart|139]]'' pada konfigurasi ''[[Artifacts|168]]'':
 
-* [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
+; X<sub>168</sub> = 29 + 139 = 168
 
-Sekarang kita coba telusuri konfigurasi dari ''formasi input (M dan F)'' dan ''formasi output (C1 dan C2)'' terhadap ''[[Programming|formasi-1729]]''.
+```                                                  
+|                168 (Method)              |
++-----+------+-----+-----+-----+-----+-----+
+|   1 |    2 |   3 |   4 |   5 |   6 |   7 |
++-----+------+-----+-----+-----+-----+-----+
+|   2 |   60 |  40 |   1 |  30 |  30 |   5 |
++-----+------+-----+-----+-----+-----+-----+
+| 786 | 1729 | 289 | 139 | 157 | 157 | 168 |
++-----+------+-----+-----+-----+-----+-----+
+|  °  | ΔΔΔΔ    ΦΦ |  •     ΔΔ    ΔΔ    ¤  | 
+                |
+                └── 943 = 786 + 157 « ΦΦ
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png width=400>|https://en.wikipedia.org/wiki/Graph_theory]]
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
 
-Sebelumnya sudah diuraikan bahwa ''[[Programming|formasi-1729]]'' terbentuk dari konfigurasi ''[[Method|168]]''. Hal yang sama akan kita lakukan terhadap konfigurasi ''[[Attribute|329]]'' dan ''[[Artifacts|289]]''.
+Hal yang sama akan kita lakukan terhadap konfigurasi ''[[Attribute|329]]'' dan ''[[Artifacts|289]]''.
 
 ```
 |          329 (Attribute)          |          289 (Artifacts)          |
@@ -407,10 +413,6 @@ Note:
 Φ = Mirror
 Δ = Modulus
 ```
-
-Disini kita melihat transformasi secara imajiner '''''[[29#khusus|tiga (3) segiempat sama sisi]]''''' yaitu: sama persis dengan bentuk aslinya.
-
-[[Channel#matriks|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
 
 Kedua formasi ini mengacu pada angka ''[[29|duapuluh sembilan (29)]]'' yang merupakan bilangan batas pada ''[[30|modulus 30]]'' dan ''[[89|delapanpuluh sembilan (89)]]'' pada ''[[90|modulus 90]]'':
 
