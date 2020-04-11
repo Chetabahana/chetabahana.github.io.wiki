@@ -10,14 +10,14 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Case Study: [[GitHub Action|https://github.com/chetabahana/channel/actions]] & [[Wiki|https://github.com/chetabahana/channel/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/channel/samples/entityRelationship.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=4]]
 
-Sesuai dengan karakternya sebagai [[diagram class|https://en.wikipedia.org/wiki/Class_diagram]] maka berdasarkan ''[[Tipe-Diagram#polymorphism|Konsep Polymorphism]]'' diagram ini digunakan untuk [[visualisasi hubungan|https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model]] antar ''[[Tipe-Diagram#class|Class]]'' dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'':   
+Sesuai dengan karakternya sebagai [[diagram class|https://en.wikipedia.org/wiki/Class_diagram]] maka berdasarkan ''[[Diagram#polymorphism|Konsep Polymorphism]]'' diagram ini digunakan untuk [[visualisasi hubungan|https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model]] antar ''[[Diagram#class|Class]]'' dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'':   
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71279671-ed7c6400-238b-11ea-9d98-de85eb5e761a.png width=400>|http://www.expertphp.in/article/basic-concept-of-polymorphism]]
 
 ===Model===
-* Secara [[Tipe-Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
-* Secara [[Tipe-Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
-* Secara [[Tipe-Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki/Implementasi#matriks]] dengan jumlah total: ''[[Channel#identifikasi|28 pewarisan]]''
+* Secara [[Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
+* Secara [[Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
+* Secara [[Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki/Implementasi#matriks]] dengan jumlah total: ''[[Channel#identifikasi|28 pewarisan]]''
 
 Untuk memudahkan dalam visualisasi proses yang sudah dilakukan sampai ke tahap Diagram Channel ini maka bentuk skemanya dapat digambarkan seperti ''[[jaring laba-laba|https://en.wikipedia.org/wiki/Spider_silk]]'' berikut ini.  
 
@@ -31,13 +31,13 @@ Sebelumnya diduga benang ini adalah tunggal, tetapi rupanya lebih ''[[mirip kabe
 
 Dalam project ini kita analogikan simpul² tersebut sebagai bentuk [[Grammar#delivery|hubungan antar kelas]]. Dengan ''Diagram Channel'' maka kita akan melanjutkan ''[[Programming#faktorisasi|proses penelusuran]]'' terhadap bagian ini.
 
-Seperti yang sudah dijelaskan pada topik ''[[Tipe-Diagram#pewarisan|Type Diagram]]'', Diagram Channel adalah [[Grammar#pewarisan|pewarisan]] dari penelusuran ''[[Tipe-Diagram#abstraction|Pola Abstraction]]'' yang dilakukan pada ''[[Grammar#metode|Diagram Grammar]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Route#metode|Diagram Route]]'' guna penelusuran class dengan ''[[Tipe-Diagram#inheritance|Pola Inheritance]]''. 
+Seperti yang sudah dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Channel adalah [[Grammar#pewarisan|pewarisan]] dari penelusuran ''[Diagram#abstraction|Pola Abstraction]]'' yang dilakukan pada ''[[Grammar#metode|Diagram Grammar]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Route#metode|Diagram Route]]'' guna penelusuran class dengan ''[[Diagram#inheritance|Pola Inheritance]]''. 
 
-Untuk mengatur [[Channel#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Channel ini dilakukan [[Channel#konfigurasi|konfigurasi]] terhadap instance dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. 
+Untuk mengatur [[Channel#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Channel ini dilakukan [[Channel#konfigurasi|konfigurasi]] terhadap instance dari ''[[Diagram#polymorphism|Pola Polymorphism]]''. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#polymorphism]]
 
-[[Tipe-Diagram#polymorphism|Polimorfism]] merupakan penurunan terhadap objek yang sama namun berbeda kelas tergantung letak objek tersebut pada jenjang ''[[Grammar#pewarisan|pewarisan]]''.
+[[Diagram#polymorphism|Polimorfism]] merupakan penurunan terhadap objek yang sama namun berbeda kelas tergantung letak objek tersebut pada jenjang ''[[Grammar#pewarisan|pewarisan]]''.
 
 ====Limit====
 * [[Inheritance is not Subtyping|https://medium.com/@mattia512maldini/inheritance-is-not-subtyping-b84488eca5ea]]
@@ -49,7 +49,7 @@ Metode ini digunakan untuk memutuskan metode mana yang akan [[Channel#terapan|di
 
 Jenis polymorphism meliputi:  [[Universal|https://en.wikibooks.org/wiki/Introduction_to_Programming_Languages/Universal_Polymorphism]] dan [[Ad hoc|https://en.wikipedia.org/wiki/Ad_hoc_polymorphism]].  
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/70860349-3e86f500-1f53-11ea-800d-0bb207b146bc.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tipe-Diagram#polymorphism]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/70860349-3e86f500-1f53-11ea-800d-0bb207b146bc.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#polymorphism]]
 
 Jenis ''Universal'' terbagi menjadi [[Parametric|https://en.wikipedia.org/wiki/Parametric_polymorphism]] dan [[Subtyping|https://en.wikipedia.org/wiki/Subtyping]]. Jenis ''Subtyping'' ini yang akan digunakan guna mendukung ''[[visualisasi|https://en.wikipedia.org/wiki/Unified_Modeling_Language]]'' pada ''[[Konsep Inheritance|https://en.wikipedia.org/wiki/Subtyping#Relationship_with_inheritance]]'' untuk hal berikut:
 
@@ -157,9 +157,9 @@ Pada bagian ini kita akan bahas tentang detil [[Channel#pewarisan|pewarisan]] da
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71577594-59e32a00-2b27-11ea-8e75-9992346cb3b2.png width=500>|https://www.grammatech.com/software-assurance/code-understanding]]
 
 ===Internal===
-Sesuai [[Channel#metode|metode]] di atas maka Diagram Channel berlaku sebagai interface dari ''[[Tipe-Diagram#polymorphism|Pola Polymorphism]]''. Pewarisan ke ''[[Route#metode|Diagram Route]]'' dilakukan via [[Channel#identifikasi|identifikasi]] berdasarkan pola ''[[Tipe-Diagram#inheritance|Pola Inheritance]]'':  
+Sesuai [[Channel#metode|metode]] di atas maka Diagram Channel berlaku sebagai interface dari ''[[Diagram#polymorphism|Pola Polymorphism]]''. Pewarisan ke ''[[Route#metode|Diagram Route]]'' dilakukan via [[Channel#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#inheritance|Pola Inheritance]]'':  
 
-[[Tipe-Diagram#inheritance|<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>]]
+[[Diagram#inheritance|<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>]]
 
 Sebenarnya inheritance sudah dibahas di bab sebelumnya di karakteristik OOP, namun disini saya akan menjelaskan sekaligus memberi contoh jenis warisan dalam proses inheritance.  
 
@@ -256,7 +256,7 @@ Perhatikan dengan seksama pada baris pertama dari file kelas untuk bentuk :Konse
 ====Formulasi====
 [[<img src=https://user-images.githubusercontent.com/36441664/71642381-f569cb80-2cdc-11ea-8645-47c6a8a6d2a0.png width=500>|http://www.tonymarston.co.uk/php-mysql/infrastructure.html]]  
 
-[[Tipe-Diagram#piramida|Piramida data]] disusun [[Channel#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
+[[Diagram#piramida|Piramida data]] disusun [[Channel#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
 Path: [[_feeds/section/skema/channel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel]]
 ```js
