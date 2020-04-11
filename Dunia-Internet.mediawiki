@@ -316,20 +316,20 @@ Dikasi 1 lampunya hidup<br>
 [[<img src=https://user-images.githubusercontent.com/36441664/73595233-cd25f480-4548-11ea-9130-65e21f85f7b0.png width=400>|https://docplayer.info/90379791-Listrik-instalasi-rumah-sederhana.html]]  
 
 Kan bisa ditulis dengan kode seperti ini:
-<source lang="Ruby">
+```Ruby
 0 - mati
 1 - nyala
-</source>
+```
 
 Nah coba kita kasi lampunya berjejer seperti tentara berbaris tadi.<br>
 
 Misal barisnya dua-dua.
-<source lang="Ruby">
+```Ruby
 00
 01
 10
 11
-</source>
+```
 
 Yang baris 1-1 istilahnya 1 [[bit|https://id.wikipedia.org/wiki/Bit]]<br>
 Yang baris 2-2 istilahnya 2 bit<br>
@@ -341,15 +341,15 @@ Yang 2 bit bisa simpen 4 macam data (00, 01, 10, dan 11)<br>
 Kalo 1 bit kita terjemah kan 0 dan 1, terus kalo yg 2 dan 3 bit itu berapa..?
 
 Nah yg 2 bit spt ini:<br>
-<source lang="Ruby">
+```Ruby
 00 diterjemahkan 0
 01 diterjemahkan 1
 10 diterjemahkan 2
 11 diterjemahkan 3
-</source>
+```
 
 Yg 3 bit spt ini<br>
-<source lang="Ruby">
+```Ruby
 000 diterjemahkan 0
 001 diterjemahkan 1
 010 diterjemahkan 2
@@ -360,7 +360,7 @@ Yg 3 bit spt ini<br>
 111 diterjemahkan 7
 
 dst..
-</source>
+```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73594779-0c9e1200-4544-11ea-8dc2-94a9d9170bb0.png width=400>|https://en.wikipedia.org/wiki/Bit]]  
 
@@ -375,13 +375,13 @@ Yang 8 bit ini kemudian dikonversi lagi memakai satuan [[byte atau bita|https://
 [[<img src=https://user-images.githubusercontent.com/36441664/73595019-39ebbf80-4546-11ea-8ac4-6e72161670ea.png width=400>|https://www.jalankatak.com/id/bit-dan-byte/]]  
 
 Huruf besar B digunakan dalam singkatan kepada bita atau byte, sedangkan bit menggunakan singkatan huruf kecil b:
-<source lang="Ruby">
+```Ruby
 1B = 1 byte = 8 bit (bisa disingkat 8b)
 1kB = 1 kilobyte = 1.024 byte
 1MB = 1 megabyte = 1.024 kilobyte
 1GB = 1 gigabyte = 1.024 megabyte
 1TB = 1 terabyte = 1.024 gigabyte
-</source>
+```
 
 Begitu seterusnya..
 
