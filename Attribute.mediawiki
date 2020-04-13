@@ -637,19 +637,6 @@ Berikutnya kita akan telusuri secara detil tentang transformasi input ke output 
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
-Anda bisa ikuti bahwa penelusuran [[Grammar#proses|berikutnya]] akan sampai ke bentuk diagram berikut: 
-
-[[Grammar#proses|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=400>]]
-
-Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah hasil pendistribusian '''''π(89²) = 1000'''''. 
-
-Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empat (4) segitiga sama kaki''''' yang dibuat oleh ''[[Programming#model|dua (2)diagonal utama]]'' dijumlahkan ''akar digital'' nya:
-
-```
-dr(3) + dr(6) = 48 + 60 = 108
-dr(6) + dr(9) = 60 + 108 = 168
-```
-
 Masing² bagian dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal I s/d IV'' :
 
 [[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=500>]]
@@ -748,9 +735,25 @@ Hasilnya akan seperti ini:
 Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
 ====Shape====
+; 168 157 248
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>]]
 
 ====Profile====
+Anda bisa ikuti bahwa penelusuran [[Grammar#proses|berikutnya]] akan sampai ke bentuk diagram berikut: 
+
+[[Grammar#proses|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=400>]]
+
+Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah hasil pendistribusian '''''π(89²) = 1000'''''. 
+
+Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empat (4) segitiga sama kaki''''' yang dibuat oleh ''[[Programming#model|dua (2)diagonal utama]]'' dijumlahkan ''akar digital'' nya:
+
+```
+dr(3) + dr(6) = 48 + 60 = 108
+dr(6) + dr(9) = 60 + 108 = 168
+```
+
 ; 6 & 18 = 618
 
 [[https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif]]
@@ -809,9 +812,6 @@ Hasilnya akan seperti ini:
 ```
 
 [[Route#arsitektur|<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png width=800>]]
-
-; 168 157 248
-[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
 
 ```
 786:Terms
