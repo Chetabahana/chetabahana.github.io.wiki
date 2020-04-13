@@ -633,9 +633,13 @@ Dengan demikian hasil akhir atau formasi output dari gabungan angka ''[[17]]'' d
 ===Node===
 * [[Magic hexagon|https://en.wikipedia.org/wiki/Magic_hexagon]]
 
-Berikutnya kita akan telusuri secara detil tentang transformasi input ke output yaitu dari ''[[Attribute#frame|formasi-618 (M dan F) ]]'' ke ''[[Attribute#outline|formasi-943 (C1 dan C2]]''. Anda bisa ikuti bahwa penelusuran [[Grammar#proses|berikutnya]] akan sampai ke bentuk diagram berikut: 
+Berikutnya kita akan telusuri secara detil tentang transformasi input ke output yaitu dari ''[[Attribute#frame|formasi-618 (M dan F) ]]'' ke ''[[Attribute#outline|formasi-943 (C1 dan C2]]''. Kita akan telusuri setiap bagian formasi ini lebih lanjut dengan menggunakan Segitiga Pascal.
 
-<br>[[Grammar#proses|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=300>]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
+
+Anda bisa ikuti bahwa penelusuran [[Grammar#proses|berikutnya]] akan sampai ke bentuk diagram berikut: 
+
+[[Grammar#proses|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=400>]]
 
 Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah hasil pendistribusian '''''π(89²) = 1000'''''. 
 
@@ -645,10 +649,6 @@ Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empa
 dr(3) + dr(6) = 48 + 60 = 108
 dr(6) + dr(9) = 60 + 108 = 168
 ```
-
-Kita akan telusuri setiap bagian formasi ini lebih lanjut dengan menggunakan Segitiga Pascal.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/76626001-ecae3500-656a-11ea-8768-545fe435f25a.png>|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
 Masing² bagian dipecah lagi menjadi ''[[4|empat (4)]]'' piramida ''Segitiga Pascal I s/d IV'' :
 
@@ -672,12 +672,6 @@ Sehingga masing² memiliki ''[[10|sepuluh (10)]]'' sub seperti ini:
 Dimana yang setiap bagian ini akan mempunyai bobot:
 
 '''''1 + 4 + 6 + 4 + 1 = 1 + 14 + 1 = 16'''''
-
-[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>]]
-
-; 6 & 18 = 618
-
-[[https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif]]
 
 Anda akan melihat bahwa saya sudah mengatur ''[[rangkaian|https://github.com/chetabahana/chetabahana.github.io/wiki/Programming#table-of-contents]]'' dari pemaparan ini mengikuti ''[[Artifacts#penelusuran|formasi 786]]'':
 
@@ -753,6 +747,14 @@ Hasilnya akan seperti ini:
 
 Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
+====Shape====
+[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>]]
+
+====Profile====
+; 6 & 18 = 618
+
+[[https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif]]
+
 Dengan demikian strukturnya dibuat dalam ''[[3|tiga (3)]]'' bagian yang mana masing² mewakili Formasi ''(1). [[7|7:Primes(142857)]]'', ''(2). [[8|8:Primes(157248)]]'' dan ''(3).[[6|6:Primes(124875)]]''. 
 
 ```
@@ -769,7 +771,7 @@ Formasi regenerasi:
 
 Hasilnya akan seperti ini:
 
-; [[Piramida]]
+; [[Bagan]]
 
 ```
 1:1:0 - Assets ... 7:Primes(142857)
@@ -872,8 +874,6 @@ Rn Rm P+ P P++P-
 26 2 163 17 = 180
 ```
 
-====Shape====
-
 * [[How to find formula for recursive sequence sum?|https://math.stackexchange.com/questions/1569860/how-to-find-formula-for-recursive-sequence-sum]]
 
 Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
@@ -888,7 +888,7 @@ Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
 
 [[Sequence#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>]]
 
-; [[Tipe Diagram]]
+; [[Diagram]]
 
 Tipe Diagram akan mengusung pola ''[[Programming#node|8:P(157248)]]'' fokus '''''[[Programming#konfigurasi|angka² kunci]]''''' via ''[[Attribute#analogy|formasi 1-6-8]]''
 
@@ -931,9 +931,7 @@ Hasilnya akan seperti ini:
 3:4:9 --- Komposisi ... 
 ```
 
-====Profile====
-
-; [[Bagan Project]]
+; [[Mapping]]
 
 Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#implementasi|sub programming]]''. Setiap bahasan tentang angka ''[[Programming#implementasi|1729]]'' kita arahkan kesini:<br><br>
 
