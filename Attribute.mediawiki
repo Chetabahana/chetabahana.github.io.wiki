@@ -744,19 +744,43 @@ Hasil akhirnya akan merupakan ''[[3|tiga (3)]]'' x 3Δ = ''[[9|sembilan (9)]]'' 
 
 Dalam setiap 10 sub ini terdapat 6 sub (lihat sub yang bertanda ---), yang terkoneksi langsung dengan ''[[Programming#faktorisasi|formasi-19]]'':
 
-Dengan demikian strukturnya dibuat dalam ''[[3|tiga (3)]]'' bagian yang mana masing² mewakili Formasi ''(1). [[7|7:Primes(142857)]]'', ''(2). [[8|8:Primes(157248)]]'' dan ''(3).[[6|6:Primes(124875)]]''. 
+```
+|                168 (Method)              |          329 (Attribute)          |          289 (Artifacts)          |
++-----+------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|   1 |    2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |  10 |  11 |  12 |  13 |  14 |  15 |  16 |  17 |  18 |  19 |
++-----+------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|   2 |   60 |  40 |   1 |  30 |  30 |   5 |   1 |  30 | 200 |   8 |  40 |  50 |   1 |  30 | 200 |   8 |  10 |  40 |
++-----+------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+| 786 | 1729 | 289 | 139 | 157 | 157 | 168 | 139 | 157 | 114 | 248 | 289 | 329 | 139 | 157 | 114 | 248 | 285 | 289 |
++-----+------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  °  | ΔΔΔΔ    ΦΦ |  •     ΔΔ    ΔΔ    ¤  |  •     ΔΔ   ΦΦΦ    Φ     ΦΦ  ¤¤¤¤ |  •     ΔΔ   ΦΦΦ    Φ     ¤¤ |  ΦΦ |  
+                                                                               |        786 + 157 » ΦΦ       |
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
+
+Dengan demikian struktur awal dibuat dalam ''[[3|tiga (3)]]'' bagian yang mana masing² mewakili Formasi ''(1). [[7|7:Primes(142857)]]'', ''(2). [[8|8:Primes(157248)]]'' dan ''(3).[[6|6:Primes(124875)]]''. 
 
 ```
-7:Primes(142857) » 285 (Root 6)
+7:Primes(142857) » 168 (Root 6)
 └── 8:Primes(157248) » 248 (Root 5)
     └── 6:Primes(124875) » 157 (Root 4)
 ```
 
 Formasi regenerasi:
 
-# ''[[Programming#pola|7:P(142857)]]'' fokus '''''[[Programming#arsitektur|angka² dasar]]''''' via ''[[Programming#matriks|formasi 2-8-5]]''
+# ''[[Programming#pola|7:P(142857)]]'' fokus '''''[[Programming#arsitektur|angka² dasar]]''''' via ''[[Programming#matriks|formasi 1-6-8]]''
 # ''[[Programming#node|8:P(157248)]]'' fokus '''''[[Programming#konfigurasi|angka² kunci]]''''' via ''[[Programming#hirarki|formasi 2-4-8]]''
 # ''[[Programming#delivery|6:P(124875)]]'' fokus '''''[[Programming#development|pemrograman]]''''' via ''[[Programming#eksternal|formasi 1-5-7]]''
+
+Formasi ini akan ditemui pada ''[[Magic hexagon|https://en.wikipedia.org/wiki/Magic_hexagon]]'':
+
+; 157 & 248 » 168
+
+[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
 
 Hasilnya akan seperti ini:
 
@@ -801,12 +825,7 @@ Sub [[bagan]] ini akan merupakan basis dari sub [[diagram]] sebagai formasi inpu
 
 ====Shape====
 
-Diagram akan mengusung pola ''[[Programming#node|8:P(157248)]]'' fokus '''''[[Programming#konfigurasi|angka² kunci]]''''' via ''[[Attribute#analogy|formasi 1-6-8]]''
-
-; 157 & 248 » 168
-
-[[168|<img src=https://user-images.githubusercontent.com/36441664/74459087-4c0e1c00-4ebd-11ea-83d5-a8517b1585d8.png width=300>]]
-
+Diagram akan mengusung pola ''[[Programming#node|8:P(157248)]]'' fokus '''''[[Programming#konfigurasi|angka² kunci]]''''' via ''[[Attribute#analogy|formasi 2-4-8]]''
 
 ```
 Rn Rm P+ P P++P-
