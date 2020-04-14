@@ -715,7 +715,7 @@ Hasilnya akan seperti ini:
    1:4:6 --- Reserve ... 285
    1:4:7 -- Pemetaan ... 6:Primes(124875)
    1:4:8 --- Capture ... 157 <--------------- ¤
-┌  1:4:9 --- Konversi ... 157 + 786 (XY)      |
+┌  1:4:9 --- Konversi ... 157 + 786 (XX)      |
 |                                             |
 |  2:1:0 - Diagram ... 157                    |
 |  2:2:1 -- Struktur ...                      |
@@ -725,7 +725,7 @@ Hasilnya akan seperti ini:
 |  2:3:5 --- Proses ... 114                   |      
 |  2:4:6 --- Matriks ... 285                  |
 |  2:4:7 -- Interaksi ...                     |
-|  2:4:8 --- Internal ... 786                 |
+|  2:4:8 --- Internal ... 786 (XX)            |
 |  2:4:9 --- Eksternal ... 157 -------------- ¤
 |  
 |  3:1:0 - Mapping ... 786
@@ -734,9 +734,9 @@ Hasilnya akan seperti ini:
 |  3:3:3 --- Korelasi ... 258
 |  3:3:4 -- Konfigurasi ... 289 » 2:1:0
 |  3:3:5 --- Struktur ... 369
-|  3:4:6 --- Interaksi ... 618
+|  3:4:6 --- Interaksi ... 169
 |  3:4:7 -- Development ... 168 » 3:1:0
-└> 3:4:8 --- Target ... 786 (XX)
+└> 3:4:8 --- Target ... 943 (XY)
    3:4:9 --- Algoritma ... XX + XY = 1729
 ```
 
