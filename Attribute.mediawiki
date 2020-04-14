@@ -863,6 +863,43 @@ Rn Rm P+ P P++P-
 26 2 163 17 = 180
 ```
 
+
+```
+786:Terms
+7:Primes(142857)
+ 8:Primes(157248)
+    └── 6:Primes(124875)
+
+6 + 6 = 12
+        └── 1 + 2 = 3
+7 + 8 + 6 = 21 
+            └── 2 + 1 = 3
+
+12=4+8=7+5 » 6:Primes(124875)
+
+3: (1-2) ... 786
+7: (8-7) ... 114 + 285 = 399
+13: (2-4-8) ... 139 + 248 + 399 = 786
+19: (1-5-7) ... 786 + 157 + 786 = 1729
+```
+
+Anda bisa ikuti bahwa penelusuran [[Grammar#proses|berikutnya]] akan sampai ke bentuk diagram berikut: 
+
+[[Grammar#proses|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=400>]]
+
+Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah hasil pendistribusian '''''π(89²) = 1000'''''. 
+
+Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empat (4) segitiga sama kaki''''' yang dibuat oleh ''[[Programming#model|dua (2)diagonal utama]]'' dijumlahkan ''akar digital'' nya:
+
+```
+dr(3) + dr(6) = 48 + 60 = 108
+dr(6) + dr(9) = 60 + 108 = 168
+```
+
+; 6 & 18 = 618
+
+[[https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif]]
+
 Hasilnya akan seperti ini:
 
 ; [[Diagram]]
@@ -929,46 +966,9 @@ Secara hexagonal sekaligus menjadi jembatan ''[[Attribute|formasi-329]]'' ke ''[
 '''''28 & 8+1 = 289'''''
 
 [[https://user-images.githubusercontent.com/36441664/74975519-c27cc200-5459-11ea-882e-bf2fcb2ea10b.png]]
-
-```
-786:Terms
-7:Primes(142857)
- 8:Primes(157248)
-    └── 6:Primes(124875)
-
-6 + 6 = 12
-        └── 1 + 2 = 3
-7 + 8 + 6 = 21 
-            └── 2 + 1 = 3
-
-12=4+8=7+5 » 6:Primes(124875)
-
-3: (1-2) ... 786
-7: (8-7) ... 114 + 285 = 399
-13: (2-4-8) ... 139 + 248 + 399 = 786
-19: (1-5-7) ... 786 + 157 + 786 = 1729
-```
-
-Anda bisa ikuti bahwa penelusuran [[Grammar#proses|berikutnya]] akan sampai ke bentuk diagram berikut: 
-
-[[Grammar#proses|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=400>]]
-
-Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah hasil pendistribusian '''''π(89²) = 1000'''''. 
-
-Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empat (4) segitiga sama kaki''''' yang dibuat oleh ''[[Programming#model|dua (2)diagonal utama]]'' dijumlahkan ''akar digital'' nya:
-
-```
-dr(3) + dr(6) = 48 + 60 = 108
-dr(6) + dr(9) = 60 + 108 = 168
-```
-
-; 6 & 18 = 618
-
-[[https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif]]
-
 [[<img src=https://chetabahana.github.io/images/skema/flowchart.png width=800>|https://en.wikipedia.org/wiki/Social_network]]
 
-Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#implementasi|sub programming]]''. Setiap bahasan tentang angka ''[[Programming#implementasi|1729]]'' kita arahkan kesini:<br><br>
+Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#implementasi|sub programming]]''. Setiap bahasan tentang angka ''[[Programming#implementasi|1729]]'' kita arahkan kesini:
 
 '''''7 + 8 + 6 = 21 » 2 + 1 = 3'''''<br>
 '''''X<sub>786</sub> = 139+248+114+285 = 786'''''<br>
