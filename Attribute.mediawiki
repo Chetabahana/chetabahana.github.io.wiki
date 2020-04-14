@@ -676,8 +676,6 @@ Anda akan melihat bahwa saya sudah mengatur ''[[rangkaian|https://github.com/che
 
 Oleh karenanya dalam paparan ini Anda akan jumpai ''3 x 10 = 30'' sub dengan bobot per 10 sub yaitu 16 jadi totalnya ''3 x 16 = 48''.
 
-; [[Programming]]
-
 Kemudian kita atur mengikuti formasi ini:<br><br>
 
 ```
@@ -698,6 +696,8 @@ Kemudian kita atur mengikuti formasi ini:<br><br>
 ```
 
 Hasilnya akan seperti ini:
+
+; [[Programming]]
 
 ```
    1:1:0 - Bagan ... 786
@@ -838,46 +838,28 @@ Hasilnya akan seperti ini:
 3:4:9 --- Komposisi ... 
 ```
 
+[[<img src=https://user-images.githubusercontent.com/36441664/72902246-b2d86380-3d5d-11ea-9c49-ceafdaf7b938.jpg width=500>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
+
+```
+Rn Rm P+ P P++P-
+
+---- ---- ---- ---- -----
+1 27 13 167 = 180
+4 24 31 149 = 180
+6 22 43 137 = 180
+10 18 67 113 = 180
+11 17 73 107 = 180
+12 16 79 101 = 180
+15 13 97 83 = 180
+17 11 109 71 = 180
+20 8 127 53 = 180
+22 6 139 41 = 180
+24 4 151 29 = 180
+25 3 157 23 = 180
+26 2 163 17 = 180
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>]]
-
-====Profile====
-Anda bisa ikuti bahwa penelusuran [[Grammar#proses|berikutnya]] akan sampai ke bentuk diagram berikut: 
-
-[[Grammar#proses|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=400>]]
-
-Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah hasil pendistribusian '''''π(89²) = 1000'''''. 
-
-Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empat (4) segitiga sama kaki''''' yang dibuat oleh ''[[Programming#model|dua (2)diagonal utama]]'' dijumlahkan ''akar digital'' nya:
-
-```
-dr(3) + dr(6) = 48 + 60 = 108
-dr(6) + dr(9) = 60 + 108 = 168
-```
-
-; 6 & 18 = 618
-
-[[https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif]]
-
-[[Route#arsitektur|<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png width=800>]]
-
-```
-786:Terms
-7:Primes(142857)
- 8:Primes(157248)
-    └── 6:Primes(124875)
-
-6 + 6 = 12
-        └── 1 + 2 = 3
-7 + 8 + 6 = 21 
-            └── 2 + 1 = 3
-
-12=4+8=7+5 » 6:Primes(124875)
-
-3: (1-2) ... 786
-7: (8-7) ... 114 + 285 = 399
-13: (2-4-8) ... 139 + 248 + 399 = 786
-19: (1-5-7) ... 786 + 157 + 786 = 1729
-```
 
 Posisi awal
 
@@ -900,27 +882,11 @@ Posisi awal
 +-----+-----+
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72902246-b2d86380-3d5d-11ea-9c49-ceafdaf7b938.jpg width=500>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
+[[https://user-images.githubusercontent.com/36441664/74975519-c27cc200-5459-11ea-882e-bf2fcb2ea10b.png]]
 
-```
-Rn Rm P+ P P++P-
+[[Route#arsitektur|<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png width=800>]]
 
----- ---- ---- ---- -----
-1 27 13 167 = 180
-4 24 31 149 = 180
-6 22 43 137 = 180
-10 18 67 113 = 180
-11 17 73 107 = 180
-12 16 79 101 = 180
-15 13 97 83 = 180
-17 11 109 71 = 180
-20 8 127 53 = 180
-22 6 139 41 = 180
-24 4 151 29 = 180
-25 3 157 23 = 180
-26 2 163 17 = 180
-```
-
+====Profile====
 * [[How to find formula for recursive sequence sum?|https://math.stackexchange.com/questions/1569860/how-to-find-formula-for-recursive-sequence-sum]]
 
 Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
@@ -929,13 +895,43 @@ Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72534715-d9a02100-38a9-11ea-9a35-d4480c47430a.png width=400>|https://runestone.academy/runestone/books/published/pythonds/Recursion/pythondsCalculatingtheSumofaListofNumbers.html]]
 
-[[https://user-images.githubusercontent.com/36441664/74975519-c27cc200-5459-11ea-882e-bf2fcb2ea10b.png]]
+```
+786:Terms
+7:Primes(142857)
+ 8:Primes(157248)
+    └── 6:Primes(124875)
+
+6 + 6 = 12
+        └── 1 + 2 = 3
+7 + 8 + 6 = 21 
+            └── 2 + 1 = 3
+
+12=4+8=7+5 » 6:Primes(124875)
+
+3: (1-2) ... 786
+7: (8-7) ... 114 + 285 = 399
+13: (2-4-8) ... 139 + 248 + 399 = 786
+19: (1-5-7) ... 786 + 157 + 786 = 1729
+```
+
+Anda bisa ikuti bahwa penelusuran [[Grammar#proses|berikutnya]] akan sampai ke bentuk diagram berikut: 
+
+[[Grammar#proses|<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=400>]]
+
+Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah hasil pendistribusian '''''π(89²) = 1000'''''. 
+
+Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empat (4) segitiga sama kaki''''' yang dibuat oleh ''[[Programming#model|dua (2)diagonal utama]]'' dijumlahkan ''akar digital'' nya:
+
+```
+dr(3) + dr(6) = 48 + 60 = 108
+dr(6) + dr(9) = 60 + 108 = 168
+```
+
+; 6 & 18 = 618
+
+[[https://user-images.githubusercontent.com/36441664/74214784-6edbdd00-4cd1-11ea-9eb0-f8f7bb751373.gif]]
 
 [[<img src=https://chetabahana.github.io/images/skema/flowchart.png width=800>|https://en.wikipedia.org/wiki/Social_network]]
-
-[[Sequence#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>]]
-
-; [[Mapping]]
 
 Berikut ini ''formasi 1729'' yang merupakan formasi utama dari ''[[Programming#implementasi|sub programming]]''. Setiap bahasan tentang angka ''[[Programming#implementasi|1729]]'' kita arahkan kesini:<br><br>
 
@@ -965,6 +961,8 @@ X108 = 786 - 678 = 108
 ```
 
 Hasilnya akan seperti ini:
+
+; [[Mapping]]
 
 ```
 1:1:0 - Arsitektur ... 329
@@ -1000,6 +998,9 @@ Hasilnya akan seperti ini:
 3:4:8 --- Penelusuran ... 
 3:4:9 --- Implementasi ... 1729
 ```
+
+[[Sequence#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>]]
+
 ==Konsep==
 
 [[Programming#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=200>]]
