@@ -764,13 +764,14 @@ Note:
 
 Dengan demikian struktur awal dibuat dalam ''[[3|tiga (3)]]'' bagian yang mana masing² mewakili Formasi ''(1). [[7|7:Primes(142857)]]'', ''(2). [[8|8:Primes(157248)]]'' dan ''(3).[[6|6:Primes(124875)]]''. 
 
+====Shape====
+Formasi regenerasi:
+
 ```
 7:Primes(142857) » 168 (Root 6)
 └── 8:Primes(157248) » 248 (Root 5)
     └── 6:Primes(124875) » 157 (Root 4)
 ```
-
-Formasi regenerasi:
 
 # ''[[Programming#pola|7:P(142857)]]'' fokus '''''[[Programming#arsitektur|angka² dasar]]''''' via ''[[Programming#matriks|formasi 1-6-8]]''
 # ''[[Programming#node|8:P(157248)]]'' fokus '''''[[Programming#konfigurasi|angka² kunci]]''''' via ''[[Programming#hirarki|formasi 2-4-8]]''
@@ -823,7 +824,12 @@ Hasilnya akan seperti ini:
 
 Sub [[bagan]] ini akan merupakan basis dari sub [[diagram]] sebagai formasi input yaitu ''[[Attribute#shape|formasi-618 (M dan F) ]]'' dan sub [[mapping]] sebagai formasi output yaitu ''[[Attribute#profile|formasi-943 (C1 dan C2)]]''. 
 
-====Shape====
+====Profile====
+* [[How to find formula for recursive sequence sum?|https://math.stackexchange.com/questions/1569860/how-to-find-formula-for-recursive-sequence-sum]]
+
+Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72535094-8d091580-38aa-11ea-88dc-f16aa199f0fb.png width=300>|https://ux.stackexchange.com/questions/72062/best-way-to-display-code-to-non-programmers]]
 
 Diagram akan mengusung pola ''[[Programming#node|8:P(157248)]]'' fokus '''''[[Programming#konfigurasi|angka² kunci]]''''' via ''[[Attribute#analogy|formasi 2-4-8]]''
 
@@ -920,13 +926,6 @@ Secara hexagonal sekaligus menjadi jembatan ''[[Attribute|formasi-329]]'' ke ''[
 [[https://user-images.githubusercontent.com/36441664/74975519-c27cc200-5459-11ea-882e-bf2fcb2ea10b.png]]
 
 [[Route#arsitektur|<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png width=800>]]
-
-====Profile====
-* [[How to find formula for recursive sequence sum?|https://math.stackexchange.com/questions/1569860/how-to-find-formula-for-recursive-sequence-sum]]
-
-Penelusuran Artifacts dilakukan via ''akar digital'' seperti ini:
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72535094-8d091580-38aa-11ea-88dc-f16aa199f0fb.png width=300>|https://ux.stackexchange.com/questions/72062/best-way-to-display-code-to-non-programmers]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72534715-d9a02100-38a9-11ea-9a35-d4480c47430a.png width=400>|https://runestone.academy/runestone/books/published/pythonds/Recursion/pythondsCalculatingtheSumofaListofNumbers.html]]
 
