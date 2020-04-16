@@ -713,6 +713,12 @@ Kemudian kita atur mengikuti formasi ini:
 Sehingga mengatur rangkaian dari semua pemaparan berdasarkan ''[[Programming#implementasi|formasi-1729]]'':
 
 ```
+Sequence:
+3-4-6-6
+6-3: 168»66=786
+3-4: 66»139=943
+4-6: 139»168=1729
+
 Digital Root:
 d{786} = d{21} = 3
 d{168,618} = d{15,15} = d{30} = 3
@@ -749,7 +755,7 @@ Hasil akhirnya akan merupakan ''[[3|tiga (3)]]'' x 3Δ = ''[[9|sembilan (9)]]'' 
    1:4:8 --- Capture ... 157 <--------------- ¤
 ┌  1:4:9 --- Konversi ... 157 + 786 (XX): 6Δ  |
 |                                             |
-|  2:1:0 - Diagram ... 157                    |
+|  2:1:0 - Diagram ... 943                    |
 |  2:2:1 -- Struktur ...                      |
 |  2:2:2 --- Model ... 139                    |
 |  2:3:3 --- Hirarki ... 248                  | 3Δ
@@ -760,7 +766,7 @@ Hasil akhirnya akan merupakan ''[[3|tiga (3)]]'' x 3Δ = ''[[9|sembilan (9)]]'' 
 |  2:4:8 --- Internal ... 786 (XX)            |
 |  2:4:9 --- Eksternal ... 157 -------------- ¤
 |  
-|  3:1:0 - Mapping ... 786
+|  3:1:0 - Mapping ... 1729
 |  3:2:1 -- Arsitektur ... 329 » 1:1:0
 |  3:2:2 --- Skema ... 147
 |  3:3:3 --- Korelasi ... 258
