@@ -1480,7 +1480,7 @@ Project Mapping:
 ====Branching====
 * [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
 
-Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal |Sub 2:4:9 Eksternal]]'':<br><br>
+Berdasarkan [[Attribute#node|formasi dasar]] maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal|Sub 2:4:9 Eksternal]]'':<br><br>
 
 ```
    1:1:0 - Bagan ... 329 (Attribute) 
@@ -1495,13 +1495,13 @@ Berdasarkan ketiga formasi ini maka kita akan mendapatkan [[Trace#implementasi|k
 ┌  1:4:9 --- Realisasi ΦΦ ... 786             |
 |                                             |
 |  2:1:0 - Diagram ... 289 (Artifacts)    |
-|  2:2:1 -- Struktur ... 6:Δ                  |
+|  2:2:1 -- Struktur ... 67:Δ                  |
 |  2:2:2 --- Model ΔΔΔΔ ... 139 (Flowchart)   |
 |  2:3:3 --- Hirarki ΦΦ ... 248 (Sequence)    |
-|  2:3:4 -- Metode ... 7:π                    |
+|  2:3:4 -- Metode ... 78:π                    |
 |  2:3:5 --- Proses • ... 114 (Grammar)       |
 |  2:4:6 --- Matriks ΔΔ ... 285 (Channel)     |
-|  2:4:7 -- Interaksi ... 6:Δ                 |
+|  2:4:7 -- Interaksi ... 86:Δ                 |
 |  2:4:8 --- Internal ΔΔ ... 786 (Route)      |
 |  2:4:9 --- Eksternal ...         ---------- ¤
 |
