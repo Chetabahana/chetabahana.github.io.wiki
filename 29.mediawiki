@@ -70,13 +70,7 @@ Peran khusus dari angka ini adalah terkait dengan ''[[29#form|29 Faktor Replikas
 [[27#khusus|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
 
 ===Form===
-* [[How do you explain that 50 can be partitioned into powers of two in 786 different ways?|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways]]
 
-Pada bagian ini kita akan bahas formasi angka ''[[Track|786]]'' secara internal.<br><br>
-
-[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=300>]]
-
-Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|limapuluh (50)]]''.
 ```
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 | 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
@@ -88,10 +82,6 @@ Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|l
 Jumlah ''[[71|tujuhpuluh satu (71)]]'' dan ''[[29|duapuluh sembilan (29)]]'' genap ''[[100|seratus (100)]]'' disini terdapat ''[[29#outline|korelasi]]'' angka ''[[2|dua (2)]]'' dan ''[[50|limapuluh (50)]]'' terhadap sistem bilangan basis ''[[30|basis 30]]'':
 
 [[100#khusus|<img src=https://user-images.githubusercontent.com/36441664/74990717-97549b80-5476-11ea-82d1-2d03f37fa695.png width=400>]]
-
-Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
-
-Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
 
 Yang menarik adalah kotak ke-8 sampai -13 mirip kotak ke-14 sampai -19.
 
@@ -333,9 +323,20 @@ Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[
 [[7|<img src=https://user-images.githubusercontent.com/36441664/72666164-359dad80-3a42-11ea-873f-f30ee877e6e0.jpg>]]
 
 ====Outline====
-Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[Track#konfigurasi|seribu (1000)]]'' dengan ''[[50|limapuluh (50)]]'' yaitu ''[[Track#konfigurasi|950]]'' yang jika dibagi maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
 
-Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama yaitu '''''[[19|sembilanbelas (19)]]'''''.
+* [[How do you explain that 50 can be partitioned into powers of two in 786 different ways?|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways]]
+
+Pada bagian ini kita akan bahas formasi angka ''[[Track|786]]'' secara internal.<br><br>
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=300>]]
+
+Kita akan bahas posisi angka pada kotak ''[[13|tigabelas (13)]]'' yaitu ''[[50|limapuluh (50)]]''.
+
+Jika ditelusuri lebih lanjut, angka ''[[50]]'' ini berada diantara komposisi ''[[3|tiga (3)]]'' angka awal dari (2, 60, 40), karena berada tepat ditengah dari ''[[60]]'' dan ''[[40]]''. 
+
+Begitu pula jika disimak siklus dari kedua yaitu: (1, 30, 40) seolah menjadi dia merupakan angka lanjutan dari ''[[30]]'', dan ''[[40]]''.
+
+Dengan demikian kesimpulannya siklus kedua juga akan tetap berada pada batasan yang sama dengan siklus pertama yaitu ''[[19|sembilanbelas (19)]]''.
 
 Namun bila Anda ikuti [[27#khusus|proses pengisian]], angka terakhir dari bukan berada di kotak ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]'' dengan angka yaitu ''[[50|limapuluh (50)]]''.
 
@@ -450,6 +451,10 @@ Hal ini kita akan bahas pada [[13#pola|bagian tersendiri]].
 -------+----+----+------
 *3:4:9 | 30 | -  | void
 ```
+
+Hal ini dapat dilihat pada transformasi dari ketiga angka awal dimana siklus kedua akan berada pada selisih dari sistem ''[[Track#konfigurasi|seribu (1000)]]'' dengan ''[[50|limapuluh (50)]]'' yaitu ''[[Track#konfigurasi|950]]'' yang jika dibagi maka akan muncul kembali angka ''[[19|sembilanbelas (19)]]''.
+
+
 ====Shape====
 Konfigurasi 1813 » 2009
 
