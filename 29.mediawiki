@@ -104,9 +104,6 @@ Seperti halnya ''[[19|formasi-19]]'' juga terjadi '''''rotasi''''' kedalam '''''
 *3:4:9 | 30 (void) 
 ```
 
-Formasi ini berikutnya akan kita uji untuk mengetahui objek yang bersifat positif dan yang bersifat negatif. 
-
-====Umum====
 Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya ''[[29|duapuluh sembilan (29)]]''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
 
 <br>[[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
@@ -138,6 +135,20 @@ Replicants:
 7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
 ```
 
+Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[29#pola|7:P(142857)]]''.
+
+```
+7P:(142857)
+1421 = 14 & 21
+14 x 2 = 21 + 7 = 28
+28 x 2 + 1 = 28 + 29 = 57
+```
+
+[[7|<img src=https://user-images.githubusercontent.com/36441664/72666164-359dad80-3a42-11ea-873f-f30ee877e6e0.jpg>]]
+
+Formasi ini berikutnya akan kita uji untuk mengetahui objek yang bersifat positif dan yang bersifat negatif. 
+
+====Umum====
 Konfigurasi 1421
 
 ```
@@ -269,18 +280,6 @@ All Events:
 = 2 + 9 + 9 + 9
 = 29 numbers
 ```
-
-Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[29#pola|7:P(142857)]]''.
-
-```
-7P:(142857)
-1421 = 14 & 21
-14 x 2 = 21 + 7 = 28
-28 x 2 + 1 = 28 + 29 = 57
-```
-
-[[7|<img src=https://user-images.githubusercontent.com/36441664/72666164-359dad80-3a42-11ea-873f-f30ee877e6e0.jpg>]]
-
 
 ====Khusus====
 * [[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]
