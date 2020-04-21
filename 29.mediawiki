@@ -111,9 +111,89 @@ Karena pembagian grup kedalam ''[[3|tiga (3)]]'' bagian maka kita masukkan sebag
 -------+----+----
  1:1:0 | 1  | 2  
 -------+----+----
- 1:2:1 | 2  | 3  
+ 1:2:1 | 2  | 3   √
 -------+----+----
 *1:2:2 | 3  |    
+-------+----+----
+*1:3:3 | 4  |    
+-------+----+----
+ 1:3:4 | 5  |    
+-------+----+----
+*1:3:5 | 6  |   
+-------+----+----
+*1:4:6 | 7  |    
+-------+----+----
+ 1:4:7 | 8  |    
+-------+----+----
+*1:4:8 | 9  |    
+-------+----+----
+*1:4:9 | 10 | 19 
+=======+====+====
+ 2:1:0 | 11 |    
+-------+----+----
+ 2:2:1 | 12 |    
+-------+----+----
+*2:2:2 | 13 |    
+-------+----+----
+*2:3:3 | 14 |    
+-------+----+----
+ 2:3:4 | 15 |    
+-------+----+----
+*2:3:5 | 16 |    
+-------+----+----
+*2:4:6 | 17 |    
+-------+----+----
+ 2:4:7 | 18 |   
+-------+----+----
+*2:4:8 | 19 |    
+=======+====+====
+*2:4:9 | 20 | 38  √
+-------+----+----
+ 3:1:0 | 21 |   
+-------+----+----
+ 3:2:1 | 22 |    
+-------+----+----
+*3:2:2 | 23 |    
+-------+----+----
+*3:3:3 | 24 |    
+-------+----+----
+ 3:3:4 | 25 |    
+-------+----+----
+*3:3:5 | 26 |    
+-------+----+----
+*3:4:6 | 27 |    
+-------+----+----
+ 3:4:7 | 28 |   
+-------+----+----
+*3:4:8 | 29 |    
+-------+----+----
+*3:4:9 | 30 | -  
+```
+
+Formasi ini berikutnya akan kita uji untuk mengetahui objek yang bersifat ganjil dan yang bersifat genap. 
+
+====Umum====
+Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[29#pola|7:P(142857)]]''.
+
+```
+7P:(142857)
+1421 = 14 & 21
+14 x 2 = 21 + 7 = 28
+28 x 2 + 1 = 28 + 29 = 57
+```
+
+[[7|<img src=https://user-images.githubusercontent.com/36441664/72666164-359dad80-3a42-11ea-873f-f30ee877e6e0.jpg>]]
+
+Peran dari angka ini adalah terkait dengan ''[[29#form|29 Faktor Replikasi]]'' yang merupakan hirarki dari ''[[Programming#hirarki|skema replikasi]]'' yang membentuk struktur dari keseluruhan sistem:
+
+```
+  Sub    i    f   
+-------+----+----
+ 1:1:0 | 1  | 2  
+-------+----+----
+ 1:2:1 | 2  | 3  
+-------+----+----
+*1:2:2 | 3  | 7   √
 -------+----+----
 *1:3:3 | 4  |    
 -------+----+----
@@ -164,90 +244,10 @@ Karena pembagian grup kedalam ''[[3|tiga (3)]]'' bagian maka kita masukkan sebag
 *3:4:6 | 27 |    
 -------+----+----
  3:4:7 | 28 |   
-=======+====+====
+-------+----+----
 *3:4:8 | 29 |    
 -------+----+----
 *3:4:9 | 30 | -  
-```
-
-Formasi ini berikutnya akan kita uji untuk mengetahui objek yang bersifat ganjil dan yang bersifat genap. 
-
-====Umum====
-Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[29#pola|7:P(142857)]]''.
-
-```
-7P:(142857)
-1421 = 14 & 21
-14 x 2 = 21 + 7 = 28
-28 x 2 + 1 = 28 + 29 = 57
-```
-
-[[7|<img src=https://user-images.githubusercontent.com/36441664/72666164-359dad80-3a42-11ea-873f-f30ee877e6e0.jpg>]]
-
-Peran dari angka ini adalah terkait dengan ''[[29#form|29 Faktor Replikasi]]'' yang merupakan hirarki dari ''[[Programming#hirarki|skema replikasi]]'' yang membentuk struktur dari keseluruhan sistem:
-
-```
-  Sub    i    f    Δ
--------+----+----+----
- 1:1:0 | 1  | 2  | 1
--------+----+----+----
- 1:2:1 | 2  | 3  | 2
--------+----+----+----
-*1:2:2 | 3  | 7  | 3 
--------+----+----+----
-*1:3:3 | 4  |    | 4 
--------+----+----+----
- 1:3:4 | 5  |    | 5
--------+----+----+----
-*1:3:5 | 6  |    | 6
--------+----+----+----
-*1:4:6 | 7  |    | 7
--------+----+----+----
- 1:4:7 | 8  |    | 8
--------+----+----+----
-*1:4:8 | 9  |    | 9
--------+----+----+----
-*1:4:9 | 10 | 19 | 10 √
-=======+====+====+=====
- 2:1:0 | 11 |    | 20 
--------+----+----+----
- 2:2:1 | 12 |    | 30
--------+----+----+----
-*2:2:2 | 13 |    | 40
--------+----+----+----
-*2:3:3 | 14 |    | 50
--------+----+----+----
- 2:3:4 | 15 |    | 60
--------+----+----+----
-*2:3:5 | 16 |    | 70
--------+----+----+----
-*2:4:6 | 17 |    | 80
--------+----+----+----
- 2:4:7 | 18 |    | 90
--------+----+----+----
-*2:4:8 | 19 |    | 100 √
-=======+====+====+======
-*2:4:9 | 20 | 38 | 200 √
--------+----+----+-----
- 3:1:0 | 21 |    | 300
--------+----+----+-----
- 3:2:1 | 22 |    | 400
--------+----+----+-----
-*3:2:2 | 23 |    | 500
--------+----+----+-----
-*3:3:3 | 24 |    | 600
--------+----+----+-----
- 3:3:4 | 25 |    | 700
--------+----+----+-----
-*3:3:5 | 26 |    | 800
--------+----+----+-----
-*3:4:6 | 27 |    | 900
--------+----+----+-----
- 3:4:7 | 28 |    | 1000 √
-=======+====+====+=======
-*3:4:8 | 29 |    | void
--------+----+----+------
-*3:4:9 | 30 | -  | void
 ```
 
 [[27#khusus|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
@@ -262,13 +262,13 @@ Jumlah ''[[71|tujuhpuluh satu (71)]]'' dan ''[[29|duapuluh sembilan (29)]]'' gen
 ```
   Sub    i    f    Δ
 -------+----+----+----
- 1:1:0 | 1  | 2  | 1
+ 1:1:0 | 1  | 2  | 1  
 -------+----+----+----
- 1:2:1 | 2  | 3  | 2
+ 1:2:1 | 2  | 3  | 2  
 -------+----+----+----
-*1:2:2 | 3  | 7  | 3 
+*1:2:2 | 3  | 7  | 3  
 -------+----+----+----
-*1:3:3 | 4  |    | 4 
+*1:3:3 | 4  | 10 | 4   √
 -------+----+----+----
  1:3:4 | 5  |    | 5
 -------+----+----+----
@@ -280,7 +280,7 @@ Jumlah ''[[71|tujuhpuluh satu (71)]]'' dan ''[[29|duapuluh sembilan (29)]]'' gen
 -------+----+----+----
 *1:4:8 | 9  |    | 9
 -------+----+----+----
-*1:4:9 | 10 | 19 | 10 √
+*1:4:9 | 10 | 19 | 10  
 =======+====+====+=====
  2:1:0 | 11 |    | 20 
 -------+----+----+----
@@ -298,7 +298,7 @@ Jumlah ''[[71|tujuhpuluh satu (71)]]'' dan ''[[29|duapuluh sembilan (29)]]'' gen
 -------+----+----+----
  2:4:7 | 18 |    | 90
 -------+----+----+----
-*2:4:8 | 19 |    | 100 √
+*2:4:8 | 19 |    | 100 
 =======+====+====+======
 *2:4:9 | 20 | 38 | 200 √
 -------+----+----+-----
@@ -316,7 +316,7 @@ Jumlah ''[[71|tujuhpuluh satu (71)]]'' dan ''[[29|duapuluh sembilan (29)]]'' gen
 -------+----+----+-----
 *3:4:6 | 27 |    | 900
 -------+----+----+-----
- 3:4:7 | 28 |    | 1000 √
+ 3:4:7 | 28 |    | 1000 
 =======+====+====+=======
 *3:4:8 | 29 |    | void
 -------+----+----+------
@@ -336,13 +336,13 @@ Dengan demikian pola dasar yang akan kita telusuri adalah sifat khusus dari angk
 ```
   Sub    i    f    Δ
 -------+----+----+----
- 1:1:0 | 1  | 2  | 1
+ 1:1:0 | 1  | 2  | 1   
 -------+----+----+----
- 1:2:1 | 2  |    | 2
+ 1:2:1 | 2  | 3  | 2   
 -------+----+----+----
-*1:2:2 | 3  |    | 3 
+*1:2:2 | 3  | 7  | 3   
 -------+----+----+----
-*1:3:3 | 4  |    | 4 
+*1:3:3 | 4  | 10 | 4   
 -------+----+----+----
  1:3:4 | 5  |    | 5
 -------+----+----+----
@@ -354,9 +354,9 @@ Dengan demikian pola dasar yang akan kita telusuri adalah sifat khusus dari angk
 -------+----+----+----
 *1:4:8 | 9  |    | 9
 -------+----+----+----
-*1:4:9 | 10 | 19 | 10 √
+*1:4:9 | 10 | 19 | 10  
 =======+====+====+=====
- 2:1:0 | 11 | 20 | 20 
+ 2:1:0 | 11 | 20 | 20  
 -------+----+----+----
  2:2:1 | 12 |    | 30
 -------+----+----+----
@@ -372,9 +372,9 @@ Dengan demikian pola dasar yang akan kita telusuri adalah sifat khusus dari angk
 -------+----+----+----
  2:4:7 | 18 |    | 90
 -------+----+----+----
-*2:4:8 | 19 |    | 100 √
+*2:4:8 | 19 |    | 100 
 =======+====+====+======
-*2:4:9 | 20 | 38 | 200 √
+*2:4:9 | 20 | 38 | 200
 -------+----+----+-----
  3:1:0 | 21 |    | 300
 -------+----+----+-----
@@ -390,7 +390,7 @@ Dengan demikian pola dasar yang akan kita telusuri adalah sifat khusus dari angk
 -------+----+----+-----
 *3:4:6 | 27 |    | 900
 -------+----+----+-----
- 3:4:7 | 28 |    | 1000 √
+ 3:4:7 | 28 |    | 1000 
 =======+====+====+=======
 *3:4:8 | 29 |    | void
 -------+----+----+------
@@ -459,22 +459,16 @@ Index #7921 = 2113
 (89 * 8/30 + 1) * (89 + 1)/2 = 1113
 2113 - 1113 = 1000
 ```
-Jadi ini identik dengan transformasi ''[[Trace|formasi 1-5-7]]'' yaitu ''[[Programming#pola|1729]]'' ke ''[[Model|formasi 2-8-5]]'' yaitu ''[[Track#konfigurasi|2755]]'' dari formasi ''[[7|angka (7)]]''. Bedanya yang terjadi bukan ''[[27#shape|algoritma semut]]'' melainkan ''[[29#khusus|skema jaring laba²]]'' 
-
-<br>Laba² dalam membuat sarang setelah pondasinya selesai dia mengikat jaring sarang tidak berputar secara acak melainkan bergerak spiral seperti ''[[6|enam (6)]]'' atau ''[[9|angka (9)]]'' yang pada akhirnya akan menuju bentuk yang mendekati bentuk sebuah lingkaran.
-
-Dengan kata lain ''Angka Φ'' sampai kapanpun tidak akan dapat mencapai formasi penuh dari sebuah lingkaran. Sama seperti halnya laba² yang mengikat jaring, akhirnya akan berhenti dan membiarkannya terputus pada ujungnya.
-
 Hal ini dapat diilustrasikan dengan distribusi ''[[29#khusus|29 faktor replikasi]]'':
 
 ```
   Sub    i    f    Δ
 -------+----+----+----
- 1:1:0 | 1  | 2  | 1
+ 1:1:0 | 1  | 2  | 1  
 -------+----+----+----
- 1:2:1 | 2  |    | 2
+ 1:2:1 | 2  | 3  | 2  
 -------+----+----+----
-*1:2:2 | 3  |    | 3 
+*1:2:2 | 3  | 7  | 3  
 -------+----+----+----
 *1:3:3 | 4  |    | 4 
 -------+----+----+----
@@ -488,9 +482,9 @@ Hal ini dapat diilustrasikan dengan distribusi ''[[29#khusus|29 faktor replikasi
 -------+----+----+----
 *1:4:8 | 9  |    | 9
 -------+----+----+----
-*1:4:9 | 10 | 19 | 10 √
+*1:4:9 | 10 | 19 | 10  
 =======+====+====+=====
- 2:1:0 | 11 | 20 | 20 
+ 2:1:0 | 11 |    | 20  
 -------+----+----+----
  2:2:1 | 12 |    | 30
 -------+----+----+----
@@ -506,9 +500,9 @@ Hal ini dapat diilustrasikan dengan distribusi ''[[29#khusus|29 faktor replikasi
 -------+----+----+----
  2:4:7 | 18 |    | 90
 -------+----+----+----
-*2:4:8 | 19 |    | 100 √
+*2:4:8 | 19 |    | 100 
 =======+====+====+======
-*2:4:9 | 20 | 38 | 200 √
+*2:4:9 | 20 | 38 | 200 
 -------+----+----+-----
  3:1:0 | 21 |    | 300
 -------+----+----+-----
@@ -524,9 +518,9 @@ Hal ini dapat diilustrasikan dengan distribusi ''[[29#khusus|29 faktor replikasi
 -------+----+----+-----
 *3:4:6 | 27 |    | 900
 -------+----+----+-----
- 3:4:7 | 28 |    | 1000 √
+ 3:4:7 | 28 |    | 1000 
 =======+====+====+=======
-*3:4:8 | 29 | 68 | void
+*3:4:8 | 29 | 68 | void   √
 -------+----+----+------
 *3:4:9 | 30 | -  | void
 ```
@@ -561,9 +555,9 @@ Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' merupakan bat
 -------+----+----+----
  1:1:0 | 1  | 2  | 1
 -------+----+----+----
- 1:2:1 | 2  |    | 2
+ 1:2:1 | 2  | 3  | 2
 -------+----+----+----
-*1:2:2 | 3  |    | 3 
+*1:2:2 | 3  | 7  | 3 
 -------+----+----+----
 *1:3:3 | 4  |    | 4 
 -------+----+----+----
@@ -577,7 +571,7 @@ Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' merupakan bat
 -------+----+----+----
 *1:4:8 | 9  |    | 9
 -------+----+----+----
-*1:4:9 | 10 | 19 | 10 √
+*1:4:9 | 10 | 19 | 10 
 =======+====+====+=====
  2:1:0 | 11 | 20 | 20 
 -------+----+----+----
@@ -595,9 +589,9 @@ Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' merupakan bat
 -------+----+----+----
  2:4:7 | 18 |    | 90
 -------+----+----+----
-*2:4:8 | 19 | 36  | 100 √
+*2:4:8 | 19 | 36 | 100 √
 =======+====+====+======
-*2:4:9 | 20 | 38 | 200 √
+*2:4:9 | 20 | 38 | 200 
 -------+----+----+-----
  3:1:0 | 21 |    | 300
 -------+----+----+-----
@@ -615,7 +609,7 @@ Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' merupakan bat
 -------+----+----+-----
  3:4:7 | 28 | 50 | 1000 √
 =======+====+====+=======
-*3:4:8 | 29 | 68 | void
+*3:4:8 | 29 | 68 | void 
 -------+----+----+------
 *3:4:9 | 30 | -  | void
 ```
@@ -1123,6 +1117,13 @@ Pada cincin konsentris basis '''''[[40|empatpuluh (40)]]''''' angka ''[[9|sembil
 [[<img src=https://user-images.githubusercontent.com/36441664/74157237-8328c700-4c4a-11ea-8b95-416c1ca2b2fd.png width=600>]]
 
 ===Korelasi===
+Jadi ini identik dengan transformasi ''[[Trace|formasi 1-5-7]]'' yaitu ''[[Programming#pola|1729]]'' ke ''[[Model|formasi 2-8-5]]'' yaitu ''[[Track#konfigurasi|2755]]'' dari formasi ''[[7|angka (7)]]''. Bedanya yang terjadi bukan ''[[27#shape|algoritma semut]]'' melainkan ''[[29#khusus|skema jaring laba²]]'' 
+
+<br>Laba² dalam membuat sarang setelah pondasinya selesai dia mengikat jaring sarang tidak berputar secara acak melainkan bergerak spiral seperti ''[[6|enam (6)]]'' atau ''[[9|angka (9)]]'' yang pada akhirnya akan menuju bentuk yang mendekati bentuk sebuah lingkaran.
+
+Dengan kata lain ''Angka Φ'' sampai kapanpun tidak akan dapat mencapai formasi penuh dari sebuah lingkaran. Sama seperti halnya laba² yang mengikat jaring, akhirnya akan berhenti dan membiarkannya terputus pada ujungnya.
+
+
 [[Model#skema|<img src=https://user-images.githubusercontent.com/36441664/70738429-3ce8e180-1d47-11ea-929a-14a05bdc2558.png width=600>]]
 
 ====Analogi====
