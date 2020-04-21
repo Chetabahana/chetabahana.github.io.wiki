@@ -43,7 +43,7 @@ Seperti halnya ''[[19|formasi-19]]'' juga terjadi '''''rotasi''''' kedalam '''''
 ```
   Sub    index   
 -------+----
- 1:1:0 | 1  √ 1st factor = 2
+ 1:1:0 | 1  
 -------+----
  1:2:1 | 2  
 -------+----
@@ -80,7 +80,7 @@ Seperti halnya ''[[19|formasi-19]]'' juga terjadi '''''rotasi''''' kedalam '''''
  2:4:7 | 18       |
 -------+----      |
 *2:4:8 | 19 √     |
-=======+====      | index = 19x
+=======+====      | index = 19x √
 *2:4:9 | 20       |
 -------+----      |
  3:1:0 | 21       |
@@ -104,12 +104,12 @@ Seperti halnya ''[[19|formasi-19]]'' juga terjadi '''''rotasi''''' kedalam '''''
 *3:4:9 | 30 (void) 
 ```
 
-Karena pembagian grup kedalam ''[[3|tiga (3)]]'' bagian maka kita masukkan sebagai faktor dari index kedua, hasilnya akan seperti ini:
+Karena pembagian grup diawali dengan angka ''[[2|dus (2)]]'' dsn pembagian dilakukan kedalam ''[[3|tiga (3)]]'' bagian maka kita masukkan sebagai faktor dari index kedua, hasilnya akan seperti ini:
 
 ```
   Sub    i    f   
 -------+----+----
- 1:1:0 | 1  | 2  
+ 1:1:0 | 1  | 2   √
 -------+----+----
  1:2:1 | 2  | 3   √
 -------+----+----
@@ -147,7 +147,7 @@ Karena pembagian grup kedalam ''[[3|tiga (3)]]'' bagian maka kita masukkan sebag
 -------+----+----
 *2:4:8 | 19 |    
 =======+====+====
-*2:4:9 | 20 | 38  √
+*2:4:9 | 20 | 
 -------+----+----
  3:1:0 | 21 |   
 -------+----+----
@@ -227,7 +227,7 @@ Peran dari angka ini adalah terkait dengan ''[[29#form|29 Faktor Replikasi]]'' y
 -------+----+----
 *2:4:8 | 19 |    
 =======+====+====
-*2:4:9 | 20 | 38 
+*2:4:9 | 20 | 
 -------+----+----
  3:1:0 | 21 |    
 -------+----+----
@@ -300,7 +300,7 @@ Jumlah ''[[71|tujuhpuluh satu (71)]]'' dan ''[[29|duapuluh sembilan (29)]]'' gen
 -------+----+----+----
 *2:4:8 | 19 |    | 100 
 =======+====+====+======
-*2:4:9 | 20 | 38 | 200 √
+*2:4:9 | 20 |    | 200 
 -------+----+----+-----
  3:1:0 | 21 |    | 300
 -------+----+----+-----
@@ -356,7 +356,7 @@ Dengan demikian pola dasar yang akan kita telusuri adalah sifat khusus dari angk
 -------+----+----+----
 *1:4:9 | 10 | 19 | 10  
 =======+====+====+=====
- 2:1:0 | 11 | 20 | 20  
+ 2:1:0 | 11 | 20 | 20   √
 -------+----+----+----
  2:2:1 | 12 |    | 30
 -------+----+----+----
@@ -374,7 +374,7 @@ Dengan demikian pola dasar yang akan kita telusuri adalah sifat khusus dari angk
 -------+----+----+----
 *2:4:8 | 19 |    | 100 
 =======+====+====+======
-*2:4:9 | 20 | 38 | 200
+*2:4:9 | 20 | 38 | 200   √
 -------+----+----+-----
  3:1:0 | 21 |    | 300
 -------+----+----+-----
