@@ -104,7 +104,73 @@ Seperti halnya ''[[19|formasi-19]]'' juga terjadi '''''rotasi''''' kedalam '''''
 *3:4:9 | 30 (void) 
 ```
 
-Formasi ini berikutnya akan kita uji untuk mengetahui objek yang bersifat positif dan yang bersifat negatif. 
+Karena pembagian grup kedalam ''[[3|tiga (3)]]'' bagian maka kita masukkan sebagai faktor dari index kedua, hasilnya akan seperti ini:
+
+```
+  Sub    i    f    Δ
+-------+----+----+----
+ 1:1:0 | 1  | 2  | 1
+-------+----+----+----
+ 1:2:1 | 2  | 3  | 2
+-------+----+----+----
+*1:2:2 | 3  |    | 3 
+-------+----+----+----
+*1:3:3 | 4  |    | 4 
+-------+----+----+----
+ 1:3:4 | 5  |    | 5
+-------+----+----+----
+*1:3:5 | 6  |    | 6
+-------+----+----+----
+*1:4:6 | 7  |    | 7
+-------+----+----+----
+ 1:4:7 | 8  |    | 8
+-------+----+----+----
+*1:4:8 | 9  |    | 9
+-------+----+----+----
+*1:4:9 | 10 | 19 | 10 √
+=======+====+====+=====
+ 2:1:0 | 11 |    | 20 
+-------+----+----+----
+ 2:2:1 | 12 |    | 30
+-------+----+----+----
+*2:2:2 | 13 |    | 40
+-------+----+----+----
+*2:3:3 | 14 |    | 50
+-------+----+----+----
+ 2:3:4 | 15 |    | 60
+-------+----+----+----
+*2:3:5 | 16 |    | 70
+-------+----+----+----
+*2:4:6 | 17 |    | 80
+-------+----+----+----
+ 2:4:7 | 18 |    | 90
+-------+----+----+----
+*2:4:8 | 19 |    | 100 √
+=======+====+====+======
+*2:4:9 | 20 | 38 | 200 √
+-------+----+----+-----
+ 3:1:0 | 21 |    | 300
+-------+----+----+-----
+ 3:2:1 | 22 |    | 400
+-------+----+----+-----
+*3:2:2 | 23 |    | 500
+-------+----+----+-----
+*3:3:3 | 24 |    | 600
+-------+----+----+-----
+ 3:3:4 | 25 |    | 700
+-------+----+----+-----
+*3:3:5 | 26 |    | 800
+-------+----+----+-----
+*3:4:6 | 27 |    | 900
+-------+----+----+-----
+ 3:4:7 | 28 |    | 1000 √
+=======+====+====+=======
+*3:4:8 | 29 |    | void
+-------+----+----+------
+*3:4:9 | 30 | -  | void
+```
+
+Formasi ini berikutnya akan kita uji untuk mengetahui objek yang bersifat ganjil dan yang bersifat genap. 
 
 ====Umum====
 Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[29#pola|7:P(142857)]]''.
@@ -121,7 +187,7 @@ Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[
 Peran dari angka ini adalah terkait dengan ''[[29#form|29 Faktor Replikasi]]'' yang merupakan hirarki dari ''[[Programming#hirarki|skema replikasi]]'' yang membentuk struktur dari keseluruhan sistem:
 
 ```
-Sub    i    f    Δ
+  Sub    i    f    Δ
 -------+----+----+----
  1:1:0 | 1  | 2  | 1
 -------+----+----+----
@@ -925,7 +991,7 @@ Hasilnya akan seperti ini:
 *3:4:9 | 30 | -  | void
 ```
 
-Sampai tahap ini semua kotak index sudah lengkap terisi. 
+Sampai tahap ini semua angka dari index dari sudah lengkap terisi. 
 
 ==Konsep==
 ===Logics===
