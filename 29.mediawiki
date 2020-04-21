@@ -294,7 +294,7 @@ Dengan kata lain ''Angka Φ'' sampai kapanpun tidak akan dapat mencapai formasi 
 Hal ini dapat diilustrasikan dengan distribusi ''[[29#khusus|29 faktor replikasi]]'':
 
 ```
-Sub    i    f    Δ
+  Sub    i    f    Δ
 -------+----+----+----
  1:1:0 | 1  | 2  | 1
 -------+----+----+----
@@ -381,7 +381,7 @@ Hal ini juga mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' merupakan bat
 ''<blockquote>All other exception are multiplies of 5 and 7 or 11 and 13 or <b>17 and 19</b>. All <b>squarred primes</b> land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be <b>a multiplies of 12</b>.</blockquote>''
 
 ```
-Sub    i    f    Δ
+  Sub    i    f    Δ
 -------+----+----+----
  1:1:0 | 1  | 2  | 1
 -------+----+----+----
@@ -752,7 +752,7 @@ All Events:
 Hasilnya akan seperti ini:
 
 ```
-Sub    i    f    Δ
+  Sub    i    f    Δ
 -------+----+----+----
  1:1:0 | 1  | 2  | 1
 -------+----+----+----
@@ -814,6 +814,8 @@ Sub    i    f    Δ
 -------+----+----+------
 *3:4:9 | 30 | -  | void
 ```
+
+Sampai tahap ini semua kotak index sudah lengkap terisi. 
 
 ==Konsep==
 ===Logics===
