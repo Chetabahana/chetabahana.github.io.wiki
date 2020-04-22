@@ -929,12 +929,16 @@ Baik angka ''[[17|tujuhbelas (17)]]'' maupun ''[[71|tujuhpuluh satu (71)]]'' aka
 
 ; π<sub>1</sub> = 1 x 30 + 40 = 71
 
+Formasi ''[[3|tiga (3)]]'' angka dari ''[[71|tujuhpuluh satu (71)]]'' ini merefleksikan pembagian grup. Perhatikan bahwa grup kedua dimulai dengan faktor dan bobot dengan angka yang sama yaitu '''''[[20|duapuluh (20)]]''''' sehingga refleksi yang sama berlaku untuk indek {1,2} di grup pertama. 
+
+; π<sub>2</sub> = π<sub>1</sub> = 71
+
 ```
   Sub    i    f     Δ      π
 -------+----+----+------+-----
  1:1:0 | 1  | 2  | 1    | 71  √
 -------+----+----+------+-----
- 1:2:1 | 2  | 3  | 2    |
+ 1:2:1 | 2  | 3  | 2    | 71  √
 -------+----+----+------+-----
 *1:2:2 | 3  | 7  | 3    |
 -------+----+----+------+-----
@@ -993,14 +997,14 @@ Baik angka ''[[17|tujuhbelas (17)]]'' maupun ''[[71|tujuhpuluh satu (71)]]'' aka
 *3:4:9 | 30 | -  | void | void
 ```
 
-Formasi ''[[3|tiga (3)]]'' angka dari ''[[71|tujuhpuluh satu (71)]]'' ini merefleksikan pembagian grup sehingga berlaku untuk indek {1,2} di grup pertama. Sedangkan di grup kedua terjadi bilateral sehingga berlaku ganda mulai dari indek ''[[15|limabelas (15) ]]'' yaitu pada faktor {29,30,31,32}.
+Sedangkan di grup kedua terjadi bilateral sehingga berlaku ganda mulai dari indek ''[[15|limabelas (15) ]]'' yaitu pada faktor {29,30,31,32}.
 
 ```
   Sub    i    f     Δ      π
 -------+----+----+------+-----
  1:1:0 | 1  | 2  | 1    | 71  
 -------+----+----+------+-----
- 1:2:1 | 2  | 3  | 2    | 71   √
+ 1:2:1 | 2  | 3  | 2    | 71   
 -------+----+----+------+-----
 *1:2:2 | 3  | 7  | 3    |
 -------+----+----+------+-----
