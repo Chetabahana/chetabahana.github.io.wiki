@@ -208,6 +208,17 @@ Deret ini juga dapat diturunkan via ''[[16#pola|Segitiga Pascal]]'' yaitu suatu 
 
 [[16#pola|<img src=https://user-images.githubusercontent.com/36441664/72756291-4fd0ba80-3bff-11ea-96bc-3ccc02802fa3.png width=400>]]
 
+Dapat kita simpulkan bahwa disini terjadi suatu ''[[permutasi|https://id.wikipedia.org/wiki/Permutasi]]'' terhadap hubungan angka². 
+
+Sifat ''[[permutasi siklik|https://en.wikipedia.org/wiki/Transposable_integer]]'' akan terkait dengan desimal berulang, fraksi yang sesuai, dan pembagi 10<sup>m</sup> - 1. Sebagai contoh, fraksi terkait dengan permutasi siklik adalah sebagai berikut:
+```
+Related Fraction:
+​091575⁄999999, ​915750⁄999999, ​157509⁄999999, ​575091⁄999999, ​750915⁄999999, dan ​509157⁄999999.
+
+The Lowest Term:
+​25⁄273, ​250⁄273, ​43⁄273, ​157⁄273, ​205⁄273, dan ​139⁄273.
+```
+
 ====Pattern====
 * [[Prime Factorization|https://brilliant.org/wiki/prime-factorization/]]
 
@@ -268,7 +279,16 @@ Padahal urutan ini akan Anda jumpai pula pada formasi angka ''[[2#khusus|dua (2)
 
 Konsekuensi nya ''[[Programming#metode|Primes(124875)]]'' ini tidak dapat disebut sebagai formasi murni dari salah satu yang manapun dari angka² tersebut.
 
-Formasi diluar ''[[Programming#pola|7:Primes(142857)]]'' dan ''[[Programming#node|8:Primes(157248)]]'' sebenarnya mereka itu adalah satu karakter yaitu transformasi ''[[9#shape|enneagram]]'' maupun formasi lain ke bentuk ''[[Programming#skema|hexagonal]]''.
+Jika kita gambarkan maka perubahan ''[[Programming#pola|7:(142857)]]'' ke ''[[Programming#metode|P(124875)]]'' akan mengikuti korelasi berikut:
+
+<table><tr>
+<td>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif>]]</td>
+<td>[[<img src=https://user-images.githubusercontent.com/36441664/73604742-36991800-45c8-11ea-9cc1-026e423c9741.png width=275>|https://link.springer.com/article/10.1007/s11042-019-08487-z]]</td>
+<td>[[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png width=220>]]
+</td>
+</tr></table>
+
+Jadi sifatnya adalah transformasi dari formasi ''[[9#shape|enneagram]]'' kembali ke formasi ''[[Programming#skema|hexagonal]]''. Maka lebih tepat disebut sebagai ''[[Programming#implementasi|formasi bayangan]]'' angka ''[[6|enam (6)]]''. 
 
 Maka lebih tepat jika formasi ini dianggap sebagai ''[[Programming#implementasi|formasi bayangan]]'' dari angka ''[[6#skema|enam (6)]]''. 
 
