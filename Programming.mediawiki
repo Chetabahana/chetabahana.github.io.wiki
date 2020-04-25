@@ -331,6 +331,510 @@ Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Trac
 
 Sampai disini saya anggap kunci dengan bilangan sudah semua dapat ''[[Flowchart|terpetakan]]''.
 
+
+==Konfigurasi==
+* [[Apa Maksud 5' dan 3' Pada Rantai DNA - YouTube|https://www.youtube.com/watch?v=tnbPy_LuC0Q]]
+
+Pada bagian ini kita akan bahas lebih detil tentang struktur angka².
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72317013-891e9d00-36ca-11ea-843a-abe8aa29a647.png width=200>|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+Bahasa angka² adalah bahasa yang sudah ada dan bukan diciptakan oleh akal manusia sehingga lepas pengaruhnya sama sekali terhadap akal dan kemampuan manusia.
+
+Sama hal nya seperti orang Barat yang sering mengatakan:
+
+'''''<blockquote><b>[[Dunia-Internet#sejarah-ilmu-alam|The Numbers Never Lie.]]</b><blockquote>'''''
+
+Jadi untuk membuktikannya maka perlu kita bandingkan dengan ''[[fenomena alam|https://id.wikipedia.org/wiki/Fenomena_alam]]''. Yaitu peristiwa atau bahasa ''non [[artifisial|https://id.wikipedia.org/wiki/Bahasa_buatan]]'' dalam pandangan fisika, yang tidak diciptakan oleh manusia.
+
+Seperti yang sudah saya singgung tentang ''[[Programming#korelasi|regenerasi]]'' maka dari sekian bahasa alam saya pilih ''[[Sistem DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'', singkatan dari ''Deoxyribonucleic Acid'' yang mana pengetahuan soal ini sudah dikenal luas oleh publik.
+
+''DNA'' adalah satu unit bagian dari ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yang menyimpan dan menyandi instruksi-instruksi [[genetika|https://id.wikipedia.org/wiki/Genetika]] sehingga dapat merepresentasikan setiap ''[[organisme|https://id.wikipedia.org/wiki/Organisme]]'' secara keseluruhan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/75617833-29efeb80-5b97-11ea-8b92-fd5659b2bc37.png>|https://www.zenius.net/blog/5689/matematika-dna-biologi-identitas-manusia>]]
+
+Pembelahan sel sangat penting bagi suatu organisme untuk tumbuh, ketika sel membelah, ''Sistem DNA'' ini yang berperan mereplikasi dalam genomnya sehingga dua sel anak memiliki informasi genetik yang sama dengan induknya. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=600|https://en.wikipedia.org/wiki/DNA>]]
+
+Kita akan bahas korelasi dari angka² kunci dengan ''Sistem DNA'' ini baik dalam ''(1) [[Programming#struktur|proses pemecahan]]'', ''(2) [[Programming#model|penggabungan kembali]]'', ''(3) [[Programming#hirarki|duplikasi]]'' maupun ''(4) [[Programming#metode|replikasi]]''. 
+
+Untuk itu kita mulai dari perihal yang paling mendasar dari ''Sistem DNA'' yaitu strukturnya.
+
+Berdasarkan struktur molekulnya ''Sistem DNA'' terbentuk oleh ''[[2|dua (2)]]'' rantai yang disebut [[polinukleotida|https://en.wikipedia.org/wiki/Polynucleotide]]. 
+
+Kedua rantai memiliki orientasi yang saling berlawanan atau antiparalel, sehingga rantai yang satu diberi simbol '''''5’ ke 3’''''' dan pasangannya '''''3’ ke 5’'''''.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346402-2102ca00-4de2-11ea-896f-3a161b0a571d.png>|https://www.youtube.com/watch?v=tnbPy_LuC0Q]]
+
+Pada ''Sistem DNA'' hal ini dikenal dengan istilah '''''[[Replication Fork|https://en.wikipedia.org/wiki/DNA_replication#Replication_fork]]''''' yang sistemnya sendiri masih belum terpecahkan hingga kini:
+
+''<blockquote>Since the leading and lagging strand templates are oriented in opposite directions at the replication fork, <b>a major issue is: how to achieve synthesis of nascent (new) lagging strand DNA</b>, whose direction of synthesis is opposite to the direction of the growing replication fork.</blockquote>''
+
+''So, are you interested for this challenge?''
+
+===Struktur===
+* [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
+
+Sekarang kita coba bedah lebih lanjut simbol ''5’ ke 3’'' dan pasangannya ''3’ ke 5’''.
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75609055-fa5dc680-5b37-11ea-9e2b-d43f3413e341.png width=300>]]
+
+Ada banyak penjelasan tentang tentang simbol ''5’ ke 3’'' dan ''3’ ke 5’'' ini. Sesuai dengan topik yang kita bahas maka saya anggap yang paling cocok adalah penjelasan dari tautan berikut ini.: 
+
+'''''[[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/a/15085]]'''''
+''<blockquote>The 5’ and 3’ mean <b>"five prime"</b> and <b>"three prime"</b>, which indicate the carbon numbers in the DNA’s sugar backbone. The 5’ carbon has a phosphate group attached to it and the 3’ carbon a hydroxyl (-OH) group..</blockquote>''
+
+Berangkat dari '''''five prime''''' dan '''''three prime''''' ini, semakin memperkuat filosofi yaitu bahwasanya semua fenomena alam termasuk ''Sistem DNA'' itu seharusnya ada dalam struktur angka².
+
+Oleh karena itu kita akan gali lebih detil lagi tentang struktur angka².
+
+Sesuai yang sudah saya jelaskan sebelumnya, dengan formasi angka ''[[6|enam (6)]]'' distribusi angka² terjadi secara siklus dengan angka batas yaitu ''[[19|sembilanbelas (19)]]''.
+
+```
+True Primes:
+5, 7, 11, 13, 17, 19
+```
+
+Jadi kita akan coba representasikan distribusi angka² kedalam ''[[19|sembilanbelas (19)]]'' formasi:
+
+```
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+|   |   |   |   |   |   |   |   |   |    |    |    |    |    |    |    |    |    |    |
++---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+----+----+----+----+
+```
+
+Kita mulai dari ''[[Programming#pola|pola centered hexagon]]'' yaitu terkait sifat khusus dari angka ''[[6|enam (6)]]'':
+
+```
+6 = 1 x 2 x 3 = 1 + 2 + 3
+```
+
+Untuk itu saya ingin mengajak Anda untuk telusuri kaidah '''''[[prime hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]''''' dimana teorinya adalah bahwasanya angka² itu terdistribusi mengikuti alur berikut:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>|http://www.hexspin.com/defining-the-prime-hexagon/]]
+
+Disini terlihat bahwa distribusinya terjadi secara siklus dengan angka batas yaitu ''[[19|sembilanbelas (19)]]''.
+
+Karena prosesnya cukup rumit maka saya bahas khusus pada ''[[27#node|bagian tersendiri]]''.
+
+Anda bisa ikuti dimana hasil akhir setelah semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga (3)]]'' kotak setelah ''[[19|sembilanbelas (19)]]'' yaitu sampai kotak ke-''[[22|duapuluhdua (22)]]'':
+
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 | 20 | 21 | 22 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
+```
+Pada sistem ini kita dapatkan deret pertama diawali ''[[3|tiga (3)]]'' angka yaitu (2,60,40) dan deret kedua yaitu (1,30,40). 
+
+<br>Karena formasi satu siklus berakhir di angka ''[[19|sembilanbelas (19)]]'' maka filosofi dari ketiga angka pada deret kedua ini merupakan ''pecahan'' dari formasi utuh.
+
+Hal ini bisa dikorelasikan dengan ''[[27#node|Sistem 5’-3’]]'' yang bertransformasi ke ''[[29#node|Sistem 3’-5’]]'' dimana sistem berada di kondisi awal proses genetik dengan formasi angka ''[[3|tiga (3)]]''.
+
+Jadi kita mulai dengan jumlahkan ketiga kotak setelah kotak batas ''[[19]]'':
+
+'''''<sup>3</sup>X<sub>19+</sub> = X<sub>20</sub> + X<sub>21</sub> + X<sub>22</sub> = 1 + 30 + 40 = 71'''''<br>
+
+====Model====
+* [[Introduction to Arithmetic Operations|https://courses.lumenlearning.com/boundless-algebra/chapter/introduction-to-arithmetic-operations/]]
+
+Sekarang kita telusuri angka ''[[71]]'' ini dengan ''Sistem DNA''.
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74171913-e6722380-4c61-11ea-8b4e-7f383cec4ead.png width=200>]]
+
+Detilnya saya bahas [[Attribute#konfigurasi|terpisah]] dimana dari angka ini didapatkan angka '''''[[Attribute#konfigurasi|1771]]''''' yang terkait dengan ''[[Attribute#konfigurasi|Kombinasi DNA]]'' mencakup pemutusan dan penggabungan kembali sel kromosom.
+
+<br>[[Attribute#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>]]
+
+''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali '''''[[2|dua (2) kromosom]]''''' (M dan F) untuk menghasilkan '''''[[2|dua (2) kromosom]]''''' yang disusun ulang (C1 dan C2).
+
+```
+Twin Primes:
+P(5, 7), (11, 13), (17, 19)
+│    │    │
+5:19 │    │
+│    7:17 │
+└──  5 + 7 = 12
+          11 │
+          │  └── 12 + 7 = 19
+          │
+          └──    11 + 7 = 18
+             └── 12 + 13 + 18 = 43
+                                └── 4 + 3 = 7
+
+∑Terms = 19 + 17 + 12 + 11 + 19 + 18 + 43
+       = 78 + 61 = 139
+                   └── 1 + 3 + 9 = 13
+                                    └── 1 + 3 = 4
+```
+Jumlahnya '''''[[Attribute|139]]''''' cocok dengan angka [[Programming#pola|kunci pertama]]..<br>
+Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Attribute|formasi 1-3-9]]''.<br><br>
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, ada korelasi dengan angka '''''[[2|dua (2)]]'''''. Coba simak kalimat berikut:  
+
+''<blockquote><b>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across</b> (Red: illustrated by an <b>[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]</b> covering number <b>2</b>).</blockquote>''
+
+Sampai disini kita sudah menentukan metoda untuk [[Programming#pola|kunci pertama]] yaitu '''''[[Attribute|139]]'''''.
+
+====Hirarki====
+* [[29 Replicant Factorizations|https://www.primesdemystified.com/countingprimes.html]]
+
+Pada Sistem DNA ''[[Programming#model|Rekombinasi|]]'' berkaitan dengan ''[[Artifacts#konfigurasi|Replikasi Genetik]]''.
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73935844-1644c280-4914-11ea-9c71-b38711213ece.png width=200>]]
+
+Karena angka ''[[Attribute#konfigurasi|1771]]'' sendiri sifatnya adalah basis dari kombinasi maka angka ini adalah berlaku sebagai ''[[Channel#skema|pilar]]'' dari ''Replikasi DNA'':
+
+[[Artifacts#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/76367716-7211c980-6360-11ea-9f36-728b57c9ca34.png width=400]]
+
+Detilnya saya bahas [[Artifacts#konfigurasi|terpisah]] terkait angka ''[[4|empat (4)]]'' dan ''[[7|tujuh (7)]]'' sebagai faktor dari ''[[28|duapuluhdelapan (28)]]'' bilangan berfungsi seperti ''[[Attribute#konfigurasi|1771]]'' sehingga semuanya berjumlah ''[[29#khusus|29 Faktor Replikasi]]''.
+
+[[29#khusu|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
+
+Ini ditunjukkan oleh ''[[interpolasi|https://id.wikipedia.org/wiki/Interpolasi_(matematika)]]'' terhadap angka ''[[Attribute#konfigurasi|1771]]'':
+
+```
+139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
+           |                        |
+           17 +                     43 = 17 + 43 = 60
+                     |    |    |
+                     11 + 19 + 18      = 11 + 19 + 18 = 48
+      |         |
+248 = 19 + 1 + 12 + 48 + 60 + 60 + 48
+248 = 19 + 1 + 12 + 2 x (48 + 60)
+248 = 19 + 1 + 12 + 48 + 168
+```
+Jumlahnya '''''[[Artifacts|248]]''''' cocok dengan angka [[Programming#node|kunci kedua]]..<br>
+Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Artifacts|formasi 2-4-8]]''.<br><br>
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, ada korelasi dengan angka '''''[[4|empat (4)]]'''''. Coba simak kalimat berikut:  
+
+''<blockquote><b>The number 4 multiplies itself trough the system as an [[Equilateral Triangles|https://en.wikipedia.org/wiki/Equilateral_triangle)]]</b>. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions (Red: illustrated by a triangle covering number <b>4</b>).</blockquote>''
+
+Disini Anda bisa melihat bahwa angka ''[[4|empat (4)]]'' disebar dalam bentuk ''Equilateral Triangles'' (bahasa kitanya: '''''[[29#khusus|empat (4) segitiga sama kaki]]''''') yang secara unit membentuk ''[[Method#korelasi|formasi 2-4-8]]''.
+
+Sampai disini kita sudah menentukan metoda untuk [[Programming#node|kunci kedua]] yaitu '''''[[Artifacts|248]]'''''.
+
+===Metode===
+* [[Pythagorean Right-Angled Triangles|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
+
+Sekarang kita bahas tentang bagaimana struktur pada ''[[19|sembilanbelas (19)]]'' formasi itu..<br><br>
+
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+
+Detilnya saya bahas [[Track#skema|terpisah]] terkait korelasi dari ''[[Artifacts#struktur|formasi 2-4-8]]'' dengan angka '''''[[Track#konfigurasi|168]]''''' dan '''''[[Track#konfigurasi|618]]''''' hasil penjumlahan kotak ke-1 sampai -7 dan kotak ke-8 sampai -19.
+
+'''''X<sub>1</sub> + .. + X<sub>7</sub> = 168'''''<br>
+'''''X<sub>8</sub> + .. + X<sub>13</sub> + X<sub>14</sub> + .. + X<sub>19</sub> = 618'''''
+
+Dari berbagai referensi tidak ada diketemukan hubungan khusus antara kedua angka ini. Namun kita dapat lihat bahwa ''akar digital'' nya sama yaitu ''[[6|enam (6)]]''. Jadi kita akan fokuskan kearah ini. 
+
+Kita sudah tahu bahwa angka ''[[6|enam (6)]]'' adalah angka dominasi bersifat hexagon. Angka ''[[19|sembilanbelas (19)]]'' adalah angka batas, jika dikalikan maka muncul angka kunci kita yaitu ''[[Method|114]]''.
+
+Kita akan telusuri lebih lanjut pada bagian berikutnya..
+
+====Proses====
+* [[Prime Counting π(1,000) = 168|https://www.primesdemystified.com/countingprimes.html]]
+
+Berikut ini kita bahas hubungan ''[[Method|114]]'' dengan ''[[Track#konfigurasi|168]]''.
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317282-4e693480-36cb-11ea-841a-039577713292.png width=200>]]
+
+Hubungan antara ''[[19|sembilanbelas (19)]]'' ke sistem formasi ''[[Method|114]]'' via bilangan ''[[24|duapuluhempat (24)]]'' dapat digambarkan seperti ''[[2|dua (2)]]'' segitiga yang berbentuk bintang dengan ''[[6|enam (6)]]'' sudut.
+
+Anda bisa ikuti bahwa penelusuran [[Method#konfigurasi|berikutnya]] akan sampai ke bentuk diagram berikut: 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=300>|https://www.primesdemystified.com/magicmatrix.html]]
+
+Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah hasil dari pendistribusian '''''π(89²) = 1000'''''. 
+
+Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empat (4) segitiga sama kaki''''' yang dibuat oleh ''[[Programming#model|dua (2)diagonal utama]]'' dijumlahkan ''akar digital'' nya:
+
+```
+dr(3) + dr(6) = 48 + 60 = 108
+dr(6) + dr(9) = 60 + 108 = 168
+```
+
+Dengan demikian formasi dari angka ''[[Track#konfigurasi|168]]'' ini adalah juga representasi dari distribusi bilangan prima akan tetapi dalam bentuk saling berpasangan atau berkaitan.
+
+Pada ''Sistem DNA'' konfigurasi ini dapat ditunjukkan dengan proses dari bangun [[Method#korelasi|strukturnya]] sendiri.
+
+[[Method#korelasi|<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png>]]
+
+Semua gugus ini membentuk ''Sistem DNA'' masing² dalam konfigurasi '''''[[4|empat (4)]]''''' pasang dengan struktur utama ''[[3|tiga (3)]]'' layar hexagon:
+```
+Bases (yellow) :
+60 = 9 x 4 + 6 x 4 = 36 + 24
+
+Sugar (red):
+48 = 8 x 5 + 8 x 1 = 40 + 8
+
+Sistem (center layers hexagon):
+114 = 6 + 48 + 60 = 6 + 108
+```
+
+Jumlahnya '''''[[Method|114]]''''' cocok dengan angka [[Programming#logics|kunci ketiga]]..<br>
+Selanjutnya kita sebut saja formasi ini sebagai ''[[Method#korelasi|formasi 1-1-4]]''
+
+Anda lihat ''[[Method#korelasi|formasi 1-1-4]]'' secara keseluruhan adalah kombinasi antara angka ''[[6|enam (6)]]'' sebagai sentral unit hexagon dengan ''[[2|dua (2)]]'' angka yaitu ''[[48]]'' dan ''[[60]]'' membentuk '''''[[Programming#hirarki|empat (4) segitiga sama kaki]]'''''.
+
+Sampai disini kita sudah menentukan metoda untuk [[Programming#logics|kunci ketiga]] yaitu '''''[[Method|114]]'''''.
+
+====Matriks====
+* [[Magic Mirror Matrix and Pivotal Number 89|https://www.primesdemystified.com/magicmatrix.html]]
+
+Kita bahas korelasi ''[[Method#korelasi|formasi 1-1-4]]'' dengan ''[[Model|formasi 2-8-5]]''.
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=300>]]
+
+''Akar digital'' dari angka kunci ''[[Model|285]]'' adalah sama dengan angka kunci ''[[Method|114]]'' yaitu ''[[6|enam (6)]]''.
+
+Dengan kata lain ''[[Model|formasi 2-8-5]]'' ini prinsipnya sebangun atau berpasangan dengan ''[[Method|formasi 1-1-4]]'' yaitu berupa ''[[matriks|https://www.primesdemystified.com/magicmatrix.html]]'' namun dalam arah yang berlawanan. 
+
+Jadi identik seperti halnya ''Sistem DNA''. Jika ''[[Method|formasi 1-1-4]]'' dibangun dari ''[[27#node|Sistem 5’-3’]]'' maka ''[[Model|formasi 2-8-5]]'' adalah pasangannya berupa ''[[Programming#hirarki|Replikasi DNA]]'' yang dibangun dari ''[[29#node|Sistem 3’-5’]]''.
+
+[[Model#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/76370092-54e0f900-6368-11ea-8b08-0367b600e0b0.png width=300>]]
+
+Karena berbentuk ''matriks'' maka formasi angka ''[[Method|114]]'' ke ''[[Model|285]]'' sulit diberikan dalam persamaan tunggal. Namun secara angka² bisa diilustrasikan seperti ini:
+
+```
+7:P(142857)
+
+7 x 2 = 14
+14 x 2 = 28
+28 x 2 + 1 = 57
+114 x 2 + 57 = 285
+```
+
+Hal ini bisa ditunjukkan secara sederhana dengan faktorisasi dari angka ''[[28|duapuluhdelapan (28)]]'' yang merupakan bilangan komposit ''[[multi faktor|https://en.wikipedia.org/wiki/28_(number)]]''. 
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75158789-78415c80-5749-11ea-9870-7e93b49367f0.png width=400>]]
+
+Akar digital dari angka ''[[28|duapuluhdelapan (28)]]'' adalah angka ''[[1|satu (1)]]''. Jadi hampir mirip dengan angka batas ''[[19|sembilanbelas (19)]]''.
+
+''<blockquote>Twenty-eight is the only known number which can be expressed as a sum of the first non negative integers (1 + 2 + 3 + 4 + 5 + 6 + 7), a sum of the first primes (2 + 3 + 5 + 7 + 11) and a sum of the first non primes (1 + 4 + 6 + 8 + 9) and <b>there is probably no other number with this property.</b></blockquote>''
+
+Detilnya saya bahas [[Model#konfigurasi|terpisah]] terkait transformasi secara imajiner '''''[[29#khusus|tiga (3) segiempat sama sisi]]''''' yaitu: sama persis dengan bentuk aslinya.
+
+[[29#khusus|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
+
+Disini korelasi dari ''[[Model#Konfigurasi|formasi 2-8-5]]'' dan ''[[Method|formasi 1-1-4]]'' dengan angka ''[[4|empat (4)]]'' dan ''[[7|tujuh (7)]]'' sebagai faktor dari angka ''[[28|duapuluhdelapan (28)]]''. 
+
+[[Method#korelasi|<img src=https://user-images.githubusercontent.com/36441664/72175410-a9bace80-340e-11ea-9ab1-e714c0c99f2d.jpg>]]
+
+Dengan demikian disini akan terjadi transformasi sistem antara angka ''[[5|lima (5)]]''  dan angka ''[[3|tiga (3)]]'':
+
+Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
+Entah kebetulan atau tidak, ada korelasi dengan angka '''''[[3|tiga (3)]]'''''. Coba simak kalimat berikut:  
+
+''<blockquote><b>The number 3 multiplies itself trough the system as a perfect square.</b>. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a perfect square covering number <b>3</b>).</blockquote>''
+
+Formasi ''(3, 6, 9, 12)'' dengan selisih ''[[3|tiga (3)]]'' tak lain adalah ''[[Programming#hirarki|interpolasi]]'' antara ''[[4|empat (4)]]'' dan ''[[7|tujuh (7)]]'' membentuk '''''[[29#khusus|tiga (3) segiempat sama sisi]]''''' yang secara keseluruhan merupakan ''[[Model|formasi 2-8-5]]''.
+
+Sampai disini kita sudah menentukan metoda untuk [[Programming#korelasi|kunci keempat]] yaitu '''''[[Model|285]]'''''.
+
+===Interaksi===
+* [[DNA-Prime twins - A new approach to prime numbers|https://dna-primes.com/published-papers]]
+
+Lalu apa korelasi angka ''[[Track#konfigurasi|168]]'' dengan angka ''[[Track#konfigurasi|618]]''.
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=300>]]
+
+Sekarang kita gabungkan kedua angka ini:
+
+'''''X<sub>1</sub> + .. + X<sub>19</sub> = 618 + 168 = 786'''''
+
+Jumlahnya ''[[Track|786]]'' cocok dengan angka [[Programming#delivery|kunci kelima]]:
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
+
+Apa ini kebetulan?<br>
+Kita coba telusuri lagi..
+
+Baik angka ''[[Track#konfigurasi|168]]'' maupun ''[[Track#konfigurasi|618]]'' bukan angka Fibonacci.
+
+Angka Fibonacci yang terdekat dengan ''[[Track#konfigurasi|618]]'' adalah ''[[Track#konfigurasi|610]]'':
+
+```
+618 = 610 + 8
+619 = 114th prime
+114 = 6 x 19
+```
+Disini berlaku formasi hexagon. 
+
+<br>Dengan demikian ''formasi 1-6-8'' ke ''formasi 6-1-8'' mengikuti transformasi dari  ''[[7|angka 7]]'' ke formasi ''[[8|angka 8]]'' dan berujung di formasi ''[[6|angka 6]]'':
+```
+786:Terms
+└── 7:Primes(142857)
+    └── 8:Primes(157248)
+        └── 6:Primes(124875)
+```
+
+Pada sistem kita ini ''[[Artifacts|formasi 2-4-8]]'' dari angka ''[[Track#konfigurasi|168]]'' direpresentasikan oleh angka ''[[Track#konfigurasi|618]]''.  
+
+Dalam semua siklus sesuai ''π(1000) = 168'' dan ''1000 = π(89²)'' maka sistem yang digunakan bukan berbasis ''[[10|sepuluh (10)]]'' ataupun ''[[100|seratus (100)]]'' melainkan ''[[Track#konfigurasi|seribu (1000)]]'' atau 10³.
+
+Disini kita akan dapatkan ''Angka Φ'': 
+
+```
+618 / 1000  = 0,618
+1 / 0.618 = 1,618 (Golden Ratio)
+```
+
+Jadi semua korelasi yang saya uraikan di atas bisa diilustrasikan seperti ini:
+
+```
+786 = 168 + 618
+1729 » 7921 = 89²
+
+168 = π(1000) 
+1000 = π(89²)
+         └── 8 x 2 = 16
+         └── 9 x 2 = 18
+                     └── 16 & 18 = 1618
+                     └── 18th prime = 61
+                     └── 168 | 618 = 1618
+                                     └──1618 / 1000 = 1.618
+```
+
+Dan  formasi angka ''[[Track|786]]'' ini akan berlaku secara sistemik baik pada ''[[Programming#matriks|Replikasi DNA]]'' untuk jumlah yang tak terhingga maupun satu ''[[Programming#proses|DNA Tunggal]]'' sekalipun:
+
+[[Track#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74458924-018c9f80-4ebd-11ea-8ca7-870883beaea3.png width=250>]]
+
+====Internal====
+* [[Accurate Estimation of the Number of Binary Partitions|https://oeis.org/A000123/a000123.pdf]]
+* [[How do you explain that 50 can be partitioned into powers of two in 786 different ways?|https://www.quora.com/How-do-you-explain-that-50-can-be-partitioned-into-powers-of-two-in-786-different-ways]]
+
+Pada bagian ini kita akan bahas formasi angka ''[[Track|786]]'' secara internal.<br><br>
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=200>]]
+
+Kita akan bahas posisi angka ''[[50|limapuluh (50)]]'' pada kotak ''[[13|tigabelas (13)]]''.
+```
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 | 9  |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+```
+
+Bila Anda ikuti [[27#node|proses pengisian]], angka ''[[2|dua (2)]]'' adalah angka awal berada di kotak pertama.
+
+Angka ''[[50|limapuluh (50)]]'' adalah angka terakhir. Tapi posisinya bukan berada di kotak ujung ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]'' yang merupakan titik tengah dari konfigurasi angka ''[[Track#konfigurasi| 618]]''.
+
+Hal ini berkaitan dengan ''[[Track#skema|Duplikasi Genetik]]'' pada ''Sistem DNA'' . Berikut ini skema kromosom sebelum dan sesudah peristiwa duplikasi:
+
+[[Attribute#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/75610014-2f6e1700-5b40-11ea-97bb-0465b8f30b4a.png width=300]]
+
+Ini mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' yang akar digitalnya '''''[[4|empat (4)]]''''' merupakan formasi dari sistem dalam membentuk formasi di batas akhir yaitu ''[[19|sembilanbelas (19)]]''. 
+
+''<blockquote>13 is <b>rather</b> the top right prime position it mirrors <b>18</b>, cascading out to the <b>left</b> and back around the system.</blockquote>''
+
+Detilnya kita bahas pada [[50#khusus|bagian tersendiri]] terkait korelasi dari angka ''[[2|dua (2)]]'' dan angka ''[[50|limapuluh (50)]]''.
+
+'''''X<sub>2</sub> + X<sub>3</sub> = 60 + 40 = 100 = 50 x 2'''''<br>
+'''''X<sub>1</sub> + X<sub>2</sub> + X<sub>3</sub> = 2 + 100 = 2 + 50 x 2 = 102'''''
+
+Anda lihat bahwa penelusuran bertingkat dari angka ''[[2|dua (2)]]'' ke angka ''[[50|limapuluh (50)]]'' seperti ini tidak akan terjadi bila tidak karena struktur ''[[Track|786]]'' yang merupakan gabungan konfigurasi ''[[Track#konfigurasi|168]]'' dengan ''[[Track#konfigurasi|618]]''.
+
+Lalu apa keistimewaan dari korelasi angka ''[[2|dua (2)]]'' dengan ''[[50|limapuluh (50)]]'' ini?
+
+Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[Track#pola|dipartisi]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[Track|786]]'' kali cara.
+
+''<blockquote><b>50 can be [[partitioned|https://en.wikipedia.org/wiki/Integer_partition]] into powers of two in [[786|https://en.wikipedia.org/wiki/786_(number)]] different ways</b><br>(sequence [[A000123|https://oeis.org/A000123]] in the [[OEIS|https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences]]).</blockquote>''
+
+[[50#khusus|<img src=https://user-images.githubusercontent.com/36441664/76411514-90111580-63c4-11ea-8634-876a41810a7b.png>]]
+
+Dari tabel ini didapatkan:
+
+'''''T<sub>50</sub> = 786'''''<br>
+'''''T<sub>102</sub> - T<sub>100</sub> = 10614 - 9828 = 786'''''
+
+Angka ini persis dengan [[Programming#delivery|kunci kelima]] yaitu '''''[[Track|786]]'''''.<br>
+Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Track|formasi 7-8-6]]''.
+
+Kombinasi antara angka ''[[50|limapuluh (50)]]'' sebagai sentral dengan ''[[2|dua (2)]]'' angka yaitu ''[[100]]'' dan ''[[102]]'' identik dengan ''[[Method|formasi 1-1-4]]'' yang membentuk '''''[[Programming#proses|empat (4) segitiga sama kaki]]'''''.
+
+Sampai disini kita sudah menentukan metoda untuk [[Programming#delivery|kunci kelima]] yaitu '''''[[Track|786]]'''''.
+
+====Eksternal====
+* [[Nanophotonic Biosensors for Deciphering Gene Regulation Pathways|https://www.researchgate.net/publication/297731223_Nanophotonic_Biosensors_for_Deciphering_Gene_Regulation_Pathways]]
+
+Pada bagian ini kita akan bahas angka ''[[Track|formasi 7-8-6]]'' secara external.
+
+<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73923132-f05ff380-48fc-11ea-8b98-a6a3a727f26e.png>]]
+
+Kita akan bahas interaksi sistem dengan bilangan prima ''[[23|duapuluhtiga (23)]]''.
+
+Seperti angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' yang memiliki siklus periodik maka ''[[23|duapuluhtiga (23)]]'' adalah juga ''[[angka siklus|https://en.m.wikipedia.org/wiki/Transposable_integer]]'' bedanya siklus nya adalah ''[[22|duapuluhdua (22)]]'' periodik.
+
+```
+1/23 = 0.0434782608695652173913 (22 periodik) 
+1/299 » LCM (6,22) = 66
+299 = 13 x 23
+```
+Algoritma ini dapat dijumpai pada ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yaitu struktur di dalam sel berupa deret panjang molekul yang terdiri dari satu molekul ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'' dan berbagai protein terkait yang merupakan informasi genetik suatu organisme.
+
+<br>Pada tahun 1955, [[Joe Hin Tjio|https://id.wikipedia.org/wiki/Joe_Hin_Tjio]], seorang ilmuwan Amerika kelahiran Indonesia berhasil membuktikan bahwa kromosom manusia terdiri dari ''[[23]]'' pasang, bukan 24 pasang seperti yang diyakini para ahli genetika sejak lama.
+
+<br>[[Trace#Konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=400>]]
+
+Pada Genetik dari ''Sistem DNA'' jumlah kemungkinan garis ''[[pewarisan kromosom X|https://en.wikipedia.org/wiki/Fibonacci_number#Nature]]'' pada generasi leluhur yang diberikan mengikuti urutan Fibonacci:
+
+[[Track#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74459606-2c2b2800-4ebe-11ea-99fe-586190ab5031.png width=600>]]
+
+Anda bisa ikuti bahwa [[Trace#Konfigurasi|penelusuran berikutnya]] akan sampai ke formasi ini:
+
+[[Trace#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73895020-ced91a80-48b0-11ea-8f1d-3e1391417ee8.png width=250>]]
+
+Disini kita masukkan angka² kunci:
+
+```
+3 » (5-7): 139
+7 » (8-7): 114 + 285 = 399
+13 » (2-4-8): 139 + 248 + 399 = 786
+19 » (1-5-7): 786 + 157 + 786 = 1729
+```
+Jumlahnya persis '''''[[Programming#implementasi|1729]]'''''..<br>
+Sebuah angka yang kita diskusikan sejak awal..
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
+Jadi apa makna dari formasi angka '''''[[Trace|157]]''''' disini?
+
+Dia berlaku identik seperti halnya '''''[[Programming#struktur|Sistem Dua (2) Rantai DNA]]''''':
+
+''<blockquote>5 is the first prime position. <b>It functions as a star in some respects bouncing back and forth across the system counter clockwise</b> (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
+''<blockquote>7 is the second prime position. <b>It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise</b> (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
+
+Kesimpulannya angka yang paling utama untuk keseluruhan sistem itu adalah angka ''[[5|lima (5)]]''. Dialah yang berfungsi sebagai poros sentral dari roda sistem.
+
+Entah kebetulan atau tidak, Anda juga bisa lihat bahwa tidak ada angka kunci selain angka ''[[Trace|157]]'' yang mempunyai angka ''[[5|lima (5)]]'' di posisi tengah. 
+
+Karena angka ''[[5|lima (5)]]'' merupakan angka dari ''Replikasi Sistem DNA'' maka formasi angka ''[[Trace|157]]'' ini tidak lain adalah formasi dari: '''''[[Programming#konfigurasi|Replication Fork!]]'''''
+
+[[Programming#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
+
+Sampai disini kita sudah menentukan metoda untuk [[Programming#pattern|kunci terakhir]] yaitu '''''[[Trace|157]]''''' dan '''''[[Programming#implementasi|1729]]'''''.
+
+Dengan demikian konsep ini lengkap untuk bisa masuk ke ''[[Programming#implementasi|pemrograman]]''.
+
 ==Development==
 * [[Pascal's Triangle: Hidden Secrets and Properties|https://www.themaths.in/2019/05/pascals-triangle-hidden-secrets-and.html]]
 
