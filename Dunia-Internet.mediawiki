@@ -47,8 +47,8 @@ Pasti yang akan kluar itu soal ISP, soal jaringan, soal satelit dsb.
 [[<img src=https://user-images.githubusercontent.com/36441664/73595553-b08bbb80-454c-11ea-8111-768749738da3.jpg width=500>|https://id.quora.com/Bagaimana-cara-kerja-internet]]
 
 Apa dengan begitu man teman bisa paham gimana suatu data bisa dikirimkan via internet? <br>
-Tetep aja kagak paham kan?
 
+Tetep aja kagak paham kan?<br>
 Nah disini saya akan lakukan pendekatan.. <br>
 
 Ini adalah salah satu bedanya dari project ini dengan yang lain. 
@@ -136,7 +136,7 @@ Dari bahan bakar.. setuju kan?<br>
 
 Bahan bakarnya diapain?<br>
 Ya dibakar..<br>
-Knp dia dibakar?
+Kenapa dia dibakar?
 
 Karena dengan dibakar dia akan menimbulkan tenaga..<br> 
 
@@ -277,8 +277,8 @@ Nah data nomer itu dihasilkannya di putaran balik (bukan putaran awal)
 
 Kok gitu..<br>
 Apa sebabnya..?<br>
-Knp gak di putaran awal..<br>
-Knp harus di putaran balik?
+Kenapa gak di putaran awal..<br>
+Kenapa harus di putaran balik?
 
 Kenapa putaran ini begitu penting untuk hasilkan nomor?
 
@@ -305,7 +305,7 @@ Jadi di sistem data juga gitu, itu sistemnya pake baris, jadi ada frame waktu di
 Nah kan kalo tentara mah gampang itungnya.. <br>
 Kalo di alat, gimana itu cara bagi frame nya.. 
 
-Kok bisa frame 30 derjat itu angka satu, frame 40 derajat itu angka dua..
+Kok bisa frame 30 derajat itu angka satu, frame 40 derajat itu angka dua..
 
 Ayo mikir lagi.<br>
 Lom kebayang yah..
@@ -333,7 +333,7 @@ Kan bisa ditulis dengan kode seperti ini:
 
 Nah coba kita kasi lampunya berjejer seperti tentara berbaris tadi.<br>
 
-Misal barisnya dua-dua.
+Misal barisnya dua-dua:
 ```Ruby
 00
 01
@@ -343,16 +343,17 @@ Misal barisnya dua-dua.
 
 Cara ini dikenal dengan istilah [[bit|https://id.wikipedia.org/wiki/Bit]].
 
-Yang baris 1-1 itungannya 1 bit<br>
-Yang baris 2-2 itungannya 2 bit<br>
+Yang baris 1-1 itungannya 1 ''bit''<br>
+Yang baris 2-2 itungannya 2 ''bit''<br>
 
 ===Bit dan Byte===
-Jadi yang 1 bit bisa simpen dua macam data (0 dan 1)<br>
-Yang 2 bit bisa simpen 4 macam data (00, 01, 10, dan 11)<br>
+Jadi yang 1 ''bit'' bisa simpen dua macam data (0 dan 1)<br>
 
-Kalo 1 bit kita terjemah kan 0 dan 1, terus kalo yang 2 dan 3 bit itu berapa..?
+Yang 2 ''bit'' bisa simpen 4 macam data (00, 01, 10, dan 11)<br>
 
-Nah yang 2 bit seperti ini:<br>
+Kalo 1 ''bit'' kita terjemah kan 0 dan 1, terus kalo yang 2 dan 3 ''bit'' itu berapa..?
+
+Nah yang 2 ''bit'' seperti ini:<br>
 ```Ruby
 00 diterjemahkan 0
 01 diterjemahkan 1
@@ -360,7 +361,7 @@ Nah yang 2 bit seperti ini:<br>
 11 diterjemahkan 3
 ```
 
-Yang 3 bit seperti ini<br>
+Yang 3 ''bit'' seperti ini<br>
 ```Ruby
 000 diterjemahkan 0
 001 diterjemahkan 1
@@ -376,20 +377,22 @@ dst..
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73594779-0c9e1200-4544-11ea-8dc2-94a9d9170bb0.png width=400>|https://en.wikipedia.org/wiki/Bit]]  
 
-Jumlah macam data untuk 2 bit = 4 atau 2²<br>
-Jumlah macam data untuk 3 bit = 8 atau 2³<br>
+Jumlah macam data untuk 2 ''bit'' = 4 atau 2²<br>
+Jumlah macam data untuk 3 ''bit'' = 8 atau 2³<br>
+
 Jadi macam datanya akan ikut bilangan pangkat dari angka 2.
 
-Nah kalo 8 bit jadi berapa?<br>
+Nah kalo 8 ''bit'' jadi berapa?<br>
 Dia akan berjumlah 2 pangkat 8 = 1024<br>
 
-Yang 8 bit ini kemudian dikonversi lagi memakai satuan [[byte atau bita|https://id.wikipedia.org/wiki/Bita]]
+Yang 8 ''bit'' ini kemudian dikonversi lagi memakai satuan ''[[byte atau bita|https://id.wikipedia.org/wiki/Bita]]''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73595019-39ebbf80-4546-11ea-8ac4-6e72161670ea.png width=400>|https://www.jalankatak.com/id/bit-dan-byte/]]  
 
-Huruf besar B digunakan dalam singkatan kepada bita atau byte, sedangkan bit menggunakan singkatan huruf kecil b:
+Huruf besar ''B'' digunakan dalam singkatan kepada ''bita'' atau ''byte'', sedangkan ''bit'' menggunakan singkatan huruf kecil ''b'':
+
 ```Ruby
-1B = 1 byte = 8 bit (bisa disingkat 8b)
+1B = 1 byte = 8 ''bit'' (bisa disingkat 8b)
 1kB = 1 kilobyte = 1.024 byte
 1MB = 1 megabyte = 1.024 kilobyte
 1GB = 1 gigabyte = 1.024 megabyte
@@ -404,7 +407,7 @@ Nah sesuai kemajuan jaman, akhirnya yang saat pada saat itu cuma bisa terjemahka
 
 Dari huruf berkembang lagi sehingga akhirnya bisa alirkan kata², dari kata² menjadi kalimat, lalu menjadi gambar, lalu video, lalu streaming 3 dimensi, dst.
 
-Dengan kemajuan teknologi, yang tadinya data cuma bisa disalurkan dengan jejeran sekian bit sekarang ini komputer sudah di era [[64-bit|https://en.wikipedia.org/wiki/64-bit_computing]] menuju ke [[128 bit|https://en.wikipedia.org/wiki/128-bit]]. 
+Dengan kemajuan teknologi, yang tadinya data cuma bisa disalurkan dengan jejeran sekian ''bit'' sekarang ini komputer sudah di era ''[[64-bit|https://en.wikipedia.org/wiki/64-bit_computing]]'' menuju ke ''[[128 bit|https://en.wikipedia.org/wiki/128-bit]]''. 
 
 Padahal kalo kita pecah isinya cuma 2, nyala dan mati.. 
 
