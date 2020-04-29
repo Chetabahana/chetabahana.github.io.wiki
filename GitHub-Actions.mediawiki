@@ -112,6 +112,7 @@ X-GitHub-Media-Type: github.v3; param=full; format=json
 Implementasi dari GitHub Actions ini akan mengikuti [[Bagan-Project]]. Eksekusi secara detil kita bahas di [[sesi tutorial|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Home]] pada bagian ''[[setelan otomasi|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Setel-Otomatisasi-Deploy#step-4]]'' dan selanjutnya akan bermuara di [[sesi implementasi|https://github.com/MarketLeader/Toko-Chetabahana/releases]].
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71581711-14c7f380-2b39-11ea-9f61-8cf3df12a100.png>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Integration]]
+
 ===Integrasi===
 Integrasi dengan GitHub Actions dapat dilakukan dengan eksternal seperti misalnya Listener via [[Google-Cloud-Functions|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Google-Cloud-Functions#implementasi]] atau triggering via [[Codefresh|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Apa-Itu-Codefresh#triggering]].
 
