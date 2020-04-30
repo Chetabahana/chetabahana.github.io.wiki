@@ -152,38 +152,10 @@ Jadi saya apa boleh buat, solusi nya ya mesti mikir aja sendiri..
 
 ==Konfigurasi==
 
-
-'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
-
-```
-Modulus:
- 30  «   60  »  90
- |       |       |
-3:29 « 1:6:8 » 28:9
-└── 3   └── 6    └── 9
-
-|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
-
-Note:
-• = Init
-¤ = Terms
-Φ = Mirror
-Δ = Modulus
-```
-
-
-
-===Struktur===
-
 Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' dan berujung di angka ''[[50|limapuluh (50)]]'' pada posisi kotak ''[[13|tigabelas (13)]]'' sesuai yang diterapkan pada ''[[Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]''.
 
 [[Artifacts#model|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
+
 
 Dengan demikian formasi ini mendistribusikan ''[[6|enam (6)]]'' bilangan² kedalam ''[[18|delapan belas (18)]]'' posisi sehingga kita dapat sebut sebagai ''[[Track|formasi-618]]''.
 
@@ -222,7 +194,33 @@ Dengan demikian formasi ini mendistribusikan ''[[6|enam (6)]]'' bilangan² kedal
    3:4:9 --- Implementasi ¤¤¤¤ ... 943
 ```
 
+===Struktur===
+
 Formasi ini bergerak dengan titik awal ''[[Method|formasi-168]]'' pada ''[[60|modulus-60]]'' sebagai poros tengah dan ''[[Attribute|formasi-329]]'' sebagai picu sehingga secara system akan membentuk formasi ''{3,6,9}''.
+
+'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
+
+```
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3   └── 6    └── 9
+
+|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
 
 [[Attribute#branching|<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=600>]]
 
