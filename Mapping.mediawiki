@@ -137,13 +137,40 @@ Bikin ''[[pertanyaan online|https://stackoverflow.com/questions/50820724/how-to-
 Jadi saya apa boleh buat, solusi nya ya mesti mikir aja sendiri..
 
 ====Coding====
-[[[[<img src=https://user-images.githubusercontent.com/36441664/71596301-950a4b00-2b71-11ea-9fd2-a053c40103a1.png>|https://stackoverflow.blog/2017/09/06/incredible-growth-python/]]
-
-==Konfigurasi==
-
 [[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=500>|http://aosd.net/importance-of-modularity-in-programming/]]  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71596301-950a4b00-2b71-11ea-9fd2-a053c40103a1.png>|https://stackoverflow.blog/2017/09/06/incredible-growth-python/]]
+
+==Konfigurasi==
+
+
+'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
+
+```
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3   └── 6    └── 9
+
+|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
+
+[[Attribute#branching|<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=600>]]
 
 ===Struktur===
 
@@ -245,32 +272,6 @@ Detilnya Anda bisa ikuti di '''''[[Dunia Internet]]''''' dan '''''[[Situs Online
 [[https://user-images.githubusercontent.com/36441664/58239025-7f7aaa80-7d72-11e9-8951-ccd0fa1fca22.png]]
 
 ===Algoritma===
-
-'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
-
-```
-Modulus:
- 30  «   60  »  90
- |       |       |
-3:29 « 1:6:8 » 28:9
-└── 3   └── 6    └── 9
-
-|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
-
-Note:
-• = Init
-¤ = Terms
-Φ = Mirror
-Δ = Modulus
-```
-
-[[Attribute#branching|<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=600>]]
 
 Untuk identifikasi faktor percabangan kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' berikut ini:
 
