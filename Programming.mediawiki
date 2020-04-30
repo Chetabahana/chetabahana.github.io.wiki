@@ -636,7 +636,7 @@ Sekarang kita gabungkan kedua angka ini:
 
 '''''X<sub>1</sub> + .. + X<sub>19</sub> = 618 + 168 = 786'''''
 
-Jumlahnya ''[[Track|786]]'' cocok dengan angka [[Programming#delivery|kunci kelima]]:
+Jumlahnya ''[[Track|786]]'' cocok dengan [[Programming#delivery|kunci kelima]]:
 ```
 786:Terms
 └── 7:Primes(142857)
@@ -647,7 +647,7 @@ Jumlahnya ''[[Track|786]]'' cocok dengan angka [[Programming#delivery|kunci keli
 Apa ini kebetulan?<br>
 Kita coba telusuri lagi..
 
-Baik angka ''[[Track#konfigurasi|168]]'' maupun ''[[Track#konfigurasi|618]]'' bukan angka Fibonacci.
+Baik ''[[Track#konfigurasi|168]]'' maupun ''[[Track#konfigurasi|618]]'' bukan angka Fibonacci.
 
 Angka Fibonacci yang terdekat dengan ''[[Track#konfigurasi|618]]'' adalah ''[[Track#konfigurasi|610]]'':
 
@@ -713,7 +713,7 @@ Kita akan bahas posisi angka ''[[50|limapuluh (50)]]'' pada kotak ''[[13|tigabel
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
 ```
 
-Bila Anda ikuti [[27#node|proses pengisian]], angka ''[[2|dua (2)]]'' adalah angka awal berada di kotak pertama.
+Bila Anda ikuti [[27#node|proses pengisian]], angka ''[[2|dua (2)]]'' adalah angka awal ada di kotak pertama.
 
 Angka ''[[50|limapuluh (50)]]'' adalah angka terakhir. Tapi posisinya bukan berada di kotak ujung ''[[19|sembilanbelas (19)]]'' melainkan kotak ''[[13|tigabelas (13)]]'' yang merupakan titik tengah dari konfigurasi angka ''[[Track#konfigurasi| 618]]''.
 
@@ -734,7 +734,7 @@ Anda lihat bahwa penelusuran bertingkat dari angka ''[[2|dua (2)]]'' ke angka ''
 
 Lalu apa keistimewaan dari korelasi angka ''[[2|dua (2)]]'' dengan ''[[50|limapuluh (50)]]'' ini?
 
-Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[Track#pola|dipartisi]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  yaitu sebanyak ''[[Track|786]]'' kali cara.
+Keistimewaan dari korelasi antara kedua angka ini adalah angka ''[[50|limapuluh (50)]]'' dapat ''[[Track#pola|dipartisi]]'' dengan  persamaan matematik perpangkatan ''[[2|dua (2)]]''  sebanyak ''[[Track|786]]'' kali cara.
 
 ''<blockquote><b>50 can be [[partitioned|https://en.wikipedia.org/wiki/Integer_partition]] into powers of two in [[786|https://en.wikipedia.org/wiki/786_(number)]] different ways</b><br>(sequence [[A000123|https://oeis.org/A000123]] in the [[OEIS|https://en.wikipedia.org/wiki/On-Line_Encyclopedia_of_Integer_Sequences]]).</blockquote>''
 
@@ -748,7 +748,7 @@ Dari tabel ini didapatkan:
 Angka ini persis dengan [[Programming#delivery|kunci kelima]] yaitu '''''[[Track|786]]'''''.<br>
 Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Track|formasi 7-8-6]]''.
 
-Kombinasi antara angka ''[[50|limapuluh (50)]]'' sebagai sentral dengan ''[[2|dua (2)]]'' angka yaitu ''[[100]]'' dan ''[[102]]'' identik dengan ''[[Method|formasi 1-1-4]]'' yang membentuk '''''[[Programming#proses|empat (4) segitiga sama kaki]]'''''.
+Kombinasi antara angka ''[[50|limapuluh (50)]]'' sebagai sentral dengan ''[[2|dua (2)]]'' angka yaitu ''[[100]]'' dan ''[[102]]'' identik dengan ''[[Method|formasi 1-1-4]]'' membentuk '''''[[Programming#proses|empat (4) segitiga sama kaki]]'''''.
 
 Sampai disini kita sudah menentukan metoda untuk [[Programming#delivery|kunci kelima]] yaitu '''''[[Track|786]]'''''.
 
@@ -766,13 +766,13 @@ Seperti angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembila
 1/299 » LCM (6,22) = 66
 299 = 13 x 23
 ```
-Algoritma ini dapat dijumpai pada ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yaitu struktur di dalam sel berupa deret panjang molekul yang terdiri dari satu molekul ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'' dan berbagai protein terkait yang merupakan informasi genetik suatu organisme.
+Algoritma ini dapat dijumpai pada ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yaitu struktur di dalam sel berupa deret molekul yang terdiri dari satu mo''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'' dan berbagai protein terkait yang merupakan informasi genetik.
 
-<br>Pada tahun 1955, [[Joe Hin Tjio|https://id.wikipedia.org/wiki/Joe_Hin_Tjio]], seorang ilmuwan Amerika kelahiran Indonesia berhasil membuktikan bahwa kromosom manusia terdiri dari ''[[23]]'' pasang, bukan 24 pasang seperti yang diyakini para ahli genetika sejak lama.
+<br>Pada tahun 1955, [[Joe Hin Tjio|https://id.wikipedia.org/wiki/Joe_Hin_Tjio]], seorang ilmuwan Amerika kelahiran Indonesia berhasil membuktikan bahwa kromosom manusia terdiri dari ''[[23]]'' pasang, bukan 24 pasang yang diyakini para ahli genetika sejak lama.
 
 <br>[[Trace#Konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=400>]]
 
-Pada Genetik dari ''Sistem DNA'' jumlah kemungkinan garis ''[[pewarisan kromosom X|https://en.wikipedia.org/wiki/Fibonacci_number#Nature]]'' pada generasi leluhur yang diberikan mengikuti urutan Fibonacci:
+Pada ''Sistem DNA'' jumlah kemungkinan garis ''[[pewarisan kromosom X|https://en.wikipedia.org/wiki/Fibonacci_number#Nature]]'' pada generasi leluhur yang diberikan mengikuti urutan Fibonacci:
 
 [[Track#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/74459606-2c2b2800-4ebe-11ea-99fe-586190ab5031.png width=600>]]
 
