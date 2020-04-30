@@ -137,6 +137,9 @@ Yang sedang saya uraikan disini udah masuk ke dapur projek nya, ini tentang baga
 
 [[JSON|https://en.wikipedia.org/wiki/JSON]] adalah suatu format yang saat ini semakin banyak digunakan untuk komunikasi data secara online. [[Penemunya|https://en.wikipedia.org/wiki/Douglas_Crockford]] bahkan menyatakan bahwa saat menemukannya secara tidak sengaja, kemudian menuliskan penemuannya itu di website ''[[json.org|https://www.json.org/]]'' dan seterusnya menjadi populer.
 
+Hasil yang diharapkan akan berupa [[Diagram#piramida|piramida data]] dengan formasi ''[[Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk [[Programming#implementasi|diimplementasikan]] kedalam tujuan yang lebih spesifik.
+
+[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>]]
 
 Namun karena projek ini di GitHub maka harus dengan menggunakan [[Jekyll/liquid|https://jekyllrb.com/docs/liquid/]]. 
 Itu dua-tiga mingguan saya paranin, nyari cara dan metoda nya kesana kemari akhirnya mentok, ada satu yang mendekati tapi sayangnya pakai [[javascript|https://stackoverflow.com/a/7220510/4058484]]. 
@@ -220,10 +223,6 @@ Dengan demikian formasi ini mendistribusikan ''[[6|enam (6)]]'' bilangan² kedal
 [[Attribute#branching|<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=600>]]
 
 ===Piramida===
-Hasil yang diharapkan akan berupa [[Diagram#piramida|piramida data]] dengan formasi ''[[Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk [[Programming#implementasi|diimplementasikan]] kedalam tujuan yang lebih spesifik.
-
-[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>]]
-
 ====Analysis====
 [[https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png]]
 
