@@ -32,7 +32,7 @@ Perkalian tiga bilangan ini adalah '''''[[Programming#implementasi|1729]]''''':
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
-Dalam kasus ini seolah² angka ''[[7|angka (7)]]'' mendominasi konfigurasi matematik yang berasal dari angka ''[[6|angka enam (6)]]''. 
+Dalam kasus ini seolah² angka ''[[7|angka (7)]]'' mendominasi konfigurasi matematik yang berasal dari angka ''[[6|angka enam (6)]]''.
 
 Mengapa seperti itu?
 
@@ -46,7 +46,7 @@ Why was 6 afraid of 7?
 ```
 
 Seperti humor biasa.<br>
-Tapi mungkin ada benarnya. 
+Tapi mungkin ada benarnya.
 
 Coba kita bagi suatu bilangan bulat dengan angka ''[[7]]'', contoh angka ''[[1|satu (1)]]'': 
 
@@ -72,7 +72,7 @@ Selanjutnya kita sebut saja formasi ini sebagai '''''[[7|7:Primes(142857)]]'''''
 ====Pola====
 * [[Ramanujan's magic square 139 - Quora|https://www.quora.com/What-is-Srinivasa-Ramanujans-magic-square]]
 
-Angka ''[[Programming#implementasi|1729]]'' ini ternyata juga memiliki keistimewaan khusus tersendiri. 
+Angka ''[[Programming#implementasi|1729]]'' ini ternyata juga memiliki keistimewaan khusus tersendiri.
 
 <br>Dia dikenal dengan istilah ''[[6#konsep|Hardy–Ramanujan number]]'' yaitu angka terkecil dari penjumlahan terhadap ''[[2|dua (2)]]'' jenis kubus yang berbeda:
 
@@ -81,7 +81,7 @@ Angka ''[[Programming#implementasi|1729]]'' ini ternyata juga memiliki keistimew
 1729 = 1000 + 729 = 10³ + 9³
 ```
 
-Aawalnya dikemukakan tahun 1918 di Inggris oleh ''[[6#konsep|Srinivasa Ramanujan]]'', seorang otodidak jenius di bidang matematik asal India yang juga menemukan keistimewaan angka '''''[[Attribute|139]]'''''. 
+Aawalnya dikemukakan tahun 1918 di Inggris oleh ''[[6#konsep|Srinivasa Ramanujan]]'', seorang otodidak jenius di bidang matematik asal India yang juga menemukan keistimewaan angka '''''[[Attribute|139]]'''''.
 
 [[Attribute|<img src=https://user-images.githubusercontent.com/36441664/72899200-11024800-3d58-11ea-93ed-1093fc73659d.jpg>]]
 
@@ -110,13 +110,13 @@ Angka ''[[13]]'' dan ''[[19]]'' ini ternyata merupakan komposisi dari angka ''[[
 
 Dengan demikian angka '''''[[Attribute|139]]''''' dapat dikatakan sebagai angka kunci dari suatu distribusi bilangan karena dia gabungan angka ''[[13|tigabelas (13)]]'' dan ''[[9|sembilan (9)]]''.
 
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ini pada ''[[Programming#model|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ini pada ''[[Programming#model|bagian terpisah]]''.
 
 ====Node====
 * [[Digital Root (Akar Digital)|https://en.wikipedia.org/wiki/Digital_root]]
 * [[Prime Number Key (572481)|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
 
-Dari uraian di atas kita sudah dapatkan ''[[3|tiga (3)]]'' faktor angka yaitu ''[[7]]'', ''[[13]]'', ''[[19]]''. <br><br>
+Dari uraian di atas kita sudah dapatkan ''[[3|tiga (3)]]'' faktor angka yaitu ''[[7]]'', ''[[13]]'', ''[[19]]''.<br><br>
 
 ```
 19, 13, 7, ..?
@@ -127,17 +127,17 @@ Anda mungkin masih ingat bilangan seperti ini:
 
 Angka ''[[12]]'':<br>
 Tambahkan ''[[1]]'' dan ''[[2]]''<br>
-Karena 1 + 2 = 3 maka angka ''[[12|duabelas (12)]]'' akan habis dibagi ''[[3|tiga (3)]]''. 
+Karena 1 + 2 = 3 maka angka ''[[12|duabelas (12)]]'' akan habis dibagi ''[[3|tiga (3)]]''.
 
 Teori ini dikenal dalam matematik sebagai ''digital root'' atau '''''[[akar digital|https://en.wikipedia.org/wiki/Digital_root]]'''''.
 
-Dengan ''akar digital'' distribusi bilangan prima ini ada di ''[[8#khusus|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]'') dalam ''[[8#khusus|cincin konsentris]]'' dengan ''[[24|duapuluhempat (24)]]'' siklus dimulai dari angka ''[[5|lima (5)]]''. 
+Dengan ''akar digital'' distribusi bilangan prima ini ada di ''[[8#khusus|delapan (8)]]'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]'') dalam ''[[8#khusus|cincin konsentris]]'' dengan ''[[24|duapuluhempat (24)]]'' siklus dimulai dari angka ''[[5|lima (5)]]''.
 
 [[8#khusus|<img src=https://user-images.githubusercontent.com/36441664/75695293-6c6f1080-5cdc-11ea-9752-a4ab69756bbb.png width=400>]]
 
 Jadi seperti halnya angka ''[[Attribute|139]]'' disini kita dapat menentukan angka kunci dengan gabungan angka paling dominan yaitu ''[[24|duapuluhempat (24)]]'' dan ''[[8#khusus|delapan (8)]]'' atau '''''[[Artifacts|248]]'''''.
 
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ini pada ''[[Programming#hirarki|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ini pada ''[[Programming#hirarki|bagian terpisah]]''.
 
 ===Konsep===
 
@@ -147,7 +147,7 @@ Penelusuran [[8#khusus|berikutnya]] didapatkan bahwa akar digital dari distribus
 
 <br>[[8#khusus|<img src=https://user-images.githubusercontent.com/36441664/73592604-c5f1ed00-452e-11ea-8490-49ad5912197b.png width=300>]]
 
-Formasi ini prinsipnya sama jika ditulis dari angka ''[[1|satu (1)]]'' yaitu ''Primes(157248)''. 
+Formasi ini prinsipnya sama jika ditulis dari angka ''[[1|satu (1)]]'' yaitu ''Primes(157248)''.
 
 Karenanya kita tulis formasi oktaf ini sebagai '''''[[8#khusus|8:Primes(157248)]]'''''.
 
@@ -172,9 +172,9 @@ Antara ''[[6|enam (6)]]'' bilangan ini ada kesamaan sifat. Mereka merupakan ''[[
 
 Bilangan seperti ini disebut '''''[[prima kembar|https://en.wikipedia.org/wiki/Twin_prime]]'''''.
 
-Jika kita perhatikan ada angka² yang dimulai angka ''[[1|satu (1)]]''. Berikut angka ''[[11|sebelas (11)]]'' seluruhnya ada ''[[4|empat (4)]]'' bilangan prima yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''. 
+Jika kita perhatikan ada angka² yang dimulai angka ''[[1|satu (1)]]''. Berikut angka ''[[11|sebelas (11)]]'' seluruhnya ada ''[[4|empat (4)]]'' bilangan prima yaitu ''[[11]]'', ''[[13]]'', ''[[17]]'', dan ''[[19]]''.
 
-Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''. 
+Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''.
 
 Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat berikut:
 
@@ -182,7 +182,7 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 Jadi angka kunci disini adalah gabungan angka ''[[11|sebelas (11)]]'' dan ''[[4|empat (4)]]'' yaitu '''''[[Method|114]]'''''.
 
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ini pada ''[[Programming#proses|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ini pada ''[[Programming#proses|bagian terpisah]]''.
 
 ====Logics====
 
@@ -208,9 +208,10 @@ Deret ini juga dapat diturunkan via ''[[16#pola|Segitiga Pascal]]'' yaitu suatu 
 
 [[16#pola|<img src=https://user-images.githubusercontent.com/36441664/72756291-4fd0ba80-3bff-11ea-96bc-3ccc02802fa3.png width=400>]]
 
-Dapat kita simpulkan bahwa disini terjadi suatu ''[[permutasi|https://id.wikipedia.org/wiki/Permutasi]]'' terhadap hubungan angka². 
+Dapat kita simpulkan bahwa disini terjadi suatu ''[[permutasi|https://id.wikipedia.org/wiki/Permutasi]]'' terhadap hubungan angka².
 
 Sifat ''[[permutasi siklik|https://en.wikipedia.org/wiki/Transposable_integer]]'' akan terkait dengan desimal berulang, fraksi yang sesuai, dan pembagi 10<sup>m</sup> - 1. Sebagai contoh, fraksi terkait dengan permutasi siklik adalah sebagai berikut:
+
 ```
 Related Fraction:
 ​091575⁄999999, ​915750⁄999999, ​157509⁄999999, ​575091⁄999999, ​750915⁄999999, dan ​509157⁄999999.
@@ -228,15 +229,15 @@ Angka ''[[19|sembilanbelas (19)]]'' merupakan angka terakhir dari ''[[6|enam (6)
 
 Sederhananya misal Anda tempatkan sesuatu di paling ujung suatu urusan atau suatu lokasi tentu maksudnya jika bukan sebagai batas maka paling banter adalah sebagai penjaga.
 
-Akar digital dari angka batas ini adalah ''[[1|satu (1)]]''. Disini terjadi '''''proses regenerasi''''' terkait dengan angka  ''[[1|satu (1)]]'', ''[[2|dua (2)]]'', ''[[3|tiga (3)]]'', dan ''[[4|empat (4)]]'' ke formasi angka ''[[5|lima (5)]]'' dan ''[[10|sepuluh (10)]]''. 
+Akar digital dari angka batas ini adalah ''[[1|satu (1)]]''. Disini terjadi '''''proses regenerasi''''' terkait dengan angka  ''[[1|satu (1)]]'', ''[[2|dua (2)]]'', ''[[3|tiga (3)]]'', dan ''[[4|empat (4)]]'' ke formasi angka ''[[5|lima (5)]]'' dan ''[[10|sepuluh (10)]]''.
 
 Akibatnya akan terjadi proses terminasi dari ''[[16#khusus|Angka Fibonacci]]'':
 
 [[10#khusus|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
 
-Susunan angka² seperti ini dikenal dengan istilah '''''[[modulus|https://en.wikipedia.org/wiki/Modular_arithmetic]]''''' disingkat dengan '''''mod'''''. 
+Susunan angka² seperti ini dikenal dengan istilah '''''[[modulus|https://en.wikipedia.org/wiki/Modular_arithmetic]]''''' disingkat dengan '''''mod'''''.
 
-Kita sehari² mengunakan dalam penunjukan waktu dengan ''[[12|mod 12]]'' dimana jam 13 adalah jam 1, jam 22 adalah jam 10 dst. 
+Kita sehari² mengunakan dalam penunjukan waktu dengan ''[[12|mod 12]]'' dimana jam 13 adalah jam 1, jam 22 adalah jam 10 dst.
 
 Disini muncul angka ''[[28|duapuluhdelapan (28)]]'' 
 yang merupakan representasi dari semua angka² yang berperan dalam proses.
@@ -254,7 +255,7 @@ Jadi angka kuncinya adalah gabungan angka ini dengan angka sentral ''[[5|lima (5
 
 Jika digabung dengan angka kunci ''[[Method|114]]'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''[[7|7:Primes(142857)]]'' dikalikan dengan angka ''[[8|delapan (8)]]'':
 
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Model|285]]'' ini pada ''[[Programming#matriks|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ''[[Model|285]]'' ini pada ''[[Programming#matriks|bagian terpisah]]''.
 
 ===Korelasi===
 * [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
@@ -269,7 +270,7 @@ Dengan adanya sifat siklik pada operasi angka² seperti ini maka akan banyak ter
 
 Selain ''[[9#shape|enneagram]]'' Anda akan jumpai seperti misalnya ''Primes(124578)'' pada metoda yang dikenal dengan ''[[verdix square|https://en.wikipedia.org/wiki/Vedic_square]]'' atau ''Primes(124875)'' pada  ''[[kaidah vortex|https://rationalwiki.org/wiki/Vortex-based_math]]'' dll.
 
-Padahal urutan ini akan Anda jumpai pula pada formasi angka ''[[2#khusus|dua (2)]]'' dan ''[[5#khusus|lima (5)]]'': 
+Padahal urutan ini akan Anda jumpai pula pada formasi angka ''[[2#khusus|dua (2)]]'' dan ''[[5#khusus|lima (5)]]'':
 
 [[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73956383-739e3b00-4937-11ea-9250-0d708f091202.jpg width=600>]]
 
@@ -284,9 +285,9 @@ Jika kita gambarkan maka perubahan ''[[Programming#pola|7:(142857)]]'' ke ''[[Pr
 </td>
 </tr></table>
 
-Jadi sifatnya adalah transformasi dari formasi ''[[9#shape|enneagram]]'' kembali ke formasi ''[[Programming#skema|hexagonal]]''. 
+Jadi sifatnya adalah transformasi dari formasi ''[[9#shape|enneagram]]'' kembali ke formasi ''[[Programming#skema|hexagonal]]''.
 
-Maka lebih tepat jika formasi ini dianggap sebagai ''[[Programming#implementasi|formasi bayangan]]'' angka ''[[6#skema|enam (6)]]''. 
+Maka lebih tepat jika formasi ini dianggap sebagai ''[[Programming#implementasi|formasi bayangan]]'' angka ''[[6#skema|enam (6)]]''.
 
 Untuk selanjutnya kita sebut sebagai '''''[[Programming#metode|6:Primes(124875)]]'''''.
 
@@ -339,11 +340,11 @@ Karena distribusi ada dalam ''[[7|tujuh (7)]]'' angka prima yaitu: ''7, 11, 13, 
 157 = 37th prime
 ```
 
-Jika digabung dengan angka kunci ''[[Artifacts|248]]'' akan muncul angka ''157248'' persis seperti angka yang tertera pada formasi ''[[8|8:Primes(157248)]]'' yang sudah kita bahas. 
+Jika digabung dengan angka kunci ''[[Artifacts|248]]'' akan muncul angka ''157248'' persis seperti angka yang tertera pada formasi ''[[8|8:Primes(157248)]]'' yang sudah kita bahas.
 
 [[8#khusus|<img src=https://user-images.githubusercontent.com/36441664/74104225-1697c480-4b85-11ea-8819-870981638baf.png width=300>]]
 
-Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ini pada ''[[Programming#eksternal|bagian terpisah]]''. 
+Kita akan bahas [[Programming#implementasi|algoritma dasar]] dari angka ini pada ''[[Programming#eksternal|bagian terpisah]]''.
 
 Sampai disini saya anggap kunci dengan bilangan sudah semua dapat ''[[Flowchart|terpetakan]]''.
 
@@ -360,7 +361,7 @@ Jadi untuk membuktikannya perlu kita bandingkan dengan ''[[fenomena alam|https:/
 
 [[<img src=https://user-images.githubusercontent.com/36441664/75617833-29efeb80-5b97-11ea-8b92-fd5659b2bc37.png>|https://www.zenius.net/blog/5689/matematika-dna-biologi-identitas-manusia>]]
 
-Pembelahan sel sangat penting bagi suatu organisme untuk tumbuh, ''DNA'' berperan mereplikasi sehingga dua sel anak memiliki informasi genetik yang sama dengan induknya. 
+Pembelahan sel sangat penting bagi suatu organisme untuk tumbuh, ''DNA'' berperan mereplikasi sehingga dua sel anak memiliki informasi genetik yang sama dengan induknya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74345506-c7e66680-4de0-11ea-91b4-b698872cc97f.png width=600|https://en.wikipedia.org/wiki/DNA>]]
 
@@ -372,7 +373,7 @@ Ini disebut '''''[[Replication Fork|https://en.wikipedia.org/wiki/DNA_replicatio
 
 ''<blockquote>Since the leading and lagging strand templates are oriented in opposite directions at the replication fork, <b>a major issue is: how to achieve synthesis of nascent (new) lagging strand DNA</b>, whose direction of synthesis is opposite to the direction of the growing replication fork.</blockquote>''
 
-Kita akan bahas korelasi angka² kunci dengan ''Sistem DNA'' ini baik dalam ''(1) [[Programming#struktur|proses pemecahan]]'', ''(2) [[Programming#model|penggabungan kembali]]'', ''(3) [[Programming#hirarki|duplikasi]]'' maupun ''(4) [[Programming#metode|replikasi]]''. 
+Kita akan bahas korelasi angka² kunci dengan ''Sistem DNA'' ini baik dalam ''(1) [[Programming#struktur|proses pemecahan]]'', ''(2) [[Programming#model|penggabungan kembali]]'', ''(3) [[Programming#hirarki|duplikasi]]'' maupun ''(4) [[Programming#metode|replikasi]]''.
 
 ===Struktur===
 * [[Defining the Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]
@@ -381,7 +382,7 @@ Sekarang kita coba bedah lebih lanjut simbol ''5’ ke 3’'' dan pasangannya ''
 
 <br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/75609055-fa5dc680-5b37-11ea-9e2b-d43f3413e341.png width=300>]]
 
-Ada banyak penjelasan tentang tentang simbol ''5’ ke 3’'' dan ''3’ ke 5’'' ini. Sesuai topik yang kita bahas maka saya anggap yang paling cocok adalah penjelasan dari tautan berikut ini.: 
+Ada banyak penjelasan tentang tentang simbol ''5’ ke 3’'' dan ''3’ ke 5’'' ini. Sesuai topik yang kita bahas maka saya anggap yang paling cocok adalah penjelasan dari tautan berikut ini: 
 
 '''''[[What does 5' and 3' mean in DNA and RNA strands?|https://biology.stackexchange.com/a/15085]]'''''
 ''<blockquote>The 5’ and 3’ mean <b>"five prime"</b> and <b>"three prime"</b>, which indicate the carbon numbers in the DNA’s sugar backbone. The 5’ carbon has a phosphate group attached to it and the 3’ carbon a hydroxyl (-OH) group..</blockquote>''
@@ -428,7 +429,7 @@ Anda bisa ikuti dimana hasil akhir setelah semua kotak sudah terisi, kita bahkan
 | 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |  1 | 30 | 40 |
 +---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+----+----+----+
 ```
-Pada sistem ini kita dapatkan deret pertama diawali ''[[3|tiga (3)]]'' angka yaitu (2,60,40) dan deret kedua yaitu (1,30,40). 
+Pada sistem ini kita dapatkan deret pertama diawali ''[[3|tiga (3)]]'' angka yaitu (2,60,40) dan deret kedua yaitu (1,30,40).
 
 <br>Karena formasi satu siklus berakhir di angka ''[[19|sembilanbelas (19)]]'' maka filosofi dari ketiga angka pada deret kedua ini merupakan ''pecahan'' dari formasi utuh.
 
@@ -468,7 +469,7 @@ P(5, 7), (11, 13), (17, 19)
                    └── 1 + 3 + 9 = 13
                                     └── 1 + 3 = 4
 ```
-Jumlahnya '''''[[Attribute|139]]''''' cocok dengan angka [[Programming#pola|kunci pertama]]..
+Jumlahnya '''''[[Attribute|139]]''''' cocok dengan angka [[Programming#pola|kunci pertama]].
 
 Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
 Entah kebetulan atau tidak, ada korelasi dengan angka '''''[[2|dua (2)]]''''':
@@ -502,7 +503,7 @@ Ini ditunjukkan oleh ''[[interpolasi|https://id.wikipedia.org/wiki/Interpolasi_(
 Jumlahnya '''''[[Artifacts|248]]''''' cocok dengan angka [[Programming#node|kunci kedua]]..<br>
 
 Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
-Entah kebetulan atau tidak, ada korelasi dengan angka '''''[[4|empat (4)]]''''':  
+Entah kebetulan atau tidak, ada korelasi dengan angka '''''[[4|empat (4)]]''''':
 
 ''<blockquote><b>The number 4 multiplies itself trough the system as an [[Equilateral Triangles|https://en.wikipedia.org/wiki/Equilateral_triangle)]]</b>. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions (Red: illustrated by a triangle covering number <b>4</b>).</blockquote>''
 
@@ -528,7 +529,7 @@ Detilnya saya bahas [[Track#skema|terpisah]] terkait korelasi dari ''[[Artifacts
 '''''X<sub>1</sub> + .. + X<sub>7</sub> = 168'''''<br>
 '''''X<sub>8</sub> + .. + X<sub>13</sub> + X<sub>14</sub> + .. + X<sub>19</sub> = 618'''''
 
-Dari berbagai referensi tidak ada diketemukan hubungan khusus antara kedua angka ini. Namun kita dapat lihat bahwa ''akar digital'' nya sama yaitu ''[[6|enam (6)]]''. Jadi kita akan fokuskan kearah ini. 
+Dari berbagai referensi tidak ada diketemukan hubungan khusus antara kedua angka ini. Namun kita dapat lihat bahwa ''akar digital'' nya sama yaitu ''[[6|enam (6)]]''. Jadi kita akan fokuskan kearah ini.
 
 Kita sudah tahu bahwa angka ''[[6|enam (6)]]'' adalah angka dominasi bersifat hexagon. Angka ''[[19|sembilanbelas (19)]]'' adalah angka batas, jika dikalikan maka muncul angka kunci ''[[Method|114]]''.
 
@@ -543,11 +544,11 @@ Berikut ini kita bahas hubungan ''[[Method|114]]'' dan ''[[Track#konfigurasi|168
 
 Hubungan antara ''[[19|sembilanbelas (19)]]'' ke sistem formasi ''[[Method|114]]'' via bilangan ''[[24|duapuluhempat (24)]]'' dapat digambarkan seperti ''[[2|dua (2)]]'' segitiga yang berbentuk bintang dengan ''[[6|enam (6)]]'' sudut.
 
-Anda bisa ikuti bahwa penelusuran [[Method#konfigurasi|berikutnya]] akan sampai ke bentuk diagram berikut: 
+Anda bisa ikuti bahwa penelusuran [[Method#konfigurasi|berikutnya]] akan sampai ke bentuk diagram berikut:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72171549-ca325b00-3405-11ea-866f-633c6ddf2232.jpg width=300>|https://www.primesdemystified.com/magicmatrix.html]]
 
-Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah distribusi '''''π(89²) = 1000'''''. 
+Kontras dengan '''''π(1000)=168''''' maka diagram ini adalah distribusi '''''π(89²) = 1000'''''.
 
 Dimana  hubungan struktural {3,6,9} terungkap ketika elemen garis dari '''''empat (4) segitiga sama kaki''''' yang dibuat oleh ''[[Programming#model|dua (2)diagonal utama]]'' dijumlahkan ''akar digital'' nya:
 
@@ -587,7 +588,7 @@ Kita bahas korelasi ''[[Method#korelasi|formasi 1-1-4]]'' dengan ''[[Model|forma
 
 ''Akar digital'' dari angka kunci ''[[Model|285]]'' adalah sama dengan angka kunci ''[[Method|114]]'' yaitu ''[[6|enam (6)]]''.
 
-Dengan kata lain ''[[Model|formasi 2-8-5]]'' ini prinsipnya sebangun atau berpasangan dengan ''[[Method|formasi 1-1-4]]'' yaitu berupa ''[[matriks|https://www.primesdemystified.com/magicmatrix.html]]'' namun dalam arah yang berlawanan. 
+Dengan kata lain ''[[Model|formasi 2-8-5]]'' ini prinsipnya sebangun atau berpasangan dengan ''[[Method|formasi 1-1-4]]'' yaitu berupa ''[[matriks|https://www.primesdemystified.com/magicmatrix.html]]'' namun dalam arah yang berlawanan.
 
 Jadi identik seperti halnya ''Sistem DNA''. Jika ''[[Method|formasi 1-1-4]]'' dibangun dari ''[[27#node|Sistem 5’-3’]]'' maka ''[[Model|formasi 2-8-5]]'' adalah pasangannya berupa ''[[Programming#hirarki|Replikasi DNA]]'' yang dibangun dari ''[[29#node|Sistem 3’-5’]]''.
 
@@ -604,7 +605,7 @@ Karena berbentuk ''matriks'' maka formasi angka ''[[Method|114]]'' ke ''[[Model|
 114 x 2 + 57 = 285
 ```
 
-Hal ini bisa ditunjukkan secara sederhana dengan faktorisasi dari angka ''[[28|duapuluhdelapan (28)]]'' yang merupakan bilangan komposit ''[[multi faktor|https://en.wikipedia.org/wiki/28_(number)]]''. 
+Hal ini bisa ditunjukkan secara sederhana dengan faktorisasi dari angka ''[[28|duapuluhdelapan (28)]]'' yang merupakan bilangan komposit ''[[multi faktor|https://en.wikipedia.org/wiki/28_(number)]]''.
 
 Akar digital dari angka ''[[28|duapuluhdelapan (28)]]'' adalah angka ''[[1|satu (1)]]''. Jadi hampir mirip dengan angka batas ''[[19|sembilanbelas (19)]]''.
 
@@ -655,6 +656,7 @@ Angka Fibonacci yang terdekat dengan ''[[Track#konfigurasi|618]]'' adalah ''[[Tr
 ```
 
 <br>Dengan demikian ''formasi 1-6-8'' ke ''formasi 6-1-8'' mengikuti transformasi dari  ''[[7|angka 7]]'' ke formasi ''[[8|angka 8]]'' dan berujung di formasi hexagon dari ''[[6|angka 6]]'':
+
 ```
 786:Terms
 └── 7:Primes(142857)
@@ -662,7 +664,7 @@ Angka Fibonacci yang terdekat dengan ''[[Track#konfigurasi|618]]'' adalah ''[[Tr
         └── 6:Primes(124875)
 ```
 
-Pada sistem kita ini ''[[Artifacts|formasi 2-4-8]]'' dari angka ''[[Track#konfigurasi|168]]'' direpresentasikan oleh angka ''[[Track#konfigurasi|618]]''.  
+Pada sistem kita ini ''[[Artifacts|formasi 2-4-8]]'' dari angka ''[[Track#konfigurasi|168]]'' direpresentasikan oleh angka ''[[Track#konfigurasi|618]]''.
 
 Dalam semua siklus sesuai ''π(1000) = 168'' dan ''1000 = π(89²)'' maka sistem yang digunakan bukan berbasis ''[[10|sepuluh (10)]]'' ataupun ''[[100|seratus (100)]]'' melainkan ''[[Track#konfigurasi|seribu (1000)]]'' atau 10³.
 
@@ -718,7 +720,7 @@ Hal ini berkaitan dengan ''[[Track#skema|Duplikasi Genetik]]'' pada ''Sistem DNA
 
 [[Attribute#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/75610014-2f6e1700-5b40-11ea-97bb-0465b8f30b4a.png width=300]]
 
-Ini mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' yang akar digitalnya '''''[[4|empat (4)]]''''' merupakan formasi dari sistem dalam membentuk formasi di batas akhir yaitu ''[[19|sembilanbelas (19)]]''. 
+Ini mengindikasikan bahwa angka ''[[13|tigabelas (13)]]'' yang akar digitalnya '''''[[4|empat (4)]]''''' merupakan formasi dari sistem dalam membentuk formasi di batas akhir yaitu ''[[19|sembilanbelas (19)]]''.
 
 ''<blockquote>13 is <b>rather</b> the top right prime position it mirrors <b>18</b>, cascading out to the <b>left</b> and back around the system.</blockquote>''
 
@@ -762,6 +764,7 @@ Seperti angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembila
 1/299 » LCM (6,22) = 66
 299 = 13 x 23
 ```
+
 Algoritma ini dapat dijumpai pada ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yaitu struktur di dalam sel berupa deret molekul yang terdiri dari satu mo''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'' dan berbagai protein terkait yang merupakan informasi genetik.
 
 <br>Pada tahun 1955, [[Joe Hin Tjio|https://id.wikipedia.org/wiki/Joe_Hin_Tjio]], seorang ilmuwan Amerika kelahiran Indonesia berhasil membuktikan bahwa kromosom manusia terdiri dari ''[[23]]'' pasang, bukan 24 pasang yang diyakini para ahli genetika sejak lama.
@@ -784,6 +787,7 @@ Disini kita masukkan angka² kunci:
 13 » (2-4-8): 139 + 248 + 399 = 786
 19 » (1-5-7): 786 + 157 + 786 = 1729
 ```
+
 Jumlahnya persis '''''[[Programming#implementasi|1729]]'''''..<br>
 Angka yang kita diskusikan sejak awal..<br><br>
 
@@ -796,7 +800,7 @@ Dia berlaku identik seperti halnya '''''[[Programming#struktur|Sistem Dua (2) Ra
 
 Kesimpulannya angka yang paling utama untuk keseluruhan sistem itu adalah angka ''[[5|lima (5)]]''. Dialah yang berfungsi sebagai poros sentral dari roda sistem.
 
-Entah kebetulan atau tidak, Anda juga bisa lihat bahwa tidak ada angka kunci selain angka ''[[Trace|157]]'' yang mempunyai angka ''[[5|lima (5)]]'' di posisi tengah. 
+Entah kebetulan atau tidak, Anda juga bisa lihat bahwa tidak ada angka kunci selain angka ''[[Trace|157]]'' yang mempunyai angka ''[[5|lima (5)]]'' di posisi tengah.
 
 Karena angka ''[[5|lima (5)]]'' merupakan angka dari ''Replikasi Sistem DNA'' maka formasi angka ''[[Trace|157]]'' ini tidak lain adalah formasi dari: '''''[[Programming#konfigurasi|Replication Fork!]]'''''
 
@@ -817,7 +821,7 @@ True Primes:
 ```
 
 Anda sudah mengikuti bahwasanya begitu banyak korelasi dan algoritma yang dapat kita ungkap dengan hanya melakukan pembedahan terhadap angka 
-'''''[[Programming#implementasi|1729]]'''''. 
+'''''[[Programming#implementasi|1729]]'''''.
 
 Sebagian besar dari paparan ini bukan buah hasil dari pikiran saya melainkan kumpulan sana-sini dari apa yang sudah dipublikasikan di [[dunia internet]].
 
@@ -827,14 +831,14 @@ Sejauh yang saya explore ada beberapa acuan yang menggunakan keistimewaan bilang
 
 Kesimpulan saya akhirnya adalah bahwa masih banyak sifat khusus dari angka² ini yang belum ''[[Programming#Arsitektur|terpetakan]]''. Bahkan bisa jadi memang belum terungkap oleh para ilmuwan sekalipun.
 
-Namun setidaknya bisa kita jadikan ''[[Programming#implementasi|dasar pemrograman]]'' kedalam [[Bagan|bagan data]] dan [[Diagram|diagram]]. 
+Namun setidaknya bisa kita jadikan ''[[Programming#implementasi|dasar pemrograman]]'' kedalam [[Bagan|bagan data]] dan [[Diagram|diagram]].
 
 ===Target===
 * [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
 
 Sekarang kita tahu bahwa bilangan prima memiliki sifat yang sangat istimewa membuatnya sempurna untuk suatu penggunaan sekaligus juga relevan dalam segi tertentu.
 
-<br>Hal yang penting untuk menjadi catatan adalah bahwasanya komputer itu juga seperti halnya kita sendiri, dia sampai kapanpun akan berbatas. 
+<br>Hal yang penting untuk menjadi catatan adalah bahwasanya komputer itu juga seperti halnya kita sendiri, dia sampai kapanpun akan berbatas.
 
 Contoh sederhana saja misanya kita ingin tahu berapa akar dari bilangan ''[[2|dua (2)]]'':
 
@@ -844,7 +848,7 @@ Pengujian yang sudah dilakukan adalah seperti ini:
 
 [[2|<img src=https://user-images.githubusercontent.com/36441664/73057664-ab7f9a00-3ec4-11ea-9ed2-374039005aee.png>]]
 
-Hal ini memberikan kesimpulan bahwa secanggih apapun suatu komputer yang sudah dan akan dibuat oleh manusia maka dia pasti dibatasi. 
+Hal ini memberikan kesimpulan bahwa secanggih apapun suatu komputer yang sudah dan akan dibuat oleh manusia maka dia pasti dibatasi.
 
 Ada titik² tertentu dimana suatu proses perhitungan atau [[Programming#implementasi|proses pemrograman]] tidak akan pernah bisa selesai jika tidak dilakukan pembatasan yang disepakati bersama.
 
@@ -853,7 +857,7 @@ Ada titik² tertentu dimana suatu proses perhitungan atau [[Programming#implemen
 
 Berdasarkan [[Programming#skema|skema]] dari [[Programming#pola|pola]] dan [[Programming#node|node]] seperti yang diuraikan di atas berikut ini kita bahas tentang ''kaidah'' dalam [[Programming#implementasi|proses pemrograman]] dilihat dari segi [[Programming#logics|logics]] dan [[Programming#pattern|patternnya]].
 
-<br>Yang dimaksud dengan ''kaidah'' dalam project ini adalah [[Programming#penelusuran|susunan instruksi]] yang diuraikan dari yang kita pakai untuk menyusun ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''. 
+<br>Yang dimaksud dengan ''kaidah'' dalam project ini adalah [[Programming#penelusuran|susunan instruksi]] yang diuraikan dari yang kita pakai untuk menyusun ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''.
 
 [[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/72535094-8d091580-38aa-11ea-88dc-f16aa199f0fb.png width=250>]]
 
@@ -865,19 +869,19 @@ Salah satu contoh bagaimana ''algoritma'' dari angka ''[[Programming#implementas
 1729th Euleur: 0719425863
 left « 0-7-1-9-4-2-5-8-6-3 » right
 
-168 = 8 « 6 « 1 (left) 
-289 = 2 » 8 » 9 (right) 
-329 = 9 « 2 « 3 (left) 
+168 = 8 « 6 « 1 (left)
+289 = 2 » 8 » 9 (right)
+329 = 9 « 2 « 3 (left)
 ----- +
-786 = 7 » 8 » 6 (right) 
-157 = 1 » 5 » 7 (right) 
-786 = 7 » 8 » 6 (right) 
+786 = 7 » 8 » 6 (right)
+157 = 1 » 5 » 7 (right)
+786 = 7 » 8 » 6 (right)
 ----- +
 1729 = 9 « 2 « 7 « 1 (left)
 
 if (0 or 4) exist then quit
 else if flow == left then quit
-else do something.. 
+else do something..
 ```
 
 Algoritma ini bisa ditemukan pada [[Algoritma Needleman–Wunsch|https://en.wikipedia.org/wiki/Needleman%E2%80%93Wunsch_algorithm]] yang digunakan untuk Mengidentifikasi Mutasi pada Sekuen DNA.
@@ -895,7 +899,7 @@ Sebagai contoh, ''[[Git Database API|https://developer.github.com/v3/git/]]'' me
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74588636-cd39f000-5030-11ea-80d4-dcbb4db193e8.png>|https://developer.github.com/v3/git/]]
 
-Selain itu Anda bisa explore fitur lainnya termasuk mengintegrasikan project Anda dengan ''[[Artifacts]]'' via ''[[GitHub Actions]]'' sehingga memungkinkan Anda untuk mengelola project secara keseluruhan menggunakan ''[[GitHub-API]]''. 
+Selain itu Anda bisa explore fitur lainnya termasuk mengintegrasikan project Anda dengan ''[[Artifacts]]'' via ''[[GitHub Actions]]'' sehingga memungkinkan Anda untuk mengelola project secara keseluruhan menggunakan ''[[GitHub-API]]''.
 
 Sekalipun data yang digunakan bersifat pribadi Anda dapat menggunakan ''[[token OAuth|https://developer.github.com/v3/auth/]]'' untuk mengautentikasi ke API GitHub. ''Token OAuth'' termasuk token akses pribadi dan memungkinkan pengguna untuk mencabut akses kapan saja.
 
@@ -917,11 +921,11 @@ Dengan penetapan pada ''[[Programming#identifikasi|Identifikasi]]'' maka kita ak
 
 [[Diagram#akurasi|<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>]]
 
-Dengan demikian bukan hanya akan didapatkan suatu harmonisasi sempurna melainkan juga tidak tertutup kemungkinannya untuk membentuk suatu ''[[Project-Online|kecerdasan]]'' yang bisa mengatur atau bahkan ''[[Tree#penelusuran|menelusuri]]'' dan mengungkap hal yang baru yang belum pernah ditemukan. 
+Dengan demikian bukan hanya akan didapatkan suatu harmonisasi sempurna melainkan juga tidak tertutup kemungkinannya untuk membentuk suatu ''[[Project-Online|kecerdasan]]'' yang bisa mengatur atau bahkan ''[[Tree#penelusuran|menelusuri]]'' dan mengungkap hal yang baru yang belum pernah ditemukan.
 
 Bagaimanapun kecerdasan otak manusia walaupun dibantu mesin sekalipun tidak akan pernah melampaui kecerdasan alamiah dari angka².
 
-Analisa manusia bisa salah, mesin bisa ''error'' tapi tidak dengan angka. Karena kalau dia bisa salah maka alam ini sudah pasti ''keos'' semenjak awal. 
+Analisa manusia bisa salah, mesin bisa ''error'' tapi tidak dengan angka. Karena kalau dia bisa salah maka alam ini sudah pasti ''keos'' semenjak awal.
 
 Dari konsep ''[[Programming#implementasi|implementasi kecerdasan]]'' inilah maka project ini lahir. 
 
@@ -946,7 +950,7 @@ Jika ''[[2|dua (2)]]'' dijumlahkan dengan ''[[17|tujuhbelas (17)]]'' muncul angk
 19 » (1-5-7): 786 + 157 + 786 = 1729 (19 - 13 = 6 layers)
 ```
 
-Kita sudah bahas bahwa ''[[fenomena 3-6-9|https://www.google.com/search?q=tesla+369&tbm=isch]]'' secara implisit [[Programming#regenerasi|terintegrasi]] dalam ''[[Programming#pola|formasi-1729]]''. 
+Kita sudah bahas bahwa ''[[fenomena 3-6-9|https://www.google.com/search?q=tesla+369&tbm=isch]]'' secara implisit [[Programming#regenerasi|terintegrasi]] dalam ''[[Programming#pola|formasi-1729]]''.
 
 Jadi jika saya boleh merevisi sebuah pernyataan yang sekian lama menjadi ''[[12#khusus|kalimat misteri]]'' buat sebagian orang maka saya akan menyatakan seperti ini:
 
@@ -971,7 +975,7 @@ Twin Primes:
 ====Assessment====
 * [[Greatest Common Factor|https://www.mathsisfun.com/greatest-common-factor.html]]
 
-Dalam menetapkan [[bagan]] yang menjadi patokan maka perlu kita telusuri ''akar digital'' dari sistem yang akan kita buat. 
+Dalam menetapkan [[bagan]] yang menjadi patokan maka perlu kita telusuri ''akar digital'' dari sistem yang akan kita buat.
 
 ```
 1729
@@ -1002,13 +1006,13 @@ Kita lanjutkan ''akar digital'' sampai ke bilangan paling dasar.
 
 [[Programming#proses|<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>]]
 
-Terlihat bahwa angka ''1, 4, dan 7'' merupakan akar paling dasar. 
+Terlihat bahwa angka ''1, 4, dan 7'' merupakan akar paling dasar.
 
 Karena dominasinya di angka ''[[1|satu (1)]]'' dan ''[[4|empat (4)]]'' maka ''[[Method|114]]'' adalah angka dasar paling dominan untuk basis [[Programming#susunan|Susunan]].
 
-Realisasinya kita lakukan dengan ''[[Programming#implementasi|Proses Mapping]]'' sesuai ''[[Programming#proses|formasi 1-1-4]]'' yaitu: ''6 + 48 + 60 = 114''. 
+Realisasinya kita lakukan dengan ''[[Programming#implementasi|Proses Mapping]]'' sesuai ''[[Programming#proses|formasi 1-1-4]]'' yaitu: ''6 + 48 + 60 = 114''.
 
-Konsekuensinya semua angka² dibawah ''[[Method|114]]'' adalah juga merupakan angka kunci, untuk mereka kita buat halaman tersendiri. 
+Konsekuensinya semua angka² dibawah ''[[Method|114]]'' adalah juga merupakan angka kunci, untuk mereka kita buat halaman tersendiri.
 
 Untuk angka² lainnya kita atur seperti berikut:
 
@@ -1030,7 +1034,7 @@ Berikutnya kita akan telusuri untuk mengetahui bila konfigurasi istimewa pada bi
 6 Primes: (5, 7), (11, 13), (17, 19)
 ```
 
-Seperti mungkin sudah Anda duga bahwa dari ''[[Programming#table-of-contents|sejak mula]]'' masih begitu banyak yang belum ''[[Programming#Arsitektur|terpetakan]]'' dari ''[[Programming#skema|skema]]'' angka² istimewa ini. Dengan demikian tentunya uraian dari ''[[Programming#konsep|konsep]]'' dan perolehan ''[[Programming#realisasi|hasil akhir]]'' yang didapat bisa jadi benar bisa juga salah. 
+Seperti mungkin sudah Anda duga bahwa dari ''[[Programming#table-of-contents|sejak mula]]'' masih begitu banyak yang belum ''[[Programming#Arsitektur|terpetakan]]'' dari ''[[Programming#skema|skema]]'' angka² istimewa ini. Dengan demikian tentunya uraian dari ''[[Programming#konsep|konsep]]'' dan perolehan ''[[Programming#realisasi|hasil akhir]]'' yang didapat bisa jadi benar bisa juga salah.
 
 Perlu dicatat bahwa:
 # Dari sekian ''[[Programming#konfigurasi|konfigurasi]]'' yang ''[[Programming#struktur|dikumpulkan]]'' banyak analisa dan perhitungan komputer yang dipublikasikan oleh para ilmuwan yang bisa juga tidak tepat. Salah satu contohnya adalah tentang jumlah pasangan ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' manusia yang semula diyakini para ilmuwan sebanyak ''[[24]]'' yang ternyata butuh waktu sekian lama untuk kemudian ''[[Programming#regenerasi|terkoreksi]]'' bahwa sebenarnya adalah ''[[23]]''.
@@ -1070,7 +1074,7 @@ Anda bisa ikuti bahwa penempatan [[Artifacts#Pemrograman|berikutnya]] akan sampa
 ====Implementasi====
 * [[Numbers from 1 to 1729 Written in Terms of 1729-1729|https://www.researchgate.net/publication/316997853_Numbers_from_1_to_1729_Written_in_Terms_of_1729-1729]]
 
-Yang sedang Anda baca ini adalah sub ''[[Artifacts#pemrograman|3:4:9 --- Implementasi]]'' membahas pemetaan atau mapping dari ''[[Programming#pola|formasi 1729]]'' secara keseluruhan. 
+Yang sedang Anda baca ini adalah sub ''[[Artifacts#pemrograman|3:4:9 --- Implementasi]]'' membahas pemetaan atau mapping dari ''[[Programming#pola|formasi 1729]]'' secara keseluruhan.
 
 <br>Sesuai dengan ''[[Programming#regenerasi|formasi 6-48-60]]'' maka output dari sub ini adalah berupa sebuah '''''Tabulasi 6 x 10 (60)''''' yang terintegrasi via ''48 bobot'' dari [[Programming#table-of-contents|rangkaian paparan]].
 
@@ -1081,7 +1085,7 @@ Anda sudah berada di bagian akhir dari ''[[Home|pemaparan]]'' yang panjang ini. 
 Kata akhirnya saya hanya bisa menyimpulkan bahwa alam ini mengikuti suatu kaidah yang sudah ditentukan. 
 
 Kita tidak perlu repot klaim sesuatu.<br>
-Cukup mensyukuri apa yang ada pada kita. 
+Cukup mensyukuri apa yang ada pada kita.
 
 Sekian.
 
