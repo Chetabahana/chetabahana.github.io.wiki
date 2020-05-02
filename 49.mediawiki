@@ -13,24 +13,33 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 49|https://en
 * 49 adalah kotak pertama di mana digitnya adalah kotak. Dalam hal ini 4 dan 9 adalah kotak.
 * Fraksi 1/49 adalah desimal berulang dengan periode 42:1/49 = 0. 0204081632 6530612244 8979591836 7346938775 51 (42 digit repeat)
 * Ada 42 (perhatikan bahwa angka ini adalah periode) bilangan bulat positif yang kurang dari 49 dan coprime menjadi 49. Mengalikan 020408163265306122448979591836734693877551 dengan masing-masing bilangan bulat ini menghasilkan permutasi siklik dari nomor asli:
-:: 020408163265306122448979591836734693877551 × 2 = 040816326530612244897959183673469387755102<br>020408163265306122448979591836734693877551 × 3 = 061224489795918367346938775510204081632653<br>020408163265306122448979591836734693877551 × 4 = 081632653061224489795918367346938775510204<br>...
-* Nomor berulang dapat diperoleh dari 02 dan pengulangan ganda ditempatkan di dua tempat di sebelah kanan:
-:: 02
-:::   04
-::::   08
-:::::      16
-::::::        32
-:::::::          64
-::::::::           128
-:::::::::             256
-::::::::::               512
-:::::::::::                1024
-::::::::::::                  2048
-:: + ...
-:: ----------------------
-:: 020408163265306122448979591836734693877551<br> ... <br>0204081632 ...
-</blockquote>
 
+```
+020408163265306122448979591836734693877551 × 2 = 040816326530612244897959183673469387755102
+020408163265306122448979591836734693877551 × 3 = 061224489795918367346938775510204081632653
+020408163265306122448979591836734693877551 × 4 = 081632653061224489795918367346938775510204
+...
+```
+
+* Nomor berulang dapat diperoleh dari 02 dan pengulangan ganda ditempatkan di dua tempat di sebelah kanan:
+
+```
+ 02
+   04
+     08
+       16
+         32
+           64
+            128
+              256
+               512
+                1024
+                  2048
+ + ...
+----------------------
+020408163265306122448979591836734693877551
+```
+</blockquote>
 
 ===Pola===
 ====Umum====
