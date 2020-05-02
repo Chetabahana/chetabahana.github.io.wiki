@@ -23,10 +23,6 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 18|https://en
 </blockquote>
 
 ===Pola===
-```
-3 + 6 + 9 = 18
-33 + 66 + 99 = 198 = 11 x 18
-```
 
 Berdasarkan [[Attribute#node|formasi dasar]] maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal|Sub 2:4:9 Eksternal]]'':
 
@@ -125,6 +121,11 @@ Note:
 Total = 9 pairs {3,6,9}
 ```
 ====Umum====
+```
+5 + 6 + 7 = 18
+5² + 6² + 7² = 110
+```
+
 ```ruby
 
    a |  a² |
@@ -136,8 +137,13 @@ Total = 9 pairs {3,6,9}
    7 |  49 | 110
 +----+-----+----
   18 | 110 |
+```
 
 ```
+3 + 6 + 9 = 18
+33 + 66 + 99 = 11 x 18
+```
+
 ====Khusus====
 ===Form===
 ====Frame====
