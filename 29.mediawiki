@@ -179,18 +179,6 @@ Formasi ini berikutnya akan kita pakai dalam memilih faktor lainnya sekaligus me
 
 ====Umum====
 
-
-'''''[[7|tujuh (7)]]'''''
-
-Dengan demikian formasi dari tabulasi ini tidak lain adalah distribusi dari ''[[29#pola|7:P(142857)]]''.
-
-```
-7P:(142857)
-1421 = 14 & 21
-14 x 2 = 21 + 7 = 28
-28 x 2 + 1 = 28 + 29 = 57
-```
-
 Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya ''[[29|duapuluh sembilan (29)]]''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
 
 [[Programming#hirarki|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
@@ -221,6 +209,18 @@ Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'',
 Replicants:
 7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
 ```
+
+Formasi dari tabulasi ini tidak lain adalah distribusi angka '''''[[7|tujuh (7)]]'''''
+pada formasi distribusi bilangan prima ''[[29#pola|7:P(142857)]]''.
+
+```
+7P:(142857)
+1421 = 14 & 21
+14 x 2 = 21 + 7 = 28
+28 x 2 + 1 = 28 + 29 = 57
+```
+
+Dengan demikian peran dari angka ini terkait dengan ''[[29#form|29 Faktor Replikasi]]'' adalah merupakan hirarki dari ''[[Programming#hirarki|skema replikasi]]'' yang membentuk struktur dari keseluruhan sistem:
 
 ```
   Sub    i    f   
@@ -285,8 +285,6 @@ Replicants:
 -------+----+----
 *3:4:9 | 30 | -  
 ```
-
-Dengan demikian peran dari angka ini terkait dengan ''[[29#form|29 Faktor Replikasi]]'' adalah merupakan hirarki dari ''[[Programming#hirarki|skema replikasi]]'' yang membentuk struktur dari keseluruhan sistem:
 
 ====Khusus====
 
