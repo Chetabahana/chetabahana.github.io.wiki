@@ -80,7 +80,7 @@ Total = 9 pairs {3,6,9}
 
 Perhatikan bahwa angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' ketiganya mempunyai karakter yang berdiri sendiri. Pada kelompok pertama karakter ini ada di faktor nya sedangkan pada kelompok kedua ada di index nya.
 
-Sifat ini tidak nampak pada kelompok ketiga, namun jika kita jumlahkan faktor replikasi dari selain ketiga angka tersebut maka akan terlihat seperti ini:
+Sifat ini tidak nampak pada kelompok ketiga, namun jika kita ambil replikasi dari index dan faktor selain dari ketiga angka tersebut dengan dimulai pada titik tengah maka akan muncul urutan {5x, 2x, 6x dan 6x}, yang jika dijumlahkan akan seperti ini:
 
 ```
 5x + 2x = 7x
@@ -88,7 +88,10 @@ Sifat ini tidak nampak pada kelompok ketiga, namun jika kita jumlahkan faktor re
 13x + 6x = 19x
 ```
 
-Dengan demikian konfigurasi ini tidak lain adalah refleksi dari [[Programming#scope|formasi-1729]].
+Dengan demikian konfigurasi ini tidak lain adalah refleksi dari [[Programming#arsitektur|formasi-1729]].
+
+[[Programming#arsitektur|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
 ====Umum====
 ====Khusus====
 ===Form===
