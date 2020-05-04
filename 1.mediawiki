@@ -77,6 +77,18 @@ Note:
 ‹ & › = 5 pairs {-}
 Total = 9 pairs {3,6,9}
 ```
+
+Perhatikan bahwa angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' ktiganya mempunyai karakter yang berdiri sendiri. Pada kelompok pertama karakter ini ada di faktor nya sedangkan pada kelompok kedua ada di index nya.
+
+Sifat ini tidak nampak pada kelompok ketiga, namun jika kita jumlahkan faktor replikasi dari selain ketiga angka tersebut maka akan terlihat seperti ini:
+
+```
+5x + 2x = 7x
+7x + 6x = 13x
+13x + 6x = 19x
+```
+
+Dengan demikian konfigurasi ini tidak lain adalah refleksi dari [[Programming#scope|formasi-1729]].
 ====Umum====
 ====Khusus====
 ===Form===
