@@ -886,7 +886,7 @@ Sebagai contoh, ''[[Git Database API|https://developer.github.com/v3/git/]]'' me
 
 Anda bisa explore fitur² lainnya termasuk mengintegrasikan project Anda dengan ''[[Artifacts]]'' lewat ''[[GitHub Actions]]'' sehingga memungkinkan Anda mengelola project secara keseluruhan via ''[[GitHub-API]]''.
 
-Sekalipun data yang digunakan bersifat pribadi Anda dapat menggunakan ''[[token OAuth|https://developer.github.com/v3/auth/]]'' untuk mengautentikasi ke API GitHub. ''Token OAuth'' termasuk token akses pribadi dan memungkinkan pengguna untuk mencabut akses kapan saja.
+Sekalipun data yang digunakan bersifat pribadi Anda dapat menggunakan ''[[token OAuth|https://developer.github.com/v3/auth/]]'' untuk mengautentikasi ke API GitHub. ''Token OAuth'' termasuk token akses pribadi dan aksesnya dapat dicabut kapan saja.
 
 ```
 curl --request POST \
