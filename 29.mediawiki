@@ -2320,9 +2320,9 @@ Jika kita ambil ''{13:9}'' sebagai koordinat awal maka akan terjadi dalam ''[[6|
       --|--|-----» 7:4|  1  |  30 |  40 | 200 | 271 (13) --›    | 5x   |
         |  |          +-----+-----+-----+-----+                 |      |
          --|---› 8,9:5|  1  |  30 | 200 | 231 (14,15) ---------›       |
-168        |          +-----+-----+-----+-----+-----+                  |
- |          ----› 10:6| 20  |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6x
-  --------------------+-----+-----+-----+-----+-----+                  |
+289        |          +-----+-----+-----+-----+-----+                  |
+  |          ----› 10:6| 20  |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6x
+   -------------------+-----+-----+-----+-----+-----+                  |
      78 --------› 11:7|  5  |   9 |  14 (20) --------› Δ               |
      |                +-----+-----+-----+                              |
      |  86 ‹----- 12:8|  9  |  60 |  40 | 109 (26) «------------       |
@@ -2332,9 +2332,9 @@ Jika kita ambil ''{13:9}'' sebagai koordinat awal maka akan terjadi dalam ''[[6|
      |  |   ---› 14:10|  9  |  60 |  40 | 109 (28) -------------       |
      |  |             +-----+-----+-----+                              |
      |   ---› 15,18:11|  1  |  30 |  40 | 71 (29,30,31,32) ------------
-289  |                +-----+-----+-----+
-  |   ‹--------- 19:12| 60  |  10 | 70 (36) ‹--------------------- Φ
-   -------------------+-----+-----+ 
+168  |                +-----+-----+-----+
+ |    ‹--------- 19:12| 60  |  10 | 70 (36) ‹--------------------- Φ
+  --------------------+-----+-----+ 
     786 ‹------- 20:13| 90  |  90 (38) ‹-------------- Δ
      |                +-----+-----+   
      | 618 ‹- 21,22:14| 40  |   8 |  48 (40,41) ‹---------------------- 
@@ -2353,6 +2353,14 @@ Note:
 ‹ & › = 5 pairs {-}
 Total = 9 pairs {3,6,9}
 ```
+
+Dapat kita lihat bahwa konfigurasi ini dibangun dari sepasang angka ''[[6|enam (6)]]'' yang masing² mengambil ''[[11|sebelas  (11)]]'' index secara dominan dan pada ''[[7|tujuh (7)]]'' index sisanya sebagai sentral. Merujuk '''''[[12#khusus|peta composite dan prime]]''''' hal ini tercermin pada kalimat² berikut:
+
+<blockquote>
+* The number <b>6</b> multiplies itself trough the system as a straight line. It bounces back and forth between 6 and 12 ''(Red: illustrated by a [[straight line|https://en.wikipedia.org/wiki/Line_(geometry)]])''.
+* <b>7</b> is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise ''(Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])''.
+* <b>11</b> is the top left prime position it cascades out to the left and circles back around the system ''(Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]])''.
+</blockquote>
 
 Dengan demikian angka kunci dari faktor replikasi ini ada pada ''[[2|dua (2)]]'' baris akhir yaitu pada angka ''[[17|tujuhbelas (17)]]'' sebagai urutan index dan angka ''[[29|duapuluh sembilan (29)]]'' sebagai total index. Jika digabung akan muncul angka ''1729'' sebagai formasi sistem yaitu ''[[Programming#implementasi|formasi-1729]]''.
 
