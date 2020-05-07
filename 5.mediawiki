@@ -4,6 +4,31 @@ __TOC__
 
 ==Skema==
 
+
+Angka ''[[5|lima (5)]]'' adalah pasangan bilangan prima kembar dari ''[[7|tujuh (7)]]''. Namun seperti yang sudah sempat dibahas, dia juga berpasangan dengan angka ''[[3|tiga (3)]]''. 
+
+```
+True Twin Primes:
+(3,5), (5,7), (11,13), (17,19)
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
+
+Jadi dia adalah satu²nya angka yang berpasangan dengan ''[[2|dua (2)]]'' bilangan kembar lainnya yaitu ''[[3|tiga (3)]]'' dan ''[[7|tujuh (7)]]'' dimana angka ''[[7|tujuh (7)]]'' sendiri adalah representasi bilangan prima tak berbatas. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73946420-7cd3db80-4928-11ea-8cdf-1859c18a6c94.png width=300>|https://en.wikipedia.org/wiki/Twin_prime]]
+
+Uniknya angka ''[[5|lima (5)]]'' lebih dekat di kehidupan kita dibandingkan dengan ''[[6|enam (6)]]'' dan ''[[7|tujuh (7)]]''. Perhatikan bahwa jumlah jari itu ada ''[[5|lima (5)]]'' dimana masing² jari mempunyai karakter sendiri. Tidak homogen seperti halnya formasi ''[[Programming#skema|hexagonal]]'' yang dibangun dari angka ''[[6|enam (6)]]''
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72318572-34315580-36cf-11ea-8de4-28e63d174cba.jpg width=300>|http://www.earth360.com/math-naturesnumbers.html]]
+
+Dia juga yang membangun angka² berbasis 10 sebagai dasar semua bilangan yang dipakai manusia karena jumlah jari di kedua tangan ada ''[[10|sepuluh (10)]]''. Angka ''[[1|satu (1)]]'' dan ''[[0|nol (0)]]'' dari ''[[10|angka 10]]'' ini jugalah yang dipakai dalam ''[[sistem biner|https://id.wikipedia.org/wiki/Sistem_bilangan_biner]]'' untuk komunikasi ''[[Dunia-Internet#bit-dan-byte|dunia internet]]''.
+
+Bisa Anda bayangkan bila jumlah jari itu ada ''[[3|tiga (3)]]'' atau ''[[4|empat (4)]]'' atau ''[[6|enam (6)]]'' atau ''[[7|tujuh (7)]]'', tentu semua yang sudah kita bahas akan lain lagi ceritanya. 
+
+Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini boleh dikatakan sebagai patokan yang paling rumit. Itu sebabnya saya [[Programming#implementasi|tempatkan]] setelah ke ''[[5|lima (5)]]'' angka lainnya dibahas.
+
+
 Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 5|https://en.wikipedia.org/wiki/5_(number)]]'' menurut wikipedia:
 <blockquote>
 * 5 (lima) adalah bilangan alami yang mengikuti 4 dan sebelumnya 6 , dan merupakan bilangan prima . Ini telah mencapai signifikansi sepanjang sejarah sebagian karena manusia pada umumnya memiliki lima digit di setiap tangan.
@@ -32,30 +57,6 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 5|https://en.
 Secara geometri proses yang diuraikan di atas berujung di angka ''[[5|lima (5)]]''. Hal ini ini dapat diilustrasikan seperti berikut: 
 
 [[5|<img src=https://user-images.githubusercontent.com/36441664/73968735-bcacba00-494c-11ea-9933-916709044393.png>]]
-
-Angka ''[[5|lima (5)]]'' yang tersisa ini adalah pasangan bilangan prima kembar dari ''[[7|tujuh (7)]]''. Namun seperti yang sudah sempat dibahas, dia juga berpasangan dengan angka ''[[3|tiga (3)]]''. 
-
-```
-True Twin Primes:
-(3,5), (5,7), (11,13), (17,19)
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73022598-7c354280-3e5c-11ea-89b3-cdb7a221392a.png width=300>|https://www.quora.com/What-is-your-next-number-in-this-sequence-3-7-13-19]]
-
-Jadi dia adalah satu²nya angka yang berpasangan dengan ''[[2|dua (2)]]'' bilangan kembar lainnya yaitu ''[[3|tiga (3)]]'' dan ''[[7|tujuh (7)]]'' dimana angka ''[[7|tujuh (7)]]'' sendiri adalah representasi bilangan prima tak berbatas. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73946420-7cd3db80-4928-11ea-8cdf-1859c18a6c94.png width=300>|https://en.wikipedia.org/wiki/Twin_prime]]
-
-Uniknya angka ''[[5|lima (5)]]'' lebih dekat di kehidupan kita dibandingkan dengan ''[[6|enam (6)]]'' dan ''[[7|tujuh (7)]]''. Perhatikan bahwa jumlah jari itu ada ''[[5|lima (5)]]'' dimana masing² jari mempunyai karakter sendiri. Tidak homogen seperti halnya formasi ''[[Programming#skema|hexagonal]]'' yang dibangun dari angka ''[[6|enam (6)]]''
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72318572-34315580-36cf-11ea-8de4-28e63d174cba.jpg width=300>|http://www.earth360.com/math-naturesnumbers.html]]
-
-Dia juga yang membangun angka² berbasis 10 sebagai dasar semua bilangan yang dipakai manusia karena jumlah jari di kedua tangan ada ''[[10|sepuluh (10)]]''. Angka ''[[1|satu (1)]]'' dan ''[[0|nol (0)]]'' dari ''[[10|angka 10]]'' ini jugalah yang dipakai dalam ''[[sistem biner|https://id.wikipedia.org/wiki/Sistem_bilangan_biner]]'' untuk komunikasi ''[[Dunia-Internet#bit-dan-byte|dunia internet]]''.
-
-Bisa Anda bayangkan bila jumlah jari itu ada ''[[3|tiga (3)]]'' atau ''[[4|empat (4)]]'' atau ''[[6|enam (6)]]'' atau ''[[7|tujuh (7)]]'', tentu semua yang sudah kita bahas akan lain lagi ceritanya. 
-
-Jadi dari ke ''[[6|enam (6)]]'' bilangan patokan, angka ''[[5|lima (5)]]'' ini boleh dikatakan sebagai patokan yang paling rumit. Itu sebabnya saya [[Programming#implementasi|tempatkan]] setelah ke ''[[5|lima (5)]]'' angka lainnya dibahas.
-
 
 
 ====Umum====
