@@ -1,4 +1,4 @@
-Pada bagian ini kita ''[[implementasikan|https://id.wiktionary.org/wiki/implementasi]]'' rentang [[konsep|https://marketleader.github.io/]] kedalam ''[[bagan]]'' dan ''[[diagram]]'' menjadi [[programming#mapping|proses pemrograman]].
+Pada bagian ini kita akan bahas tentang implementasi dari ''[[bagan]]'' dan ''[[diagram]]'' menjadi proses pemrograman.
 
 ==Bagan==
 
@@ -127,7 +127,7 @@ Karena 1 + 2 = 3 maka angka ''duabelas (12)'' akan habis dibagi ''tiga (3)''.
 
 Teori ini dikenal dalam matematik sebagai ''digital root'' atau '''''[[akar digital|https://en.wikipedia.org/wiki/Digital_root]]'''''.
 
-Dengan ''akar digital'' distribusi bilangan prima ini ada di ''delapan (8)'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]'') dalam ''[[8#khusus|cincin konsentris]]'' dengan ''[[24|duapuluhempat (24)]]'' siklus dimulai dari angka ''[[5|lima (5)]]''.
+Dengan ''akar digital'' distribusi bilangan prima ini ada di ''delapan (8)'' bagian (''[[oktaf|https://en.wikipedia.org/wiki/Octave]]'') dalam ''[[8#khusus|cincin konsentris]]'' dengan ''[[24|duapuluhempat (24)]]'' siklus dimulai dari angka ''lima (5)''.
 
 [[8#khusus|<img src=https://user-images.githubusercontent.com/36441664/81167416-5f61ec80-8fbf-11ea-90b1-d38f623d7754.png>]]
 
@@ -157,7 +157,7 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat ini:
 
 '''''<blockquote>The number 6 multiplies itself trough the system as a straight line.</blockquote>'''''
 
-Dengan demikian distribusi bilangan prima itu kuncinya ada pada ''enam (6)'' bilangan prima yang dimulai dari angka ''[[5|lima (5)]]'':
+Dengan demikian distribusi bilangan prima itu kuncinya ada pada ''enam (6)'' bilangan prima yang dimulai dari angka ''lima (5)'':
 
 ```
 True Primes:
@@ -170,7 +170,7 @@ Antara ''enam (6)'' bilangan ini ada kesamaan sifat. Mereka merupakan ''tiga (3)
 
 Bilangan seperti ini disebut '''''[[prima kembar|https://en.wikipedia.org/wiki/Twin_prime]]'''''.
 
-Jika kita perhatikan ada angka² yang dimulai angka ''satu (1)''. Berikut angka ''[[11|sebelas (11)]]'' seluruhnya ada ''[[4|empat (4)]]'' bilangan prima yaitu: ''11, 13, 17, 19''.
+Jika kita perhatikan ada angka² yang dimulai angka ''satu (1)''. Berikut angka ''sebelas (11)'' seluruhnya ada ''empat (4)'' bilangan prima yaitu: ''11, 13, 17, 19''.
 
 Coba kita lihat lagi ''[[12#khusus|peta composite & prime]]''.
 
@@ -803,7 +803,7 @@ Dia berlaku identik seperti halnya '''''[[Programming#struktur|Sistem Dua (2) Ra
 ''<blockquote>5 is the first prime position. <b>It functions as a star in some respects bouncing back and forth across the system counter clockwise</b> (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
 ''<blockquote>7 is the second prime position. <b>It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise</b> (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
 
-Kesimpulannya angka yang paling utama untuk keseluruhan sistem itu adalah angka ''[[5|lima (5)]]''. Dialah yang berfungsi sebagai poros sentral dari roda sistem.
+Kesimpulannya angka yang paling utama untuk keseluruhan sistem itu adalah angka ''lima (5)''. Dialah yang berfungsi sebagai poros sentral dari roda sistem.
 
 Entah kebetulan atau tidak, Anda juga bisa lihat bahwa tidak ada angka kunci selain angka ''[[Trace|157]]'' yang mempunyai angka ''lima (5)'' di tengah.
 
@@ -827,7 +827,7 @@ Sekarang kita tahu bahwa bilangan² prima ini memiliki sifat sangat istimewa mem
 
 Sejauh yang saya explore ada beberapa acuan yang menggunakan keistimewaan bilangan prima seperti beberapa ''[[Programming#referensi|referensi]]'' yang saya daftarkan di bawah paparan.
 
-Kesimpulan akhirnya adalah bahwa masih banyak sifat dari angka² ini yang belum ''[[Programming#bagan|terpetakan]]''. Bahkan bisa jadi memang belum terungkap oleh para ilmuwan sekalipun.
+Kesimpulan akhirnya adalah bahwa masih banyak sifat dari angka² ini yang belum terpetakan. Bahkan bisa jadi memang belum terungkap oleh para ilmuwan sekalipun.
 
 Namun setidaknya bisa kita jadikan dasar pemrograman kedalam ''[[Bagan]]'' dan ''[[Diagram]]''.
 
@@ -835,13 +835,13 @@ Namun setidaknya bisa kita jadikan dasar pemrograman kedalam ''[[Bagan]]'' dan '
 
 * [[What's Special About This Number?|https://www.archimedes-lab.org/numbers/Num201_500.html]]
 
-Dengan penetapan pada ''[[Programming#identifikasi|Identifikasi]]'' maka kita akan uraikan kaidah yang diperlukan masing² proses kedalam bahasa pemrograman.
+Dengan penetapan pada ''Identifikasi'' maka kita akan uraikan kaidah yang diperlukan masing² proses kedalam bahasa pemrograman.
 
 <br>[[Fitur Github|<img src=https://user-images.githubusercontent.com/36441664/81184258-677b5580-8fda-11ea-860a-e73a9c08ec60.png>]]
 
-Sepanjang kaidah dari karakteristiknya sudah di kelola secara benar maka komputer akan sangat membantu untuk [[Project-Online#metoda|mengembangkan]] detil dari [[konsep|https://marketleader.github.io/]] ke arah yang ''[[Diagram#akurasi|lebih akurat]]''. 
+Sepanjang kaidah dari karakteristiknya sudah di kelola secara benar maka komputer akan sangat membantu untuk mengembangkan detil dari konsep ke arah yang lebih akurat. 
 
-Dengan demikian bukan hanya didapatkan suatu harmonisasi sempurna melainkan juga tidak tertutup kemungkinan untuk membentuk suatu ''[[Project-Online|kecerdasan]]'' yang bisa mengatur atau bahkan ''[[Tree#penelusuran|menelusuri]]'' dan mengungkap hal yang baru yang belum pernah ditemukan.
+Dengan demikian bukan hanya didapatkan suatu harmonisasi sempurna melainkan juga tidak tertutup kemungkinan untuk membentuk suatu ''[[Project-Online|kecerdasan]]'' yang bisa mengatur atau bahkan menelusuri dan mengungkap hal yang baru yang belum pernah ditemukan.
 
 Bagaimanapun kecerdasan otak manusia walaupun dibantu mesin sekalipun tidak akan melampaui kecerdasan alamiah dari angka².
 
@@ -853,13 +853,13 @@ Dari konsep ''implementasi kecerdasan'' inilah maka project ini lahir.
 
 * [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
 
-Berikut ini kita bahas tentang ''kaidah'' dalam proses pemrograman yaitu [[Programming#penelusuran|susunan instruksi]] yang kita pakai untuk menjalankan ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''.
+Berikut ini kita bahas tentang ''kaidah'' dalam proses pemrograman yaitu susunan instruksi yang kita pakai untuk menjalankan ''[[algoritma|https://en.wikipedia.org/wiki/Algorithm]]''.
 
 <br>[[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/81056493-d54d5180-8ef4-11ea-8edf-08a5d9cdf97e.png>]]
 
 Hal penting untuk diingat adalah bahwasanya komputer itu juga seperti halnya manusia, dia sampai kapanpun akan berbatas.
 
-Contoh sederhana saja misanya kita ingin tahu berapa akar dari bilangan ''[[2|dua (2)]]'':
+Contoh sederhana saja misanya kita ingin tahu berapa akar dari bilangan ''dua (2)'':
 
 [[2|<img src=https://user-images.githubusercontent.com/36441664/81184887-246db200-8fdb-11ea-8329-cd40e57006f3.png>]]
 
@@ -909,7 +909,7 @@ Bentuk formasi dasar dari angka kunci ''139'' sampai ke ''786'' adalah urutan ''
 
 Formasi ''786'' berujung dengan angka kunci ''[[Trace|157]]'' di angka ''dua (2)'' dengan pembentukan ''[[Programming#eksternal|Konfigurasi XX dan XY]]'' pada ''Kromosom 23'' dari ''Sistem DNA''.
 
-Jika ''dua (2)]l'' dijumlahkan dengan ''tujuhbelas (17)'' muncul angka ''sembilanbelas (19)'' sebagai batas akhir dari siklus ''[[Programming#bagan|1729]]''.
+Jika ''dua (2)'' dijumlahkan dengan ''tujuhbelas (17)'' muncul angka ''sembilanbelas (19)'' sebagai batas akhir dari siklus ''[[Programming#bagan|1729]]''.
 
 ```
 3 » (5-7): 139 (3 layers)
@@ -1043,7 +1043,7 @@ masing² terdiri dari ''empat (4)'' proses:<br><br>
 
 Tahapan berikutnya kita akan telusuri untuk mengetahui bila konfigurasi istimewa pada bilangan prima adalah juga relevan dalam proses pemrograman suatu project.
 
-<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
+<br>[[Mapping#implementasi|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
 
 ```
 Twin Primes: 
@@ -1066,17 +1066,17 @@ Anda bisa ikuti bahwa penempatan [[Artifacts#Pemrograman|berikutnya]] akan sampa
 ====Pengembangan====
 * [[Numbers from 1 to 1729 Written in Terms of 1729-1729|https://www.researchgate.net/publication/316997853_Numbers_from_1_to_1729_Written_in_Terms_of_1729-1729]]
 
-Disini Anda sudah berada di bagian akhir dari ''[[Home|pemaparan]]'' yang panjang ini. Jika Anda ingin melihat detil penelusuran maka sudah saya siapkan ''[[Mapping#penelusuran|tabulasi pemetaan]]''.
+Disini Anda sudah berada di bagian akhir dari pemaparan yang panjang ini. Jika Anda ingin melihat detil penelusuran maka sudah saya siapkan ''[[Mapping#penelusuran|tabulasi pemetaan]]''.
 
 <br>[[https://user-images.githubusercontent.com/36441664/80712364-1a037200-8b1c-11ea-8c7c-44b3e4c4ae6f.png]]
 
-Seperti mungkin sudah Anda duga bahwa dari ''[[Programming#table-of-contents|sejak mula]]'' masih begitu banyak ''[[Programming#skema|skema]]'' dari angka² istimewa ini yang belum ''terpetakan''. 
+Seperti mungkin sudah Anda duga bahwa dari sejak mula masih begitu banyak ''[[Programming#skema|skema]]'' dari angka² istimewa ini yang belum ''terpetakan''. 
 
 Dengan demikian tentunya uraian dari ''[[Programming#konsep|konsep]]'' dan perolehan ''[[Programming#realisasi|hasil akhir]]'' yang didapat bisa jadi benar bisa juga salah.
 
 Perlu dicatat bahwa:
 # Dari sekian ''[[Programming#diagram|konfigurasi]]'' yang ''[[Programming#struktur|dikumpulkan]]'' banyak analisa dan perhitungan komputer yang dipublikasikan oleh para ilmuwan yang bisa juga tidak tepat.
-# Salah satu contohnya adalah tentang jumlah pasangan ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' manusia yang semula diyakini para ilmuwan sebanyak ''[[24]]'' yang ternyata butuh waktu sekian lama untuk kemudian ''[[Programming#regenerasi|terkoreksi]]'' bahwa sebenarnya adalah ''[[23]]''.
+# Salah satu contohnya adalah tentang jumlah pasangan ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' manusia yang semula diyakini para ilmuwan sebanyak ''24'' yang ternyata butuh waktu sekian lama untuk kemudian ''[[Programming#regenerasi|terkoreksi]]'' bahwa sebenarnya adalah ''23''.
 # Jadi untuk maju ke pemrograman maka kita harus menentukan suatu ''[[Programming#metode|metode]]'' pada proses ''[[Programming#interaksi|interaksi]]'' yang belum diyakini benar atau salahnya.
 # ''[[Programming#mapping|Pemetaan]]'' dengan bantuan komputer akan membantu dalam hal menentukan ''[[Programming#arsitektur|target]]'' dan melakukan ''[[Programming#konfigurasi|validasi]]'' sehingga dapat menetapkan ''[[Programming#implementasi|algoritma]]'' yang lebih tepat dan lebih akurat lagi.
 
