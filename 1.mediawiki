@@ -104,6 +104,24 @@ Dengan demikian konfigurasi ini tak lain adalah refleksi dari ''[[Programming#ba
 
 ====Umum====
 
+Pola ini secara keseluruhannya akan memindahkan basis ''[[30|modulus-30]]'' dari ''[[Attribute|formasi-329]]'' ke ''[[60|modulus-60]]'' dan ''[[90|modulus-90]]'' dari ''[[Artifacts|formasi-289]]''. 
+
+'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
+
+```
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3   └── 6    └── 9
+```
+
+[[Attribute#branching|<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=600>]]
+
+Konfigurasi dari perpindahan ini terintegrasi berdasarkan alur ''[[Trace|formasi-786]]'' yaitu: ''{67}'', ''{78}'', dan ''{86}''. Untuk detilnya saya bahas ''[[Attribute#branching|terpisah]]''.
+
+
+
 ''Program'' merupakan rangkaian instruksi untuk merealisasikan suatu konsep, pada umumnya berupa proses ''[[mapping]]'' (pemetaan) dari sejumlah ''[[bagan]]'' dan ''[[diagram]]'':
 
 ```
