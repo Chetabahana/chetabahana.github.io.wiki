@@ -116,7 +116,7 @@ Total = 9 pairs {3,6,9}
 
 Perhatikan bahwa angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' ketiganya mempunyai karakter yang berdiri sendiri. Pada kelompok pertama karakter ini ada di faktor nya '''''{167 (7), 271 (13), 195 (19)}''''' sedangkan pada kelompok kedua ada di index nya '''''{11:7, 13:9. 19:12}'''''.
 
-[[3#skema|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
 Karakter ini tidak nampak pada kelompok ketiga, namun jika kita ambil replikasi dari index dan faktor selain dari ketiga angka tersebut dengan dimulai dari grup pertama akan didapat urutan '''''{5x, 2x, 6x dan 6x}''''', yang jika dijumlahkan secara berurutan maka karakter itu akan muncul:
 
@@ -128,9 +128,11 @@ Karakter ini tidak nampak pada kelompok ketiga, namun jika kita ambil replikasi 
 
 Dengan demikian konfigurasi ini tak lain adalah refleksi dari ''[[Programming#bagan|formasi-1729]]''.
 
-[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
-
 ====Umum====
+
+''[[Programming#bagan|formasi-1729]]'' terbagi dalam '''''[[3|tiga (3)]]''''' layar. 
+
+[[3#skema|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 Pola ini secara keseluruhannya akan memindahkan basis ''[[30|modulus-30]]'' dari ''[[Attribute|formasi-329]]'' ke ''[[60|modulus-60]]'' dan ''[[90|modulus-90]]'' dari ''[[Artifacts|formasi-289]]''. 
 
