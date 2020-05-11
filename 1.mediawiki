@@ -63,6 +63,107 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 1|https://en.
 
 ===Pola===
 
+[[Programming#assessment|<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>]]
+
+[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png width=200>]]
+
+Angka ''[[29#khusus|1771]]'' memiliki sekaligus ''[[2|dua (2)]]'' angka '''''[[7|tujuh (7)]]''''' demikian juga dengan akar digitalnya sehingga menjadikannya sebagai angka paling dominan disini.
+
+```
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |  6  |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+|     |     |     |     |     |     |     |
++-----+-----+-----+-----+-----+-----+-----+
+
+```
+
+Cermin
+
+''<blockquote><b>11 is the top left prime position</b> it cascades out to the left and circles back around the system.</blockquote>''
+
+```
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+|     |     |     |  11 |     |     |     |
++-----+-----+-----+-----+-----+-----+-----+
+```
+
+Batas
+
+''<blockquote>1 or 19 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
+
+```
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+|  19 |     |     |  11 |  19 |     |     |
++-----+-----+-----+-----+-----+-----+-----+
+```
+
+Mirror
+
+''<blockquote><b>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across</b> (Red: illustrated by an <b>[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]</b> covering number <b>2</b>).</blockquote>''
+
+'''''<blockquote>The number 6 multiplies itself trough the system as a straight line.</blockquote>'''''
+
+''<blockquote>13 is <b>rather</b> the top right prime position it mirrors <b>18</b>, cascading out to the <b>left</b> and back around the system.</blockquote>''
+
+
+```
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+|  19 |  17 |     |  11 |  19 |  18 |     |
++-----+-----+-----+-----+-----+-----+-----+
+```
+
+''<blockquote><b>The number 3 multiplies itself trough the system as a perfect square.</b>. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a perfect square covering number <b>3</b>).</blockquote>''
+
+```
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+|  19 |  17 |  12 |  11 |  19 |  18 |     |
++-----+-----+-----+-----+-----+-----+-----+
+```
+
+''<blockquote>5 is the first prime position. <b>It functions as a star in some respects bouncing back and forth across the system counter clockwise</b> (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
+
+```
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |  6  |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+|                 1771                    |
++-----+-----+-----+-----+-----+-----+-----+
+
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |  6  |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+         17       |        71 - 17        
+
+
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |  6  |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+         17       |  11 |   71 - 17 - 11  
+```
+
+''<blockquote>7 is the second prime position. <b>It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise</b> (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
+
+
+'''''X<sub>7</sub> = 71 - 17 - 11 = 43'''''<br>
+
+```
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+|  19 |  17 |  12 |  11 |  19 |  18 |  43 |
++-----+-----+-----+-----+-----+-----+-----+
+
+```
+
 Untuk tema sub bahasan kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' dengan akar digitalnya yaitu angka ''[[11|sebelas (11)]]'' dan berujung pada angka dasar '''''[[2|dua (2)]]''''' berikut ini:
 
 ```
@@ -241,106 +342,6 @@ P(5, 7), (11, 13), (17, 19)
 
 ====Outline====
 
-[[Programming#assessment|<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>]]
-
-[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png width=200>]]
-
-Angka ''[[29#khusus|1771]]'' memiliki sekaligus ''[[2|dua (2)]]'' angka '''''[[7|tujuh (7)]]''''' demikian juga dengan akar digitalnya sehingga menjadikannya sebagai angka paling dominan disini.
-
-```
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |  6  |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-|     |     |     |     |     |     |     |
-+-----+-----+-----+-----+-----+-----+-----+
-
-```
-
-Cermin
-
-''<blockquote><b>11 is the top left prime position</b> it cascades out to the left and circles back around the system.</blockquote>''
-
-```
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-|     |     |     |  11 |     |     |     |
-+-----+-----+-----+-----+-----+-----+-----+
-```
-
-Batas
-
-''<blockquote>1 or 19 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
-
-```
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-|  19 |     |     |  11 |  19 |     |     |
-+-----+-----+-----+-----+-----+-----+-----+
-```
-
-Mirror
-
-''<blockquote><b>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across</b> (Red: illustrated by an <b>[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]</b> covering number <b>2</b>).</blockquote>''
-
-'''''<blockquote>The number 6 multiplies itself trough the system as a straight line.</blockquote>'''''
-
-''<blockquote>13 is <b>rather</b> the top right prime position it mirrors <b>18</b>, cascading out to the <b>left</b> and back around the system.</blockquote>''
-
-
-```
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-|  19 |  17 |     |  11 |  19 |  18 |     |
-+-----+-----+-----+-----+-----+-----+-----+
-```
-
-''<blockquote><b>The number 3 multiplies itself trough the system as a perfect square.</b>. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a perfect square covering number <b>3</b>).</blockquote>''
-
-```
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-|  19 |  17 |  12 |  11 |  19 |  18 |     |
-+-----+-----+-----+-----+-----+-----+-----+
-```
-
-''<blockquote>5 is the first prime position. <b>It functions as a star in some respects bouncing back and forth across the system counter clockwise</b> (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
-
-```
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |  6  |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-|                 1771                    |
-+-----+-----+-----+-----+-----+-----+-----+
-
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |  6  |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-         17       |        71 - 17        
-
-
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |  6  |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-         17       |  11 |   71 - 17 - 11  
-```
-
-''<blockquote>7 is the second prime position. <b>It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise</b> (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
-
-
-'''''X<sub>7</sub> = 71 - 17 - 11 = 43'''''<br>
-
-```
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-|  19 |  17 |  12 |  11 |  19 |  18 |  43 |
-+-----+-----+-----+-----+-----+-----+-----+
-
-```
 
 ; ∑(200,2) = 202
 
