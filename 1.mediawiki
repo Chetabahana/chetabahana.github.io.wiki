@@ -164,6 +164,55 @@ Mirror
 
 ```
 
+Dari teori ''DNA'' maka fenomena yang paling cocok dengan uraian di atas adalah ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' yaitu mencakup pemutusan dan penggabungan kembali sel kromososm.
+
+<br><table>
+<tr><td>[[<img src=https://user-images.githubusercontent.com/36441664/75581426-0431ec00-5a9c-11ea-8708-82e1ff2624c6.png width=300>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]</td><td>[[<img src=https://user-images.githubusercontent.com/36441664/75581511-36434e00-5a9c-11ea-8adf-522cb9568c4f.png width=300>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]</td></tr>
+</table>
+
+Untuk mendapatkan kombinasi ulang maka kita lakukan pemecahan dan penyatuan kembali seperti peta ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' berikut ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
+
+''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali '''''[[2|dua (2) kromosom]]''''' (M dan F) untuk menghasilkan '''''[[2|dua (2) kromosom]]''''' yang disusun ulang (C1 dan C2).
+
+[[Programming#matriks|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
+
+```
+Twin Primes:
+P(5, 7), (11, 13), (17, 19)
+│    │    │
+5:19 │    │
+│    7:17 │
+└──  5 + 7 = 12
+          11 │
+          │  └── 12 + 7 = 19
+          │
+          └──    11 + 7 = 18
+             └── 71 - 17 - 11 = 43
+                                └── 4 + 3 = 7
+
+∑Terms = 19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
+                                            └── 1 + 3 + 9 = 13
+                                                            └── 1 + 3 = 4
+```
+Jumlahnya ''[[Attribute|139]]'' cocok dengan angka kunci pertama..
+
+<br>Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Attribute|formasi 1-3-9]]''.
+
+Sampai disini kita sudah menentukan metoda untuk kunci pertama yaitu ''[[Attribute|139]]''.
+
+```
++-----+-----+-----+-----+-----+-----+-----+
+|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
++-----+-----+-----+-----+-----+-----+-----+
+|  19 |  17 |  12 |  11 |  19 |  18 |  43 | 139
++-----+-----+-----+-----+-----+-----+-----+
+
+```
+
+
+
 Untuk tema sub bahasan kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' dengan akar digitalnya yaitu angka ''[[11|sebelas (11)]]'' dan berujung pada angka dasar '''''[[2|dua (2)]]''''' berikut ini:
 
 ```
@@ -350,53 +399,6 @@ P(5, 7), (11, 13), (17, 19)
 '''''[[8|delapan (8)]]'''''
 
 [[8#khusus|<img src=https://user-images.githubusercontent.com/36441664/81167416-5f61ec80-8fbf-11ea-90b1-d38f623d7754.png>]]
-
-Dari teori ''DNA'' maka fenomena yang paling cocok dengan uraian di atas adalah ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' yaitu mencakup pemutusan dan penggabungan kembali sel kromososm.
-
-<br><table>
-<tr><td>[[<img src=https://user-images.githubusercontent.com/36441664/75581426-0431ec00-5a9c-11ea-8708-82e1ff2624c6.png width=300>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]</td><td>[[<img src=https://user-images.githubusercontent.com/36441664/75581511-36434e00-5a9c-11ea-8adf-522cb9568c4f.png width=300>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]</td></tr>
-</table>
-
-Untuk mendapatkan kombinasi ulang maka kita lakukan pemecahan dan penyatuan kembali seperti peta ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' berikut ini:
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
-
-''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali '''''[[2|dua (2) kromosom]]''''' (M dan F) untuk menghasilkan '''''[[2|dua (2) kromosom]]''''' yang disusun ulang (C1 dan C2).
-
-[[Programming#matriks|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
-
-```
-Twin Primes:
-P(5, 7), (11, 13), (17, 19)
-│    │    │
-5:19 │    │
-│    7:17 │
-└──  5 + 7 = 12
-          11 │
-          │  └── 12 + 7 = 19
-          │
-          └──    11 + 7 = 18
-             └── 71 - 17 - 11 = 43
-                                └── 4 + 3 = 7
-
-∑Terms = 19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
-                                            └── 1 + 3 + 9 = 13
-                                                            └── 1 + 3 = 4
-```
-Jumlahnya ''[[Attribute|139]]'' cocok dengan angka kunci pertama..
-
-<br>Untuk selanjutnya kita sebut saja formasi ini sebagai ''[[Attribute|formasi 1-3-9]]''.
-
-Sampai disini kita sudah menentukan metoda untuk kunci pertama yaitu ''[[Attribute|139]]''.
-
-```
-+-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |   3 |   4 |   5 |   6 |   7 |
-+-----+-----+-----+-----+-----+-----+-----+
-|  19 |  17 |  12 |  11 |  19 |  18 |  43 | 139
-+-----+-----+-----+-----+-----+-----+-----+
-
-```
 
 Basis Siklus
 
