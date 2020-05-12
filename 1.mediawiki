@@ -824,7 +824,28 @@ Pola ini secara keseluruhannya akan memindahkan basis ''[[30|modulus-30]]'' dari
 
 [[Attribute#branching|<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=600>]]
 
-Konfigurasi dari perpindahan ini terintegrasi berdasarkan alur ''[[Track|formasi-786]]''. Detilnya saya bahas ''[[Attribute#branching|terpisah]]'' yang berujung pada konfigurasi pemaparan dari ''[[Programming]]'' dalam ''[[3#skema|tiga (3)]]'' proses yaitu: (1). '''''[[Bagan]]''''' (formasi-329), (2). '''''[[Diagram]]''''' (formasi-289), dan (3). '''''[[Mapping]]''''' (formasi-168):
+Konfigurasi dari perpindahan ini terintegrasi berdasarkan alur ''[[Track|formasi-786]]''. 
+
+```
+66
+
+2,3
+└── 4,5
+
+6,7,8
+└── 9,11
+    └── 13,17,19
+        └── 48,60,108
+
+67,78,86
+└── 114,139,157
+
+168,289,329
+└── 248, 285
+    └── 618,786,943,1729
+```
+
+Detilnya saya bahas ''[[Attribute#branching|terpisah]]'' yang berujung pada konfigurasi pemaparan dari ''[[Programming]]'' dalam ''[[3#skema|tiga (3)]]'' proses yaitu: (1). '''''[[Bagan]]''''' (formasi-329), (2). '''''[[Diagram]]''''' (formasi-289), dan (3). '''''[[Mapping]]''''' (formasi-168):
 
 * Group-1: 114, 139, 157, 168
 * Group-2: 248, 285, 289, 329
