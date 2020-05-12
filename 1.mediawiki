@@ -827,21 +827,22 @@ Pola ini secara keseluruhannya akan memindahkan basis ''[[30|modulus-30]]'' dari
 Konfigurasi dari perpindahan ini terintegrasi berdasarkan alur ''[[Track|formasi-786]]''. 
 
 ```
-66
-
+329
+|
 2,3
-└── 4,5
+└── 4,5 (9)
 
+289
+|
 6,7,8
-└── 9,11
-    └── 13,17,19
-        └── 48,60,108
+└── 11,13,17,19 (114)
+└── 67,78,86
 
-67,78,86
-└── 114,139,157
-
-168,289,329
-└── 248, 285
+168
+|
+48,60
+└── 108,139
+└── 157,248,285
     └── 618,786,943,1729
 ```
 
