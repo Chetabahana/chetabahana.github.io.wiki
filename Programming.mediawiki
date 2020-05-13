@@ -926,15 +926,11 @@ Detilnya saya bahas [[Track#faktorisasi|terpisah]].
 
 * [[Teori bilangan|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
 
-Berdasarkan penjelasan tentang yang sudah dipaparkan maka secara garis besar struktur pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' meliputi bangun Segitiga Pascal dengan sentral Prime Hexagon. 
+Berdasarkan uraian yang dipaparkan maka secara garis besar struktur pemrograman '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' akan berupa bangun ''Segitiga Pascal'' dengan sentral ''Prime Hexagon''. 
 
 <br>[[2#skema|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
-Skema ini akan mengambil model dari ''[[Programming#model|Rekombinasi DNA]]'' yang melibatkan pemecahan dan penyatuan kembali '''''dua (2) kromosom''''' (M dan F) untuk menghasilkan '''''dua (2) kromosom''''' yang disusun ulang (C1 dan C2) diproses oleh dua (2) siklus:
-
-[[Programming#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/81164524-b1ecda00-8fba-11ea-8915-3dc517a23ce2.png>]]
-
-terbentuk dari tiga (3) formasi:
+Bangun Segitiga Pascal terbentuk dari tiga (3) formasi:
 
 ```
 786:Terms
@@ -942,7 +938,8 @@ terbentuk dari tiga (3) formasi:
 └── 8:Primes(157248)
     └── 6:Primes(124875)
 ```
-masing² terdiri dari empat (4) proses:<br><br>
+
+Masing² terdiri dari empat (4) proses secara hexagonal:<br><br>
 
 ```
 3: (5-7) ... 139
@@ -950,6 +947,10 @@ masing² terdiri dari empat (4) proses:<br><br>
 13: (2-4-8) ... 139 + 248 + 399 = 786
 19: (1-5-7) ... 786 + 157 + 786 = 1729
 ```
+
+Skema ini akan mengambil model dari ''[[Programming#model|Rekombinasi DNA]]'' yang melibatkan pemecahan dan penyatuan kembali '''''dua (2) kromosom''''' (M dan F) untuk menghasilkan '''''dua (2) kromosom''''' yang disusun ulang (C1 dan C2) diproses oleh dua (2) siklus:
+
+[[Programming#regenerasi|<img src=https://user-images.githubusercontent.com/36441664/81164524-b1ecda00-8fba-11ea-8915-3dc517a23ce2.png>]]
 
 ===Konfigurasi===
 
