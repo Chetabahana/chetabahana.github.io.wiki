@@ -6,6 +6,16 @@ __TOC__
 
 Pada sesi ini kita akan bahas tentang latar belakang penggunaan, fungsi spesifik dan jenis dari diagram yang digunakan dalam project.
 
+[[https://user-images.githubusercontent.com/36441664/81776188-96348700-9518-11ea-8f49-1d4ef07aa259.png]]
+
+Jadi setiap bagian dari suatu permasalahan adalah objek, nah objek itu sendiri merupakan gabungan dari beberapa objek yang lebih kecil lagi.  
+
+Saya ambil contoh Pesawat, Pesawat adalah sebuah objek. Pesawat itu sendiri terbentuk dari beberapa objek yang lebih kecil lagi seperti mesin, roda, baling-baling, kursi, dll.  
+
+Pesawat sebagai objek yang terbentuk dari objek-objek yang lebih kecil saling berhubungan, berinteraksi, berkomunikasi dan saling mengirim pesan kepada objek-objek yang lainnya.  
+
+Begitu juga dengan program, sebuah objek yang besar dibentuk dari beberapa objek yang lebih kecil, objek-objek itu saling berkomunikasi, dan saling berkirim pesan kepada objek yang lain.  
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71555889-70c04880-2a63-11ea-85be-41a7dcb2e0d5.png>|http://aosd.net/importance-of-modularity-in-programming/]]
 
 ===Metode OOPs===
@@ -16,14 +26,6 @@ Pada sesi ini kita akan bahas tentang latar belakang penggunaan, fungsi spesifik
 [[<img src=https://user-images.githubusercontent.com/36441664/70870905-c872a480-1fcb-11ea-9787-f4b655eab46b.png>|https://en.wikipedia.org/wiki/Object-oriented_programming]]
 
 Tujuan dari OOP diciptakan adalah untuk mempermudah dalam membangun [[Diagram#konfigurasi|konfigurasi]] dan [[Diagram#pengembangan|pengembangan program]] dengan cara mengikuti model yang telah ada di kehidupan sehari-hari.  
-
-Jadi setiap bagian dari suatu permasalahan adalah objek, nah objek itu sendiri merupakan gabungan dari beberapa objek yang lebih kecil lagi.  
-
-Saya ambil contoh Pesawat, Pesawat adalah sebuah objek. Pesawat itu sendiri terbentuk dari beberapa objek yang lebih kecil lagi seperti mesin, roda, baling-baling, kursi, dll.  
-
-Pesawat sebagai objek yang terbentuk dari objek-objek yang lebih kecil saling berhubungan, berinteraksi, berkomunikasi dan saling mengirim pesan kepada objek-objek yang lainnya.  
-
-Begitu juga dengan program, sebuah objek yang besar dibentuk dari beberapa objek yang lebih kecil, objek-objek itu saling berkomunikasi, dan saling berkirim pesan kepada objek yang lain.  
 
 Berdasarkan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programming]] maka pola ini dapat disusun sesuai bagan berikut:  
 
