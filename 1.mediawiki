@@ -755,7 +755,41 @@ P(5, 7), (11, 13), (17, 19)
 
 ; 1+2+4+8+7+5 = 27 = 3³ = 6:6:6 = 18
 
-; ∑(1,5,4,50,1) = 61
+Konfigurasi dari perpindahan ini terintegrasi berdasarkan alur ''[[Track|formasi-786]]''. 
+
+```
+329
+|
+2,3 (6,7)
+|      └── 13,19 (139)
+|           └── 11(17,71)
+|                └── 48,60,108 (114)
+|        
+└── 4,5 (8,9)
+           └── 2(8,9) » 2(17) » 17² = 289
+                        
+289 <───────────┘
+|
+12,14 (6,7)
+|       └── 67,78,86 (231)
+|             └── 157,248,285
+|                  └── 786,943,1729
+|
+└── 16,18 (8,9)
+           └── 2(16,18) » 2(2x8,2x9) » 2(89) » 89²
+
+168 <────────────┘
+|
+168 = π(1000) 
+1000 = π(89²)
+         └── 8 x 2 = 16
+         └── 9 x 2 = 18
+                     └── 16 & 18 = 1618
+                     └── 18th prime = 61
+                     └── 168 | 618 = 1618
+                                     └──1618 / 1000 = 1.618
+```
+; ∑(1,5,4,50,1) = 61 = 18th prime
 
 ====Grounds====
 
@@ -839,41 +873,6 @@ Modulus:
 Pola ini secara keseluruhannya akan memindahkan basis ''[[30|modulus-30]]'' dari ''[[Attribute|formasi-329]]'' ke ''[[60|modulus-60]]'' dan ''[[90|modulus-90]]'' dari ''[[Artifacts|formasi-289]]''. 
 
 [[Attribute#branching|<img src=https://user-images.githubusercontent.com/36441664/74212973-8adb8080-4cc9-11ea-8769-5d975d221bfa.png width=600>]]
-
-Konfigurasi dari perpindahan ini terintegrasi berdasarkan alur ''[[Track|formasi-786]]''. 
-
-```
-329
-|
-2,3 (6,7)
-|      └── 13,19 (139)
-|           └── 11(17,71)
-|                └── 48,60,108 (114)
-|        
-└── 4,5 (8,9)
-           └── 2(8,9) » 2(17) » 17² = 289
-                        
-289 <───────────┘
-|
-12,14 (6,7)
-|       └── 67,78,86 (231)
-|             └── 157,248,285
-|                  └── 786,943,1729
-|
-└── 16,18 (8,9)
-           └── 2(16,18) » 2(2x8,2x9) » 2(89) » 89²
-
-168 <────────────┘
-|
-168 = π(1000) 
-1000 = π(89²)
-         └── 8 x 2 = 16
-         └── 9 x 2 = 18
-                     └── 16 & 18 = 1618
-                     └── 18th prime = 61
-                     └── 168 | 618 = 1618
-                                     └──1618 / 1000 = 1.618
-```
 
 Detilnya dibahas ''[[Attribute#branching|terpisah]]'' yang berujung pada konfigurasi ''[[Programming]]'' dalam ''[[3#skema|tiga (3)]]'' proses: (1). '''''[[Bagan]]''''' (formasi-329), (2). '''''[[Diagram]]''''' (formasi-289), dan (3). '''''[[Mapping]]''''' (formasi-168):
 
