@@ -47,8 +47,11 @@ Beberapa kata terdengar mirip, tetapi tidak berasal dari akar yang sama; ini dis
 Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapatkan hasil yang menyimpang dari akarnya, oleh karenanya design dan struktur yang digunakan perlu ditelusuri secara detil, disinilah fungsi dari diagram akan memegang peranan yang sangat penting.
 
 ====Path====
+* [[Ontology Vocabulary sample file|https://github.com/tdwg/vocab/blob/master/version-model.md#competency-questionsl]]
 
 Pada bagian ini kita akan bahas mengenai ''[[Diagram#konsep|Konsep]]'' yang diterapkan.
+
+<br>[[Diagram#encapsulation|<img src=https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png>]]
 
 * Secara [[Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
 * Secara [[Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
@@ -59,6 +62,10 @@ Seperti dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Fl
 [[Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]  
 
 Object-oriented programming (OOP) adalah gaya pemrograman yang berfokus pada penggunaan objek untuk merancang dan membangun aplikasi sebagai model konsep, proses, atau hal-hal di dunia nyata yang bermakna bagi aplikasi Anda.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71262830-3247d100-2373-11ea-8f50-8d564969ba7e.png width=600>|https://github.com/tdwg/vocab/blob/master/sds/documentation-specification.md#22-standards-components-hierarchy]]
+
+====Index====
 
 Kita sudah membahas tentang cara ''[[cara daftar|daftar akun]]'' di GitHub berupa [[personal|akun personal]] dan [[organisasi|akun organisasi]] dimana kita dapat mengembangkan suatu project.
 
@@ -89,7 +96,7 @@ Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan te
 
 Cara mengatur ''[[Diagram#hirarki|tata letak project]]'' sesuai dengan suatu ''[[konfigurasi angka²|https://en.wikipedia.org/wiki/List_of_numbers]]'' bentuk dalam apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian tersendiri.
 
-====Index====
+===Koleksi===
 
 Simak perubahan ''[[Programming#pola|7:Primes(142857)]]'' ke ''[[Programming#metode|Primes(124875)]]'' berikut:
 
@@ -100,7 +107,6 @@ Simak perubahan ''[[Programming#pola|7:Primes(142857)]]'' ke ''[[Programming#met
 </td>
 </tr></table>
 
-===Koleksi===
 ====Filter====
 ====Reserve====
 
@@ -148,11 +154,6 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 [[<img src=https://user-images.githubusercontent.com/36441664/71370072-4bed5080-25df-11ea-9502-7a0c5381a8c7.png>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
 
 ===Metode===
-* [[Ontology Vocabulary sample file|https://github.com/tdwg/vocab/blob/master/version-model.md#competency-questionsl]]
-
-[[Diagram#encapsulation|<img src=https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71262830-3247d100-2373-11ea-8f50-8d564969ba7e.png width=600>|https://github.com/tdwg/vocab/blob/master/sds/documentation-specification.md#22-standards-components-hierarchy]]
 
 ====Proses====
 * [[Metadata model for TDWG standards|https://github.com/tdwg/rs.tdwg.org#model]]
