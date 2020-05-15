@@ -4,9 +4,11 @@ __TOC__
 
 ==Arsitektur==
 
+* [[Importance Of Modularity In Programming|http://aosd.net/importance-of-modularity-in-programming/]]
+
 Pada sesi ini kita akan bahas tentang latar belakang penggunaan, fungsi spesifik dan jenis dari diagram yang digunakan dalam project.
 
-[[https://user-images.githubusercontent.com/36441664/81776188-96348700-9518-11ea-8f49-1d4ef07aa259.png]]
+<br>[[https://user-images.githubusercontent.com/36441664/81776188-96348700-9518-11ea-8f49-1d4ef07aa259.png]]
 
 Jadi setiap bagian dari suatu permasalahan adalah objek, nah objek itu sendiri merupakan gabungan dari beberapa objek yang lebih kecil lagi.  
 
@@ -16,7 +18,7 @@ Pesawat sebagai objek yang terbentuk dari objek-objek yang lebih kecil saling be
 
 Begitu juga dengan program, sebuah objek yang besar dibentuk dari beberapa objek yang lebih kecil, objek-objek itu saling berkomunikasi, dan saling berkirim pesan kepada objek yang lain.  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71555889-70c04880-2a63-11ea-85be-41a7dcb2e0d5.png>|http://aosd.net/importance-of-modularity-in-programming/]]
+[[Bagan|<img src=https://user-images.githubusercontent.com/36441664/71555889-70c04880-2a63-11ea-85be-41a7dcb2e0d5.png>]]
 
 ===Metode OOPs===
 * [[Mengenal Konsep OOP|https://idcloudhost.com/panduan/mengenal-pengertian-dan-konsep-oop/]]
