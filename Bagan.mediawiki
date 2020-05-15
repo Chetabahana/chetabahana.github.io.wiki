@@ -34,6 +34,32 @@ Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapat
 
 ===Assets===
 
+* [[OOPs: Objects & Classes|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/objects-and-classes.html]]
+
+Untuk memudahkan dalam pemahaman terhadap ''[[Skema Kerja|http://github.com/chetabahana/chetabahana.github.io/wiki]]'' maka Anda dapat asumsi-kan bahwa implementasi dari Diagram Flowchart adalah sebagai antarmuka untuk mendapatkan bentuk detil dari opsi² yang tersedia guna menentukan langkah yang akan diambil pada suatu proses.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>|https://id.wikihow.com/Membuka-Toko]]  
+
+Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
+
+Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang dapat dilakukannya. 
+# Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. 
+# Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
+
+Pada bagian ini kita akan bahas mengenai ''[[Diagram#konsep|Konsep]]'' yang diterapkan.
+
+* Secara [[Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
+* Secara [[Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
+* Secara [[Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Flowchart#identifikasi|7 pewarisan]]''
+
+Seperti dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Flowchart adalah [[Tree#pewarisan|pewarisan]] dari penelusuran ''[[Diagram#class|Pola Class]]'' pada ''[[Tree#metode|Diagram Tree]]''. Untuk mengatur [[Flowchart#identifikasi|identifikasi]] berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka pada Diagram Flowchart ini dilakukan [[Flowchart#konfigurasi|konfigurasi]] terhadap instance dari ''[[Diagram#object|Pola Object]]''. 
+
+[[Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]  
+
+Object-oriented programming (OOP) adalah gaya pemrograman yang berfokus pada penggunaan objek untuk merancang dan membangun aplikasi sebagai model konsep, proses, atau hal-hal di dunia nyata yang bermakna bagi aplikasi Anda.  
+
+====Path====
+
 Kita sudah membahas tentang cara ''[[cara daftar|daftar akun]]'' di GitHub berupa [[personal|akun personal]] dan [[organisasi|akun organisasi]] dimana kita dapat mengembangkan suatu project.
 
 [[Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png width=600>]]
@@ -63,8 +89,6 @@ Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan te
 
 Cara mengatur ''[[Diagram#hirarki|tata letak project]]'' sesuai dengan suatu ''[[konfigurasi angka²|https://en.wikipedia.org/wiki/List_of_numbers]]'' bentuk dalam apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian tersendiri.
 
-
-====Path====
 ====Index====
 
 Simak perubahan ''[[Programming#pola|7:Primes(142857)]]'' ke ''[[Programming#metode|Primes(124875)]]'' berikut:
@@ -81,16 +105,6 @@ Simak perubahan ''[[Programming#pola|7:Primes(142857)]]'' ke ''[[Programming#met
 ====Reserve====
 
 ===Pemetaan===
-Untuk memudahkan dalam pemahaman terhadap ''[[Skema Kerja|http://github.com/chetabahana/chetabahana.github.io/wiki]]'' maka Anda dapat asumsi-kan bahwa implementasi dari Diagram Flowchart adalah sebagai antarmuka untuk mendapatkan bentuk detil dari opsi² yang tersedia guna menentukan langkah yang akan diambil pada suatu proses.  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>|https://id.wikihow.com/Membuka-Toko]]  
-
-Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
-
-Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang dapat dilakukannya. 
-# Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. 
-# Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
-
 ====Capture====
 Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga eksekusinya menjadi sangat kompleks.  
 
@@ -99,20 +113,6 @@ Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan m
 Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan menggunakan pola penelusuran dengan ''[[Diagram#metode-oops|Metode OOP]]''.  
 
 ====Konversi====
-* [[OOPs: Objects & Classes|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/objects-and-classes.html]]
-
-Pada bagian ini kita akan bahas mengenai ''[[Diagram#konsep|Konsep]]'' yang diterapkan.
-
-* Secara [[Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
-* Secara [[Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
-* Secara [[Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Flowchart#identifikasi|7 pewarisan]]''
-
-Seperti dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Flowchart adalah [[Tree#pewarisan|pewarisan]] dari penelusuran ''[[Diagram#class|Pola Class]]'' pada ''[[Tree#metode|Diagram Tree]]''. Untuk mengatur [[Flowchart#identifikasi|identifikasi]] berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka pada Diagram Flowchart ini dilakukan [[Flowchart#konfigurasi|konfigurasi]] terhadap instance dari ''[[Diagram#object|Pola Object]]''. 
-
-[[Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]  
-
-Object-oriented programming (OOP) adalah gaya pemrograman yang berfokus pada penggunaan objek untuk merancang dan membangun aplikasi sebagai model konsep, proses, atau hal-hal di dunia nyata yang bermakna bagi aplikasi Anda.  
-
 
 ==Tipe Diagram==
 Method dalam sebuah class dapat merubah Property yang dimiliki oleh class tersebut. Sebuah class merupakan dasar dari modularitas dan struktur dalam pemrograman berorientasi object. 
