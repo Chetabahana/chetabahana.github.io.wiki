@@ -128,6 +128,13 @@ Simak perubahan ''[[Programming#pola|7:Primes(142857)]]'' ke ''[[Programming#met
 </tr></table>
 
 ==Tipe Diagram==
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71575563-fd304100-2b1f-11ea-97b3-abd2eaa06f23.png width=400>|https://www.ntu.edu.sg/home/ehchua/programming/java/J3a_OOPBasics.html]]
+
+[[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-version-model-2015-07-15.png width=500>|https://github.com/tdwg/vocab/blob/master/version-model.md]]
+
+===Struktur===
+
 Method dalam sebuah class dapat merubah Property yang dimiliki oleh class tersebut. Sebuah class merupakan dasar dari modularitas dan struktur dalam pemrograman berorientasi object. 
 
 [[Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/70871031-63b84980-1fcd-11ea-8379-6df001761e0b.png>]]  
@@ -140,7 +147,8 @@ Penelusuran dilakukan untuk dua jenis properti:
 # Properti data: Menghubungkan kelas ke nilai sederhana. Misalnya, di kelas Film, properti judul dan movieId terkait dengan nilai-nilai sederhana.
 # Properti objek: Menghubungkan kelas ke kelas lain. Misalnya, kelas Movie Person berkaitan dengan kelas Aktor dan Sutradara
 
-===Struktur===
+====Model====
+
 [[Subkelas|https://en.wikipedia.org/wiki/Inheritance_(object-oriented_programming)#Subclasses_and_superclasses]] adalah kelas yang berasal dari kelas lain. Subclass mewarisi keadaan dan perilaku dari semua leluhurnya. Istilah superkelas mengacu pada leluhur langsung suatu kelas dan juga semua kelas yang berpengaruh.  
 
 Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh Sub Class yang dapat diindikasikan. Untuk kasus yang sangat abstrak kita juga akan perlu menelaah kasusnya secara ''[[Tree#ontology|ontologi]]''.
@@ -149,22 +157,15 @@ Mengacu kepada [[Route#pola|pola]]  dalam project ini kita akan telusuri sejauh 
 
 Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adalah kelas yang lebih umum, atau kelas dasar, untuk Aktor dan Direktur. Dan Aktor dan Direktur adalah subkelas Person
 
-====Model====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71575563-fd304100-2b1f-11ea-97b3-abd2eaa06f23.png width=400>|https://www.ntu.edu.sg/home/ehchua/programming/java/J3a_OOPBasics.html]]
-
-[[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-version-model-2015-07-15.png width=500>|https://github.com/tdwg/vocab/blob/master/version-model.md]]
-
 ====Hirarki====
-[[Implementasi#interaksi|<img src=https://user-images.githubusercontent.com/36441664/72319879-f8988a80-36d2-11ea-9ff1-1143c2b44962.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71370072-4bed5080-25df-11ea-9502-7a0c5381a8c7.png>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
 
 ===Metode===
 
-====Proses====
-
 [[Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png width=500>]]
+
+====Proses====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71373214-05045880-25e9-11ea-96c4-42c710cfa484.png width=600>|https://schema.org/docs/automotive.html]]
 
@@ -217,7 +218,10 @@ Note:
 Δ = Modulus
 ```
 ====Interaksi====
+
 * [[JSON Blob: create, edit, view, format, and share JSON|https://jsonblob.com/]]
+
+<br>[[Implementasi#interaksi|<img src=https://user-images.githubusercontent.com/36441664/72319879-f8988a80-36d2-11ea-9ff1-1143c2b44962.png>]]
 
 ```
 {
