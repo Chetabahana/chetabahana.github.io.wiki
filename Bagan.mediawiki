@@ -9,6 +9,20 @@ Dalam istilah pemrograman, objek adalah komponen mandiri yang berisi properti da
 
 <br>[[Project Online|<img src=https://user-images.githubusercontent.com/36441664/71184073-bfbfee00-22ab-11ea-9545-8eb1416b76e8.png>]]
 
+Untuk memudahkan dalam pemahaman terhadap ''[[Skema Kerja|http://github.com/chetabahana/chetabahana.github.io/wiki]]'' maka Anda dapat asumsi-kan bahwa implementasi dari Diagram Flowchart adalah sebagai antarmuka untuk mendapatkan bentuk detil dari opsi² yang tersedia guna menentukan langkah yang akan diambil pada suatu proses.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>|https://id.wikihow.com/Membuka-Toko]]  
+
+Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
+
+Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang dapat dilakukannya. 
+# Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. 
+# Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
+
+===Assets===
+
+* [[OOPs: Objects & Classes|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/objects-and-classes.html]]
+
 Prinsip dasar dari penggunaan diagram dalam projek ini adalah untuk merekonstruksi informasi. Mengacu ke ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' maka kaidah penggunaan dapat dijelaskan seperti bagan berikut:  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69503601-dba2cf00-0f4d-11ea-81a3-f00213af0b16.png>|https://en.wikipedia.org/wiki/Cognate]]
@@ -31,20 +45,6 @@ Kognitif mungkin telah berevolusi makna yang serupa, berbeda atau bahkan berlawa
 Beberapa kata terdengar mirip, tetapi tidak berasal dari akar yang sama; ini disebut kognitif palsu, sementara beberapa benar-benar serumpun tetapi berbeda maknanya; ini disebut teman palsu.  
 
 Dalam dunia pemrograman hal ini bisa terjadi dimana suatu fungsi turunan didapatkan hasil yang menyimpang dari akarnya, oleh karenanya design dan struktur yang digunakan perlu ditelusuri secara detil, disinilah fungsi dari diagram akan memegang peranan yang sangat penting.  
-
-===Assets===
-
-* [[OOPs: Objects & Classes|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/objects-and-classes.html]]
-
-Untuk memudahkan dalam pemahaman terhadap ''[[Skema Kerja|http://github.com/chetabahana/chetabahana.github.io/wiki]]'' maka Anda dapat asumsi-kan bahwa implementasi dari Diagram Flowchart adalah sebagai antarmuka untuk mendapatkan bentuk detil dari opsi² yang tersedia guna menentukan langkah yang akan diambil pada suatu proses.  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>|https://id.wikihow.com/Membuka-Toko]]  
-
-Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
-
-Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang dapat dilakukannya. 
-# Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. 
-# Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
 
 Pada bagian ini kita akan bahas mengenai ''[[Diagram#konsep|Konsep]]'' yang diterapkan.
 
