@@ -245,6 +245,10 @@ Oleh karenanya maka seperti halnya diagram lain pola ini ''[[Tree#identifikasi|i
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg width=800>|http://userweb.eng.gla.ac.uk/umer.ijaz/]]
 
+==Interaksi==
+
+* [[Object-oriented JavaScript for beginners|https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS]]
+
 Secara default hasil dari ''Diagram Tree'' disetel untuk tidak bergantung kepada akurasi dari output, dengan demikian hasil tetap akan diproses ke ''[[Flowchart#realisasi|Diagram Flowchart]]''.  
 
 Akurasi hanya merupakan indikasi untuk sejauh mana penelusuran yang dilakukan dapat diandalkan. Namun untuk penandaan maka akurasi dapat ditunjukkan via symbol dan warna. 
@@ -255,9 +259,12 @@ Karena [[Tree#instantiate|pewarisan instance]] terjadi dari interaksi yang dilak
 
 Dengan demikian sesuai karakter ''Paralel Result'' dari interaksi <code>Fix Output</code> pada ''[[Flowchart|Diagram Flowchart]]'' maka ''[[Diagram#Akurasi|akurasi]]'' dari pewarisan hanya dapat diukur bilamana <code>instance</code> ''[[terkoneksi paralel|https://github.com/chetabahana/flowchart#parallel-1]]'' dengan dua ''[[Tree#database|piramida data]]'' <code>class</code> induk yang [[Tree#instantiation|saling berkaitan]] via ''instantiation'' dari ''[[Channel|Diagram Channel]]''.  
 
-==Interaksi==
+===Internal===
 
-* [[Object-oriented JavaScript for beginners|https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS]]
+* [[Window localStorage Property|https://www.w3schools.com/jsref/prop_win_localstorage.asp]]
+* Storing to [[.data()|https://api.jquery.com/data/]] and [[jQuery.data()|https://api.jquery.com/jquery.data/]]
+* [[Storing Objects in HTML5 localStorage|https://stackoverflow.com/questions/2010892/storing-objects-in-html5-localstorage]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71575838-01109300-2b21-11ea-8b9f-8a9b4b2fbcb1.png width=600>|https://www.educative.io/blog/javascript-oop-primer]]
 
 [[<img src=https://res.cloudinary.com/indepth-dev/image/upload/f_auto,fl_lossy,q_auto/local_media/2019/07/tmp1.mp4>|https://indepth.dev/inside-fiber-in-depth-overview-of-the-new-reconciliation-algorithm-in-react/]]
@@ -265,12 +272,6 @@ Dengan demikian sesuai karakter ''Paralel Result'' dari interaksi <code>Fix Outp
 [[<img src=https://user-images.githubusercontent.com/36441664/71042741-30a5bf80-215f-11ea-81b1-09389646930b.gif>|https://github.com/graphql/graphiql]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70920109-9b1e0900-2054-11ea-9c6b-2cecc8193dc9.gif>|https://github.com/APIs-guru/graphql-voyager]]
-
-===Internal===
-
-* [[Window localStorage Property|https://www.w3schools.com/jsref/prop_win_localstorage.asp]]
-* Storing to [[.data()|https://api.jquery.com/data/]] and [[jQuery.data()|https://api.jquery.com/jquery.data/]]
-* [[Storing Objects in HTML5 localStorage|https://stackoverflow.com/questions/2010892/storing-objects-in-html5-localstorage]]
 
 Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Programming#interaksi|instantiation]]''.<br><br>
 
