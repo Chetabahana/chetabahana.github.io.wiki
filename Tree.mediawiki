@@ -160,25 +160,23 @@ graphql(schema, '{ hello }', root).then((response) => {
 
 [[<img src=https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png width=600>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Delivery#tampilkan-produk-unggulan]]
 
-===Synergi===
-* [[GraphQL on Cloud Functions for Firebase|https://codeburst.io/graphql-on-cloud-functions-for-firebase-153fe7b02ea5]]  
-* [[Google Gets Serious About Managing APIs|https://www.programmableweb.com/news/google-gets-serious-about-managing-apis-hosted-google-cloud-platform/brief/2016/09/06]]
-
 Saat ini [[GraphQL-API-v4|GitHub API]] sudah beralih dari yang sebelumnya bertumpu ke ''[[REST-API-v3|REST API]]'' ke penggunakan GraphQL. [[Google Cloud Vision API|http://blog.nostratech.com/2017/12/google-cloud-vision-api.html]] juga dapat mendukung penggunaan. 
 
 <br>[[<img src=https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png width=600>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki#kenapa-google-cloud]]
 
-====Simetri====
+===Synergi===
+
+* [[GraphQL on Cloud Functions for Firebase|https://codeburst.io/graphql-on-cloud-functions-for-firebase-153fe7b02ea5]]  
+* [[Google Gets Serious About Managing APIs|https://www.programmableweb.com/news/google-gets-serious-about-managing-apis-hosted-google-cloud-platform/brief/2016/09/06]]
+
 Pada bagian ini kita akan bahas tentang detil [[Tree#pewarisan|pewarisan]] dari Diagram Tree berikut dengan [[Tree#instantiation|instantiation]] dan [[Tree#implementasi|implementasinya]].  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69289855-8191c900-0c30-11ea-80c0-5c7c8141a027.png>|https://github.com/chetabahana/skema/pull/44]]
 
-====Typical====
-
-* [[Working with Objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
-* [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]] 
+====Simetri====
 
 Sesuai dengan tujuan dari [[Tree#metode|metode]] di atas maka Diagram Tree akan berlaku sebagai interface dari ''[[Diagram#class|Pola Class]]''. Pewarisan ke ''[[Flowchart#metode|Diagram Flowchart]]'' dilakukan via [[Tree#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#class|Pola Object]]'':  
+
 [[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#class]]
 
 Objek adalah dasar penyusun aplikasi dari perspektif berorientasi objek. Anda akan menggunakan banyak objek dari berbagai jenis dalam aplikasi apa pun yang Anda kembangkan. Setiap jenis objek berbeda berasal dari kelas tertentu dari jenis itu.
@@ -198,16 +196,21 @@ Mereka juga memungkinkan pelaksanaan tugas yang sebenarnya disembunyikan dan unt
 
 Contoh: [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 
-===Matriks===
+====Typical====
 
-* [[Big Data Analytics and Deep Learning in Bioinformatics With Hadoop|https://www.sciencedirect.com/science/article/pii/B9780128167182000099]]
-* [[Deep Learning in the Biomedical Applications:Recent and Future Status|https://github.com/chetabahana/chetabahana.github.io/files/4056673/Deep.Learning.in.the.Biomedical.Applications.pdf]]  
+* [[Working with Objects|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Working_with_Objects]]
+* [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]] 
 
 Dalam pemrograman, [[instantiation|https://en.wiktionary.org/wiki/instantiation]] adalah realisasi [[Tree#instantiate|instantiate]] atau realisasi tertentu dari abstraksi atau dari template seperti kelas objek atau proses komputer.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/70870968-9150c300-1fcc-11ea-9b40-55e3d4731e4f.png width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#object]]
 
 Berbeda dengan penerapan pada diagram lain yang hanya menggunakan konsep ''[[Tree#struktur|Neural Network]]'' maka instantiation yang akan diterapkan pada Diagram Tree adalah juga menggunakan konsep ''[[Pembelajaran Jauh Kedalam|https://en.wikipedia.org/wiki/Deep_learning]]'' atau ''[[Deep Learning Method|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system#F4]]''. 
+
+===Matriks===
+
+* [[Big Data Analytics and Deep Learning in Bioinformatics With Hadoop|https://www.sciencedirect.com/science/article/pii/B9780128167182000099]]
+* [[Deep Learning in the Biomedical Applications:Recent and Future Status|https://github.com/chetabahana/chetabahana.github.io/files/4056673/Deep.Learning.in.the.Biomedical.Applications.pdf]]  
 
 Konsep ini merupakan pengembangan dari ''Neural Network'' dengan menggandakan ''[[Hidden Data|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system#F4]]'' secara ''[[Multiple Layers|https://en.wikipedia.org/wiki/Deep_learning#Definition]]'' untuk menerapkan tingkat yang lebih tersembunyi agar algoritma dapat menangani data penting dengan struktur yang berbeda:
 
