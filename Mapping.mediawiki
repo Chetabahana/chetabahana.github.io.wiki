@@ -503,6 +503,8 @@ Coba kita simak ''[[12#khusus|peta composite & prime]]''.
 
 [[Attribute#node|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
 
+Secara umum skema ini diuraikan sebagai berikut:
+
 * Angka ''[[1|satu (1)]]'' dan ''[[2|dua (2)]]'' merepresentasikan formasi angka ''[[66|enampuluh enam (66)]]'' dan ''[[Track|formasi-786]]'' yang memiliki angka dasar ''[[12|duabelas (12)]]'' dan ''[[21|duapuluh satu (21)]]''
 * Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
 * Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
@@ -550,7 +552,7 @@ Dapat Anda lihat bahwa konfigurasi ini merefleksikan transformasi ''{3,6,9}'' ya
 
 ====Penelusuran====
 
-Dengan menerapkan skema ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran dari ''[[Track|formasi-786]]'', berikut cara kerja tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
+Dengan menerapkan [[Mapping#faktorisasi|skema]] ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran dari ''[[Track|formasi-786]]'', berikut cara kerja tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
 
