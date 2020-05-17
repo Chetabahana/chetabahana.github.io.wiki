@@ -30,13 +30,9 @@ Pada bagian ini kita akan bahas mengenai ''[[Diagram#konsep|Konsep]]'' yang dite
 * Secara [[Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Tree#metode|didefinisikan]] di bawah ini
 * Secara [[Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]] dengan jumlah total: ''[[Tree#identifikasi|2 pewarisan]]''
 
-====Range====
-* [[GraphQL vs REST - Caching|https://blog.graphqleditor.com/grapqhl-vs-rest-caching/]]
-*[[The Graph Traversal Programming Pattern|https://www.slideshare.net/slidarko/graph-windycitydb2010/28-Dening_a_Graph_Database_A]]  
-
 Deklarasi terhadap [[node|https://en.wikipedia.org/wiki/Node_(computer_science)]] pada ''Diagram Tree'' dilakukan via ''[[Tree#query|query]]'' ke dalam bentuk grafik dengan meggunakan [[Three.js|https://github.com/mrdoob/three.js/]] dan [[GraphQL|https://github.com/graphql/graphiql]].  
 
-<br>[[Three.js|https://en.wikipedia.org/wiki/Three.js]] seperti halnya [[Route#node|D3.js]], adalah pustaka JavaScript yang digunakan untuk membuat dan menampilkan grafik komputer 3D animasi menggunakan [[WebGL|https://en.wikipedia.org/wiki/WebGL]]. Sedangkan [[GraphQL|https://en.wikipedia.org/wiki/GraphQL]] adalah bahasa program yang dikembangkan oleh Facebook selama beberapa tahun secara internal.  
+[[Three.js|https://en.wikipedia.org/wiki/Three.js]] seperti halnya [[Route#node|D3.js]], adalah pustaka JavaScript yang digunakan untuk membuat dan menampilkan grafik komputer 3D animasi menggunakan [[WebGL|https://en.wikipedia.org/wiki/WebGL]]. Sedangkan [[GraphQL|https://en.wikipedia.org/wiki/GraphQL]] adalah bahasa program yang dikembangkan oleh Facebook selama beberapa tahun secara internal.  
 
 Keduanya berorientasi ''[[API|https://en.wikipedia.org/wiki/Application_programming_interface]]''. Intinya, Anda membangun permintaan Anda dengan mendefinisikan sumber daya yang Anda inginkan. Anda mengirim ini melalui POST ke server atau ke sebuah ''[[Tree#instance|instance]]'' yang sudah tersedia dan responsnya cocok dengan format permintaan Anda
 
@@ -44,9 +40,9 @@ Keduanya berorientasi ''[[API|https://en.wikipedia.org/wiki/Application_programm
 
 GraphQL adalah [[tren baru|https://habr.com/en/post/476308/]] dan alternatif terbaik untuk arsitektur berbasis ''[[REST|https://en.wikipedia.org/wiki/Representational_state_transfer]]'' yang menarik semua data yang relevan dari beberapa situs dengan satu permintaan. Hal ini meningkatkan interaksi klien-server dan mengurangi latensi yang membuat aplikasi jauh lebih responsif kepada pengguna.
 
-===Layout===
-
-* [[GraphQL - Schemas and Types|https://graphql.org/learn/schema/]]
+====Range====
+* [[GraphQL vs REST - Caching|https://blog.graphqleditor.com/grapqhl-vs-rest-caching/]]
+*[[The Graph Traversal Programming Pattern|https://www.slideshare.net/slidarko/graph-windycitydb2010/28-Dening_a_Graph_Database_A]]  
 
 Pengembangan erangkat lunak tradisional adalah tentang menulis kode yang mengikuti beberapa aturan baku. Tetapi saat ini terjadi perubahan paradigma seiiring dengan kemajuan [[Kecerdasan Buatan|https://en.wikipedia.org/wiki/Artificial_intelligence]], [[Pembelajaran Mesin|https://en.wikipedia.org/wiki/Machine_learning]], dan [[Pembelajaran Jauh Kedalam|https://en.wikipedia.org/wiki/Deep_learning]].  
 
@@ -67,6 +63,10 @@ Ada sejumlah konsep yang [[didefinisikan|https://graphql.org/learn/schema/]] dal
 Kesimpulannya skema yang dikembangkan lebih ke tujuan percabangan suatu object atau data, jadi seolah seperti dahan dan ranting pohon atau ''[[Tree|https://en.wikipedia.org/wiki/Tree]]'', sesuai dengan nama diagram yang kita bahas.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Diagram#class]]
+
+===Layout===
+
+* [[GraphQL - Schemas and Types|https://graphql.org/learn/schema/]]
 
 Diagram Tree adalah [[Route#pewarisan|pewarisan]] dari ''[[Diagram#inheritance|Pola Inheritance]]''  pada ''[[Route#metode|Diagram Route]]'' merupakan interface dari ''[[Flowchart#Metode|Diagram Flowchart]]'' guna penelusuran ''[[Diagram#object|Pola Object]]''. 
 
