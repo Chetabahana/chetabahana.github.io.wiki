@@ -165,6 +165,12 @@ Fungsi Node.js adalah ''[[non-pemblokiran|https://en.wikipedia.org/wiki/Node.js#
 
 ====Extend====
 
+* [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
+* [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
+[[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah salah satu [[pengelola paket|https://en.wikipedia.org/wiki/List_of_software_package_management_systems]] yang berbasis [[modul|https://github.com/chetabahana/tree/tree/master/deps/npm/node_modules]]. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Diagram#Nodejs|Node.js]].
+<br /><br />
+[[<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>|https://www.npmjs.com/]]
+
 ===Proses===
 
 ====Sinergi====
@@ -250,12 +256,7 @@ const anotherPrivateHello = 'hello'; // <- module code (private)
 export const anotherPublicHello = 'hello'; // <- module code (public)
 ```
 
-====Paket NPM====
-* [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
-* [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
-[[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah salah satu [[pengelola paket|https://en.wikipedia.org/wiki/List_of_software_package_management_systems]] yang berbasis [[modul|https://github.com/chetabahana/tree/tree/master/deps/npm/node_modules]]. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Diagram#Nodejs|Node.js]].
-<br /><br />
-[[<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>|https://www.npmjs.com/]]
+
 
 ====Scripts Field====
 * [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
