@@ -140,10 +140,11 @@ Prinsip yang disarankan [[Diagram#metode-oops|Metode OOPs]] sesuai paradigma pem
 # Bangun kebiasaan memodulasi pekerjaan Anda sehingga dapat dengan mudah digunakan kembali dan diperluas oleh siapa saja, di mana saja.  
 
 ===Modul===
+* [[Classes vs modules in nodejs|https://stackoverflow.com/questions/46493808/classes-vs-modules-in-nodejs]]
 
 Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda lakukan dengan berbagai macam pola dan style. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71568220-17562900-2af8-11ea-82af-5a0d560932ce.png width=300>|https://www.researchgate.net/figure/Modular-programming-architecture_fig10_256439362]]<br>
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/71568220-17562900-2af8-11ea-82af-5a0d560932ce.png width=300>|https://www.researchgate.net/figure/Modular-programming-architecture_fig10_256439362]]<br>
 
 Pengertian dari modul:  
 * standar atau satuan pengukur
@@ -153,6 +154,30 @@ Pengertian dari modul:
 * komponen dari suatu sistem yang berdiri sendiri, tetapi menunjang program dari sistem itu
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]  
+
+```js
+### module
+const privateHello = 'hello' // <- module code (private)
+export const publicHello = 'hello'; // <- module code (public)
+
+
+### class
+export class Classes { // <- module AND class code (public)
+    private privateHello = 'hello'; // <- class code (private)
+    public publicHello = 'hello'; // <- class code (public)
+} // <- class code (public)
+const anotherPrivateHello = 'hello'; // <- module code (private)
+export const anotherPublicHello = 'hello'; // <- module code (public)
+
+
+### prototype
+export function Prototypes() { // <- module AND prototype code (public)
+    const privateHello = 'hello'; // <- prototype code (private)
+    this.publicHello = 'hello'; // <- prototype code (public)
+} // <- prototype code (public)
+const anotherPrivateHello = 'hello'; // <- module code (private)
+export const anotherPublicHello = 'hello'; // <- module code (public)
+```
 
 ====Scope====
 
@@ -263,32 +288,6 @@ Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada set
 │       └── ...
 ├── css/
 └── 
-```
-====Module & Class====
-* [[Classes vs modules in nodejs|https://stackoverflow.com/questions/46493808/classes-vs-modules-in-nodejs]]
-
-```js
-### module
-const privateHello = 'hello' // <- module code (private)
-export const publicHello = 'hello'; // <- module code (public)
-
-
-### class
-export class Classes { // <- module AND class code (public)
-    private privateHello = 'hello'; // <- class code (private)
-    public publicHello = 'hello'; // <- class code (public)
-} // <- class code (public)
-const anotherPrivateHello = 'hello'; // <- module code (private)
-export const anotherPublicHello = 'hello'; // <- module code (public)
-
-
-### prototype
-export function Prototypes() { // <- module AND prototype code (public)
-    const privateHello = 'hello'; // <- prototype code (private)
-    this.publicHello = 'hello'; // <- prototype code (public)
-} // <- prototype code (public)
-const anotherPrivateHello = 'hello'; // <- module code (private)
-export const anotherPublicHello = 'hello'; // <- module code (public)
 ```
 
 ===Matriks===
