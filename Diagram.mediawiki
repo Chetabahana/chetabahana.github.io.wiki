@@ -4,26 +4,46 @@ __TOC__
 
 ==Struktur==
 
+* [[10+ JavaScript libraries to draw your own diagrams|https://modeling-languages.com/javascript-drawing-libraries-diagrams]]
 * [[Importance Of Modularity In Programming|http://aosd.net/importance-of-modularity-in-programming/]]
 
 Pada sesi ini kita akan bahas tentang latar belakang penggunaan, fungsi spesifik dan jenis dari diagram yang digunakan dalam project.
 
 <br>[[Bagan|<img src=https://user-images.githubusercontent.com/36441664/81776188-96348700-9518-11ea-8f49-1d4ef07aa259.png>]]
 
+Berdasarkan [[spesifikasinya|https://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram memiliki banyak jenis.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70845627-8dfdf000-1e83-11ea-84ff-3c371d50cf04.png>|https://en.wikipedia.org/wiki/Unified_Modeling_Language#Diagrams]]  
+
+Pada project ini akan diimplementasikan sejumlah diagram untuk merekonstruksi penelusuran. Diantaranya seperti yang terlihat dalam [[diagram sintaks|http://en.wikipedia.org/wiki/Syntax_diagram]] di bawah ini.
+
+Diagram ini adalah alat untuk menggambarkan [[sintaks|https://en.wikipedia.org/wiki/Syntax]], juga dikenal sebagai [[diagram rel|https://www.bottlecaps.de/rr/ui]], dibangun dari [[tata bahasa bebas konteks|http://en.wikipedia.org/wiki/Context-free_grammar]] yang ditentukan dalam [[EBNF|http://en.wikipedia.org/wiki/EBNF]]. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]  
+
+Fitur yang satu ini adalah
+# penggunaan notasi [[EBNF W3C|http://www.w3.org/]],
+# web-memoing tata bahasa dari spesifikasi W3C,
+# pengeditan tata bahasa secara online,
+# presentasi diagram dalam [[SVG|http://www.w3.org/Graphics/SVG/]],
+# sepenuhnya ditulis dalam bahasa web ([[XQuery|http://en.wikipedia.org/wiki/XQuery]], [[XHTML|http://en.wikipedia.org/wiki/XHTML]], [[CSS|http://en.wikipedia.org/wiki/Cascading_Style_Sheets]], [[JavaScript|http://en.wikipedia.org/wiki/JavaScript]]).
+
+Diagram sintaks telah digunakan selama beberapa dekade sekarang, jadi konsepnya sudah terkenal, dan beberapa alat untuk pembuatan diagram sudah ada. 
+
+===Model===
+
+* [[Mengenal Konsep OOP|https://idcloudhost.com/panduan/mengenal-pengertian-dan-konsep-oop/]]
+* [[Introduction to Object Oriented Programming|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]  
+
 Jadi setiap bagian dari suatu permasalahan adalah objek, nah objek itu sendiri merupakan gabungan dari beberapa objek yang lebih kecil lagi.  
+
+<br>[[Bagan|<img src=https://user-images.githubusercontent.com/36441664/71555889-70c04880-2a63-11ea-85be-41a7dcb2e0d5.png>]]
 
 Saya ambil contoh Pesawat, Pesawat adalah sebuah objek. Pesawat itu sendiri terbentuk dari beberapa objek yang lebih kecil lagi seperti mesin, roda, baling-baling, kursi, dll.  
 
 Pesawat sebagai objek yang terbentuk dari objek-objek yang lebih kecil saling berhubungan, berinteraksi, berkomunikasi dan saling mengirim pesan kepada objek-objek yang lainnya.  
 
 Begitu juga dengan program, sebuah objek yang besar dibentuk dari beberapa objek yang lebih kecil, objek-objek itu saling berkomunikasi, dan saling berkirim pesan kepada objek yang lain.  
-
-[[Bagan|<img src=https://user-images.githubusercontent.com/36441664/71555889-70c04880-2a63-11ea-85be-41a7dcb2e0d5.png>]]
-
-===Model===
-
-* [[Mengenal Konsep OOP|https://idcloudhost.com/panduan/mengenal-pengertian-dan-konsep-oop/]]
-* [[Introduction to Object Oriented Programming|https://www.slideshare.net/haddara1/introduction-to-object-oriented-programming-42639494]]  
 
 [[OOP (Object Oriented Programming)|https://en.wikipedia.org/wiki/Object-oriented_programming]] adalah suatu metode pemrograman yang berorientasi objek.  
 [[<img src=https://user-images.githubusercontent.com/36441664/70870905-c872a480-1fcb-11ea-9787-f4b655eab46b.png>|https://en.wikipedia.org/wiki/Object-oriented_programming]]
@@ -308,27 +328,6 @@ Untuk project ini tujuan akhir dari penelusuran adalah menentukan metoda ''[[Dia
 
 ==Realisasi==
 ===Internal===
-* [[10+ JavaScript libraries to draw your own diagrams|https://modeling-languages.com/javascript-drawing-libraries-diagrams]]
-Berdasarkan [[spesifikasinya|https://en.wikipedia.org/wiki/Unified_Modeling_Language]] diagram memiliki banyak jenis.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/70845627-8dfdf000-1e83-11ea-84ff-3c371d50cf04.png>|https://en.wikipedia.org/wiki/Unified_Modeling_Language#Diagrams]]  
-
-Pada project ini akan diimplementasikan sejumlah diagram untuk merekonstruksi penelusuran. Diantaranya seperti yang terlihat dalam [[diagram sintaks|http://en.wikipedia.org/wiki/Syntax_diagram]] di bawah ini.
-
-====Standar====
-Diagram ini adalah alat untuk menggambarkan [[sintaks|https://en.wikipedia.org/wiki/Syntax]], juga dikenal sebagai [[diagram rel|https://www.bottlecaps.de/rr/ui]], dibangun dari [[tata bahasa bebas konteks|http://en.wikipedia.org/wiki/Context-free_grammar]] yang ditentukan dalam [[EBNF|http://en.wikipedia.org/wiki/EBNF]]. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/69912819-3b730b80-1461-11ea-85f9-b4499cd4fdea.png>|https://www.bottlecaps.de/rr/ui]]  
-
-Fitur yang satu ini adalah
-# penggunaan notasi [[EBNF W3C|http://www.w3.org/]],
-# web-memoing tata bahasa dari spesifikasi W3C,
-# pengeditan tata bahasa secara online,
-# presentasi diagram dalam [[SVG|http://www.w3.org/Graphics/SVG/]],
-# sepenuhnya ditulis dalam bahasa web ([[XQuery|http://en.wikipedia.org/wiki/XQuery]], [[XHTML|http://en.wikipedia.org/wiki/XHTML]], [[CSS|http://en.wikipedia.org/wiki/Cascading_Style_Sheets]], [[JavaScript|http://en.wikipedia.org/wiki/JavaScript]]).
-
-Diagram sintaks telah digunakan selama beberapa dekade sekarang, jadi konsepnya sudah terkenal, dan beberapa alat untuk pembuatan diagram sudah ada. 
-
 ====Proporsi====
 
 Berdasarkan [[Diagram#konsep|Konsep]] di atas, [[Diagram#object|Object]] akan dikembangkan sebagai pengejawantahan dari [[Diagram#etimologi|etimologi]], sedangkan untuk [[Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Diagram#encapsulation|Encapsulation]] sampai ke [[Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Diagram#class|Class]] akan ''[[Diagram#akurasi|ditelusuri]]'' akurasinya terhadap [[Diagram#kaidah-kognitif|kaidah kognitif]]. 
