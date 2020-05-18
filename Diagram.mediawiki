@@ -101,6 +101,11 @@ Ini adalah jenis [[abstraksi|https://en.wikipedia.org/wiki/Abstract_type]] lain 
 
 ===Layout===
 
+Bahasa berorientasi objek menyediakan kerangka kerja dan motivasi untuk mengeksplorasi interaksi antara ''[[Diagram#diagram|konsep tipe]]'' dengan ''[[Diagram#abstraction|abstraksi data]]'' dan ''[[Diagram#Polymorphism|polimorfism]]'', karena mereka memperluas gagasan tipe ke abstraksi data dan karena ''[[Diagram#pewarisan|pewarisan tipe]]'' merupakan bentuk penting polimorfism. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71263455-7c7d8200-2374-11ea-8400-4565ff0641d4.png width=600>]]
+
+
 ====Abstraksi====
 
 Abstraction adalah suatu cara untuk melihat suatu object dalam bentuk yang lebih sederhana. Sebagai contoh kita tidak melihat sebuah mobil sebagai ribuan komponen elektronik, sistem mekanik dengan empat buah ban, jok, stir kemudi dan sebagainya.  
@@ -256,8 +261,6 @@ const anotherPrivateHello = 'hello'; // <- module code (private)
 export const anotherPublicHello = 'hello'; // <- module code (public)
 ```
 
-
-
 ====Scripts Field====
 * [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
 
@@ -383,10 +386,6 @@ Pola penelusuran ini akan dilakukan berdasarkan ''[[Diagram#piramida|piramida]]'
 [[https://user-images.githubusercontent.com/36441664/74097748-85076300-4b42-11ea-811f-51122a392e89.png]]
 
 ====Optimasi====
-
-Bahasa berorientasi objek menyediakan kerangka kerja dan motivasi untuk mengeksplorasi interaksi antara ''[[Diagram#diagram|konsep tipe]]'' dengan ''[[Diagram#abstraction|abstraksi data]]'' dan ''[[Diagram#Polymorphism|polimorfism]]'', karena mereka memperluas gagasan tipe ke abstraksi data dan karena ''[[Diagram#pewarisan|pewarisan tipe]]'' merupakan bentuk penting polimorfism. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71263455-7c7d8200-2374-11ea-8400-4565ff0641d4.png width=600>]]
 
 Dengan memodelkan tipe dan struktur modul bahasa pemrograman ke model ''[[berbasis-kalkulus|https://github.com/Mzk-Levi/texts/blob/master/On%20Understanding%20Types%2C%20Data%20Abstraction%2C%20and%20Polymorphism.pdf]]'' memungkinkan untuk mengeksplorasi tentang sifat-sifat abstrak object secara sederhana. 
 
