@@ -33,7 +33,7 @@ Berdasarkan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programm
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]  
 
-====Encapsulation====
+; Encapsulation
 Encapsulation merupakan suatu mekanisme untuk menyembunyikan atau memproteksi suatu proses dari kemungkinan interferensi atau penyalahgunaan dari luar sistem dan sekaligus menyederhanakan penggunaan sistem tersebut.
 
 # Istilah enkapsulasi sebenarnya adalah kombinasi data dan fungsionalitas dalam sebuah unit tunggal sebagai bentuk untuk menyembunyikan detail informasi.
@@ -41,13 +41,16 @@ Encapsulation merupakan suatu mekanisme untuk menyembunyikan atau memproteksi su
 # Enkapsulasi menekankan pada antarmuka suatu kelas, atau dengan kata lain bagaimana menggunakan objek kelas tertentu.    
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation]]   
 Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
-====Abstraction====
+
+; Abstraction
+
 Abstraction adalah suatu cara untuk melihat suatu object dalam bentuk yang lebih sederhana. Sebagai contoh kita tidak melihat sebuah mobil sebagai ribuan komponen elektronik, sistem mekanik dengan empat buah ban, jok, stir kemudi dan sebagainya.  
 
 Dengan Abstraction, suatu sistem yang kompleks dapat dipandang sebagai kumpulan subsistem-subsistem yang lebih sederhana, seperti halnya mobil merupakan suatu sistem yang terdiri atas berbagai subsistem, seperti subsistem kemudi, subsistem pengereman dan sebagainya.  
 [[<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Open_recursion]]
 
-====Polymorphism====
+; Polymorphism
+
 [[Polymorphism|https://en.wikipedia.org/wiki/Polymorphism_(computer_science)]] merupakan konsep yang memungkinkan digunakannya suatu interface yang sama untuk memerintah suatu object agar melakukan suatu tindakan yang mungkin secara prinsip sama tetapi secara proses berbeda.  
 
 # Polymorphism merupakan kemampuan objek yang berbeda kelas namun terkait dalam pewarisan untuk merespon secara berbeda terhadap suatu pesan yang sama.
@@ -58,7 +61,9 @@ Dengan Abstraction, suatu sistem yang kompleks dapat dipandang sebagai kumpulan 
 Misalnya, objek bertipe Circle dan Square berasal dari kelas umum yang disebut Shape. Fungsi Draw untuk setiap jenis Shape mengimplementasikan apa yang diperlukan untuk menggambar dirinya sendiri sementara kode panggilan dapat tetap dengan tipe Shape tertentu yang sedang digambar.  
 
 Ini adalah jenis [[abstraksi|https://en.wikipedia.org/wiki/Abstract_type]] lain yang menyederhanakan kode [[Sequence#eksternal|eksternal]] ke hierarki kelas dan memungkinkan pemisahan masalah secara lebih jelas.
-====Inheritance====
+
+; Inheritance
+
 Inheritance merupakan konsep mewariskan attribute dan method yang dimiliki oleh sebuah class kepada class turunannya.  
 
 Dengan konsep ini class yang dibuat cukup mendefinisikan attribute dan method yang spesifik didalamnya, sedangkan attribute dan method yang lebih umum akan didapatkan dari class yang menjadi induknya.
@@ -69,7 +74,8 @@ Dengan konsep ini class yang dibuat cukup mendefinisikan attribute dan method ya
 # Penurunan sifat ini bisa dilakukan secara bertingkat-tingkat, sehingga semakin ke bawah kelas tersebut menjadi semakin spesifik.
 # Sub kelas memungkinkan kita untuk melakukan spesifikasi detail dan perilaku khusus dari kelas supernya.
 # Dengan konsep pewarisan, seorang programmer dapat menggunakan kode yang telah ditulisnya pada kelas super berulang kali pada kelas-kelas turunannya tanpa harus menulis ulang semua kodekode itu.
-====Class====
+
+; Class
 * [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]]
 Definisi untuk [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] adalah format data dan prosedur yang tersedia untuk jenis atau class objek tertentu; mungkin juga berisi data ([[property|https://en.wikipedia.org/wiki/Property_(programming)]]) dan prosedur ([[metode|https://en.wikipedia.org/wiki/Method_(computer_programming)]]).
 <br /><br />
@@ -84,7 +90,7 @@ Hubungan antara Class, Method dan Attribute (property) bisa dijelaskan sbb:
 # Method atau yang biasa juga disebut behaviour merupakan bagian yang dimiliki oleh sebuah class yang dapat melakukan operasi, bertindak atau mengerjakan sesuatu.
 # Attribute atau yang biasa juga disebut state/properties/field merupakan bagian yang dimiliki oleh sebuah class yang tidak melakukan operasi tetapi kepadanya dilakukan operasi sehingga dapat merubah nilai dari attribute tersebut.
 
-====Object====
+; Object
 
 * [[JavaScript Objects|https://www.w3schools.com/js/js_object_definition.asp]]
 * [[JavaScript Object Methods|https://www.w3schools.com/js/js_object_methods.asp]]
