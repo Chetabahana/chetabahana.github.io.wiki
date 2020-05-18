@@ -115,6 +115,7 @@ Encapsulation merupakan suatu mekanisme untuk menyembunyikan atau memproteksi su
 Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 
 ==Susunan==
+
 * [[Object-oriented programming in C#|https://kottans.org/csharp-slides/presentations/5-oop-pt1/#/]]
 * [[Object-Oriented Programming in JavaScript|https://www.freecodecamp.org/news/an-introduction-to-object-oriented-programming-in-javascript-8900124e316a/]]
 Pada bagian ini kita akan bahas konfigurasi berdasarkan [[Diagram#metode-oops|Metode OOPs]].  
@@ -126,6 +127,50 @@ Prinsip yang disarankan [[Diagram#metode-oops|Metode OOPs]] sesuai paradigma pem
 # Bangun kebiasaan memodulasi pekerjaan Anda sehingga dapat dengan mudah digunakan kembali dan diperluas oleh siapa saja, di mana saja.  
 
 ===Proses===
+
+Dalam setiap penurunan dari ''Metoda OOP'' kita akan mendapatkan turunan² baru. Guna pewarisan dan perekaman interaksi kita perlu menetapkan ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dari masing² turunan tersebut berdasarkan ''[[Diagram#hirarki|hirarki]]'' dan ''[[Diagram#korelasi|korelasi]]'' nya. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71568527-9c424200-2afa-11ea-8212-4f7282a8dc05.png width=600>|https://kottans.org/csharp-slides/presentations/5-oop-pt1/#/]]
+
+====Sinergi====
+
+* [[Update package for commonjs import patterns|https://github.com/graphql/graphiql/issues/1090]]
+
+[[Situs GitHub]] memungkinkan Anda untuk mengatur proses penampilan ''[[konten html|https://id.wikipedia.org/wiki/HTML]]'' di internet dalam satu waktu yang bersamaan walaupun file² atau [[Diagram#modul|modul²]] yang Anda gunakan berada di banyak ''repository'' yang berlainan.
+
+Hal ini tentu saja akan sangat membantu kita menampilkan halaman atau data yang dihasilkan oleh project yang berbeda namun dapat diintegrasikan sehingga dapat berkomunikasi satu sama lain. 
+
+Jadi dalam menentukan identifikasi yang penting adalah mengatur tata letak ''[[Hirarki|https://en.wikipedia.org/wiki/Hierarchy]]'' nya saja. 
+
+Sebagai analogi, pikirkan boneka Rusia yang cocok satu sama lain. Setiap tata letak cocok dengan tata letak lain yang ditentukan.
+
+[[Program#skema|<img src=https://user-images.githubusercontent.com/36441664/73657512-01bebb00-46c5-11ea-8d2c-0188b6ea075b.png width=400>]]
+
+Ketika tata letak menentukan tata letak lain, itu berarti konten tata letak pertama akan dimasukkan ke dalam tag <code>{{content}}</code> tata letak kedua. 
+
+Diagram berikut menunjukkan cara kerja tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
+
+Dalam contoh ini didapatkan keteraturan tata letak seperti ini: 
+# Konten dari dokumen ''Markdown'' <code>dokumen.md</code> yang menentukan <code>layout: docs</code> didorong ke tag <code>{{content}}</code> file tata letak <code>docs.html</code>. 
+# Karena tata letak dokumen itu sendiri menentukan tata letak: halaman, konten dari <code>docs.html</code> didorong ke tag <code>{{content}}</code> di file tata letak <code>page.html</code>. 
+# Akhirnya karena tata letak halaman menentukan <code>layout: default</code>, konten dari <code>page.html</code> dimasukkan ke tag <code>{{content}}</code> file tata letak <code>default.html</code>.
+
+====Simetri====
+Dimungkinkan juga untuk menentukan identifikasi secara global menggunakan ''[[pola glob|https://en.wikipedia.org/wiki/Glob_(programming)]]'' (berlaku terbatas pada pola yang mengandung <code>*)</code> saat mencocokkan default. 
+
+Sebagai contoh, dimungkinkan untuk mengatur tata letak khusus untuk setiap <code>special-page.html</code> dalam subfolder dari folder <code>section</code> bagian mana saja:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/68163541-5438f000-ff8d-11e9-8402-bcbd762f11b9.png>|https://jekyllrb.com/docs/configuration/front-matter-defaults/#glob-patterns-in-front-matter-defaults]]
+
+Dengan menerapkan ''[[Jekyll/Liquid]]'' pada project, maka Anda akan dapat setel semua pengaturan ''Korelasi'' secara global sesuai yang Anda inginkan di bagian default file [[<code>_config.yml</code>|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_config.yml]]. 
+
+Anda pun dapat memilih untuk mengabaikan pengaturan dari pasangan lingkup / nilai lain dengan menentukan ''[[Korelasi yang lebih spesifik|https://en.wikipedia.org/wiki/Correlation_and_dependence]]'' untuk lingkup tersebut.
+
+Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada setiap jenjang penurunan sehingga memudahkan dalam konstruksi data yang dialirkan maupun rekonstruki pewarisan. 
+
+Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda lakukan dengan berbagai macam pola dan style. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71568220-17562900-2af8-11ea-82af-5a0d560932ce.png width=300>|https://www.researchgate.net/figure/Modular-programming-architecture_fig10_256439362]]<br>
 
@@ -201,10 +246,6 @@ const anotherPrivateHello = 'hello'; // <- module code (private)
 export const anotherPublicHello = 'hello'; // <- module code (public)
 ```
 
-===Sinergi===
-
-* [[Update package for commonjs import patterns|https://github.com/graphql/graphiql/issues/1090]]
-
 ====Paket NPM====
 * [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
 * [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
@@ -245,46 +286,6 @@ Instalasi [[node_modules|https://github.com/graphql/graphiql/issues/1090#issueco
 [[<img src=https://user-images.githubusercontent.com/36441664/70690599-915d7400-1ce9-11ea-8f87-f09a9154d4e8.png>|https://medium.com/@jeffrey.allen.lewis/the-ultimate-2018-webpack-4-and-babel-setup-guide-npm-yarn-dependencies-compared-entry-points-866b577da6a]]
 
 ===Matriks===
-Dalam setiap penurunan dari ''Metoda OOP'' kita akan mendapatkan turunan² baru. Guna pewarisan dan perekaman interaksi kita perlu menetapkan ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dari masing² turunan tersebut berdasarkan ''[[Diagram#hirarki|hirarki]]'' dan ''[[Diagram#korelasi|korelasi]]'' nya. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71568527-9c424200-2afa-11ea-8212-4f7282a8dc05.png width=600>|https://kottans.org/csharp-slides/presentations/5-oop-pt1/#/]]
-
-Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada setiap jenjang penurunan sehingga memudahkan dalam konstruksi data yang dialirkan maupun rekonstruki pewarisan. 
-
-Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda lakukan dengan berbagai macam pola dan style. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
-
-====Hirarki====
-[[Situs GitHub]] memungkinkan Anda untuk mengatur proses penampilan ''[[konten html|https://id.wikipedia.org/wiki/HTML]]'' di internet dalam satu waktu yang bersamaan walaupun file² atau [[Diagram#modul|modul²]] yang Anda gunakan berada di banyak ''repository'' yang berlainan.
-
-Hal ini tentu saja akan sangat membantu kita menampilkan halaman atau data yang dihasilkan oleh project yang berbeda namun dapat diintegrasikan sehingga dapat berkomunikasi satu sama lain. 
-
-Jadi dalam menentukan identifikasi yang penting adalah mengatur tata letak ''[[Hirarki|https://en.wikipedia.org/wiki/Hierarchy]]'' nya saja. 
-
-Sebagai analogi, pikirkan boneka Rusia yang cocok satu sama lain. Setiap tata letak cocok dengan tata letak lain yang ditentukan.
-
-[[Program#skema|<img src=https://user-images.githubusercontent.com/36441664/73657512-01bebb00-46c5-11ea-8d2c-0188b6ea075b.png width=400>]]
-
-Ketika tata letak menentukan tata letak lain, itu berarti konten tata letak pertama akan dimasukkan ke dalam tag <code>{{content}}</code> tata letak kedua. 
-
-Diagram berikut menunjukkan cara kerja tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
-
-Dalam contoh ini didapatkan keteraturan tata letak seperti ini: 
-# Konten dari dokumen ''Markdown'' <code>dokumen.md</code> yang menentukan <code>layout: docs</code> didorong ke tag <code>{{content}}</code> file tata letak <code>docs.html</code>. 
-# Karena tata letak dokumen itu sendiri menentukan tata letak: halaman, konten dari <code>docs.html</code> didorong ke tag <code>{{content}}</code> di file tata letak <code>page.html</code>. 
-# Akhirnya karena tata letak halaman menentukan <code>layout: default</code>, konten dari <code>page.html</code> dimasukkan ke tag <code>{{content}}</code> file tata letak <code>default.html</code>.
-
-====Korelasi====
-Dimungkinkan juga untuk menentukan identifikasi secara global menggunakan ''[[pola glob|https://en.wikipedia.org/wiki/Glob_(programming)]]'' (berlaku terbatas pada pola yang mengandung <code>*)</code> saat mencocokkan default. 
-
-Sebagai contoh, dimungkinkan untuk mengatur tata letak khusus untuk setiap <code>special-page.html</code> dalam subfolder dari folder <code>section</code> bagian mana saja:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/68163541-5438f000-ff8d-11e9-8402-bcbd762f11b9.png>|https://jekyllrb.com/docs/configuration/front-matter-defaults/#glob-patterns-in-front-matter-defaults]]
-
-Dengan menerapkan ''[[Jekyll/Liquid]]'' pada project, maka Anda akan dapat setel semua pengaturan ''Korelasi'' secara global sesuai yang Anda inginkan di bagian default file [[<code>_config.yml</code>|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_config.yml]]. 
-
-Anda pun dapat memilih untuk mengabaikan pengaturan dari pasangan lingkup / nilai lain dengan menentukan ''[[Korelasi yang lebih spesifik|https://en.wikipedia.org/wiki/Correlation_and_dependence]]'' untuk lingkup tersebut.
 
 ====Piramida====
 
