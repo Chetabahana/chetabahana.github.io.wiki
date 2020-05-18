@@ -315,20 +315,35 @@ Anda pun dapat memilih untuk mengabaikan pengaturan dari pasangan lingkup / nila
 Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada setiap jenjang penurunan sehingga memudahkan dalam konstruksi data yang dialirkan maupun rekonstruki pewarisan. 
 
 ===Matriks===
+*[[Module Versions|https://github.com/chetabahana/tree/blob/Chetabahana/doc/abi_version_registry.json]]
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72682632-ba9bcc00-3b01-11ea-9a94-aabac5f3e3ff.jpg width=250>]]
+
+[[https://user-images.githubusercontent.com/36441664/72731176-b89b4100-3bc5-11ea-8a94-a4a620489166.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/72683874-1ec48d00-3b0e-11ea-905e-89539630f51e.png]]
+
+[[https://user-images.githubusercontent.com/36441664/72683588-34848300-3b0b-11ea-9424-9b71321cb0ec.png]]
+
+[[https://user-images.githubusercontent.com/36441664/75837141-9157a680-5df6-11ea-9327-36698511a1f4.png]]
 
 ====Dimensi====
 
+[[<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=400>]]
+
+[[https://user-images.githubusercontent.com/36441664/74556668-28b4a100-4f91-11ea-960f-dfc804f76e8a.png]]
+
+[[https://user-images.githubusercontent.com/36441664/74097748-85076300-4b42-11ea-811f-51122a392e89.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70066334-1deba080-161f-11ea-884a-9215980b4243.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
+
+* [[Diagram#structure|Struktur]] dan [[Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Diagram#Piramida|Piramida Data]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
+* [[Diagram#tabulasi|Tipe Diagram]] dipilih dan [[dijalankan|https://github.com/chetabahana/skema/tree/gh-pages/js/draw]] berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
+* [[Diagram#diagram|Setiap Diagram]] dikembangkan [[Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
+* [[Diagram#piramida|Piramida data]] pada [[Fitur-GitHub#git|repository terkait]] diupdate dengan [[Diagram#paket-npm|Paket NPM]] via [[GitHub Actions]]
+* [[Package|Kendali perubahan]] (versi) [[Listener|diatur]] via [[Diagram#scripts-field-handle|scripts-field-handle]] yang [[ditempatkan|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema]] sesuai [[Diagram#korelasi|Korelasi]]
+
 ====Piramida====
-
-Hasil yang diharapkan akan berupa [[Diagram#piramida|piramida data]] dengan formasi ''[[Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk [[Program#implementasi|diimplementasikan]] kedalam tujuan yang lebih spesifik.
-
-[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>]]
-
-Untuk project ini tujuan akhir dari penelusuran adalah menentukan metoda ''[[Diagram#cicd|CI/CD]]'' yang paling efisien dalam melaksanakan [[Diagram#optimasi|Optimasi]]. 
-
-==Realisasi==
-===Internal===
-====Proporsi====
 
 Berdasarkan [[Diagram#konsep|Konsep]] di atas, [[Diagram#object|Object]] akan dikembangkan sebagai pengejawantahan dari [[Diagram#etimologi|etimologi]], sedangkan untuk [[Diagram#terminologi|terminologi]] maka kita akan terapkan metode [[Diagram#encapsulation|Encapsulation]] sampai ke [[Diagram#inheritance|Inheritance]] dimana pada proses pembentukan [[Diagram#class|Class]] akan ''[[Diagram#akurasi|ditelusuri]]'' akurasinya terhadap [[Diagram#kaidah-kognitif|kaidah kognitif]]. 
 
@@ -351,35 +366,19 @@ Pola penelusuran ini akan dilakukan berdasarkan ''[[Diagram#piramida|piramida]]'
 # Dalam project ini proses penelusuran akan disetel secara berulang dimana targetnya adalah produk turunan (child) dari object yang diuraikan pada [[Konsep Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]].
 # ''[[Sequence|Diagram Sequence]]'' seperti terlihat di bawah ini disetel sebagai titik awal yang diasumsikan sebagai hasil proses penelusuran dari object sebelumnya (parent).
 
+Hasil yang diharapkan akan berupa [[Diagram#piramida|piramida data]] dengan formasi ''[[Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk [[Program#implementasi|diimplementasikan]] kedalam tujuan yang lebih spesifik.
+
+<br>[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>]]
+
+==Realisasi==
+Untuk project ini tujuan akhir dari penelusuran adalah menentukan metoda ''[[Diagram#cicd|CI/CD]]'' yang paling efisien dalam melaksanakan [[Diagram#optimasi|Optimasi]]. 
+
+===Internal===
+====Proporsi====
+
 ===Interface===
 
-*[[Module Versions|https://github.com/chetabahana/tree/blob/Chetabahana/doc/abi_version_registry.json]]
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72682632-ba9bcc00-3b01-11ea-9a94-aabac5f3e3ff.jpg width=250>]]
-
-[[https://user-images.githubusercontent.com/36441664/72731176-b89b4100-3bc5-11ea-8a94-a4a620489166.gif]]
-
-[[https://user-images.githubusercontent.com/36441664/72683874-1ec48d00-3b0e-11ea-905e-89539630f51e.png]]
-
-[[https://user-images.githubusercontent.com/36441664/72683588-34848300-3b0b-11ea-9424-9b71321cb0ec.png]]
-
-[[https://user-images.githubusercontent.com/36441664/75837141-9157a680-5df6-11ea-9327-36698511a1f4.png]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/70066334-1deba080-161f-11ea-884a-9215980b4243.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
-
-* [[Diagram#structure|Struktur]] dan [[Diagram#Hirarki|Hirarki]] disetel berdasarkan [[Diagram#Piramida|Piramida Data]] via [[layout script|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.json]]
-* [[Diagram#tabulasi|Tipe Diagram]] dipilih dan [[dijalankan|https://github.com/chetabahana/skema/tree/gh-pages/js/draw]] berdasarkan [[Output JSON|https://chetabahana.github.io/feed.json]] via [[initial script|https://chetabahana.github.io/skema/js/draw.js]] 
-* [[Diagram#diagram|Setiap Diagram]] dikembangkan [[Diagram#oops|secara terpisah]] dan [[Publishing|diintegrasikan]] via [[Fitur-GitHub|Fitur GitHub]]
-* [[Diagram#piramida|Piramida data]] pada [[Fitur-GitHub#git|repository terkait]] diupdate dengan [[Diagram#paket-npm|Paket NPM]] via [[GitHub Actions]]
-* [[Package|Kendali perubahan]] (versi) [[Listener|diatur]] via [[Diagram#scripts-field-handle|scripts-field-handle]] yang [[ditempatkan|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema]] sesuai [[Diagram#korelasi|Korelasi]]
-
 ====Standard====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73960029-c6c6bc80-493c-11ea-9fae-511f6db26c35.png width=400>]]
-
-[[https://user-images.githubusercontent.com/36441664/74556668-28b4a100-4f91-11ea-960f-dfc804f76e8a.png]]
-
-[[https://user-images.githubusercontent.com/36441664/74097748-85076300-4b42-11ea-811f-51122a392e89.png]]
 
 ====Optimasi====
 
