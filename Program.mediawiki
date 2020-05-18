@@ -78,7 +78,7 @@ Selanjutnya kita sebut saja formasi ini sebagai '''''7:Primes(142857)'''''.
 ====Pola====
 * [[Ramanujan's magic square 139 - Quora|https://www.quora.com/What-is-Srinivasa-Ramanujans-magic-square]]
 
-Angka [[Programming#bagan|1729]] ini ternyata juga memiliki keistimewaan khusus tersendiri.
+Angka [[Program#bagan|1729]] ini ternyata juga memiliki keistimewaan khusus tersendiri.
 
 <br>Dia dikenal dengan istilah [[6#konsep|Hardy–Ramanujan number]] yaitu angka terkecil dari penjumlahan terhadap dua (2) jenis kubus yang berbeda:
 
@@ -115,7 +115,7 @@ Sekarang kita gabung kedua angka ini:<br><br>
 
 Dengan demikian angka '''''139''''' dapat dikatakan sebagai angka kunci dari suatu komposisi.
 
-Kita akan bahas algoritma dasar dari angka ini pada [[Programming#model|bagian terpisah]].
+Kita akan bahas algoritma dasar dari angka ini pada [[Program#model|bagian terpisah]].
 
 ====Node====
 * [[Prime Number Key (572481)|http://josennead.blogspot.com/2012/07/prime-number-key.html?m=1]]
@@ -134,7 +134,7 @@ Dengan akar digital distribusi bilangan prima ini tersebar secara oktaf pada ''[
 
 Jadi seperti halnya angka ''139'' disini kita dapat menentukan angka kunci dengan gabungan angka paling dominan yaitu ''duapuluhempat (24)'' dan ''delapan (8)'' atau '''''248'''''.
 
-Kita akan bahas algoritma dasar dari angka ini pada [[Programming#hirarki|bagian terpisah]].
+Kita akan bahas algoritma dasar dari angka ini pada [[Program#hirarki|bagian terpisah]].
 
 ===Konsep===
 
@@ -181,7 +181,7 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 
 Jadi angka kunci disini adalah gabungan angka ''sebelas (11)'' dan ''empat (4)'' yaitu '''''114'''''.
 
-Kita akan bahas algoritma dasar dari angka ini pada [[Programming#proses|bagian terpisah]].
+Kita akan bahas algoritma dasar dari angka ini pada [[Program#proses|bagian terpisah]].
 
 ====Logics====
 
@@ -255,7 +255,7 @@ Jadi angka kuncinya adalah gabungan angka ini dengan angka sentral ''lima (5)'' 
 
 Jika digabung dengan angka kunci ''114'' akan muncul angka ''114285'' persis seperti urutan jika angka pada formasi ''7:Primes(142857)'' dikalikan dengan angka delapan (8):
 
-Kita akan bahas algoritma dasar dari angka ''285'' ini pada [[Programming#matriks|bagian terpisah]].
+Kita akan bahas algoritma dasar dari angka ''285'' ini pada [[Program#matriks|bagian terpisah]].
 
 ===Korelasi===
 * [[Fourth Way enneagram|https://en.wikipedia.org/wiki/Fourth_Way_enneagram]]
@@ -314,7 +314,7 @@ Sekarang kita urutkan semua formasi berdasarkan angka yang membangunnya:
 
 Dengan demikian angka kuncinya adalah '''''786'''''.
 
-Kita akan bahas algoritma dasar dari angka ini pada [[Programming#internal|bagian terpisah]].
+Kita akan bahas algoritma dasar dari angka ini pada [[Program#internal|bagian terpisah]].
 
 ====Interaksi====
 * [[Primes and Factors Calculator|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Factors/factors.html]]
@@ -341,7 +341,7 @@ Jika digabung dengan angka kunci ''248'' akan muncul angka ''157248'' persis sep
 
 [[8#khusus|<img src=https://user-images.githubusercontent.com/36441664/81159930-b4980100-8fb3-11ea-963c-58f28b2e3926.png>]]
 
-Kita akan bahas algoritma dasar dari angka ini pada [[Programming#eksternal|bagian terpisah]].
+Kita akan bahas algoritma dasar dari angka ini pada [[Program#eksternal|bagian terpisah]].
 
 Sampai disini saya anggap kunci dengan bilangan sudah semua dapat terpetakan.
 
@@ -371,7 +371,7 @@ Ini disebut '''''[[Replication Fork|https://en.wikipedia.org/wiki/DNA_replicatio
 
 ''<blockquote>Since the leading and lagging strand templates are oriented in opposite directions at the replication fork, <b>a major issue is: how to achieve synthesis of nascent (new) lagging strand DNA</b>, whose direction of synthesis is opposite to the direction of the growing replication fork.</blockquote>''
 
-Kita bahas angka² kunci dengan Sistem DNA baik proses ''(1) [[Programming#struktur|pemisahan]]'', ''(2) [[Programming#model|penggabungan kembali]]'', ''(3) [[Programming#hirarki|duplikasi]]'' maupun ''(4) [[Programming#metode|replikasi]]''.
+Kita bahas angka² kunci dengan Sistem DNA baik proses ''(1) [[Program#struktur|pemisahan]]'', ''(2) [[Program#model|penggabungan kembali]]'', ''(3) [[Program#hirarki|duplikasi]]'' maupun ''(4) [[Program#metode|replikasi]]''.
 
 ===Struktur===
 
@@ -379,7 +379,7 @@ Kita bahas angka² kunci dengan Sistem DNA baik proses ''(1) [[Programming#struk
 
 Sekarang kita coba bedah lebih lanjut simbol ''5’ ke 3’'' dan pasangannya ''3’ ke 5’''.
 
-<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/81074442-33892d00-8f13-11ea-88d0-cd2c86635050.png>]]
+<br>[[Program#implementasi|<img src=https://user-images.githubusercontent.com/36441664/81074442-33892d00-8f13-11ea-88d0-cd2c86635050.png>]]
 
 Ada banyak penjelasan tentang tentang simbol ''5’ ke 3’'' dan ''3’ ke 5’'' ini. Sesuai topik yang kita bahas maka saya anggap yang paling cocok adalah tautan berikut: 
 
@@ -390,7 +390,7 @@ Berangkat dari '''''five prime''''' dan '''''three prime''''' ini, semakin mempe
 
 Oleh karena itu kita akan gali lebih detil lagi tentang struktur angka².
 
-Sesuai yang sudah saya jelaskan sebelumnya, dengan formasi angka² terjadi secara siklus dengan [[Programming#pattern|angka batas]] yaitu sembilanbelas (19).
+Sesuai yang sudah saya jelaskan sebelumnya, dengan formasi angka² terjadi secara siklus dengan [[Program#pattern|angka batas]] yaitu sembilanbelas (19).
 
 ```
 True Primes:
@@ -470,14 +470,14 @@ P(5, 7), (11, 13), (17, 19)
                                     └── 1 + 3 = 4
 ```
 Jumlahnya '''''139'''''.<br>
-Cocok dengan angka [[Programming#skema|kunci pertama]].<br><br>
+Cocok dengan angka [[Program#skema|kunci pertama]].<br><br>
 
-Sampai disini kita sudah menentukan metoda untuk [[Programming#skema|kunci pertama]] yaitu ''139''.
+Sampai disini kita sudah menentukan metoda untuk [[Program#skema|kunci pertama]] yaitu ''139''.
 
 ====Layout====
 * [[29 Replicant Factorizations|https://www.primesdemystified.com/countingprimes.html]]
 
-Pada Sistem DNA [[Programming#model|Rekombinasi]] berkaitan dengan [[Artifacts#konfigurasi|Replikasi Genetik]].
+Pada Sistem DNA [[Program#model|Rekombinasi]] berkaitan dengan [[Artifacts#konfigurasi|Replikasi Genetik]].
 
 <br>[[Artifacts#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg>]]
 
@@ -500,7 +500,7 @@ Ini ditunjukkan oleh [[interpolasi|https://id.wikipedia.org/wiki/Interpolasi_(ma
 ```
 
 Jumlahnya '''''248'''''.<br>
-Cocok dengan angka [[Programming#node|kunci kedua]]..
+Cocok dengan angka [[Program#node|kunci kedua]]..
 
 Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
 Entah kebetulan atau tidak, ada korelasi dengan angka '''''empat (4)''''':
@@ -509,7 +509,7 @@ Entah kebetulan atau tidak, ada korelasi dengan angka '''''empat (4)''''':
 
 Disini Anda bisa lihat bahwa angka empat (4) tersebar secara ''Equilateral Triangles'' (bahasa kitanya: '''''empat (4) segitiga sama kaki''''') yang tak lain adalah bentuk dari ''formasi-248''.
 
-Sampai disini kita sudah menentukan metoda untuk [[Programming#node|kunci kedua]] yaitu ''248''.
+Sampai disini kita sudah menentukan metoda untuk [[Program#node|kunci kedua]] yaitu ''248''.
 
 ===Susunan===
 * [[Pythagorean Right-Angled Triangles|http://www.maths.surrey.ac.uk/hosted-sites/R.Knott/Pythag/pythag.html#section12.5.1]]
@@ -540,7 +540,7 @@ Kita akan telusuri lebih lanjut pada bagian berikutnya..
 
 Hubungan antara sembilanbelas (19) dengan sistem ''formasi-114'' dapat digambarkan via angka duapuluhempat (24) seperti dua (2) segitiga membentuk enam (6) sudut.
 
-<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/81182193-b1af0780-8fd7-11ea-8894-378e774c0918.png>]]
+<br>[[Program#implementasi|<img src=https://user-images.githubusercontent.com/36441664/81182193-b1af0780-8fd7-11ea-8894-378e774c0918.png>]]
 
 Anda bisa ikuti bahwa penelusuran [[Method#konfigurasi|berikutnya]] akan sampai ke bentuk diagram berikut:
 
@@ -575,11 +575,11 @@ Sistem (center layers hexagon):
 ```
 
 Jumlahnya '''''114'''''.<br>
-Cocok dengan angka [[Programming#logics|kunci ketiga]]..<br>
+Cocok dengan angka [[Program#logics|kunci ketiga]]..<br>
 
 Anda lihat ''formasi-114'' adalah kombinasi antara angka enam (6) sebagai sentral unit hexagon dengan dua (2) angka yaitu 48 dan 60 membentuk '''''empat (4) segitiga sama kaki'''''.
 
-Sampai disini kita sudah menentukan metoda untuk [[Programming#logics|kunci ketiga]] yaitu ''114''.
+Sampai disini kita sudah menentukan metoda untuk [[Program#logics|kunci ketiga]] yaitu ''114''.
 
 ====Matriks====
 
@@ -589,7 +589,7 @@ Akar digital dari angka kunci ''285'' adalah sama dengan angka kunci ''114'' yai
 
 <br>Dengan kata lain ''formasi-285'' ini prinsipnya sebangun atau berpasangan dengan ''formasi-114'' yaitu berupa namun dalam arah yang berlawanan.
 
-Jadi identik seperti halnya Sistem DNA. Jika ''formasi-114'' dibangun dari ''Sistem 5’-3’'' maka ''formasi-285'' ini adalah pasangannya berupa ''[[Programming#hirarki|Replikasi DNA]]'' yang dibangun dari ''Sistem 3’-5’''.
+Jadi identik seperti halnya Sistem DNA. Jika ''formasi-114'' dibangun dari ''Sistem 5’-3’'' maka ''formasi-285'' ini adalah pasangannya berupa ''[[Program#hirarki|Replikasi DNA]]'' yang dibangun dari ''Sistem 3’-5’''.
 
 [[Model#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/81160907-e8bff180-8fb4-11ea-99d2-a32870457c11.png>]]
 
@@ -618,7 +618,7 @@ Berikutnya kita lihat ''[[12#khusus|peta composite & prime]]''.<br>
 
 Formasi ''(3, 6, 9, 12)'' dengan selisih tiga (3) ini tak lain adalah interpolasi antara empat (4) dan tujuh (7) yang membentuk '''''tiga (3) segiempat sama sisi''''' dari ''formasi-285''.
 
-Sampai disini kita sudah menentukan metoda untuk [[Programming#korelasi|kunci keempat]] yaitu '''''285'''''.
+Sampai disini kita sudah menentukan metoda untuk [[Program#korelasi|kunci keempat]] yaitu '''''285'''''.
 
 ===Realisasi===
 
@@ -626,14 +626,14 @@ Sampai disini kita sudah menentukan metoda untuk [[Programming#korelasi|kunci ke
 
 Lalu apa korelasi angka 168 dengan 618?
 
-<br>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/81182550-1f5b3380-8fd8-11ea-8c64-e50a544f18c3.png>]]
+<br>[[Program#implementasi|<img src=https://user-images.githubusercontent.com/36441664/81182550-1f5b3380-8fd8-11ea-8c64-e50a544f18c3.png>]]
 
 Sekarang kita gabungkan kedua angka ini:
 
 '''''X<sub>1</sub> + .. + X<sub>19</sub> = 618 + 168 = 786'''''
 
 Jumlahnya ''786''.<br>
-Cocok dengan [[Programming#delivery|kunci kelima]]:
+Cocok dengan [[Program#delivery|kunci kelima]]:
 
 ```
 786:Terms
@@ -691,7 +691,7 @@ Jadi semua korelasi yang saya uraikan di atas bisa diilustrasikan seperti ini:
                                      └──1618 / 1000 = 1.618
 ```
 
-Formasi ini berlaku sistemik baik [[Programming#matriks|Replikasi DNA]] maupun satu ''DNA Tunggal'' sekalipun:
+Formasi ini berlaku sistemik baik [[Program#matriks|Replikasi DNA]] maupun satu ''DNA Tunggal'' sekalipun:
 
 [[Track#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/81182809-80830700-8fd8-11ea-9090-c134e5f02c66.png>]]
 
@@ -743,11 +743,11 @@ Dari tabel ini didapatkan:
 '''''T<sub>50</sub> = 786'''''<br>
 '''''T<sub>102</sub> - T<sub>100</sub> = 10614 - 9828 = 786'''''
 
-Angka ini persis [[Programming#delivery|kunci kelima]] yaitu '''''786'''''.<br>
+Angka ini persis [[Program#delivery|kunci kelima]] yaitu '''''786'''''.<br>
 
 Kombinasi antara angka limapuluh (50) sebagai sentral dengan dua (2) angka yaitu 100 dan 102 identik dengan ''formasi-114'' membentuk '''''empat (4) segitiga sama kaki'''''.
 
-Sampai disini kita sudah menentukan metoda untuk [[Programming#delivery|kunci kelima]] yaitu '''''786'''''.
+Sampai disini kita sudah menentukan metoda untuk [[Program#delivery|kunci kelima]] yaitu '''''786'''''.
 
 ====Eksternal====
 
@@ -788,12 +788,12 @@ Disini kita masukkan angka² kunci:
 19 » (1-5-7): 786 + 157 + 786 = 1729
 ```
 
-Jumlahnya persis '''''[[Programming#bagan|1729]]'''''..<br>
+Jumlahnya persis '''''[[Program#bagan|1729]]'''''..<br>
 Angka yang kita diskusikan sejak awal..
 
 Jadi apa makna dari formasi angka '''''157'''''?
 
-Dia berlaku identik seperti halnya '''''[[Programming#struktur|Sistem Dua (2) Rantai DNA]]''''':
+Dia berlaku identik seperti halnya '''''[[Program#struktur|Sistem Dua (2) Rantai DNA]]''''':
 
 ''<blockquote>5 is the first prime position. <b>It functions as a star in some respects bouncing back and forth across the system counter clockwise</b> (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
 ''<blockquote>7 is the second prime position. <b>It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise</b> (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
@@ -802,11 +802,11 @@ Kesimpulannya angka yang paling utama untuk keseluruhan sistem itu adalah angka 
 
 Entah kebetulan atau tidak, Anda juga bisa lihat bahwa tidak ada angka kunci selain angka 157 yang mempunyai angka lima (5) di tengah.
 
-Karena angka lima (5) merupakan angka dari Replikasi Sistem DNA maka formasi angka 157 ini tidak lain adalah formasi dari: '''''[[Programming#diagram|Replication Fork!]]'''''
+Karena angka lima (5) merupakan angka dari Replikasi Sistem DNA maka formasi angka 157 ini tidak lain adalah formasi dari: '''''[[Program#diagram|Replication Fork!]]'''''
 
-[[Programming#diagram|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
+[[Program#diagram|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
 
-Sampai disini kita sudah menentukan metoda untuk [[Programming#pattern|kunci terakhir]] yaitu '''''157''''' dan '''''1729'''''.
+Sampai disini kita sudah menentukan metoda untuk [[Program#pattern|kunci terakhir]] yaitu '''''157''''' dan '''''1729'''''.
 
 Dengan demikian konsep ini lengkap untuk bisa masuk ke ''pemrograman''.
 
@@ -814,17 +814,17 @@ Dengan demikian konsep ini lengkap untuk bisa masuk ke ''pemrograman''.
 
 * [[Why did Tesla say that 3,6,9 was the key to the universe?|https://blog.world-mysteries.com/science/why-did-tesla-say-that-369-was-the-key-to-the-universe/]]
 
-Anda sudah mengikuti bahwasanya begitu banyak korelasi dan algoritma yang dapat kita ungkap dengan melakukan pembedahan terhadap angka '''''[[Programming#bagan|1729]]'''''.<br><br>
+Anda sudah mengikuti bahwasanya begitu banyak korelasi dan algoritma yang dapat kita ungkap dengan melakukan pembedahan terhadap angka '''''[[Program#bagan|1729]]'''''.<br><br>
 
 Dari semua tahapannya, maka jumlah dari formasi, bentuk, juga prosesnya didominasi oleh angka '''''enam (6)''''' yang entah kebetulan atau tidak, angka '''''enam (6)''''' ini adalah jumlah project yang dapat kita ''sematkan'' baik pada akun [[Personal]] maupun [[Organisasi]] di GitHub:
 
 [[Personal|<img src=https://user-images.githubusercontent.com/36441664/81055434-ded5ba00-8ef2-11ea-818d-0e55bfa54c79.jpg>]]
 
-Bentuk formasi dasar dari angka kunci 139 sampai ke 786 adalah urutan [[Programming#model|2]], [[Programming#hirarki|4]], [[Programming#proses|4]], [[Programming#matriks|3]], [[Programming#internal|4]] yang jika dijumlah akan muncul kembali angka 17 yaitu kombinasi 71 dari angka ''1771''.
+Bentuk formasi dasar dari angka kunci 139 sampai ke 786 adalah urutan [[Program#model|2]], [[Program#hirarki|4]], [[Program#proses|4]], [[Program#matriks|3]], [[Program#internal|4]] yang jika dijumlah akan muncul kembali angka 17 yaitu kombinasi 71 dari angka ''1771''.
 
-''Formasi-786'' berujung dengan angka kunci 157 di angka dua (2) dengan pembentukan ''[[Programming#eksternal|Konfigurasi XX dan XY]]'' pada ''Kromosom-23'' dari ''Sistem DNA''.
+''Formasi-786'' berujung dengan angka kunci 157 di angka dua (2) dengan pembentukan ''[[Program#eksternal|Konfigurasi XX dan XY]]'' pada ''Kromosom-23'' dari ''Sistem DNA''.
 
-Jika dua (2) dijumlahkan dengan tujuhbelas (17) muncul angka sembilanbelas (19) sebagai batas akhir dari siklus ''[[Programming#bagan|1729]]''.
+Jika dua (2) dijumlahkan dengan tujuhbelas (17) muncul angka sembilanbelas (19) sebagai batas akhir dari siklus ''[[Program#bagan|1729]]''.
 
 ```
 3 » (5-7): 139 (3 layers)
@@ -833,11 +833,11 @@ Jika dua (2) dijumlahkan dengan tujuhbelas (17) muncul angka sembilanbelas (19) 
 19 » (1-5-7): 786 + 157 + 786 = 1729 (19 - 13 = 6 layers)
 ```
 
-Kita sudah bahas bahwa [[fenomena 3-6-9|https://www.google.com/search?q=tesla+369&tbm=isch]] sudah [[Programming#regenerasi|terintegrasi]] dalam ''[[Programming#bagan|formasi-1729]]''.
+Kita sudah bahas bahwa [[fenomena 3-6-9|https://www.google.com/search?q=tesla+369&tbm=isch]] sudah [[Program#regenerasi|terintegrasi]] dalam ''[[Program#bagan|formasi-1729]]''.
 
 Jadi jika saya boleh merevisi pernyataan yang sekian lama menjadi [[12#khusus|kalimat misteri]] maka saya akan ubah seperti ini:
 
-<blockquote><b>''[[Programming#bagan|If you knew the magnificence of 1729 you would have a key to the universe.]]''</b></blockquote>
+<blockquote><b>''[[Program#bagan|If you knew the magnificence of 1729 you would have a key to the universe.]]''</b></blockquote>
 
 Dengan kata lain jika Anda bisa bersahabat dengan kecerdasan angka² maka kunci alam semesta ini ada di tangan Anda.
 
@@ -847,7 +847,7 @@ Jika Anda sependapat tentunya Anda bisa bayangkan bila keistimewaan dari bilanga
 
 * [[Sacred Geometri|https://blog.world-mysteries.com/science/sacred-geometry/]]
 
-Salah satu contoh bagaimana algoritma dari angka [[Programming#bagan|1729]] diterapkan dalam suatu proses dapat diuraikan sebagai berikut:
+Salah satu contoh bagaimana algoritma dari angka [[Program#bagan|1729]] diterapkan dalam suatu proses dapat diuraikan sebagai berikut:
 
 <br>[[71#pola|<img src=https://user-images.githubusercontent.com/36441664/81234126-5b1aeb00-9022-11ea-9fd6-bce550120b0a.png>]]
 
@@ -890,7 +890,7 @@ Dalam menetapkan bagan yang menjadi patokan maka perlu kita telusuri akar digita
 └── 2 + 4 + 7 = 13
 ```
 
-[[Programming#susunan|<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>]]
+[[Program#susunan|<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>]]
 
 Disini terlihat mengapa angka tigabelas (13) dan sembilan belas (19) mendominasi. 
 
@@ -907,7 +907,7 @@ Kita lanjut sampai ke bilangan paling dasar.
             └── 1 + 0 = 1
 ```
 
-[[Programming#proses|<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>]]
+[[Program#proses|<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>]]
 
 Terlihat bahwa angka ''1, 4, dan 7'' merupakan akar paling dasar.
 
@@ -918,7 +918,7 @@ Konsekuensinya semua angka² dibawah 114 adalah juga merupakan angka kunci, masi
 Untuk angka² lainnya kita atur seperti berikut:
 
 # Angka² diarahkan ke halaman formasi pengumpul yaitu ''formasi-786''.
-# Angka [[Programming#bagan|1729]] diarahkan hanya ke satu halaman yaitu yang Anda baca ini.
+# Angka [[Program#bagan|1729]] diarahkan hanya ke satu halaman yaitu yang Anda baca ini.
 
 Detilnya saya bahas [[Track#faktorisasi|terpisah]].
 
@@ -948,7 +948,7 @@ Masing² terdiri dari empat (4) proses dengan formasi hexagonal:
 19: (1-5-7) ... 786 + 157 + 786 = 1729
 ```
 
-Formasi hexagonal ini akan mengambil model ''[[Programming#model|Rekombinasi DNA]]'' yang terdiri dari kombinasi dua (2) rantai anti paralel dengan urutan siklus sesuai ''6:Primes(124875)'':
+Formasi hexagonal ini akan mengambil model ''[[Program#model|Rekombinasi DNA]]'' yang terdiri dari kombinasi dua (2) rantai anti paralel dengan urutan siklus sesuai ''6:Primes(124875)'':
 
 [[Mapping#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/81164524-b1ecda00-8fba-11ea-8915-3dc517a23ce2.png>]]
 
@@ -956,7 +956,7 @@ Formasi hexagonal ini akan mengambil model ''[[Programming#model|Rekombinasi DNA
 
 [[Mapping#pengembangan|<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>]]
 
-Fungsi input-output dari dua (2) pasang kromosom ini saya terapkan sebagai basis [[Programming#penelusuran|penelusuran]] dan [[Programming#pengembangan|pengembangan]] seperti berikut:
+Fungsi input-output dari dua (2) pasang kromosom ini saya terapkan sebagai basis [[Program#penelusuran|penelusuran]] dan [[Program#pengembangan|pengembangan]] seperti berikut:
 
 # Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk '''''formasi input (M dan F)'''''.  
 # [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk '''''formasi output (C1 dan C2)'''''.
@@ -981,11 +981,11 @@ Twin Primes:
 19: 1 - 5 - 7 = 157 » 5
 ```
 
-Realisasinya akan kita lakukan dengan ''[[Mapping|Proses Mapping]]'' sesuai ''[[Programming#proses|formasi-114]]'' yaitu:
+Realisasinya akan kita lakukan dengan ''[[Mapping|Proses Mapping]]'' sesuai ''[[Program#proses|formasi-114]]'' yaitu:
 
 ; 6 + 48 + 60 = 114
 
-Anda bisa ikuti bahwa penempatan [[Artifacts#Pemrograman|berikutnya]] akan sampai ke alur ''[[Programming#regenerasi|formasi 6-48-60]]'' berupa sebuah '''''Tabulasi 6 x 10 (60)''''' yang terintegrasi via ''48 bobot'' dari [[Programming#table-of-contents|rangkaian paparan]].
+Anda bisa ikuti bahwa penempatan [[Artifacts#Pemrograman|berikutnya]] akan sampai ke alur ''[[Program#regenerasi|formasi 6-48-60]]'' berupa sebuah '''''Tabulasi 6 x 10 (60)''''' yang terintegrasi via ''48 bobot'' dari [[Program#table-of-contents|rangkaian paparan]].
 
 ====Regenerasi====
 
@@ -997,7 +997,7 @@ Sekarang kita tahu bahwa bilangan² prima ini memiliki sifat sangat istimewa mem
 
 [[dunia internet|<img src=https://user-images.githubusercontent.com/36441664/81795324-3220bb80-9536-11ea-85bd-2e69836c07ef.jpg>]]
 
-Sejauh yang saya explore ada beberapa acuan yang menggunakan keistimewaan bilangan prima seperti beberapa ''[[Programming#referensi|referensi]]'' yang saya daftarkan di bawah paparan.
+Sejauh yang saya explore ada beberapa acuan yang menggunakan keistimewaan bilangan prima seperti beberapa ''[[Program#referensi|referensi]]'' yang saya daftarkan di bawah paparan.
 
 Kesimpulan akhirnya adalah bahwa masih banyak sifat dari angka² ini yang belum terpetakan. Bahkan bisa jadi memang belum terungkap oleh para ilmuwan sekalipun.
 
@@ -1074,15 +1074,15 @@ Disini Anda sudah berada di bagian akhir dari pemaparan yang panjang ini. Jika A
 
 <br>[[Mapping#penelusuran|<img src=https://user-images.githubusercontent.com/36441664/81073931-88787380-8f12-11ea-848c-def954dc94ea.png>]]
 
-Seperti mungkin sudah Anda duga bahwa dari sejak mula masih begitu banyak [[Programming#skema|skema]] dari angka² istimewa ini yang belum terpetakan. 
+Seperti mungkin sudah Anda duga bahwa dari sejak mula masih begitu banyak [[Program#skema|skema]] dari angka² istimewa ini yang belum terpetakan. 
 
-Dengan demikian tentunya uraian dari [[Programming#konsep|konsep]] dan perolehan [[Programming#realisasi|hasil akhir]] yang didapat bisa jadi benar bisa juga salah.
+Dengan demikian tentunya uraian dari [[Program#konsep|konsep]] dan perolehan [[Program#realisasi|hasil akhir]] yang didapat bisa jadi benar bisa juga salah.
 
 Perlu dicatat bahwa:
-# Dari sekian [[Programming#diagram|konfigurasi]] yang [[Programming#struktur|dikumpulkan]] banyak analisa dan perhitungan komputer yang dipublikasikan oleh para ilmuwan yang bisa juga tidak tepat.
-# Salah satu contohnya adalah tentang jumlah pasangan kromosom manusia yang semula diyakini para ilmuwan sebanyak 24 yang ternyata butuh waktu sekian lama untuk kemudian [[Programming#regenerasi|terkoreksi]] bahwa sebenarnya adalah 23.
-# Jadi untuk maju ke pemrograman maka kita harus menentukan suatu [[Programming#metode|metode]] pada proses [[Programming#interaksi|interaksi]] yang belum diyakini benar atau salahnya.
-# [[Programming#mapping|Pemetaan]] dengan bantuan komputer akan membantu dalam hal menentukan [[Programming#arsitektur|target]] dan melakukan [[Programming#konfigurasi|validasi]] sehingga dapat menetapkan [[Programming#implementasi|algoritma]] yang lebih tepat dan lebih akurat lagi.
+# Dari sekian [[Program#diagram|konfigurasi]] yang [[Program#struktur|dikumpulkan]] banyak analisa dan perhitungan komputer yang dipublikasikan oleh para ilmuwan yang bisa juga tidak tepat.
+# Salah satu contohnya adalah tentang jumlah pasangan kromosom manusia yang semula diyakini para ilmuwan sebanyak 24 yang ternyata butuh waktu sekian lama untuk kemudian [[Program#regenerasi|terkoreksi]] bahwa sebenarnya adalah 23.
+# Jadi untuk maju ke pemrograman maka kita harus menentukan suatu [[Program#metode|metode]] pada proses [[Program#interaksi|interaksi]] yang belum diyakini benar atau salahnya.
+# [[Program#mapping|Pemetaan]] dengan bantuan komputer akan membantu dalam hal menentukan [[Program#arsitektur|target]] dan melakukan [[Program#konfigurasi|validasi]] sehingga dapat menetapkan [[Program#implementasi|algoritma]] yang lebih tepat dan lebih akurat lagi.
 
 Sebagai kata akhir uraian ini, saya hanya bisa menyimpulkan bahwa alam ini mengikuti suatu kaidah yang sudah ditentukan.<br><br>
 
