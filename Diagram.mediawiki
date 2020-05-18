@@ -126,6 +126,10 @@ Prinsip yang disarankan [[Diagram#metode-oops|Metode OOPs]] sesuai paradigma pem
 # Perluas fungsionalitas kelas setiap kali Anda mendapatkan kesempatan untuk menyelesaikan analisis kompleks menggunakan pewarisan. Ubah mereka menjadi skrip yang dapat dieksekusi dan letakkan di dalam modul kecil. 
 # Bangun kebiasaan memodulasi pekerjaan Anda sehingga dapat dengan mudah digunakan kembali dan diperluas oleh siapa saja, di mana saja.  
 
+===Modul===
+====Scope====
+====Extend====
+
 ===Proses===
 
 Dalam setiap penurunan dari ''Metoda OOP'' kita akan mendapatkan turunan² baru. Guna pewarisan dan perekaman interaksi kita perlu menetapkan ''[[identifikasi|https://id.wikipedia.org/wiki/Identifikasi]]'' dari masing² turunan tersebut berdasarkan ''[[Diagram#hirarki|hirarki]]'' dan ''[[Diagram#korelasi|korelasi]]'' nya. 
@@ -187,7 +191,6 @@ Pengertian dari modul:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/75611063-980dc180-5b49-11ea-996b-64eeaba0f2b2.png width=800>]]
 
-===Extend===
 
 ====Node.js====
 [[Node.js|https://en.wikipedia.org/wiki/Node.js]] adalah salah satu bahasa pemrograman yang memungkinkan pembuatan Web Server dan alat jaringan menggunakan JavaScript dan kumpulan [[Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.  
