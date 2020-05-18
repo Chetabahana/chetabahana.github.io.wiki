@@ -173,8 +173,6 @@ Fungsi Node.js adalah ''[[non-pemblokiran|https://en.wikipedia.org/wiki/Node.js#
 
 ===Proses===
 
-====Sinergi====
-
 * [[Update package for commonjs import patterns|https://github.com/graphql/graphiql/issues/1090]]
 
 [[Situs GitHub]] memungkinkan Anda untuk mengatur proses penampilan ''[[konten html|https://id.wikipedia.org/wiki/HTML]]'' di internet dalam satu waktu yang bersamaan walaupun file² atau [[Diagram#modul|modul²]] yang Anda gunakan berada di banyak ''repository'' yang berlainan.
@@ -188,6 +186,8 @@ Sebagai analogi, pikirkan boneka Rusia yang cocok satu sama lain. Setiap tata le
 [[Program#skema|<img src=https://user-images.githubusercontent.com/36441664/73657512-01bebb00-46c5-11ea-8d2c-0188b6ea075b.png width=400>]]
 
 Ketika tata letak menentukan tata letak lain, itu berarti konten tata letak pertama akan dimasukkan ke dalam tag <code>{{content}}</code> tata letak kedua. 
+
+====Sinergi====
 
 Diagram berikut menunjukkan cara kerja tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
 
