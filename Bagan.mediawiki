@@ -80,7 +80,7 @@ Pinned Repository (6 Repos) => 6 Project
 
 Sesuai dengan tujuan setiap project maka apapun bentuknya dipastikan semuanya hanya terdiri dari ''[[2|dua (2)]]'' jenis proses yaitu ''[[internal|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Internal]]'' dan ''[[external|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Eksternal]]''. 
 
-[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
+[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
 
 Bila Anda sematkan ke ''[[6|enam (6)]]'' projek tersebut sesuai konfigurasi ini maka secara total akan didapat jumlah bagian² dari strukturnya seperti berikut:
 
@@ -171,10 +171,10 @@ if __name__ == "__main__" :
 ====Konversi====
 
 
-Simak perubahan ''[[Programming#pola|7:Primes(142857)]]'' ke ''[[Programming#metode|Primes(124875)]]'' berikut:
+Simak perubahan ''[[Program#pola|7:Primes(142857)]]'' ke ''[[Program#metode|Primes(124875)]]'' berikut:
 
 <table><tr>
-<td>[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif>]]</td>
+<td>[[Program#implementasi|<img src=https://user-images.githubusercontent.com/36441664/73917596-52672b80-48f2-11ea-96bd-5495c80af744.gif>]]</td>
 <td>[[9|<img src=https://user-images.githubusercontent.com/36441664/73604742-36991800-45c8-11ea-9cc1-026e423c9741.png width=275>]]</td>
 <td>[[6|<img src=https://user-images.githubusercontent.com/36441664/74015009-637f6d80-49c2-11ea-9fb3-34279f881445.png width=220>]]
 </td>
@@ -246,7 +246,7 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 
 ====Eksternal====
 
-Seperti telah dijelaskan pada bagian ''[[Diagram#Konstruksi|Konstruksi Diagram]]'', pembentukan ''[[Diagram#piramida|piramida data]]'' pada project ini ''[[Programming|dikonfigurasikan]]'' dengan ''[[Diagram#paket-npm|Paket NPM]]'' pada setiap repository [[Tree#arsitektur|yang terkait]] dan diupdate secara otomatis berdasarkan ''[[Tree#Delivery|progresnya]]'' terhadap ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' via ''[[Tree#custom-api|Custom API]]'' dan ''[[GitHub Actions]]''.
+Seperti telah dijelaskan pada bagian ''[[Diagram#Konstruksi|Konstruksi Diagram]]'', pembentukan ''[[Diagram#piramida|piramida data]]'' pada project ini ''[[Program|dikonfigurasikan]]'' dengan ''[[Diagram#paket-npm|Paket NPM]]'' pada setiap repository [[Tree#arsitektur|yang terkait]] dan diupdate secara otomatis berdasarkan ''[[Tree#Delivery|progresnya]]'' terhadap ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' via ''[[Tree#custom-api|Custom API]]'' dan ''[[GitHub Actions]]''.
 
 [[Akun-GitHub-Actions|<img src=https://user-images.githubusercontent.com/36441664/71581711-14c7f380-2b39-11ea-9f61-8cf3df12a100.png>]]
 
