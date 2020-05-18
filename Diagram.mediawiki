@@ -34,7 +34,8 @@ Berdasarkan [[Metode OOPs|https://en.wikipedia.org/wiki/Object-oriented_programm
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]  
 
-; Encapsulation
+====Kapsul====
+
 Encapsulation merupakan suatu mekanisme untuk menyembunyikan atau memproteksi suatu proses dari kemungkinan interferensi atau penyalahgunaan dari luar sistem dan sekaligus menyederhanakan penggunaan sistem tersebut.
 
 # Istilah enkapsulasi sebenarnya adalah kombinasi data dan fungsionalitas dalam sebuah unit tunggal sebagai bentuk untuk menyembunyikan detail informasi.
@@ -43,7 +44,8 @@ Encapsulation merupakan suatu mekanisme untuk menyembunyikan atau memproteksi su
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://en.wikipedia.org/wiki/Object-oriented_programming#Encapsulation]]   
 Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebut, tanpa kita perlu tahu komposisi bahan bakar, udara dan kalor yang diperlukan untuk proses tersebut.
 
-; Abstraction
+
+====Abstrak====
 
 Abstraction adalah suatu cara untuk melihat suatu object dalam bentuk yang lebih sederhana. Sebagai contoh kita tidak melihat sebuah mobil sebagai ribuan komponen elektronik, sistem mekanik dengan empat buah ban, jok, stir kemudi dan sebagainya.  
 
@@ -78,7 +80,7 @@ Dengan konsep ini class yang dibuat cukup mendefinisikan attribute dan method ya
 
 ===Hirarki===
 
-; Class
+====Class====
 
 * [[JavaScript Classes - Definition|https://www.w3schools.com/js/js_classes.asp]]
 Definisi untuk [[class|https://en.wikipedia.org/wiki/Class_(computer_programming)]] adalah format data dan prosedur yang tersedia untuk jenis atau class objek tertentu; mungkin juga berisi data ([[property|https://en.wikipedia.org/wiki/Property_(programming)]]) dan prosedur ([[metode|https://en.wikipedia.org/wiki/Method_(computer_programming)]]).
@@ -94,7 +96,7 @@ Hubungan antara Class, Method dan Attribute (property) bisa dijelaskan sbb:
 # Method atau yang biasa juga disebut behaviour merupakan bagian yang dimiliki oleh sebuah class yang dapat melakukan operasi, bertindak atau mengerjakan sesuatu.
 # Attribute atau yang biasa juga disebut state/properties/field merupakan bagian yang dimiliki oleh sebuah class yang tidak melakukan operasi tetapi kepadanya dilakukan operasi sehingga dapat merubah nilai dari attribute tersebut.
 
-; Object
+====Object====
 
 * [[JavaScript Objects|https://www.w3schools.com/js/js_object_definition.asp]]
 * [[JavaScript Object Methods|https://www.w3schools.com/js/js_object_methods.asp]]
