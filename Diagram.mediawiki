@@ -172,9 +172,32 @@ Fungsi Node.js adalah ''[[non-pemblokiran|https://en.wikipedia.org/wiki/Node.js#
 
 * [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
 * [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
+* [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
+
 [[NPM|https://en.wikipedia.org/wiki/Npm_(software)]] adalah salah satu [[pengelola paket|https://en.wikipedia.org/wiki/List_of_software_package_management_systems]] yang berbasis [[modul|https://github.com/chetabahana/tree/tree/master/deps/npm/node_modules]]. Ini adalah manajer paket default untuk lingkungan runtime JavaScript [[Diagram#Nodejs|Node.js]].
-<br /><br />
-[[<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>|https://www.npmjs.com/]]
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>|https://www.npmjs.com/]]
+
+Untuk step berikut npm mendukung properti "scripts" dari file package.json:
+
+* <code>prepublish</code>: Jalankan SEBELUM paket ini dikemas dan dipublikasikan, serta pada instalasi npm lokal tanpa argumen. (Lihat di bawah)
+* <code>prepare</code>: Jalankan keduanya SEBELUM paket dikemas dan dipublikasikan, pada npm lokal instal tanpa argumen apa pun, dan ketika menginstal dependensi git (Lihat di bawah). Ini dijalankan SETELAH pra-publikasi, tetapi SEBELUM pra-publikasi Hanya.
+* <code>prepublishOnly</code>: Jalankan SEBELUM paket disiapkan dan dikemas, HANYA pada npm publish. (Lihat di bawah.)
+* <code>prepack</code>: jalankan SEBELUM tarball dikemas (pada paket npm, npm publish, dan ketika menginstal dependensi git)
+* <code>postpack</code>: Jalankan SETELAH tarball telah dihasilkan dan dipindahkan ke tujuan akhirnya.
+* <code>publish, postpublish</code>: Jalankan SETELAH paket diterbitkan.
+* <code>prepublishOnly</code>: Jalankan SEBELUM paket diinstal
+* <code>instal, postinstall</code>: Jalankan SETELAH paket diinstal.
+* <code>preuninstall, uninstall</code>: Jalankan SEBELUM paket dihapus.
+* <code>postuninstall</code>: Jalankan SETELAH paket itu dihapus.
+* <code>preversion</code>: Jalankan SEBELUM menabrak versi paket.
+* <code>version</code>: Jalankan SETELAH membenturkan versi paket, tetapi SEBELUM komit.
+* <code>postversion</code>: Jalankan SETELAH menabrak versi paket, dan SETELAH komit.
+* <code>pretest, test, posttest</code>: Dijalankan oleh perintah tes npm.
+* <code>prestop, stop, poststop</code>: Dijalankan oleh perintah npm stop.
+* <code>prestart, start, poststart</code>: Dijalankan oleh perintah start npm.
+* <code>prerestart, restart, postrestart</code>: Dijalankan oleh perintah restart npm. Catatan: npm restart akan menjalankan skrip berhenti dan mulai jika tidak ada skrip restart yang disediakan.
+* <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
 
 ===Proses===
 
@@ -260,30 +283,6 @@ export function Prototypes() { // <- module AND prototype code (public)
 const anotherPrivateHello = 'hello'; // <- module code (private)
 export const anotherPublicHello = 'hello'; // <- module code (public)
 ```
-
-====Scripts Field====
-* [[How npm handles the "scripts" field|https://docs.npmjs.com/misc/scripts.html]]
-
-Untuk step berikut npm mendukung properti "scripts" dari file package.json:
-
-* <code>prepublish</code>: Jalankan SEBELUM paket ini dikemas dan dipublikasikan, serta pada instalasi npm lokal tanpa argumen. (Lihat di bawah)
-* <code>prepare</code>: Jalankan keduanya SEBELUM paket dikemas dan dipublikasikan, pada npm lokal instal tanpa argumen apa pun, dan ketika menginstal dependensi git (Lihat di bawah). Ini dijalankan SETELAH pra-publikasi, tetapi SEBELUM pra-publikasi Hanya.
-* <code>prepublishOnly</code>: Jalankan SEBELUM paket disiapkan dan dikemas, HANYA pada npm publish. (Lihat di bawah.)
-* <code>prepack</code>: jalankan SEBELUM tarball dikemas (pada paket npm, npm publish, dan ketika menginstal dependensi git)
-* <code>postpack</code>: Jalankan SETELAH tarball telah dihasilkan dan dipindahkan ke tujuan akhirnya.
-* <code>publish, postpublish</code>: Jalankan SETELAH paket diterbitkan.
-* <code>prepublishOnly</code>: Jalankan SEBELUM paket diinstal
-* <code>instal, postinstall</code>: Jalankan SETELAH paket diinstal.
-* <code>preuninstall, uninstall</code>: Jalankan SEBELUM paket dihapus.
-* <code>postuninstall</code>: Jalankan SETELAH paket itu dihapus.
-* <code>preversion</code>: Jalankan SEBELUM menabrak versi paket.
-* <code>version</code>: Jalankan SETELAH membenturkan versi paket, tetapi SEBELUM komit.
-* <code>postversion</code>: Jalankan SETELAH menabrak versi paket, dan SETELAH komit.
-* <code>pretest, test, posttest</code>: Dijalankan oleh perintah tes npm.
-* <code>prestop, stop, poststop</code>: Dijalankan oleh perintah npm stop.
-* <code>prestart, start, poststart</code>: Dijalankan oleh perintah start npm.
-* <code>prerestart, restart, postrestart</code>: Dijalankan oleh perintah restart npm. Catatan: npm restart akan menjalankan skrip berhenti dan mulai jika tidak ada skrip restart yang disediakan.
-* <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
 
 ====Import/Export====
 * [[From zero to webpack|https://www.jumoel.com/2017/zero-to-webpack.html]]
