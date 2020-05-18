@@ -131,7 +131,38 @@ Prinsip yang disarankan [[Diagram#metode-oops|Metode OOPs]] sesuai paradigma pem
 # Bangun kebiasaan memodulasi pekerjaan Anda sehingga dapat dengan mudah digunakan kembali dan diperluas oleh siapa saja, di mana saja.  
 
 ===Modul===
+
+Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda lakukan dengan berbagai macam pola dan style. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71568220-17562900-2af8-11ea-82af-5a0d560932ce.png width=300>|https://www.researchgate.net/figure/Modular-programming-architecture_fig10_256439362]]<br>
+
+Pengertian dari modul:  
+* standar atau satuan pengukur
+* unit kecil dari satu sistem yang dapat beroperasi sendiri
+* satuan bebas yang merupakan bagian dari struktur keseluruhan
+* satuan standar yang bersama-sama dengan yang lain digunakan secara bersama
+* komponen dari suatu sistem yang berdiri sendiri, tetapi menunjang program dari sistem itu
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=600>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/75611063-980dc180-5b49-11ea-996b-64eeaba0f2b2.png width=800>]]
+
 ====Scope====
+
+[[Node.js|https://en.wikipedia.org/wiki/Node.js]] adalah salah satu bahasa pemrograman yang memungkinkan pembuatan Web Server dan alat jaringan menggunakan JavaScript dan kumpulan [[Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.  
+
+[[Modul disediakan|https://github.com/chetabahana/tree/tree/master/lib]] untuk sistem file [[I/O|https://en.wikipedia.org/wiki/Input/output]], jaringan ([[DNS|https://en.wikipedia.org/wiki/Domain_Name_System]], [[HTTP|https://en.wikipedia.org/wiki/HTTP]], [[TCP|https://en.wikipedia.org/wiki/Transmission_Control_Protocol]], [[TLS/SSL|https://en.wikipedia.org/wiki/Transport_Layer_Security]], atau [[UDP|https://en.wikipedia.org/wiki/User_Datagram_Protocol]]), [[data biner|https://en.wikipedia.org/wiki/Binary_file]] (buffer), fungsi [[kriptografi|https://en.wikipedia.org/wiki/Cryptography]], [[aliran data|https://en.wikipedia.org/wiki/Stream_(computing)]], dan fungsi inti lainnya yang semuanya dapat difungsikan [[via API|https://nodejs.org/api/modules.html]]. Selain Javascript, Modul Node.js juga support [[CoffeeScript|https://github.com/chetabahana/tree/blob/master/deps/npm/docs/content/using-npm/scripts.md#use-cases]], Dart, TypeScript, ClojureScript dll.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70564806-6c6ee100-1bc3-11ea-8beb-3843de6ef1c7.jpg>|https://en.wikipedia.org/wiki/Node.js]]  
+
+Node.js terutama digunakan untuk membangun [[program jaringan Web server|https://en.wikipedia.org/wiki/Server-side_scripting]] seperti halnya [[PHP|https://en.wikipedia.org/wiki/PHP]]. Perbedaan paling signifikan antara Node.js dan PHP adalah bahwa sebagian besar fungsi dalam blok PHP hingga selesai (perintah hanya dijalankan setelah perintah sebelumnya selesai).  
+
+Dari ''[[sejumlah bahasa pemrograman|https://en.wikipedia.org/wiki/List_of_programming_languages_by_type]]'' yang tersedia,  Node.js ini masih tergolong baru. Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisnya mengkritisi pengelolaan di banyak server dimana umum terjadi kode memblok keseluruhan proses dalam kasus koneksi simultan atau menyisakan banyak tumpukan eksekusi.  
+
+Fungsi Node.js adalah ''[[non-pemblokiran|https://en.wikipedia.org/wiki/Node.js#Overview]]'', perintah dijalankan secara bersamaan atau bahkan paralel dengan menggunakan panggilan balik (''[[Callback|https://en.wikipedia.org/wiki/Callback_(computer_programming)]]'') untuk menandakan penyelesaian atau kegagalan.
+
 ====Extend====
 
 ===Proses===
@@ -173,38 +204,6 @@ Dengan menerapkan ''[[Jekyll/Liquid]]'' pada project, maka Anda akan dapat setel
 Anda pun dapat memilih untuk mengabaikan pengaturan dari pasangan lingkup / nilai lain dengan menentukan ''[[Korelasi yang lebih spesifik|https://en.wikipedia.org/wiki/Correlation_and_dependence]]'' untuk lingkup tersebut.
 
 Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada setiap jenjang penurunan sehingga memudahkan dalam konstruksi data yang dialirkan maupun rekonstruki pewarisan. 
-
-Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda lakukan dengan berbagai macam pola dan style. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71568220-17562900-2af8-11ea-82af-5a0d560932ce.png width=300>|https://www.researchgate.net/figure/Modular-programming-architecture_fig10_256439362]]<br>
-
-Pengertian dari modul:  
-* standar atau satuan pengukur
-* unit kecil dari satu sistem yang dapat beroperasi sendiri
-* satuan bebas yang merupakan bagian dari struktur keseluruhan
-* satuan standar yang bersama-sama dengan yang lain digunakan secara bersama
-* komponen dari suatu sistem yang berdiri sendiri, tetapi menunjang program dari sistem itu
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=400>|http://aosd.net/importance-of-modularity-in-programming/]]  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=600>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/75611063-980dc180-5b49-11ea-996b-64eeaba0f2b2.png width=800>]]
-
-
-====Node.js====
-[[Node.js|https://en.wikipedia.org/wiki/Node.js]] adalah salah satu bahasa pemrograman yang memungkinkan pembuatan Web Server dan alat jaringan menggunakan JavaScript dan kumpulan [[Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.  
-
-[[Modul disediakan|https://github.com/chetabahana/tree/tree/master/lib]] untuk sistem file [[I/O|https://en.wikipedia.org/wiki/Input/output]], jaringan ([[DNS|https://en.wikipedia.org/wiki/Domain_Name_System]], [[HTTP|https://en.wikipedia.org/wiki/HTTP]], [[TCP|https://en.wikipedia.org/wiki/Transmission_Control_Protocol]], [[TLS/SSL|https://en.wikipedia.org/wiki/Transport_Layer_Security]], atau [[UDP|https://en.wikipedia.org/wiki/User_Datagram_Protocol]]), [[data biner|https://en.wikipedia.org/wiki/Binary_file]] (buffer), fungsi [[kriptografi|https://en.wikipedia.org/wiki/Cryptography]], [[aliran data|https://en.wikipedia.org/wiki/Stream_(computing)]], dan fungsi inti lainnya yang semuanya dapat difungsikan [[via API|https://nodejs.org/api/modules.html]]. Selain Javascript, Modul Node.js juga support [[CoffeeScript|https://github.com/chetabahana/tree/blob/master/deps/npm/docs/content/using-npm/scripts.md#use-cases]], Dart, TypeScript, ClojureScript dll.  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/70564806-6c6ee100-1bc3-11ea-8beb-3843de6ef1c7.jpg>|https://en.wikipedia.org/wiki/Node.js]]  
-
-Node.js terutama digunakan untuk membangun [[program jaringan Web server|https://en.wikipedia.org/wiki/Server-side_scripting]] seperti halnya [[PHP|https://en.wikipedia.org/wiki/PHP]]. Perbedaan paling signifikan antara Node.js dan PHP adalah bahwa sebagian besar fungsi dalam blok PHP hingga selesai (perintah hanya dijalankan setelah perintah sebelumnya selesai).  
-
-Dari ''[[sejumlah bahasa pemrograman|https://en.wikipedia.org/wiki/List_of_programming_languages_by_type]]'' yang tersedia,  Node.js ini masih tergolong baru. Node.js [[lahir|https://en.wikipedia.org/wiki/Node.js#History]] ketika penulisnya mengkritisi pengelolaan di banyak server dimana umum terjadi kode memblok keseluruhan proses dalam kasus koneksi simultan atau menyisakan banyak tumpukan eksekusi.  
-
-Fungsi Node.js adalah ''[[non-pemblokiran|https://en.wikipedia.org/wiki/Node.js#Overview]]'', perintah dijalankan secara bersamaan atau bahkan paralel dengan menggunakan panggilan balik (''[[Callback|https://en.wikipedia.org/wiki/Callback_(computer_programming)]]'') untuk menandakan penyelesaian atau kegagalan.
-
 ====File Structure====
 * [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
 * [[Folder structure for a Node.js project|https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project]]
