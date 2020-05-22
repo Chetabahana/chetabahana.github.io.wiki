@@ -99,6 +99,63 @@ Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan te
 Cara mengatur ''[[Diagram#hirarki|tata letak project]]'' sesuai dengan suatu ''[[konfigurasi angka²|https://en.wikipedia.org/wiki/List_of_numbers]]'' bentuk dalam apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian tersendiri.
 
 ===Koleksi===
+
+
+====Filter====
+
+* [[Python program to check prime number using object oriented approach|https://www.includehelp.com/python/program-to-check-prime-number-using-object-oriented-approach.aspx]]
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72174734-fb625980-340c-11ea-94f1-b77d75267b19.gif width=400>]]
+
+```python
+# Define a class for Checking prime number
+class Check :
+    
+    # Constructor
+    def __init__(self,number) :
+        self.num = number
+       
+    # define a method for checking number is prime or not 
+    def isPrime(self) :
+        
+        for i in range(2, int(num ** (1/2)) + 1) :
+            
+            # if any number is divisible by i 
+            # then number is not prime
+            # so return False
+            if num % i == 0 :
+                return False
+        
+        # if number is prime then return True
+        return True
+
+
+# Main code 
+if __name__ == "__main__" :
+    
+    # input number
+    num = 11
+    
+    # make an object of Check class
+    check_prime = Check(num)
+    
+    # method calling
+    print(check_prime.isPrime())
+    
+    num = 14
+    check_prime = Check(num)
+    print(check_prime.isPrime())        
+
+```
+
+[[https://user-images.githubusercontent.com/36441664/72429611-f6155e00-37c2-11ea-8f63-42ed1db1370f.jpg]]
+
+====Reserve====
+
+* [[Metadata model for TDWG standards|https://github.com/tdwg/rs.tdwg.org#model]]
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/71586759-dd177680-2b4d-11ea-9f6b-164d8f1ef009.png>|https://www.listendata.com/2019/08/python-object-oriented-programming.html]]
+
 Seperti halnya ''[[19|formasi-19]]'' maka pada formasi yang terbentuk dari angka ini juga terjadi '''''rotasi''''' kedalam '''''[[3|tiga (3)]]''''' grup dimana angka ''[[19|sembilan belas (19)]]'' berfungsi sebagai ''[[Programming#pattern|angka batas]]'':
 
 * batas faktor pada grup pertama
@@ -234,62 +291,6 @@ Karena formasi ini diawali dengan angka dasar ''[[2|dua (2)]]'' dan pembagian di
 -------+----+----
 *3:4:9 | 30 | -  
 ```
-====Filter====
-
-* [[Python program to check prime number using object oriented approach|https://www.includehelp.com/python/program-to-check-prime-number-using-object-oriented-approach.aspx]]
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72174734-fb625980-340c-11ea-94f1-b77d75267b19.gif width=400>]]
-
-```python
-# Define a class for Checking prime number
-class Check :
-    
-    # Constructor
-    def __init__(self,number) :
-        self.num = number
-       
-    # define a method for checking number is prime or not 
-    def isPrime(self) :
-        
-        for i in range(2, int(num ** (1/2)) + 1) :
-            
-            # if any number is divisible by i 
-            # then number is not prime
-            # so return False
-            if num % i == 0 :
-                return False
-        
-        # if number is prime then return True
-        return True
-
-
-# Main code 
-if __name__ == "__main__" :
-    
-    # input number
-    num = 11
-    
-    # make an object of Check class
-    check_prime = Check(num)
-    
-    # method calling
-    print(check_prime.isPrime())
-    
-    num = 14
-    check_prime = Check(num)
-    print(check_prime.isPrime())        
-
-```
-
-[[https://user-images.githubusercontent.com/36441664/72429611-f6155e00-37c2-11ea-8f63-42ed1db1370f.jpg]]
-
-====Reserve====
-
-* [[Metadata model for TDWG standards|https://github.com/tdwg/rs.tdwg.org#model]]
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/71586759-dd177680-2b4d-11ea-9f6b-164d8f1ef009.png>|https://www.listendata.com/2019/08/python-object-oriented-programming.html]]
-
-
 ===Pemetaan===
 
 [[https://user-images.githubusercontent.com/36441664/71418867-6686fe80-269f-11ea-81b2-2442291cebc0.png]]
