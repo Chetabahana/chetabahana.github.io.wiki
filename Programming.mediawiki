@@ -72,6 +72,8 @@ Memiliki konsep getter dan setter implisit yang memungkinkan Anda untuk menyembu
 
 Pembuat dan penyetel tersirat adalah benar-benar dua fungsi yang terlihat seperti properti tunggal untuk pengguna objek. Satu fungsi — pengambil — disebut ketika properti dibaca. Fungsi lainnya — setter — dipanggil ketika properti diatur. 
 
+===Property===
+
 Bersama-sama, fungsi-fungsi ini memungkinkan pengguna kelas Anda untuk mengakses properti pribadi seolah-olah mereka mengakses properti publik. 
 
 Selain itu, akses diberikan tanpa memiliki dua fungsi publik untuk setiap properti pribadi yang menyediakan akses baca dan tulis.  
@@ -82,7 +84,7 @@ Manfaat tambahan dari fungsi setter adalah menyediakan tempat yang nyaman untuk 
 
 Menggunakan fungsi setter, suatu objek dapat berpotensi memvalidasi data sebelum disimpan secara internal, mengurangi kebutuhan untuk lebih lanjut memeriksa data setiap kali digunakan dan memberikan beberapa ukuran konsistensi untuk keadaan internal objek.
 
-===Antarmuka===
+====Antarmuka====
 
 Anda sekarang memiliki kemampuan untuk melakukan pekerjaan tambahan ketika salah satu dipanggil. , argumen diperiksa dan metode dipanggil, tetapi sekarang dilakukan secara implisit alih-alih secara eksplisit, menghapus kemungkinan kesalahan pengguna dan menyembunyikan detail implementasi.  
 
@@ -96,7 +98,7 @@ Anda tahu menggunakan kunci, shifter (dan mungkin kopling), pedal gas dan pedal 
  
 Menyembunyikan kompleksitas mobil dari pengguna memungkinkan siapa saja, bukan hanya mekanik, untuk mengendarai mobil. 
 
-===Mekanisme===
+====Mekanisme====
 
 Dengan cara yang sama, menyembunyikan fungsionalitas kompleks objek Anda dari pengguna memungkinkan siapa saja untuk menggunakannya dan menemukan cara untuk menggunakannya kembali di masa depan terlepas dari pengetahuan mereka tentang cara kerja internal.  
 
