@@ -110,7 +110,7 @@ Namun, ada hibrida gas-listrik, motor listrik murni, dan berbagai mesin pembakar
 
 Ini berarti bahwa, meskipun mekanisme yang mendorong perubahan mobil, sistem itu sendiri berfungsi dengan cara yang sama dari perspektif pengguna.
 
-==Implementasi==
+==Integrasi==
 
 * [[Object-oriented programming in C#|https://kottans.org/csharp-slides/presentations/5-oop-pt1/#/]]
 * [[Object-Oriented Programming in JavaScript|https://www.freecodecamp.org/news/an-introduction-to-object-oriented-programming-in-javascript-8900124e316a/]]
@@ -162,7 +162,7 @@ const anotherPrivateHello = 'hello'; // <- module code (private)
 export const anotherPublicHello = 'hello'; // <- module code (public)
 ```
 
-====Scope====
+====Operasional====
 
 * [[From zero to webpack|https://www.jumoel.com/2017/zero-to-webpack.html]]
 * [[Browserify for webpack users'|https://gist.github.com/substack/68f8d502be42d5cd4942]]
@@ -183,7 +183,7 @@ Instalasi [[node_modules|https://github.com/graphql/graphiql/issues/1090#issueco
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70690599-915d7400-1ce9-11ea-8f87-f09a9154d4e8.png>|https://medium.com/@jeffrey.allen.lewis/the-ultimate-2018-webpack-4-and-babel-setup-guide-npm-yarn-dependencies-compared-entry-points-866b577da6a]]
 
-====Extend====
+====Pengelolaan====
 
 * [[Advanced Node.js Project Structure Tutorial|https://blog.codeship.com/advanced-node-js-project-structure-tutorial/]]
 * [[Structure preference for a large-scale Node.js project|https://gist.github.com/lancejpollard/1398757]]
@@ -214,7 +214,7 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 * <code>prerestart, restart, postrestart</code>: Dijalankan oleh perintah restart npm. Catatan: npm restart akan menjalankan skrip berhenti dan mulai jika tidak ada skrip restart yang disediakan.
 * <code>preshrinkwrap, shrinkwrap, postshrinkwrap</code>: Dijalankan oleh perintah npm shrinkwrap.
 
-===Proses===
+===Identifikasi===
 
 * [[Update package for commonjs import patterns|https://github.com/graphql/graphiql/issues/1090]]
 
@@ -230,7 +230,7 @@ Sebagai analogi, pikirkan boneka Rusia yang cocok satu sama lain. Setiap tata le
 
 Ketika tata letak menentukan tata letak lain, itu berarti konten tata letak pertama akan dimasukkan ke dalam tag <code>{{content}}</code> tata letak kedua. 
 
-====Sinergi====
+====Penampilan====
 
 * [[Structure of a NodeJS API Project|https://medium.com/codebase/structure-of-a-nodejs-api-project-cdecb46ef3f8]]
 * [[Folder structure for a Node.js project|https://stackoverflow.com/questions/5178334/folder-structure-for-a-node-js-project]]
@@ -260,7 +260,7 @@ Dalam contoh ini didapatkan keteraturan tata letak seperti ini:
 # Karena tata letak dokumen itu sendiri menentukan tata letak: halaman, konten dari <code>docs.html</code> didorong ke tag <code>{{content}}</code> di file tata letak <code>page.html</code>. 
 # Akhirnya karena tata letak halaman menentukan <code>layout: default</code>, konten dari <code>page.html</code> dimasukkan ke tag <code>{{content}}</code> file tata letak <code>default.html</code>.
 
-====Simetri====
+====Implementasi====
 Dimungkinkan juga untuk menentukan identifikasi secara global menggunakan ''[[pola glob|https://en.wikipedia.org/wiki/Glob_(programming)]]'' (berlaku terbatas pada pola yang mengandung <code>*)</code> saat mencocokkan default. 
 
 Sebagai contoh, dimungkinkan untuk mengatur tata letak khusus untuk setiap <code>special-page.html</code> dalam subfolder dari folder <code>section</code> bagian mana saja:
