@@ -104,6 +104,26 @@ layer|  i  |   f
 ```
 layer|  i  |   f
 -----+-----+------
+     |  1  | 2x -------
+  1  +-----+           |
+     |  2  | (7)       |
+-----+-----+------     |
+     |  3  | ..        |
+  2  +-----+           |
+     |  4  | (13)      |
+-----+-----+------     |
+     |  5  | ..  <-----
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
+
+[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
+
+
+```
+layer|  i  |   f
+-----+-----+------
      |  1  | (2,3)
   1  +-----+
      |  2  | (7)
@@ -117,9 +137,6 @@ layer|  i  |   f
      |  6  | (19)
 -----+-----+------
 ```
-
-[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
-
 ====Simetri====
 ====Typical====
 
