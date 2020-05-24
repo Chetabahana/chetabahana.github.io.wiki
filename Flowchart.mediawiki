@@ -63,8 +63,6 @@ Berdasarkan filosofi dari pola ''[[Flowchart#scope|Enkapsulasi]]'' kita akan kor
 
 ===Sinergi===
 
-[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
-
 ```
 layer|  i  |
 -----+-----+
@@ -83,6 +81,25 @@ layer|  i  |
 ```
 
 [[1#skema|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
+```
+layer|  i  |   f
+-----+-----+------
+     |  1  | ..
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | ..
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | ..
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
+
+[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 ```
 layer|  i  |   f
