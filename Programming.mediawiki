@@ -2,19 +2,17 @@
 
 __TOC__
 
-[[Program|<img src=https://user-images.githubusercontent.com/36441664/82759546-60e14080-9e18-11ea-845f-81aee6a63659.jpg>]]
-
-[[Dunia Internet|<img src=https://user-images.githubusercontent.com/36441664/82759549-62ab0400-9e18-11ea-9913-09c73d207dd6.jpg>]]
-
 ==Desain==
 
 * [[OOPs: Encapsulation|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/encapsulation.html]]
 
 Beberapa prinsip pemrograman berorientasi objek adalah prinsip-prinsip desain kelas.  
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/71261750-c19fb500-2370-11ea-8e0c-4c665cb77857.png width=500>|https://www.quora.com/What-is-encapsulation-with-simple-example-in-php]]
+<br>[[Program|<img src=https://user-images.githubusercontent.com/36441664/82759546-60e14080-9e18-11ea-845f-81aee6a63659.jpg>]]
 
 Menggunakan kelas yang dirancang dengan baik membantu meningkatkan stabilitas dan pemeliharaan aplikasi Anda. Objek yang dirancang dengan baik hanya memiliki satu tanggung jawab dan dapat digunakan kembali, fleksibel, dan dikemas.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71261750-c19fb500-2370-11ea-8e0c-4c665cb77857.png width=500>|https://www.quora.com/What-is-encapsulation-with-simple-example-in-php]]
 
 ===Kelas===
 
@@ -56,7 +54,7 @@ Di bawah ini adalah tiga versi kelas persegi panjang yang dirancang untuk mengga
 
 Memiliki konsep getter dan setter implisit yang memungkinkan Anda untuk menyembunyikan detail implementasi lebih lanjut dari pengguna saat mengatur atau membaca properti untuk menyegarkan apa yang ditampilkan di layar.
  
-[[<img src=https://user-images.githubusercontent.com/36441664/71555526-fe9a3480-2a5f-11ea-972a-eab603b3128e.png width=500>|https://www.py4e.com/html3/14-objects]]
+<br>[[Dunia Internet|<img src=https://user-images.githubusercontent.com/36441664/82759549-62ab0400-9e18-11ea-9913-09c73d207dd6.jpg>]]
 
 Pembuat dan penyetel tersirat adalah benar-benar dua fungsi yang terlihat seperti properti tunggal untuk pengguna objek. Satu fungsi — pengambil — disebut ketika properti dibaca. Fungsi lainnya — setter — dipanggil ketika properti diatur. 
 
@@ -64,6 +62,8 @@ Bersama-sama, fungsi-fungsi ini memungkinkan pengguna kelas Anda untuk mengakses
 
 Selain itu, akses diberikan tanpa memiliki dua fungsi publik untuk setiap properti pribadi yang menyediakan akses baca dan tulis.  
  
+[[<img src=https://user-images.githubusercontent.com/36441664/71555526-fe9a3480-2a5f-11ea-972a-eab603b3128e.png width=500>|https://www.py4e.com/html3/14-objects]]
+
 Manfaat tambahan dari fungsi setter adalah menyediakan tempat yang nyaman untuk memastikan bahwa data dibentuk dengan cara yang diharapkan oleh objek Anda.  
 
 Menggunakan fungsi setter, suatu objek dapat berpotensi memvalidasi data sebelum disimpan secara internal, mengurangi kebutuhan untuk lebih lanjut memeriksa data setiap kali digunakan dan memberikan beberapa ukuran konsistensi untuk keadaan internal objek.
