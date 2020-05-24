@@ -6,19 +6,15 @@ __TOC__
 
 * [[Mengenal Konsep OOP|https://idcloudhost.com/panduan/mengenal-pengertian-dan-konsep-oop/]]
 
-Beberapa prinsip pemrograman berorientasi objek adalah prinsip-prinsip desain kelas.  
+Beberapa prinsip pemrograman berorientasi objek adalah prinsip-prinsip desain kelas. Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. 
 
 <br>[[Program|<img src=https://user-images.githubusercontent.com/36441664/82759546-60e14080-9e18-11ea-845f-81aee6a63659.jpg>]]
-
-Untuk memudahkan dalam pemahaman terhadap ''[[Skema Kerja|http://github.com/chetabahana/chetabahana.github.io/wiki]]'' maka Anda dapat asumsi-kan bahwa implementasi dari Diagram Flowchart adalah sebagai antarmuka untuk mendapatkan bentuk detil dari opsi² yang tersedia guna menentukan langkah yang akan diambil pada suatu proses.  
-
-[[Bagan|<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>]]  
-
-Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
 
 Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang dapat dilakukannya. 
 # Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. 
 # Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
+
+[[Bagan|<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>]]  
 
 ===Kelas===
 
