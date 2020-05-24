@@ -444,92 +444,10 @@ Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] 
 ```
 
 ====Scope====
-
-* [[OOPs: Encapsulation|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/encapsulation.html]]
-
-Beberapa prinsip pemrograman berorientasi objek adalah prinsip-prinsip desain kelas.  
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/71261750-c19fb500-2370-11ea-8e0c-4c665cb77857.png width=500>|https://www.quora.com/What-is-encapsulation-with-simple-example-in-php]]
-
-Menggunakan kelas yang dirancang dengan baik membantu meningkatkan stabilitas dan pemeliharaan aplikasi Anda. Objek yang dirancang dengan baik hanya memiliki satu tanggung jawab dan dapat digunakan kembali, fleksibel, dan dikemas.
-
-[[Single responsibility principle|https://en.wikipedia.org/wiki/Single_responsibility_principle]] (SRP) menyatakan bahwa suatu kelas tidak boleh memiliki lebih dari satu tanggung jawab. Jika memang memiliki banyak tanggung jawab, perubahan satu tanggung jawab dapat secara tidak sengaja melanggar tanggung jawab lainnya di kelas.  
-
-Ini dapat menyebabkan efek domino di aplikasi Anda, menyebabkannya melakukan atau memecah dengan cara yang tidak terduga.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71580479-72594180-2b33-11ea-83f7-69ad5a681a94.png width=600>|http://xahlee.info/comp/oop.html]]
-
-Tanyakan pada diri Anda apakah objek yang Anda rancang dapat digunakan dalam versi aplikasi berikutnya dengan sedikit perubahan. Apakah bisa berfungsi jika aplikasi dikonfigurasi ulang? Bisakah ini bekerja di aplikasi lain?
-
-Anda akan dapat menjawab ya untuk setidaknya salah satu dari pertanyaan ini jika Anda sedang membangun objek fleksibel yang dapat digunakan kembali.
-
-Ketika Anda mulai menggunakan prinsip penyesuaian melalui pewarisan, objek Anda dapat mencapai tingkat usabilitas yang lebih tinggi.
-
-Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Mereka memiliki antarmuka publik yang memungkinkan Anda untuk berhasil menggunakan objek tanpa mengetahui apa pun tentang cara kerjanya. 
-
-Anda tidak perlu mengetahui detail internal untuk menggunakan objek selama Anda tahu cara menggunakan antarmuka publiknya.
-
 ====Extend====
-
-Saat mendesain objek, ingatlah usabilitas dan fleksibilitas. Anda ingin menulis kelas yang dapat digunakan berulang kali dalam aplikasi Anda, dan mungkin di kelas yang akan datang.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png>|https://www.onlineteachinghub.com/c-encapsulation/]]
-
-Pikirkan tentang sakelar lampu. Untuk menyalakan lampu, Anda cukup beralih sakelar. Anda tidak perlu menjadi tukang listrik atau mengerti apa pun tentang listrik untuk mengerjakan sistem listrik di sebuah ruangan. 
-
-Mobil adalah contoh bagus lainnya. Selama Anda tahu cara menggunakan pedal gas dan rem, setir, dan kunci kontak, Anda bisa mengemudi.
-
-Anda tidak perlu memahami bagaimana mesin, atau transmisi, atau sistem kelistrikan bekerja untuk mengendarai mobil. Anda juga tidak perlu tahu sifat-sifat spesifik mobil seperti ukuran mesin, tenaga kuda, atau torsi.
-
-Dalam pemrograman berorientasi objek, objek yang dirancang dengan baik merangkum data dan fungsionalitasnya dari objek lain. Anda dapat mempelajari lebih lanjut tentang enkapsulasi dalam konsep pemrograman berorientasi objek: Enkapsulasi.
-
-Di bawah ini adalah tiga versi kelas persegi panjang yang dirancang untuk menggambar persegi panjang. Setiap versi kelas membawanya lebih dekat untuk mencapai tujuan SRP, usabilitas ulang, fleksibilitas, dan enkapsulasi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png>|http://www.differencebetween.net/technology/software-technology/difference-between-data-hiding-and-data-encapsulation/]]
-
 ===Synergi===
-
-Memiliki konsep getter dan setter implisit yang memungkinkan Anda untuk menyembunyikan detail implementasi lebih lanjut dari pengguna saat mengatur atau membaca properti untuk menyegarkan apa yang ditampilkan di layar.
- 
-[[<img src=https://user-images.githubusercontent.com/36441664/71555526-fe9a3480-2a5f-11ea-972a-eab603b3128e.png width=500>|https://www.py4e.com/html3/14-objects]]
-
-Pembuat dan penyetel tersirat adalah benar-benar dua fungsi yang terlihat seperti properti tunggal untuk pengguna objek. Satu fungsi — pengambil — disebut ketika properti dibaca. Fungsi lainnya — setter — dipanggil ketika properti diatur. 
-
-Bersama-sama, fungsi-fungsi ini memungkinkan pengguna kelas Anda untuk mengakses properti pribadi seolah-olah mereka mengakses properti publik. 
-
-Selain itu, akses diberikan tanpa memiliki dua fungsi publik untuk setiap properti pribadi yang menyediakan akses baca dan tulis.  
- 
-Manfaat tambahan dari fungsi setter adalah menyediakan tempat yang nyaman untuk memastikan bahwa data dibentuk dengan cara yang diharapkan oleh objek Anda.  
-
-Menggunakan fungsi setter, suatu objek dapat berpotensi memvalidasi data sebelum disimpan secara internal, mengurangi kebutuhan untuk lebih lanjut memeriksa data setiap kali digunakan dan memberikan beberapa ukuran konsistensi untuk keadaan internal objek.
-
 ====Simetri====
-
-Anda sekarang memiliki kemampuan untuk melakukan pekerjaan tambahan ketika salah satu dipanggil. , argumen diperiksa dan metode dipanggil, tetapi sekarang dilakukan secara implisit alih-alih secara eksplisit, menghapus kemungkinan kesalahan pengguna dan menyembunyikan detail implementasi.  
-
-[[Diagram#encapsulation|<img src=https://user-images.githubusercontent.com/36441664/71260726-286f9f00-236e-11ea-803e-dd9f9ea70882.png>]]
-
-Metode pertama adalah untuk menyediakan cara yang disederhanakan dan dimengerti untuk menggunakan objek Anda tanpa perlu memahami kompleksitas di dalamnya.  
-
-Seperti disebutkan di atas, pengemudi tidak perlu tahu cara kerja mesin pembakaran internal. Cukup mengetahui bagaimana menghidupkan mobil, bagaimana melibatkan transmisi jika Anda ingin bergerak, cara menyediakan bahan bakar, cara menghentikan mobil, dan cara mematikan mesin.  
-
-Anda tahu menggunakan kunci, shifter (dan mungkin kopling), pedal gas dan pedal rem untuk menyelesaikan setiap operasi ini. Pengoperasian dasar ini membentuk antarmuka untuk mobil. Pikirkan sebuah antarmuka sebagai kumpulan hal-hal yang dapat Anda lakukan untuk mobil tanpa mengetahui bagaimana masing-masing hal itu bekerja.
- 
-Menyembunyikan kompleksitas mobil dari pengguna memungkinkan siapa saja, bukan hanya mekanik, untuk mengendarai mobil. 
-
 ====Typical====
-
-Dengan cara yang sama, menyembunyikan fungsionalitas kompleks objek Anda dari pengguna memungkinkan siapa saja untuk menggunakannya dan menemukan cara untuk menggunakannya kembali di masa depan terlepas dari pengetahuan mereka tentang cara kerja internal.  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71263914-8358c480-2375-11ea-9506-8f5563a5a015.png>|https://accu.org/index.php/journals/246]]
-
-Konsep ini menjaga detail implementasi tersembunyi dari sisa sistem adalah kunci untuk desain berorientasi objek.
- 
-Metode kedua adalah menyembunyikan kompleksitas adalah untuk mengelola perubahan. Saat ini sebagian besar dari kita yang berkendara menggunakan kendaraan dengan mesin pembakaran internal bertenaga bensin.  
-
-Namun, ada hibrida gas-listrik, motor listrik murni, dan berbagai mesin pembakaran internal yang menggunakan bahan bakar alternatif. Masing-masing tipe mesin memiliki mekanisme internal yang berbeda namun kami dapat menggerakkan masing-masing karena kompleksitasnya telah disembunyikan.  
-
-Ini berarti bahwa, meskipun mekanisme yang mendorong perubahan mobil, sistem itu sendiri berfungsi dengan cara yang sama dari perspektif pengguna.
 
 ===Matriks===
 ====Layout====
