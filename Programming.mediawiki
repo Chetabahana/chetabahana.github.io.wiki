@@ -20,11 +20,13 @@ Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang 
 # Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. 
 # Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
 
+===Kelas===
+
 Menggunakan kelas yang dirancang dengan baik membantu meningkatkan stabilitas dan pemeliharaan aplikasi Anda. Objek yang dirancang dengan baik hanya memiliki satu tanggung jawab dan dapat digunakan kembali, fleksibel, dan dikemas.
 
 [[Diagram|<img src=https://user-images.githubusercontent.com/36441664/71261750-c19fb500-2370-11ea-8e0c-4c665cb77857.png width=500>]]
 
-===Kelas===
+====Prinsip====
 
 [[Single responsibility principle|https://en.wikipedia.org/wiki/Single_responsibility_principle]] (SRP) menyatakan bahwa suatu kelas tidak boleh memiliki lebih dari satu tanggung jawab. Jika memang memiliki banyak tanggung jawab, perubahan satu tanggung jawab dapat secara tidak sengaja melanggar tanggung jawab lainnya di kelas.  
 
@@ -35,6 +37,9 @@ Ini dapat menyebabkan efek domino di aplikasi Anda, menyebabkannya melakukan ata
 Tanyakan pada diri Anda apakah objek yang Anda rancang dapat digunakan dalam versi aplikasi berikutnya dengan sedikit perubahan. Apakah bisa berfungsi jika aplikasi dikonfigurasi ulang? Bisakah ini bekerja di aplikasi lain?
 
 Anda akan dapat menjawab ya untuk setidaknya salah satu dari pertanyaan ini jika Anda sedang membangun objek fleksibel yang dapat digunakan kembali.
+
+
+====Flexible====
 
 Ketika Anda mulai menggunakan prinsip penyesuaian melalui pewarisan, objek Anda dapat mencapai tingkat usabilitas yang lebih tinggi.
 
@@ -52,10 +57,13 @@ Saat mendesain objek, ingatlah usabilitas dan fleksibilitas. Anda ingin menulis 
 
 Pikirkan tentang sakelar lampu. Untuk menyalakan lampu, Anda cukup beralih sakelar. Anda tidak perlu menjadi tukang listrik atau mengerti apa pun tentang listrik untuk mengerjakan sistem listrik di sebuah ruangan. 
 
+====Operasi====
+
 Mobil adalah contoh bagus lainnya. Selama Anda tahu cara menggunakan pedal gas dan rem, setir, dan kunci kontak, Anda bisa mengemudi.
 
 Anda tidak perlu memahami bagaimana mesin, atau transmisi, atau sistem kelistrikan bekerja untuk mengendarai mobil. Anda juga tidak perlu tahu sifat-sifat spesifik mobil seperti ukuran mesin, tenaga kuda, atau torsi.
 
+====Orientasi====
 Di bawah ini adalah tiga versi kelas persegi panjang yang dirancang untuk menggambar persegi panjang. Setiap versi kelas membawanya lebih dekat untuk mencapai tujuan SRP, usabilitas ulang, fleksibilitas, dan enkapsulasi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png>|http://www.differencebetween.net/technology/software-technology/difference-between-data-hiding-and-data-encapsulation/]]
