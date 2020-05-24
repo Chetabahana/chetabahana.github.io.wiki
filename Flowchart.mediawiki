@@ -62,6 +62,23 @@ Berdasarkan filosofi dari pola ''[[Flowchart#scope|Enkapsulasi]]'' kita akan kor
 <br>[[Sequence#hirarki|<img src=https://user-images.githubusercontent.com/36441664/76367716-7211c980-6360-11ea-9f36-728b57c9ca34.png width=400]]
 
 ===Sinergi===
+```
+layer
+-----+-----+
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+
+     |  3  | ..
+  2  +-----+
+     |  4  | (13)
+-----+-----+
+     |  5  | ..
+  3  +-----+
+     |  6  | (19)
+-----+-----+
+```
+
 ====Simetri====
 ====Typical====
 
