@@ -122,7 +122,7 @@ Prinsip yang disarankan [[Diagram#metode-oops|Metode OOPs]] sesuai paradigma pem
 # Perluas fungsionalitas kelas setiap kali Anda mendapatkan kesempatan untuk menyelesaikan analisis kompleks menggunakan pewarisan. Ubah mereka menjadi skrip yang dapat dieksekusi dan letakkan di dalam modul kecil. 
 # Bangun kebiasaan memodulasi pekerjaan Anda sehingga dapat dengan mudah digunakan kembali dan diperluas oleh siapa saja, di mana saja.  
 
-===Modul===
+===Modulasi===
 * [[Classes vs modules in nodejs|https://stackoverflow.com/questions/46493808/classes-vs-modules-in-nodejs]]
 
 Sesuai dengan tujuan yang ingin dicapai maka cara identifikasi ini dapat Anda lakukan dengan berbagai macam pola dan style. Berikut ini cara identifikasi yang dilakukan dalam projek ini.
@@ -167,7 +167,7 @@ export const anotherPublicHello = 'hello'; // <- module code (public)
 * [[From zero to webpack|https://www.jumoel.com/2017/zero-to-webpack.html]]
 * [[Browserify for webpack users'|https://gist.github.com/substack/68f8d502be42d5cd4942]]
 
-[[Node.js|https://en.wikipedia.org/wiki/Node.js]] adalah salah satu bahasa pemrograman yang memungkinkan pembuatan Web Server dan alat jaringan menggunakan JavaScript dan kumpulan [[Diagram#modul|"modul"]] yang menangani berbagai fungsi inti.  
+[[Node.js|https://en.wikipedia.org/wiki/Node.js]] adalah salah satu bahasa pemrograman yang memungkinkan pembuatan Web Server dan alat jaringan menggunakan JavaScript dan kumpulan [[Programming#modulasi|"modul"]] yang menangani berbagai fungsi inti.  
 
 [[Modul disediakan|https://github.com/chetabahana/tree/tree/master/lib]] untuk sistem file [[I/O|https://en.wikipedia.org/wiki/Input/output]], jaringan ([[DNS|https://en.wikipedia.org/wiki/Domain_Name_System]], [[HTTP|https://en.wikipedia.org/wiki/HTTP]], [[TCP|https://en.wikipedia.org/wiki/Transmission_Control_Protocol]], [[TLS/SSL|https://en.wikipedia.org/wiki/Transport_Layer_Security]], atau [[UDP|https://en.wikipedia.org/wiki/User_Datagram_Protocol]]), [[data biner|https://en.wikipedia.org/wiki/Binary_file]] (buffer), fungsi [[kriptografi|https://en.wikipedia.org/wiki/Cryptography]], [[aliran data|https://en.wikipedia.org/wiki/Stream_(computing)]], dan fungsi inti lainnya yang semuanya dapat difungsikan [[via API|https://nodejs.org/api/modules.html]]. Selain Javascript, Modul Node.js juga support [[CoffeeScript|https://github.com/chetabahana/tree/blob/master/deps/npm/docs/content/using-npm/scripts.md#use-cases]], Dart, TypeScript, ClojureScript dll.  
 
@@ -218,7 +218,7 @@ Untuk step berikut npm mendukung properti "scripts" dari file package.json:
 
 * [[Update package for commonjs import patterns|https://github.com/graphql/graphiql/issues/1090]]
 
-[[Situs GitHub]] memungkinkan Anda untuk mengatur proses penampilan ''[[konten html|https://id.wikipedia.org/wiki/HTML]]'' di internet dalam satu waktu yang bersamaan walaupun file² atau [[Diagram#modul|modul²]] yang Anda gunakan berada di banyak ''repository'' yang berlainan.
+[[Situs GitHub]] memungkinkan Anda untuk mengatur proses penampilan ''[[konten html|https://id.wikipedia.org/wiki/HTML]]'' di internet dalam satu waktu yang bersamaan walaupun file² atau [[Programming#modulasi|modul²]] yang Anda gunakan berada di banyak ''repository'' yang berlainan.
 
 Hal ini tentu saja akan sangat membantu kita menampilkan halaman atau data yang dihasilkan oleh project yang berbeda namun dapat diintegrasikan sehingga dapat berkomunikasi satu sama lain. 
 
