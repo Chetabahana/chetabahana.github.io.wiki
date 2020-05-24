@@ -72,6 +72,35 @@ Memiliki konsep getter dan setter implisit yang memungkinkan Anda untuk menyembu
 
 Pembuat dan penyetel tersirat adalah benar-benar dua fungsi yang terlihat seperti properti tunggal untuk pengguna objek. Satu fungsi — pengambil — disebut ketika properti dibaca. Fungsi lainnya — setter — dipanggil ketika properti diatur. 
 
+===Delegasi===
+Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada satu entitas yang memberikan sesuatu kepada entitas lain, dan secara sempit ke berbagai [[Sequence#model|model]] hubungan tertentu. Ini termasuk:
+
+# Delegasi (pemrograman berorientasi objek), mengevaluasi [[Sequence#class|class]] dari satu objek (penerima) dalam konteks yang lain, objek asli (pengirim).
+# Pola pendelegasian, [[Sequence#pewarisan|pola desain]] yang menerapkan fitur ini.
+# Penerusan (pemrograman berorientasi objek), teknik yang sering membingungkan di mana objek pengiriman menggunakan [[Sequence#class|class]] dari objek lain, tanpa objek penerima memiliki pengetahuan tentang objek pengirim asli.
+# Agregasi atau [[Diagram#kaidah-kognitif|kaidah-kognitif]], istilah umum untuk satu objek menggunakan objek lain.
+# Suatu bentuk pointer fungsi yang digunakan oleh Common Language Infrastructure (CLI), untuk memanggil dan secara opsional objek dalam proses [[Sequence#interaksi|interaksi]].
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71585786-5c0ab000-2b4a-11ea-8e43-27511b3c7d0e.png width=500>|https://snarky.ca/deconstructing-xkcd-com-1987/]]
+
+====Pewarisan====
+Kita telah bahas metode Encapsulation sampai ke Inheritance, maka pada proses pembentukan Class akan ditelusuri akurasinya terhadap kaidah kognitif.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71191184-80e46500-22b8-11ea-9f97-5ce856a39820.png>|http://www.allinoneblogs.com/java-tutorials/oops-concept/object-oriented-programming/]]
+
+Dalam pemrograman berorientasi objek, pewarisan memungkinkan objek baru mengambil properti dari objek yang ada. Kelas yang digunakan sebagai dasar pewarisan disebut kelas superclass atau base. Kelas yang mewarisi dari superclass disebut subclass atau turunan kelas.  
+
+====Komposisi====
+Istilah kelas induk dan kelas anak juga merupakan ketentuan yang dapat diterima untuk digunakan masing-masing. Seorang anak mewarisi properti dan metode yang terlihat dari induknya sambil menambahkan properti dan metode tambahannya sendiri.
+
+Subclass adalah turunan dari superclass yang lebih spesifik. Misalnya, jeruk adalah buah jeruk, yang merupakan buah. Seorang gembala adalah seekor anjing, yang merupakan binatang. Klarinet adalah alat musik tiup kayu, yang merupakan alat musik. 
+
+Jika hubungan adalah tidak ada antara subclass dan superclass, Anda tidak boleh menggunakan warisan. Jeruk adalah buah; jadi tidak apa-apa untuk menulis kelas Oranye yang merupakan subkelas dari kelas Buah. 
+
+Sebaliknya, dapur memiliki wastafel. Tidak masuk akal untuk mengatakan bahwa dapur adalah wastafel atau bahwa wastafel adalah dapur. 
+
+Memiliki hubungan menunjukkan komposisi (lihat konsep pemrograman berorientasi objek: [[Komposisi dan agregasi|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/composition-and-aggregation.html]]) daripada warisan.
+
 ===Property===
 
 Bersama-sama, fungsi-fungsi ini memungkinkan pengguna kelas Anda untuk mengakses properti pribadi seolah-olah mereka mengakses properti publik. 
@@ -111,18 +140,6 @@ Metode kedua adalah menyembunyikan kompleksitas adalah untuk mengelola perubahan
 Namun, ada hibrida gas-listrik, motor listrik murni, dan berbagai mesin pembakaran internal yang menggunakan bahan bakar alternatif. Masing-masing tipe mesin memiliki mekanisme internal yang berbeda namun kami dapat menggerakkan masing-masing karena kompleksitasnya telah disembunyikan.  
 
 Ini berarti bahwa, meskipun mekanisme yang mendorong perubahan mobil, sistem itu sendiri berfungsi dengan cara yang sama dari perspektif pengguna.
-
-===Delegasi===
-Delegasi, dalam komputasi atau pemrograman komputer, secara umum merujuk pada satu entitas yang memberikan sesuatu kepada entitas lain, dan secara sempit ke berbagai [[Sequence#model|model]] hubungan tertentu. Ini termasuk:
-
-# Delegasi (pemrograman berorientasi objek), mengevaluasi [[Sequence#class|class]] dari satu objek (penerima) dalam konteks yang lain, objek asli (pengirim).
-# Pola pendelegasian, [[Sequence#pewarisan|pola desain]] yang menerapkan fitur ini.
-# Penerusan (pemrograman berorientasi objek), teknik yang sering membingungkan di mana objek pengiriman menggunakan [[Sequence#class|class]] dari objek lain, tanpa objek penerima memiliki pengetahuan tentang objek pengirim asli.
-# Agregasi atau [[Diagram#kaidah-kognitif|kaidah-kognitif]], istilah umum untuk satu objek menggunakan objek lain.
-# Suatu bentuk pointer fungsi yang digunakan oleh Common Language Infrastructure (CLI), untuk memanggil dan secara opsional objek dalam proses [[Sequence#interaksi|interaksi]].
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71585786-5c0ab000-2b4a-11ea-8e43-27511b3c7d0e.png width=500>|https://snarky.ca/deconstructing-xkcd-com-1987/]]
-
 
 ==Integrasi==
 
