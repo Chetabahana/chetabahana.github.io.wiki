@@ -66,6 +66,22 @@ Berdasarkan filosofi dari pola ''[[Flowchart#scope|Enkapsulasi]]'' kita akan kor
 [[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 ```
+layer|  i  |
+-----+-----+
+     |  1  |
+  1  +-----+
+     |  2  |
+-----+-----+
+     |  3  | 
+  2  +-----+
+     |  4  |
+-----+-----+
+     |  5  |
+  3  +-----+
+     |  6  |
+-----+-----+
+```
+```
 layer|  i  |   f
 -----+-----+------
      |  1  | (2,3)
