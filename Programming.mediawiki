@@ -10,6 +10,16 @@ Beberapa prinsip pemrograman berorientasi objek adalah prinsip-prinsip desain ke
 
 <br>[[Program|<img src=https://user-images.githubusercontent.com/36441664/82759546-60e14080-9e18-11ea-845f-81aee6a63659.jpg>]]
 
+Untuk memudahkan dalam pemahaman terhadap ''[[Skema Kerja|http://github.com/chetabahana/chetabahana.github.io/wiki]]'' maka Anda dapat asumsi-kan bahwa implementasi dari Diagram Flowchart adalah sebagai antarmuka untuk mendapatkan bentuk detil dari opsi² yang tersedia guna menentukan langkah yang akan diambil pada suatu proses.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png width=600>|https://id.wikihow.com/Membuka-Toko]]  
+
+Dalam project ini kita analogikan opsi² tersebut sebagai bentuk hubungan antar objek. Dengan Diagram Flowchart kita akan melakukan proses penelusuran terhadap tahap ini.
+
+Properti suatu objek adalah apa yang diketahuinya dan metodenya adalah apa yang dapat dilakukannya. 
+# Properti objek klien akan mencakup semua detail penting tentang klien dan metode-metodenya akan dapat mengubahnya. 
+# Objek biaya akan memiliki metode yang diperlukan untuk menghitung biaya proyek berdasarkan jam kerja, tarif per jam, biaya bahan, dan biaya.
+
 Menggunakan kelas yang dirancang dengan baik membantu meningkatkan stabilitas dan pemeliharaan aplikasi Anda. Objek yang dirancang dengan baik hanya memiliki satu tanggung jawab dan dapat digunakan kembali, fleksibel, dan dikemas.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71261750-c19fb500-2370-11ea-8e0c-4c665cb77857.png width=500>|https://www.quora.com/What-is-encapsulation-with-simple-example-in-php]]
