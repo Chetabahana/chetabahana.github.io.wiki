@@ -62,7 +62,7 @@ Di bawah ini adalah tiga versi kelas persegi panjang yang dirancang untuk mengga
 
 Dalam pemrograman berorientasi objek, objek yang dirancang dengan baik merangkum data dan fungsionalitasnya dari objek lain. Anda dapat mempelajari lebih lanjut tentang enkapsulasi dalam konsep pemrograman berorientasi objek: Enkapsulasi.
 
-==Fungsi==
+==Metode==
 
 * [[OOPs: Encapsulation|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/encapsulation.html]]
 
@@ -82,7 +82,7 @@ Manfaat tambahan dari fungsi setter adalah menyediakan tempat yang nyaman untuk 
 
 Menggunakan fungsi setter, suatu objek dapat berpotensi memvalidasi data sebelum disimpan secara internal, mengurangi kebutuhan untuk lebih lanjut memeriksa data setiap kali digunakan dan memberikan beberapa ukuran konsistensi untuk keadaan internal objek.
 
-===Prinsip===
+===Antarmuka===
 
 Anda sekarang memiliki kemampuan untuk melakukan pekerjaan tambahan ketika salah satu dipanggil. , argumen diperiksa dan metode dipanggil, tetapi sekarang dilakukan secara implisit alih-alih secara eksplisit, menghapus kemungkinan kesalahan pengguna dan menyembunyikan detail implementasi.  
 
@@ -96,7 +96,7 @@ Anda tahu menggunakan kunci, shifter (dan mungkin kopling), pedal gas dan pedal 
  
 Menyembunyikan kompleksitas mobil dari pengguna memungkinkan siapa saja, bukan hanya mekanik, untuk mengendarai mobil. 
 
-===Metode===
+===Mekanisme===
 
 Dengan cara yang sama, menyembunyikan fungsionalitas kompleks objek Anda dari pengguna memungkinkan siapa saja untuk menggunakannya dan menemukan cara untuk menggunakannya kembali di masa depan terlepas dari pengetahuan mereka tentang cara kerja internal.  
 
