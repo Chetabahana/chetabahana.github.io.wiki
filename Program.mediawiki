@@ -924,6 +924,32 @@ Detilnya saya bahas [[Track#faktorisasi|terpisah]].
 
 ====Resolusi====
 
+* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
+
+Tahapan berikutnya kita akan telusuri untuk mengetahui bila konfigurasi istimewa pada bilangan prima adalah juga relevan dalam proses pemrograman suatu project.
+
+<br>[[Mapping#penelusuran|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
+
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+5: 7 - 8 - 6 = 786 » 19
+7: 2 - 4 - 8 = 248 » 17
+11: 1 - 1 - 4 = 114 » 13
+13: 2 - 8 - 5 = 285 » 11
+17: 1 - 3 - 9 = 139 » 7
+19: 1 - 5 - 7 = 157 » 5
+```
+
+Realisasinya akan kita lakukan dengan ''[[Mapping|Proses Mapping]]'' sesuai ''[[Program#proses|formasi-114]]'' yaitu:
+
+; 6 + 48 + 60 = 114
+
+Anda bisa ikuti bahwa penempatan [[Artifacts#Pemrograman|berikutnya]] akan sampai ke alur ''[[Program#regenerasi|formasi 6-48-60]]'' berupa sebuah '''''Tabulasi 6 x 10 (60)''''' yang terintegrasi via ''48 bobot'' dari [[Program#table-of-contents|rangkaian paparan]].
+
+===Konfigurasi===
+
 * [[Teori bilangan|https://www.slideshare.net/DiaCahyawati/teori-bilangan-pak-ucup]]
 
 Berdasarkan uraian yang dipaparkan maka struktur pemrograman '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' akan berupa bangun ''Segitiga Pascal'' dengan sentral ''Prime Hexagon''. 
@@ -960,32 +986,6 @@ Fungsi input-output dari dua (2) pasang kromosom ini saya terapkan sebagai basis
 
 # Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk '''''formasi input (M dan F)'''''.  
 # [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk '''''formasi output (C1 dan C2)'''''.
-
-===Konfigurasi===
-
-* [[Empat angka misterius|https://www.bbc.com/indonesia/majalah-49566547]]
-
-Tahapan berikutnya kita akan telusuri untuk mengetahui bila konfigurasi istimewa pada bilangan prima adalah juga relevan dalam proses pemrograman suatu project.
-
-<br>[[Mapping#penelusuran|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
-
-```
-Twin Primes: 
-(5,7), (11,13), (17,19)
-
-5: 7 - 8 - 6 = 786 » 19
-7: 2 - 4 - 8 = 248 » 17
-11: 1 - 1 - 4 = 114 » 13
-13: 2 - 8 - 5 = 285 » 11
-17: 1 - 3 - 9 = 139 » 7
-19: 1 - 5 - 7 = 157 » 5
-```
-
-Realisasinya akan kita lakukan dengan ''[[Mapping|Proses Mapping]]'' sesuai ''[[Program#proses|formasi-114]]'' yaitu:
-
-; 6 + 48 + 60 = 114
-
-Anda bisa ikuti bahwa penempatan [[Artifacts#Pemrograman|berikutnya]] akan sampai ke alur ''[[Program#regenerasi|formasi 6-48-60]]'' berupa sebuah '''''Tabulasi 6 x 10 (60)''''' yang terintegrasi via ''48 bobot'' dari [[Program#table-of-contents|rangkaian paparan]].
 
 ====Regenerasi====
 
