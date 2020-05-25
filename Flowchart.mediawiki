@@ -664,7 +664,25 @@ Berikut ini cara saya menyikapi angka ini:
 
 Berdasarkan filosofi dari pola ''[[Flowchart#scope|Enkapsulasi]]'' kita akan korelasikan angka '''''[[Flowchart#extend|1771]]''''' ini dengan informasi dan cara kerja dari ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'':
 
-<br>[[Sequence#hirarki|<img src=https://user-images.githubusercontent.com/36441664/76367716-7211c980-6360-11ea-9f36-728b57c9ca34.png width=400]]
+[[Sequence#hirarki|<img src=https://user-images.githubusercontent.com/36441664/76367716-7211c980-6360-11ea-9f36-728b57c9ca34.png width=400]]
+
+Ini ditunjukkan oleh [[interpolasi|https://id.wikipedia.org/wiki/Interpolasi_(matematika)]] angka ''1771'':
+
+```
+139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
+           |                        |
+           17 +                     43 = 17 + 43 = 60
+                     |    |    |
+                     11 + 19 + 18      = 11 + 19 + 18 = 48
+      |         |
+248 = 19 + 1 + 12 + 48 + 60 + 60 + 48
+248 = 19 + 1 + 12 + 2 x (48 + 60)
+248 = 19 + 1 + 12 + 48 + 168
+```
+
+Detilnya saya bahas [[Program#struktur|terpisah]] terkait fungsi ''[[28|duapuluhdelapan (28)]]'' bilangan² seperti ''1771'' sehingga total ada '''''[[29|29 Faktor Replikasi]]''''':
+
+[[29#umum|<img src=https://user-images.githubusercontent.com/36441664/81078410-6681ef80-8f18-11ea-923b-0d10fdf937ac.jpg>]]
 
 ====Scope====
 
@@ -707,24 +725,6 @@ layer|      i   |   f
      +----------+
      |    29:18 | (68)
 -----+----------+------
-```
-
-Detilnya saya bahas [[Program#struktur|terpisah]] terkait fungsi ''[[28|duapuluhdelapan (28)]]'' bilangan² seperti ''1771'' sehingga total ada '''''[[29|29 Faktor Replikasi]]''''':
-
-[[29#umum|<img src=https://user-images.githubusercontent.com/36441664/81078410-6681ef80-8f18-11ea-923b-0d10fdf937ac.jpg>]]
-
-Ini ditunjukkan oleh [[interpolasi|https://id.wikipedia.org/wiki/Interpolasi_(matematika)]] angka ''1771'':
-
-```
-139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
-           |                        |
-           17 +                     43 = 17 + 43 = 60
-                     |    |    |
-                     11 + 19 + 18      = 11 + 19 + 18 = 48
-      |         |
-248 = 19 + 1 + 12 + 48 + 60 + 60 + 48
-248 = 19 + 1 + 12 + 2 x (48 + 60)
-248 = 19 + 1 + 12 + 48 + 168
 ```
 
 [[https://user-images.githubusercontent.com/36441664/77237821-f46e7900-6bfd-11ea-92a5-477e3920f35f.jpg]]
