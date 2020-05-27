@@ -34,6 +34,28 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 4|https://en.
 </blockquote>
 
 ===Pola===
+```
+---+-----+-----
+ 1 | 1   | 43
+---+-----+-----
+ 2 | 44  | 57
+---+-----+-----
+ 3 | 58  | 59
+---+-----+-----
+ 4 | 60  | 104
+---+-----+-----
+ 5 | 102 | 120
+---+-----+-----
+ 6 | 105 | 115
+---+-----+-----
+ 7 | 116 | 134
+---+-----+-----
+ 8 | 135 | 162
+---+-----+-----
+ 9 | 163 | 175
+---+-----+-----
+```
+====Umum====
 Berdasarkan [[Attribute#node|formasi dasar]] maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal|Sub 2:4:9 Eksternal]]'':
 
 ```
@@ -128,7 +150,7 @@ Note:
 Total = 9 pairs {3,6,9}
 ```
 
-====Umum====
+====Khusus====
 
 * [[What's Special About This Number?|https://www.archimedes-lab.org/numbers/Num201_500.html]]
 
@@ -143,7 +165,6 @@ Total = 9 pairs {3,6,9}
 
 7641 – 1467 = 6174
 ```
-====Khusus====
 ===Form===
 ====Frame====
 ====Outline====
