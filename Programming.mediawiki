@@ -36,13 +36,22 @@ Anda akan dapat menjawab ya untuk setidaknya salah satu dari pertanyaan ini jika
 
 ====Flexible====
 
+Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Mereka memiliki antarmuka publik yang memungkinkan Anda untuk berhasil menggunakan objek tanpa mengetahui apa pun tentang cara kerjanya. 
+
+Anda tidak perlu mengetahui detail internal untuk menggunakan objek selama Anda tahu cara menggunakan antarmuka publiknya.
+
 Ketika Anda mulai menggunakan prinsip penyesuaian pewarisan, objek Anda dapat mencapai tingkat usabilitas yang lebih tinggi melalui pemetaan ([[mapping]]) dari [[bagan]] dan [[diagram]].
 
 [[Mapping|<img src=https://user-images.githubusercontent.com/36441664/82457970-535a4c80-9ae0-11ea-8746-54ced1d3d05f.jpg>]]
 
-Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Mereka memiliki antarmuka publik yang memungkinkan Anda untuk berhasil menggunakan objek tanpa mengetahui apa pun tentang cara kerjanya. 
+Menurut [[Kamus Besar Bahasa Indonesia (KBBI)|https://kbbi.web.id/]]:
+* [[Skema|https://kbbi.web.id/skema]]: '''rangka/kerangka (rancangan, paparan dan sebagainya)'''; garis besar; denah;
+* [[Bagan|https://kbbi.web.id/skema]]: alat peraga grafik untuk '''menyajikan data agar mempermudah penafsiran''';
+* [[Diagram|https://kbbi.web.id/diagram]] : gambar yang '''memperlihatkan jalannya pelaksanaan''' kegiatan; 
 
-Anda tidak perlu mengetahui detail internal untuk menggunakan objek selama Anda tahu cara menggunakan antarmuka publiknya.
+Dari ketiga kata di atas kata [[Skema|https://kbbi.web.id/skema]] mengandung arti yang paling mendasar, oleh karenanya  maka dalam project ini kita pakai untuk mulai menjelaskan Konsep secara garis besar.<br><br>
+
+Selanjutnya guna menyamakan persepsi maka uraian dengan huruf tebal akan diambil sebagai acuan yang membedakan pemakaian dari kata ''[[Bagan]]'' dan ''[[Diagram]]''.
 
 ===Object===
 
