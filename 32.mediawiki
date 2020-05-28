@@ -22,6 +22,17 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 32|https://en
 
 
 ===Pola===
+```
+---+-----+-----
+ 1 | 1   | 9
+---+-----+-----
+ 2 | 10  | 13
+---+-----+-----
+ 3 | 14  | 19
+---+-----+-----
+ 4 | 20  | 34
+---+-----+-----
+```
 Berdasarkan [[Attribute#node|formasi dasar]] maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal|Sub 2:4:9 Eksternal]]'':
 
 ```
