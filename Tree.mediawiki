@@ -276,7 +276,7 @@ Dengan demikian sesuai karakter ''Paralel Result'' dari interaksi <code>Fix Outp
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70920109-9b1e0900-2054-11ea-9c6b-2cecc8193dc9.gif>|https://github.com/APIs-guru/graphql-voyager]]
 
-Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Programming#interaksi|instantiation]]''.<br><br>
+Berbeda dengan diagram lainnya maka ''Diagram Tree'' dapat dianggap sebagai pamungkas. Pada diagram ini collections tidak berbasis pada file namun via ''[[Program#interaksi|instantiation]]''.<br><br>
 
 Ini dikarenakan yang diwariskan oleh ''Diagram Tree'' adalah <code>class</code> baru dari [[Tree#instance|<code>instance</code>]] hasil interaksi sebelumnya pada diagram lain sehingga sejatinya siap untuk diproses via [[Tree#query|query]]. 
 
@@ -435,10 +435,10 @@ Sekarang masukkan angkanya kedalam putaran:
 13 » (2-4-8): 139 + 248 + 399 = 786
 19 » (1-5-7): 786 + 157 + 786 = 1729
 ```
-Jumlahnya persis ''[[Programming#bagan|1729]]''..<br>
+Jumlahnya persis ''[[Program#bagan|1729]]''..<br>
 Sebuah angka kita diskusikan sejak awal..
 
-[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
 ====Komposisi====
 
