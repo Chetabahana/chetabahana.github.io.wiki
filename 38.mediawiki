@@ -19,6 +19,28 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 38|https://en
 </blockquote>
 
 ===Pola===
+```
+---+-----+-----
+ 1 | 1   | 16
+---+-----+-----
+ 2 | 17  | 29
+---+-----+-----
+ 3 | 30  | 40
+---+-----+-----
+ 4 | 41  | 44
+---+-----+-----
+ 5 | 45  | 48
+---+-----+-----
+ 6 | 49  | 64
+---+-----+-----
+ 7 | 65  | 85
+---+-----+-----
+ 8 | 86  | 88
+---+-----+-----
+```
+
+====Umum====
+
 Berdasarkan [[Attribute#node|formasi dasar]] maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal|Sub 2:4:9 Eksternal]]'':
 
 ```
@@ -110,7 +132,6 @@ Note:
 ‹ & › = 5 pairs {-}
 Total = 9 pairs {3,6,9}
 ```
-====Umum====
 ====Khusus====
 ```
 1 96 39 7 77 67
