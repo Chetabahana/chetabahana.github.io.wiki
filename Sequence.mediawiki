@@ -3,6 +3,15 @@
 __TOC__
 
 ==Struktur==
+
+Pada bagian ini kita akan bahas tentang detil [[Sequence#pewarisan|pewarisan]] dari Diagram Sequence berikut dengan [[Sequence#instantiation|instantiation]] dan [[Sequence#implementasi|implementasinya]].  
+
+[[https://user-images.githubusercontent.com/36441664/82712410-147bf080-9cb2-11ea-8700-3519343f4404.jpg]]
+
+Diagram ini merupakan pustaka javascript untuk mengubah teks menjadi [[UML sequence diagrams|http://en.wikipedia.org/wiki/Sequence_diagram]]. Sesuai dengan karakternya sebagai [[diagram sequence|https://en.wikipedia.org/wiki/Sequence_diagram]] maka diagram ini digunakan untuk [[Sequence#model|urutan model]] dari [[Sequence#pola|pola kerja]] berdasarkan metode [[Sequence#enkapsulasi|Enkapsulasi]]. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70861306-9414cf00-1f5e-11ea-8eb6-e96781a68dd9.png>|http://www.micromouseonline.com/2014/05/05/state-machines-introduction/]]
+
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/sequence]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/sequence/wiki]] terkait.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69912444-f4cee280-145b-11ea-9c5c-1252831dc9fe.png>|https://chetabahana.github.io/sequence]]
@@ -10,10 +19,6 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Developer: [[Andrew Brampton|https://github.com/bramp/js-sequence-diagrams]]
 * Case Study: [[GitHub Action|https://github.com/chetabahana/sequence/actions]] & [[Wiki|https://github.com/chetabahana/sequence/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/sequence]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
-
-Diagram ini merupakan pustaka javascript untuk mengubah teks menjadi [[UML sequence diagrams|http://en.wikipedia.org/wiki/Sequence_diagram]]. Sesuai dengan karakternya sebagai [[diagram sequence|https://en.wikipedia.org/wiki/Sequence_diagram]] maka diagram ini digunakan untuk [[Sequence#model|urutan model]] dari [[Sequence#pola|pola kerja]] berdasarkan metode [[Sequence#enkapsulasi|Enkapsulasi]]. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/70861306-9414cf00-1f5e-11ea-8eb6-e96781a68dd9.png>|http://www.micromouseonline.com/2014/05/05/state-machines-introduction/]]
 
 ===Model===
 * [[OMG Systems Modeling Language|http://www.omgsysml.org/INCOSE-OMGSysML-Tutorial-Final-090901.pdf]]
@@ -182,14 +187,13 @@ Sampai disini kita sudah menentukan metoda untuk kunci kedua yaitu '''''[[248]]'
 [[<img src=https://user-images.githubusercontent.com/36441664/71259537-44257600-236b-11ea-828d-846b5b8208e4.png width=600>|https://www.computernetworkingnotes.com/ccna-study-guide/data-encapsulation-and-de-encapsulation-explained.html]]
 
 ====Proporsi====
-Pada bagian ini kita akan bahas tentang detil [[Sequence#pewarisan|pewarisan]] dari Diagram Sequence berikut dengan [[Sequence#instantiation|instantiation]] dan [[Sequence#implementasi|implementasinya]].  
+Sesuai tujuan dari [[Sequence#metode|metode]] di atas maka Diagram Sequence akan berlaku sebagai interface dari ''[[Diagram#encapsulation|Pola Encapsulasi]]''. Pewarisan ke ''[[Grammar#metode|Diagram Grammar]]'' dilakukan via [[Sequence#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#abstraction|Abstraction]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
 
-Sesuai tujuan dari [[Sequence#metode|metode]] di atas maka Diagram Sequence akan berlaku sebagai interface dari ''[[Diagram#encapsulation|Pola Encapsulasi]]''. Pewarisan ke ''[[Grammar#metode|Diagram Grammar]]'' dilakukan via [[Sequence#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#abstraction|Abstraction]]'':  
-[[Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]
-
 Perlu diingat bahwa Abstraksi (fokus pada detail yang diperlukan) berbeda dari Enkapsulasi (menyembunyikan detail dari dunia luar).   
+
+[[Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]
 
 Enkapsulasi berarti menyembunyikan detail objek dan menyediakan antarmuka yang layak untuk entitas di dunia luar untuk berinteraksi dengan objek atau entitas itu.  
 
