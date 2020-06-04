@@ -2,7 +2,7 @@
 __TOC__
 
 ==Struktur==
-[[Flowchart|https://en.wikipedia.org/wiki/Flowchart]] adalah diagram yang umum digunakan untuk menggambar aliran suatu  proses. 
+[[Flowchart|https://en.wikipedia.org/wiki/Flowchart]] adalah diagram yang umum digunakan untuk menggambar aliran suatu  proses. Diagram Flowchart akan berlaku sebagai interface dari ''[[Diagram#object|Pola Object]]''. 
 
 [[Mapping|<img src=https://user-images.githubusercontent.com/36441664/83422572-edf94a80-a453-11ea-95bf-30dd9a6f439d.jpeg>]]
 
@@ -19,19 +19,21 @@ Dalam project ini digunakan untuk analisa [[Diagram#akurasi|akurasi]] terhadap '
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
+Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#encapsulation|Encapsulasi]]''.  
+
 ====Scope====
 
-Diagram Flowchart akan berlaku sebagai interface dari ''[[Diagram#object|Pola Object]]''. Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#encapsulation|Encapsulasi]]''.  
+Sederhananya, enkapsulasi adalah tentang menyembunyikan kompleksitas. Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Anda tidak perlu mengetahui detail internal untuk menggunakan objek.  
 
 [[Diagram#encapsulation|<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>]]  
 
 ====Extend====
 
-Sederhananya, enkapsulasi adalah tentang menyembunyikan kompleksitas. Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Anda tidak perlu mengetahui detail internal untuk menggunakan objek.  
+Misalnya, Anda tidak perlu memahami cara kerja mesin pembakaran internal bertenaga bensin untuk mengendarai mobil. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71259813-d9c10580-236b-11ea-8c8b-ab70df8f329b.png>|http://chowdpa.blogspot.com/2016/04/object-oriented-programming-oop-in-java_17.html]]
 
-Misalnya, Anda tidak perlu memahami cara kerja mesin pembakaran internal bertenaga bensin untuk mengendarai mobil. Dengan ekstensi, Anda harus dapat mengendarai mobil yang menggunakan sumber bahan bakar lain atau motor listrik tanpa mengetahui bagaimana masing-masing bekerja
+Dengan ekstensi, Anda harus dapat mengendarai mobil yang menggunakan sumber bahan bakar lain atau motor listrik tanpa mengetahui bagaimana masing-masing bekerja
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png>|https://www.softwaretestinghelp.com/encapsulation-in-cpp/]]
 
