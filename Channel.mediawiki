@@ -2,6 +2,15 @@
 __TOC__
 
 ==Struktur==
+
+Sesuai dengan karakternya sebagai [[diagram class|https://en.wikipedia.org/wiki/Class_diagram]] maka berdasarkan ''[[Diagram#polymorphism|Konsep Polymorphism]]'' diagram ini digunakan untuk [[visualisasi hubungan|https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model]] antar ''[[Diagram#class|Class]]'' dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'':   
+
+[[https://user-images.githubusercontent.com/36441664/83415235-031cac00-a449-11ea-82c0-c16f41d63435.jpg]]
+
+Seperti yang sudah dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Channel adalah [[Grammar#pewarisan|pewarisan]] dari penelusuran ''[[Diagram#abstraction|Pola Abstraction]]'' yang dilakukan pada ''[[Grammar#metode|Diagram Grammar]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Route#metode|Diagram Route]]'' guna penelusuran class dengan ''[[Diagram#inheritance|Pola Inheritance]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71279671-ed7c6400-238b-11ea-9d98-de85eb5e761a.png width=600>|http://www.expertphp.in/article/basic-concept-of-polymorphism]]
+
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/channel]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/channel/wiki]] terkait.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70093176-74260700-1652-11ea-9201-7a83a10fc39c.png>|https://chetabahana.github.io/channel/samples/minimal.html]]
@@ -9,10 +18,6 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Developer: [[Northwoods Software|https://github.com/NorthwoodsSoftware/GoJS]]
 * Case Study: [[GitHub Action|https://github.com/chetabahana/channel/actions]] & [[Wiki|https://github.com/chetabahana/channel/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/channel/samples/entityRelationship.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=4]]
-
-Sesuai dengan karakternya sebagai [[diagram class|https://en.wikipedia.org/wiki/Class_diagram]] maka berdasarkan ''[[Diagram#polymorphism|Konsep Polymorphism]]'' diagram ini digunakan untuk [[visualisasi hubungan|https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model]] antar ''[[Diagram#class|Class]]'' dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'':   
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/71279671-ed7c6400-238b-11ea-9d98-de85eb5e761a.png width=400>|http://www.expertphp.in/article/basic-concept-of-polymorphism]]
 
 ===Model===
 * Secara [[Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
@@ -30,8 +35,6 @@ Struktur ini terdiri dari bagian berupa benang yang ''menghubungkan'' antar seti
 Sebelumnya diduga benang ini adalah tunggal, tetapi rupanya lebih ''[[mirip kabel kecil|https://en.wikipedia.org/wiki/Spinneret]]''. Secara individu memang lemah. Namun ketika ''disimpulkan'' dengan [[cara khusus|https://amp.kompas.com/sains/read/2018/11/28/190600723/5-kali-lebih-kuat-dari-besi-apa-rahasia-jaring-laba-laba-ini-]], maka benang laba-laba ini bisa menahan lima kali lebih banyak beban dibanding besi berukuran sama.
 
 Dalam project ini kita analogikan simpul² tersebut sebagai bentuk [[Grammar#delivery|hubungan antar kelas]]. Dengan ''Diagram Channel'' maka kita akan melanjutkan ''[[Programming#faktorisasi|proses penelusuran]]'' terhadap bagian ini.
-
-Seperti yang sudah dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Channel adalah [[Grammar#pewarisan|pewarisan]] dari penelusuran ''[Diagram#abstraction|Pola Abstraction]]'' yang dilakukan pada ''[[Grammar#metode|Diagram Grammar]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Route#metode|Diagram Route]]'' guna penelusuran class dengan ''[[Diagram#inheritance|Pola Inheritance]]''. 
 
 Untuk mengatur [[Channel#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Channel ini dilakukan [[Channel#konfigurasi|konfigurasi]] terhadap instance dari ''[[Diagram#polymorphism|Pola Polymorphism]]''. 
 
