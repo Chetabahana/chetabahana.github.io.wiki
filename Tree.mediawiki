@@ -3,6 +3,11 @@
 __TOC__
 
 ==Struktur==
+
+Objek adalah dasar penyusun aplikasi dari perspektif berorientasi objek. Anda akan menggunakan banyak objek dari berbagai jenis dalam aplikasi apa pun yang Anda kembangkan. Setiap jenis objek berbeda berasal dari kelas tertentu dari jenis itu.
+
+[[https://user-images.githubusercontent.com/36441664/83331567-3c2a1480-a2c1-11ea-9e12-9ed8cde9ea03.png]]
+
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/tree]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/tree/wiki]] terkait.
 
 [[<img src=https://github.com/chetabahana/tree/raw/gh-pages/test/fixtures/three.graphql/assets/screenshot.png>|https://github.com/chetabahana/tree/tree/gh-pages/test/fixtures/three.graphql]]
@@ -175,11 +180,9 @@ Pada bagian ini kita akan bahas tentang detil [[Tree#pewarisan|pewarisan]] dari 
 
 ====Simetri====
 
-Objek adalah dasar penyusun aplikasi dari perspektif berorientasi objek. Anda akan menggunakan banyak objek dari berbagai jenis dalam aplikasi apa pun yang Anda kembangkan. Setiap jenis objek berbeda berasal dari kelas tertentu dari jenis itu.
+Selain menyediakan fungsionalitas aplikasi, metode memastikan bahwa data objek digunakan dengan tepat dengan menjalankan pemeriksaan untuk tipe data tertentu yang digunakan.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71555192-d8729580-2a5b-11ea-9300-256fcf1be1fa.png>|http://www.differencebetween.net/technology/difference-between-oop-and-pop/]]
-
-Selain menyediakan fungsionalitas aplikasi, metode memastikan bahwa data objek digunakan dengan tepat dengan menjalankan pemeriksaan untuk tipe data tertentu yang digunakan.  
 
 Misalnya, dalam aplikasi manajemen proyek, Anda akan memiliki objek status, objek biaya, dan objek klien. Objek-objek ini akan bekerja bersama (dan dengan banyak objek lain) untuk menyediakan fungsionalitas yang Anda inginkan dari aplikasi manajemen proyek Anda.
 
@@ -214,9 +217,11 @@ Sesuai dengan tujuan dari [[Tree#metode|metode]] di atas maka Diagram Tree akan 
 
 Konsep ini merupakan pengembangan dari ''Neural Network'' dengan menggandakan ''[[Hidden Data|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system#F4]]'' secara ''[[Multiple Layers|https://en.wikipedia.org/wiki/Deep_learning#Definition]]'' untuk menerapkan tingkat yang lebih tersembunyi agar algoritma dapat menangani data penting dengan struktur yang berbeda:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71375257-316fa300-25f0-11ea-8177-b7d4066d3b20.png width=500>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/71375257-316fa300-25f0-11ea-8177-b7d4066d3b20.png width=500>|https://www.intechopen.com/online-first/application-of-artificial-intelligence-in-modern-healthcare-system]]
 
 Pada dasarnya, teknik ini berfungsi seperti ''check and recheck'' membantu untuk menyelidiki banyak model kritis nonlinier (misakan akibat adanya peningkatan volume data) termasuk juga untuk mengukur tingkat ''[[Diagram#Akurasi|akurasi]]'' output dari ''[[Tree#struktur|Neural Network]]'' terhadap pengaruh ''[[Diagram#kaidah-kognitif|Kaidah Kognitif]]''.
+
+[[https://user-images.githubusercontent.com/36441664/83331599-55cb5c00-a2c1-11ea-833e-b14dd79b5f2d.jpg]]
 
 Penggunaan konsep ini dimungkinkan karena Diagram Tree dapat digunakan bukan hanya menguji output namun juga input dengan cara [[Tree#query|query]] input dari hasil output. Ini akan berguna untuk mengembangkan implementasi dari ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada struktur dari <code>class</code> induk. 
 
