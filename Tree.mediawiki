@@ -4,9 +4,17 @@ __TOC__
 
 ==Struktur==
 
-Objek adalah dasar penyusun aplikasi dari perspektif berorientasi objek. Anda akan menggunakan banyak objek dari berbagai jenis dalam aplikasi apa pun yang Anda kembangkan. Setiap jenis objek berbeda berasal dari kelas tertentu dari jenis itu.
+Objek adalah dasar penyusun aplikasi dari perspektif berorientasi objek. Anda akan menggunakan banyak objek dari berbagai jenis dalam aplikasi apa pun yang Anda kembangkan. 
 
 [[https://user-images.githubusercontent.com/36441664/83331567-3c2a1480-a2c1-11ea-9e12-9ed8cde9ea03.png]]
+
+Setiap jenis objek berbeda berasal dari kelas tertentu dari jenis itu.
+
+[[https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png]]
+
+Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga adalah [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] namun [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini bukan antar Class melainkan ''[[Diagram#class|Class yang ditentukan]]''.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71287350-bf525080-239a-11ea-9e6c-e3d535a48278.png>|https://www.viralpatel.net/graphql-spring-boot-tutorial/]]
 
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/tree]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/tree/wiki]] terkait.
 
@@ -15,10 +23,6 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Developer: [[Joseph Werle|https://github.com/jwerle/three.graphql]]
 * Case Study: [[GitHub Action|https://github.com/chetabahana/tree/actions]] & [[Wiki|https://github.com/chetabahana/tree/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/tree/test/fixtures/three.graphql/index.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=6]]
-
-Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga adalah [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] namun [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini bukan antar Class melainkan ''[[Diagram#class|Class yang ditentukan]]''.  
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/71287350-bf525080-239a-11ea-9e6c-e3d535a48278.png>|https://www.viralpatel.net/graphql-spring-boot-tutorial/]]
 
 ===Model===
 
