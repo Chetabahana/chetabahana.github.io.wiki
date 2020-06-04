@@ -7,9 +7,9 @@ Sesuai dengan karakternya sebagai [[diagram class|https://en.wikipedia.org/wiki/
 
 [[https://user-images.githubusercontent.com/36441664/83415235-031cac00-a449-11ea-82c0-c16f41d63435.jpg]]
 
-Seperti yang sudah dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Channel adalah [[Grammar#pewarisan|pewarisan]] dari penelusuran ''[[Diagram#abstraction|Pola Abstraction]]'' yang dilakukan pada ''[[Grammar#metode|Diagram Grammar]]''. Pewarisan ini akan digunakan sebagai interface dari ''[[Route#metode|Diagram Route]]'' guna penelusuran class dengan ''[[Diagram#inheritance|Pola Inheritance]]''. 
+Seperti yang sudah dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Channel adalah [[Grammar#pewarisan|pewarisan]] dari penelusuran ''[[Diagram#abstraction|Pola Abstraction]]'' yang dilakukan pada ''[[Grammar#metode|Diagram Grammar]]''. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71279671-ed7c6400-238b-11ea-9d98-de85eb5e761a.png width=600>|http://www.expertphp.in/article/basic-concept-of-polymorphism]]
+[[<img src=https://user-images.githubusercontent.com/36441664/71197052-5c41ba80-22c3-11ea-9b25-580b0dce33da.png width=600>|https://www.tedinski.com/2018/06/26/variance.html]]  
 
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/channel]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/channel/wiki]] terkait.
 
@@ -20,6 +20,8 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Demo: [[Test Page|https://chetabahana.github.io/channel/samples/entityRelationship.html]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=4]]
 
 ===Model===
+Pewarisan ini akan digunakan sebagai interface dari ''[[Route#metode|Diagram Route]]'' guna penelusuran class dengan ''[[Diagram#inheritance|Pola Inheritance]]''. 
+
 * Secara [[Diagram#etimologi|Etimology]] Diagram Channel mengacu ke ''[[Grammar|Diagram Grammar]]''
 * Secara [[Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Channel#prinsip|didefinisikan]] di bawah ini
 * Secara [[Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki/Implementasi#matriks]] dengan jumlah total: ''[[Channel#identifikasi|28 pewarisan]]''
@@ -45,8 +47,6 @@ Untuk mengatur [[Channel#identifikasi|identifikasi]] dari proses penelusuran ter
 ====Limit====
 * [[Inheritance is not Subtyping|https://medium.com/@mattia512maldini/inheritance-is-not-subtyping-b84488eca5ea]]
 * [[Reveal the magic behind subtype polymorphism|https://www.javaworld.com/article/2075223/reveal-the-magic-behind-subtype-polymorphism.html]]  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71197052-5c41ba80-22c3-11ea-9b25-580b0dce33da.png width=500>|https://www.tedinski.com/2018/06/26/variance.html]]  
 
 Metode ini digunakan untuk memutuskan metode mana yang akan [[Channel#terapan|diterapkan]] ke ''[[Channel#hirarki|hierarki kelas]]'' sehingga memungkinkan ''[[Channel#korelasi|korelasi]]'' guna pemisahan masalah secara [[Channel#terapan|lebih spesifik]].
 
