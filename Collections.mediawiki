@@ -15,7 +15,8 @@ __TOC__
 {% endfor %}
 ```
 
-https://stackoverflow.com/questions/36851496/in-jekyll-can-we-group-multiple-collections-inside-the-same-folder
+[[disini|https://stackoverflow.com/questions/36851496/in-jekyll-can-we-group-multiple-collections-inside-the-same-folder]]
+
 ```
 + ------------------------------------- + + ---------- ------ + 
 |Bisakah semuanya dikelompokkan secara logis? | --- Tidak ---> | Gunakan halaman | 
@@ -31,8 +32,32 @@ https://stackoverflow.com/questions/36851496/in-jekyll-can-we-group-multiple-col
 
 [[https://user-images.githubusercontent.com/36441664/83940381-05e31c80-a80e-11ea-80e3-f3339c957058.jpg]]
 
+Untuk hindari kesalahan interpretasi berikut ini saya salin deskripsi dari masing² kasus sesuai bunyi aslinya:
+
+; Millennium Problems
+Yang–Mills and Mass Gap
+Experiment and computer simulations suggest the existence of a "mass gap" in the solution to the quantum versions of the Yang-Mills equations. But no proof of this property is known.
+
+; Riemann Hypothesis
+The prime number theorem determines the average distribution of the primes. The Riemann hypothesis tells us about the deviation from the average. Formulated in Riemann's 1859 paper, it asserts that all the 'non-obvious' zeros of the zeta function are complex numbers with real part 1/2.
+
+; P vs NP Problem
+If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of the P vs NP question. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.
+
+; Navier–Stokes Equation
+This is the equation which governs the flow of fluids such as water and air. However, there is no proof for the most basic questions one can ask: do solutions exist, and are they unique? Why ask for a proof? Because a proof gives not only certitude, but also understanding.
+
+; Hodge Conjecture
+The answer to this conjecture determines how much of the topology of the solution set of a system of algebraic equations can be defined in terms of further algebraic equations. The Hodge conjecture is known in certain special cases, e.g., when the solution set has dimension less than four. But in dimension four it is unknown.
+
+; Poincaré Conjecture
+In 1904 the French mathematician Henri Poincaré asked if the three dimensional sphere is characterized as the unique simply connected three manifold. This question, the Poincaré conjecture, was a special case of Thurston's geometrization conjecture. Perelman's proof tells us that every three manifold is built from a set of standard pieces, each with one of eight well-understood geometries.
+
+; Birch and Swinnerton-Dyer Conjecture
+Supported by much experimental evidence, this conjecture relates the number of points on an elliptic curve mod p to the rank of the group of rational points. Elliptic curves, defined by cubic equations in two variables, are fundamental mathematical objects that arise in many areas: Wiles' proof of the Fermat Conjecture, factorization of numbers into primes, and cryptography, to name three.
+
 ==Pengembangan==
-[[https://user-images.githubusercontent.com/36441664/83940407-1c897380-a80e-11ea-878b-4d599fc07064.jpg]]
+[[Implementasi|<img src=https://user-images.githubusercontent.com/36441664/83940407-1c897380-a80e-11ea-878b-4d599fc07064.jpg>]]
 
 ==''Referensi''==
 https://ben.balter.com/2015/02/20/jekyll-collections/<br>
