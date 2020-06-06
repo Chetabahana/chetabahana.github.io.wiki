@@ -1,6 +1,9 @@
 __TOC__
 
 ==Arsitektur==
+[[https://user-images.githubusercontent.com/36441664/83940402-172c2900-a80e-11ea-8508-f112780c1737.jpg]]
+
+
 ```
 {% for collection in site.collections %}
   <h2>Items from {{ collection.label }}</h2>
@@ -25,7 +28,12 @@ https://stackoverflow.com/questions/36851496/in-jekyll-can-we-group-multiple-col
 
 ```
 ==Konfigurasi==
+
+[[https://user-images.githubusercontent.com/36441664/83940381-05e31c80-a80e-11ea-80e3-f3339c957058.jpg]]
+
 ==Pengembangan==
+[[https://user-images.githubusercontent.com/36441664/83940407-1c897380-a80e-11ea-878b-4d599fc07064.jpg]]
+
 ==''Referensi''==
 https://ben.balter.com/2015/02/20/jekyll-collections/<br>
 https://stackoverflow.com/questions/31171041/listing-all-collections-in-jekyll
