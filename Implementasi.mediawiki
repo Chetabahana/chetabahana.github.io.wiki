@@ -86,6 +86,36 @@ Untuk penampilan dari cara dokumentasinya Anda bisa pelajari disini:
 <br>[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/83274805-77144580-a1f8-11ea-9813-f4bc7d82af99.jpeg>]]
 
 ===Algoritma===
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (5) -------
+  1  +-----+            |
+     |  2  | (7)        |
+-----+-----+------      |
+     |  3  | (11) ‹--3x--
+  2  +-----+            |
+     |  4  | (13)       |
+-----+-----+------      |      
+     |  5  | (17) ‹--2x--
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+
+Permutation:
+66 = 6 & 6
+6 + 6 = 12
+
+5 + 7 = 12 = d(3)
+11 + 13 = 24 = d(6)
+17 + 19 = 6 x 6 = d(9)
+
+6 + 6 » d(3,6,9) » 6 x 6
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/83338365-ed46a400-a2ed-11ea-8382-f81d6e496763.jpg width=400>|https://www.omnicalculator.com/math/prime-factorization]]
 
 ====Disjointed====
