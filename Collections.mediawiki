@@ -15,19 +15,26 @@ __TOC__
 {% endfor %}
 ```
 
-[[disini|https://stackoverflow.com/questions/36851496/in-jekyll-can-we-group-multiple-collections-inside-the-same-folder]]
-
 ==Konfigurasi==
+
+* [[In Jekyll, can we group multiple collections inside the same folder?|https://stackoverflow.com/questions/36851496/in-jekyll-can-we-group-multiple-collections-inside-the-same-folder]]
+
 [[Programming|<img src=https://user-images.githubusercontent.com/36441664/83940419-24e1ae80-a80e-11ea-82e7-f7307761788f.jpg>]]
 
 ```
-+ ------------------------------------- + + ---------- ------ + 
-|Bisakah semuanya dikelompokkan secara logis? | --- Tidak ---> | Gunakan halaman | 
-+ ------------------------------------- + + ---------- ------ + 
-| Ya | V + ------------------------------------- + + --------- ------- + 
-| Apakah mereka dikelompokkan berdasarkan tanggal? | --- Tidak ---> | Gunakan koleksi | 
-+ ------------------------------------- + + ---------- ------ + 
++ ------------------------------------- + 
+|Bisakah semuanya dikelompokkan secara logis? 
++ ------------------------------------- +
+| --- Tidak ---> | Gunakan halaman | 
++ ---------------- + 
 | Ya | V + ------------------------------------- + 
++ ---------------- + 
+| Apakah mereka dikelompokkan berdasarkan tanggal? 
++ ---------------- + 
+| --- Tidak ---> | Gunakan koleksi | 
++ ------------------------------------- + 
+| Ya | V + ------------------------------------- + 
++ ---------------- + 
 | Gunakan posting | + ------------------------------------- +
 ```
 
