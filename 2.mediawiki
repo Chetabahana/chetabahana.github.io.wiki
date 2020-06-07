@@ -261,6 +261,47 @@ Permutation:
 ```
 
 ===Form===
+
+Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya '''''[[29#khusus|duapuluh sembilan (29)]]'''''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
+
+[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/80992555-e306c680-8e63-11ea-9316-6902880eccac.jpg>]]
+
+Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'', salah satu dari angka ''1771'' berada di ujung kiri bawah dengan faktor replikasi ''[[11|sebelas (11)]]'' sedangkan faktor ''[[41|empatpuluh satu (41)]]'' ada di ujung kanan atas dengan angka tunggal ''2009''
+
+```
++------+------+------+------+------+------+------+------+
+| 1771 | .... | 1463 | .... | 1309 | 1001 |  847 |  539 | 6 ---+
++------+------+------+------+------+------+------+------+      | 14    
+| 2093 | 1859 | 1729 | 1578 | 1547 | 1183 | 1001 |  637 | 8 ---+     
++------+------+------+------+------+------+------+------+       
+                     | 2057 | 2023 | 1547 | 1309 |  833 | 5 ---+     
+                     +------+------+------+------+------+      | 8    
+                                   | 1729 | 1463 |  931 | 3 ---+     
+                                   +------+------+------+           
+                                   | 2093 | 1771 | 1127 | 3 ---+     
+                                   +------+------+------+      | 4   
+                                                 | 1421 | 1 ---+
+                                                 +------+           
+                                                 | 1519 | 1 ---+
+                                                 +------+      | 2
+                                                 | 1813 | 1 ---+     
+                                                 +------+            
+                                                 | 2009 | 1*
+                                                 +------+
+
+Replicants:
+7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
+```
+
+Formasi dari tabulasi ini tidak lain adalah formasi distribusi bilangan prima ''[[7#pola|7:P(142857)]]''.
+
+```
+7P:(142857)
+1421 = 14 & 21
+14 x 2 = 21 + 7 = 28
+28 x 2 + 1 = 28 + 29 = 57
+```
+
 ====Frame====
 ====Outline====
 ===Node===
