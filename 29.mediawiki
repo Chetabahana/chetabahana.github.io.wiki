@@ -643,6 +643,14 @@ Konfigurasi 1421 » 1813
 14| 18  | 68
   +-----+
 ```
+Pada pola ini Anda dapat melihat korelasinya dengan pola dari formasi sistem yaitu ''[[Programming#arsitektur|formasi-1729]]'' yaitu dengan cara merujuk ke distribusi bilangan prima basis ''[[30|modulus-30]]'' berikut ini:
+
+[[30#umum|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
+
+Perhatikan bahwa dari semua kotak sebagai angka
+faktor pada ''Konfigurasi 2009 » 1519'' yang merujuk bilangan prima pada formasi di atas yaitu: {7,11,13,17,19,23,29} maka karakter tunggal hanya terjadi pada angka ''[[7|tujuh (7)]]'',  ''[[13|tigabelas (13)]]'' dan ''[[19|sembilan belas (19)]]''.
+
+[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
 Konfigurasi 1421 » 2009
 
@@ -660,7 +668,7 @@ Konfigurasi 1421 » 2009
 1254 / 19 = 66 = 11!
 1 + 2 + 5 + 4 = 6 + 6 = 12
 
-     +-----+
+-----+-----+-------------
   1,2|  1  | {2,3} ------------
      +-----+                   |
     3|  4  | 7                 |
@@ -672,7 +680,7 @@ Konfigurasi 1421 » 2009
   8,9|  1* | 14,15 -----       |
      +-----+                   |
    10|  4  | 19                | 6x » 618
------+-----+                   |
+-----+-----+-------------      |
    11|  1  | 20                |
      +-----+                   |
    12|  6  | 26 --------       |
@@ -683,8 +691,8 @@ Konfigurasi 1421 » 2009
      +-----+                   |
 15-18|  1* | 29,30,31,{32} ----
      +-----+
-   19|  4  | 36
------+-----+
+   19|  4  | 36 = 6 x 6
+-----+-----+-------------
    20|  2  | 38
      +-----+
 21,22|  1* | 40,41 ------------
@@ -696,7 +704,7 @@ Konfigurasi 1421 » 2009
    28|  4  | 50
      +-----+
    29| 18  | 68
-     +-----+
+-----+-----+-------------
 
 Permutation:
 2,3 = 14 » 29
@@ -705,15 +713,6 @@ Permutation:
 29,68 x 32 = 949,76 ~ 950
 950 = 1000 - 50 = 50 x 19
 ```
-
-Pada pola ini Anda dapat melihat korelasinya dengan pola dari formasi sistem yaitu ''[[Programming#arsitektur|formasi-1729]]'' yaitu dengan cara merujuk ke distribusi bilangan prima basis ''[[30|modulus-30]]'' berikut ini:
-
-[[30#umum|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
-
-Perhatikan bahwa dari semua kotak sebagai angka
-faktor pada ''Konfigurasi 2009 » 1519'' yang merujuk bilangan prima pada formasi di atas yaitu: {7,11,13,17,19,23,29} maka karakter tunggal hanya terjadi pada angka ''[[7|tujuh (7)]]'',  ''[[13|tigabelas (13)]]'' dan ''[[19|sembilan belas (19)]]''.
-
-[[Programming#arsitektur|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
 Dan ''[[3|tiga (3)]]'' angka ini semuanya hanya ada di grup pertama. Sedangkan pada fungsi sebagai index maka hanya angka ''[[17|tujuhbelas (17)]]'' yang tidak berlaku tunggal dimana itu terjadi pada grup kedua dengan angka ''[[29|duapuluhsembilan (29)]]'' berlaku sebagai faktor utama.
 
