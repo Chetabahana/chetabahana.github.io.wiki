@@ -96,20 +96,20 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 15|https://en
       1     2     3     4     5     6     7     8      9
 ```
 
+====Branching====
 Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya '''''[[29#umum|duapuluh sembilan (29)]]'''''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
 
 [[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/80992555-e306c680-8e63-11ea-9316-6902880eccac.jpg>]]
 
-====Branching====
 Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'', salah satu dari angka ''1771'' berada di ujung kiri bawah dengan faktor replikasi ''[[11|sebelas (11)]]'' sedangkan faktor ''[[41|empatpuluh satu (41)]]'' ada di ujung kanan atas dengan angka tunggal ''2009''
 
-```
+```json
 +------+------+------+------+------+------+------+------+
 | 1771 | .... | 1463 | .... | 1309 | 1001 |  847 |  539 | 6 ---+
 +------+------+------+------+------+------+------+------+      | 14    
-| 2093 | 1859 | 1729 | 1578 | 1547 | 1183 | 1001 |  637 | 8 ---+     
+| 2093 | 1859 | 1729 |{1578}|{1547}| 1183 | 1001 |  637 | 8 ---+     
 +------+------+------+------+------+------+------+------+       
-                     | 2057 | 2023 | 1547 | 1309 |  833 | 5 ---+     
+                     | 2057 | 2023 |{1547}| 1309 |  833 | 5 ---+     
                      +------+------+------+------+------+      | 8    
                                    | 1729 | 1463 |  931 | 3 ---+     
                                    +------+------+------+           
@@ -117,7 +117,7 @@ Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'',
                                    +------+------+------+      | 4   
                                                  | 1421 | 1 ---+
                                                  +------+           
-                                                 | 1519 | 1 ---+
+                                                 |{1519}| 1 ---+
                                                  +------+      | 2
                                                  | 1813 | 1 ---+     
                                                  +------+            
@@ -125,8 +125,8 @@ Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'',
                                                  +------+
 
 Replicants:
-7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
 15's Faktor: 1519, 1547 (2x), 1578
+7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
 ```
 
 
