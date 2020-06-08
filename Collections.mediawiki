@@ -8,16 +8,7 @@ __TOC__
 [[Programming|<img src=https://user-images.githubusercontent.com/36441664/82759549-62ab0400-9e18-11ea-9913-09c73d207dd6.jpg>]]
 
 ===Setup===
-```
-{% for collection in site.collections %}
-  <h2>Items from {{ collection.label }}</h2>
-  <ul>
-    {% for item in site[collection.label] %}
-      <li><a href="{{ item.url }}">{{ item.title }}</a></li>
-    {% endfor %}
-  </ul>
-{% endfor %}
-```
+
 
 ====Output====
 [[<img src=https://user-images.githubusercontent.com/36441664/71581711-14c7f380-2b39-11ea-9f61-8cf3df12a100.png>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Integration]]
@@ -54,7 +45,16 @@ __TOC__
 [[https://user-images.githubusercontent.com/36441664/83940402-172c2900-a80e-11ea-8508-f112780c1737.jpg]]
 
 ====Ordering====
-===Formasi===
+```
+{% for collection in site.collections %}
+  <h2>Items from {{ collection.label }}</h2>
+  <ul>
+    {% for item in site[collection.label] %}
+      <li><a href="{{ item.url }}">{{ item.title }}</a></li>
+    {% endfor %}
+  </ul>
+{% endfor %}
+```===Formasi===
 [[Implementasi#realisasi|<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>]]
 
 ====Susunan====
