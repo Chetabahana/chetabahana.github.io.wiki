@@ -154,8 +154,37 @@ Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[rea
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):    
 
 ====Polinomial====
+[[Masalah P versus NP|https://id.m.wikipedia.org/wiki/Masalah_P_versus_NP]] adalah apakah, untuk semua masalah [[algoritme|https://id.m.wikipedia.org/wiki/Algoritme]] dapat memverifikasi sebuah solusi yang diberikan cepat (yaitu, dalam waktu polinomial), algoritme juga dapat menemukan solusi yang cepat. 
+
+Yang pertama menggambarkan kelas masalah disebut NP, sedangkan yang kedua menggambarkan P. Pertanyaannya adalah apakah atau tidak semua masalah di NP juga di P. 
+
+Ini umumnya dianggap salah satu pertanyaan terbuka yang paling penting dalam matematika dan ilmu komputer teoretis karena memiliki konsekuensi yang luas dengan masalah lain dalam matematika, biologi, filsafat, dan kriptografi.
+
+''<blockquote>Jika P = NP, maka dunia akan menjadi tempat yang sangat berbeda dari biasanya yang kita anggap hal itu terjadi. Tidak akan ada nilai khusus dalam 'lompatan kreatif', ada kesenjangan mendasar antara pemecahan masalah dan mengakui solusi setelah hal itu ditemukan. Setiap orang akan bisa menghargai simfoni karya Mozart, setiap orang akan bisa mengikuti argumen Gauss langkah demi langkah ... 
+ — Scott Aaronson, MIT</blockquote>''
+
+Matematikawan dan ilmuwan komputer berharap bahwa P ≠ NP.
+
 ; Risalah
-Misalkan Anda sedang mengatur akomodasi perumahan untuk sekelompok empat ratus mahasiswa. Ruang terbatas dan hanya seratus siswa yang akan menerima tempat di asrama. Untuk memperumit masalah, Dekan telah memberi Anda daftar pasangan siswa yang tidak kompatibel, dan meminta agar tidak ada pasangan dari daftar ini muncul dalam pilihan akhir Anda. Ini adalah contoh dari apa yang oleh para ilmuwan komputer disebut sebagai masalah NP, karena mudah untuk memeriksa apakah pilihan yang diberikan dari seratus siswa yang diusulkan oleh rekan kerja memuaskan (yaitu, tidak ada pasangan yang diambil dari daftar rekan kerja Anda juga muncul pada daftar dari kantor Dean), namun tugas menghasilkan daftar seperti itu dari awal tampaknya sangat sulit sehingga sama sekali tidak praktis. Memang, jumlah total cara memilih seratus siswa dari empat ratus pelamar lebih besar dari jumlah atom di alam semesta yang diketahui! Dengan demikian tidak ada peradaban masa depan yang bisa berharap untuk membangun superkomputer yang mampu menyelesaikan masalah dengan kekerasan; yaitu dengan memeriksa setiap kemungkinan kombinasi 100 siswa. Namun, kesulitan yang tampak ini mungkin hanya mencerminkan kurangnya kecerdikan programmer Anda. Bahkan, salah satu masalah yang menonjol dalam ilmu komputer adalah menentukan apakah ada pertanyaan yang jawabannya dapat dengan cepat diperiksa, tetapi yang membutuhkan waktu yang sangat lama untuk diselesaikan dengan prosedur langsung apa pun. Masalah-masalah seperti yang tercantum di atas tentu saja tampaknya seperti ini, tetapi sejauh ini belum ada yang berhasil membuktikan bahwa salah satu dari mereka benar-benar sangat keras seperti yang terlihat, yaitu, bahwa memang tidak ada cara yang layak untuk menghasilkan jawaban dengan bantuan komputer. Stephen Cook dan Leonid Levin merumuskan masalah P (yaitu, mudah ditemukan) versus NP (yaitu, mudah diperiksa) secara independen pada tahun 1971.
+* [[Official Problem Description|http://www.claymath.org/sites/default/files/pvsnp.pdf]]
+* [[Minesweeper|http://www.claymath.org/sites/default/files/minesweeper.pdf]]
+Misalkan Anda sedang mengatur akomodasi perumahan untuk sekelompok empat ratus mahasiswa. Ruang terbatas dan hanya seratus siswa yang akan menerima tempat di asrama. 
+
+<br>Untuk memperumit masalah, Dekan telah memberi Anda daftar pasangan siswa yang tidak kompatibel, dan meminta agar tidak ada pasangan dari daftar ini muncul dalam pilihan akhir Anda. 
+
+Ini adalah contoh dari apa yang oleh para ilmuwan komputer disebut sebagai masalah NP, karena mudah untuk memeriksa apakah pilihan yang diberikan dari seratus siswa yang diusulkan oleh rekan kerja memuaskan (yaitu, tidak ada pasangan yang diambil dari daftar rekan kerja Anda juga muncul pada daftar dari kantor Dean), namun tugas menghasilkan daftar seperti itu dari awal tampaknya sangat sulit sehingga sama sekali tidak praktis. 
+
+Memang, jumlah total cara memilih seratus siswa dari empat ratus pelamar lebih besar dari jumlah atom di alam semesta yang diketahui! 
+
+Dengan demikian tidak ada peradaban masa depan yang bisa berharap untuk membangun superkomputer yang mampu menyelesaikan masalah dengan kekerasan; yaitu dengan memeriksa setiap kemungkinan kombinasi 100 siswa. 
+
+Namun, kesulitan yang tampak ini mungkin hanya mencerminkan kurangnya kecerdikan programmer Anda. 
+
+Bahkan, salah satu masalah yang menonjol dalam ilmu komputer adalah menentukan apakah ada pertanyaan yang jawabannya dapat dengan cepat diperiksa, tetapi yang membutuhkan waktu yang sangat lama untuk diselesaikan dengan prosedur langsung apa pun. 
+
+Masalah-masalah seperti yang tercantum di atas tentu saja tampaknya seperti ini, tetapi sejauh ini belum ada yang berhasil membuktikan bahwa salah satu dari mereka benar-benar sangat keras seperti yang terlihat, yaitu, bahwa memang tidak ada cara yang layak untuk menghasilkan jawaban dengan bantuan komputer. 
+
+Stephen Cook dan Leonid Levin merumuskan masalah P (yaitu, mudah ditemukan) versus NP (yaitu, mudah diperiksa) secara independen pada tahun 1971.
 
 ; Identifikasi
 Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[realisasi|https://github.com/chetabahana/tree/actions]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] dalam [[Trace|implementasi]] pada ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/tree.json]]'' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]]:
