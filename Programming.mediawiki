@@ -305,7 +305,7 @@ Dalam contoh ini didapatkan keteraturan tata letak seperti ini:
 # Akhirnya karena tata letak halaman menentukan <code>layout: default</code>, konten dari <code>page.html</code> dimasukkan ke tag <code>{{content}}</code> file tata letak <code>default.html</code>.
 
 ====Implementasi====
-* [[Object Oriented Programming in Mathlabs|https://www.cs.ubc.ca/~murphyk/Software/matlabTutorial/html/objectOriented.html]]
+* [[Object Oriented Programming in Mathlabs: Basics|https://www.cs.ubc.ca/~murphyk/Software/matlabTutorial/html/objectOriented.html]]
 
 Dimungkinkan juga untuk menentukan identifikasi secara global menggunakan ''[[pola glob|https://en.wikipedia.org/wiki/Glob_(programming)]]'' (berlaku terbatas pada pola yang mengandung <code>*)</code> saat mencocokkan default. 
 
@@ -317,7 +317,7 @@ Dengan menerapkan ''[[Jekyll/Liquid]]'' pada project, maka Anda akan dapat setel
 
 Anda pun dapat memilih untuk mengabaikan pengaturan dari pasangan lingkup / nilai lain dengan menentukan ''[[Korelasi yang lebih spesifik|https://en.wikipedia.org/wiki/Correlation_and_dependence]]'' untuk lingkup tersebut.
 
-[[Implementasi|<img src=https://user-images.githubusercontent.com/36441664/71577062-52bb1c80-2b25-11ea-83db-0e5484fbaa37.png width=800>]]
+[[Collections#arsitektur|<img src=https://user-images.githubusercontent.com/36441664/71577062-52bb1c80-2b25-11ea-83db-0e5484fbaa37.png width=800>]]
 
 Identifikasi ini perlu diatur sedemikian rupa sehingga terindikasi unik pada setiap jenjang penurunan sehingga memudahkan dalam konstruksi data yang dialirkan maupun rekonstruki pewarisan. 
 
