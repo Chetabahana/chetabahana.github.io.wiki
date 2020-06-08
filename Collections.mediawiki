@@ -22,23 +22,24 @@ __TOC__
 [[Programming|<img src=https://user-images.githubusercontent.com/36441664/83940419-24e1ae80-a80e-11ea-82e7-f7307761788f.jpg>]]
 
 ```
-+ ------------------------------------- + 
-|Bisakah semuanya dikelompokkan secara logis? 
-+ ------------------------------------- +
-| --- Tidak ---> | Gunakan halaman | 
-+ ---------------- + 
-| Ya | V 
-+ ------------------------------------- + 
-+ ---------------- + 
-| Apakah mereka dikelompokkan berdasarkan tanggal? 
-+ ---------------- + 
-| --- Tidak ---> | Gunakan koleksi | 
-+ ------------------------------------- + 
-| Ya | V 
-+ ------------------------------------- + 
-+ ---------------- + 
-| Gunakan posting | 
-+ ------------------------------------- +
++-------------------------------------+         +----------------+
+| Can the things be logically grouped?|---No--->|    Use pages   |
++-------------------------------------+         +----------------+
+                |
+               Yes
+                |
+                V
++-------------------------------------+         +----------------+
+|      Are they grouped by date?      |---No--->|Use a collection|
++-------------------------------------+         +----------------+
+                |
+               Yes
+                |
+                V
++-------------------------------------+
+|             Use posting             |
++-------------------------------------+
+
 ```
 
 [[Programming#prinsip|<img src=https://user-images.githubusercontent.com/36441664/71182939-9e5e0280-22a9-11ea-8b70-4de1c91df802.png>]]
