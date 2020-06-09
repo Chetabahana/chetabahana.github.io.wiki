@@ -41,4 +41,33 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/81234126-5b1aeb00-9022-11ea-9fd6-bce550120b0a.png]]
 
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (5) -------
+  1  +-----+            |
+     |  2  | (7)        |
+-----+-----+------      |
+     |  3  | (11) ‹--3x--
+  2  +-----+            |
+     |  4  | (13)       |
+-----+-----+------      |      
+     |  5  | (17) ‹--2x--
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+
+Permutation:
+66 = 6 & 6
+6 + 6 = 12
+
+5 + 7 = 12 = d(3)
+11 + 13 = 24 = d(6)
+17 + 19 = 6 x 6 = d(9)
+
+6 + 6 » d(3,6,9) » 6 x 6
+```
 Posisi ini diapit oleh angka ''[[0|nol (0)]]'' dan  ''[[3|tiga (3)]]''. Sehingga muncul urutan angka  ''[[71#pola|tujuhpuluh satu (71)]]'',  ''[[94#pola|sembilanpuluh empat (94)]]'', ''[[25#pola|duapuluh lima (25)]]'', dan berujung di ''[[86#pola|delapanpuluh enam (86)]]''.
