@@ -131,7 +131,7 @@ __TOC__
 
 [[Implementasi|<img src=https://user-images.githubusercontent.com/36441664/83940381-05e31c80-a80e-11ea-80e3-f3339c957058.jpg>]]
 
-; Millennium Problems
+; [[Millennium Prize Problems|https://en.wikipedia.org/wiki/Millennium_Prize_Problems]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83953381-322c8680-a86a-11ea-8716-b48801ff169c.png>|http://www.claymath.org/millennium-problems]]
 
@@ -204,6 +204,8 @@ Perelman mengatakan kepada Interfax ia menganggap kontribusinya untuk memecahkan
 [[https://user-images.githubusercontent.com/36441664/84094226-85e3cf00-aa26-11ea-8c28-516fd5e7a433.jpg]]
 
 ; Risalah
+* [[Official Problem Description|http://www.claymath.org/sites/default/files/poincare.pdf]]
+* [[Press Release|http://www.claymath.org/sites/default/files/millenniumprizefull.pdf]]
 Jika kita merentangkan karet gelang di sekitar permukaan apel, maka kita dapat mengecilkannya hingga ke suatu titik dengan menggerakkannya perlahan, tanpa merobeknya dan tanpa membiarkannya meninggalkan permukaan. 
 
 <br>Di sisi lain, jika kita membayangkan bahwa pita karet yang sama entah bagaimana telah direntangkan ke arah yang tepat di sekitar donat, maka tidak ada cara untuk mengecilkannya ke suatu titik tanpa memutus karet gelang atau donat. 
@@ -214,7 +216,10 @@ Pertanyaan ini ternyata sangat sulit. Hampir seabad berlalu antara perumusannya 
 
 Solusi Perelman didasarkan pada teori aliran Ricci Richard Hamilton, dan memanfaatkan hasil pada ruang metrik karena Cheeger, Gromov, dan Perelman sendiri. 
 
-Dalam makalah-makalah ini Perelman juga membuktikan dugaan Geometriisasi William Thurston, kasus khusus di antaranya adalah dugaan Poincaré. Lihat  siaran pers  18 Maret 2010.
+# [[Perelman's Solution|http://www.claymath.org/millennium-problems-poincar%C3%A9-conjecture/perelmans-solution]]
+# [[Perelman's Landation|http://www.claymath.org/perelman-laudations]]
+
+Dalam makalah-makalah ini Perelman juga membuktikan dugaan Geometriisasi William Thurston, kasus khusus di antaranya adalah dugaan Poincaré. Lihat [[siaran pers|http://www.claymath.org/sites/default/files/millenniumprizefull.pdf]] 18 Maret 2010.
 
 ; Identifikasi
 Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[realisasi|https://github.com/chetabahana/tree/actions]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] dalam [[Trace|implementasi]] pada ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/tree.json]]'' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]]:<br><br>
@@ -238,9 +243,10 @@ Masalah Hilbert kesepuluh ditangani dengan jenis yang lebih umum dari persamaan,
 [[https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png]]
 
 ; Risalah
+* [[Official Problem Description|http://www.claymath.org/sites/default/files/birchswin.pdf]]
 Matematikawan selalu terpesona oleh masalah menggambarkan semua solusi dalam bilangan bulat x, y, z untuk persamaan aljabar seperti
 
-    x 2  + y 2  = z 2
+    x²  + y²  = z²
 
 Euclid memberikan solusi lengkap untuk persamaan itu, tetapi untuk persamaan yang lebih rumit ini menjadi sangat sulit. 
 
@@ -272,6 +278,8 @@ Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bag
 [[https://user-images.githubusercontent.com/36441664/84094221-80868480-aa26-11ea-9284-f04983d6c75a.png]]
 
 ; Risalah
+* [[Official Problem Description|http://www.claymath.org/sites/default/files/hodge.pdf]]
+* [[Lecture by Dan Freed|http://claymath.msri.org/hodgeconjecture.mov]]
 Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. 
 
 <br>Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah. 
@@ -310,7 +318,12 @@ Pernyataan resmi dari masalah ini diberikan oleh Arthur Jaffe dan Edward Witten.
 
 Sebuah solusi diklaim oleh peneliti Korea Selatan pada tahun 2013 dianggap tidak cukup.[6]
 
+[[https://user-images.githubusercontent.com/36441664/84131188-70929300-aa6e-11ea-9165-8bed8a14e802.jpg]]
+
 ; Risalah
+* [[Official Problem Description|http://www.claymath.org/sites/default/files/yangmills.pdf]]
+* [[Status of the Problem by Michael Douglas|http://claymath.msri.org/yangmillsexistence.mov]]
+* [[Lecture by Lorenzo Sadun|http://claymath.msri.org/yangmillsexistence.mov]]
 Hukum fisika kuantum berlaku bagi dunia partikel elementer sebagaimana hukum mekanika klasik Newton berlaku bagi dunia makroskopis. 
 
 <br>Hampir setengah abad yang lalu, Yang dan Mills memperkenalkan kerangka kerja baru yang luar biasa untuk menggambarkan partikel elementer menggunakan struktur yang juga terjadi dalam geometri. 
@@ -345,6 +358,8 @@ Masalahnya adalah untuk membuat kemajuan menuju teori matematika yang akan membe
 [[Implementasi#existence|<img src=https://user-images.githubusercontent.com/36441664/83946824-5faf0b00-a83d-11ea-8e48-b3551297b17a.png width=250>]]
 
 ; Risalah
+* [[Official Problem Description|http://www.claymath.org/sites/default/files/navierstokes.pdf]]
+* [[Lecture by Luis Cafarelli|http://claymath.msri.org/navierstokes.mov]]
 Gelombang mengikuti perahu kami saat kami berkelana melintasi danau, dan arus udara yang bergolak mengikuti penerbangan kami dengan jet modern. 
 
 <br>Matematikawan dan ahli fisika percaya bahwa penjelasan untuk dan prediksi angin dan turbulensi dapat ditemukan melalui pemahaman solusi untuk persamaan Navier-Stokes. 
@@ -378,6 +393,8 @@ Hipotesis ini merupakan [[masalah kedelapan Hilbert|https://id.m.wikipedia.org/w
 ; Risalah
 * [[Official Problem Description|http://www.claymath.org/sites/default/files/official_problem_description.pdf]]
 * [[The Riemann Hypothesis by Peter Sarnak|http://www.claymath.org/sites/default/files/sarnak_rh_0.pdf]]
+* [[Riemann's 1859 Manuscript|http://www.claymath.org/publications/riemanns-1859-manuscript]]
+* [[Lecture by Jeff Vaaler|http://claymath.msri.org/riemannhypothesis.mov]]
 
 Beberapa angka memiliki sifat khusus yang tidak dapat dinyatakan sebagai produk dari dua angka yang lebih kecil, misalnya, 2, 3, 5, 7, dll. 
 
@@ -430,6 +447,8 @@ Matematikawan dan ilmuwan komputer berharap bahwa P ≠ NP.
 ; Risalah
 * [[Official Problem Description|http://www.claymath.org/sites/default/files/pvsnp.pdf]]
 * [[Minesweeper|http://www.claymath.org/sites/default/files/minesweeper.pdf]]
+* [[Lecture by Vijaya Ramachandran|http://claymath.msri.org/pversusnp.mov]]
+
 Misalkan Anda sedang mengatur akomodasi perumahan untuk sekelompok empat ratus mahasiswa. Ruang terbatas dan hanya seratus siswa yang akan menerima tempat di asrama. 
 
 <br>Untuk memperumit masalah, Dekan telah memberi Anda daftar pasangan siswa yang tidak kompatibel, dan meminta agar tidak ada pasangan dari daftar ini muncul dalam pilihan akhir Anda. 
