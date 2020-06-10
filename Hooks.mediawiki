@@ -1,19 +1,17 @@
+Hooks adalah suatu tehnik yang memungkinkan suatu aplikasi menjalankan suatu fungsi atau class secara otomatis. 
+
 __TOC__
-* [[Dokumentasi - githooks|https://mirrors.edge.kernel.org/pub/software/scm/git/docs/githooks.html]]
 
-Hooks adalah program yang dapat Anda tempatkan di direktori hooks untuk memicu tindakan pada titik tertentu dalam eksekusi git. Kait yang tidak memiliki set bit yang dapat dieksekusi diabaikan.
-<br><br>
-Secara default direktori hooks adalah $ GIT_DIR / hooks, tetapi itu dapat diubah melalui variabel konfigurasi core.hooksPath (lihat git-config (1)).
-<br><br>
-Sebelum Git memanggil sebuah hook, ia mengubah direktori kerjanya menjadi $ GIT_DIR dalam repositori kosong atau root dari pohon yang berfungsi dalam repositori non-telanjang. 
-<br><br>
-Pengecualian adalah kait yang dipicu selama push (pra-terima, perbarui, pasca-terima, pasca-pembaruan, push-to-checkout) yang selalu dijalankan dalam $ GIT_DIR.
-<br><br>
-Hooks bisa mendapatkan argumen mereka melalui lingkungan, argumen command-line, dan stdin. Lihat dokumentasi untuk setiap kait di bawah ini untuk detailnya.
-<br><br>
-git init dapat menyalin kait ke repositori baru, tergantung pada konfigurasinya. Lihat bagian "TEMPLATE DIRECTORY" di git-init (1) untuk detailnya. Ketika sisa dokumen ini mengacu pada "kait default", itu berbicara tentang templat default yang dikirimkan bersama Git.
+==Kaitan==
+[[https://user-images.githubusercontent.com/36441664/84268597-1bc84880-ab52-11ea-8beb-09290194588b.jpg]]
 
-===Pre Commit===
+[[https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png]]
+
+[[https://user-images.githubusercontent.com/36441664/84251018-f712a780-ab36-11ea-994d-961cc1e371b9.png]]
+
+[[https://user-images.githubusercontent.com/36441664/84269385-57afdd80-ab53-11ea-89d6-6e1d8c3e1350.png]]
+
+===Commit===
 * [[How can I get Git to follow symlinks?|https://stackoverflow.com/a/18692600/4058484]]
 
 ```
@@ -30,3 +28,20 @@ find . -type l -exec test '!' -d {} ';' -print -exec sh -c \
 
 # the end
 ```
+====Githooks====
+* [[Dokumentasi - githooks|https://mirrors.edge.kernel.org/pub/software/scm/git/docs/githooks.html]]
+
+Dalam pemrograman Hooks dapat Anda tempatkan di direktori hooks untuk memicu tindakan pada titik tertentu dalam eksekusi git. Kait yang tidak memiliki set bit yang dapat dieksekusi diabaikan.
+
+<br>Tehnik ini sering sekali digunakan dalam pembuatan plugin,component dalam suatu aplikasi baik cms,ecommerce,intranet aplikasi.
+
+Secara default direktori hooks adalah $ GIT_DIR / hooks, tetapi itu dapat diubah melalui variabel konfigurasi core.hooksPath (lihat git-config (1)).
+
+Sebelum Git memanggil sebuah hook, ia mengubah direktori kerjanya menjadi $ GIT_DIR dalam repositori kosong atau root dari pohon yang berfungsi dalam repositori non-telanjang. 
+
+Pengecualian adalah kait yang dipicu selama push (pra-terima, perbarui, pasca-terima, pasca-pembaruan, push-to-checkout) yang selalu dijalankan dalam $ GIT_DIR.
+
+Hooks bisa mendapatkan argumen mereka melalui lingkungan, argumen command-line, dan stdin. Lihat dokumentasi untuk setiap kait di bawah ini untuk detailnya.
+
+git init dapat menyalin kait ke repositori baru, tergantung pada konfigurasinya. Lihat bagian "TEMPLATE DIRECTORY" di git-init (1) untuk detailnya. Ketika sisa dokumen ini mengacu pada "kait default", itu berbicara tentang templat default yang dikirimkan bersama Git.
+
