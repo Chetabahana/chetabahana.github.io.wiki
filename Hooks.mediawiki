@@ -13,7 +13,16 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/84269385-57afdd80-ab53-11ea-89d6-6e1d8c3e1350.png]]
 
-===Commit===
+===Partikel===
+====Lingking====
+* [[Mass Gap Problem and Hodge Conjecture|https://curvaturasvariantes.com/2014/09/02/the-mass-gap-and-hodge-conjecture-link/amp/]]
+
+''<blockquote>Summarize: It is well known that neutrinos have mass. But quantum field theories cannot demonstrate mathematically they have a mass bigger than zero. I think it could be demonstrated that neutrinos have positive mass working with a non conventional atomic model of two entangled – I use the term “entanglement” in the sense of physical intersection – fields that vary periodically. I guess that there is some kind of link between the solution of this problem and the Hodge Conjecture. I attached a picture at the end for easier understanding.</blockquote>''
+
+[[https://user-images.githubusercontent.com/36441664/84271903-e40fcf80-ab56-11ea-8613-e9a1e2711f6b.jpg]]
+
+====Githooks====
+* [[Dokumentasi - githooks|https://mirrors.edge.kernel.org/pub/software/scm/git/docs/githooks.html]]
 * [[How can I get Git to follow symlinks?|https://stackoverflow.com/a/18692600/4058484]]
 
 ```
@@ -30,9 +39,6 @@ find . -type l -exec test '!' -d {} ';' -print -exec sh -c \
 
 # the end
 ```
-====Githooks====
-* [[Dokumentasi - githooks|https://mirrors.edge.kernel.org/pub/software/scm/git/docs/githooks.html]]
-
 Dalam pemrograman Hooks dapat Anda tempatkan di direktori hooks untuk memicu tindakan pada titik tertentu dalam eksekusi git. Kait yang tidak memiliki set bit yang dapat dieksekusi diabaikan.
 
 <br>Tehnik ini sering sekali digunakan dalam pembuatan plugin,component dalam suatu aplikasi baik cms,ecommerce,intranet aplikasi.
