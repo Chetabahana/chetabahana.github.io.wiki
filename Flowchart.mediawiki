@@ -771,6 +771,27 @@ Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] 
 
 [[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>]]
 
+```
++-----+-----+-----+-----+
+|  3  |  4  |  6  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  3  |  2  |  7  | 17
++-----+-----+-----+-----+
+|  6  |  6  | 12 (M dan F)
++-----+-----+-----+
+|  3  |  3  |  5  | 11
++-----+-----+-----+-----+
+|  4  |  4  |  5  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  5  |  8  | 18
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+   1     2     3     4     5     6     7     8     9
+
+Permutation:
+3466 » 6643 » 943
+```
 ====Turunan====
 
 ; 7 + 11 + 13 + 17 + 19 = 67 = 19th prime
@@ -808,7 +829,6 @@ Entah kebetulan atau tidak, sedikit banyak ada korelasi. Coba simak kalimat beri
 [[Program#metode|<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>]]
 
 ; 1 + 11 + 44 + 71 = 1 + 11 + 115 = 1 + 11 + (1 + 114)
-
 
 ====Modulus====
 
@@ -1008,6 +1028,10 @@ Sifat ini tidak hanya terjadi pada angka² turunan dari ''[[Program#bagan|formas
 
 Selanjutnya kita akan bahas lebih detail tentang pasangan angka ini.
 
+====Sistemik====
+
+Detilnya saya bahas [[29#manuscript|terpisah]] dimana kita akan dapatkan faktor² lainnya dengan konfigurasi seperti berikut ini:
+
 ```
 329
 |
@@ -1054,31 +1078,6 @@ Note:
 ‹ & › = 5 pairs {-}
 Total = 9 pairs {3,6,9}
 ```
-====Sistemik====
-
-
-```
-+-----+-----+-----+-----+
-|  3  |  4  |  6  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  3  |  2  |  7  | 17
-+-----+-----+-----+-----+
-|  6  |  6  | 12 (M dan F)
-+-----+-----+-----+
-|  3  |  3  |  5  | 11
-+-----+-----+-----+-----+
-|  4  |  4  |  5  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  5  |  8  | 18
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-   1     2     3     4     5     6     7     8     9
-
-Permutation:
-3466 » 6643 » 943
-```
-Detilnya saya bahas [[29#manuscript|terpisah]] dimana kita akan dapatkan faktor² lainnya dengan konfigurasi seperti berikut ini:
 
 '''''67 » 66, 78, 86 ([[OEIS A059756|https://oeis.org/A059756]])'''''
 
@@ -1152,6 +1151,7 @@ Permutation:
 66 + ∑(3,5,7,9,11,13) = 114
 {786} » {7,8,6} (Group-3,-2,-1)
 ```
+
 ====Delegasi====
 
 '''''X<sub>Hexagon</sub>'''''<br>
