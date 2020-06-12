@@ -1252,9 +1252,52 @@ Untuk mencapai konfigurasi ini Anda akan lihat jika beberapa halaman mengalami b
 
 [[https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png]]
 
+```
+----+----
+    |   1
+    | ...  } 11x
+    |  11
+ 23 +----          } 22x
+    |  12
+    | ...  } 11x
+    |  23
+----+---
+```
 [[https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png]]
 
+```
+----+-----
+    |   1
+    | ...    } 12x
+    |  43
+ 89 +-----           } 24x
+    |  47
+    | ...    } 12x
+    |  89
+----+-----
+```
+
 [[https://user-images.githubusercontent.com/36441664/76145710-82a31500-60be-11ea-9b10-75201d59a31b.png]]
+
+```
+----+-----
+    |   1
+    | ...   } 9x
+    |  23
+44  +-----        } 22x
+    |  24
+    | ...
+    |  44
+----+-----
+```
+Karena angka itu saling berkaitan maka ketiga formasi ini seharusnya berhubungan satu sama lainnya. Sekarang kita akan coba untuk mengkombinasikan.
+
+```
+7:P(142857)
+14 = 44 - 30
+└─ 14 x 2 = 28
+28 + 28 + 1 = 57
+```
 
 ===Internal===
 
