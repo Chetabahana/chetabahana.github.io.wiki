@@ -30,10 +30,6 @@ Berikut ini akan diuraikan definisi dan hasil utama P = NP.
 
 ===Model===
 
-Ini akan menjadi teknis? Betulkah? Argh ...
-
-Humm ... saya mengerti maksud Anda! Jadi, sebelum menjadi teknis, berikut adalah definisi sederhana dari masalah penting ini, yang saya sajikan dalam ceramah saya More Hiking in Modern Math World :
-
 ; P
 Mari kita mulai dengan memahami simbol-simbol formula. Mari kita mulai. Ini mewakili sekumpulan masalah keputusan yang dapat diselesaikan dengan mesin Turing deterministik dengan kompleksitas waktu polinomial dalam kasus terburuk .
 
@@ -46,13 +42,15 @@ BAIK! Masalah keputusan adalah pertanyaan yang memperhitungkan input dan yang ja
 Saya tidak bisa tidak setuju dengan itu ... Sekarang, apa itu mesin Turing deterministik?
 Sebelum memberi Anda definisi, mari ucapkan dua fakta. Pertama, perhatikan bahwa mesin Turing deterministik biasanya disebut mesin Turing. Kedua, mesin Turing sesuai dengan algoritma yang biasanya kita definisikan (dengan tes "jika", loop "sementara" dan "untuk" dan rekursi). Meskipun tidak semua algoritma sesuai dengan mesin Turing (dan kami akan menyebutkan beberapa di antaranya nanti), sebagian besar algoritma yang kami gunakan atau tulis di komputer sesuai dengan definisi mesin Turing.
 
+====Track====
+
 Mesin Turing dapat dipahami sebagai satu set keadaan yang memungkinkan, dengan transisi antar kondisi. Pada setiap langkah algoritma, tergantung pada kondisi saat ini dan pada input yang sedang dibaca oleh mesin, transisi menuju status berikutnya diambil. Setiap transisi sesuai dengan operasi dasar. Misalnya, algoritma pertemanan Sheldon (lihat video ini ) dapat digambarkan sebagai mesin Turing berikut, di mana status adalah area biru dan transisi adalah panah:
 
 [[https://user-images.githubusercontent.com/36441664/84599529-e480d100-ae9c-11ea-8166-385a1f7bcaa4.png]]
 
-====Track====
-
 Ada beberapa kondisi spesifik. Salah satunya adalah kondisi awal. Dalam algoritma Sheldon, keadaan awal adalah keadaan di kiri atas yang disebut "Panggilan Telepon". Juga, ada negara yang dikenal sebagai negara bagian terakhir atau negara penerima. Pada tesis ini, algoritma selesai. Hasil algoritma ditentukan oleh kondisi akhir yang pada akhirnya akan tercapai. Dalam algoritma Sheldon, ini merujuk pada status "Mulailah Frienship" dan "Partake in Interest". Dalam masalah keputusan, beberapa negara dapat merujuk ke jawaban "benar", yang lain untuk jawaban "salah".
+
+====Batas====
 
 Akankah transisi selalu mengarah ke kondisi akhir?
 Tidak. Lihatlah algoritma persahabatan Sheldon misalnya. Jika tidak memiliki jumlah loop, itu mungkin tetap dalam loop ini tanpa batas. Faktanya, mengetahui apakah suatu algoritma akan mencapai kondisi akhir adalah masalah yang sulit. Memang, pada akhir 1930-an, Alan Turing, pendiri ilmu komputer modern, telah membuktikan bahwa tidak ada mesin Turing yang, mengingat mesin Turing dan input, dapat menentukan apakah mesin Turing akan selesai dengan input. Secara setara, kami mengatakan bahwa menentukan apakah mesin Turing akan berhenti dengan input apa pun tidak dapat ditentukan. Masalah ini dikenal sebagai masalah penghentian dan merupakan kasus teorema Rice. Teorema ini mengatakan bahwa masalah non-sepele tidak dapat diputuskan. Tapi ini semakin rumit dan saya tidak akan memikirkan itu.
@@ -62,6 +60,8 @@ Komputer dapat dimodelkan dengan mesin Turing. Memang, setiap keadaan dari selur
 
 [[https://user-images.githubusercontent.com/36441664/84532777-03eaf300-ad11-11ea-8d13-3aa52d07af23.jpg]]
 
+===Histori===
+
 Ini sedikit tentang mesin Turing. Seperti Alan Turing membuktikannya, ada mesin Turing, yang disebut mesin Turing universal, sehingga, mesin Turing lainnya dapat disimulasikan oleh mesin Turing universal, dengan menulis instruksi pada input. Untuk komputer, ini sesuai dengan mengatakan bahwa bahasa pemrograman seperti C ++ atau Java adalah mesin Turing universal. Anda dapat menulis instruksi, menambahkan input, dan memberikannya ke bahasa-bahasa tersebut untuk menjalankan algoritma apa pun.
 
 Fakta penting adalah bahwa komputer dapat dipahami sebagai mesin Turing. Jadi, algoritma yang biasanya kita tulis termasuk dalam definisi P.
@@ -69,6 +69,7 @@ Fakta penting adalah bahwa komputer dapat dipahami sebagai mesin Turing. Jadi, a
 Saya kira saya mendapatkan apa itu mesin Turing ... Sekarang, apa kompleksitas waktu polinomialnya?
 Nah, untuk itu saya pertama-tama perlu berbicara tentang ukuran input dan waktu yang dibutuhkan untuk menyelesaikan suatu algoritma ...
 
+====Koleksi====
 Kedua konsep itu tampaknya cukup sederhana ... Maksud saya, ukuran input adalah jumlah byte, bukan?
 Ya, ukuran input sering diukur dalam byte. Tetapi dalam banyak kasus, kami lebih suka menggambarkan ukuran input dengan angka yang sebanding dengan ukuran dalam byte. Misalnya, dalam kasus array, ukuran input dapat dianggap sebagai jumlah elemen array. Entah representasi setara dengan definisi yang akan kita lihat.
 
@@ -78,7 +79,7 @@ Masalah dengan mengukur waktu dalam hitungan detik adalah waktu yang dibutuhkan 
 OK, jadi sekarang Anda dapat memberi tahu kami apa arti kompleksitas waktu polinomial ...
 Iya! Mesin Turing memiliki kompleksitas waktu polinomial jika ada polinomial sedemikian rupa sehingga untuk setiap input ukuran , waktu yang dibutuhkan mesin Turing untuk berhenti kurang dari . Dalam hal ini, kita akan tahu pasti bahwa algoritma akan selesai dalam jumlah waktu yang wajar untuk input apa pun. Ini sesuai dengan mengatakan bahwa bahkan dalam kasus terburuk, waktu kompleksitas adalah polinomial dalam ukuran input.
 
-====Batas====
+====Korelasi====
 
 Saya kira Anda sekarang memiliki semua informasi untuk memahami masalah keputusan apa yang dapat diselesaikan oleh mesin Turing dengan kompleksitas waktu polinomial dalam kasus terburuk.
 
@@ -92,9 +93,10 @@ Nah, cara biasa adalah memberi perintah kepada elemen-elemen daftar. Kemudian, k
 
 [[https://user-images.githubusercontent.com/36441664/84599526-e3e83a80-ae9c-11ea-97fb-b3120f2e629c.png]]
 
-===Histori===
-
 Algoritma ini menjawab pertanyaan. Selain itu, jika ada elemen dalam daftar, karena ada  pasang daftar, kita harus melakukan paling banyak iterasi, dengan satu operasi dasar per iterasi (tes apakah yang pertama berbeda dari yang terakhir). Dengan demikian, jumlah operasinya kurang dari. Dengan demikian, algoritma ini polinomial. Dengan demikian, masalah keputusan ini dapat diselesaikan dengan mesin Turing dalam waktu polinomial dalam kasus terburuk: Ada dalam P.
+
+
+===Formasi===
 
 ; NP
 Sekarang mari kita bicara tentang dua simbol terakhir: NP.
@@ -102,15 +104,19 @@ Sekarang mari kita bicara tentang dua simbol terakhir: NP.
 Saya kira NP berarti "Non-polinomial", bukan?
 Tidak! Meskipun "N" berarti "Non" dan "P" untuk "Polinomial", "NP" adalah Polinomial Non-deterministik. Ini adalah serangkaian masalah keputusan yang, jika jawabannya benar, dapat diselesaikan dengan mesin Turing non-deterministik dalam waktu polinomial dalam kasus terburuk.
 
+====Resolusi====
 Apa itu mesin Turing non-deterministik?
 
 Mesin Turing non-deterministik sangat mirip dengan mesin Turing deterministik, tetapi memiliki beberapa perbedaan. Terutama, ini memungkinkan, diberikan keadaan dan input, transisi menuju beberapa keadaan atau tidak sama sekali. Jika ada jalur yang menggunakan transisi ini dari kondisi awal ke kondisi akhir, maka mesin mengembalikan "true". Karena itu, mesin Turing non-deterministik sangat berbeda dari mesin Turing. Jawabannya tidak dibaca pada keadaan akhir tercapai karena mungkin ada beberapa keadaan akhir yang dapat dicapai. Jika jawaban ditemukan, itu pasti "benar".
+
+====Interaksi====
 
 Berbeda dengan mesin Turing deterministik yang dapat digambarkan sebagai jalur dari kondisi awal ke kondisi akhir melalui kondisi perantara menggunakan transisi, mesin Turing non-deterministik tidak dapat digambarkan sebagai jalur. Perlu dipertimbangkan sebagai arborescence, yaitu struktur di mana masing-masing negara memiliki nol, satu atau beberapa "anak" negara (meskipun itu bukan arborescence dalam arti teori grafik karena mungkin ada beberapa jalur dari root ke suatu negara, atau karena ada siklus). Secara ekuivalen, jawaban yang diberikan oleh mesin Turing deterministik adalah "benar" jika ada keadaan akhir di punjung. Gambar berikut adalah representasi dari arborescence dari mesin Turing non-deterministik.
 
 [[https://user-images.githubusercontent.com/36441664/84599525-e2b70d80-ae9c-11ea-81dd-a30888da7eaf.png]]
 
-====Koleksi====
+==Kendala==
+[[Implementasi|<img width=800 src=https://user-images.githubusercontent.com/36441664/84323196-8ef8ab80-aba0-11ea-8483-6aa7973ce90d.png>]]
 
 Seperti yang Anda lihat, status dapat memiliki nol, satu atau beberapa transisi. Dalam contoh ini, karena ada keadaan akhir di arborescence, jawabannya adalah "benar".
 
@@ -119,6 +125,8 @@ Mesin non-deterministik dapat dipahami sebagai mesin yang melakukan masing-masin
 Untuk input yang jawabannya "benar", kita dapat mendefinisikan kompleksitas waktu sebagai jumlah transisi dari jalur terpendek menuju kondisi akhir. Demikian pula dengan P, kita dapat mendefinisikan serangkaian masalah sedemikian sehingga ada mesin Turing non-deterministik yang menjawab dengan benar dengan kompleksitas waktu yang dibatasi oleh fungsi polinomial dari ukuran input. Masalah seperti itu disebut polinomial non-deterministik, yaitu mereka ada di NP.
 
 Waw ... Ini semakin rumit ...
+
+===Atribut===
 
 Untungnya, ada tautan menarik antara mesin Turing yang non-deterministik dan deterministik yang dapat membantu kami mengatasi masalah NP. Untuk satu hal, setiap masalah yang dapat diselesaikan dengan mesin Turing non-deterministik dapat diselesaikan dengan mesin Turing. Selain itu, masalah dalam P juga di NP.
 
@@ -133,6 +141,8 @@ Misalkan Sheldon tidak tahu apa kegiatan yang diusulkan. Dia harus pergi ke seti
 Gambar sebelumnya menampilkan tempat yang berbeda dan biaya taksi dari masing-masing tempat. Garis merah adalah perjalanan yang memungkinkan bagi Sheldon. Namun, biaya perjalanan merah 3 + 15 + 11 + 23 + 9 + 3 = 64 dolar. Karena Sheldon hanya memiliki $ 50 , itu adalah perjalanan yang tidak dapat ia lakukan.
 
 Mengapa NP masalah ini?
+
+====Trace====
 
 Untuk mengetahui apakah dia dapat mengunjungi semua tempat hanya dengan $ 50 , dia dapat menguji semua perjalanan yang melewati setiap tempat. Karena ada sejumlah perjalanan terbatas yang melewati setiap tempat, dan sebagai pengujian apakah perjalanan layak dengan $ 50 dapat dilakukan dengan sangat cepat (dengan menambahkan semua biaya taksi dan membandingkan totalnya dengan $ 50 ), masalah ini masuk dalam definisi yang setara masalah NP. Karena itu NP. Bukan berarti ini algoritma yang secara bersamaan mencoba semua perjalanan sebenarnya bukan algoritma yang dilakukan oleh mesin Turing deterministik.
 
@@ -149,6 +159,8 @@ Juga perhatikan bahwa dalam banyak artikel, karena penyalahgunaan bahasa, masala
 Saya mengerti! Jadi masalah P = NP terdiri dari ...
 Ingin tahu apakah ada masalah dalam NP juga dalam P, yaitu jika masalah NP dapat diselesaikan dalam waktu polinomial dengan mesin Turing deterministik. Seperti yang saya katakan, ini adalah masalah terbuka utama ... dan saya tidak akan menjadi orang dengan jawabannya! Tetapi jika Anda ingin mencobanya, Anda harus tahu tentang konsep seperti NP-hard atau NP-complete.
 
+====Prinsip====
+
 ; NP-hard, NP-complete
 Dalam teori kompleksitas, masalah A dikatakan lebih sulit daripada masalah B, jika B dapat diselesaikan dengan menggunakan sejumlah operasi dasar polinom dan dengan menggunakan jumlah polinomial beberapa kali solusi untuk A. Secara setara, kita mengatakan bahwa A lebih sulit daripada B , jika, ketika kita mengasumsikan bahwa ada operasi dasar yang memecahkan A, B dapat diselesaikan dalam waktu polinomial. Dalam definisi setara kedua ini, operasi dasar yang memecahkan A disebut oracle untuk A.
 
@@ -156,9 +168,11 @@ Bisakah Anda memberi contoh?
 
 Mari kita tunjukkan bahwa masalah menemukan biaya perjalanan terkecil (sebut saja masalah A) sama sulitnya dengan masalah mengetahui apakah ada kemungkinan perjalanan dengan jumlah uang tertentu (sebut saja masalah B dan perhatikan bahwa itu adalah Sheldon masalah yang kami jelaskan), ketika biaya taksi semuanya bilangan bulat (itu akan benar tanpa asumsi ini, tetapi kami akan menambahkannya untuk mempermudah). Pertama jika kita dapat menemukan A dalam satu operasi dasar, penyelesaian B dapat dilakukan dengan membandingkan jumlah uang dengan biaya perjalanan terkecil. Jadi, A lebih sulit daripada B.
 
-Mari kita sekarang menunjukkan bahwa B lebih sulit daripada A. Kita tahu bahwa biaya perjalanan terkecil adalah antara 0 dan jumlah biaya taksi antara 2 poin. Jadi kita bisa menggunakan pencarian dikotomikuntuk menemukan biaya perjalanan terkecil. Pada setiap langkah, kita tahu bahwa biaya terkecil adalah antara dua nilai. Kami mempertimbangkan cara dua nilai. Kami menerapkan oracle B untuk mengetahui apakah nilai yang diuji lebih tinggi atau lebih rendah dari biaya terkecil lebih tinggi atau lebih rendah dari nilai yang diuji. Kami kemudian menyesuaikan interval kami di mana kami tahu biaya terkecil. Dengan menerapkan pencarian dikotomik ini, berapa kali kami menggunakan oracle B lebih kecil dari logaritma jumlah biaya taksi antara 2 poin, yaitu tentang jumlah digit yang diperlukan untuk menulis biaya taksi. Akibatnya, jumlah penggunaan B adalah polinomial dalam ukuran input. Oleh karena itu, B lebih sulit daripada A. Seperti yang telah kita tunjukkan bahwa A lebih sulit daripada B, kita sekarang dapat mengatakan bahwa kedua masalah sama sulitnya satu sama lain.
+===Artifact===
+====Delivery====
+====Realisasi====
 
-====Korelasi====
+Mari kita sekarang menunjukkan bahwa B lebih sulit daripada A. Kita tahu bahwa biaya perjalanan terkecil adalah antara 0 dan jumlah biaya taksi antara 2 poin. Jadi kita bisa menggunakan pencarian dikotomikuntuk menemukan biaya perjalanan terkecil. Pada setiap langkah, kita tahu bahwa biaya terkecil adalah antara dua nilai. Kami mempertimbangkan cara dua nilai. Kami menerapkan oracle B untuk mengetahui apakah nilai yang diuji lebih tinggi atau lebih rendah dari biaya terkecil lebih tinggi atau lebih rendah dari nilai yang diuji. Kami kemudian menyesuaikan interval kami di mana kami tahu biaya terkecil. Dengan menerapkan pencarian dikotomik ini, berapa kali kami menggunakan oracle B lebih kecil dari logaritma jumlah biaya taksi antara 2 poin, yaitu tentang jumlah digit yang diperlukan untuk menulis biaya taksi. Akibatnya, jumlah penggunaan B adalah polinomial dalam ukuran input. Oleh karena itu, B lebih sulit daripada A. Seperti yang telah kita tunjukkan bahwa A lebih sulit daripada B, kita sekarang dapat mengatakan bahwa kedua masalah sama sulitnya satu sama lain.
 
 OK saya mendapatkan konsep "lebih keras". Saya kira NP-hard ada hubungannya dengan itu ...
 Iya! Kami menyebut NP-hard serangkaian masalah (belum tentu masalah keputusan) yang lebih sulit daripada masalah NP apa pun. Cukup aneh, masalah NP-hard belum tentu NP. Ada banyak masalah NP-hard, dan masalah ini pasti ... sulit.
@@ -167,6 +181,8 @@ Tapi yang sangat menarik sebenarnya adalah perpotongan dari set masalah NP-hard 
 
 [[Collections|<img src=https://user-images.githubusercontent.com/36441664/84533710-e6b72400-ad12-11ea-9ee5-a8b57b8855fb.png width=300>]]
 
+===Properti===
+
 Mengapa masalah NP-complete begitu menarik?
 Pertama, karena jika Anda dapat menemukan algoritma polinomial untuk menyelesaikan masalah NP-complete, maka Anda akan membuktikannya ! Jelas, ini sebenarnya berlaku untuk masalah NP-hard, karena definisi "lebih keras" yang kami berikan sebelumnya.
 
@@ -174,12 +190,17 @@ Tetapi terutama, karena kami tahu banyak masalah NP-complete , sehingga Anda dap
 
 [[https://user-images.githubusercontent.com/36441664/84532745-f7669a80-ad10-11ea-9f1d-26e45e04401b.png]]
 
+====Orientasi====
+
 Anda mengatakan bahwa masalah ini P = NP sangat penting ... Mengapa?
+
 Baiklah, jika , maka banyak penelitian dalam optimasi akan sia-sia. Banyak masalah yang kini dihadapi para ilmuwan akan diselesaikan secara instan, seperti pemulihan DNA, perhitungan kesetimbangan Nash, perutean kendaraan ... Tetapi yang lebih penting, beberapa sistem saat ini, terutama dalam kriptografi, dibangun mengingat bahwa, yaitu tidak ada yang bisa memecahkan sistem dalam waktu kurang dari beberapa juta tahun. Misalnya, komunikasi pribadi melalui web termasuk dengan bank Anda menggunakan protokol rahasia. Salah satunya adalah sistem RSA , di mana setiap lembaga memiliki kunci pribadi dan memberikan kunci publik. Anda dapat berbicara dengan lembaga dengan menyandikan pesan Anda dengan kunci publik, tetapi tidak seorang pun kecuali lembaga yang dapat men-decode pesan Anda karena kunci pribadi diperlukan untuk itu. Dan lembaga percaya bahwa tidak ada yang akan bisa menebak kunci pribadi dengan kunci publik ... yang sebenarnya bisa dilakukan, tetapi mungkin perlu beberapa juta tahun. Jika, sebuah algoritma dapat ditemukan untuk menyelesaikannya dalam hitungan hari atau kurang! Saya akan membiarkan Anda membayangkan konsekuensinya ... Akan ada solusi dalam jangka panjang, seperti yang dijelaskan oleh artikel Scott tentang kriptografi kuantum .
 
 Kebanyakan ilmuwan sebenarnya cenderung percaya itu , Yang berarti bahwa masalah NP-hard adalah masalah yang secara intrinsik sulit. Dan akan lebih aman untuk membuat sistem yang mengasumsikan bahwa masalah NP-hard tidak dapat diselesaikan dalam waktu yang wajar. Bagaimanapun, di sini adalah grafik dari apa yang akan menjadi konsekuensi untuk hubungan antara P, NP, NP-lengkap dan NP-keras.
 
 [[https://user-images.githubusercontent.com/36441664/84601801-041ff580-aead-11ea-84bb-c38c86bb189f.png]]
+
+====Objective====
 
 Mari kita simpulkan.
 
@@ -192,22 +213,6 @@ Tidak! Saya bukan ahli dalam masalah ini. Tetapi banyak ilmuwan cenderung percay
 
 Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah P. Juga berkomentar, bahkan jika, mungkin ada algoritma yang dapat memecahkan masalah NP-hard dalam waktu polinomial rata-rata.
 
-===Formasi===
-====Resolusi====
-====Interaksi====
-
-==Kendala==
-[[Implementasi|<img width=800 src=https://user-images.githubusercontent.com/36441664/84323196-8ef8ab80-aba0-11ea-8483-6aa7973ce90d.png>]]
-
-===Atribut===
-====Trace====
-====Prinsip====
-===Artifact===
-====Delivery====
-====Realisasi====
-===Properti===
-====Orientasi====
-====Objective====
 ==Pemetaan==
 [[https://user-images.githubusercontent.com/36441664/84532743-f6356d80-ad10-11ea-8bb1-0b64b9313969.jpg]]
 
