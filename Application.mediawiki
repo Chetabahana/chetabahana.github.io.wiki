@@ -10,21 +10,31 @@ Pada bagian ini kita akan bahas tentang algoritma pada aplikasi dan kaitannya de
 
 <br>[[https://user-images.githubusercontent.com/36441664/84532749-f9305e00-ad10-11ea-9833-46bd8545dabf.jpg]]
 
+Beberapa algoritma diketahui memiliki kompleksitas yang berbeda dalam rata-rata dan dalam kasus terburuk. Algoritma memiliki kompleksitas waktu polinomial rata-rata jika sarana melebihi ukuran input waktu yang dibutuhkan mesin Turing untuk berhenti. 
+
+Namun, kita perlu berhati-hati dengan definisi seperti itu karena tersirat bahwa ada distribusi yang seragam atas input ukuran. Namun, distribusi seragam seperti itu mungkin tidak memodelkan realitas dengan baik, atau perlu didefinisikan. 
+
+Misalnya, pengurutan cepat diketahui memiliki kompleksitas rata-rata yang baik tetapi berkinerja sangat buruk pada daftar yang sudah disortir, yang tidak banyak jika kita mempertimbangkan distribusi seragam atas campuran dari daftar. Namun, dalam praktiknya kita sering mengerjakan daftar yang disortir.
+
+[[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
+
+Tidak hanya ini pertanyaan yang sangat teoretis dalam ilmu komputer dan matematika, tetapi juga memiliki implikasi besar terhadap dunia nyata. Resolusi ini dapat merevolusi dunia. 
+
+[[https://user-images.githubusercontent.com/36441664/84533715-e880e780-ad12-11ea-8e87-f3192bafa4b0.png]]
+
 Masalah ini pertama kali diangkat oleh ahli matematika Austria-Amerika Kurt Gödel yang membingungkan, dan mungkin masalah teoretis terbuka paling penting yang saat ini kita hadapi. 
 
 [[https://user-images.githubusercontent.com/36441664/84290589-137e0680-ab6e-11ea-9ede-1924b5534a98.jpg]]
-
-Tidak hanya itu pertanyaan yang sangat teoretis dalam ilmu komputer dan matematika, tetapi juga memiliki implikasi besar terhadap dunia nyata. Resolusi ini dapat merevolusi dunia. 
 
 ===Model===
 
 Artikel ini memberikan definisi dan hasil utama P = NP.
 
-
 Ini akan menjadi teknis? Betulkah? Argh ...
+
 Humm ... saya mengerti maksud Anda! Jadi, sebelum menjadi teknis, berikut adalah definisi sederhana dari masalah penting ini, yang saya sajikan dalam ceramah saya More Hiking in Modern Math World :
 
-P
+; P
 Mari kita mulai dengan memahami simbol-simbol formula. Mari kita mulai. Ini mewakili sekumpulan masalah keputusan yang dapat diselesaikan dengan mesin Turing deterministik dengan kompleksitas waktu polinomial dalam kasus terburuk .
 
 Apa??? Apa itu masalah keputusan? Apa itu mesin Turing deterministik? Apa itu kompleksitas polinomial? Apa yang Anda maksud dengan "kasus terburuk"?
@@ -69,9 +79,6 @@ OK, jadi sekarang Anda dapat memberi tahu kami apa arti kompleksitas waktu polin
 Iya! Mesin Turing memiliki kompleksitas waktu polinomial jika ada polinomial sedemikian rupa sehingga untuk setiap input ukuran , waktu yang dibutuhkan mesin Turing untuk berhenti kurang dari . Dalam hal ini, kita akan tahu pasti bahwa algoritma akan selesai dalam jumlah waktu yang wajar untuk input apa pun. Ini sesuai dengan mengatakan bahwa bahkan dalam kasus terburuk, waktu kompleksitas adalah polinomial dalam ukuran input.
 
 ====Batas====
-Beberapa algoritma diketahui memiliki kompleksitas yang berbeda dalam rata-rata dan dalam kasus terburuk. Algoritma memiliki kompleksitas waktu polinomial rata-rata jika sarana melebihi ukuran input waktu yang dibutuhkan mesin Turing untuk berhenti kurang dari . Namun, kita perlu berhati-hati dengan definisi seperti itu karena tersirat bahwa ada distribusi yang seragam atas input ukuran. Namun, distribusi seragam seperti itu mungkin tidak memodelkan realitas dengan baik, atau perlu didefinisikan. Misalnya, pengurutan cepat (lihat artikel saya tentang membagi dan menaklukkan ) diketahui memiliki kompleksitas rata-rata yang baik tetapi berkinerja sangat buruk pada daftar yang sudah disortir, yang tidak banyak jika kita mempertimbangkan distribusi seragam atas campuran dari daftar. Namun, dalam praktiknya, kami sering mengerjakan daftar yang disortir.
-
-[[https://user-images.githubusercontent.com/36441664/84533715-e880e780-ad12-11ea-8e87-f3192bafa4b0.png]]
 
 Saya kira Anda sekarang memiliki semua informasi untuk memahami masalah keputusan apa yang dapat diselesaikan oleh mesin Turing dengan kompleksitas waktu polinomial dalam kasus terburuk.
 
@@ -83,20 +90,25 @@ Masalah pengujian apakah elemen daftar semuanya berbeda ada di P. Pertama, ini m
 Bagaimana kita bisa mendaftar semua pasangan daftar?
 Nah, cara biasa adalah memberi perintah kepada elemen-elemen daftar. Kemudian, kami akan mempertimbangkan kecocokan setiap elemen dengan setiap pengikutnya di daftar. Berikut ini adalah representasi grafis dari itu, di mana setiap baris sesuai dengan pasangan.
 
+[[https://user-images.githubusercontent.com/36441664/84599526-e3e83a80-ae9c-11ea-97fb-b3120f2e629c.png]]
+
 ===Histori===
 
 Algoritma ini menjawab pertanyaan. Selain itu, jika ada elemen dalam daftar, karena ada  pasang daftar, kita harus melakukan paling banyak iterasi, dengan satu operasi dasar per iterasi (tes apakah yang pertama berbeda dari yang terakhir). Dengan demikian, jumlah operasinya kurang dari. Dengan demikian, algoritma ini polinomial. Dengan demikian, masalah keputusan ini dapat diselesaikan dengan mesin Turing dalam waktu polinomial dalam kasus terburuk: Ada dalam P.
 
-NP
+; NP
 Sekarang mari kita bicara tentang dua simbol terakhir: NP.
 
 Saya kira NP berarti "Non-polinomial", bukan?
 Tidak! Meskipun "N" berarti "Non" dan "P" untuk "Polinomial", "NP" adalah Polinomial Non-deterministik. Ini adalah serangkaian masalah keputusan yang, jika jawabannya benar, dapat diselesaikan dengan mesin Turing non-deterministik dalam waktu polinomial dalam kasus terburuk.
 
 Apa itu mesin Turing non-deterministik?
+
 Mesin Turing non-deterministik sangat mirip dengan mesin Turing deterministik, tetapi memiliki beberapa perbedaan. Terutama, ini memungkinkan, diberikan keadaan dan input, transisi menuju beberapa keadaan atau tidak sama sekali. Jika ada jalur yang menggunakan transisi ini dari kondisi awal ke kondisi akhir, maka mesin mengembalikan "true". Karena itu, mesin Turing non-deterministik sangat berbeda dari mesin Turing. Jawabannya tidak dibaca pada keadaan akhir tercapai karena mungkin ada beberapa keadaan akhir yang dapat dicapai. Jika jawaban ditemukan, itu pasti "benar".
 
 Berbeda dengan mesin Turing deterministik yang dapat digambarkan sebagai jalur dari kondisi awal ke kondisi akhir melalui kondisi perantara menggunakan transisi, mesin Turing non-deterministik tidak dapat digambarkan sebagai jalur. Perlu dipertimbangkan sebagai arborescence, yaitu struktur di mana masing-masing negara memiliki nol, satu atau beberapa "anak" negara (meskipun itu bukan arborescence dalam arti teori grafik karena mungkin ada beberapa jalur dari root ke suatu negara, atau karena ada siklus). Secara ekuivalen, jawaban yang diberikan oleh mesin Turing deterministik adalah "benar" jika ada keadaan akhir di punjung. Gambar berikut adalah representasi dari arborescence dari mesin Turing non-deterministik.
+
+[[https://user-images.githubusercontent.com/36441664/84599525-e2b70d80-ae9c-11ea-81dd-a30888da7eaf.png]]
 
 ====Koleksi====
 
@@ -107,39 +119,41 @@ Mesin non-deterministik dapat dipahami sebagai mesin yang melakukan masing-masin
 Untuk input yang jawabannya "benar", kita dapat mendefinisikan kompleksitas waktu sebagai jumlah transisi dari jalur terpendek menuju kondisi akhir. Demikian pula dengan P, kita dapat mendefinisikan serangkaian masalah sedemikian sehingga ada mesin Turing non-deterministik yang menjawab dengan benar dengan kompleksitas waktu yang dibatasi oleh fungsi polinomial dari ukuran input. Masalah seperti itu disebut polinomial non-deterministik, yaitu mereka ada di NP.
 
 Waw ... Ini semakin rumit ...
+
 Untungnya, ada tautan menarik antara mesin Turing yang non-deterministik dan deterministik yang dapat membantu kami mengatasi masalah NP. Untuk satu hal, setiap masalah yang dapat diselesaikan dengan mesin Turing non-deterministik dapat diselesaikan dengan mesin Turing. Selain itu, masalah dalam P juga di NP.
 
 Tapi bukan itu saja! Hasil yang paling penting adalah sebagai berikut. Masalahnya adalah NP jika dan hanya jika, untuk input apa pun, ada satu set subproblem keputusan yang terbatas (tetapi berpotensi besar) yang ada di P, sehingga jawaban dari masalah itu benar setiap kali jawaban dari semua subproblem keputusan benar juga .
 
 Bisakah Anda memberi contoh?
+
 Misalkan Sheldon tidak tahu apa kegiatan yang diusulkan. Dia harus pergi ke setiap tempat untuk melihat apa itu dan bagaimana mereka bekerja. Namun dia hanya punya $ 50 untuk taksi. Masalahnya adalah mencari tahu apakah dia akan dapat mengunjungi semua tempat itu.
 
-[[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
-
+[[https://user-images.githubusercontent.com/36441664/84532747-f897c780-ad10-11ea-94f9-081d76022cce.png]]
 
 Gambar sebelumnya menampilkan tempat yang berbeda dan biaya taksi dari masing-masing tempat. Garis merah adalah perjalanan yang memungkinkan bagi Sheldon. Namun, biaya perjalanan merah 3 + 15 + 11 + 23 + 9 + 3 = 64 dolar. Karena Sheldon hanya memiliki $ 50 , itu adalah perjalanan yang tidak dapat ia lakukan.
 
 Mengapa NP masalah ini?
+
 Untuk mengetahui apakah dia dapat mengunjungi semua tempat hanya dengan $ 50 , dia dapat menguji semua perjalanan yang melewati setiap tempat. Karena ada sejumlah perjalanan terbatas yang melewati setiap tempat, dan sebagai pengujian apakah perjalanan layak dengan $ 50 dapat dilakukan dengan sangat cepat (dengan menambahkan semua biaya taksi dan membandingkan totalnya dengan $ 50 ), masalah ini masuk dalam definisi yang setara masalah NP. Karena itu NP. Bukan berarti ini algoritma yang secara bersamaan mencoba semua perjalanan sebenarnya bukan algoritma yang dilakukan oleh mesin Turing deterministik.
 
-[[https://user-images.githubusercontent.com/36441664/84532745-f7669a80-ad10-11ea-9f1d-26e45e04401b.png]]
+[[https://user-images.githubusercontent.com/36441664/84599523-e0ed4a00-ae9c-11ea-86e6-a672ee20c30f.png]]
 
 Masalah Sheldon sebenarnya adalah contoh dari masalah keputusan salesman keliling . Masalah ini terdiri lebih umum dari memutuskan apakah ada jalan yang dimulai dan berakhir di rumah, dan melewati semua titik perantara sehingga total biaya perjalanan kurang dari beberapa nilai. Inputnya adalah himpunan titik menengah dan biaya taksi antara dua titik.
 
 Perhatikan bahwa kami dapat memodifikasi algoritme dengan secara berurutan menguji semua perjalanan. Algoritma yang kami peroleh adalah mesin Turing deterministik. Tetapi tidak dalam P. Sebenarnya, jika ada tempat untuk dikunjungi, lalu ada cara bepergian melalui setiap tempat. Dalam contoh kami dengan hanya 5 tempat untuk dikunjungi, algoritme ini membutuhkan 120 tes! Faktanya,tidak dapat dibatasi oleh polinomial apa pun. Ini membuktikan bahwa algoritma tersebut tidak polinomial.
 
 Masalah perutean kendaraan membentuk varian varian kelas besar untuk keliling penjual keliling, dan memiliki banyak aplikasi yang melibatkan jutaan dolar! Lihat artikel saya dengan contoh Santa Claus untuk melangkah lebih jauh!
+
 Juga perhatikan bahwa dalam banyak artikel, karena penyalahgunaan bahasa, masalah non-keputusan kadang-kadang dikategorikan ke dalam masalah P (atau kelas masalah keputusan lainnya) yang seharusnya menjadi masalah keputusan saja. Ini biasanya berarti bahwa pemecahan masalah dapat dilakukan dalam waktu polinomial (atau dalam waktu yang sama dengan masalah keputusan kelas yang disebutkan). Namun, perlu diketahui bahwa mengenai masalah NP, banyak artikel hanya membuat kesalahan dan menulis misalnya bahwa masalah salesman keliling adalah NP. Karena definisi spesifik NP, hanya masalah keputusan yang benar-benar dapat dianggap NP!
 
 Saya mengerti! Jadi masalah P = NP terdiri dari ...
 Ingin tahu apakah ada masalah dalam NP juga dalam P, yaitu jika masalah NP dapat diselesaikan dalam waktu polinomial dengan mesin Turing deterministik. Seperti yang saya katakan, ini adalah masalah terbuka utama ... dan saya tidak akan menjadi orang dengan jawabannya! Tetapi jika Anda ingin mencobanya, Anda harus tahu tentang konsep seperti NP-hard atau NP-complete.
 
-[[https://user-images.githubusercontent.com/36441664/84532747-f897c780-ad10-11ea-94f9-081d76022cce.png]]
-
-NP-hard, NP-complete
+; NP-hard, NP-complete
 Dalam teori kompleksitas, masalah A dikatakan lebih sulit daripada masalah B, jika B dapat diselesaikan dengan menggunakan sejumlah operasi dasar polinom dan dengan menggunakan jumlah polinomial beberapa kali solusi untuk A. Secara setara, kita mengatakan bahwa A lebih sulit daripada B , jika, ketika kita mengasumsikan bahwa ada operasi dasar yang memecahkan A, B dapat diselesaikan dalam waktu polinomial. Dalam definisi setara kedua ini, operasi dasar yang memecahkan A disebut oracle untuk A.
 
 Bisakah Anda memberi contoh?
+
 Mari kita tunjukkan bahwa masalah menemukan biaya perjalanan terkecil (sebut saja masalah A) sama sulitnya dengan masalah mengetahui apakah ada kemungkinan perjalanan dengan jumlah uang tertentu (sebut saja masalah B dan perhatikan bahwa itu adalah Sheldon masalah yang kami jelaskan), ketika biaya taksi semuanya bilangan bulat (itu akan benar tanpa asumsi ini, tetapi kami akan menambahkannya untuk mempermudah). Pertama jika kita dapat menemukan A dalam satu operasi dasar, penyelesaian B dapat dilakukan dengan membandingkan jumlah uang dengan biaya perjalanan terkecil. Jadi, A lebih sulit daripada B.
 
 Mari kita sekarang menunjukkan bahwa B lebih sulit daripada A. Kita tahu bahwa biaya perjalanan terkecil adalah antara 0 dan jumlah biaya taksi antara 2 poin. Jadi kita bisa menggunakan pencarian dikotomikuntuk menemukan biaya perjalanan terkecil. Pada setiap langkah, kita tahu bahwa biaya terkecil adalah antara dua nilai. Kami mempertimbangkan cara dua nilai. Kami menerapkan oracle B untuk mengetahui apakah nilai yang diuji lebih tinggi atau lebih rendah dari biaya terkecil lebih tinggi atau lebih rendah dari nilai yang diuji. Kami kemudian menyesuaikan interval kami di mana kami tahu biaya terkecil. Dengan menerapkan pencarian dikotomik ini, berapa kali kami menggunakan oracle B lebih kecil dari logaritma jumlah biaya taksi antara 2 poin, yaitu tentang jumlah digit yang diperlukan untuk menulis biaya taksi. Akibatnya, jumlah penggunaan B adalah polinomial dalam ukuran input. Oleh karena itu, B lebih sulit daripada A. Seperti yang telah kita tunjukkan bahwa A lebih sulit daripada B, kita sekarang dapat mengatakan bahwa kedua masalah sama sulitnya satu sama lain.
@@ -151,30 +165,32 @@ Iya! Kami menyebut NP-hard serangkaian masalah (belum tentu masalah keputusan) y
 
 Tapi yang sangat menarik sebenarnya adalah perpotongan dari set masalah NP-hard dan set masalah NP. Set ini disebut NP-complete.
 
+[[Collections|<img src=https://user-images.githubusercontent.com/36441664/84533710-e6b72400-ad12-11ea-9ee5-a8b57b8855fb.png width=300>]]
+
 Mengapa masalah NP-complete begitu menarik?
 Pertama, karena jika Anda dapat menemukan algoritma polinomial untuk menyelesaikan masalah NP-complete, maka Anda akan membuktikannya ! Jelas, ini sebenarnya berlaku untuk masalah NP-hard, karena definisi "lebih keras" yang kami berikan sebelumnya.
 
 Tetapi terutama, karena kami tahu banyak masalah NP-complete , sehingga Anda dapat memilih yang ingin Anda pecahkan. Di antara mereka, mari kita sebutkan masalah kepuasan boolean , masalah keputusan ransel , masalah keputusan penjual keliling , masalah keputusan mewarnai grafik ... Semua masalah ini sangat menarik dan mereka layak mendapatkan artikel mereka sendiri. Tolong tulis tentang mereka jika Anda bisa!
+
+[[https://user-images.githubusercontent.com/36441664/84532745-f7669a80-ad10-11ea-9f1d-26e45e04401b.png]]
 
 Anda mengatakan bahwa masalah ini P = NP sangat penting ... Mengapa?
 Baiklah, jika , maka banyak penelitian dalam optimasi akan sia-sia. Banyak masalah yang kini dihadapi para ilmuwan akan diselesaikan secara instan, seperti pemulihan DNA, perhitungan kesetimbangan Nash, perutean kendaraan ... Tetapi yang lebih penting, beberapa sistem saat ini, terutama dalam kriptografi, dibangun mengingat bahwa, yaitu tidak ada yang bisa memecahkan sistem dalam waktu kurang dari beberapa juta tahun. Misalnya, komunikasi pribadi melalui web termasuk dengan bank Anda menggunakan protokol rahasia. Salah satunya adalah sistem RSA , di mana setiap lembaga memiliki kunci pribadi dan memberikan kunci publik. Anda dapat berbicara dengan lembaga dengan menyandikan pesan Anda dengan kunci publik, tetapi tidak seorang pun kecuali lembaga yang dapat men-decode pesan Anda karena kunci pribadi diperlukan untuk itu. Dan lembaga percaya bahwa tidak ada yang akan bisa menebak kunci pribadi dengan kunci publik ... yang sebenarnya bisa dilakukan, tetapi mungkin perlu beberapa juta tahun. Jika, sebuah algoritma dapat ditemukan untuk menyelesaikannya dalam hitungan hari atau kurang! Saya akan membiarkan Anda membayangkan konsekuensinya ... Akan ada solusi dalam jangka panjang, seperti yang dijelaskan oleh artikel Scott tentang kriptografi kuantum .
 
 Kebanyakan ilmuwan sebenarnya cenderung percaya itu , Yang berarti bahwa masalah NP-hard adalah masalah yang secara intrinsik sulit. Dan akan lebih aman untuk membuat sistem yang mengasumsikan bahwa masalah NP-hard tidak dapat diselesaikan dalam waktu yang wajar. Bagaimanapun, di sini adalah grafik dari apa yang akan menjadi konsekuensi untuk hubungan antara P, NP, NP-lengkap dan NP-keras.
 
-[[Collections|<img src=https://user-images.githubusercontent.com/36441664/84533710-e6b72400-ad12-11ea-9ee5-a8b57b8855fb.png width=300>]]
+[[https://user-images.githubusercontent.com/36441664/84601801-041ff580-aead-11ea-84bb-c38c86bb189f.png]]
 
-Mari kita simpulkan
+Mari kita simpulkan.
+
 Masalah adalah masalah terbuka mendasar yang sangat sulit dengan banyak implikasi praktis utama. Itu sebabnya mungkin itu masalah utama saat ini. Selain itu, ada banyak interpretasi. Beberapa dari mereka benar-benar mempertimbangkan bahwa cara kita memahami dunia dipahami secara global, termasuk konsep kreativitas, akan sangat terpengaruh. Inilah video yang luar biasa dari Hackerdashery :
 
 Perhatikan bahwa ini bukan satu-satunya masalah terbuka mendasar dalam kompleksitas komputasi. Secara khusus, Anda dapat membaca artikel saya tentang membagi dan menaklukkan untuk belajar, yang berkaitan dengan kemungkinan paralelisasi algoritma. Masalah lain termasukdimana adalah serangkaian masalah keputusan yang dipecahkan oleh mesin Turing yang tidak deterministik dalam waktu polinomial ketika jawabannya "salah". Ada juga atau dimana  mengacu pada algoritma probabilistik dan untuk algoritma kuantum probabilistik. Anda dapat mempelajari keduanya di artikel saya tentang algoritma probabilistik .
 
 Apakah Anda memiliki tebakan pintar tentang jawaban masalahnya?
-Tidak! Saya bukan ahli dalam masalah ini. Tetapi banyak ilmuwan cenderung percaya itu, meskipun argumen utama mereka adalah bahwa, jika P = NP , maka salah satu dari mereka akan menemukan algoritma polinomial untuk menyelesaikan salah satu dari algoritma NP-complete ... Atau mungkin itu hanya alasan untuk membenarkan bahwa kita tidak tahu jawabannya ... Yang lebih meresahkan lagi, beberapa ilmuwan menyarankan bahwa masalahnya mungkin tidak dapat dipastikan! Ini berarti tidak ada buktinya tidak juga itu . Penyebabnya adalah matematika tidak cukup berkembang untuk menjawab pertanyaan ini (dan, mungkin, tidak pernah cukup berkembang!). Anda dapat mempelajari lebih lanjut tentang ketidakpastian dalam artikel saya tentang referensi-diri .
+Tidak! Saya bukan ahli dalam masalah ini. Tetapi banyak ilmuwan cenderung percaya itu, meskipun argumen utama mereka adalah bahwa, jika P = NP , maka salah satu dari mereka akan menemukan algoritma polinomial untuk menyelesaikan salah satu dari algoritma NP-complete ... Atau mungkin itu hanya alasan untuk membenarkan bahwa kita tidak tahu jawabannya ... Yang lebih meresahkan lagi, beberapa ilmuwan menyarankan bahwa masalahnya mungkin tidak dapat dipastikan! Ini berarti tidak ada buktinya tidak juga itu . Penyebabnya adalah matematika tidak cukup berkembang untuk menjawab pertanyaan ini (dan, mungkin, tidak pernah cukup berkembang!). 
 
 Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah P. Juga berkomentar, bahkan jika, mungkin ada algoritma yang dapat memecahkan masalah NP-hard dalam waktu polinomial rata-rata.
-
-Lebih banyak di tempat lain:<br>
-P vs. NP, A Primer (Dan Bukti yang Ditulis dalam Raket) pada Pemrograman Matematika ∩ .
 
 ===Formasi===
 ====Resolusi====
