@@ -4,7 +4,6 @@ __TOC__
 
 ==Kasus==
 * [[P versus NP: A Crucial Open Problem|http://www.science4all.org/article/pnp/]]
-* [[P vs. NP, A Primer (And a Proof Written in Racket)|https://jeremykun.com/2012/02/23/p-vs-np-a-primer-and-a-proof-written-in-racket/]]
 
 Pada bagian ini kita akan bahas tentang algoritma pada aplikasi dan kaitannya dengan ''Masalah P = NP'' yang mungkin adalah masalah terbuka yang paling penting saat ini.
 
@@ -171,9 +170,10 @@ Bisakah Anda memberi contoh?
 Mari kita tunjukkan bahwa masalah menemukan biaya perjalanan terkecil (sebut saja masalah A) sama sulitnya dengan masalah mengetahui apakah ada kemungkinan perjalanan dengan jumlah uang tertentu (sebut saja masalah B dan perhatikan bahwa itu adalah Sheldon masalah yang kami jelaskan), ketika biaya taksi semuanya bilangan bulat (itu akan benar tanpa asumsi ini, tetapi kami akan menambahkannya untuk mempermudah). Pertama jika kita dapat menemukan A dalam satu operasi dasar, penyelesaian B dapat dilakukan dengan membandingkan jumlah uang dengan biaya perjalanan terkecil. Jadi, A lebih sulit daripada B.
 
 ====Delivery====
-====Realisasi====
 
 Mari kita sekarang menunjukkan bahwa B lebih sulit daripada A. Kita tahu bahwa biaya perjalanan terkecil adalah antara 0 dan jumlah biaya taksi antara 2 poin. Jadi kita bisa menggunakan pencarian dikotomikuntuk menemukan biaya perjalanan terkecil. Pada setiap langkah, kita tahu bahwa biaya terkecil adalah antara dua nilai. Kami mempertimbangkan cara dua nilai. Kami menerapkan oracle B untuk mengetahui apakah nilai yang diuji lebih tinggi atau lebih rendah dari biaya terkecil lebih tinggi atau lebih rendah dari nilai yang diuji. Kami kemudian menyesuaikan interval kami di mana kami tahu biaya terkecil. Dengan menerapkan pencarian dikotomik ini, berapa kali kami menggunakan oracle B lebih kecil dari logaritma jumlah biaya taksi antara 2 poin, yaitu tentang jumlah digit yang diperlukan untuk menulis biaya taksi. Akibatnya, jumlah penggunaan B adalah polinomial dalam ukuran input. Oleh karena itu, B lebih sulit daripada A. Seperti yang telah kita tunjukkan bahwa A lebih sulit daripada B, kita sekarang dapat mengatakan bahwa kedua masalah sama sulitnya satu sama lain.
+
+====Realisasi====
 
 OK saya mendapatkan konsep "lebih keras". Saya kira NP-hard ada hubungannya dengan itu ...
 Iya! Kami menyebut NP-hard serangkaian masalah (belum tentu masalah keputusan) yang lebih sulit daripada masalah NP apa pun. Cukup aneh, masalah NP-hard belum tentu NP. Ada banyak masalah NP-hard, dan masalah ini pasti ... sulit.
@@ -215,6 +215,8 @@ Tidak! Saya bukan ahli dalam masalah ini. Tetapi banyak ilmuwan cenderung percay
 Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah P. Juga berkomentar, bahkan jika, mungkin ada algoritma yang dapat memecahkan masalah NP-hard dalam waktu polinomial rata-rata.
 
 ==Pemetaan==
+* [[P vs. NP, A Primer (And a Proof Written in Racket)|https://jeremykun.com/2012/02/23/p-vs-np-a-primer-and-a-proof-written-in-racket/]]
+
 [[https://user-images.githubusercontent.com/36441664/84532743-f6356d80-ad10-11ea-8bb1-0b64b9313969.jpg]]
 
 ===Metoda===
