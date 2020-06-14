@@ -55,10 +55,10 @@ Ada beberapa kondisi spesifik. Salah satunya adalah kondisi awal. Dalam algoritm
 Akankah transisi selalu mengarah ke kondisi akhir?
 Tidak. Lihatlah algoritma persahabatan Sheldon misalnya. Jika tidak memiliki jumlah loop, itu mungkin tetap dalam loop ini tanpa batas. Faktanya, mengetahui apakah suatu algoritma akan mencapai kondisi akhir adalah masalah yang sulit. Memang, pada akhir 1930-an, Alan Turing, pendiri ilmu komputer modern, telah membuktikan bahwa tidak ada mesin Turing yang, mengingat mesin Turing dan input, dapat menentukan apakah mesin Turing akan selesai dengan input. Secara setara, kami mengatakan bahwa menentukan apakah mesin Turing akan berhenti dengan input apa pun tidak dapat ditentukan. Masalah ini dikenal sebagai masalah penghentian dan merupakan kasus teorema Rice. Teorema ini mengatakan bahwa masalah non-sepele tidak dapat diputuskan. Tapi ini semakin rumit dan saya tidak akan memikirkan itu.
 
+[[https://user-images.githubusercontent.com/36441664/84532777-03eaf300-ad11-11ea-8d13-3aa52d07af23.jpg]]
+
 Saya tidak benar-benar melihat hubungan antara mesin Turing dan komputer ...
 Komputer dapat dimodelkan dengan mesin Turing. Memang, setiap keadaan dari seluruh memori komputer dapat dimodelkan dengan keadaan di mesin Turing. Sekarang, pada setiap langkah algoritma yang dijalankan pada komputer, memori dan input dibaca, dan, berdasarkan instruksi yang diberikan, keputusan untuk menimpa memori diambil. Ini mengarah ke keadaan memori yang baru. Dengan demikian, keputusan untuk menimpa sesuai dengan transisi.
-
-[[https://user-images.githubusercontent.com/36441664/84532777-03eaf300-ad11-11ea-8d13-3aa52d07af23.jpg]]
 
 ===Histori===
 
@@ -70,6 +70,7 @@ Saya kira saya mendapatkan apa itu mesin Turing ... Sekarang, apa kompleksitas w
 Nah, untuk itu saya pertama-tama perlu berbicara tentang ukuran input dan waktu yang dibutuhkan untuk menyelesaikan suatu algoritma ...
 
 ====Koleksi====
+
 Kedua konsep itu tampaknya cukup sederhana ... Maksud saya, ukuran input adalah jumlah byte, bukan?
 Ya, ukuran input sering diukur dalam byte. Tetapi dalam banyak kasus, kami lebih suka menggambarkan ukuran input dengan angka yang sebanding dengan ukuran dalam byte. Misalnya, dalam kasus array, ukuran input dapat dianggap sebagai jumlah elemen array. Entah representasi setara dengan definisi yang akan kita lihat.
 
@@ -94,7 +95,6 @@ Nah, cara biasa adalah memberi perintah kepada elemen-elemen daftar. Kemudian, k
 [[https://user-images.githubusercontent.com/36441664/84599526-e3e83a80-ae9c-11ea-97fb-b3120f2e629c.png]]
 
 Algoritma ini menjawab pertanyaan. Selain itu, jika ada elemen dalam daftar, karena ada  pasang daftar, kita harus melakukan paling banyak iterasi, dengan satu operasi dasar per iterasi (tes apakah yang pertama berbeda dari yang terakhir). Dengan demikian, jumlah operasinya kurang dari. Dengan demikian, algoritma ini polinomial. Dengan demikian, masalah keputusan ini dapat diselesaikan dengan mesin Turing dalam waktu polinomial dalam kasus terburuk: Ada dalam P.
-
 
 ===Formasi===
 
@@ -152,6 +152,8 @@ Masalah Sheldon sebenarnya adalah contoh dari masalah keputusan salesman kelilin
 
 Perhatikan bahwa kami dapat memodifikasi algoritme dengan secara berurutan menguji semua perjalanan. Algoritma yang kami peroleh adalah mesin Turing deterministik. Tetapi tidak dalam P. Sebenarnya, jika ada tempat untuk dikunjungi, lalu ada cara bepergian melalui setiap tempat. Dalam contoh kami dengan hanya 5 tempat untuk dikunjungi, algoritme ini membutuhkan 120 tes! Faktanya,tidak dapat dibatasi oleh polinomial apa pun. Ini membuktikan bahwa algoritma tersebut tidak polinomial.
 
+====Prinsip====
+
 Masalah perutean kendaraan membentuk varian varian kelas besar untuk keliling penjual keliling, dan memiliki banyak aplikasi yang melibatkan jutaan dolar! Lihat artikel saya dengan contoh Santa Claus untuk melangkah lebih jauh!
 
 Juga perhatikan bahwa dalam banyak artikel, karena penyalahgunaan bahasa, masalah non-keputusan kadang-kadang dikategorikan ke dalam masalah P (atau kelas masalah keputusan lainnya) yang seharusnya menjadi masalah keputusan saja. Ini biasanya berarti bahwa pemecahan masalah dapat dilakukan dalam waktu polinomial (atau dalam waktu yang sama dengan masalah keputusan kelas yang disebutkan). Namun, perlu diketahui bahwa mengenai masalah NP, banyak artikel hanya membuat kesalahan dan menulis misalnya bahwa masalah salesman keliling adalah NP. Karena definisi spesifik NP, hanya masalah keputusan yang benar-benar dapat dianggap NP!
@@ -159,7 +161,7 @@ Juga perhatikan bahwa dalam banyak artikel, karena penyalahgunaan bahasa, masala
 Saya mengerti! Jadi masalah P = NP terdiri dari ...
 Ingin tahu apakah ada masalah dalam NP juga dalam P, yaitu jika masalah NP dapat diselesaikan dalam waktu polinomial dengan mesin Turing deterministik. Seperti yang saya katakan, ini adalah masalah terbuka utama ... dan saya tidak akan menjadi orang dengan jawabannya! Tetapi jika Anda ingin mencobanya, Anda harus tahu tentang konsep seperti NP-hard atau NP-complete.
 
-====Prinsip====
+===Artifact===
 
 ; NP-hard, NP-complete
 Dalam teori kompleksitas, masalah A dikatakan lebih sulit daripada masalah B, jika B dapat diselesaikan dengan menggunakan sejumlah operasi dasar polinom dan dengan menggunakan jumlah polinomial beberapa kali solusi untuk A. Secara setara, kita mengatakan bahwa A lebih sulit daripada B , jika, ketika kita mengasumsikan bahwa ada operasi dasar yang memecahkan A, B dapat diselesaikan dalam waktu polinomial. Dalam definisi setara kedua ini, operasi dasar yang memecahkan A disebut oracle untuk A.
@@ -168,7 +170,6 @@ Bisakah Anda memberi contoh?
 
 Mari kita tunjukkan bahwa masalah menemukan biaya perjalanan terkecil (sebut saja masalah A) sama sulitnya dengan masalah mengetahui apakah ada kemungkinan perjalanan dengan jumlah uang tertentu (sebut saja masalah B dan perhatikan bahwa itu adalah Sheldon masalah yang kami jelaskan), ketika biaya taksi semuanya bilangan bulat (itu akan benar tanpa asumsi ini, tetapi kami akan menambahkannya untuk mempermudah). Pertama jika kita dapat menemukan A dalam satu operasi dasar, penyelesaian B dapat dilakukan dengan membandingkan jumlah uang dengan biaya perjalanan terkecil. Jadi, A lebih sulit daripada B.
 
-===Artifact===
 ====Delivery====
 ====Realisasi====
 
