@@ -11,11 +11,9 @@ Pada bagian ini kita akan bahas tentang algoritma pada aplikasi dan kaitannya de
 
 Beberapa algoritma diketahui memiliki kompleksitas rata-rata berbeda dalam waktu kasus-terburuknya yang dibatasi oleh fungsi [[polinomial|https://id.m.wikipedia.org/wiki/Polinomial]] jika melebihi ukuran input waktu yang dibutuhkan ''[[Mesin Turing|https://en.m.wikipedia.org/wiki/Turing_machine]]'' untuk berhenti. 
 
-Namun distribusi yang seragam atas input ukuran mungkin tidak memodelkan realitas dengan baik, atau perlu didefinisikan. 
+Setelan distribusi yang seragam atas input ukuran mungkin tidak memodelkan realitas dengan baik, atau perlu didefinisikan. Misalnya, pengurutan cepat diketahui memiliki kompleksitas rata-rata yang baik tetapi berkinerja sangat buruk pada daftar yang sudah disortir.
 
 [[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
-
-Misalnya, pengurutan cepat diketahui memiliki kompleksitas rata-rata yang baik tetapi berkinerja sangat buruk pada daftar yang sudah disortir, yang tidak banyak jika kita mempertimbangkan distribusi seragam atas campuran dari daftar.
 
 Namun, dalam praktiknya kita sering mengerjakan daftar yang disortir. Jadi tidak hanya ini pertanyaan yang sangat teoretis dalam ilmu komputer dan matematika, tetapi juga memiliki implikasi besar terhadap dunia nyata. 
 
