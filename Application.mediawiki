@@ -9,9 +9,9 @@ Pada bagian ini kita akan bahas tentang algoritma pada aplikasi dan kaitannya de
 
 [[Implementasi#kelompok|<img width=800 src=https://user-images.githubusercontent.com/36441664/84323196-8ef8ab80-aba0-11ea-8483-6aa7973ce90d.png>]]
 
-Beberapa algoritma diketahui memiliki kompleksitas yang berbeda dalam rata-rata dan dalam kasus terburuk. Algoritma memiliki kompleksitas [[waktu polinomial|https://id.m.wikipedia.org/wiki/Polinomial]] rata-rata jika sarana melebihi ukuran input waktu yang dibutuhkan ''[[Mesin Turing|https://en.m.wikipedia.org/wiki/Turing_machine]]'' untuk berhenti. 
+Beberapa algoritma diketahui memiliki kompleksitas rata-rata berbeda dalam waktu kasus-terburuknya yang dibatasi oleh fungsi [[polinomial|https://id.m.wikipedia.org/wiki/Polinomial]] jika melebihi ukuran input waktu yang dibutuhkan ''[[Mesin Turing|https://en.m.wikipedia.org/wiki/Turing_machine]]'' untuk berhenti. 
 
-Namun, kita perlu berhati-hati dengan definisi seperti itu karena tersirat bahwa ada distribusi yang seragam atas input ukuran. Namun, distribusi seragam seperti itu mungkin tidak memodelkan realitas dengan baik, atau perlu didefinisikan. 
+Namun distribusi yang seragam atas input ukuran mungkin tidak memodelkan realitas dengan baik, atau perlu didefinisikan. 
 
 [[https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif]]
 
