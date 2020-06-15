@@ -30,16 +30,21 @@ Berikut ini akan diuraikan definisi dan hasil utama P = NP.
 ===Model===
 
 ; P
-Mari kita mulai dengan memahami simbol-simbol formula. Mari kita mulai. Ini mewakili sekumpulan masalah keputusan yang dapat diselesaikan dengan mesin Turing deterministik dengan kompleksitas waktu polinomial dalam kasus terburuk .
+Mari kita mulai dengan memahami simbol '''''P''''' ini. 
 
-Apa??? Apa itu masalah keputusan? Apa itu mesin Turing deterministik? Apa itu kompleksitas polinomial? Apa yang Anda maksud dengan "kasus terburuk"?
-Waw, itu banyak pertanyaan! Tolong, satu pada saat itu!
+''<blockquote>'''P''' mewakili sekumpulan masalah keputusan yang dapat diselesaikan dengan mesin '''Turing deterministik''' dengan '''kompleksitas waktu polinomial''' dalam '''kasus terburuk'''.</blockquote>
 
-Mari kita mulai dengan definisi masalah keputusan ...
-BAIK! Masalah keputusan adalah pertanyaan yang memperhitungkan input dan yang jawabannya adalah ya atau tidak. Misalnya, masalah " Apakah elemen-elemen array berbeda ?" adalah masalah keputusan yang memperhitungkan array sebagai input, dan yang jawabannya adalah ya atau tidak. Sederhana bukan?
+; Masalah Keputusan
+Masalah keputusan adalah pertanyaan yang memperhitungkan input dan yang jawabannya adalah ya atau tidak. 
 
-Saya tidak bisa tidak setuju dengan itu ... Sekarang, apa itu mesin Turing deterministik?
-Sebelum memberi Anda definisi, mari ucapkan dua fakta. Pertama, perhatikan bahwa mesin Turing deterministik biasanya disebut mesin Turing. Kedua, mesin Turing sesuai dengan algoritma yang biasanya kita definisikan (dengan tes "jika", loop "sementara" dan "untuk" dan rekursi). Meskipun tidak semua algoritma sesuai dengan mesin Turing (dan kami akan menyebutkan beberapa di antaranya nanti), sebagian besar algoritma yang kami gunakan atau tulis di komputer sesuai dengan definisi mesin Turing.
+<br>Misalnya, masalah "Apakah elemen-elemen array berbeda?" 
+
+Ini adalah masalah keputusan yang memperhitungkan array sebagai input, dan yang jawabannya adalah ya atau tidak. Sederhana bukan?
+
+; Mesin Turing deterministik
+Pertama, Mesin Turing deterministik biasanya disebut mesin Turing. Kedua, mesin Turing sesuai dengan algoritma yang biasanya kita definisikan (dengan tes "jika", loop "sementara" dan "untuk", dan rekursi). 
+
+<br>Meskipun tidak semua algoritma sesuai dengan mesin Turing, sebagian besar algoritma yang kita gunakan atau tulis di komputer sesuai dengan definisi mesin Turing.
 
 ====Track====
 
