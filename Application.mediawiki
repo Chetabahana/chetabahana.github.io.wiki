@@ -253,6 +253,18 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 
 [[https://user-images.githubusercontent.com/36441664/84656370-ca96cb00-af3c-11ea-8f8d-be132e4e78e4.jpg]]
 
+```
+;; n-sat-to-clique: formula -> (listof edge)
+;; transform an input to n-sat to an input for clique
+;; assume the input expression is in CNF, and that
+(define (n-sat-to-clique expr)
+  (let* ([conjuncts (∧-conjuncts expr)]
+         [columns (map (λ (x) (∨-disjuncts x)) conjuncts)]
+         [labeled-columns (label-graph columns 1)]
+         [possible-edges (all-pairs-in-distinct-lists labeled-columns)])
+     (list->set (filter no-conflict? possible-edges))))
+```
+
 [[Directions#penyambungan|<img src=http://fabian-kostadinov.github.io/public/img/2014-11-13-installation-of-jekyll-auth.png>]]
 
 ==''Referensi''==
