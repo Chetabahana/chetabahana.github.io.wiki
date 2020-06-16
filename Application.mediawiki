@@ -128,13 +128,11 @@ Berbeda dengan mesin Turing deterministik yang dapat digambarkan sebagai jalur d
 [[https://user-images.githubusercontent.com/36441664/84599525-e2b70d80-ae9c-11ea-81dd-a30888da7eaf.png]]
 
 ==Kendala==
-[[https://user-images.githubusercontent.com/36441664/84743940-ce7a2a00-afdc-11ea-913f-35959f91e41d.jpg]]
+[[https://user-images.githubusercontent.com/36441664/84532749-f9305e00-ad10-11ea-9833-46bd8545dabf.jpg]]
 
 Seperti yang Anda lihat, status dapat memiliki nol, satu atau beberapa transisi. Dalam contoh ini, karena ada keadaan akhir di arborescence, jawabannya adalah "benar".
 
 Mesin non-deterministik dapat dipahami sebagai mesin yang melakukan masing-masing kemungkinan transisi secara bersamaan (dengan, misalnya, bercabang ke mesin lain yang serupa) dan selesai segera setelah salah satu jalur transisi menemukan keadaan akhir. Mereka juga dapat dipahami sebagai penebak keberuntungan yang akan selalu memilih transisi yang tepat, untuk mencapai secepat mungkin keadaan akhir.
-
-[[https://user-images.githubusercontent.com/36441664/84532749-f9305e00-ad10-11ea-9833-46bd8545dabf.jpg]]
 
 Untuk input yang jawabannya "benar", kita dapat mendefinisikan kompleksitas waktu sebagai jumlah transisi dari jalur terpendek menuju kondisi akhir. Demikian pula dengan P, kita dapat mendefinisikan serangkaian masalah sedemikian sehingga ada mesin Turing non-deterministik yang menjawab dengan benar dengan kompleksitas waktu yang dibatasi oleh fungsi polinomial dari ukuran input. Masalah seperti itu disebut polinomial non-deterministik, yaitu mereka ada di NP.
 
@@ -237,6 +235,8 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84744689-c4a4f680-afdd-11ea-80b7-6cd6566e42f9.png width=800>]]
 
+[[https://user-images.githubusercontent.com/36441664/84743940-ce7a2a00-afdc-11ea-913f-35959f91e41d.jpg]]
+
 [[https://user-images.githubusercontent.com/36441664/84744194-1e58f100-afdd-11ea-95ce-b08fd305f47c.jpg]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84743530-4c8a0100-afdc-11ea-9ab7-b1d1eab8bc37.jpg>]]
@@ -259,8 +259,6 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 
 [[<img width=800 src=https://user-images.githubusercontent.com/36441664/84744184-1b5e0080-afdd-11ea-829a-489ac0a4196a.png>]]
 
-[[<img width=800 src=https://user-images.githubusercontent.com/36441664/84743518-498f1080-afdc-11ea-9483-66b0cd753507.png>]]
-
 ====Sizing====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84743514-485de380-afdc-11ea-921d-9eff36645cd3.png width=250>]]
@@ -276,6 +274,8 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 [[<img width=700 src=https://user-images.githubusercontent.com/36441664/84743735-8fe46f80-afdc-11ea-8719-42cf29839316.gif>]]
 
 [[<img width=800 src=https://user-images.githubusercontent.com/36441664/84743713-88bd6180-afdc-11ea-87d6-8044dd843f28.gif>]]
+
+[[<img width=800 src=https://user-images.githubusercontent.com/36441664/84743518-498f1080-afdc-11ea-9483-66b0cd753507.png>]]
 
 ====Sorting====
 [[<img src=https://user-images.githubusercontent.com/36441664/84743988-ddf97300-afdc-11ea-9adb-d84e31bf0bd0.png>]]
