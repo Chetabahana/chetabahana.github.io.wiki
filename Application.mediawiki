@@ -176,6 +176,8 @@ Jadi masalah P = NP terdiri dari ...
 
 Ingin tahu apakah ada masalah dalam NP juga dalam P, yaitu jika masalah NP dapat diselesaikan dalam waktu polinomial dengan mesin Turing deterministik. Seperti yang saya katakan, ini adalah masalah terbuka utama ... dan saya tidak akan menjadi orang dengan jawabannya! Tetapi jika Anda ingin mencobanya, Anda harus tahu tentang konsep seperti NP-hard atau NP-complete.
 
+[[https://user-images.githubusercontent.com/36441664/84744030-ebaef880-afdc-11ea-8561-717ad38e4329.jpg]]
+
 ===Artifact===
 
 ; NP-hard, NP-complete
@@ -203,6 +205,8 @@ Tapi yang sangat menarik sebenarnya adalah perpotongan dari set masalah NP-hard 
 Mengapa masalah NP-complete begitu menarik?
 Pertama, karena jika Anda dapat menemukan algoritma polinomial untuk menyelesaikan masalah NP-complete, maka Anda akan membuktikannya ! Jelas, ini sebenarnya berlaku untuk masalah NP-hard, karena definisi "lebih keras" yang kami berikan sebelumnya.
 
+[[https://user-images.githubusercontent.com/36441664/84743852-b4d8e280-afdc-11ea-8e92-31c28a4ee658.png]]
+
 Tetapi terutama, karena kami tahu banyak masalah NP-complete , sehingga Anda dapat memilih yang ingin Anda pecahkan. Di antara mereka, mari kita sebutkan masalah kepuasan boolean , masalah keputusan ransel , masalah keputusan penjual keliling , masalah keputusan mewarnai grafik ..
 
 [[https://user-images.githubusercontent.com/36441664/84532745-f7669a80-ad10-11ea-9f1d-26e45e04401b.png]]
@@ -227,7 +231,12 @@ Masalah adalah masalah terbuka mendasar yang sangat sulit dengan banyak implikas
 
 Perhatikan bahwa ini bukan satu-satunya masalah terbuka mendasar dalam kompleksitas komputasi. Secara khusus, Masalah lain termasukdimana adalah serangkaian masalah keputusan yang dipecahkan oleh mesin Turing yang tidak deterministik dalam waktu polinomial ketika jawabannya "salah". Ada juga atau dimana  mengacu pada algoritma probabilistik dan untuk algoritma kuantum probabilistik. 
 
-Banyak ilmuwan cenderung percaya, meskipun argumen utama mereka adalah bahwa, jika P = NP , maka salah satu dari mereka akan menemukan algoritma polinomial untuk menyelesaikan salah satu dari algoritma NP-complete ... Atau mungkin itu hanya alasan untuk membenarkan bahwa kita tidak tahu jawabannya ... Yang lebih meresahkan lagi, beberapa ilmuwan menyarankan bahwa masalahnya mungkin tidak dapat dipastikan! Ini berarti tidak ada buktinya tidak juga itu . Penyebabnya adalah matematika tidak cukup berkembang untuk menjawab pertanyaan ini (dan, mungkin, tidak pernah cukup berkembang!). 
+Banyak ilmuwan cenderung percaya, meskipun argumen utama mereka adalah bahwa, jika P = NP , maka salah satu dari mereka akan menemukan algoritma polinomial untuk menyelesaikan salah satu dari algoritma NP-complete 
+... 
+
+[[https://user-images.githubusercontent.com/36441664/84743870-bacec380-afdc-11ea-8ba5-56e2cb465a15.jpg]]
+
+Atau mungkin itu hanya alasan untuk membenarkan bahwa kita tidak tahu jawabannya ... Yang lebih meresahkan lagi, beberapa ilmuwan menyarankan bahwa masalahnya mungkin tidak dapat dipastikan! Ini berarti tidak ada buktinya tidak juga itu . Penyebabnya adalah matematika tidak cukup berkembang untuk menjawab pertanyaan ini (dan, mungkin, tidak pernah cukup berkembang!). 
 
 Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah P. Juga berkomentar, bahkan jika, mungkin ada algoritma yang dapat memecahkan masalah NP-hard dalam waktu polinomial rata-rata.
 
@@ -299,8 +308,6 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 [[<img src=https://user-images.githubusercontent.com/36441664/84744218-257fff00-afdd-11ea-902f-721eb68eb8d1.jpg>]]
 
 [[https://user-images.githubusercontent.com/36441664/84744007-e3ef5400-afdc-11ea-8dfc-6dbfaa6a7d2b.gif]]
-
-[[https://user-images.githubusercontent.com/36441664/84744030-ebaef880-afdc-11ea-8561-717ad38e4329.jpg]]
 
 ===Akurasi===
 
