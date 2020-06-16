@@ -128,11 +128,13 @@ Berbeda dengan mesin Turing deterministik yang dapat digambarkan sebagai jalur d
 [[https://user-images.githubusercontent.com/36441664/84599525-e2b70d80-ae9c-11ea-81dd-a30888da7eaf.png]]
 
 ==Kendala==
-[[https://user-images.githubusercontent.com/36441664/84532749-f9305e00-ad10-11ea-9833-46bd8545dabf.jpg]]
+[[https://user-images.githubusercontent.com/36441664/84743940-ce7a2a00-afdc-11ea-913f-35959f91e41d.jpg]]
 
 Seperti yang Anda lihat, status dapat memiliki nol, satu atau beberapa transisi. Dalam contoh ini, karena ada keadaan akhir di arborescence, jawabannya adalah "benar".
 
 Mesin non-deterministik dapat dipahami sebagai mesin yang melakukan masing-masing kemungkinan transisi secara bersamaan (dengan, misalnya, bercabang ke mesin lain yang serupa) dan selesai segera setelah salah satu jalur transisi menemukan keadaan akhir. Mereka juga dapat dipahami sebagai penebak keberuntungan yang akan selalu memilih transisi yang tepat, untuk mencapai secepat mungkin keadaan akhir.
+
+[[https://user-images.githubusercontent.com/36441664/84532749-f9305e00-ad10-11ea-9833-46bd8545dabf.jpg]]
 
 Untuk input yang jawabannya "benar", kita dapat mendefinisikan kompleksitas waktu sebagai jumlah transisi dari jalur terpendek menuju kondisi akhir. Demikian pula dengan P, kita dapat mendefinisikan serangkaian masalah sedemikian sehingga ada mesin Turing non-deterministik yang menjawab dengan benar dengan kompleksitas waktu yang dibatasi oleh fungsi polinomial dari ukuran input. Masalah seperti itu disebut polinomial non-deterministik, yaitu mereka ada di NP.
 
@@ -243,17 +245,19 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 
 ===Metoda===
 
-[[<img width=200 src=>]]
+[[<img width=300 src=https://user-images.githubusercontent.com/36441664/84744181-1a2cd380-afdd-11ea-83a5-c53228a4ed5d.png>]]
 
-[[<img width=250 src=>]]
+[[<img width=400 src=https://user-images.githubusercontent.com/36441664/84744189-1c8f2d80-afdd-11ea-8a42-edd85edd78d6.png>]]
 
-[[<img width=300 src=>]]
+[[https://user-images.githubusercontent.com/36441664/84744171-1731e300-afdd-11ea-9051-f8a762d0a67e.png]]
 
-[[<img width=400 src=>]]
+[[https://user-images.githubusercontent.com/36441664/84744171-1731e300-afdd-11ea-9051-f8a762d0a67e.png]]
+
+[[https://user-images.githubusercontent.com/36441664/84744163-1600b600-afdd-11ea-91bb-8ac324da4af1.png]]
 
 [[<img width=600 src=>]]
 
-[[<img width=800 src=>]]
+[[<img width=800 src=https://user-images.githubusercontent.com/36441664/84744184-1b5e0080-afdd-11ea-829a-489ac0a4196a.png>]]
 
 [[<img width=800 src=https://user-images.githubusercontent.com/36441664/84743518-498f1080-afdc-11ea-9483-66b0cd753507.png>]]
 
@@ -274,6 +278,17 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 [[<img width=800 src=https://user-images.githubusercontent.com/36441664/84743713-88bd6180-afdc-11ea-87d6-8044dd843f28.gif>]]
 
 ====Sorting====
+[[<img src=https://user-images.githubusercontent.com/36441664/84743988-ddf97300-afdc-11ea-9adb-d84e31bf0bd0.png>]]
+
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/84743985-dcc84600-afdc-11ea-9440-77e9aaac8c31.png>]]
+
+[[<img width=600 src=https://user-images.githubusercontent.com/36441664/84743982-dafe8280-afdc-11ea-8a7e-256926dee3da.png>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84743542-4f84f180-afdc-11ea-8f01-429b8cc60a04.jpg>]]
+
+[[<img width=800 src=https://user-images.githubusercontent.com/36441664/84743935-ccb06680-afdc-11ea-9c24-530c1df8a17d.jpg>]]
+
+[[<img width=800 src=>]]
 
 ===Akurasi===
 
@@ -291,7 +306,7 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 
 [[<img width=800 src=https://user-images.githubusercontent.com/36441664/84743781-9d99f500-afdc-11ea-8377-e0ecee9537ea.gif>]]
 
-
+[[https://user-images.githubusercontent.com/36441664/84743740-91159c80-afdc-11ea-8061-abc2a146c11e.png]]
 ====Looping====
 
 [[<img width=200 src=https://user-images.githubusercontent.com/36441664/84744062-f79aba80-afdc-11ea-9b8b-87dcfb8ee310.png>]]
@@ -325,8 +340,6 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 ===Validasi===
 [[https://user-images.githubusercontent.com/36441664/84532743-f6356d80-ad10-11ea-8bb1-0b64b9313969.jpg]]
 
-[[https://user-images.githubusercontent.com/36441664/84744560-a5a66480-afdd-11ea-87ed-4cdedd1b08fe.jpg]]
-
 [[<img width=200 src=https://user-images.githubusercontent.com/36441664/84744227-2749c280-afdd-11ea-99ba-4e74fba4ea13.png>]]
 
 [[<img width=250 src=https://user-images.githubusercontent.com/36441664/84744218-257fff00-afdd-11ea-902f-721eb68eb8d1.jpg>]]
@@ -343,15 +356,9 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 
 [[<img width=800 src=https://user-images.githubusercontent.com/36441664/84743864-b9050000-afdc-11ea-8143-3e0dfde585a7.png>]]
 
-[[<img width=300 src=>]]
-
-[[<img width=400 src=>]]
-
-[[<img width=600 src=>]]
-
-[[<img width=800 src=>]]
-
 ====Capturing====
+[[<img src=https://user-images.githubusercontent.com/36441664/84743844-b0acc500-afdc-11ea-8311-3affd4bf0c69.gif>]]
+
 [[<img width=200 src=https://user-images.githubusercontent.com/36441664/84743611-64fa1b80-afdc-11ea-8138-7c040c99cf06.png>]]
 
 [[<img width=250 src=https://user-images.githubusercontent.com/36441664/84743613-6592b200-afdc-11ea-90c9-ed5938a6e8ef.png>]]
@@ -362,10 +369,10 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/84743620-675c7580-afdc-11ea-836c-1c11b1000f6c.png>]]
 
+[[https://user-images.githubusercontent.com/36441664/84744560-a5a66480-afdd-11ea-87ed-4cdedd1b08fe.jpg]]
+
 ====Directions====
 * [[P vs. NP, A Primer (And a Proof Written in Racket)|https://jeremykun.com/2012/02/23/p-vs-np-a-primer-and-a-proof-written-in-racket/]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84743844-b0acc500-afdc-11ea-8311-3affd4bf0c69.gif>]]
 
 [[https://user-images.githubusercontent.com/36441664/84656283-a2a76780-af3c-11ea-930d-049952522888.png]]
 
@@ -390,6 +397,8 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 [[https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg]]
 
 [[Directions#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84743524-4b58d400-afdc-11ea-9e64-5306a5811a33.jpg>]]
+
+[[https://user-images.githubusercontent.com/36441664/84743538-4eec5b00-afdc-11ea-9d92-14414f632dfa.jpg]]
 
 ==''Referensi''==
 * [[Review Teori P dan NP - Program Studi Magister Informatika STEI-ITB (Pdf)|https://informatika.stei.itb.ac.id/~rinaldi.munir/TeoriKomputasi/2014-2015/IF5110%20-%20Review%20Teori%20P%20dan%20NP.pdf]]
