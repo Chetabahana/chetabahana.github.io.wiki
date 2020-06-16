@@ -134,7 +134,11 @@ Seperti yang Anda lihat, status dapat memiliki nol, satu atau beberapa transisi.
 
 Mesin non-deterministik dapat dipahami sebagai mesin yang melakukan masing-masing kemungkinan transisi secara bersamaan (dengan, misalnya, bercabang ke mesin lain yang serupa) dan selesai segera setelah salah satu jalur transisi menemukan keadaan akhir. Mereka juga dapat dipahami sebagai penebak keberuntungan yang akan selalu memilih transisi yang tepat, untuk mencapai secepat mungkin keadaan akhir.
 
-Untuk input yang jawabannya "benar", kita dapat mendefinisikan kompleksitas waktu sebagai jumlah transisi dari jalur terpendek menuju kondisi akhir. Demikian pula dengan P, kita dapat mendefinisikan serangkaian masalah sedemikian sehingga ada mesin Turing non-deterministik yang menjawab dengan benar dengan kompleksitas waktu yang dibatasi oleh fungsi polinomial dari ukuran input. Masalah seperti itu disebut polinomial non-deterministik, yaitu mereka ada di NP.
+Untuk input yang jawabannya "benar", kita dapat mendefinisikan kompleksitas waktu sebagai jumlah transisi dari jalur terpendek menuju kondisi akhir. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84744218-257fff00-afdd-11ea-902f-721eb68eb8d1.jpg>]]
+
+Demikian pula dengan P, kita dapat mendefinisikan serangkaian masalah sedemikian sehingga ada mesin Turing non-deterministik yang menjawab dengan benar dengan kompleksitas waktu yang dibatasi oleh fungsi polinomial dari ukuran input. Masalah seperti itu disebut polinomial non-deterministik, yaitu mereka ada di NP.
 
 Waw ... Ini semakin rumit ...
 
@@ -236,7 +240,11 @@ Banyak ilmuwan cenderung percaya, meskipun argumen utama mereka adalah bahwa, ji
 
 [[https://user-images.githubusercontent.com/36441664/84743870-bacec380-afdc-11ea-8ba5-56e2cb465a15.jpg]]
 
-Atau mungkin itu hanya alasan untuk membenarkan bahwa kita tidak tahu jawabannya ... Yang lebih meresahkan lagi, beberapa ilmuwan menyarankan bahwa masalahnya mungkin tidak dapat dipastikan! Ini berarti tidak ada buktinya tidak juga itu . Penyebabnya adalah matematika tidak cukup berkembang untuk menjawab pertanyaan ini (dan, mungkin, tidak pernah cukup berkembang!). 
+Atau mungkin itu hanya alasan untuk membenarkan bahwa kita tidak tahu jawabannya ... Yang lebih meresahkan lagi, beberapa ilmuwan menyarankan bahwa masalahnya mungkin tidak dapat dipastikan! Ini berarti tidak ada buktinya tidak juga itu . 
+
+[[https://user-images.githubusercontent.com/36441664/84744560-a5a66480-afdd-11ea-87ed-4cdedd1b08fe.jpg]]
+
+Penyebabnya adalah matematika tidak cukup berkembang untuk menjawab pertanyaan ini (dan, mungkin, tidak pernah cukup berkembang!). 
 
 Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah P. Juga berkomentar, bahkan jika, mungkin ada algoritma yang dapat memecahkan masalah NP-hard dalam waktu polinomial rata-rata.
 
@@ -288,7 +296,11 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 
 [[<img width=800 src=https://user-images.githubusercontent.com/36441664/84743713-88bd6180-afdc-11ea-87d6-8044dd843f28.gif>]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/84744227-2749c280-afdd-11ea-99ba-4e74fba4ea13.png>]]
+
 ====Sorting====
+[[https://user-images.githubusercontent.com/36441664/84744007-e3ef5400-afdc-11ea-8dfc-6dbfaa6a7d2b.gif]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/84743988-ddf97300-afdc-11ea-9adb-d84e31bf0bd0.png>]]
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/84743985-dcc84600-afdc-11ea-9440-77e9aaac8c31.png>]]
@@ -303,11 +315,7 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 
 [[https://user-images.githubusercontent.com/36441664/84744011-e5208100-afdc-11ea-8415-32ef7c35416b.jpg]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/84744227-2749c280-afdd-11ea-99ba-4e74fba4ea13.png>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84744218-257fff00-afdd-11ea-902f-721eb68eb8d1.jpg>]]
-
-[[https://user-images.githubusercontent.com/36441664/84744007-e3ef5400-afdc-11ea-8dfc-6dbfaa6a7d2b.gif]]
+[[https://user-images.githubusercontent.com/36441664/84743538-4eec5b00-afdc-11ea-9d92-14414f632dfa.jpg]]
 
 ===Akurasi===
 
@@ -389,11 +397,7 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 
 [[<img width=600 src=https://user-images.githubusercontent.com/36441664/84743620-675c7580-afdc-11ea-836c-1c11b1000f6c.png>]]
 
-[[https://user-images.githubusercontent.com/36441664/84744560-a5a66480-afdd-11ea-87ed-4cdedd1b08fe.jpg]]
-
-[[https://user-images.githubusercontent.com/36441664/84744114-02ede600-afdd-11ea-9cf3-43e5b52c232d.jpg]]
-
-====Directions====
+L====Directions====
 * [[P vs. NP, A Primer (And a Proof Written in Racket)|https://jeremykun.com/2012/02/23/p-vs-np-a-primer-and-a-proof-written-in-racket/]]
 
 [[https://user-images.githubusercontent.com/36441664/84656283-a2a76780-af3c-11ea-930d-049952522888.png]]
@@ -419,8 +423,6 @@ Namun perlu dicatat bahwa ada masalah yang terbukti lebih sulit daripada masalah
 [[https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg]]
 
 [[Directions#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84743524-4b58d400-afdc-11ea-9e64-5306a5811a33.jpg>]]
-
-[[https://user-images.githubusercontent.com/36441664/84743538-4eec5b00-afdc-11ea-9d92-14414f632dfa.jpg]]
 
 ==''Referensi''==
 * [[Review Teori P dan NP - Program Studi Magister Informatika STEI-ITB (Pdf)|https://informatika.stei.itb.ac.id/~rinaldi.munir/TeoriKomputasi/2014-2015/IF5110%20-%20Review%20Teori%20P%20dan%20NP.pdf]]
