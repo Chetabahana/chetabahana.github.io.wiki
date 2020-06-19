@@ -234,12 +234,43 @@ Dengan demikian kita akan lakukan penelusuran ini dimulai dengan kasus yang suda
 [[<img src=https://user-images.githubusercontent.com/36441664/84187330-17515080-aabc-11ea-8e53-47f12a248d4c.jpg width=800>]]
 
 ===Branching===
+* [[Manifolds with Density and Perelman’s Proof of the Poincaré Conjecture|https://www.sciencedirect.com/topics/mathematics/poincare-conjecture]]
+
+Telah lama diketahui bahwa di antara manifold kompak dua dimensi yang terhubung, seperti bola, torus , dan torus dua-lubang, bola dicirikan oleh fakta bahwa setiap loop dapat dikontrak ke suatu titik, sedangkan loop di sekitar torus, misalnya, tidak dapat dikontrak ke suatu titik. 
+
+<br>Poincaré Conjecture, yang disarankan oleh Henri Poincaré pada tahun 1904, mengusulkan hasil analog untuk manifold tiga dimensi: manifold kompak tiga dimensi yang terhubung sederhana harus berupa bola . 
+
+Pada Kongres Internasional Matematika 2006, Grigori Perelman dianugerahi Medali Fields untuk buktinya, meskipun ia menolak untuk menerimanya.
 
 [[https://user-images.githubusercontent.com/36441664/84685920-3ee56480-af65-11ea-81a4-f44ebc656a19.jpg]]
 
+Versi dimensi tinggi dari Poincaré Conjecture, dengan lebih banyak ruang untuk melakukan konstruksi geometris, lebih mudah. Stephen Smale membuktikan dugaan analog untuk dimensi setidaknya 5 dan memenangkan Fields Medal pada tahun 1966. Michael Freedman membuktikan kasus 4-dimensi dan memenangkan medali Fields pada tahun 1986.
+
+si dimensi tinggi dari Poincaré Conjecture, dengan lebih banyak ruang untuk melakukan konstruksi geometris, lebih mudah. Stephen Smale membuktikan dugaan analog untuk dimensi setidaknya 5 dan memenangkan Fields Medal pada tahun 1966. Michael Freedman membuktikan kasus 4-dimensi dan memenangkan medali Fields pada tahun 1986.
+
+Gagasan dasar dari bukti Perelman, menurut Richard Hamilton, adalah untuk memulai dengan manifold tiga-kompak yang terhubung dan membiarkannya menyusut pada setiap titik pada setiap arah dengan kecepatan yang sebanding dengan kelengkungan Ricci -nya . Jika Anda dapat menunjukkan bahwa Anda akhirnya berakhir dengan bola bundar, dengan bola-bola lain mungkin terjepit di sepanjang jalan, Anda dapat menyimpulkan bahwa Anda harus memulai dengan bola (cacat).
+
+Kesulitan mendasar adalah untuk mendapatkan kontrol atas pembentukan singularitas. Untuk memfokuskan perhatian tentang hal yang menjadi perhatian, Perelman [ Sect. 1.1 ] memberikan kepadatan berlipat ganda tentang titik itu dan memungkinkan aliran metrik oleh kelengkungan Ricci umum yang terkait, Ric ψ 18,3 ( 4 ). Jika seseorang memperbaiki ukuran, maka kerapatan berkembang sebagai persamaan panas terbalik yang dimodifikasi dan mendekati fungsi delta pada hal . Monotonitas energinya yang umum sekarang menyediakan informasi lokal yang diperlukan alih-alih informasi global yang biasa. (Sebenarnya, dalam buktinya, untuk memfasilitasi operasi, Perelman [Bagian 7] pindah ke versi lokal kepadatan yang disebut fungsi panjang.)
+
+Hebatnya, modulo difeomorfisme , aliran Ricci yang digeneralisasi ini setara dengan aliran Ricci standar. Seperti yang dikatakan Perelman, “Fakta yang luar biasa di sini adalah bahwa pilihan [kepadatan] yang berbeda mengarah ke aliran yang sama, hingga difeomorfisme; yaitu, pilihan [kepadatan] analog dengan pilihan pengukur. ” Ini berarti bahwa selama pembuktian, seseorang dapat memilih kepadatan apa pun untuk kenyamanan. Singkatnya, manifold dengan kepadatan menyediakan konteks teknis yang nyaman untuk menerapkan difeomorfisme untuk memusatkan perhatian pada wilayah yang menjadi perhatian.
+
 [[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
 
+Selain manifold umum dengan kepadatan, contoh utama ruang Gauss membuat penampilan penting dalam bukti Perelman. Secara khusus, ketimpangan isoperimetri pada ruang Gauss dalam bentuk fungsional, yang dikenal sebagai ketimpangan Sobolev logaritmik Gaussian, merupakan unsur teknis yang penting.
+
+Manifol umum dengan kepadatan belum muncul di sebagian besar paparan karya Perelman. Ini sebagian karena mereka muncul hanya di bagian pengantar dan digantikan oleh fungsi panjangnya di bukti yang sebenarnya. Ini juga sebagian karena manifold dengan kepadatan tidak begitu akrab dengan komunitas matematika sebagaimana mestinya. Mereka muncul dalam kalimat pertama dari tubuh kertas Perelman, di mana ia mulai dengan mempertimbangkan bermacam-macam dengan kepadatan e - f dan kelengkungan skalar R :
+
+Pertimbangkan fungsional F = ∫ M ( R + | ∇ f | 2 ) e - f dV untuk metrik Riemannian g ij dan fungsi f pada manifold tertutup M .
+
+Anderson, dalam survei Pemberitahuannya , membuat komentar berikut tentang diskusi Perelman tentang aliran Ricci dalam manifold dengan kepadatan:
+
+Ternyata, mengingat setiap metrik awal g (0) dan t > 0, fungsi [kerapatan] f ... dapat ditentukan secara bebas di g ( t )…. Perelman kemudian menggunakan kebebasan ini untuk menyelidiki geometri g ( t ) dengan pilihan f . Sebagai contoh, ia menunjukkan dengan studi yang sangat sederhana tentang bentuk [energi] F bahwa keruntuhan atau noncollapse dari metrik g ( t ) di dekat titik x 0 dapat dideteksi dari ukuran F dengan memilih f untuk menjadi perkiraan untukfungsi delta berpusat di x . Semakin runtuh g ( t ) dekat x , semakin negatif nilai F . Runtuhnya metrik g ( t ) pada skala apa pun dalam waktu yang terbatas kemudian dikesampingkan dengan menggabungkan ini dengan fakta bahwa F fungsional meningkat di sepanjang aliran Ricci. Bahkan, argumen ini dilakukan sehubungan dengan fungsional invarian skala yang agak lebih rumit daripada F ; termotivasi oleh analogi tertentu dalam fisika statistik, Perelman menyebut ini fungsional entropi .
+
+Perelman, dalam kutipan berikut dari Pendahuluannya, merujuk pada hasil nonkolaps dari §4 ini. Dia juga menyebutkan penggunaan dalam § 3 Gaussian isoperimetric kesenjangannya untuk membuktikan bahwa Anda tidak mendapatkan periodisitas alih-alih perilaku pembatasan yang diinginkan.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/84181962-dc4b1f00-aab3-11ea-9e9b-5eb4bc9c784f.png width=500>]]
+
+Kami membuktikan bahwa aliran Ricci, yang dianggap sebagai sistem dinamis pada ruang metrik Riemannian modulo difeomorfisme dan penskalaan, tidak memiliki orbit periodik nontrivial. Kasus metrik yang mudah (dan diketahui) dengan kelengkungan skalar minimum negatif diperlakukan dalam §2; kasus lainnya dibahas dalam §3, menggunakan rumus monotonisitas utama kami (3.4) dan ketidaksetaraan Sobolev logaritmik Gaussian, karena L. Gross. Dalam §4 kami menerapkan rumus monotonisitas kami untuk membuktikan bahwa untuk solusi yang halus pada interval waktu yang terbatas , jari-jari injeksi pada setiap titik dikontrol oleh lengkungan pada titik-titik terdekat. Hasil ini menghilangkan batu sandungan utama dalam pendekatan Hamilton untuk geometriisasi.
 
 ====Konsentris====
 
