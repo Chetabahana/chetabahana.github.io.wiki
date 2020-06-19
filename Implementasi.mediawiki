@@ -321,9 +321,22 @@ Menentukan apakah suatu jalur dan siklus ada dalam grafik adalah masalah jalur H
 
 ==Method==
 * [[The Simpson-Hawking Donut Universe|http://klotza.blogspot.com/2016/01/the-simpson-hawking-donut-universe.html?m=1]]
-* [[Computational Geometric Topology in Arrangement Theory|https://icerm.brown.edu/topical_workshops/tw15-4-cgtat/]]
 
 [[Programming|<img src=https://user-images.githubusercontent.com/36441664/84676241-76e5ab00-af57-11ea-9b4e-d5dc45c0d825.jpg width=300>]]
+
+[[Deltoid|https://www.daviddarling.info/encyclopedia/D/deltoid.html]] adalah hypocycloid dengan tiga cusps , juga dikenal sebagai tricuspoid atau Steiner hypocycloid setelah ahli matematika Swiss Jakob Steiner yang menyelidiki kurva pada 1856. 
+Deltoid, dinamakan demikian karena terlihat seperti delta Yunani huruf besar (Δ), dibentuk oleh titik pada keliling lingkaran yang berputar di dalam lingkaran lain dengan radius tiga kali lebih besar. Di antara yang pertama mempelajari sifat-sifatnya adalah Leonhard Euler saat mengerjakan masalah dalam optik pada 1745.
+
+Persamaan parametrik cycloid dengan lingkaran dalam jari-jari r adalah:
+
+```
+    x ( t ) = 2 r cos t + r cos 2 t
+    y ( t ) = 2 r sin t - r sin 2 t
+```
+
+Panjang jalur deltoid adalah 16 r / 3, dan area di dalam deltoid adalah 2π r 2 . Jika garis singgung ditarik ke deltoid di beberapa titik, P , dan titik-titik di mana garis singgung melintasi deltoid dua cabang lainnya disebut titik A dan B , maka panjang AB sama dengan 4 r . Jika garis singgung deltoid ditarik pada titik A dan B , mereka akan tegak lurus, dan mereka akan berpotongan pada titik di dalam deltoid yaitu rotasi 180 ° dari titik P tentang pusat lingkaran tetap.
+
+Deskripsi dan bentuknya terlihat pada artikel berjudul [[Computational Geometric Topology in Arrangement Theory|https://icerm.brown.edu/topical_workshops/tw15-4-cgtat/]] seperti berikut ini:
 
 ''<blockquote>The Simpson lines of a triangle trace out a deltoid. If you divide the circle into 3n number of intervals, draw the corresponding Simpson lines, and alternate three colors then the result is a 3-net (or web). The existence of nets are a crux in understanding various topological properties in arrangement theory.</blockquote>''
 
