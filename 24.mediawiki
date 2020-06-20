@@ -4,6 +4,36 @@ __TOC__
 
 ==Skema==
 
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (5) 
+  1  +-----+      } 12   
+     |  2  | (7)        
+-----+-----+------      
+     |  3  | (11) 
+  2  +-----+      } 24 
+     |  4  | (13)       
+-----+-----+------   
+     |  5  | (17) 
+  3  +-----+      } 36
+     |  6  | (19)
+-----+-----+------
+
+Permutation:
+66 = 6 & 6
+6 + 6 = 12
+
+5 + 7 = 12 = d(3)
+11 + 13 = 24 = d(6)
+17 + 19 = 6 x 6 = d(9)
+
+6 + 6 » d(3,6,9) » 6 x 6
+```
+
 [[12|<img src=https://user-images.githubusercontent.com/36441664/83051821-b451c980-a078-11ea-9291-26f0c76d51dd.gif width=300>]]
 
 Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 24|https://en.wikipedia.org/wiki/24_(number)]]'' menurut wikipedia:
