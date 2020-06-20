@@ -131,6 +131,17 @@ Twin Primes:
 
 Bilangan yang menjadi patokan dari uraian mengikuti ''[[Programming#faktorisasi|modulo 30]]'':
 
+```
+Basic:
+2 + 3 + 4 + ... + 26 = 350
+(2² + 3² + 4² + ... + 26²) / 25 = 248
+
+Running sum:
+1 » 1
+2 + 3 + 4 = 9 » 10
+4 + 64 + 6 + 8 + 9 + 12 + 16 = 55 » 65
+8 + 18 + 12 + 16 + 18 + 24 + 27 + 32 + 36 + 48 + 64 = 285 » 350
+```
 [[Artifacts#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png  width=600>]]
 
 ```
