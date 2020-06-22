@@ -302,67 +302,34 @@ Permutation:
 [[https://user-images.githubusercontent.com/36441664/83518543-c44c2c00-a504-11ea-92b7-0ede70065d4c.jpg]]
 
 ====Penyambungan====
-```
-{
-    "version": "https://jsonfeed.org/version/1",
-    "title": "{{ site.title | xml_escape }}",
-    "description": {{ site.description | jsonify }},
-    "home_page_url": "{{ "/" | absolute_url }}",
-    "feed_url": "{{ page.url | absolute_url }}",{% if page.redirect.from %}
-    "redirect_from": "{{ page.redirect.from | absolute_url }}",{% endif %}
-    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
-    "items": [{% comment %} assign the required variables {% endcomment %}{% assign my_size = 0 %}{% assign my_tab = "    " %}{% assign my_path = "" | split: "," %}{% assign atributs = "weight, title, next, content, output, previous, relative_path, id, collection, excerpt, categories, ext, tags, path, url, draft, slug" | split:", " %}{% assign assets = site.assets | sort:0 %}{% comment %} get current size of json {% endcomment %}{% for asset in assets %}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size > my_size %}{% assign my_path = my_path | push:size %}{% assign my_size = size %}{% endif %}{% endfor %}{% comment %} sort the weight of json items {% endcomment %}{% assign assets = site.assets | sort: 'weight' %}{% assign my_paths = "" | split: "," %}{% for my_size in my_path reversed %}{% for asset in assets %}{% unless asset.layout == "assets/section" %}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size == my_size %}{% assign my_paths = my_paths | push:asset %}{{ asset.path }}
-    {% endif %}{% endunless %}{% endfor %}{% endfor %}
-    ]
-}
-```
-output
-```
-{
-    "version": "https://jsonfeed.org/version/1",
-    "title": "Chetabahana Project - A Way To Win The Market | GitHub Page",
-    "description": "Halaman Presentasi dari 'Chetabahana Project' berikut Tutorial Situs GitHub dengan Jeckyll",
-    "home_page_url": "https://chetabahana.github.io/",
-    "feed_url": "https://chetabahana.github.io/01/feed.json",
-    "redirect_from": "https://chetabahana.github.io/01/feed.json",
-    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
-    "items": [_assets/section/skema/sequence/method/method1.md
-    _assets/section/skema/sequence/object/object1.md
-    _assets/section/skema/railroad/sequence/cube.coffee
-    _assets/section/skema/sequence/method/method2.md
-    _assets/section/skema/sequence/object/object2.md
-    _assets/section/skema/railroad/sequence/square.coffee
-    _assets/section/skema/sequence/method/method3.md
-    _assets/section/skema/sequence/object/object3.md
-    _assets/section/skema/sequence/method/method4.md
-    _assets/section/skema/sequence/object/object4.md
-    _assets/section/skema/sequence/method/method5.md
-    _assets/section/skema/sequence/object/object5.md
-    _assets/section/skema/sequence/method/method6.md
-    _assets/section/skema/sequence/object/object6.md
-    _assets/section/skema/sequence/object.md
-    _assets/section/skema/flowchart/start.md
-    _assets/section/skema/railroad/Sequence.js
-    _assets/section/skema/sequence/method.md
-    _assets/section/skema/flowchart/end.md
-    _assets/section/skema/railroad/Stack.json
-    _assets/section/skema/flowchart/operation.md
-    _assets/section/skema/railroad/OptionalSequence.js
-    _assets/section/skema/flowchart/inputoutput.md
-    _assets/section/skema/railroad/Choice.css
-    _assets/section/skema/flowchart/subroutine.md
-    _assets/section/skema/railroad/MultipleChoice.md
-    _assets/section/skema/flowchart/condition.md
-    _assets/section/skema/railroad/Optional.md
-    _assets/section/skema/flowchart/parallel.md
-    _assets/section/skema/railroad/OneOrMore.md
-    _assets/section/skema/railroad/ZeroOrMore.md
-    _assets/section/skema/scenetree.md
-    _assets/section/skema/flowchart.md
-    _assets/section/skema/sequence.md
-    _assets/section/skema/nodelinks.md
-    _assets/section/skema/railroad.md
-    _assets/feed.md
-    ]
-}
-```
+Sesuai ''[[Sequence#pola|pola]]'' maka [[Flowchart#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/sequence/actions]] dari [[Sequence#instance|instance]] yang [[Sequence#model|dimodelkan]] pada [[Artifacts|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/sequence.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=2]] dari [[diagram|https://chetabahana.github.io/sequence]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]] di [[Sequence#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Sequence.js]] dengan [[konfigurasi|https://github.com/chetabahana/sequence/blob/gh-pages/package.json]] berikut:
+
+; (9 + 16) + (9 + 16 + 16 + 48) = 25 + 89 = 114
+
+<table>
+<tr><th rowspan="3">Abstraction</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
+<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
+<tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
+<tr align="center"><td rowspan="2">[[Object1|https://github.com/MarketLeader/marketleader.github.io/wiki/Toko-ke-Stok]]</td><td align="left">[[Method1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>1</td><td>-</td><td>2</td><td>3</td><td>4</td><td>5</td><td>-</td><td>-</td><td>-</td><td rowspan="2">9</td></tr>
+<tr align="center"><td align="left">[[Property1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property1.md]]</td><td>-</td><td>8</td><td>-</td><td>-</td><td>-</td><td>-</td><td>6,7</td><td>-</td><td title="End">9</td><td>-</td></tr>
+<tr align="center"><td rowspan="2">[[Object2|https://github.com/MarketLeader/marketleader.github.io/wiki/Stok-ke-Merchant]]</td><td align="left">[[Method2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method2.md]]</td><td title="Start">-</td><td>10</td><td>18</td><td>11</td><td>12</td><td>13</td><td>14</td><td>15</td><td>-</td><td>-</td><td rowspan="2">16</td></tr>
+<tr align="center"><td align="left">[[Property2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property2.md]]</td><td>-</td><td>19</td><td>20</td><td>21</td><td>22</td><td>23</td><td>24</td><td>16,17</td><td title="End">25</td><td>-</td></tr>
+<tr align="center"><td rowspan="2">[[Object3|https://github.com/MarketLeader/marketleader.github.io/wiki/Merchant-ke-Peluang]]</td><td align="left">[[Method3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method3.md]]</td><td title="Start">-</td><td>26</td><td>-</td><td>27</td><td>28</td><td>29</td><td>30</td><td>-</td><td>-</td><td>-</td><td rowspan="2">9</td></tr>
+<tr align="center"><td align="left">[[Property3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property3.md]]</td><td>-</td><td>33</td><td>-</td><td>-</td><td>-</td><td>-</td><td>31,32</td><td title="End">34</td><td>-</td><td>-</td></tr>
+<tr align="center"><td rowspan="2">[[Object4|https://github.com/MarketLeader/marketleader.github.io/wiki/Peluang-ke-Portfolio]]</td><td align="left">[[Method4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method4.md]]</td><td title="Start">-</td><td>35</td><td>43</td><td>36</td><td>37</td><td>38</td><td>39</td><td>40</td><td>-</td><td>-</td><td rowspan="2">16</td></tr>
+<tr align="center"><td align="left">[[Property4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property4.md]]</td><td>-</td><td>44</td><td>45</td><td>46</td><td>47</td><td>48</td><td>49</td><td>41,42</td><td title="End">50</td><td>-</td></tr>
+<tr align="center"><td rowspan="2">[[Object5|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Stok]]</td><td align="left">[[Method5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method5.md]]</td><td title="Start">-</td><td>51</td><td>59</td><td>52</td><td>53</td><td>54</td><td>55</td><td>56</td><td>-</td><td>-</td><td rowspan="2">16</td></tr>
+<tr align="center"><td align="left">[[Property5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property5.md]]</td><td>-</td><td>60</td><td>61</td><td>62</td><td>63</td><td>64</td><td>65</td><td>57,58</td><td title="End">66</td><td>-</td></tr>
+<tr align="center"><td rowspan="3">[[Object6*|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Method6|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method6.md]]</td><td title="Start">-</td><td>67,68</td><td>83,84</td><td>69,70</td><td>71,72</td><td>73,74</td><td>75,76</td><td>77,78</td><td>-</td><td>-</td><td rowspan="3">48</td></tr>
+<tr align="center"><td align="left">[[Property6(1)|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property6.md]]</td><td>-</td><td>85,86</td><td>87,88</td><td>89,90</td><td>91,92</td><td>93,94</td><td>95,96</td><td>79~82</td><td>-</td><td>-</td></tr>
+<tr align="center"><td align="left">[[Property6(2)|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/property/property6.md]]</td><td>-</td><td>101,102</td><td>103,104</td><td>105,106</td><td>107,108</td><td>109,110</td><td>111,112</td><td>97~100</td><td title="End">113,114</td><td>-</td></tr>
+</table>
+
+Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no 6 pada bagan di bawah):
+# Sesuai ''[[Sequence#metode|Pola Encapsulasi]]'' yang menekankan antarmuka dari suatu <code>class</code> maka pada <code>Fix Output</code>, yang memiliki [[koneksi paralel|https://github.com/chetabahana/flowchart#parallel-1]], setiap [[Sequence#instantiate|interaksi]] item pada ''[[Property|https://en.wikipedia.org/wiki/Property_(programming)]]'' yang terkait disetel dengan dobel identifikasi (dipisahkan dengan tanda koma <code>(,)</code>).
+# Sebagai pewarisan dari ''[[Flowchart#identifikasi|Diagram Flowchart]]'' maka <code>Object6</code> akan memiliki karakter ''<code>Fix Output</code>''. Oleh karenanya identifikasi disetel paralel pada setiap item untuk ''dua (2) Sub Property'': <code>Property6(1)</code> dan <code>Property6(2)</code>.
+
+[[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>]]
+
+Berikutnya kita akan melakukan [[Sequence#pewarisan|pewarisan]] ini dengan menggunakan  ''[[Grammar|Diagram Grammar]]''.  
+
