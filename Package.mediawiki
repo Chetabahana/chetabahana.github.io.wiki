@@ -3,11 +3,67 @@ Package adalah sarana/cara pengelompokkan dan pengorganisasian kelas-kelas dan i
 __TOC__
 
 ==Kasus==
-[[https://user-images.githubusercontent.com/36441664/84323508-1c3c0000-aba1-11ea-99b5-d8d0a10727c9.png]]
+* [[Millennium Prize: the Navier–Stokes existence and uniqueness problem|https://theconversation.com/millennium-prize-the-navier-stokes-existence-and-uniqueness-problem-4244]]
 
-[[https://user-images.githubusercontent.com/36441664/84303169-b8094400-ab80-11ea-92b2-95358f927dcd.jpg]]
+Di antara tujuh masalah dalam matematika yang diajukan oleh Clay Mathematics Institute pada tahun 2000 adalah salah satu yang berhubungan secara mendasar dengan pemahaman kita tentang dunia fisik tempat kita hidup.
 
-[[Implementasi|<img src=https://user-images.githubusercontent.com/36441664/84528464-ef572c80-ad09-11ea-9af7-f06ba2bcda96.png width=300>]]
+<br>[[https://user-images.githubusercontent.com/36441664/84323508-1c3c0000-aba1-11ea-99b5-d8d0a10727c9.png]]
+
+Ini adalah masalah keberadaan dan keunikan Navier-Stokes , berdasarkan persamaan yang ditulis pada abad ke-19.
+
+Solusi dari masalah hadiah ini akan memiliki dampak mendalam pada pemahaman kita tentang perilaku cairan yang, tentu saja, ada di mana-mana di alam. Udara dan air adalah cairan yang paling dikenal; bagaimana mereka bergerak dan berperilaku telah memesona para ilmuwan dan ahli matematika sejak lahirnya sains.
+
+Tetapi apa yang disebut persamaan Navier-Stokes? Apa yang mereka gambarkan?
+
+;Persamaan
+Untuk memahami persamaan Navier-Stokes dan derivasi mereka, kita perlu pelatihan matematika yang cukup dan juga pemahaman yang baik tentang fisika dasar.
+
+<br>[[https://user-images.githubusercontent.com/36441664/84303169-b8094400-ab80-11ea-92b2-95358f927dcd.jpg]]
+
+Tanpa itu, kita harus menggunakan dasar-dasar yang sangat sederhana dan berbicara dalam hal generalisasi luas - tetapi itu sudah cukup untuk memberi pembaca rasa bagaimana kita sampai pada persamaan mendasar ini, dan pentingnya pertanyaan.
+
+Dari titik ini, saya akan merujuk ke persamaan Navier-Stokes sebagai “persamaan”.
+
+Persamaan yang mengatur gerak fluida paling sederhana digambarkan sebagai pernyataan Hukum Kedua Newton tentang gerak karena berlaku untuk pergerakan massa fluida (apakah itu udara, air atau fluida yang lebih eksotis). Hukum kedua Newton menyatakan bahwa:
+
+Mass x Acceleration = Gaya yang bekerja pada tubuh
+
+Untuk fluida, "massa" adalah massa tubuh fluida; "akselerasi" adalah akselerasi partikel cairan tertentu; "kekuatan yang bekerja pada tubuh" adalah kekuatan total yang bekerja pada fluida kita.
+
+Tanpa merinci lebih lengkap, dimungkinkan untuk menyatakan di sini bahwa Hukum Kedua Newton menghasilkan sistem persamaan diferensial yang menghubungkan laju perubahan kecepatan fluida dengan gaya yang bekerja pada fluida. Kami membutuhkan satu kendala fisik lain untuk diterapkan pada cairan kami, yang dapat secara sederhana dinyatakan sebagai:
+
+Massa dilestarikan! - Yaitu cairan tidak muncul atau menghilang dari sistem kami.
+
+; Solusinya
+Dengan memahami persamaan Navier-Stokes, kami dapat mendiskusikan mengapa solusi Hadiah Milenium sangat penting. Masalah hadiah dapat dibagi menjadi dua bagian. Yang pertama berfokus pada adanya solusi untuk persamaan. Yang kedua berfokus pada apakah solusi ini dibatasi (tetap terbatas).
+
+<br>[[Implementasi|<img src=https://user-images.githubusercontent.com/36441664/84528464-ef572c80-ad09-11ea-9af7-f06ba2bcda96.png width=300>]]
+
+Tidak mungkin untuk memberikan deskripsi matematis yang tepat dari dua komponen ini sehingga saya akan mencoba menempatkan dua bagian dari masalah dalam konteks fisik.
+
+1) Untuk model matematika, betapapun rumitnya, untuk merepresentasikan dunia fisik yang kita coba pahami, model tersebut harus terlebih dahulu memiliki solusi.
+
+Pada pandangan pertama, ini sepertinya pernyataan yang agak aneh - mengapa mempelajari persamaan jika kita tidak yakin mereka punya solusi? Dalam praktiknya kami tahu banyak solusi yang memberikan kesepakatan sempurna dengan banyak aliran fluida yang relevan secara fisik dan penting.
+
+Tetapi solusi ini adalah perkiraan untuk solusi dari persamaan Navier-Stokes penuh (perkiraan muncul karena, biasanya, tidak ada rumus matematika sederhana yang tersedia - kita harus menggunakan penyelesaian persamaan pada komputer menggunakan perkiraan numerik).
+
+Meskipun kami sangat yakin bahwa solusi kami (perkiraan) sudah benar, bukti matematika formal tentang keberadaan solusi masih kurang. Itu memberikan bagian pertama dari tantangan Hadiah Milenium.
+
+2) Bagian kedua bertanya apakah solusi dari persamaan Navier-Stokes dapat menjadi tunggal (atau tumbuh tanpa batas).
+
+Sekali lagi, banyak matematika diperlukan untuk menjelaskan ini. Tetapi kita dapat memeriksa mengapa ini merupakan pertanyaan penting.
+
+Ada pepatah lama bahwa “alam membenci kekosongan”. Ini memiliki paralel modern dalam pernyataan oleh fisikawan Stephen Hawking, sementara mengacu pada lubang hitam, bahwa "alam membenci singularitas telanjang". Singularitas, dalam hal ini, mengacu pada titik di mana gaya gravitasi - yang menarik benda ke arah lubang hitam - muncul (menurut teori kita saat ini) menjadi tak terbatas.
+
+Dalam konteks persamaan Navier-Stokes, dan keyakinan kami bahwa mereka menggambarkan pergerakan cairan dalam berbagai kondisi, singularitas akan mengindikasikan bahwa kami mungkin telah melewatkan beberapa fisika penting yang belum diketahui. Mengapa? Karena matematika tidak berurusan dengan tak terhingga.
+
+Sejarah mekanika fluida dibumbui dengan solusi versi sederhana dari persamaan Navier-Stokes yang menghasilkan solusi tunggal. Dalam kasus seperti itu, solusi tunggal sering mengisyaratkan beberapa fisika baru yang sebelumnya tidak dipertimbangkan dalam model yang disederhanakan.
+
+Mengidentifikasi fisika baru ini telah memungkinkan para peneliti untuk lebih menyempurnakan model matematika mereka sehingga meningkatkan kesepakatan antara model dan kenyataan.
+
+Jika, seperti yang diyakini banyak orang, persamaan Navier-Stokes memiliki solusi tunggal maka mungkin Hadiah Milenium berikutnya akan diberikan kepada orang yang menemukan apa yang diperlukan fisika baru untuk menghilangkan singularitas.
+
+Kemudian alam dapat, seperti yang dilakukan oleh semua mekanik fluida, menikmati persamaan yang diberikan kepada kita oleh Claude-Louis Navier dan George Gabriel Stokes .
 
 ===Model===
 [[https://user-images.githubusercontent.com/36441664/84528479-f4b47700-ad09-11ea-9a58-cd2fc55b1e94.jpg]]
