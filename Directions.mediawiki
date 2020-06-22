@@ -443,7 +443,6 @@ __TOC__
  29 |  7  |*3:4:8 |  1  |  30 | 800 |  1  | 30  | 10  | 50  |  -  | 922 |
 ====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+=====
  30 | 139 |*3:4:9 |-  |  | | 10143 » d(9)
-
 ```
 
 ====Penyambungan====
@@ -453,5 +452,20 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/84944691-5c0a6680-b110-11ea-926c-6a0580141fb8.png]]
 
+Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[realisasi|https://github.com/chetabahana/tree/actions]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] dalam [[Trace|implementasi]] pada ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/tree.json]]'' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]]:
+
+<table>
+<tr><th rowspan="3">Object</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
+<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
+<tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
+<tr align="center"><td rowspan="3">[[tree|https://github.com/MarketLeader/marketleader.github.io/wiki/Toko-ke-Stok]]</td><td align="left">[[route|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>7,37
+</td><td>-</td><td>2</td><td>3</td><td>4</td><td>3</td><td>-</td><td>7,37</td><td>-</td><td rowspan="3">140</td></tr>
+<tr align="center"><td align="left">[[channel|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>20,20,28,28</td><td>-</td><td>4</td><td>4</td><td>7</td><td>9</td><td>-</td><td>7,13,20,28,28</td><td>-</td></tr>
+</table>
+
+Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):    
+# Sesuai [[Tree#metode|Pola Class]] yang menekankan penurunan terhadap object tertentu maka identifikasi pada ''Diagram Tree'' disetel sebagai [[Tree#classes|representasi class]] yang telah ditentukan via [[Tree#object|penelusuran object]].
+# [[Tree#instantiation|Deklarasi instance]] dilakukan via [[Tree#Query|query]] ke ''[[Tree#database|piramida pewarisan]]'' untuk menentukan <code>class</code> baru guna menampilkan output berupa <code>object</code> turunan. Penentuan <code>class</code> ini [[Tree#collections|disetel]] berdasarkan ''[[Tipe-Diagram#Akurasi|akurasi]]'' dari <code>object</code> turunan terhadap [[Tree#korelasi|korelasinya]] dengan pola dari ''[[Flowchart|Diagram Flowchart]]''.
+[[Flowchart#identifikasi|<img src=https://chetabahana.github.io/images/skema/flowchart.png>]]  
 
 ==''Referensi''==
