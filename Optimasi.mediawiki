@@ -392,69 +392,6 @@ __TOC__
 
 ====Penghubungan====
 
-[[<img src=https://user-images.githubusercontent.com/36441664/83334446-c9c13080-a2d0-11ea-944c-990ecdcd5e9b.jpg width=600]]
-
-[[https://user-images.githubusercontent.com/36441664/83814905-63ca1400-a6e9-11ea-93a0-094d2ce163b8.png]]
-
-[[Method|<img src=https://user-images.githubusercontent.com/36441664/83550493-1f941380-a531-11ea-899d-d45c3c5c729f.jpg width=700>]]
-
-[[https://user-images.githubusercontent.com/36441664/83814910-64fb4100-a6e9-11ea-97a0-f5d555491f5b.png]]
-
-```
-6 + 6 = 12
-7 + 7 = 14
-12 x 14 = 168
-67 + 78 + 86 = 231
-7 x 13 x 19 = 1729
-
-329
-|
- ---------------------+-----+-----+-----+
-     7 --------- 1,2:1|  1  |  30 |  40 | 71 (2,3) ‹-------------------
-     |                +-----+-----+-----+-----+                        |
-     |  8 ‹------  3:2|  1  |  30 |  40 |  90 | 161 (7) ‹---           |
-     |  |             +-----+-----+-----+-----+             |          |
-     |  |  6 ‹-- 4,6:3|  1  |  30 | 200 | 231 (10,11,12) ‹--|---       |
-     |  |  |          +-----+-----+-----+-----+             |   |      |
-      --|--|-----» 7:4|  1  |  30 |  40 | 200 | 271 (13) --›    | 5x   |
-        |  |          +-----+-----+-----+-----+                 |      |
-         --|---› 8,9:5|  1  |  30 | 200 | 231 (14,15) ---------›       |
-289        |          +-----+-----+-----+-----+-----+                  |
-  |         ----› 10:6| 20  |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6x
-   -------------------+-----+-----+-----+-----+-----+                  |
-     78 --------› 11:7|  5  |   9 |  14 (20) --------› Δ               |
-     |                +-----+-----+-----+                              |
-     |  86 ‹----- 12:8|  9  |  60 |  40 | 109 (26) «------------       |
-     |  |             +-----+-----+-----+                       |      |
-     |  |  67 ‹-- 13:9| 60  |   9 |  69 (27) «--- ¤             | 2x   |
-     |  |  |          +-----+-----+-----+                       |      |
-     |  |   ---› 14:10|  9  |  60 |  40 | 109 (28) -------------       |
-     |  |             +-----+-----+-----+                              |
-     |   ---› 15,18:11|  1  |  30 |  40 | 71 (29,30,31,32) ------------
-168  |                +-----+-----+-----+
- |    ‹--------- 19:12| 60  |  10 | 70 (36) ‹--------------------- Φ
-  --------------------+-----+-----+ 
-    786 ‹------- 20:13| 90  |  90 (38) ‹-------------- Δ
-     |                +-----+-----+   
-     | 618 ‹- 21,22:14| 40  |   8 |  48 (40,41) ‹---------------------- 
-     |  |             +-----+-----+-----+-----+-----+                  |
-     |  | 943 ‹- 23:15|  8  |  40 |  70 |  60 | 100 | 278 (42) «--     | 6x
-     |  |  |          +-----+-----+-----+-----+-----+             |    |
-      --|--|-»24,27:16|  40 |   8 |  48 (43,44,45,46) ------------|----
-        |  |          +-----+-----+                               |
-         --|---› 28:17| 100 | 100 (50) --------------------------»
-           |          +-----+   
-         1729 -› 29:18| 50  | 50 (68)
-----------------------+-----+
-
-Note:
-« & » = 4 pairs {+}
-‹ & › = 5 pairs {-}
-Total = 9 pairs {3,6,9}
-```
-
-
-====Penyambungan====
 [[https://user-images.githubusercontent.com/36441664/84902195-ad95ff80-b0d6-11ea-9c6f-6771897df0af.jpg]]
 
 [[]]
@@ -466,5 +403,50 @@ Total = 9 pairs {3,6,9}
 [[https://user-images.githubusercontent.com/36441664/85039461-f8387a00-b1b1-11ea-834a-13bcd89f38a5.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/85039514-071f2c80-b1b2-11ea-86dd-8e3b27dc0957.jpg]]
+
+====Penyambungan====
+Sesuai ''[[Channel#pola|pola]]'' maka [[Grammar#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/channel/actions]] dari [[Channel#Instantiate|instance]] yang [[Channel#model|dimodelkan]] pada [[Model|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/channel.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=4]] dari [[diagram|https://chetabahana.github.io/channel/]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel]] di [[Channel#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Channel.js]] dengan [[konfigurasi|https://github.com/chetabahana/channel/blob/gh-pages/package.json]] berikut:
+
+<table>
+<tr><th rowspan="3">Inheritance</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
+<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>Get</th><th rowspan="2">Input</th><th colspan="3">Interaksi Input (Query)</th><th colspan="3">Interaksi Output (Result)</th><th rowspan="2">Output</th><th rowspan="2">Set</th></tr>
+<tr><th>Fix</th><th>Let</th><th>Uji</th><th>Let</th><th>Uji</th><th>Fix*</th></tr>
+<tr align="center"><td rowspan="3">[[Start|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Lexer|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer8.md]]</td><td title="Start">-</td><td>1</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>1</td></tr>
+<tr align="center"><td align="left">[[Parser|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser8.md]]</td><td>-</td><td>10</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>10</td></tr>
+<tr align="center"><td align="left">[[Syntax|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>100</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>100</td></tr>
+<tr align="center"><td rowspan="3">[[Input|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Lexer1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer1.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>2</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>2</td></tr>
+<tr align="center"><td align="left">[[Parser1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser1.md]]</td><td>-</td><td>-</td><td>-</td><td>20</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>20</td></tr>
+<tr align="center"><td align="left">[[Syntax1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax1.md]]</td><td>-</td><td>-</td><td>-</td><td>200</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>200</td></tr>
+<tr align="center"><td rowspan="3">[[Single|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Lexer2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer2.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>3</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>3</td></tr>
+<tr align="center"><td align="left">[[Parser2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser2.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>30</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>30</td></tr>
+<tr align="center"><td align="left">[[Syntax2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax2.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>300</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>300</td></tr>
+<tr align="center"><td rowspan="3">[[Multilevel|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Lexer3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer3.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>4</td><td>-</td><td>-</td><td>-</td><td>-</td><td>4</td></tr>
+<tr align="center"><td align="left">[[Parser3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser3.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>40</td><td>-</td><td>-</td><td>-</td><td>-</td><td>40</td></tr>
+<tr align="center"><td align="left">[[Syntax3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax3.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>400</td><td>-</td><td>-</td><td>-</td><td>-</td><td>400</td></tr>
+<tr align="center"><td rowspan="3">[[Multiple|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Lexer4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer4.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>5</td><td>-</td><td>-</td><td>-</td><td>5</td></tr>
+<tr align="center"><td align="left">[[Parser4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser4.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>50</td><td>-</td><td>-</td><td>-</td><td>50</td></tr>
+<tr align="center"><td align="left">[[Syntax4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax4.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>500</td><td>-</td><td>-</td><td>-</td><td>500</td></tr>
+<tr align="center"><td rowspan="3">[[Multipath|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Lexer5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer5.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>6</td><td>-</td><td>-</td><td>6</td></tr>
+<tr align="center"><td align="left">[[Parser5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser5.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>60</td><td>-</td><td>-</td><td>60</td></tr>
+<tr align="center"><td align="left">[[Syntax5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax5.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>600</td><td>-</td><td>-</td><td>600</td></tr>
+<tr align="center"><td rowspan="3">[[Hierarchical|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Lexer6|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer6.md]]</td><td title="Start">-</td><td>-</td><td>7</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>7</td></tr>
+<tr align="center"><td align="left">[[Parser6|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser6.md]]</td><td>-</td><td>-</td><td>70</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>70</td></tr>
+<tr align="center"><td align="left">[[Syntax6|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax6.md]]</td><td>-</td><td>-</td><td>700</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>700</td></tr>
+<tr align="center"><td rowspan="3">[[Hybrid|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Lexer7|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer7.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>8</td><td>-</td><td>-</td><td>8</td></tr>
+<tr align="center"><td align="left">[[Parser7|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser7.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>80</td><td>-</td><td>-</td><td>80</td></tr>
+<tr align="center"><td align="left">[[Syntax7|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax7.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>800</td><td>-</td><td>-</td><td>800</td></tr>
+<tr align="center"><td rowspan="3">[[Output|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Lexer8|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer8.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>9</td><td>9</td></tr>
+<tr align="center"><td align="left">[[Parser8|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>90</td><td>-</td><td>90</td></tr>
+<tr align="center"><td align="left">[[Syntax8|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>900</td><td>900</td></tr>
+<tr align="center"><td>[[End|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[Tree|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>1000</td><td>1</td></tr>
+</table>
+
+Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & bagan di bawah):
+
+[[Route#identifikasi|<img src=https://chetabahana.github.io/images/skema/flowchart.png>]]
+
+Anda dapat menambahkan atau memodifikasi variabel kelas dan metode. Misalnya, setiap bentuk yang Anda buat diwariskan dari, atau berasal dari, kelas yang sudah ada.  
+
+Berikutnya kita akan melakukan [[Channel#pewarisan|pewarisan]] ini dengan menggunakan  ''[[Route|Diagram Route]]''.
 
 ==''Referensi''==
