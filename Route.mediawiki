@@ -154,37 +154,6 @@ Pada bagian ini kita akan bahas tentang detil [[Route#pewarisan|pewarisan]] dari
 ====Kategori====
 ====Parameter====
 
-Sesuai dengan tujuan dari [[Route#metode|metode]] di atas maka Diagram Route akan berlaku sebagai interface dari ''[[Diagram#inheritance|Pola Inheritance]]''. Pewarisan ke ''[[Tree#metode|Diagram Tree]]'' dilakukan via [[Route#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#class|Pola Class]]'':  
-
-[[Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>]]  
-
-Class merupakan model yang berisi kumpulan Method dan Property dalam suatu unit untuk suatu tujuan tertentu. Sebagai contoh class manusia memiliki Method: makan, minum, tidur. Sedangkan Property memiliki berat, tinggi, usia.  
-
-Kelas adalah cetak biru atau templat atau set instruksi untuk membangun tipe objek tertentu. Setiap objek dibangun dari sebuah kelas. Kelas seperti resep. Anda tidak bisa makan resep tetapi Anda bisa makan contoh resep yang merupakan hasil dari mengikuti petunjuk resep
-
-Warisan memungkinkan kelas baru untuk menerima — atau mewarisi — properti dan metode kelas yang ada. 
-
-Dalam bagian sebelumnya, Anda mengetahui bahwa objek adalah komponen mandiri yang berisi properti dan metode yang diperlukan untuk membuat tipe data tertentu berguna. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71281110-b27c2f80-238f-11ea-98f3-3b4c4bc180ba.png>|https://ilmuprabowo.wordpress.com/2011/09/12/pemrograman-berbasis-objek-pbo-ke-1-ringkasan-by-ony-prabowo/]]  
-
-
-Anda juga belajar bahwa suatu kelas adalah cetak biru atau templat untuk membangun jenis objek tertentu dan bahwa setiap objek dibangun dari suatu kelas. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71281357-42ba7480-2390-11ea-834f-9ec83f5dfa7c.png>|https://oopcpp.wordpress.com/2017/03/01/data-member-dan-member-function/]]  
-
-Warisan adalah cara untuk mengekspresikan hubungan antara cetak biru (kelas).  
-
-Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip dengan yang sudah ada, dan alih-alih membuat kelas baru dari awal, saya ingin referensi kelas yang ada dan hanya menunjukkan apa yang berbeda.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71283063-adb87b00-2391-11ea-9a35-4acf41797b7d.png width=600>|https://docs.bmc.com/docs/remedyforce/201802/en/managing-models-801357235.html]]  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71555314-656a1e80-2a5d-11ea-9955-c2854f0f8409.png width=400>|https://www.parthpatel.net/php-oop-classes-objects/]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71753125-23edcf00-2eb4-11ea-82f4-03cc9b99cb21.gif width=600>|https://github.com/bpmn-io/diagram-js]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71369262-c1a3ed00-25dc-11ea-8fd9-0845528b8f47.png width=600>|https://stackoverflow.com/a/48304561/4058484]]
-
 
 ===Eksternal===
 * [[How to Deploy to DigitalOcean Kubernetes with GitHub Actions|https://blog.digitalocean.com/how-to-deploy-to-digitalocean-kubernetes-with-github-actions/]]
@@ -324,6 +293,37 @@ Permutation:
 66 + ∑(3,5,7,9,11,13) = 114
 {786} » {7,8,6} (Group-3,-2,-1)
 ```
+
+Sesuai dengan tujuan dari [[Route#metode|metode]] di atas maka Diagram Route akan berlaku sebagai interface dari ''[[Diagram#inheritance|Pola Inheritance]]''. Pewarisan ke ''[[Tree#metode|Diagram Tree]]'' dilakukan via [[Route#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#class|Pola Class]]'':  
+
+[[Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>]]  
+
+Class merupakan model yang berisi kumpulan Method dan Property dalam suatu unit untuk suatu tujuan tertentu. Sebagai contoh class manusia memiliki Method: makan, minum, tidur. Sedangkan Property memiliki berat, tinggi, usia.  
+
+Kelas adalah cetak biru atau templat atau set instruksi untuk membangun tipe objek tertentu. Setiap objek dibangun dari sebuah kelas. Kelas seperti resep. Anda tidak bisa makan resep tetapi Anda bisa makan contoh resep yang merupakan hasil dari mengikuti petunjuk resep
+
+Warisan memungkinkan kelas baru untuk menerima — atau mewarisi — properti dan metode kelas yang ada. 
+
+Dalam bagian sebelumnya, Anda mengetahui bahwa objek adalah komponen mandiri yang berisi properti dan metode yang diperlukan untuk membuat tipe data tertentu berguna. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71281110-b27c2f80-238f-11ea-98f3-3b4c4bc180ba.png>|https://ilmuprabowo.wordpress.com/2011/09/12/pemrograman-berbasis-objek-pbo-ke-1-ringkasan-by-ony-prabowo/]]  
+
+
+Anda juga belajar bahwa suatu kelas adalah cetak biru atau templat untuk membangun jenis objek tertentu dan bahwa setiap objek dibangun dari suatu kelas. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71281357-42ba7480-2390-11ea-834f-9ec83f5dfa7c.png>|https://oopcpp.wordpress.com/2017/03/01/data-member-dan-member-function/]]  
+
+Warisan adalah cara untuk mengekspresikan hubungan antara cetak biru (kelas).  
+
+Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip dengan yang sudah ada, dan alih-alih membuat kelas baru dari awal, saya ingin referensi kelas yang ada dan hanya menunjukkan apa yang berbeda.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71283063-adb87b00-2391-11ea-9a35-4acf41797b7d.png width=600>|https://docs.bmc.com/docs/remedyforce/201802/en/managing-models-801357235.html]]  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71555314-656a1e80-2a5d-11ea-9955-c2854f0f8409.png width=400>|https://www.parthpatel.net/php-oop-classes-objects/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71753125-23edcf00-2eb4-11ea-82f4-03cc9b99cb21.gif width=600>|https://github.com/bpmn-io/diagram-js]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71369262-c1a3ed00-25dc-11ea-8fd9-0845528b8f47.png width=600>|https://stackoverflow.com/a/48304561/4058484]]
 
 Sekian.<br><br>
 '''SALAM Sukses!'''<br>
