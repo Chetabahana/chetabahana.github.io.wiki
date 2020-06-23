@@ -149,6 +149,8 @@ Pada bagian ini kita akan bahas tentang detil [[Route#pewarisan|pewarisan]] dari
 
 [[https://user-images.githubusercontent.com/36441664/82582707-a275af80-9bbc-11ea-8e1c-51d19461589c.png]]
 
+[[https://user-images.githubusercontent.com/36441664/83334977-24a85700-a2d4-11ea-8f92-c96f99350874.jpg]]
+
 ===Internal===
 
 [[https://user-images.githubusercontent.com/36441664/83189861-c0628780-a15b-11ea-9db4-8fc623f215c8.jpg]]
@@ -165,13 +167,6 @@ Pada bagian ini kita akan bahas tentang detil [[Route#pewarisan|pewarisan]] dari
 
 ====Proporsi====
 
-[[https://user-images.githubusercontent.com/36441664/83335977-95eb0880-a2da-11ea-8568-ad10fed6c15e.png]]
-
-[[https://user-images.githubusercontent.com/36441664/83334950-12c6b400-a2d4-11ea-8e98-c64ede21db16.png]]
-
-[[https://user-images.githubusercontent.com/36441664/83334977-24a85700-a2d4-11ea-8f92-c96f99350874.jpg]]
-
-===Interface===
 * [[The Twin Prime Conjecture|https://medium.com/cantors-paradise/the-twin-prime-conjecture-3671e604818e]]
 
 [[https://user-images.githubusercontent.com/36441664/84574578-833ffb80-add1-11ea-8f4d-76bd8d010074.png]]
@@ -186,18 +181,24 @@ Pada bagian ini kita akan bahas tentang detil [[Route#pewarisan|pewarisan]] dari
 
 [[https://user-images.githubusercontent.com/36441664/84574568-79b69380-add1-11ea-8bad-5ac439fe880f.png]]
 
+===Interface===
+
+[[https://user-images.githubusercontent.com/36441664/83334950-12c6b400-a2d4-11ea-8e98-c64ede21db16.png]]
+
 ====Kategori====
 [[<img src=https://user-images.githubusercontent.com/36441664/69799589-23ec1680-1206-11ea-88d1-81528fbceb64.png>|https://chetabahana.github.io/#chetabahana-skema?pad=5]]
 
-====Parameter====
-
 Sesuai yang telah dijelaskan sebelumnya, pada [[Route#metode|Pola Inheritance]] dapat menggunakan kembali suatu <code>object</code> pewarisan atau juga dengan fungsi dari satu <code>class</code> bilamana mendapatkan situasi lain yang serupa. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
 
 Konsep [[Route#instance|Pola Class]] menekankan instance untuk menerima atau mewarisi properti dan metode kelas yang ada. Dengan demikian maka pada ''Diagram Route'' disetel dengan menggunakan instantiation pada pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' dan ''[[Grammar#pewarisan|Diagram Grammar]]''. 
 
+====Parameter====
+
 Untuk menghindari duplikasi dalam [[Route#identifikasi|identifikasi]] serta untuk indikasi <code>class</code> maka nama pewarisan dibedakan dan pelabelan dilakukan secara ''[[kumulatif|https://id.wiktionary.org/wiki/kumulatif]]''.  
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
+[[https://user-images.githubusercontent.com/36441664/83335977-95eb0880-a2da-11ea-8568-ad10fed6c15e.png]]
 
 Berdasarkan hal di atas maka [[Diagram#piramida|Piramida data]] disusun [[Route#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
 
