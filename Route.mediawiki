@@ -120,7 +120,14 @@ Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip den
 [[<img src=https://user-images.githubusercontent.com/36441664/71753125-23edcf00-2eb4-11ea-82f4-03cc9b99cb21.gif width=600>|https://github.com/bpmn-io/diagram-js]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71369262-c1a3ed00-25dc-11ea-8fd9-0845528b8f47.png width=600>|https://stackoverflow.com/a/48304561/4058484]]
+
 ====Simetri====
+* [[How to Deploy to DigitalOcean Kubernetes with GitHub Actions|https://blog.digitalocean.com/how-to-deploy-to-digitalocean-kubernetes-with-github-actions/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70896830-0c919380-2024-11ea-921e-bb58b324b221.png width=600>|https://blog.digitalocean.com/how-to-deploy-to-digitalocean-kubernetes-with-github-actions/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71555436-dc53e700-2a5e-11ea-9075-6b19bd00d6eb.gif>|https://github.com/argoproj/argo-cd]]  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71371174-e3a06e00-25e2-11ea-9b81-adb19397a687.png>|http://m.simplepie.org/?feed=mattwarren.org%2Fatom.xml]]
 
 ====Typical====
 [[<img src=https://user-images.githubusercontent.com/36441664/71199467-9497c780-22c8-11ea-99f4-52df9a8b2d28.png width=600>|https://realpython.com/inheritance-composition-python/]]
@@ -182,6 +189,67 @@ Pada bagian ini kita akan bahas tentang detil [[Route#pewarisan|pewarisan]] dari
 [[<img src=https://user-images.githubusercontent.com/36441664/69799589-23ec1680-1206-11ea-88d1-81528fbceb64.png>|https://chetabahana.github.io/#chetabahana-skema?pad=5]]
 
 ====Kategori====
+
+Sesuai yang telah dijelaskan sebelumnya, pada [[Route#metode|Pola Inheritance]] dapat menggunakan kembali suatu <code>object</code> pewarisan atau juga dengan fungsi dari satu <code>class</code> bilamana mendapatkan situasi lain yang serupa. 
+
+Konsep [[Route#instance|Pola Class]] menekankan instance untuk menerima atau mewarisi properti dan metode kelas yang ada. Dengan demikian maka pada ''Diagram Route'' disetel dengan menggunakan instantiation pada pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' dan ''[[Grammar#pewarisan|Diagram Grammar]]''. 
+
+Untuk menghindari duplikasi dalam [[Route#identifikasi|identifikasi]] serta untuk indikasi <code>class</code> maka nama pewarisan dibedakan dan pelabelan dilakukan secara ''[[kumulatif|https://id.wiktionary.org/wiki/kumulatif]]''.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
+
+Berdasarkan hal di atas maka [[Diagram#piramida|Piramida data]] disusun [[Route#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
+
+Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/route]]
+```js
+├── tiers.md
+├── lexers.md
+├── controllers.md
+├── viewers.md
+├── parsers.md
+├── syntaxes.md
+├── modles.md
+├── tiers/
+│   ├── tiers1.md
+│   ├── tiers2.md
+│   ├── tiers2.md
+│   └── tiers3.md
+├── lexers/
+│   ├── lexers1.md
+│   ├── lexers2.md
+│   ├── lexers3.md
+│   └── lexers4.md
+├── controllers/
+│   ├── controllers1.md
+│   └── controllers2.md
+├── viewers/
+│   ├── viewers1.md
+│   ├── viewers2.md
+│   └── viewers3.md
+├── parsers/
+│   ├── parsers1.md
+│   ├── parsers2.md
+│   ├── parsers3.md
+│   └── parsers4.md
+├── syntaxes/
+│   ├── syntaxes1.md
+│   ├── syntaxes2.md
+│   └── syntaxes3.md
+├── modles/
+│   ├── models1.md
+│   ├── models2.md
+│   ├── models3.md
+│   ├── models4.md
+│   ├── models5.md
+│   ├── models6.md
+│   ├── models7.md
+│   ├── models8.md
+│   └── models9.md
+└── tree.md
+```
+
+====Parameter====
+
 [[Program#metode|<img src=https://user-images.githubusercontent.com/36441664/72632099-25c19300-3988-11ea-9b18-ce0023f748cf.jpg>]]
 
 Detilnya saya bahas [[29#manuscript|terpisah]] dimana kita akan dapatkan faktor² lainnya dengan konfigurasi seperti berikut ini:
@@ -306,7 +374,9 @@ Permutation:
 {786} » {7,8,6} (Group-3,-2,-1)
 ```
 
-====Parameter====
+===Eksternal===
+
+====Formulasi====
 * [[Definitive General Proof of Goldbach's conjecture|https://arxiv.org/abs/1811.02415]]
 
 [[Konjenktur Goldbach|https://id.m.wikipedia.org/wiki/Konjektur_Goldbach]] adalah salah satu persoalan yang belum terpecahkan dalam teori bilangan dan bahkan dalam matematika secara keseluruhan. Konjektur Goldbach berbunyi:
@@ -327,86 +397,15 @@ Setiap angka berada pada kelompok polaritas dimana pola ''[[6|enam (6)]]'' siklu
 
 [[Mapping#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg>]]
 
-<br>Formasi ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)'' ini diterapkan pada konfigurasi pemaparan dengan batas ''(1). '''[[Programming#implementasi|Programming]]''', (2). '''[[Implementasi#pengembangan|Implementasi]]''' dan (3). '''[[Mapping#penelusuran|Mapping]]''''':
+====Identifikasi====
+
+Formasi ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)'' ini diterapkan pada konfigurasi pemaparan dengan batas ''(1). '''[[Programming#implementasi|Programming]]''', (2). '''[[Implementasi#pengembangan|Implementasi]]''' dan (3). '''[[Mapping#penelusuran|Mapping]]''''':
 
 ; d(43,71,114) = d(7,8,6) » 786
 
 [[Attribute|<img src=https://user-images.githubusercontent.com/36441664/84376116-c4d27a00-ac0a-11ea-8c3d-fbe3a08eab02.jpg>]]
 
 Untuk mencapai konfigurasi ini Anda akan lihat jika beberapa halaman mengalami banyak revisi, diantaranya seperti ''[[programming]]'' yang bahkan mencapai ribuan kali revisi. 
-
-
-
-===Eksternal===
-* [[How to Deploy to DigitalOcean Kubernetes with GitHub Actions|https://blog.digitalocean.com/how-to-deploy-to-digitalocean-kubernetes-with-github-actions/]]
-[[<img src=https://user-images.githubusercontent.com/36441664/70896830-0c919380-2024-11ea-921e-bb58b324b221.png width=600>|https://blog.digitalocean.com/how-to-deploy-to-digitalocean-kubernetes-with-github-actions/]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71555436-dc53e700-2a5e-11ea-9075-6b19bd00d6eb.gif>|https://github.com/argoproj/argo-cd]]  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71371174-e3a06e00-25e2-11ea-9b81-adb19397a687.png>|http://m.simplepie.org/?feed=mattwarren.org%2Fatom.xml]]
-
-====Formulasi====
-Sesuai yang telah dijelaskan sebelumnya, pada [[Route#metode|Pola Inheritance]] dapat menggunakan kembali suatu <code>object</code> pewarisan atau juga dengan fungsi dari satu <code>class</code> bilamana mendapatkan situasi lain yang serupa. 
-
-Konsep [[Route#instance|Pola Class]] menekankan instance untuk menerima atau mewarisi properti dan metode kelas yang ada. Dengan demikian maka pada ''Diagram Route'' disetel dengan menggunakan instantiation pada pewarisan dari ''[[Channel#pewarisan|Diagram Channel]]'' dan ''[[Grammar#pewarisan|Diagram Grammar]]''. 
-
-Untuk menghindari duplikasi dalam [[Route#identifikasi|identifikasi]] serta untuk indikasi <code>class</code> maka nama pewarisan dibedakan dan pelabelan dilakukan secara ''[[kumulatif|https://id.wiktionary.org/wiki/kumulatif]]''.  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>|https://www.ecologyandsociety.org/vol12/iss2/art9/figure2.html]]
-
-Berdasarkan hal di atas maka [[Diagram#piramida|Piramida data]] disusun [[Route#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
-
-Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/route]]
-```js
-├── tiers.md
-├── lexers.md
-├── controllers.md
-├── viewers.md
-├── parsers.md
-├── syntaxes.md
-├── modles.md
-├── tiers/
-│   ├── tiers1.md
-│   ├── tiers2.md
-│   ├── tiers2.md
-│   └── tiers3.md
-├── lexers/
-│   ├── lexers1.md
-│   ├── lexers2.md
-│   ├── lexers3.md
-│   └── lexers4.md
-├── controllers/
-│   ├── controllers1.md
-│   └── controllers2.md
-├── viewers/
-│   ├── viewers1.md
-│   ├── viewers2.md
-│   └── viewers3.md
-├── parsers/
-│   ├── parsers1.md
-│   ├── parsers2.md
-│   ├── parsers3.md
-│   └── parsers4.md
-├── syntaxes/
-│   ├── syntaxes1.md
-│   ├── syntaxes2.md
-│   └── syntaxes3.md
-├── modles/
-│   ├── models1.md
-│   ├── models2.md
-│   ├── models3.md
-│   ├── models4.md
-│   ├── models5.md
-│   ├── models6.md
-│   ├── models7.md
-│   ├── models8.md
-│   └── models9.md
-└── tree.md
-```
-
-====Identifikasi====
-
-
 
 Sekian.<br><br>
 '''SALAM Sukses!'''<br>
