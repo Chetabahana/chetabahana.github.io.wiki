@@ -90,6 +90,36 @@ Anda dapat mengatur objek Anda menjadi hierarki dengan menggunakan dua konsep pe
 Menggunakan pewarisan untuk membuat hierarki ini sering kali membuat kode lebih mudah dipahami, tetapi yang paling penting memungkinkan Anda untuk menggunakan kembali dan mengatur kode secara lebih efektif.
 
 ===Synergi===
+Sesuai dengan tujuan dari [[Route#metode|metode]] di atas maka Diagram Route akan berlaku sebagai interface dari ''[[Diagram#inheritance|Pola Inheritance]]''. Pewarisan ke ''[[Tree#metode|Diagram Tree]]'' dilakukan via [[Route#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#class|Pola Class]]'':  
+
+[[Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>]]  
+
+Class merupakan model yang berisi kumpulan Method dan Property dalam suatu unit untuk suatu tujuan tertentu. Sebagai contoh class manusia memiliki Method: makan, minum, tidur. Sedangkan Property memiliki berat, tinggi, usia.  
+
+Kelas adalah cetak biru atau templat atau set instruksi untuk membangun tipe objek tertentu. Setiap objek dibangun dari sebuah kelas. Kelas seperti resep. Anda tidak bisa makan resep tetapi Anda bisa makan contoh resep yang merupakan hasil dari mengikuti petunjuk resep
+
+Warisan memungkinkan kelas baru untuk menerima — atau mewarisi — properti dan metode kelas yang ada. 
+
+Dalam bagian sebelumnya, Anda mengetahui bahwa objek adalah komponen mandiri yang berisi properti dan metode yang diperlukan untuk membuat tipe data tertentu berguna. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71281110-b27c2f80-238f-11ea-98f3-3b4c4bc180ba.png>|https://ilmuprabowo.wordpress.com/2011/09/12/pemrograman-berbasis-objek-pbo-ke-1-ringkasan-by-ony-prabowo/]]  
+
+
+Anda juga belajar bahwa suatu kelas adalah cetak biru atau templat untuk membangun jenis objek tertentu dan bahwa setiap objek dibangun dari suatu kelas. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71281357-42ba7480-2390-11ea-834f-9ec83f5dfa7c.png>|https://oopcpp.wordpress.com/2017/03/01/data-member-dan-member-function/]]  
+
+Warisan adalah cara untuk mengekspresikan hubungan antara cetak biru (kelas).  
+
+Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip dengan yang sudah ada, dan alih-alih membuat kelas baru dari awal, saya ingin referensi kelas yang ada dan hanya menunjukkan apa yang berbeda.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71283063-adb87b00-2391-11ea-9a35-4acf41797b7d.png width=600>|https://docs.bmc.com/docs/remedyforce/201802/en/managing-models-801357235.html]]  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71555314-656a1e80-2a5d-11ea-9955-c2854f0f8409.png width=400>|https://www.parthpatel.net/php-oop-classes-objects/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71753125-23edcf00-2eb4-11ea-82f4-03cc9b99cb21.gif width=600>|https://github.com/bpmn-io/diagram-js]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71369262-c1a3ed00-25dc-11ea-8fd9-0845528b8f47.png width=600>|https://stackoverflow.com/a/48304561/4058484]]
 ====Simetri====
 
 ====Typical====
@@ -375,107 +405,8 @@ Path: [[_feeds/section/skema/route|https://github.com/chetabahana/chetabahana.gi
 ```
 
 ====Identifikasi====
-```json
- ¤ |  Sub  | i  | f  | Δ    | π    |  Φ  |  @  |  ∑
----+-------+----+----+------+------+-----+-----+-----
- 3 | 1:1:0 | 1  | 2  | 1    | 1    | 5   |     |
----+-------+----+----+------+------+-----+ 168 |
- 4 | 1:2:1 | 2  | 3  | 2    | 6    | 7   |     |
----+-------+----+----+------+------+-----+-----+ {786} --» d(3) ----
- 6 |*1:2:2 | 3  | 7  | 3    | 8    |     |     |                    |
----+-------+----+----+------+------+-----+ 618 |                    |
- 6 |*1:3:3 | 4  | 10 | 4    |      | 20  |     |                    |
----+-------+----+----+------+------+-----+-----+-----             d(8) ----
- 5 | 1:3:4 | 5  | 11 | 5    | 21   |     |                          |      |
----+-------+----+----+------+------+-----+                          |      |
- 3 |*1:3:5 | 6  | 12 | 6    |      | 29  |                          |      |
----+-------+----+----+------+------+-----+ 581 ---» d(5) -----------       |
- 2 |*1:4:6 | 7  | 13 | 7    | 30   | 39  |                               d{86}
----+-------+----+----+------+------+-----+                                 |
- 7 | 1:4:7 | 8  | 14 | 8    | 40   |     |                                 |
----+-------+----+----+------+------+-----+-----                            |
- 6 |*1:4:8 | 9  | 15 | 9    |      |     |                                 |
----+-------+----+----+------+------+-----+ 618 (M and F) -------» d(6) ----
-{6}|*1:4:9 | 10 | 19 | 10   |      | 103 |     
-===+=======+====+====+======+======+=====+=====
- 3 | 2:1:0 | 11 | 20 | 20   | 104  |     |   
----+-------+----+----+------+------+-----+                       
- 3 | 2:2:1 | 12 | 26 | 30   |      |     | 241 ---» d(7) ----
----+-------+----+----+------+------+-----+                   |       
- 5 |*2:2:2 | 13 | 27 | 40   |      |     |                   |
----+-------+----+----+------+------+-----+-----            d{78} ---
- 4 |*2:3:3 | 14 | 28 | 50   |      | 141 |                   |      |
----+-------+----+----+------+------+-----+                   |      |
- 4 | 2:3:4 | 15 | 29 | 60   | 142  |     |                   |      |
----+-------+----+----+------+------+-----+ 836 ---» d(8) ----       |
- 5 |*2:3:5 | 16 | 30 | 70   |      |     |                          |
----+-------+----+----+------+------+-----+                        d(7) ----
- 6 |*2:4:6 | 17 | 31 | 80   |      | 152 |                          |      |
----+-------+----+----+------+------+-----+-----                     |      |
- 5 | 2:4:7 | 18 | 32 | 90   | 153  |     |                          |      |
----+-------+----+----+------+------+-----+                          |      |
- 5 |*2:4:8 | 19 | 36 | 100  |      |     | 1072 --» d(1) -----------       | 
----+-------+----+----+------+------+-----+                                 |
-{8}|*2:4:9 | 20 | 38 | 200  |      | 177 |                                 |
-===+=======+====+====+======+======+=====+=====                          d{67}
- 3 | 3:1:0 | 21 | 40 | 300  | 178  |     |                                 |
----+-------+----+----+------+------+-----+                                 |
- 5 | 3:2:1 | 22 | 41 | 400  |      |     |                                 |
----+-------+----+----+------+------+-----+                                 |
- 5 |*3:2:2 | 23 | 42 | 500  |      |     |                                 |
----+-------+----+----+------+------+-----+                                 |
- 5 |*3:3:3 | 24 | 43 | 600  |      | 253 |                                 |
----+-------+----+----+------+------+-----+                                 |
- 3 | 3:3:4 | 25 | 44 | 700  | 254  |     | 6009 (C1 and C2) ----» d(6) ----
----+-------+----+----+------+------+-----+
- 7 |*3:3:5 | 26 | 45 | 800  |      |     |
----+-------+----+----+------+------+-----+
- 5 |*3:4:6 | 27 | 46 | 900  |      | 284 |
----+-------+----+----+------+------+-----+
- 3 | 3:4:7 | 28 | 50 | 1000 | 285  | 286 |
----+-------+----+----+------+------+-----+
-{7}|*3:4:8 | 29 | 68 | void | 50   | 922 |
-===+=======+====+====+======+======+==============
- ¤ |*3:4:9 | 30 | -  | void | void | 10143 » d(9)
-
-Permutation:
-66 » {67,78,86}
-168 » 681 ; 299 » 922
-922 » 86 + (14,14) = 114
-66 + ∑(3,5,7,9,11,13) = 114
-{786} » {7,8,6} (Group-3,-2,-1)
-```
-
-Sesuai dengan tujuan dari [[Route#metode|metode]] di atas maka Diagram Route akan berlaku sebagai interface dari ''[[Diagram#inheritance|Pola Inheritance]]''. Pewarisan ke ''[[Tree#metode|Diagram Tree]]'' dilakukan via [[Route#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#class|Pola Class]]'':  
-
-[[Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>]]  
-
-Class merupakan model yang berisi kumpulan Method dan Property dalam suatu unit untuk suatu tujuan tertentu. Sebagai contoh class manusia memiliki Method: makan, minum, tidur. Sedangkan Property memiliki berat, tinggi, usia.  
-
-Kelas adalah cetak biru atau templat atau set instruksi untuk membangun tipe objek tertentu. Setiap objek dibangun dari sebuah kelas. Kelas seperti resep. Anda tidak bisa makan resep tetapi Anda bisa makan contoh resep yang merupakan hasil dari mengikuti petunjuk resep
-
-Warisan memungkinkan kelas baru untuk menerima — atau mewarisi — properti dan metode kelas yang ada. 
-
-Dalam bagian sebelumnya, Anda mengetahui bahwa objek adalah komponen mandiri yang berisi properti dan metode yang diperlukan untuk membuat tipe data tertentu berguna. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71281110-b27c2f80-238f-11ea-98f3-3b4c4bc180ba.png>|https://ilmuprabowo.wordpress.com/2011/09/12/pemrograman-berbasis-objek-pbo-ke-1-ringkasan-by-ony-prabowo/]]  
 
 
-Anda juga belajar bahwa suatu kelas adalah cetak biru atau templat untuk membangun jenis objek tertentu dan bahwa setiap objek dibangun dari suatu kelas. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71281357-42ba7480-2390-11ea-834f-9ec83f5dfa7c.png>|https://oopcpp.wordpress.com/2017/03/01/data-member-dan-member-function/]]  
-
-Warisan adalah cara untuk mengekspresikan hubungan antara cetak biru (kelas).  
-
-Ini adalah cara untuk mengatakan: Saya ingin membangun objek baru yang mirip dengan yang sudah ada, dan alih-alih membuat kelas baru dari awal, saya ingin referensi kelas yang ada dan hanya menunjukkan apa yang berbeda.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71283063-adb87b00-2391-11ea-9a35-4acf41797b7d.png width=600>|https://docs.bmc.com/docs/remedyforce/201802/en/managing-models-801357235.html]]  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71555314-656a1e80-2a5d-11ea-9955-c2854f0f8409.png width=400>|https://www.parthpatel.net/php-oop-classes-objects/]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71753125-23edcf00-2eb4-11ea-82f4-03cc9b99cb21.gif width=600>|https://github.com/bpmn-io/diagram-js]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71369262-c1a3ed00-25dc-11ea-8fd9-0845528b8f47.png width=600>|https://stackoverflow.com/a/48304561/4058484]]
 
 Sekian.<br><br>
 '''SALAM Sukses!'''<br>
