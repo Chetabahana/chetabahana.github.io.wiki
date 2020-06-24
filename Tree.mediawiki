@@ -155,15 +155,44 @@ graphql(schema, '{ hello }', root).then((response) => {
 ==Metode==
 [[<img src=https://user-images.githubusercontent.com/36441664/71420584-9f77a100-26a8-11ea-9eae-25a596941bb0.png width=800>|https://dev.to/graphqleditor/how-to-visualize-your-graphql-schema-3hk3]]
 
-===Proses===
 [[<img src=https://user-images.githubusercontent.com/36441664/71418137-8288a100-269b-11ea-9ae6-8f8ec127af8b.png width=500>|https://medium.com/open-graphql/graphql-schema-stitching-in-action-with-apollo-eba04f250588]]
 
-====Scope====
 [[<img src=https://user-images.githubusercontent.com/36441664/71418867-6686fe80-269f-11ea-81b2-2442291cebc0.png width=500>|https://www.slideshare.net/ValentinBuryakov/graphql-usage]]
 
+===Proses===
+[[https://user-images.githubusercontent.com/36441664/83331568-3d5b4180-a2c1-11ea-953f-0177bbc1674b.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/83331569-3e8c6e80-a2c1-11ea-90cb-bd65e4fb632b.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/83331570-3f250500-a2c1-11ea-8ce7-b21452633e19.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png]]
+====Scope====
+
+[[https://user-images.githubusercontent.com/36441664/83331573-40eec880-a2c1-11ea-8144-63e2e1239404.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83331575-421ff580-a2c1-11ea-8276-de3551f6fd62.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83331577-43512280-a2c1-11ea-84aa-4b32c07d079f.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83331578-44824f80-a2c1-11ea-9494-cb9065cf0479.gif]]
+
 ====Extend====
-* [[From Taxonomies and Schemas to Knowledge Graphs.pdf|https://github.com/chetabahana/chetabahana.github.io/files/3998649/From.Taxonomies.and.Schemas.to.Knowledge.Graphs.pdf]]
-* [[API Mashup: Combining APIs using GraphQL Schema Stitching|https://noti.st/rwessling/RTxqqA/slides]]
+
+[[https://user-images.githubusercontent.com/36441664/83331596-52d06b80-a2c1-11ea-9de2-8ce179d34db5.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83331588-4ba95d80-a2c1-11ea-9353-4558b901af9c.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/83331590-4d732100-a2c1-11ea-9e72-2e918d23399b.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83331597-54019880-a2c1-11ea-869b-767a6cda8ae5.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/83331591-4ea44e00-a2c1-11ea-9efb-094ea2aa7277.png]]
+
+===Synergi===
+
+* [[GraphQL on Cloud Functions for Firebase|https://codeburst.io/graphql-on-cloud-functions-for-firebase-153fe7b02ea5]]  
+* [[Google Gets Serious About Managing APIs|https://www.programmableweb.com/news/google-gets-serious-about-managing-apis-hosted-google-cloud-platform/brief/2016/09/06]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png width=600>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Delivery#tampilkan-produk-unggulan]]
 
@@ -171,16 +200,14 @@ Saat ini [[GraphQL-API-v4|GitHub API]] sudah beralih dari yang sebelumnya bertum
 
 <br>[[<img src=https://raw.githubusercontent.com/chetabahana/chetabahana.github.io/master/images/google/gcp_cheat_sheet.png width=600>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki#kenapa-google-cloud]]
 
-===Synergi===
-
-* [[GraphQL on Cloud Functions for Firebase|https://codeburst.io/graphql-on-cloud-functions-for-firebase-153fe7b02ea5]]  
-* [[Google Gets Serious About Managing APIs|https://www.programmableweb.com/news/google-gets-serious-about-managing-apis-hosted-google-cloud-platform/brief/2016/09/06]]
-
 Pada bagian ini kita akan bahas tentang detil [[Tree#pewarisan|pewarisan]] dari Diagram Tree berikut dengan [[Tree#instantiation|instantiation]] dan [[Tree#implementasi|implementasinya]].  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69289855-8191c900-0c30-11ea-80c0-5c7c8141a027.png>|https://github.com/chetabahana/skema/pull/44]]
 
 ====Simetri====
+
+* [[From Taxonomies and Schemas to Knowledge Graphs.pdf|https://github.com/chetabahana/chetabahana.github.io/files/3998649/From.Taxonomies.and.Schemas.to.Knowledge.Graphs.pdf]]
+* [[API Mashup: Combining APIs using GraphQL Schema Stitching|https://noti.st/rwessling/RTxqqA/slides]]
 
 Selain menyediakan fungsionalitas aplikasi, metode memastikan bahwa data objek digunakan dengan tepat dengan menjalankan pemeriksaan untuk tipe data tertentu yang digunakan.  
 
@@ -226,6 +253,8 @@ Pada dasarnya, teknik ini berfungsi seperti ''check and recheck'' membantu untuk
 [[https://user-images.githubusercontent.com/36441664/83331599-55cb5c00-a2c1-11ea-833e-b14dd79b5f2d.jpg]]
 
 Penggunaan konsep ini dimungkinkan karena Diagram Tree dapat digunakan bukan hanya menguji output namun juga input dengan cara [[Tree#query|query]] input dari hasil output. Ini akan berguna untuk mengembangkan implementasi dari ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada struktur dari <code>class</code> induk. 
+
+[[https://user-images.githubusercontent.com/36441664/83331594-5106a800-a2c1-11ea-8d58-61d93a23d73c.png]]
 
 Contoh konkretnya adalah bilamana ''[[Channel#skema|skema jaring laba laba]]'' juga diterapkan pada ''[[Sequence#identifikasi|Diagram Sequence]]'', dimana jika Anda ingin mendapatkan akurasi dari turunan <code>Object1</code> maka Anda akan perlu terlebih dahulu membangun ''[[Diagram#piramida|piramida data]]'' pada <code>Object2</code> agar dapat difungsikan sebagai ''Hidden Data''.
 
