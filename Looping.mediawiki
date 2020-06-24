@@ -224,6 +224,39 @@ Salah saru contoh analisa keterkaitan antar data menggunakan [[R-Studio|https://
 
 ===Perpautan===
 ====Penghubungan====
+[[Diagram#piramida|Piramida data]] disusun [[Grammar#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
+
+Path: [[_feeds/section/skema/grammar|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/grammar]]
+```js
+├── tier.md
+├── controller.md
+├── viewer.md
+├── model.md
+├── tier/
+│   ├── tier1.md
+│   ├── tier2.md
+│   └── tier3.md
+├── controller/
+│   ├── controller1.md
+│   ├── controller2.md
+│   ├── controller3.md
+│   ├── controller4.md
+├── viewer/
+│   ├── viewer1.md
+│   ├── viewer2.md
+│   ├── viewer3.md
+│   ├── viewer4.md
+│   ├── viewer5.md
+│   └── viewer6.md
+├── model/
+│   ├── model1.md
+│   ├── model2.md
+│   ├── model3.md
+│   └── model4.md
+│   ├── model5.md
+│   └── model6.md
+└── tree.md
+```
 
 ====Penyambungan====
 
