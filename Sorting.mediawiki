@@ -296,13 +296,131 @@ Permutation:
 ===Perpautan===
 [[https://user-images.githubusercontent.com/36441664/83518516-ba2a2d80-a504-11ea-9de0-99c75ba82ba4.png]]
 
-====Penghubungan====
+
 [[https://user-images.githubusercontent.com/36441664/83518546-c615ef80-a504-11ea-9baf-778dbb7d687c.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/83518548-c6ae8600-a504-11ea-8a9f-efddcc2895c4.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/83518543-c44c2c00-a504-11ea-92b7-0ede70065d4c.jpg]]
 
+====Penghubungan====
+
+Method dan Property untuk [[Sequence#class|setiap class]] disusun [[Sequence#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
+
+Path: [[_feeds/section/skema/sequence|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]]
+```js
+├── title.md
+├── method.md
+├── property.md
+├── method/
+│   ├── method1.md
+│   ├── method2.md
+│   ├── method3.md
+│   ├── method4.md
+│   ├── method5.md
+│   └── method6.md
+└──property/
+    ├── property1.md
+    ├── property2.md
+    ├── property3.md
+    ├── property4.md
+    ├── property5.md
+    └── property6.md
+```
+Untuk membangun ''[[Sequence#piramida-data|piramida data]]'' maka [[output feed.json|https://chetabahana.github.io/feed.json]] dari [[Sequence#collections|collections]] disetel seperti ini:
+
+```json
+    "weight": 2,
+    "title": "Sequence",
+    "category": "skema",
+    "items": [
+        {
+            "weight": 1,
+            "title": "Title",
+            "items": []
+        },
+        {
+            "weight": 2,
+            "title": "Property",
+            "items": [
+                {
+                    "weight": 1,
+                    "title": "Property1",
+                    "label": "Buka Toko",
+                    "items": []
+                },
+                {
+                    "weight": 2,
+                    "title": "Property2",
+                    "label": "Stok Barang",
+                    "items": []
+                },
+                {
+                    "weight": 3,
+                    "title": "Property3",
+                    "label": "Merchant Center",
+                    "items": []
+                },
+                {
+                    "weight": 4,
+                    "title": "Property4",
+                    "label": "Peluang Terbaik",
+                    "items": []
+                },
+                {
+                    "weight": 5,
+                    "title": "Property5",
+                    "label": "Portfolio",
+                    "items": []
+                },
+                {
+                    "weight": 6,
+                    "title": "Property6",
+                    "label": "Network",
+                    "items": []
+                }
+            ]
+        },
+        {
+            "weight": 3,
+            "title": "Method",
+            "category": null,
+            "items": [
+                {
+                    "weight": 1,
+                    "title": "Method1",
+                    "items": []
+                },
+                {
+                    "weight": 2,
+                    "title": "Method2",
+                    "items": []
+                },
+                {
+                    "weight": 3,
+                    "title": "Method3",
+                   "items": []
+                },
+                {
+                    "weight": 4,
+                    "title": "Method4",
+                    "items": []
+                },
+                {
+                    "weight": 5,
+                    "title": "Method5",
+                    "items": []
+                },
+                {
+                    "weight": 6,
+                    "title": "Method6",
+                    "items": []
+                }
+            ]
+        }
+    ]
+},
+```
 ====Penyambungan====
 Sesuai ''[[Sequence#pola|pola]]'' maka [[Flowchart#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/sequence/actions]] dari [[Sequence#instance|instance]] yang [[Sequence#model|dimodelkan]] pada [[Artifacts|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/sequence.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=2]] dari [[diagram|https://chetabahana.github.io/sequence]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/sequence]] di [[Sequence#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Sequence.js]] dengan [[konfigurasi|https://github.com/chetabahana/sequence/blob/gh-pages/package.json]] berikut:
 
