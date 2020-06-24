@@ -341,7 +341,6 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/85039102-9415b600-b1b1-11ea-842b-260aab07a179.jpg]]
 
-====Pengulangan====
 [[https://user-images.githubusercontent.com/36441664/85039142-9f68e180-b1b1-11ea-8e89-c6a399e869fa.jpg]]
 
 [[]]
@@ -354,7 +353,6 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/85039083-8e1fd500-b1b1-11ea-84c4-2cb8de055675.jpg]]
 
-====Penyampaian====
 [[https://user-images.githubusercontent.com/36441664/85039177-a98ae000-b1b1-11ea-9bec-cc70678dd224.jpg]]
 
 [[]]
@@ -367,6 +365,7 @@ __TOC__
 
 [[]]
 
+====Pengulangan====
 [[https://user-images.githubusercontent.com/36441664/85039327-cb846280-b1b1-11ea-8946-aacf8326a071.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/85039308-c7584500-b1b1-11ea-9fd9-e7965c3e4e83.jpg]]
@@ -379,7 +378,8 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/84902433-04033e00-b0d7-11ea-8bf8-756d505814af.jpg]]
 
-===Perpautan===
+====Penyampaian====
+
 [[https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif]]
 
 [[https://user-images.githubusercontent.com/36441664/84902344-eafa8d00-b0d6-11ea-893b-592f24425e82.png]]
@@ -392,8 +392,7 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/85039348-d0491680-b1b1-11ea-80ed-515d2356062f.jpg]]
 
-====Penghubungan====
-
+===Perpautan===
 [[https://user-images.githubusercontent.com/36441664/84902195-ad95ff80-b0d6-11ea-9c6f-6771897df0af.jpg]]
 
 [[]]
@@ -406,7 +405,45 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/85039514-071f2c80-b1b2-11ea-86dd-8e3b27dc0957.jpg]]
 
-====Penyambungan====
+[[<img src=https://user-images.githubusercontent.com/36441664/71642381-f569cb80-2cdc-11ea-8645-47c6a8a6d2a0.png width=500>|http://www.tonymarston.co.uk/php-mysql/infrastructure.html]]  
+
+====Penghubungan====
+[[Diagram#piramida|Piramida data]] disusun [[Channel#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
+
+Path: [[_feeds/section/skema/channel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel]]
+```js
+├── lexer.md
+├── parser.md
+├── syntax.md
+├── lexer/
+│   ├── lexer1.md
+│   ├── lexer2.md
+│   ├── lexer3.md
+│   ├── lexer4.md
+│   ├── lexer5.md
+│   ├── lexer6.md
+│   ├── lexer7.md
+│   └── lexer8.md
+├── parser/
+│   ├── parser1.md
+│   ├── parser2.md
+│   ├── parser3.md
+│   ├── parser4.md
+│   ├── parser5.md
+│   ├── parser6.md
+│   ├── parser7.md
+│   └── parser8.md
+├── syntax/
+│   ├── syntax1.md
+│   ├── syntax2.md
+│   ├── syntax3.md
+│   ├── syntax4.md
+│   ├── syntax5.md
+│   ├── syntax6.md
+│   ├── syntax7.md
+│   └── syntax8.md
+└── tree.md
+```====Penyambungan====
 Sesuai ''[[Channel#pola|pola]]'' maka [[Grammar#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/channel/actions]] dari [[Channel#Instantiate|instance]] yang [[Channel#model|dimodelkan]] pada [[Model|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/channel.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=4]] dari [[diagram|https://chetabahana.github.io/channel/]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel]] di [[Channel#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Channel.js]] dengan [[konfigurasi|https://github.com/chetabahana/channel/blob/gh-pages/package.json]] berikut:
 
 <table>
