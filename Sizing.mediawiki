@@ -323,9 +323,30 @@ Dengan demikian pola ini tak lain adalah transformasi dari pola ''[[Program#baga
 
 [[https://user-images.githubusercontent.com/36441664/83335861-c7af9f80-a2d9-11ea-8af2-debe5e8c0019.png]]
 
-====Penghubungan====
 [[https://user-images.githubusercontent.com/36441664/83336007-b5823100-a2da-11ea-9d69-99a2f02a8ddf.jpg]]
 
+====Penghubungan====
+```
+Alur X
+      +-----+-----+-----+-----+-----+-----+-----+
+      |  19 |  17 |  12 |  11 |  19 |  18 |  43 | 139
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  19 |  38 |  36 |  31 |  30 |  38 |  37 |  62 |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  17 |  36 |  34 |  29 |  38 |  36 |  35 |  60 |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  12 |  31 |  29 |  24 |  23 |  31 |  30 |  55 |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  11 |  30 |  28 |  23 |  22 |  30 |  29 |  54 |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  19 |  38 |  36 |  31 |  30 |  38 |  37 |  62 |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  18 |  37 |  35 |  30 |  29 |  37 |  36 |  61 |
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  43 |  62 |  60 |  55 |  54 |  62 |  61 |  86 |
++-----+-----+-----+-----+-----+-----+-----+-----+
+  139
+```
 ====Penyambungan====
 Sesuai ''[[Flowchart#pola|pola]]'' maka [[Tree#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/flowchart/actions]] dari [[Flowchart#metode|instance]] yang [[Flowchart#model|dimodelkan]] pada [[Attribute|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/flowchart.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=1]] dari [[diagram|https://chetabahana.github.io/flowchart]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/flowchart]] di [[Flowchart#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Flowchart.js]] dengan [[konfigurasi|https://github.com/chetabahana/flowchart/blob/gh-pages/package.json]] berikut:
 
