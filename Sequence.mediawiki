@@ -136,24 +136,17 @@ Sampai disini kita sudah menentukan metoda untuk kunci kedua yaitu '''''[[248]]'
 
 [[18|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
 
-====Scope====
 [[19|<img src=https://user-images.githubusercontent.com/36441664/83051971-e400d180-a078-11ea-944f-34dd721e1892.jpg width=400>]]
 
-====Extend====
 [[61|<img src=https://user-images.githubusercontent.com/36441664/83051673-88364880-a078-11ea-91bd-8c832e23f690.png width=600>]]
 
-===Synergy===
-
 [[Diagram|<img src=https://user-images.githubusercontent.com/36441664/83151459-cbe78b80-a126-11ea-838c-91a28800c44d.jpg width=600>]]
-
-====Simetri====
 
 [[https://user-images.githubusercontent.com/36441664/83151489-d4d85d00-a126-11ea-8f4f-d18adfb0fc91.gif]]
 
 [[https://user-images.githubusercontent.com/36441664/83151452-ca1dc800-a126-11ea-96f8-f3aeb865ba8b.jpg]]
 
-====Typical====
-===Matriks===
+====Scope====
 
 [[https://user-images.githubusercontent.com/36441664/83151516-db66d480-a126-11ea-9ed4-d47b593c5bad.png]]
 
@@ -161,13 +154,11 @@ Sampai disini kita sudah menentukan metoda untuk kunci kedua yaitu '''''[[248]]'
 
 [[https://user-images.githubusercontent.com/36441664/83274808-78457280-a1f8-11ea-9ae0-2d84de83d19a.png]]
 
-====Layout====
-
 [[Bagan|<img src=https://user-images.githubusercontent.com/36441664/83151519-dc980180-a126-11ea-80db-4d69c39a92a8.png width=600>]]
 
 [[Diagram|<img src=https://user-images.githubusercontent.com/36441664/83151259-8c20a400-a126-11ea-8f93-e366ddb0d1fb.jpg>]]
 
-====Dimensi====
+====Extend====
 Untuk keseragaman dalam urutan proses kita perlu tetapkan dimensi ruang dan waktu. 
 
 Untuk ruang kita pakai sistem metrik ''[[2|dua (2)]]'' dan ''[[3|tiga (3)]]'' dimensi sedangkan untuk waktu kita pakai ''[[7|tujuh (7)]]'' satuan yaitu: tahun, bulan, minggu, hari, jam,  menit dan detik. 
@@ -190,13 +181,14 @@ Untuk keseragaman periode waktu ditampilkan sesuai Standar [[ISO 8601|https://tr
 Senin	Selasa	Rabu	Kamis	Jumat	Sabtu	Minggu
 ```
 
-==Interaksi==
+===Synergy===
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>|http://www.tiem.utk.edu/~gross/c++man/]]
 
-===Internal===
 [[<img src=https://user-images.githubusercontent.com/36441664/71587243-7bf0a280-2b4f-11ea-8884-0183f0d2277d.png width=600>|https://rockstarseo.ca/2018/05/introducing-object-oriented-programming-lynda-com-overview/]]
 
-====Standar====
+====Simetri====
+
 [[<img src=https://user-images.githubusercontent.com/36441664/71371174-e3a06e00-25e2-11ea-9b81-adb19397a687.png width=600>|http://m.simplepie.org/?feed=mattwarren.org%2Fatom.xml]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70515089-516e8380-1b67-11ea-8dc4-8b38048d9f33.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
@@ -205,7 +197,7 @@ Senin	Selasa	Rabu	Kamis	Jumat	Sabtu	Minggu
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71259537-44257600-236b-11ea-828d-846b5b8208e4.png width=600>|https://www.computernetworkingnotes.com/ccna-study-guide/data-encapsulation-and-de-encapsulation-explained.html]]
 
-====Proporsi====
+====Typical====
 Sesuai tujuan dari [[Sequence#metode|metode]] di atas maka Diagram Sequence akan berlaku sebagai interface dari ''[[Diagram#encapsulation|Pola Encapsulasi]]''. Pewarisan ke ''[[Grammar#metode|Diagram Grammar]]'' dilakukan via [[Sequence#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#abstraction|Abstraction]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/67585032-fb8d7a00-f778-11e9-8578-881b6ac7afac.png>|https://chetabahana.github.io/#chetabahana-skema?pad=2]]
@@ -222,7 +214,7 @@ Misalnya, jika seseorang ingin tahu nama saya maka dia tidak bisa langsung menga
 
 Jika seorang pengemudi ingin mempercepat kendaraan maka ada antarmuka (pedal akselerator, roda gigi, dll) untuk tujuan itu.
 
-===Interface===
+===Matriks===
 * [[DOM_events|https://en.wikipedia.org/wiki/DOM_events]]
 * [[Understanding objects, methods, properties, and events|https://docs.microsoft.com/en-us/office/vba/language/concepts/getting-started/understanding-objects-properties-methods-and-events]]
 
@@ -234,7 +226,8 @@ Events merupakan suatu peristiwa adalah tindakan yang dikenali oleh suatu objek,
 
 Events dapat terjadi sebagai akibat dari tindakan pengguna atau kode program, atau mereka dapat dipicu oleh sistem.  Tindakan seperti ini dalam pemrograman disebut dengan ''[[Interaksi|https://en.wikipedia.org/wiki/Interaction]]''.
 
-====Kategori====
+====Layout====
+
 * [[The International Journal on Advances in Life Sciencespdf - published by IARIA (pdf) |https://github.com/chetabahana/chetabahana.github.io/files/3995766/The.International.Journal.on.Advances.in.Life.Sciences.pdf]]
 
 Dalam [[Route#korelasi|ontologi]], Anda dapat menentukan hubungan antara properti, instance, dan kelas.  
@@ -242,7 +235,9 @@ Dalam [[Route#korelasi|ontologi]], Anda dapat menentukan hubungan antara propert
 [[<img src=https://user-images.githubusercontent.com/36441664/71368778-6b827a00-25db-11ea-987d-ccace08fddd9.png width=400>|https://fib-dm.com/ontology-class-and-data-model-entity-hierarchy/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71263455-7c7d8200-2374-11ea-8400-4565ff0641d4.png width=500>|https://link.springer.com/chapter/10.1007/978-3-319-72886-5_1]]
-====Parameter====
+
+====Dimensi====
+
 * [[Interaction diagram|https://www.uml-diagrams.org/uml-25-diagrams.html#interaction-diagram]]
 
 [[Diagram interaksi|https://en.wikipedia.org/wiki/Unified_Modeling_Language#Interaction_diagrams]], adalah salah satu jenis dari [[diagram UML|https://en.wikipedia.org/wiki/Unified_Modeling_Language]], yang menekankan [[Sequence#identifikasi|aliran kontrol]] dan data di antara hal-hal dalam sistem yang ''[[Sequence#model|dimodelkan]]'' untuk suatu ''Interaksi''. Sebagai contoh, diagram urutan menunjukkan bagaimana objek berkomunikasi satu sama lain mengenai urutan pesan.  
@@ -253,15 +248,21 @@ Cara untuk menggunakan pada ''Diagram Interaksi'' adalah dengan membuat ''[[Inst
 
 Pembuatan instance objek ini dalam [[Diagram#metode-oops|OOPs]] disebut ''Instantiate''. Objek instantiated diberi nama dan dibuat menggunakan struktur yang dijelaskan dalam deklarasi Class. 
 
-===Eksternal===
 [[<img src=https://user-images.githubusercontent.com/36441664/70179129-122bd700-1710-11ea-9d07-37ffcf029189.png>|https://medium.com/coderupa/panduan-komplit-asynchronous-programming-pada-javascript-part-2-callback-3a717df6cfdf]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70179160-25d73d80-1710-11ea-9112-160e6480c9c4.png>|https://medium.com/coderupa/panduan-komplit-asynchronous-programming-pada-javascript-part-4-async-await-fc504c344238]]
 
-====Formulasi====
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
 
-
+==Interaksi==
+===Internal===
+====Standar====
+====Proporsi====
+===Interface===
+====Kategori====
+====Parameter====
+===Eksternal===
+====Formulasi====
 
 ====Identifikasi====
 [[Sequence#identifikasi|<img src=https://chetabahana.github.io/images/skema/flowchart.png>]]
