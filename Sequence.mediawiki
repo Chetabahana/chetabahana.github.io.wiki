@@ -255,7 +255,6 @@ Pembuatan instance objek ini dalam [[Diagram#metode-oops|OOPs]] disebut ''Instan
 [[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
 
 ==Interaksi==
-===Internal===
 
 Dari uraian di atas dapat kita lihat bahwa ''[[Program#bagan|formasi-1729]]'' terbagi dalam '''''[[3|tiga (3)]]''''' layar yang berada dalam konfigurasi ''[[Program#pattern|angka batas]]'' yaitu ''[[19|sembilan belas (19)]]''.
 
@@ -272,8 +271,7 @@ Dari uraian di atas dapat kita lihat bahwa ''[[Program#bagan|formasi-1729]]'' te
 
 [[3#skema|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
-
-====Standar====
+===Internal===
 ; Basis Siklus
 
 ```
@@ -311,10 +309,7 @@ Bentuk formasi dasar dari angka kunci ''[[Program#model|139]]'' sampai ke ''[[Pr
 
 ```
 
-====Proporsi====
-===Interface===
-====Kategori====
-
+====Standar====
 ''Rekombinasi'' ini kita akan [[Trace#interpretasi|terapkan]] pada project. 
 
 ```
@@ -346,9 +341,7 @@ Bentuk formasi dasar dari angka kunci ''[[Program#model|139]]'' sampai ke ''[[Pr
     1     2     3     4     5     6     7     8     9
 ```
 
-====Parameter====
-===Eksternal===
-====Formulasi====
+====Proporsi====
 [[Program#assessment|<img src=https://user-images.githubusercontent.com/36441664/72606783-d52f4300-3951-11ea-852b-3d262dd20f10.jpg>]]
 
 ```
@@ -375,6 +368,8 @@ Ini terkait angka ''[[4|empat (4)]]'' dan ''[[7|tujuh (7)]]'' sebagai faktor dar
 [[29#khusu|<img src=https://user-images.githubusercontent.com/36441664/74098991-141b7780-4b51-11ea-94d9-157a200bc6d0.png>]]
 
 Detilnya saya bahas [[29#khusus|terpisah]]
+
+===Interface===
 
 ```
    1     2     3     4     5     6     7     8     9
@@ -421,6 +416,8 @@ Disini kita bisa masukkan ''[[15#eksternal|identitas]]'' untuk (M dan F) dan (C1
 +-----+-----+
 ```
 
+====Kategori====
+
 ''<blockquote><b>The number 3 multiplies itself trough the system as a perfect square.</b>. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a perfect square covering number <b>3</b>).</blockquote>''
 
 ```
@@ -463,6 +460,7 @@ Disini kita bisa masukkan ''[[15#eksternal|identitas]]'' untuk (M dan F) dan (C1
 +-----+-----+
 ```
 
+====Parameter====
 ''<blockquote>5 is the first prime position. <b>It functions as a star in some respects bouncing back and forth across the system counter clockwise</b> (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
 
 ```
@@ -505,6 +503,7 @@ Disini kita bisa masukkan ''[[15#eksternal|identitas]]'' untuk (M dan F) dan (C1
 +-----+-----+
 ```
 
+===Eksternal===
 ''<blockquote><b>The number 4 multiplies itself trough the system as an [[Equilateral Triangles|https://en.wikipedia.org/wiki/Equilateral_triangle)]]</b>. It bounces from position 4, 8, and 12. All multiplies of 4 are found in these positions (Red: illustrated by a triangle covering number <b>4</b>).</blockquote>''
 
 ```
@@ -545,6 +544,9 @@ Disini kita bisa masukkan ''[[15#eksternal|identitas]]'' untuk (M dan F) dan (C1
 |   6 |   6 | 12 (M dan F)
 +-----+-----+
 ```
+
+====Formulasi====
+
 ''<blockquote><b>2 and 10 act as "doubler" alternating between the doubling of prime next to them and across</b> (Red: illustrated by an <b>[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]</b> covering number <b>2</b>).</blockquote>''
 
 ```
@@ -664,7 +666,7 @@ Disini kita bisa masukkan ''[[15#eksternal|identitas]]'' untuk (M dan F) dan (C1
 +-----+-----+
 ```
 
-Hasil akhir
+; Hasil akhir
 
 '''''X<sub>Hexagon</sub>'''''<br>
 '''''X<sub>1,2</sub> = X<sub>1,3</sub>'''''<br>
