@@ -3,6 +3,37 @@ __TOC__
 ==Arsitektur==
 [[Programming|<img src=https://user-images.githubusercontent.com/36441664/84057290-a76e9780-a9e1-11ea-87c5-d4a9de0b72c2.png width=400>]]
 
+===Coding===
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=500>|http://aosd.net/importance-of-modularity-in-programming/]]  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71596301-950a4b00-2b71-11ea-9fd2-a053c40103a1.png>|https://stackoverflow.blog/2017/09/06/incredible-growth-python/]]
+
+===Interface===
+* [[Tool for generating railroad diagram used on json.org|https://stackoverflow.com/a/32602779/4058484]]
+
+Pada bagian ini saya akan contohkan bagaimana program dibuat. Contoh ini adalah salah satu yang dibuat untuk menampilkan ''Bagan Project'' dalam format ''[[json|https://chetabahana.github.io/feed.json]]'' atau  ''[[xml|https://chetabahana.github.io/feed.xml]]''
+
+<br>[[JSON|https://en.wikipedia.org/wiki/JSON]] adalah suatu format yang saat ini semakin banyak digunakan untuk komunikasi data secara online. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70129427-4cb25700-16b1-11ea-8846-13e45715e1ba.png>|https://www.youtube.com/watch?v=-C-JoyNuQJs]]
+
+[[Penemunya|https://en.wikipedia.org/wiki/Douglas_Crockford]] bahkan menyatakan bahwa saat menemukannya secara tidak sengaja, kemudian menuliskan penemuannya itu di website ''[[json.org|https://www.json.org/]]'' dan seterusnya menjadi populer.
+
+Yang sedang saya uraikan disini udah masuk ke dapur projek nya, ini tentang bagaimana menyusun file ''[[Collections|https://jekyllrb.com/docs/collections/]]'' di GitHub supaya bisa disusun dalam [[Format JSON|http://zaa.ch/orderly.js/]] untuk bikin ''Bagan Project''. 
+
+Hasil yang diharapkan akan berupa [[Diagram#piramida|piramida data]] dengan formasi ''[[Diagram#akurasi|akurasi pewarisan]]'' yang memadai untuk [[Program#implementasi|diimplementasikan]] kedalam tujuan yang lebih spesifik.
+
+[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/67816683-560e3980-fadd-11e9-8a30-36901cbceaad.png>]]
+
+Namun karena projek ini di GitHub maka harus dengan menggunakan [[Jekyll/liquid|https://jekyllrb.com/docs/liquid/]]. 
+Itu dua-tiga mingguan saya paranin, nyari cara dan metoda nya kesana kemari akhirnya mentok, ada satu yang mendekati tapi sayangnya pakai [[javascript|https://stackoverflow.com/a/7220510/4058484]]. 
+
+Bikin ''[[pertanyaan online|https://stackoverflow.com/questions/50820724/how-to-get-jekyll-collections-as-json-base-on-weight-using-liquid]]'' pun bahkan sampe 6 (enam) bulan kagak ada satupun yg jawab, mungkin blom ada org berpikiran sampe kesitu.
+
+Jadi saya apa boleh buat, solusi nya ya mesti mikir aja sendiri..
+
+
 ==Konfigurasi==
 [[<img src=https://www.jekyll.com.cn/img/jekylllayoutconcept.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
 
@@ -70,7 +101,7 @@ output
     ]
 }
 ```
-==Pengembangan==
+==Implementasi==
 [[http://fabian-kostadinov.github.io/public/img/2014-11-13-installation-of-jekyll-auth.png]]
 
 
