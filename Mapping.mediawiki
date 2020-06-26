@@ -150,6 +150,16 @@ Secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|ht
 
 [[Bagan#index|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png>|https://github.com/chetabahana]]
+
+[[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
+
+===Struktur===
+
+Dengan demikian formasi ini mendistribusikan ''[[6|enam (6)]]'' bilangan² kedalam ''[[18|delapan belas (18)]]'' posisi sehingga kita dapat sebut sebagai ''[[Track|formasi-618]]''.
+
+[[Attribute#branching|<img src=https://user-images.githubusercontent.com/36441664/81991337-38fd1a80-966b-11ea-9d5b-46b979740134.png>]]
+
 ```
  786 | 102    66   329   289
 -----+-----+-----+-----+-----+
@@ -170,16 +180,63 @@ Secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|ht
 1729 |  1     2     3     4     5     6     7     8     9
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72337420-20004f00-36f5-11ea-9478-e2f203f6e103.png>|https://github.com/chetabahana]]
+Formasi ini bergerak dengan titik awal ''[[Method|formasi-168]]'' pada ''[[60|modulus-60]]'' sebagai poros tengah dan ''[[Attribute|formasi-329]]'' sebagai picu sehingga secara system akan membentuk formasi ''{3,6,9}''.
 
-[[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
+'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
 
-===Struktur===
+```
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3   └── 6    └── 9
 
-Dengan demikian formasi ini mendistribusikan ''[[6|enam (6)]]'' bilangan² kedalam ''[[18|delapan belas (18)]]'' posisi sehingga kita dapat sebut sebagai ''[[Track|formasi-618]]''.
+|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
 
-[[Attribute#branching|<img src=https://user-images.githubusercontent.com/36441664/81991337-38fd1a80-966b-11ea-9d5b-46b979740134.png>]]
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
 
+[[<img src=https://user-images.githubusercontent.com/36441664/68462116-7311dd80-023e-11ea-9e08-1c2338c0d3e7.png>|https://marketleader.github.io/Cloud-Site-API/]]
+
+====Layout====
+
+[[Attribute#eksternal|<img src=https://user-images.githubusercontent.com/36441664/84573783-e67b5f00-adcc-11ea-9ad2-5efbb988a0e3.png width=300>]]
+
+[[Attribute#formulasi|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=500>]]
+
+[[Flowchart#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83151272-904cc180-a126-11ea-8324-18078219b651.jpg width=600>]]
+
+[[Sizing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/81078410-6681ef80-8f18-11ea-923b-0d10fdf937ac.jpg width=700>]]
+
+[[Size#directions|<img src=https://user-images.githubusercontent.com/36441664/85223595-40dc7700-b3ee-11ea-9b7d-a63b5149a06c.png width=800>]]
+
+[[API-v3|<img src=https://user-images.githubusercontent.com/36441664/84574574-7fac7480-add1-11ea-9687-2e04b58d3f0a.png width=800>]]
+
+====Objects====
+
+[[Artifacts#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82737425-31203300-9d5b-11ea-9871-c50cafdd979d.gif width=300>]]
+
+[[Artifacts#formulasi|<img src=https://user-images.githubusercontent.com/36441664/82737446-3ed5b880-9d5b-11ea-99d8-41f67bb1a8df.png width=400>]]
+
+[[Sequence#identifikasi|<img src=hhttps://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=500>]]
+
+[[Sorting#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84945728-cff93e80-b111-11ea-81f7-9cea70c8e6c7.jpg width=600>]]
+
+[[Hooks#directions|<img src=https://user-images.githubusercontent.com/36441664/85230835-12c25b80-b41d-11ea-9061-5487b4b8e6a5.png width=800>]]
+
+[[API-v4|<img src=https://user-images.githubusercontent.com/36441664/85230306-6f237c00-b419-11ea-991d-df774794dd60.jpg width=800>]]
+
+===Interaksi===
 Untuk identifikasi faktor percabangan kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' berikut ini:
 
 ; 7 x 13 x 19 = 1729
@@ -231,62 +288,7 @@ Note:
 Total = 9 pairs {3,6,9}
 ```
 
-Formasi ini bergerak dengan titik awal ''[[Method|formasi-168]]'' pada ''[[60|modulus-60]]'' sebagai poros tengah dan ''[[Attribute|formasi-329]]'' sebagai picu sehingga secara system akan membentuk formasi ''{3,6,9}''.
-
-'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
-
-```
-Modulus:
- 30  «   60  »  90
- |       |       |
-3:29 « 1:6:8 » 28:9
-└── 3   └── 6    └── 9
-
-|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
-
-Note:
-• = Init
-¤ = Terms
-Φ = Mirror
-Δ = Modulus
-```
-
-====Layout====
-[[Attribute#eksternal|<img src=https://user-images.githubusercontent.com/36441664/84573783-e67b5f00-adcc-11ea-9ad2-5efbb988a0e3.png width=300>]]
-
-[[Attribute#formulasi|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=500>]]
-
-[[Flowchart#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83151272-904cc180-a126-11ea-8324-18078219b651.jpg width=600>]]
-
-[[Sizing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/81078410-6681ef80-8f18-11ea-923b-0d10fdf937ac.jpg width=700>]]
-
-[[Size#directions|<img src=https://user-images.githubusercontent.com/36441664/85223595-40dc7700-b3ee-11ea-9b7d-a63b5149a06c.png width=800>]]
-
-[[API-v3|<img src=https://user-images.githubusercontent.com/36441664/84574574-7fac7480-add1-11ea-9687-2e04b58d3f0a.png width=800>]]
-
-====Objects====
-[[Artifacts#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82737425-31203300-9d5b-11ea-9871-c50cafdd979d.gif width=300>]]
-
-[[Artifacts#formulasi|<img src=https://user-images.githubusercontent.com/36441664/82737446-3ed5b880-9d5b-11ea-99d8-41f67bb1a8df.png width=400>]]
-
-[[Sequence#identifikasi|<img src=hhttps://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=500>]]
-
-[[Sorting#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84945728-cff93e80-b111-11ea-81f7-9cea70c8e6c7.jpg width=600>]]
-
-[[Hooks#directions|<img src=https://user-images.githubusercontent.com/36441664/85230835-12c25b80-b41d-11ea-9061-5487b4b8e6a5.png width=800>]]
-
-[[API-v4|<img src=https://user-images.githubusercontent.com/36441664/85230306-6f237c00-b419-11ea-991d-df774794dd60.jpg width=800>]]
-
-===Interaksi===
 [[https://user-images.githubusercontent.com/36441664/69498957-302f5580-0f20-11ea-8f18-2bad9e5475fe.png]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/68462116-7311dd80-023e-11ea-9e08-1c2338c0d3e7.png>|https://marketleader.github.io/Cloud-Site-API/]]
 
 [[https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png]]
 
@@ -370,6 +372,8 @@ Detilnya Anda bisa ikuti di '''''[[Dunia Internet]]''''' dan '''''[[Situs Online
 
 ===Target===
 
+[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png>|https://www.chetabahana.com/]]
+
 '''''X<sub>Hexagon</sub>'''''<br>
 '''''X<sub>1,2</sub> = X<sub>1,3</sub>'''''<br>
 '''''X<sub>4,5,6</sub> = X<sub>7,8,9</sub>'''''
@@ -418,9 +422,6 @@ Detilnya Anda bisa ikuti di '''''[[Dunia Internet]]''''' dan '''''[[Situs Online
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/05/situ_github_project_chetabahana.png>|https://chetabahana.github.io/]]
 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png>|https://www.chetabahana.com/]]
-
 ====Analysis====
 
 [[https://user-images.githubusercontent.com/36441664/82119386-453ac200-97a8-11ea-8dde-3af7628c01ae.gif]]
@@ -430,8 +431,6 @@ Detilnya Anda bisa ikuti di '''''[[Dunia Internet]]''''' dan '''''[[Situs Online
 [[Akun Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png width=600>]]
 
 [[Tree#delivery|<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>]]
-
-[[https://user-images.githubusercontent.com/36441664/72820745-008f9600-3ca2-11ea-986a-471d286689e8.jpg]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72468147-0d7a3880-380f-11ea-80bf-7f0b8d196dc3.png width=800>|https://github.com/MarketLeader/Toko-Chetabahana]]
 
