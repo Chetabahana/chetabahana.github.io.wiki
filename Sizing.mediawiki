@@ -391,7 +391,7 @@ Alur Y
 +-----+-----+-----+-----+-----+-----+-----+
 |  Y3 |   1 |  30 | 200 |   8 |  10 |  40 | 289
 +-----+-----+-----+-----+-----+-----+-----+
-|   1 |   2 |  31 | 201 |   9 |  21 |  41 |
+|   1 |   2 |  31 | 201 |   9 |  11 |  41 |
 +-----+-----+-----+-----+-----+-----+-----+
 |  30 |  31 |  60 | 230 |  38 |  40 |  70 |
 +-----+-----+-----+-----+-----+-----+-----+
@@ -405,28 +405,36 @@ Alur Y
 +-----+-----+-----+-----+-----+-----+-----+
   289
 
+Primes: 31, 41, 21, 11
 ```
 ====Penghubungan====
 ```
       +-----+-----+-----+-----+-----+-----+-----+
    X  |  19 |  17 |  12 |  11 |  19 |  18 |  43 | 139
 +-----+-----+-----+-----+-----+-----+-----+-----+
-|  19 |  38 |  36 |  31 |  30 |  38 |  37 |  62 |
+|  19 |  38 |  36 | {31}|  30 |  38 |  37 |  62 |
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |  17 |  36 |  34 |  29 |  38 |  36 |  35 |  60 |
 +-----+-----+-----+-----+-----+-----+-----+-----+
-|  12 |  31 |  29 |  24 |  23 |  31 |  30 |  55 |
+|  12 | {31}|  29 |  24 |  23 | {31}|  30 |  55 |
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |  11 |  30 |  28 |  23 |  22 |  30 |  29 |  54 |
 +-----+-----+-----+-----+-----+-----+-----+-----+
-|  19 |  38 |  36 |  31 |  30 |  38 |  37 |  62 |
+|  19 |  38 |  36 | {31}|  30 |  38 |  37 |  62 |
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |  18 |  37 |  35 |  30 |  29 |  37 |  36 |  61 |
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |  43 |  62 |  60 |  55 |  54 |  62 |  61 |  86 |
 +-----+-----+-----+-----+-----+-----+-----+-----+
   139
+
+Primes: 31, 37, 29, 23, 61
 ```
+
+Disini dapat Anda lihat bahwa diantara semua bilangan prima hanya angka ''[[31#skema|tigapuluh satu (31)]]'' yang ada pada kedua sumbu. 
+
+
+
 ====Penyambungan====
 Sesuai ''[[Flowchart#pola|pola]]'' maka [[Tree#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/flowchart/actions]] dari [[Flowchart#metode|instance]] yang [[Flowchart#model|dimodelkan]] pada [[Attribute|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/flowchart.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=1]] dari [[diagram|https://chetabahana.github.io/flowchart]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/flowchart]] di [[Flowchart#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Flowchart.js]] dengan [[konfigurasi|https://github.com/chetabahana/flowchart/blob/gh-pages/package.json]] berikut:
 
