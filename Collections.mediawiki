@@ -223,7 +223,7 @@ In 1904 the French mathematician Henri Poincaré asked if the three dimensional 
 
 ----
 
-; [[Birch and Swinnerton-Dyer Conjecture|http://www.claymath.org/millennium-problems/birch-and-swinnerton-dyer-conjecture]]
+; [[Birch and Swinnerton-Dyer (BSD) Conjecture|http://www.claymath.org/millennium-problems/birch-and-swinnerton-dyer-conjecture]]
 Supported by much experimental evidence, this conjecture relates the number of points on an elliptic curve mod p to the rank of the group of rational points. Elliptic curves, defined by cubic equations in two variables, are fundamental mathematical objects that arise in many areas: Wiles' proof of the Fermat Conjecture, factorization of numbers into primes, and cryptography, to name three.
 
 ; [[Hodge Conjecture|http://www.claymath.org/millennium-problems/hodge-conjecture]]
@@ -276,8 +276,6 @@ If it is easy to check that a solution to a problem is correct, is it also easy 
 
 [[Implementasi#penyelarasan|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg>]]
 
-; Pengelompokan
-
 Seperti dijelaskan di awal ''Collections (kumpulan)'' memiliki arti dalam kelas nomina atau kata benda sehingga dapat menyatakan nama seseorang, tempat, atau semua benda dan segala yang dibendakan.
 
 <br>Salah ''satu (1)'' dari ''tujuh (7)'' kasus ini sudah dipecahkan. Dengan demikian ada ''enam (6)'' masalah lain yang belum dapat dipecahkan. 
@@ -299,6 +297,7 @@ Kantor berita Interfax mewawancarai Perelman yang mengatakan bahwa ia yakin peng
 Perelman mengatakan kepada Interfax ia menganggap kontribusinya untuk memecahkan Konjektur Poincare tidak lebih besar dari matematikawan Universitas Columbia, [[Richard Hamilton|https://en.wikipedia.org/wiki/Richard_S._Hamilton]].
 
 ==Artifacts==
+
 [[Conjecture (konjektur)|https://id.wikipedia.org/wiki/Konjektur]] adalah sebuah proposisi yang dipradugakan sebagai hal yang nyata, benar, atau asli, sebagian besarnya didasarkan pada landasan yang tidak konklusif (tanpa kesimpulan). [[Karl Popper|https://id.m.wikipedia.org/wiki/Karl_Popper]] merintis penggunaan istilah "konjektur" di dalam filsafat ilmu.
 
 Kebetulan semua kasus yang diberi nama dengan istilah ''konjektur'' adalah proyeksi atau perhitungan terhadap suatu bentuk. Hal ini dikenal dengan istilah: ''geometri''.
@@ -307,8 +306,17 @@ Kebetulan semua kasus yang diberi nama dengan istilah ''konjektur'' adalah proye
 
 [[https://user-images.githubusercontent.com/36441664/84094223-83817500-aa26-11ea-8af9-e14ffb3a118b.png]]
 
+; Pengelompokan
+
 Berdasarkan hal ini saya membagi kasus dalam ''tiga (3)'' kelompok yaitu: (1). [[Collections#geometri|geometri]], (2). [[Collections#mekanika|mekanika]], dan (3). [[Collections#algoritma|algoritma]]. 
 
+```
+Sifat Objeck           | Statis                             | Dinamis
+-----------------------+------------------------------------+------------------------
+Geometri (Berbentuk)   | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) 
+Mekanika (Wujud+Gaya)  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes Equation
+Algorotma (Non Wujud)  | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan) 
+```
 Karena salah satu dari kasusnya sudah dipecahkan maka saya tempatkan geometri sebagai urutan pertama. 
 
 ===Geometri===
