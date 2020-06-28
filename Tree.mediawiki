@@ -284,6 +284,14 @@ Oleh karenanya maka seperti halnya diagram lain pola ini ''[[Tree#identifikasi|i
 
 [[https://user-images.githubusercontent.com/36441664/83331878-a55e5780-a2c2-11ea-87de-1af329720069.png]]
 
+Formasi ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)'' ini diterapkan pada konfigurasi pemaparan dengan batas ''(1). '''[[Programming#implementasi|Programming]]''', (2). '''[[Implementasi#pengembangan|Implementasi]]''' dan (3). '''[[Mapping#penelusuran|Mapping]]''''':
+
+; d(43,71,114) = d(7,8,6) » 786
+
+[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/84376116-c4d27a00-ac0a-11ea-8c3d-fbe3a08eab02.jpg>]]
+
+Untuk mencapai konfigurasi ini Anda akan lihat jika beberapa halaman mengalami banyak revisi, diantaranya seperti ''[[programming]]'' yang bahkan mencapai ribuan kali revisi. 
+
 ==Interaksi==
 
 * [[Object-oriented JavaScript for beginners|https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/Object-oriented_JS]]
@@ -596,25 +604,18 @@ Cyclic:
 ...and this pattern repeats to INFINITY!
 ```
 
+Dengan demikian ''[[Program#bagan|formasi-1729]]'' ini adalah sebuah '''''formasi cyclic''''' yang dapat meregenerasi formasi persis seperti dirinya sendiri pada setiap unit cabang atau node nya. 
+
 Sifat ini tidak hanya terjadi pada angka² turunan dari ''[[Program#bagan|formasi-1729]]'' namun juga terjadi pada angka dari penjumlahan dari angka turunan ''{1234567}'' yaitu ''[[28|duapuluh delapan (28)]]'':
 
 ; ∑(1234567): 28 › 139
 
-Selanjutnya kita akan bahas lebih detail tentang pasangan angka ini.
+Dengan ''formasi cyclic'' ini kita akan terus terapkan pada pohon dari turunan² yang didapat pada sesi ''[[Home|SKEMA KERJA]]'' sebagaimana halnya pada pemetaan ([[mapping]]) dari [[bagan]] dan [[diagram]] struktur project:<br><br>
 
-Skema ini saya terapkan pada pemetaan ([[mapping]]) dari [[bagan]] dan [[diagram]] struktur project:
 * akun [[personal|user]] bergerak mulai dari ''[[dunia internet]]'' dan ''[[situs online]]'' sampai ke ''[[programming]]''
 * akun [[organisasi]] mulai dari ''[[project online]]'' sampai ke setiap repository yang terkait.
 
-Formasi ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)'' ini diterapkan pada konfigurasi pemaparan dengan batas ''(1). '''[[Programming#implementasi|Programming]]''', (2). '''[[Implementasi#pengembangan|Implementasi]]''' dan (3). '''[[Mapping#penelusuran|Mapping]]''''':
-
-; d(43,71,114) = d(7,8,6) » 786
-
-[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/84376116-c4d27a00-ac0a-11ea-8c3d-fbe3a08eab02.jpg>]]
-
-Dengan demikian ''[[Program#bagan|formasi-1729]]'' ini adalah sebuah '''''formasi cyclic''''' yang dapat meregenerasi formasi persis seperti dirinya sendiri pada setiap unit cabang atau node nya. 
-
-Untuk mencapai konfigurasi ini Anda akan lihat jika beberapa halaman mengalami banyak revisi, diantaranya seperti ''[[programming]]'' yang bahkan mencapai ribuan kali revisi. 
+Hal ini akan dilakukan sampai ke tahap dimana kita akan tahu metode seperti apa sebenarnya harus ditempuh untuk mendapatkan solusi, ini akan menjawab ''dua (2)'' kasus sekaligus yaitu ''[[Hipotesa Riemann|https://github.com/chetabahana/trace/wiki]]'' dan ''[[Masalah P vs NP|https://github.com/chetabahana/track/wiki]]''.<br><br>
 
 Sekian.<br><br>
 '''SALAM Sukses!'''<br>
