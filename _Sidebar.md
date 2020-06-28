@@ -16,7 +16,7 @@ You are on the **[wiki](https://github.com/chetabahana/chetabahana.github.io/wik
 * [Google Trends API](https://github.com/MarketLeader/Google-Trends-API/wiki)
 * [Optimasi Chetabahana](https://github.com/MarketLeader/Toko-Chetabahana/wiki)
 
-### Daftar Isi
+### [Daftar Isi](Collections#content)
 * [[Beranda|Home]]
 * [[Dunia Internet]]
     * [[Situs Online]]
