@@ -1212,6 +1212,8 @@ Sequence:
                          |
 ```
 
+; Transpose 17
+
 ''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
 
 Seharusnya: 
@@ -1234,6 +1236,8 @@ Seharusnya:
                          |       √
 ```
 
+; Transpose 13
+
 ''<blockquote>The number <b>3</b> multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a [[perfect square|https://en.wikipedia.org/wiki/Quadrilateral]] covering number <b>3</b>).</blockquote>''
 
 ```
@@ -1252,6 +1256,8 @@ Seharusnya:
                          |            √
 ```
 
+; Transpose 11
+
 ''<blockquote><b>11</b> is the top left prime position it cascades out to the left and circles back around the system (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]])</blockquote>''
 
 ```
@@ -1259,9 +1265,9 @@ Seharusnya:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |  5 |  7 | 11 |    |    | 19 | 17 | 12 |    |    |    |    |
 +----+----+----+----+----+----+----+----+----+----+----+----+
-                  |      |                11
-                  |                   ^
-                  └─ ─ ─ ─ ─ ─  ─ ─┘
+             |      |                     11
+             |                             ^
+             └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─┘
 
                          |  1    2    3    4    5    6   7
 +----+----+----+----+----+----+----+----+----+----+----+----+
@@ -1278,9 +1284,9 @@ Seharusnya:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |  5 |  7 |    |    |    | 19 | 17 | 12 | 11 |    |    |    |
 +----+----+----+----+----+----+----+----+----+----+----+----+
-                  |      |                     19
-                  |                   ^
-                  └─ ─ ─ ─ ─ ─   ─ ─┘
+                         |  |                  19
+                            |                   ^
+                            └─ ─ ─ ─ ─ ─ ─ ─ ─┘
 
                          |  1    2    3    4    5    6   7
 +----+----+----+----+----+----+----+----+----+----+----+----+
@@ -1289,6 +1295,8 @@ Seharusnya:
                          |                      √
 ```
 
+; Transpose 7
+
 ''<blockquote><b>7</b> is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]]).</blockquote>''
 
 ```
@@ -1296,16 +1304,18 @@ Seharusnya:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |  5 |  7 |    |    |    | 19 | 17 | 12 | 11 | 19 |    |    |
 +----+----+----+----+----+----+----+----+----+----+----+----+
-                  |      |                          18
-                  |                   ^
-                  └─ ─ ─ ─ ─ ─   ─ ─┘
+        |      |                                   11+7
+        |                                            ^
+        └─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─┘
 
                          |  1    2    3    4    5    6   7
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |  5 |    |    |    |    | 19 | 17 | 12 | 11 | 19 | 18 |    |
 +----+----+----+----+----+----+----+----+----+----+----+----+
-                         |            √
+                         |                           √
 ```
+
+; Transpose 5
 
 ''<blockquote><b>5</b> is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
 
@@ -1314,19 +1324,29 @@ Seharusnya:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |  5 |    |    |    |    | 19 | 17 |    |    |    |    |    |
 +----+----+----+----+----+----+----+----+----+----+----+----+
-                  |      |                               43
-                  |                   ^
-                  └─ ─ ─ ─ ─ ─   ─ ─┘
-
-                         |  1    2    3    4    5    6   7
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |    |    |    |    | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-                         |                                √
+   |                     |                              18+5 ?
+   |                                                      ^
+   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
 ```
 
 ''<blockquote>Exception to the prime position occur when prime interact with each other. The first exception (25) to the prime position is when 5 multiplies by itself or is squared. The second exception (35) is 5 interracting with 7.
 </blockquote>''
+
+```
+                         |  1    2    3    4    5    6    7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |    |    |    |    | 19 | 17 |    |    |    |    |    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+   |                     |                              18+5²
+   |                                                      ^
+   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
+
+                         |  1    2    3    4    5    6   7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|    |    |    |    |    | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |                                √
+```
 
 ====Identifikasi====
 Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] dari Diagram Flowchart berikut dengan [[Flowchart#instantiation|instantiation]] dan [[Flowchart#implementasi|implementasinya]]. 
