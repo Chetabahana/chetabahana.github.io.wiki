@@ -18,23 +18,9 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 ===Model===
 Dalam project ini digunakan untuk analisa [[Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[Diagram#object|Object]]'' yang merupakan perwujudan ''[[Diagram#class|Class]]'' via ''[[Diagram#metode-oops|Metode OOP]]''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70067834-7ae85600-1621-11ea-91a4-aac4ed3f3e6a.png>|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
-
-Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#encapsulation|Encapsulasi]]''.  
+[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/chetabahana/flowchart/wiki]]
 
 ====Scope====
-
-Sederhananya, enkapsulasi adalah tentang menyembunyikan kompleksitas. Anda tidak perlu mengetahui detail internal untuk menggunakan objek.  
-
-[[Diagram#encapsulation|<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>]]  
-
-Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Misalnya, Anda tidak perlu memahami cara kerja mesin pembakaran internal bertenaga bensin untuk mengendarai mobil. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71259813-d9c10580-236b-11ea-8c8b-ab70df8f329b.png>|http://chowdpa.blogspot.com/2016/04/object-oriented-programming-oop-in-java_17.html]]
-
-Dengan ekstensi, Anda harus dapat mengendarai mobil yang menggunakan sumber bahan bakar lain atau motor listrik tanpa mengetahui bagaimana masing-masing bekerja
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png>|https://www.softwaretestinghelp.com/encapsulation-in-cpp/]]
 
 ====Extend====
 
@@ -790,6 +776,19 @@ Permutation:
 ```
 ====Modulus====
 
+Pewarisan ke ''[[Sequence#metode|Diagram Sequence]]'' dilakukan via [[Flowchart#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#encapsulation|Encapsulasi]]''.  
+
+Sederhananya, enkapsulasi adalah tentang menyembunyikan kompleksitas. Anda tidak perlu mengetahui detail internal untuk menggunakan objek.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/chetabahana/sequence/wiki]]  
+
+Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Misalnya, Anda tidak perlu memahami cara kerja mesin pembakaran internal bertenaga bensin untuk mengendarai mobil. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71259813-d9c10580-236b-11ea-8c8b-ab70df8f329b.png>|http://chowdpa.blogspot.com/2016/04/object-oriented-programming-oop-in-java_17.html]]
+
+Dengan ekstensi, Anda harus dapat mengendarai mobil yang menggunakan sumber bahan bakar lain atau motor listrik tanpa mengetahui bagaimana masing-masing bekerja
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png>|https://www.softwaretestinghelp.com/encapsulation-in-cpp/]]
 
 ===Matriks===
 
