@@ -37,7 +37,7 @@ Pewarisan ini akan digunakan sebagai interface dari ''[[Channel#metode|Diagram C
 
 Ketika mengenkapsulasi maka implementasi ke ''[[Sequence|Diagram Sequence]]'' hanya menunjukkan urutan dan definisi dari [[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]], berarti konsep nya adalah menyembunyikan detail.  
 
-[[Diagram#abstraction|<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>]]  
+[[<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>|https://github.com/chetabahana/grammar/wiki]]  
 
 Untuk mengatur [[Grammar#identifikasi|identifikasi]] dari proses penelusuran tersebut maka berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Grammar ini dilakukan [[Grammar#konfigurasi|konfigurasi]] terhadap instance dari ''[[Diagram#abstraction|Pola Abstraction]]''. 
 
@@ -433,7 +433,7 @@ Pada bagian ini kita akan bahas tentang detil [[Grammar#pewarisan|pewarisan]] da
 * [[What is polymorphism in Javascript?|https://stackoverflow.com/a/40816947/4058484]]
 Sesuai [[Grammar#metode|metode]] di atas maka Diagram Grammar akan berlaku sebagai interface dari ''[[Diagram#polymorphism|Pola Abstraction]]''. Pewarisan ke ''[[Channel|Diagram Channel]]'' dilakukan via [[Grammar#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#polymorphism|Pola Polymorphism]]'':  
 
-[[Diagram#polymorphism|<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png>|https://github.com/chetabahana/channel/wiki]]
 
 Polymorphism dapat berarti banyak bentuk, yaitu kita dapat menimpa (override) suatu method, yang berasal dari parent class (super class) dimana object tersebut diturunkan, sehingga memiliki kelakuan yang berbeda. 
 
