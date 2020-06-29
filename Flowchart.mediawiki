@@ -1191,6 +1191,29 @@ Transformasi
                          |
 ```
 
+''<blockquote>1 or 13 is rather the top right prime position it mirrors 11, cascading out to the right and back around the system.</blockquote>''
+
+Seharusnya: 
+
+''<blockquote><b>1 or 19 is the top right prime position it mirrors 11</b>, cascading out to the right and back around the system.</blockquote>''
+
+```
+                         |  1    2    3    4    5    6    7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 |    |    |    |    |    |    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                       | |       
+                       |         ^
+                       └─ ─  ─ ─┘
+
+                         |  1    2    3    4    5    6   7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 |    | 19 | 17 |    |    |    |    |    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |       √
+```
+
+
 ====Identifikasi====
 Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] dari Diagram Flowchart berikut dengan [[Flowchart#instantiation|instantiation]] dan [[Flowchart#implementasi|implementasinya]]. 
 
