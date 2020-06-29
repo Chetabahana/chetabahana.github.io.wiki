@@ -41,7 +41,7 @@ Dalam [[ontologi|https://id.wikipedia.org/wiki/Ontologi]], Anda dapat menentukan
 
 Seperti dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Diagram#polymorphism|Pola Polymorphism]]'' pada ''[[Channel#metode|Diagram Channel]]''. Untuk mengatur [[Route#identifikasi|identifikasi]] berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Route ini dilakukan [[Route#konfigurasi|konfigurasi]] terhadap instance dari ''[[Diagram#inheritance|Pola Inheritance]]''. 
 
-[[Diagram#inheritance|<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>|https://github.com/chetabahana/route/wiki/]]
 
 Sesuai uraian pada topik ''[[Channel#pewarisan|Diagram Channel]]'', tujuan sebenarnya dari inheritance  Anda mungkin perlu untuk menggunakan kembali atau  mendapatkan fungsi dari satu kelas atau objek bila Anda memiliki situasi lain yang serupa.
 
@@ -92,7 +92,7 @@ Menggunakan pewarisan untuk membuat hierarki ini sering kali membuat kode lebih 
 ===Synergi===
 Sesuai dengan tujuan dari [[Route#metode|metode]] di atas maka Diagram Route akan berlaku sebagai interface dari ''[[Diagram#inheritance|Pola Inheritance]]''. Pewarisan ke ''[[Tree#metode|Diagram Tree]]'' dilakukan via [[Route#identifikasi|identifikasi]] berdasarkan pola ''[[Diagram#class|Pola Class]]'':  
 
-[[Diagram#class|<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>]]  
+[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png>|https://github.com/chetabahana/tree/wiki/]]  
 
 Class merupakan model yang berisi kumpulan Method dan Property dalam suatu unit untuk suatu tujuan tertentu. Sebagai contoh class manusia memiliki Method: makan, minum, tidur. Sedangkan Property memiliki berat, tinggi, usia.  
 
