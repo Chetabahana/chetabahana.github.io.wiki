@@ -1169,6 +1169,28 @@ Keistimewaan angka 139 menurut [[wikipedia|https://en.m.wikipedia.org/wiki/139_(
 ===Eksternal===
 
 ====Formulasi====
+
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+```
+
+Horizontal
+```
++----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 |
++----+----+----+----+----+----+
+```
+
+Transformasi 
+```
+                         |  1    2   3     4    5    6   7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 |    |    |    |    |    |    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |
+```
+
 ====Identifikasi====
 Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] dari Diagram Flowchart berikut dengan [[Flowchart#instantiation|instantiation]] dan [[Flowchart#implementasi|implementasinya]]. 
 
