@@ -117,6 +117,8 @@ Permutations:
 
 ; 66 + ∑(3,5,7,9,11,13) = 114
 
+Persamaaan berikut diambil dengan dari uraian tentang ''[[Sizing#perpautan|formasi-139]]'' dimana tahap pertama urutan formasi adalah penggabungan angka ''[[12#skema|duabelas (12)]]'' dan ''[[19#skema|sembilanbelas (19)]]'' ke ''[[31#skema|tigapuluh satu (31)]]''
+
 ```json
 +-----+-----+-----+-----+
 |  3  |  4  |  6  |  6  | 19
@@ -145,7 +147,7 @@ Permutation:
 46 = 77 - (12,19) = (17,11,18)
 139 = (12,19) + (17,11,18) + (19,43)
 
-Rotating Sequence (19,17,18,11):
+Rotating Sequence of 77 = (12,19,17,18,11):
 (12,19) » 13, 16, 18, 21, 23, 25, 28, 30 « {31}
 (31,17) » 32, 34, 36, 38, 40, 42, 45, 47 « {48}
 (48,18) » 49, 51, 53, 55, 57, 59, 61, 63, 65 « {66}
