@@ -41,7 +41,7 @@ Bentuk ''lam-alif'' ini akan berlaku sebagai bentuk [[Mapping#penelusuran|formas
 
 Berikut pola dari formasi sistem yang dimaksud: 
 
-```
+```json
 +-----+-----+-----+-----+-----+-----+-----+-----+
 | 102 |   - |   - |   - |   - |   - |   - |  37 | 139
 +-----+-----+-----+-----+-----+-----+-----+-----+
@@ -53,7 +53,7 @@ Berikut pola dari formasi sistem yang dimaksud:
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |   - |   - |   - |   - |   - |   - |  50 | 107 | 157
 +-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  31 |   8 |  50 |  31 |   8 |   - | 592 | 786
+|  66 |  31 |   8 |  50 |  31 |   8 |   - |{592}| 786
 +-----+-----+-----+-----+-----+-----+-----+-----+
   168 |  31   208    90 |  31   208    50 | 943 | 1729
 
@@ -69,7 +69,7 @@ Pada pola ''lam-alif'' ini angka ''[[9#skema|sembilan (۹)]]'' berada di posisi 
 
 [[Program#eksternal|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
 
-Pada siklusnya angka ini akan bertransformasi di angka ''592'' membentuk kembali sistem prime 5' dan 3':
+Pada siklusnya angka ini akan bertransformasi di angka ''592'' (lihat tabulasi di atas) lemudian membentuk kembali sistem prime 5' dan 3' untuk proses berikutnya:
 
 ; 592 » 5' | 9<sup>½</sup> = 5' & 3'
 
