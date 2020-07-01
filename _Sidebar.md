@@ -3,7 +3,7 @@ You are on the **[wiki](https://github.com/chetabahana/chetabahana.github.io/wik
       
 [![Chetabahana Project](https://chetabahana.github.io/logo.png)](https://chetabahana.github.io/)    
 
-## [Navigasi](Mapping#penelusuran)
+## [Mapping](Mapping#penelusuran)
 * [Site](https://chetabahana.github.io)
 * [Project](https://github.com/MarketLeader)
 * [Pratinjau](https://marketleader.github.io/)
