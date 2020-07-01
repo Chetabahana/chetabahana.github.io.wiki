@@ -63,14 +63,14 @@ Dari prosesnya maka selain angka ''[[7#skema|tujuh (7)]]'', ''[[13#skema|tigabel
 
 [[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
-```
+```json
 Sequence of Permutations:
-1st step: 21 & 7 » (2,1) & 7 = 37 = 12th prime
-2nd step: 13 & 36 » 13 & (3,6) = 139 = 34th prime
-3rd step: 25 & 11 & 13 » 2 & (1,3) & (5,3) = 248 
-4th step: 51 & 19 » (5,1) & 19 = 619 = 114th prime
-5th step: 25 & 66 » 2 & (6,2) & 5 = 285 = 19 x 15 » 1+5=6
-6th step: (25,6) & (66,15) » 15 & (66|31) = 157 (terminated) 
+1st step: 21 & 7 » (2,1) & 7 = {37} = 12th prime
+2nd step: 13 & 36 » 13 & (3,6) = {139< = 34th prime
+3rd step: 25 & 11 & 13 » 2 & (1,3) & (5,3) = {248}
+4th step: 51 & 19 » (5,1) & 19 = 619 = {114}th prime
+5th step: 25 & 66 » 2 & (6,2) & 5 = {285} = 19 x 15 » 1+5=6
+6th step: (25,6) & (66,15) » 15 & (66|31) = {157} (terminated) 
 ```
 ===Form===
 ====Frame====
