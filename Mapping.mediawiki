@@ -827,10 +827,6 @@ Selanjutnya kita dekatkan angka²nya agar penjumlahan kedua sumbu cocok.
 ; Alur Y
 : ∑Y<sub>1</sub> = 168: 60+2=62<br>∑Y<sub>2</sub> = 231: 1+30=31
 
-demikian seterusnya sehingga semua kotak terisi.
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]]
-
 Hasil akhirnya adalah berupa ''[[3#skema|tiga (3)]]'' struktur hexagonal terletak baik di bidang datar, vertikal maupun diagonal. Ini adalah [[struktur dasar|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]] dari ''[[Program#bagan|formasi-1729]]''.
 
 ; 786 - 592 = 194 = 19 & 4 » 786
@@ -858,6 +854,8 @@ Permutations:
 66 + (31,8,50,31,8) = 78 + (50+66) » 786
 168+618=786, 786+157=943, 786+786+157=1729
 ```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]]
 
 Dengan menerapkan [[Mapping#faktorisasi|skema]] ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran dari ''[[Track|formasi-786]]'', berikut cara kerja tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
 
