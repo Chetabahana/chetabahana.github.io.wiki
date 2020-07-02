@@ -760,47 +760,10 @@ Y: 1729
 
 Angka² ini berada dalam bagan ''hexagonal'' terpusat sehingga perlu kita atur agar didapatkan urutan pemetaan dari ''formasi-168'' via ''formasi-618'' ke ''formasi-943''.
 
-[[19|<img src=https://user-images.githubusercontent.com/36441664/72317750-cedc6500-36cc-11ea-9b91-7c3399c47595.png width=250>]]
+[[https://user-images.githubusercontent.com/36441664/80712364-1a037200-8b1c-11ea-8c7c-44b3e4c4ae6f.png]]
 
 Sekarang kita buat kotak untuk sumbu X dan Y.
 # Angka² X,Y diatur secara horizontal dan vertikal.
-# Untuk mudahnya kita belum sertakan angka ''[[Track|786]]'' dan ''[[Trace|157]]''
-
-```
-Alur X
-+-----+-----+-----+-----+-----+-----+-----+
-|  19 |  17 |  12 |  11 |  19 |  18 |  43 | 139
-+-----+-----+-----+-----+-----+-----+-----+
-|  19 |   1 |  12 |  48 |  48 |  60 |  60 | 248
-+-----+-----+-----+-----+-----+-----+-----+
-|   6 |  48 |  60 |  -  |  -  |  -  |  -  | 114
-+-----+-----+-----+-----+-----+-----+-----+
-|   6 |  48 |  60 |   6 |  48 |  60 |  57 | 285
-+-----+-----+-----+-----+-----+-----+-----+
-
-Alur Y
-+-----+-----+-----+
-|   2 |   1 |   1 |
-+-----+-----+-----+
-|  60 |  30 |  30 |
-+-----+-----+-----+
-|  40 | 200 | 200 |
-+-----+-----+-----+
-|   1 |   8 |   8 |
-+-----+-----+-----+
-|  30 |  40 |  10 |
-+-----+-----+-----+
-|  30 |  50 |  40 |
-+-----+-----+-----+
-|   5 |   - |   - |
-+-----+-----+-----+
-  168   329   289
-```
-
-[[https://user-images.githubusercontent.com/36441664/80712364-1a037200-8b1c-11ea-8c7c-44b3e4c4ae6f.png]]
-
-Kemudian kita sertakan angka ''[[Track|786]]'' dan ''[[Trace|157]]'', agar sama baris dan kolom.
-# Angka² X,Y diatur mendekati formasi ''[[Artifacts#proses|2-4-8]]''
 # Untuk mudahnya kita belum cocokkan jumlah angkanya
 
 ```
@@ -836,55 +799,6 @@ Alur Y|             Hexagon               |
 +-----+-----+-----+-----+-----+-----+-----+-----+-----
   168 | 231    48    50 | 231    58     ? | 943 | 1729
 
-```
-
-[[https://user-images.githubusercontent.com/36441664/72778253-f68e7880-3c4a-11ea-9718-facca8a582aa.jpg]]
-
-Selanjutnya kita dekatkan angka²nya agar penjumlahan kedua sumbu cocok.
-# Alur X secara horizontal, alur Y secara vertikal.
-# Alur X bisa dijumlahkan acak, alur Y harus berurut.
-
-; Alur X
-: ∑X<sub>1</sub> = 139: 19+12=31, 19+43=62<br>∑X<sub>2</sub> = 248: 12+28=40
-
-; Alur Y
-: ∑Y<sub>1</sub> = 168: 60+2=62<br>∑Y<sub>2</sub> = 231: 1+30=31
-
-demikian seterusnya sehingga didapatkan:<br><br>
-
-```
-Alur X
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  62 |  31 |   - |   - |   - |   - |   - |  46 | 139
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  40 |   - |   - |   - |   - |   8 |   - | 200 | 248
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |   - |  48 |   - |   - |   - |   - |   - | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - | 231 |   - |   - |  54 | 285
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   ? |   ? |   ? |   ? |   ? |   ? |   ? |   ? | 786
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   ? |   ? |   ? |   ? |   ? |   ? |   ? |   ? | 157
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 | 231    48    50 | 231   258   786 | 157 | 1729
-
-Alur Y
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  62 |  31 |   - |   - |   - |   - |   ? |   ? | 139
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  40 |   - | 200 |   - |   - |   - |   ? |   ? | 248
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |   - |  48 |   - |   - |   - |   ? |   ? | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - | 231 |   - |   ? |   ? | 285
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |  50 |   - |  18 |   ? |   ? | 786
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |  40 |   ? |   ? | 157
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   248    50 | 231    58     ? | 943 | 1729
-
 Permutations:
 5 1 102 37 139 
 7 10 137 248 387
@@ -901,9 +815,21 @@ Permutations:
 3 + 5 + 7 + 9 + 11 + 13 = 48
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]]
+[[https://user-images.githubusercontent.com/36441664/72778253-f68e7880-3c4a-11ea-9718-facca8a582aa.jpg]]
 
-Kemudian kita geserkan angka²nya sehingga semua kotak terisi.
+Selanjutnya kita dekatkan angka²nya agar penjumlahan kedua sumbu cocok.
+# Alur X secara horizontal, alur Y secara vertikal.
+# Alur X bisa dijumlahkan acak, alur Y harus berurut.
+
+; Alur X
+: ∑X<sub>1</sub> = 139: 19+12=31, 19+43=62<br>∑X<sub>2</sub> = 248: 12+28=40
+
+; Alur Y
+: ∑Y<sub>1</sub> = 168: 60+2=62<br>∑Y<sub>2</sub> = 231: 1+30=31
+
+demikian seterusnya sehingga semua kotak terisi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]]
 
 ====Faktorisasi====
 
