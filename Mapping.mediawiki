@@ -762,6 +762,12 @@ Angka² ini berada dalam bagan ''hexagonal'' terpusat sehingga perlu kita atur a
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]]
 
+Dengan menerapkan [[Mapping#faktorisasi|skema]] ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran dari ''[[Track|formasi-786]]'', berikut cara kerja tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
+
+[[Programming#penampilan|<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>]]
+
+====Faktorisasi====
+
 Sekarang kita buat kotak untuk sumbu X dan Y.
 # Angka² X,Y diatur secara horizontal dan vertikal.
 # Untuk mudahnya kita belum cocokkan jumlah angkanya
@@ -815,8 +821,6 @@ Permutations:
 3 + 5 + 7 + 9 + 11 + 13 = 48
 ```
 
-====Faktorisasi====
-
 Selanjutnya kita dekatkan angka²nya agar penjumlahan kedua sumbu cocok.
 # Alur X secara horizontal, alur Y secara vertikal.
 # Alur X bisa dijumlahkan acak, alur Y harus berurut.
@@ -855,15 +859,9 @@ Permutations:
 168+618=786, 786+157=943, 786+786+157=1729
 ```
 
-Dengan menerapkan [[Mapping#faktorisasi|skema]] ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran dari ''[[Track|formasi-786]]'', berikut cara kerja tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
-
-[[Programming#penampilan|<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>]]
-
-Setiap angka merepresentasikan proses pemetaan antar baris dan kolom. 
+Setiap angka merepresentasikan proses pemetaan antar baris dan kolom. Dengan demikian bisa ditelusuri secara detilnya bisa kita ikuti pada halaman² yang muncul seperti gambar berikut di bawah ini.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69798579-26e60780-1204-11ea-8607-24eb711a297a.png>|https://github.com/chetabahana/route/wiki]]
-
-Detilnya bisa Anda ikuti pada halaman² berikut di bawah ini.
 
 ====Penelusuran====
 
@@ -882,7 +880,9 @@ Sesuai uraian di atas berikut ini [[Program#konfigurasi|konfigurasi pemetaan]] d
 <tr align="center"><th colspan="2">[[Mapping#interaksi|Sum]]</th><th>[[Mapping#internal|168]]</th><th>[[<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=50>|https://github.com/MarketLeader]]</th><th>[[Mapping#skema|31]]</th><th>[[Mapping#delivery|208]]</th><th>[[Mapping#korelasi|90]]</th><th>[[Mapping#struktur|31]]</th><th>[[Mapping#weights|208]]</th><th>[[Mapping#branches|50]]</th><th>[[<img src=https://user-images.githubusercontent.com/36441664/82021995-12b09c80-96b6-11ea-9ac2-c264992998f6.gif>|https://www.chetabahana.com/]]</th><th>[[Mapping#eksternal|943]]</th><th>'''''[[Program#bagan|1729]]'''''</th></tr>
 </table>
 
-Dapat Anda lihat bahwa angka kunci formasi ini ada pada ''[[2|dua (2)]]'' angka yaitu ''[[1|satu (1)]]'' dan ''[[7|tujuh (7)]]'' yang berujung di angka ''[[29|duapuluh sembilan (29)]]'' dengan angka dasar sama dengan dua. Jika digabung akan muncul angka ''1729'' sebagai formasi sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]''.
+Dapat Anda lihat bahwa ujung formasi ini ada akan muncul turunan yang persis sama formasi sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]'' identik seperti halnya regenerasi pada ''Sistem-DNA''.
+
+Disini kita akan dapat melakukan penelusuran kembali ke arah yang lebih dalam dengan metode yang sama.
 
 <blockquote><b>''[[Program#mapping|If you knew the magnificence of 1729 you would have a key to the universe.]]''</b></blockquote>
 
