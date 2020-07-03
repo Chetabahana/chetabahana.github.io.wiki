@@ -55,7 +55,7 @@ Pada formasi projek kita ini angka dua (2) bermula dari angka ''[[102#pola|serat
 
 Hubungan bilateral angka ''[[2|dua (2)]]'' dan ''[[9|sembilan (9)]]'' ini akan kita uraikan dengan permutasi ganda dari angka ''[[43|empatpuluh tiga (43)]]'' ke ''[[86|delapanpuluh enam (86)]]'' sesuai tabel berikut:
 
-```
+```json
 329
 |
 2,3 (6,7)
@@ -79,7 +79,7 @@ Hubungan bilateral angka ''[[2|dua (2)]]'' dan ''[[9|sembilan (9)]]'' ini akan k
 ---+-----+-----+-----+-----+                 |     |
  8 | 30  | 254 | 284 | 538 |-----------------      |
 ---+-----+-----+-----+-----+                       |
- 9 | 1   | 285 | 286 | 571 |-----------------------
+ 9 | 1   | 285 | 286 |{571}|-----------------------
 ===+=====+=====+=====+=====+
 45 | 277 |     |     |     |
 ---+-----+-----+-----+-----+
@@ -89,6 +89,11 @@ Permutation:
 143 = d(8), 286 = d(7)
 10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
 ```
+
+Pola sebaran ini mirip dengan pola dari ''[[Branching|Dugaan Riemann]]'' yang sudah di publikasikan sejak lama yaitu tahun 1859. Jadi bukan suatu hal yang baru.
+
+[[Branching|<img src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png width=600>]]
+
 ====Umum====
 
 Angka yang akan lahir dari proses angka ''dua (2)'' ini adalah '''''571''''' yang merupakan angka ''[[5#pola|lima (5)]]'' dengan ''[[71#pola|tujuhpuluh satu (71)]]'' yang menempel kepadanya. 
