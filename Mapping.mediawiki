@@ -431,7 +431,7 @@ Angka ''[[102#pola|seratus dua (102)]]'' merupakan solusi titik singggung antara
 
 [[https://user-images.githubusercontent.com/36441664/86430033-6a18d380-bd1b-11ea-8ce1-7e6479dec848.png]]
 
-''Formasi-7'' adalah transformasi dari ''[[3#pola|tiga (3)]]'' pasang bilangan prima kembar yang semuanya yang berjumlah ''[[6#pola|enam (6)]]'' ke ''tujuh (7)'' alokasi. 
+''Formasi-7'' adalah transformasi dari ''[[3#pola|tiga (3)]]'' pasang bilangan prima kembar yang semuanya berjumlah ''[[6#pola|enam (6)]]'' ke ''tujuh (7)'' alokasi dari [[Program#bagan|formasi sistem]]. 
 
 ; 62 + 40 = 102
 
@@ -458,7 +458,7 @@ Permutation:
 139 = 102 + 37
 ```
 
-Demikian juga halnya dengan ''Formasi-19'' dimana kedua angka 102 dan 66 berada pada ''tujuh (7)'' posisi awal dari 19 alokasi:
+Demikian juga halnya dengan ''Formasi-19'' dimana kedua angka ''102 dan 66'' berada pada ''tujuh (7)'' posisi awal dari 19 alokasi:
 
 ; 2 + 60 + 40 = 102, 1 + 30 + 30 +5 = 66
 
@@ -873,9 +873,9 @@ Hasil akhirnya adalah berupa ''[[3#skema|tiga (3)]]'' struktur dengan formasi he
 
 ; 786 - 592 = 194 = 19 & 4 » 786
 
-```
+```json
 +-----+-----+-----+-----+-----+-----+-----+-----+
-| 102 |   - |   - |   - |   - |   - |   - |  37 | 139
+|{102}|   - |   - |   - |   - |   - |   - |  37 | 139
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |   - |   - | 200 |   - |   - |   - |   - |  48 | 248
 +-----+-----+-----+-----+-----+-----+-----+-----+
@@ -887,7 +887,7 @@ Hasil akhirnya adalah berupa ''[[3#skema|tiga (3)]]'' struktur dengan formasi he
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |  66 |  31 |   8 |  50 |  31 |   8 |   - | 592 | 786
 +-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208    90 |  31   208    50 | 943 | 1729
+  168 |  31   208    90 |  31   208    50 | 943 | {1729}
 
 Permutations:
 102 + 200 + 40 + 200 + 50 = 592
