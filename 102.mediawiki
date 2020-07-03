@@ -406,7 +406,7 @@ Step-5
 Step-6
 
 ```json
-{3'}: 1 - - - 5 - - - (refill) » 3' and 5'
+{3'}: 1 - - - - - - - (refill) » 3' and 5'
 +-----+-----+-----+-----+
 |  3  |  4  |  6  |  6  | 19
 +-----+-----+-----+-----+
@@ -424,6 +424,8 @@ Step-6
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
    1     2     3     4     5     6     7     8     9
 ```
+
+Sampai tahap ini modal kita yaitu angka 102 sudah habis bahan. Semua angka sudah masuk tersisa hanya angka 1 saja. Tugas harus lanjut. Apa yang harus dilakukan? 
 
 ====Outline====
 ```json
