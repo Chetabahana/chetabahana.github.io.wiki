@@ -224,8 +224,31 @@ Dari sini kita dapat lihat bahwa angka 2 dan 10 yang bergerak dalam tarik menari
 
 ''<blockquote><b>2</b> and <b>10</b> act as '''doubler''' alternating between the doubling of prime next to them and across (Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>).</blockquote>''
 
-Itu pula sebabnya angka ''[[102#pola|seratus dua (102)]]'' adalah satu²nya solusi. 
+Itu pula sebabnya angka ''[[102#pola|seratus dua (102)]]'' adalah satu²nya solusi dalam memulai proses. 
 
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+|{102}|   - |   - |   - |   - |   - |   - |  37 | 139
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - |  48 | 248
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |  40 |   - |   - |   - |  74 | 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - |  85 | 285
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  31 |   8 |  50 |  31 |   8 |   - | 592 | 786
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208    90 |  31   208    50 | 943 | 1729
+
+Permutations:
+102 + 200 + 40 + 200 + 50 = 592
+943 - 592 = 351, 786 - 592 = 194
+31 + 208 + 90 + 31 + 208 + 50 = 618
+66 + (31,8,50,31,8) = 78 + (50+66) » 786
+168+618=786, 786+157=943, 786+786+157=1729
+```
 ===Form===
 
 ====Frame====
