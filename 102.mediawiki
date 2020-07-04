@@ -18,8 +18,6 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 102|https://e
 * Simak untuk ''[[keistimewaan² lainnya|https://primes.utm.edu/curios/page.php/102.html]]''.
 </blockquote>
 
-===Pola===
-
 Pada [[Mapping#penelusuran|konfigurasi sistem]] angka ''[[102#skema|102]]'' ini akan berlaku sebagai input membentuk ''formasi-168'' dan ''formasi-618'' ke ''formasi-786'' dan ''formasi-943'' ke formasi sistem yaitu ''formasi-1729''.
 
 ```json
@@ -45,6 +43,7 @@ Permutations:
 66 + (31,8,50,31,8) = 78 + (50+66) » 786
 168+618=786, 786+157=943, 786+786+157=1729
 ```
+
 Karena berlaku sebagai input maka konfigurasi angka ini harus memenuhi sistem prime 5' dan 3' seperti yang berlaku pada ''Sistem-DNA''.
 
 [[Program#struktur|<img src=https://user-images.githubusercontent.com/36441664/81074442-33892d00-8f13-11ea-88d0-cd2c86635050.png>]]
@@ -63,6 +62,8 @@ Karenanya dapat kita bagi dalam dua (2) grup agar cocok sebagai picu awal sistem
 
 * 5': lima (5) bilangan awal yaitu '''''1,2,3,4,5''''' di grup pertama dan 
 * 3': tiga (3) bilangan sisanya '''''6,7,8''''' di grup kedua:
+
+===Pola===
 
 ```
 ---+-----+-----
@@ -91,8 +92,6 @@ Permutations:
 
 Dengan demikian formasi ini cocok digunakan untuk memulai proses berikutnya. 
 
-====Umum====
-
 Berikutnya kita telusuri karakter dasar dari ''[[102#skema|angka 102]]'' berdasarkan angka yang membangunnya yaitu ''[[10#pola|sepuluh (10)]]'' dan ''[[2#skema|dua (2)]]'':
 
 ; 102 = 10 & 2
@@ -105,23 +104,16 @@ Jika kita masukkan ke Translasi Google hasilnya seperti ini:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86316047-024c8500-bc56-11ea-953e-93b74296bdb1.jpg width=300>|https://translate.google.com/#view=home&op=translate&sl=auto&tl=en&text=2%20and%2010%20act%20as%20doubler%20alternating%20between%20the%20doubling%20of%20prime%20next%20to%20them%20and%20across]]
 
+====Umum====
+
 Pada ''Sistem-DNA'' penggandaan secara bergantian ini ini bisa ditunjukan dengan gambar berikut:
-
-[[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/86260490-8f0c2a00-bbe7-11ea-95e3-9dde2214710f.png width=400>]]
-
-====Khusus====
 
 [[https://user-images.githubusercontent.com/36441664/86260486-8ddafd00-bbe7-11ea-94d7-03103a92f19a.gif]]
 
 [[https://user-images.githubusercontent.com/36441664/86317862-adf7d400-bc5a-11ea-8bc2-661fa932d8cf.gif]]
 
-[[https://user-images.githubusercontent.com/36441664/86317854-ac2e1080-bc5a-11ea-84d4-e90c85d9fb49.png]]
+[[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
 
-[[https://user-images.githubusercontent.com/36441664/86260483-8d426680-bbe7-11ea-85a9-c34e1ee5d2e5.gif]]
-
-===Form===
 ```json
 +-----+-----+-----+-----+
 |     |     |     |     | 19
@@ -140,7 +132,8 @@ Pada ''Sistem-DNA'' penggandaan secara bergantian ini ini bisa ditunjukan dengan
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
    1     2     3     4     5     6     7     8     9
 ```
-====Frame====
+
+====Khusus====
 
 ; Step-1
 
@@ -429,7 +422,8 @@ Step-6
 
 Sampai tahap ini modal kita yaitu angka 102 sudah habis bahan. Semua angka sudah masuk tersisa hanya angka 1 saja. Tugas harus lanjut. Apa yang harus dilakukan? 
 
-====Outline====
+===Form===
+
 ```json
                         |  1    2    3    4    5    6    7
 +----+----+----+----+----+----+----+----+----+----+----+----+
@@ -522,7 +516,8 @@ Coba saja tadinya dua 2 kita ini terikat dibelakang angka ''[[10#pola|sepuluh (1
 
 Sekarang sistem menempatkan ''[[2#pola|dua (2)]]'' kita didepan dengan modal besar berupa sepasang kembar [[86#pola|delapanpuluh enam (86)]] yang masih fresh. ''Tugas besar menunggu di depan mata!''
 
-===Node===
+====Frame====
+
 [[https://user-images.githubusercontent.com/36441664/72778253-f68e7880-3c4a-11ea-9718-facca8a582aa.jpg]]
 
 Step-1
@@ -591,9 +586,15 @@ Note:
 ====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
 ```
 
+[[#|<img src=https://user-images.githubusercontent.com/36441664/86260490-8f0c2a00-bbe7-11ea-95e3-9dde2214710f.png width=800>]]
+
 [[https://user-images.githubusercontent.com/36441664/86317857-ad5f3d80-bc5a-11ea-9b79-2584bf576096.jpg]]
 
-====Shape====
+[[https://user-images.githubusercontent.com/36441664/86317854-ac2e1080-bc5a-11ea-84d4-e90c85d9fb49.png]]
+
+[[https://user-images.githubusercontent.com/36441664/86260483-8d426680-bbe7-11ea-85a9-c34e1ee5d2e5.gif]]
+
+====Outline====
 
 ```
 ---+-----+-----
@@ -629,6 +630,8 @@ Note:
 ====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
 ```
 
+===Node===
+====Shape====
 ====Profile====
 
 ; Step-11
