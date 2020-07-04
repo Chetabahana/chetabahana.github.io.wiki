@@ -224,6 +224,9 @@ Sekarang kita bahas lebih detil pengaruh vektor 71 pada angka dua dan tiga ini. 
 Dapat dilihat bahwa tiga (3) ambil posisi pada angka 13, 18, 25, 42 dan berhenti di angka 45 selanjutnya hanya angka dua (2) yang punya kendali sampai 77.
 
 ```
+2' and 3' » 13 to 45, Δ = 32
+2' » 13 to 77, Δ = 64
+
 3': 13,18,25,42
 Δ = 5,7,17
 Φ = 2,10
@@ -264,9 +267,6 @@ Permutations:
 Selanjutnya perhatikan total angka 45 dan 277 pada [[2#pola|tabel pola]] di atas. Ini juga menunjukan pengaruh angka dua (2) dan tiga (3). Berikut tabulasinya dalam sistem ''[[30#pola|tigapuluh (30)]]''
 
 ```json
-2' and 3' » 13 to 45, Δ = 32
-2' » 13 to 77, Δ = 64
-
 ----+-----+-----+-----+-----+
  786| 1,2 |  2  | 2,3 | 3,4 | 19
 ----+-----+-----+-----+-----+
