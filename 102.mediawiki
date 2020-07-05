@@ -541,6 +541,44 @@ Sekarang sistem menempatkan ''[[2#pola|dua (2)]]'' kita didepan dengan modal bes
 
 ==Konsep==
 
+```
+---+-----+-----
+ 1 | 1   | 5
+---+-----+-----
+ 2 | 6   | 8
+---+-----+-----
+```
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/86260490-8f0c2a00-bbe7-11ea-95e3-9dde2214710f.png width=300>]]
+
+[[https://user-images.githubusercontent.com/36441664/86260483-8d426680-bbe7-11ea-85a9-c34e1ee5d2e5.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/86317854-ac2e1080-bc5a-11ea-84d4-e90c85d9fb49.png]]
+
+===Logics===
+
+[[https://user-images.githubusercontent.com/36441664/86535032-9d1fba80-bf07-11ea-8b6a-eaaf9f437f42.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/86535030-9bee8d80-bf07-11ea-8deb-36ea5ff8f97b.jpg]]
+
+Berikut ini digambarkan tentang cara pemotongan enzim lebih detil. Metoda yang umum dipakai adalah dengan membedakan enzim memakai huruf alfabet.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/86317857-ad5f3d80-bc5a-11ea-9b79-2584bf576096.jpg width=800>]]
+
+Menurut saya cara huruf alfabet dalam pembagian enzim ini akan sulit untuk mendeteksi struktur bilangan yang terkandung dalam setiap enzim. Misal seperti gambar ini:
+
+[[https://user-images.githubusercontent.com/36441664/83655725-eb7c2980-a5e8-11ea-918c-d192e4dcafbb.png]]
+
+atau seperti ini:
+
+[[https://user-images.githubusercontent.com/36441664/83518091-383a0480-a504-11ea-8279-7fe971b66524.png]]
+
+Jadi jenis enzim bisa dibedakan dengan hurif alfabet, namun beaar kecilnya itu lain. Jadi struktur bilangan juga akan beda walaupun enzim nya sama. 
+
+Oleh karenanya kita pakai alfabet dalam cara metodenya saja sedangkan untuk pengisian kita lakukan dengan tetap memakai angka².
+
+====Basis====
+
 [[https://user-images.githubusercontent.com/36441664/72778253-f68e7880-3c4a-11ea-9718-facca8a582aa.jpg]]
 
 Step-1
@@ -608,28 +646,7 @@ Note:
 ====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
 ```
 
-===Logics===
-
-```
----+-----+-----
- 1 | 1   | 5
----+-----+-----
- 2 | 6   | 8
----+-----+-----
-```
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/86260490-8f0c2a00-bbe7-11ea-95e3-9dde2214710f.png width=300>]]
-
-[[https://user-images.githubusercontent.com/36441664/86260483-8d426680-bbe7-11ea-85a9-c34e1ee5d2e5.gif]]
-
-[[https://user-images.githubusercontent.com/36441664/86317854-ac2e1080-bc5a-11ea-84d4-e90c85d9fb49.png]]
-
-====Basis====
-
-[[https://user-images.githubusercontent.com/36441664/86535032-9d1fba80-bf07-11ea-8b6a-eaaf9f437f42.jpg]]
-
-[[https://user-images.githubusercontent.com/36441664/86535030-9bee8d80-bf07-11ea-8deb-36ea5ff8f97b.jpg]]
-
+====Theory====
 
 ```json
                         |  1    2    3    4    5    6    7
@@ -678,24 +695,6 @@ Note:
  10 |  6  |*1:4:9 |  1  |  30 | 200 |  8  |  10 |  40 |  -  |  -  | 289 |
 ====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
 ```
-
-====Theory====
-
-Berikut ini digambarkan tentang cara pemotongan enzim lebih detil. Metoda yang umum dipakai adalah dengan membedakan enzim memakai huruf alfabet.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/86317857-ad5f3d80-bc5a-11ea-9b79-2584bf576096.jpg width=800>]]
-
-Menurut saya cara huruf alfabet dalam pembagian enzim ini akan sulit untuk mendeteksi struktur bilangan yang terkandung dalam setiap enzim. Misal seperti gambar ini:
-
-[[https://user-images.githubusercontent.com/36441664/83655725-eb7c2980-a5e8-11ea-918c-d192e4dcafbb.png]]
-
-atau seperti ini:
-
-[[https://user-images.githubusercontent.com/36441664/83518091-383a0480-a504-11ea-8279-7fe971b66524.png]]
-
-Jadi jenis enzim bisa dibedakan dengan hurif alfabet, namun beaar kecilnya itu lain. Jadi struktur bilangan juga akan beda walaupun enzim nya sama. 
-
-Oleh karenanya kita pakai alfabet dalam cara metodenya saja sedangkan untuk pengisian kita lakukan dengan tetap memakai angka².
 
 ===System===
 
