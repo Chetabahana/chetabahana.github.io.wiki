@@ -1127,7 +1127,8 @@ Hal ini akan mulai diterapkan dengan mengadopsi karakter dari angka ''[[2#pola|d
 ; b(102) - b(100) = 10614 - 9828 = 786 = b(50)
 
 [[Program#internal|<img src=https://user-images.githubusercontent.com/36441664/81296848-b8538280-909c-11ea-98ec-a75475f0ad52.png>]]
-```
+
+```json
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |{102}|   - |   - |   - |   - |   - |   - | {37}| 139
 +-----+-----+-----+-----+-----+-----+-----+-----+
@@ -1142,7 +1143,9 @@ Hal ini akan mulai diterapkan dengan mengadopsi karakter dari angka ''[[2#pola|d
 |  66 |  31 |   8 |  50 |  31 |   8 |   - |{592}| {786}
 +-----+-----+-----+-----+-----+-----+-----+-----+-----
   168 |  31   208    90 |  31   208    50 |{943}|{1729}
+
+Permutations:
+π(592) = 107
 ```
-; π(592) = 107 = 157 - 50
 
 ==''Referensi''==
