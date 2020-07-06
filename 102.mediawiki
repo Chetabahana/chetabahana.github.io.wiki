@@ -921,9 +921,12 @@ Note:
 
 Tidak seperti halnya baris 17' maka baris 11' ini ibaratnya seperti terlempar sehingga tidak lagi dalam zona nyaman seperti halnya 17' karena sudah tidak diapit lagi oleh hexagon 66. 
 
+[[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
+
 Disini kita akan dihadapkan pada zona dimana akan banyak faktor utamanya [[Mapping#internal|pemetaan geometris]] yang harus dihitung sehingga kita akan tahu berapa angka tepat dalam setiap baris dan kolom
 
 ====Grounds====
+
 [[https://user-images.githubusercontent.com/36441664/83518460-aaaae480-a504-11ea-932f-d7cd6e9612e9.png]]
 
 ```json
@@ -944,13 +947,31 @@ Disini kita akan dihadapkan pada zona dimana akan banyak faktor utamanya [[Mappi
 |     |     |     |     |     |     |     |     |     | 43 (C1 dan C2)
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
    1     2     3     4     5     6     7     8     9
+```
 
+[[https://user-images.githubusercontent.com/36441664/83518883-39b7fc80-a505-11ea-8f98-9eb0708977c6.gif]]
 
 ```
 
-[[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
+{5'}: 1 - - - - - - -  » 6 = 19 - 4 - 4 - 5 - 6 (no choose) 
++-----+-----+-----+-----+
+|  3  |  4  |  6  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  3  |  2  |  7  | 17
++-----+-----+-----+-----+
+|  6  |  6  | 12 (M dan F)
++-----+-----+-----+
+|  3  |  3  |  5  | 11 
++-----+-----+-----+-----+
+|  4  |  4  |  5  |  6  | 19 √  ---> 43 (crossing) 
++-----+-----+-----+-----+
+|  5  |  5  |  8  | 18
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  ?  |  ?  |     |     |     |     |     |     |     | 43 (C1 dan C2)
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+   1     2     3     4     5     6     7     8     9
 
-[[https://user-images.githubusercontent.com/36441664/83518883-39b7fc80-a505-11ea-8f98-9eb0708977c6.gif]]
+```
 
 Dengan demikian tahapannya akan semakin rumit, jelas tidak akan dapat diuraikan secara detil disini. Oleh karenanya tahap selanjutnya kita pindahkan ke struktur projek di [[bagian pemrograman|https://github.com/chetabahana/chetabahana.github.io]] sehingga prosesnya bisa dilakukan oleh komputer.
 
