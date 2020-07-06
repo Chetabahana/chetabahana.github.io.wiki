@@ -1243,30 +1243,6 @@ Permutations:
 
 Bahkan, salah satu masalah yang menonjol dalam ilmu komputer adalah menentukan apakah ada pertanyaan yang jawabannya dapat dengan cepat diperiksa, tetapi yang membutuhkan waktu yang sangat lama untuk diselesaikan dengan prosedur langsung apa pun.
 
-```json
------+-----+-----+-----+-----+
-     |  3  |  4  |  6  |  6  | 19
-     +-----+-----+-----+-----+
-     |  5  |  3  |  2  |  7  | 17' <-----
- {59}+-----+-----+-----+-----+           |
-     |  6  |  6  | 12 (M dan F)          |
-     +-----+-----+-----+                 |
-     |  3  |  3  |  5  | 11              |  59 + 43 = {102}
------+-----+-----+-----+-----+           |
-     |  4  |  4  |  5  |  6  | 19        |
-  37 +-----+-----+-----+-----+           |
-     |  5  |  5  |  8  | 18              |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- {43}|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 139 |  1     2     3  |  4     5     6     7     8     9  |
-                       | <------------ hexagon ----------> |
-
-Permutations:
-59 = 5'(9) » Prime 5' (9 collumns: 43) 
-43 = 4(3') « Prime 3' (4 rows: 59)
-```
-
 [[<img src=https://user-images.githubusercontent.com/36441664/83518550-c7dfb300-a504-11ea-9983-51c3eab2220d.jpg>|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Kerja]]
 
 Masalah-masalah seperti yang tercantum di atas tentu saja tampaknya seperti ini, tetapi sejauh ini belum ada yang berhasil membuktikan bahwa salah satu dari mereka benar-benar sangat keras seperti yang terlihat, yaitu, bahwa memang tidak ada cara yang layak untuk menghasilkan jawaban dengan bantuan komputer.
