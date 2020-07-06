@@ -1247,6 +1247,26 @@ Bahkan, salah satu masalah yang menonjol dalam ilmu komputer adalah menentukan a
 
 Masalah-masalah seperti yang tercantum di atas tentu saja tampaknya seperti ini, tetapi sejauh ini belum ada yang berhasil membuktikan bahwa salah satu dari mereka benar-benar sangat keras seperti yang terlihat, yaitu, bahwa memang tidak ada cara yang layak untuk menghasilkan jawaban dengan bantuan komputer.
 
+```
+                        |  1    2    3    4    5    6    7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |    |    |    |    | 19 | 17 | 12 | 11 | 19 | 18  |    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+   |                     |                              {18+5²}
+   |                                                      ^
+   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
+
+                         |  1    2    3    4    5    6   7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|    |    |    |    |    | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                                                          ^
+                                                          |                                               
+                                                       18 + 25
+
+18 + 25 = 43
+```
+
 Berikut uraian tentang detil konfigurasinya. Sesuai dengan [[102#pola|pola]] dari angka 102 bahasan dibagi menjadi ''[[8#pola|delapan (8)]]'' sesi dalam dua kelompok yaitu [[102#korelasi|kelompok 5']] dan [[102#updating|kelompok 3']]. 
 
 Setelah itu kita tutup bahasan tentang angka 102 ini dengan [[102#manuscript|kesimpulan]].
