@@ -1047,14 +1047,14 @@ Disini kita dihadapkan pada situasi dimana kita tidak punya daftar enzim asing y
 
 [[https://user-images.githubusercontent.com/36441664/83655696-e5864880-a5e8-11ea-8818-5ad7f5ceff02.gif]]
 
-Namun bagaimanapun [[Mapping#eksternal|pengambilan putusan]] dalam memilih enzim asing ini adalah satu²nya jalan untuk mencapai zona nyaman seperti baris 17' yang diapit dua hexagon. 
+Namun bagaimanapun [[Mapping#eksternal|pengambilan putusan]] dalam memilih enzim asing ini adalah satu²nya jalan untuk mencapai zona nyaman seperti baris 17' yang diapit dua hexagon formasi ''[[47#pola|47]]'' dan ''[[74#pola|74]]''. 
 
 ```json
 {5'}: 2 x 5',3',7'
 +-----+-----+-----+-----+
-|  3  |  4  | {6} | {6} | 19
+|  3  |  4' | {6} | {6} | 19
 +-----+-----+-----+-----+
-|  5  |  3  |  2  |  7  | 17' <-----
+|  5  |  3  |  2  |  7' | 17' <-----
 +-----+-----+-----+-----+           |
 | {6} | {6} | 12 (M dan F)          |
 +-----+-----+-----+                 |
@@ -1554,7 +1554,7 @@ Permutations:
 592 = 102 + 200 + 40 + 200 + 50
 ```
 
-Dapat Anda lihat ujungnya akan muncul turunan dengan formasi kembali ke sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]'' identik seperti halnya regenerasi pada ''Sistem-DNA''. 
+Dengan formasi [[102#diagram|47 dan 74]] dapat Anda lihat ujungnya akan muncul turunan dengan formasi kembali ke sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]'' identik seperti halnya regenerasi pada ''Sistem-DNA''. 
 
 ; 786 + 943 = 1729
 
