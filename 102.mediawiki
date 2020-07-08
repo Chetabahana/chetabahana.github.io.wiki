@@ -1298,11 +1298,15 @@ Dari semua uraian di atas jelas nampak bahwasanya ada keterkaitan erat antara ke
   6+{7}                 {5}+6
 ```
 
+====Analogi====
+
 [[https://user-images.githubusercontent.com/36441664/83518548-c6ae8600-a504-11ea-8a9f-efddcc2895c4.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/84945676-bfe15f00-b111-11ea-9d51-10319fb7bbfd.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/84945666-bce66e80-b111-11ea-9c9c-bd017481bade.png]]
+
+====Filosofi====
 
 ```json
 ---+-----+-----+
@@ -1323,6 +1327,7 @@ Dari semua uraian di atas jelas nampak bahwasanya ada keterkaitan erat antara ke
  8 |  2  |  6  |  5  |  2  | {6} | 21
 ---+-----+-----+-----+-----+-----+
 ```
+
 Dapat dilihat bahwa formasi 102 mendistribusi 66 tepat kedalam 6 kali 6 alokasi, menjadikannya sangat ideal untuk digabung dengan 37 (=1+6x6) sebagai regenerasi dari 139 dan 286:
 
 ; (2 + 3 + 3 + 4 + 5) + (2 + 4 + 5) = 17 + 11 = 28 » 28 & 6 = 286
@@ -1335,9 +1340,8 @@ Berikut uraian tentang detil konfigurasinya. Sesuai dengan [[102#pola|pola]] dar
 
 Setelah itu kita tutup bahasan tentang angka 102 ini dengan [[102#manuscript|kesimpulan]].
 
-====Analogi====
+===Template===
 
-====Filosofi====
 ```json
 5' = 17
 3' = 11
@@ -1366,7 +1370,6 @@ Permutations:
 80 = 40 x 2
 ```
 
-===Template===
 ====Package====
 
 ; Sesi-1 (5')
@@ -1524,8 +1527,6 @@ Permutations:
 ```
 
 ===Delivery===
-====Branching====
-
 ; Compile 5' and 3'
 
 ```json
@@ -1592,6 +1593,8 @@ Permutations:
  30 |  3' | 3:4:9 |  -  |  -  |  -  |  -  |  -  |  -  |  -  | 4199|
 ====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====
 ```
+
+====Branching====
 
 Dengan semua ini maka kita tiba di ujung persoalan yaitu bagaimana mengintegrasikan semua informasi ini sehingga menghasilkan formulasi yang kompak dan berkesinambungan.
 
