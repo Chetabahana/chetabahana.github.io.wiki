@@ -487,7 +487,20 @@ Permutation:
 139 = 102 + 37
 ```
 
+Dalam [[102#pattern|realisasinya]] transformasi tidak terjadi dalam kurva linier melainkan bentuk eliptik, dengan demikian perlu solusi dengan mengacu ke implementasi dari ''[[Implementasi#geometri|Metoda Geometri]]''
+
+[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png width=800>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
+
+====Relevansi====
+
+* [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
+* [[Determination of moment, shear and ductility capacities of spiral columns|https://www.researchgate.net/publication/334472177_Determination_of_moment_shear_and_ductility_capacities_of_spiral_columns_by_intelligent_system]]  
+
 Demikian juga halnya dengan ''Formasi-19'' dimana kedua angka ''102 dan 66'' berada pada ''tujuh (7)'' posisi awal dari 19 alokasi:
+
+[[66#pattern|<img src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg width=500>]]
 
 ; 2 + 60 + 40 = 102, 1 + 30 + 30 +5 = 66
 
@@ -509,58 +522,7 @@ Note:
 Δ = Modulus
 ```
 
-Dalam [[102#pattern|realisasinya]] transformasi tidak terjadi dalam kurva linier melainkan bentuk eliptik, dengan demikian perlu solusi dengan mengacu ke implementasi dari ''[[Implementasi#geometri|Metoda Geometri]]''
-
-[[Implementasi#geometri|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png width=800>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
-
-====Relevansi====
-
-* [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
-* [[Determination of moment, shear and ductility capacities of spiral columns|https://www.researchgate.net/publication/334472177_Determination_of_moment_shear_and_ductility_capacities_of_spiral_columns_by_intelligent_system]]  
-
-Berdasarkan [[Attribute#node|formasi dasar]] maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal|Sub 2:4:9 Eksternal]]'':<br><br>
-
-```
-   1:1:0 - Bagan ... 329 (Attribute) 
-   1:2:1 -- Skema 7:√ ... 7:Primes(142857) 
-   1:2:2 --- Pola • ... 139
-   1:3:3 --- Node ΔΔ ... 285
-   1:3:4 -- Konsep 8:Φ ... 8:Primes(157248)
-   1:3:5 --- Logics ΦΦΦ ... 114
-   1:4:6 --- Pattern Φ ... 248
-   1:4:7 -- Korelasi 6:Δ ... 6:Primes(124875)
-   1:4:8 --- Delivery ¤¤ ... 618  <---------- ¤
-┌  1:4:9 --- Realisasi ΦΦ ... 786             |
-|                                             |
-|  2:1:0 - Diagram ... 289 (Artifacts)        |
-|  2:2:1 -- Struktur ... 67:Δ                 |
-|  2:2:2 --- Model ΔΔΔΔ ... 139 (Flowchart)   |
-|  2:3:3 --- Hirarki ΦΦ ... 285 (Sequence)    |
-|  2:3:4 -- Metode ... 78:π                   |
-|  2:3:5 --- Proses • ... 114 (Grammar)       |
-|  2:4:6 --- Matriks ΔΔ ... 248 (Channel)     |
-|  2:4:7 -- Interaksi ... 86:Δ                |
-|  2:4:8 --- Internal ΔΔ ... 157 (Route)      |
-|  2:4:9 --- Eksternal ... 618 (Tree)  ------ ¤
-|
-|  3:1:0 - Mapping ... 168 (Method)
-|  3:2:1 -- Internal 6:Δ ... 147 (Model)
-|  3:2:2 --- Susunan • ... 329
-|  3:3:3 --- Resolusi ΔΔ ... 285
-|  3:3:4 -- Interface 5:√ ... 258 (Track)
-|  3:3:5 --- Regenerasi ΦΦΦ ... 285
-|  3:4:6 --- Assessment Φ ... 289
-|  3:4:7 -- Eksternal 6:Δ ... 369 (Trace)
-└> 3:4:8 --- Penelusuran ΦΦ ... 618
-   3:4:9 --- Implementasi ¤¤¤¤ ... 943
-```
-
-; 71 + 43 = 114
-
-[[https://user-images.githubusercontent.com/36441664/72661874-31599c00-3a12-11ea-94c4-1e7d8bbc82c8.jpg]]
-
+[[Mapping#Objects|<img src=https://user-images.githubusercontent.com/36441664/85226704-2234ab00-b403-11ea-9662-0b2003862c09.jpg width=800>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
@@ -798,7 +760,7 @@ Y: 1729
 
 Angka² ini berada dalam bagan ''hexagonal'' terpusat sehingga perlu kita atur agar didapatkan urutan pemetaan dari ''formasi-168'' via ''formasi-618'' ke ''formasi-943''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72661874-31599c00-3a12-11ea-94c4-1e7d8bbc82c8.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]]
 
 Dengan menerapkan [[Mapping#faktorisasi|skema]] ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran dari ''[[Track|formasi-786]]'', berikut cara kerja tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
 
@@ -896,6 +858,8 @@ Permutations:
 66 + (31,8,50,31,8) = 78 + (50+66) » 786
 168+618=786, 786+157=943, 786+786+157=1729
 ```
+
+[[https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg]]
 
 Setiap angka merepresentasikan proses pemetaan antar baris dan kolom. Dengan begitu bisa kita munculkan bagian² yang kita perlukan seperti tampak pada gambar berikut di bawah ini.
 
