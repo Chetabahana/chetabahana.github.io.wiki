@@ -1697,25 +1697,25 @@ Permutation:
 
 ====Branching====
 
-Realisasinya tentu tidak sesederhana yang ditampakkan, namun akan melalui sejumlah proses yang secara umum tersirat pada bagan berikut:
+Realisasinya tentu tidak sesederhana yang ditampakkan, namun akan melalui sejumlah proses yang secara umum tersirat dimulai dengan bagan berikut:
 
 ; 3 & 29 = 329
 
 [[#|<img width=400 src=https://user-images.githubusercontent.com/36441664/83331529-24529080-a2c1-11ea-9395-d7007e66b2d8.png>]]
 
-Proses di atas bermula dengan konfigurasi dari angka 1,2 yang kemudian ditransformasikan ke (2,3) berlanjut ke angka² lainnya dimana pengaruh angka 2,3 beralih ke angka 1,2:
+Proses di atas terjadi dengan konfigurasi dari angka 1,2 yang kemudian ditransformasikan ke (2,3) berlanjut ke angka² lainnya dimana pengaruh angka 2,3 beralih ke angka 1,2:
 
 ; 2 & 89 = 289
 
 [[#|<img width=500 src=https://user-images.githubusercontent.com/36441664/83331533-274d8100-a2c1-11ea-8d12-eefeafebb736.png>]]
 
-Demikian seterusnya sehingga berujung di angka 50 dan 100 yang membentuk kembali angka 102 via 168.
+Pengaruh kedua angka ini berupa vektor ada dalam skala 1000. Dengan demikian secara sistem dapat ditunjukkan dengan nenggabungkan keduanya:
 
-; 1000/(329 + 618) = 1000/618 = 1,618 (Golden Ratio) 
+; 1000/(329 + 289) = 1000/618 = 1,618 (Golden Ratio) 
 
 [[#|<img width=600 src=https://user-images.githubusercontent.com/36441664/83331536-29afdb00-a2c1-11ea-89b1-ac06b805a27e.jpg>]]
 
-Siklus dari 1,2 ke 50,100 ini dapat ditunjukkan secara singkat berikut dibawah ini.
+Demikian seterusnya sehingga berujung di angka 50 dan 100 yang membentuk kembali angka 102 via 168. Siklus dari 1,2 ke 50,100 ini dapat ditunjukkan secara singkat berikut dibawah ini.
 
 ; Φ (329 + 289) = Φ (618) = π (1000) = 168
 
