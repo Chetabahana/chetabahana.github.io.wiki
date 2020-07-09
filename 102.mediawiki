@@ -1699,13 +1699,19 @@ Permutation:
 
 Realisasinya tentu tidak sesederhana yang ditampakkan, namun akan melalui sejumlah proses yang secara umum tersirat pada bagan berikut:
 
+; 3 & 29 = 329
+
 [[#|<img width=400 src=https://user-images.githubusercontent.com/36441664/83331529-24529080-a2c1-11ea-9395-d7007e66b2d8.png>]]
 
 Proses ini bermula dengan konfigurasi dari angka 1,2 yang kemudian ditransformasikan ke (2,3) 
 
+; 2 & 89 = 289
+
 [[#|<img width=500 src=https://user-images.githubusercontent.com/36441664/83331533-274d8100-a2c1-11ea-8d12-eefeafebb736.png>]]
 
 Demikian seterusnya sehingga berujung di angka 50 dan 100 yang membentuk kembali angka 102 via 168.
+
+; Φ (329 + 289) = Φ (618) = π (1000) = 168
 
 [[#|<img width=600 src=https://user-images.githubusercontent.com/36441664/83331536-29afdb00-a2c1-11ea-89b1-ac06b805a27e.jpg>]]
 
@@ -1741,7 +1747,7 @@ Siklus dari 1,2 ke 50,100 ini dapat ditunjukkan secara singkat berikut dibawah i
      |  |  |          +-----+-----+-----+                       |      |
      |  |   ---› 14:10|  9  |  60 |  40 | 109 (28) -------------       |
      |  |             +-----+-----+-----+                              |
-     |   ---› 15,18:11|  1  |  30 |  40 | 71 (29,30,31,32) ----------
+     |   ---› 15,18:11|  1  |  30 |  40 | 71 ({29},30,31,32) ----------
  289 |                +-----+-----+-----+
   |   ‹--------- 19:12| 60  |  10 | 70 (36) ‹--------------------- Φ
    -------------------+-----+-----+ 
