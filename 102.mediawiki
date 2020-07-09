@@ -1539,6 +1539,8 @@ Setelah itu kita tutup bahasan tentang angka 102 ini dengan [[102#manuscript|kes
 
 ====Updating====
 
+Berikutnya kita satukan semua sesi di atas kedalam satu tabulasi.
+
 ; Compile 5' and 3'
 
 ```json
@@ -1606,6 +1608,8 @@ Setelah itu kita tutup bahasan tentang angka 102 ini dengan [[102#manuscript|kes
 ====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====
 ```
 
+Jika kita petakan komposisi ini akan tampak seperti berikut:
+
 ; Compile 3' and 6'
 
 ```json
@@ -1649,6 +1653,8 @@ Pada konfigurasi sistem komposisi ini diterjemahkan dengan '''''36''''':
 ```
 
 ; Compile 4' ke 7' dan 7' ke 3'
+
+Komposisi 36 ini pada konfigurasi sistem menjadi sepasang angka 6 & 6 berada di baris 1 dan 3. Mereka diapit oleh 4' ke 7' (counter clock) dan 7' ke 3' (clockwise). 
 
 ```json
 +-----+-----+-----+-----+
@@ -1727,10 +1733,13 @@ Pada konfigurasi sistem komposisi ini diterjemahkan dengan '''''73''''' dan ''''
 
 ; Compile 5" and 3"
 
+Jumlah 7 dan 50 yaitu 123 adalah total node pada 102. Node ini didistribusikan ke konfigurasi sistem yang terdiri dari 29 kotak. Karenanya 102 berlaku sebagai representasi 5' dan sistem menjadi representasi 3'.
+
 ```json
+123 - 29 = 94
 
-3 » 2 + 60 + 40 = 102
-
+   3 » 2 + 60 + 40 = 102
+   |
 +-----+-----+-----+-----+
 | {3} |  4  |  6  |  6  | 19
 +-----+-----+-----+-----+
@@ -1749,7 +1758,7 @@ Pada konfigurasi sistem komposisi ini diterjemahkan dengan '''''73''''' dan ''''
    1     2     3  |  4     5     6     7     8     {9}
 ```
 
-Pada konfigurasi sistem posisi ini diterjemahkan dengan '''''5(94)''''' dan '''''(94)3''''':
+Pada konfigurasi sistem posisi ini diterjemahkan dengan '''''5"(94)''''' dan '''''(94)3"''''':
 
 ```json
 +-----+-----+-----+-----+-----+-----+-----+-----+
