@@ -96,7 +96,7 @@ Dengan demikian formasi ini cocok digunakan untuk memulai proses berikutnya.
 
 ====Umum====
 
-Berikutnya kita telusuri karakter dasar dari ''[[102#skema|angka 102]]'' berdasarkan angka yang membangunnya yaitu ''[[10#pola|sepuluh (10)]]'' dan ''[[2#skema|dua (2)]]'':
+Berikutnya kita telusuri ''[[12#khusus| karakter dasar]]'' dari ''[[102#skema|angka 102]]'' berdasarkan angka yang membangunnya yaitu ''[[10#pola|sepuluh (10)]]'' dan ''[[2#skema|dua (2)]]'':
 
 ; 102 = 10 & 2
 
@@ -1705,13 +1705,13 @@ Permutation:
 
 ====Branching====
 
-Realisasinya tentu tidak sesederhana yang ditampakkan, namun akan melalui sejumlah proses yang secara umum tersirat dimulai dengan bagan berikut:
+Realisasinya tentu tidak sesederhana yang ditampakkan, namun akan melalui sejumlah proses yang secara umum tersirat dimulai dengan dengan konfigurasi dari angka 1,2 yang ditransformasikan ke (2,3):
 
 ; 3 & 29 = 329
 
 [[#|<img width=400 src=https://user-images.githubusercontent.com/36441664/83331529-24529080-a2c1-11ea-9395-d7007e66b2d8.png>]]
 
-Proses di atas terjadi dengan konfigurasi dari angka 1,2 yang kemudian ditransformasikan ke (2,3) berlanjut ke angka² lainnya dimana pengaruh angka 2,3 beralih ke angka 1,2:
+Formasi kerangka spiral ini merupakan formasi terlemah sehingga dalam proses ke angka² lainnya pengaruh angka 2,3 secara berangsur beralih ke formasi hexagon via karakter dasar dari [[102#umum|2 dan 10]]:
 
 ; 2 & 89 = 289
 
