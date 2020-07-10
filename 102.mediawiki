@@ -1720,21 +1720,23 @@ Angka 73 adalah pasangan dari 50 dari total node pada 102 yaitu 123.<br><br>
   6+{7}                 {5}+6
 ```
 
-Pada konfigurasi sistem komposisi ini diterjemahkan dengan '''''73''''' dan '''''50''''':
+Angka 123 ini adalah representasi dari sistem angka satu (1), dua (2) dan tiga (3) dimana kita dalam sistem kita ini diterjemahkan menjadi transformasi dari [[102#form|Formasi-139]] sebagai karakter angka satu (1) ke [[102#profile|Formasi-286]] sebagai karakter angka dua (2). 
+
+Transformasi ini dilakukan via ''[[2#Umum|Formasi-200]]'' sebagai karakter dari angka tiga (3) dimana semuanya dilakukan dalam kerangka [[102#branching|Formasi-786]] dan akan berujung di angka ''[[50#pola|limapuluh (50)]]''. Komposisi ini ditandai dengan angka '''''73''''' dan '''''50''''':
 
 ```json
 +-----+-----+-----+-----+-----+-----+-----+-----+
-| 102 |   1 |   - |   - |   - |   - |   - |  36 | 139
+| 102 |   1 |   - |   - |   - |   - |   - |  36 | {139}
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |   - |   - | 200 |   - |   - |   - |   - |  47 | 247
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |   - |   - |   - |  40 |   1 |   - |   - | {73}| 114
 +-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  86 | 286
+|   - |   - |   - |   - |   - | 200 |   - |  86 | {286}
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |   - |   - |   - |   - |   - |   - | {50}| 107 | 157
 +-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | {786}
 +-----+-----+-----+-----+-----+-----+-----+-----+-----
   168 |  31   208    90 |  31   208    50 | 943 | 1729
 ```
