@@ -436,7 +436,8 @@ Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[rea
 Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & no. 7 pada bagan di bawah):    
 # Sesuai [[Tree#metode|Pola Class]] yang menekankan penurunan terhadap object tertentu maka identifikasi pada ''Diagram Tree'' disetel sebagai [[Tree#classes|representasi class]] yang telah ditentukan via [[Tree#object|penelusuran object]].
 # [[Tree#instantiation|Deklarasi instance]] dilakukan via [[Tree#Query|query]] ke ''[[Tree#database|piramida pewarisan]]'' untuk menentukan <code>class</code> baru guna menampilkan output berupa <code>object</code> turunan. Penentuan <code>class</code> ini [[Tree#collections|disetel]] berdasarkan ''[[Tipe-Diagram#Akurasi|akurasi]]'' dari <code>object</code> turunan terhadap [[Tree#korelasi|korelasinya]] dengan pola dari ''[[Flowchart|Diagram Flowchart]]''.
-[[Flowchart#identifikasi|<img src=https://chetabahana.github.io/images/skema/flowchart.png>]]  
+
+[[Mapping#7konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/69289855-8191c900-0c30-11ea-80c0-5c7c8141a027.png>]]
 
 Berikutnya hasil [[Tree#pewarisan|pewarisan]] ''Diagram Tree'' ini akan menjadi semakin spesifik namun dengan ''[[tree#identifikasi|formasi cyclic]]'' maka polanya akan kembali sama seperti induknya yaitu ''[[Program#bagan|formasi-1729]]''. 
 
