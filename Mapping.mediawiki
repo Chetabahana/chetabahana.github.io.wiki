@@ -82,11 +82,13 @@ Untuk mempermudah pengembangan program dengan cara mengikuti model dari ''Sistem
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]  
 
-Jadi setiap adalah objek, nah objek itu sendiri merupakan gabungan dari beberapa objek yang lebih kecil lagi. Kita akan terapkan berdasarkan karakter angka dari objek tersebut pada sejumlah reposotory pada akun organisasi dimana terdapat sejumlah repository dengan enam (6) item utama yang disematkan.
+Kita akan terapkan berdasarkan karakter angka dari objek tersebut pada sejumlah reposotory pada akun organisasi dimana terdapat sejumlah repository dengan enam (6) item utama yang disematkan.
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
 
-Berikut ini saya uraikan cara dan bagaimana sebuah program dibuat dari suatu konsep. Saya uraikan prosesnya satu persatu. 
+Jadi setiap adalah objek, nah objek itu sendiri merupakan gabungan dari beberapa objek yang lebih kecil lagi. Disini kita bagi proses pemecahan dan penggabungan pada Sistem-DNA masing² kedalam enam (6) tahap sehingga secara keseluruhan akan membentuk pemetaan seperti uraian [[Mapping#arsitektur|sebelumnya]].
+
+Berikut ini saya uraikan cara dan bagaimana metoda ini diterapkan. Saya uraikan prosesnya satu persatu. 
 
 ====Basis====
 
