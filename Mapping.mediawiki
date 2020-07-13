@@ -78,7 +78,7 @@ Algoritma pemecahan dan penyatuan ini akan diterapkan sesuai uraian pada ''[[Bag
 # Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk '''''formasi input (M dan F)'''''.  
 # [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk '''''formasi output (C1 dan C2)'''''.
 
-Pada proses pemetaannya kita akan berpijak ke konfigurasi ''[[Flowchart#bentuk|true prime pairs]]'':
+Pada proses pemetaannya kita akan berpijak ke konfigurasi ''[[Flowchart#bentuk|true prime pairs]]'' yaitu enam (6) bilangan prima yang terbagi kedalam tiga (3) pasang dimana setiap pasangnya ini saya pisah kedalam bentuk layer:
 
 <br>[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg>]]
 
@@ -102,12 +102,6 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-Setiap unit akan berpijak ke karakter dari 114 angka dasar. Masing² dikelola dengan dokumentasi sendiri² seperti repository dari yang dokumentasinya sedang Anda baca ini:
-
-# Repository ini adalah ''[[situs user|https://chetabahana.github.io/]]'' dari ''[[Personal|akun user]]'' menerapkan karakter angka '''''[[1#skema|satu (1)]]'''''.
-# Repository dari ''[[situs organisasi|https://marketleader.github.io/]]'' dari ''[[Organisasi|akun organisasi]]'' menerapkan karakter angka '''''[[2#skema|dua (2)]]'''''.
-# Untuk angka dasar lain akan dapat Anda temukan pada dokumentasi dari repository terkait. 
-
 Karena bilangan ini terbagi dalam ''[[3#pola|tiga (3)]]'' pasang maka pemecahan untuk mencapai kembali ke formasi semula juga akan memerlukan ''tiga (3)'' tahap. Detil setiap tahapnya saya bahas ''[[Flowchart#simetri|terpisah]]'' dimana untuk tahap pertama didapatkan hasil dengan formasi berikut ini:<br><br>
 
 ```json
@@ -129,6 +123,12 @@ layer|  i  |   f
      |  6  | (19)
 -----+-----+------
 ```
+
+Pemetaan terhadap repository dilakukan dengan mengambil karakter dari setiap 114 angka dasar yang berlainan (unik). Karenanya masing² akan dikelola dengan dokumentasi sendiri² seperti repository dari yang dokumentasinya sedang Anda baca ini:
+
+# Repository ini adalah ''[[situs user|https://chetabahana.github.io/]]'' dari ''[[Personal|akun user]]'' menerapkan karakter angka '''''[[1#skema|satu (1)]]'''''.
+# Repository dari ''[[situs organisasi|https://marketleader.github.io/]]'' dari ''[[Organisasi|akun organisasi]]'' menerapkan karakter angka '''''[[2#skema|dua (2)]]'''''.
+# Untuk angka dasar lain akan dapat Anda temukan pada dokumentasi dari repository terkait. 
 
 Disini kita bagi proses pemecahan dan penyatuan pada Sistem-DNA masing² kedalam enam (6) tahapan distribusi ''true primes'' tadi.
 
