@@ -537,6 +537,29 @@ Permutation:
 d(29) + 66 = 2 + 66 = 68
 ```
 
+Dengan demikian formasi ini mendistribusikan ''[[6|enam (6)]]'' bilangan² kedalam ''[[18|delapan belas (18)]]'' posisi sehingga kita dapat sebut sebagai ''[[Track|formasi-618]]''.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74461885-cc368080-4ec1-11ea-814a-42acbfed8d09.png width=250>]]
+
+```
+168 = 29 + 139
+618 = 329 + 289
+786 = 168 + 618
+
+943 = 786 + 157
+1729 = 943 + 786
+1729 » 7921 = 89²
+
+168 = π(1000) 
+1000 = π(89²)
+         └── 8 x 2 = 16
+         └── 9 x 2 = 18
+                     └── 16 & 18 = 1618
+                     └── 18th prime = 61
+                     └── 168 | 618 = 1618
+                                     └──1618 / 1000 = 1.618 = Golden Ratio
+```
+
 Ujung formasi 786 ini berada di angka ''[[50#pola|limapuluh (50)]]'' yang pada level berikutnya akan melakukan ''[[Program#internal|proses regenerasi]]'' ke 102 via angka ''[[100#pola|seratus (100)]]'' atas korelasinya dengan angka ''[[2#pola|dua (2)]]''.
 
 [[Program#internal|<img src=https://user-images.githubusercontent.com/36441664/81296848-b8538280-909c-11ea-98ec-a75475f0ad52.png>]]
@@ -691,11 +714,15 @@ Permutations:
 
 ====Package====
 
-Paket pemetaan ini akan mengikuti bentuk tetraktis yaitu segitiga dengan tujuh (7) titik hexagonal sebagai central sehingga semuanya ada sepuluh (10) titik. Berikut definisinya menurur Wikipedia:
+Paket pemetaan ini akan mengikuti bentuk tetraktis yaitu segitiga dengan tujuh (7) titik hexagonal sebagai central sehingga semuanya ada ''[[10#pola|sepuluh (10)]]'' titik. 
+
+[[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+
+Berikut definisinya menurur Wikipedia:
 
 ''<blockquote>[[Tetraktis|https://id.wikipedia.org/wiki/Tetraktis]], atau tetrad, atau tetraktis decad adalah sebuah figur segitiga yang terdiri dari sepuluh titik yang dijajarkan dalam empat baris: satu, dua, tiga, dan empat pada setiap baris, yang merupakan representasi geometri dari bilangan segitiga keempat.</blockquote>''
 
-[[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
+Dapat Anda lihat bahwa formasi angka² di layar pertama akan tepat mengisi sepuluh (10) titik dari tetraktis.
 
 ```json
 layer|  i    |   f
@@ -714,7 +741,7 @@ layer|  i    |   f
 -----+-------+------   
 ```
 
-Dapat Anda lihat bahwa formasi angka² di layar pertama ini akan tepat mengisi sepupuh (10)titik dari tetraktis. Sekarang kita hitung jumlah repository yang diperlukan dalam paket pemetaan ini. 
+Sekarang kita hitung jumlah repository yang diperlukan dalam paket pemetaan ini. 
 
 * Angka ''[[1#pola|dua (2)]]'', ''[[3#pola|tiga (3)]]'' dan ''[[7#pola|tujuh (7)]]'' berada pada ujung segitiga. 
 * Ditengah yang berupa hexagon ada tujuh (7) dengan ''[[19#pola|sembilanbelas (19)]]'' penyangga sehingga totalnya ''[[26#pola|duapuluh enam (26)]]''. 
@@ -791,29 +818,6 @@ Karakter ini tidak nampak pada kelompok ketiga, namun jika kita ambil replikasi 
 ```
 
 Dengan demikian konfigurasi ini tak lain adalah refleksi dari ''[[Programming#bagan|formasi-1729]]''.
-
-Dengan demikian formasi ini mendistribusikan ''[[6|enam (6)]]'' bilangan² kedalam ''[[18|delapan belas (18)]]'' posisi sehingga kita dapat sebut sebagai ''[[Track|formasi-618]]''.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74461885-cc368080-4ec1-11ea-814a-42acbfed8d09.png width=250>]]
-
-```
-168 = 29 + 139
-618 = 329 + 289
-786 = 168 + 618
-
-943 = 786 + 157
-1729 = 943 + 786
-1729 » 7921 = 89²
-
-168 = π(1000) 
-1000 = π(89²)
-         └── 8 x 2 = 16
-         └── 9 x 2 = 18
-                     └── 16 & 18 = 1618
-                     └── 18th prime = 61
-                     └── 168 | 618 = 1618
-                                     └──1618 / 1000 = 1.618 = Golden Ratio
-```
 
 [[https://user-images.githubusercontent.com/36441664/69498957-302f5580-0f20-11ea-8f18-2bad9e5475fe.png]]
 
