@@ -138,6 +138,25 @@ Dengan mengamati gambar ini maka secara kasat mata tahap pertama dari proses rek
 
 Berdasarkan tabulasi di atas maka pengambilan posisi ini saya masukkan sebagai proses pada baris paling awal yaitu transformasi angka 5 ke formasi (2,3).
 
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | {(2,3)}  <--- 5'
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | (10,11,12)
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | (14,15)
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
 Seperti Anda lihat pada tabulasi ini maka pemetaan untuk tahap pertama ini akan berlanjut dalam enam (6) tahap sampai batas (19). 
 
 Detilnya akan saya uraikan berikut ini.
