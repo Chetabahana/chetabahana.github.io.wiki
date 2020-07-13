@@ -25,6 +25,8 @@ Pada bagian ini kita akan bahas mengenai ''[[Diagram#konsep|Konsep]]'' yang dite
 * Secara [[Diagram#terminologi|Terminology]] memiliki turunan seperti yang [[Route#prinsip|didefinisikan]] di bawah ini
 * Secara [[Diagram#kaidah-kognitif|Kaidah Kognitif]] mengacu ke [[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki/Implementasi#faktorisasi]] dengan jumlah total: ''[[Route#identifikasi|37 pewarisan]]''
 
+[[<img src=https://user-images.githubusercontent.com/36441664/69991764-e4f9f000-157a-11ea-8062-36419bc7479f.png width=800>|https://github.com/MarketLeader/Cloud-Site-API/wiki]]
+
 ====Limit====
 ====Range====
 Diagram Route bertumpu ke penggunaan [[D3.js|https://en.wikipedia.org/wiki/D3.js]] (juga dikenal sebagai D3, kependekan dari Data-Driven Documents) adalah perpustakaan JavaScript untuk menghasilkan [[visualisasi data|https://en.wikipedia.org/wiki/Data_visualization]] interaktif dan dinamis di browser web menggunakan standar SVG, HTML5, dan CSS.  
@@ -40,8 +42,6 @@ Dalam [[ontologi|https://id.wikipedia.org/wiki/Ontologi]], Anda dapat menentukan
 * [[Java Inheritance (Subclass and Superclass)|https://www.w3schools.com/java/java_inheritance.asp]]  
 
 Seperti dijelaskan pada topik ''[[Diagram#pewarisan|Type Diagram]]'', Diagram Route adalah [[Channel#pewarisan|pewarisan]] dari penelusuran ''[[Diagram#polymorphism|Pola Polymorphism]]'' pada ''[[Channel#metode|Diagram Channel]]''. Untuk mengatur [[Route#identifikasi|identifikasi]] berdasarkan ''[[Konsep Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' pada Diagram Route ini dilakukan [[Route#konfigurasi|konfigurasi]] terhadap instance dari ''[[Diagram#inheritance|Pola Inheritance]]''. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/70760089-1cd31580-1d7b-11ea-912e-37eaaa35ac02.png>|https://github.com/chetabahana/route/wiki/]]
 
 Sesuai uraian pada topik ''[[Channel#pewarisan|Diagram Channel]]'', tujuan sebenarnya dari inheritance  Anda mungkin perlu untuk menggunakan kembali atau  mendapatkan fungsi dari satu kelas atau objek bila Anda memiliki situasi lain yang serupa.
 
