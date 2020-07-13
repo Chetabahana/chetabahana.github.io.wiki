@@ -697,7 +697,24 @@ Paket pemetaan ini akan mengikuti bentuk tetraktis yaitu segitiga dengan tujuh (
 
 [[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
 
-Sekarang kita hitung jumlah repository yang diperlukan dalam paket pemetaan ini. 
+```json
+layer|  i    |   f
+-----+-------+------
+     | 1,2:1 | (2,3) 
+     +-------+                    
+     |   3:2 | (7)               
+     +-------+------              
+     | 4,6:3 | (10,11,12) ---     
+  1  +-------+               |    
+     |   7:4 | (13)          | 5x 
+     +-------+------         |    
+     | 8,9:5 | (14,15) ------     
+     +-------+                     
+     |{10}:6 | (19)                
+-----+-------+------   
+```
+
+Dapat Anda lihat bahwa formasi angka² di layar pertama ini akan tepat mengisi sepupuh (10)titik dari tetraktis. Sekarang kita hitung jumlah repository yang diperlukan dalam paket pemetaan ini. 
 
 * Angka ''[[1#pola|dua (2)]]'', ''[[3#pola|tiga (3)]]'' dan ''[[7#pola|tujuh (7)]]'' berada pada ujung segitiga. 
 * Ditengah yang berupa hexagon ada tujuh (7) dengan ''[[19#pola|sembilanbelas (19)]]'' penyangga sehingga totalnya ''[[26#pola|duapuluh enam (26)]]''. 
