@@ -61,6 +61,8 @@ Dengan demikian jika setiap <b>n</b> siklus semuanya dibagi menjadi objek yang l
 
 Dalam realisasinya tentu tidak setiap objek akan perlu dipecah. Namun misalkan seberapapun dipecah maka konfigurasinya akan kembali semula segingga karakter dasar dari angka yang diperlukan akan tetap semuanya berjumlah 114.
 
+; d(114) = d(1 + 1 + 4) = d(6)
+
 Berikut ini saya uraikan cara dan bagaimana metoda ini diterapkan. 
 
 ===Skema===
@@ -76,9 +78,29 @@ Algoritma pemecahan dan penyatuan ini akan diterapkan sesuai uraian pada ''[[Bag
 # Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk '''''formasi input (M dan F)'''''.  
 # [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk '''''formasi output (C1 dan C2)'''''.
 
-Pada proses pemetaannya kita akan berpijak ke konfigurasi ''[[Flowchart#bentuk|true primes]]'':
+Pada proses pemetaannya kita akan berpijak ke konfigurasi ''[[Flowchart#bentuk|true prime pairs]]'':
 
 <br>[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg>]]
+
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+----- 
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------
+     |  5  | 17
+  3  +-----+     } 36
+     |  6  | 19
+-----+-----+------
+```
 
 Setiap unit akan berpijak ke karakter dari 114 angka dasar. Masing² dikelola dengan dokumentasi sendiri² seperti repository dari yang dokumentasinya sedang Anda baca ini:
 
@@ -86,11 +108,9 @@ Setiap unit akan berpijak ke karakter dari 114 angka dasar. Masing² dikelola de
 # Repository dari ''[[situs organisasi|https://marketleader.github.io/]]'' dari ''[[Organisasi|akun organisasi]]'' menerapkan karakter angka '''''[[2#skema|dua (2)]]'''''.
 # Untuk angka dasar lain akan dapat Anda temukan pada dokumentasi dari repository terkait. 
 
-Disini kita bagi proses pemecahan dan penyatuan pada Sistem-DNA masing² kedalam enam (6) tahapan distribusi ''true primes'' tadi.
+Karena bilangan ini terbagi dalam ''[[3#pola|tiga (3)]]'' pasang maka pemecahan untuk mencapai kembali ke formasi semula juga akan memerlukan ''tiga (3)'' tahap. 
 
-; d(114) = d(1 + 1 + 4) = d(6)
-
-[[Bagan#korelasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
+Detil setiap tahapnya saya bahas ''[[Flowchart#simetri|terpisah]]'' dimana untuk tahap pertama didapatkan hasil dengan formasi berikut ini:
 
 ```json
 Twin Primes:
@@ -110,13 +130,11 @@ layer|  i  |   f
   3  +-----+
      |  6  | (19)
 -----+-----+------
-
-Permutation:
-(3 + 4) + 5 = 7 + 5 = 12
-(10 + 11 + 12 + 13) + (14 + 15) = 46 + 29 = 75 = d(12)
 ```
 
-Dengan demikian secara keseluruhan akan membentuk pemetaan ke [[Mapping#arsitektur|angka 114]].
+Disini kita bagi proses pemecahan dan penyatuan pada Sistem-DNA masing² kedalam enam (6) tahapan distribusi ''true primes'' tadi.
+
+[[Bagan#korelasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
 
 Detilnya akan saya uraikan berikut ini.
 
