@@ -157,9 +157,7 @@ layer|  i  |   f
      |  6  | (19)
 -----+-----+------
 ```
-Seperti Anda lihat pada tabulasi ini maka pemetaan untuk tahap pertama ini akan berlanjut dalam enam (6) tahap sampai batas (19). 
-
-Detilnya akan saya uraikan berikut ini.
+Seperti Anda lihat pada tabulasi ini maka pemetaan untuk tahap pertama ini akan berlanjut dalam enam (6) tahap sampai batas (19). Detilnya akan saya uraikan berikut ini.
 
 ====Basis====
 
@@ -196,6 +194,26 @@ Detilnya akan saya uraikan berikut ini.
 
 [[API-v4|<img src=https://user-images.githubusercontent.com/36441664/85230297-6c288b80-b419-11ea-9261-78dcf6379b7c.jpg width=300>]]
 
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | {(10,11,12)}  <---- 11
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | (14,15)
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
+
 ====Posture====
 [[Hooks#validasi|<img src=https://user-images.githubusercontent.com/36441664/85230294-6a5ec800-b419-11ea-86f3-1928630bef74.jpg width=400>]]
 
@@ -227,6 +245,25 @@ Detilnya akan saya uraikan berikut ini.
 
 [[Program#proses|<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png width=400>]]
 
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | (10,11,12)
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | (14,15)   <--- 17
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
 ====Numerik====
 
 [[Plugin|<img src=https://user-images.githubusercontent.com/36441664/81159930-b4980100-8fb3-11ea-963c-58f28b2e3926.png width=300>]]
