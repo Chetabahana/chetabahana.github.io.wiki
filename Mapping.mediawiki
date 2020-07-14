@@ -132,15 +132,7 @@ Disini kita bagi proses pemecahan dan penyatuan pada Sistem-DNA kedalam enam (6)
 
 [[Mapping#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
 
-Tahap pertama dari proses rekombinasi dari kedua kromosom diawali dengan mengambil posisi seperti ini:
-
-[[https://user-images.githubusercontent.com/36441664/87246384-479f5c80-c477-11ea-9044-a6602bf27a4f.gif]]
-
-Dengan mengamati gambar ini maka secara kasat mata posisi ini seperti kurva linier. 
-
-[[102#pattern|<img src=https://user-images.githubusercontent.com/36441664/86430033-6a18d380-bd1b-11ea-8ce1-7e6479dec848.png>]]
-
-Berdasarkan tabulasi di atas maka pengambilan posisi ini saya masukkan sebagai proses pada baris paling awal yaitu transformasi angka 5 ke formasi (2,3).
+Berdasarkan tabulasi di atas maka proses yang pertama kali terjadi diterjemahkan sebagai proses pada baris paling awal yaitu transformasi angka 5 ke formasi (2,3).
 
 ```json
 Twin Prime Pairs:
@@ -162,7 +154,15 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-Dalam [[Sizing|realisasinya]] transformasi ini tidak terjadi dalam kurva linier melainkan bentuk eliptik, dimana perhitungan secara matematis nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''.
+Tahap pertama dari proses rekombinasi dari kedua kromosom diawali dengan mengambil posisi seperti ini:
+
+[[https://user-images.githubusercontent.com/36441664/87246384-479f5c80-c477-11ea-9044-a6602bf27a4f.gif]]
+
+Dengan mengamati gambar ini maka secara kasat mata pengambilan posisi ini seperti kurva linier. 
+
+[[102#pattern|<img src=https://user-images.githubusercontent.com/36441664/86430033-6a18d380-bd1b-11ea-8ce1-7e6479dec848.png>]]
+
+Namun dalam [[Sizing|realisasinya]] transformasi ini tidak terjadi dalam kurva linier melainkan bentuk eliptik, dimana perhitungan secara matematis nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''.
 
 [[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png width=800>]]
 
