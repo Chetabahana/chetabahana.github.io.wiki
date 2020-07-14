@@ -22,7 +22,7 @@
 __TOC__
 
 ==Arsitektur==
-* [[How a simple mix of object-oriented programming can sharpen your deep learning prototype|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
+* [[How a simple mix of OOP can sharpen your deep learning prototype|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
 
 ''[[Mapping|https://en.wikipedia.org/wiki/Mapping]]'' (pemetaan) adalah sebuah proyeksi pada dua kelompok model atau bentuk yang menggambarkan '''''hubungan''''' khusus dari setiap anggotanya.
 
@@ -36,9 +36,9 @@ Kita akan terapkan berdasarkan karakter angka dari objek tersebut pada akun orga
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
 
-Untuk mempermudah pengembangan program dengan cara mengikuti model ini maka proses maka kita bagi menjadi objek² kecil dengan mengadopsi ''[[Diagram#model|Metoda OOP]]'' (Object Oriented Programming) yaitu suatu metode pemrograman yang berorientasi kepada objek. 
+Untuk mempermudah pengembangan program dengan cara mengikuti model ini maka proses maka kita bagi menjadi objek² kecil dengan mengadopsi ''[[Diagram#model|Metoda OOP (Object Oriented Programming)]]'' yaitu suatu metode pemrograman yang berorientasi kepada objek. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]  
+[[Diagram#model|<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>]]  
 
 Hasilnya setiap bagian akan berlaku sebagai objek, nah objek itu sendiri merupakan gabungan beberapa objek yang lebih kecil lagi. Kita akan bagi dengan mengambil definisi dari mapping (pemetaan) sehingga terurai dalam lingkup semua yang berkaitan dengan kata ''[[hubung|https://www.artikata.com/arti-330190-hubung.html]]'':
 
