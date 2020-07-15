@@ -894,11 +894,11 @@ Untuk vektornya kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' dim
 {329}      |          +-----+-----+-----+-----+-----+                  |
  |          ----› 10:6| 20  |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6x
   --------------------+-----+-----+-----+-----+-----+                  |
-     78 --------› 11:7|  5  |   9 |  14 (20) --------› Δ               |
+     67 --------› 11:7|  5  |   9 |  14 (20) --------› Δ               |
      |                +-----+-----+-----+                              |
-     |  86 ‹----- 12:8|  9  |  60 |  40 | 109 (26) «------------       |
+     |  78 ‹----- 12:8|  9  |  60 |  40 | 109 (26) «------------       |
      |  |             +-----+-----+-----+                       |      |
-     |  |  67 ‹-- 13:9| 60  |   9 |  69 (27) «--- ¤             | 2x   |
+     |  |  86 ‹-- 13:9| 60  |   9 |  69 (27) «--- ¤             | 2x   |
      |  |  |          +-----+-----+-----+                       |      |
      |  |   ---› 14:10|  9  |  60 |  40 | 109 (28) -------------       |
      |  |             +-----+-----+-----+                              |
@@ -1172,10 +1172,10 @@ Permutations:
 Tahapan dari '''''enam (6)''''' proses di atas bisa saya jelaskan berikut ini:
 
 # <b>Tahap 139</b>: Koneksi formasi 36 yang ada di [[Mapping#piramida|ujung pemetaan]] diatas dengan π(1000) yaitu 168 via karakter dasar dari angka ''[[102]]'' dan ''[[66]]''. Karena jumlah pemetaan totalnya ada 29 maka outputnya akan berupa koneksi dari 168 minus 29 atau 139 objek dari [[Mapping#Validasi|Formasi-7]]. 
-# <b>Tahap 247</b>: Koneksi antara 139 objek dengan dengan tujuh (7) grup dari total noktah ''[[Program#Bagan|Formasi-1729]]'' dimana masing² grup akan berjumlah 1729 dibagi 7 atau 247.
+# <b>Tahap 247</b>: Koneksi antara tujuh (7) grup dari 139 objek dengan tujuh (7) grup dari formasi sistem yaitu ''[[Program#Bagan|Formasi-1729]]'' dimana masing² grup akan berjumlah 1729 dibagi 7 atau 247.
 # <b>Tahap 114</b>: Koneksi 7 grup di atas dengan semua [[Mapping#skema|karakter angka dasar]] yang 114. Untuk sampai ke tahap ini setiap 114 angka kunci dasar sudah harus tepat dipetakan masing² secara unik kedalam 114 repositori.
-# <b>Tahap 286</b>: Koneksi dari setiap angka dasar yang 114 dengan objek yang dimilikinya.
-# <b>Tahap 157</b>: Koneksi objek dengan masing² konten via pemetaan pasangan angka prima kembar lima (5) dan tujuh (7). Ini identik dengan ''[[Program#eksternal|Replication Fork]]'' pada Sistem-DNA yaitu zona yang mereplikasi sejumlah objek tak berhingga namun secara tepat menghasilkan setiap turunan dengan formasi ''Primes DNA'' persis sama dengan induknya. 
+# <b>Tahap 286</b>: Koneksi dari setiap angka dasar yang 114 dengan objek yang dimilikinya. Ini dilakukan dengan menerapkan karakter [[86#pola|pemisah]] dari angka 86 tepat di baris ke-13 pada [[Mapping#Package|Pola Pemetaan]].
+# <b>Tahap 157</b>: Koneksi objek dengan masing² konten via pemetaan dari pasangan angka prima kembar (5,7). Ini identik dengan ''[[Program#eksternal|Replication Fork]]'' pada Sistem-DNA yaitu zona yang mereplikasi sejumlah objek tak berhingga namun secara tepat menghasilkan setiap turunan dengan formasi ''Primes DNA'' persis sama dengan induknya. 
 # <b>Tahap 786</b>: Koneksi konten dengan masing² bobot. Output utamanya berupa turunan dengan total [[Mapping#internal|bobot 786]] dimana diantaranya terdapat objek dengan bobot 102 dan 66 sehingga proses awal yaitu tahap 139 dapat kembali dilakukan pada turunan yang diperoleh. 
 
 Pada setiap siklus kita bisa lakukan koneksi ini via metode pewarisan (Inheritance) dari Metoda OOP seperti tampak pada contoh berikut:
