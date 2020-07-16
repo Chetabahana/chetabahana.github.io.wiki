@@ -734,6 +734,18 @@ Dalam contoh di atas, "Pulp Fiction" adalah turunan dari kelas Film. Orang adala
 
 ====Eksternal====
 
+Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga eksekusinya menjadi sangat kompleks.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71576455-59e12b00-2b23-11ea-835e-1dc3beb48abe.png>|https://www.geeksforgeeks.org/oops-object-oriented-design/]]
+
+Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan menggunakan pola penelusuran dengan ''[[Diagram#metode-oops|Metode OOP]]''.  
+
+[[https://user-images.githubusercontent.com/36441664/71567977-f68cd400-2af5-11ea-95c5-a7d553af70a4.png]]
+
+[[Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/70888142-3215a180-2012-11ea-9e30-c0803a8698e9.png width=500>]]
+
+[[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
+
 Seperti telah dijelaskan pada bagian ''[[Diagram#Konstruksi|Konstruksi Diagram]]'', pembentukan ''[[Diagram#piramida|piramida data]]'' pada project ini ''[[Program|dikonfigurasikan]]'' dengan ''[[Diagram#paket-npm|Paket NPM]]'' pada setiap repository [[Tree#arsitektur|yang terkait]] dan diupdate secara otomatis berdasarkan ''[[Tree#Delivery|progresnya]]'' terhadap ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' via ''[[Tree#custom-api|Custom API]]'' dan ''[[GitHub Actions]]''.
 
 [[Akun-GitHub-Actions|<img src=https://user-images.githubusercontent.com/36441664/71581711-14c7f380-2b39-11ea-9f61-8cf3df12a100.png>]]
@@ -744,18 +756,11 @@ Seperti telah dijelaskan pada bagian ''[[Diagram#Konstruksi|Konstruksi Diagram]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>|http://www.tiem.utk.edu/~gross/c++man/]]
 
-Ketika Anda mengembangkan suatu program bisa saja terjadi bahwasanya Anda akan memerlukan banyak produk turunan sehingga eksekusinya menjadi sangat kompleks.  
+[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg>]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71576455-59e12b00-2b23-11ea-835e-1dc3beb48abe.png>|https://www.geeksforgeeks.org/oops-object-oriented-design/]]
-
-Oleh karenanya diperlukan pola penelusuran yang dapat mengidentifikasi permasalahan secara efisien. Dalam project ini kita akan menggunakan pola penelusuran dengan ''[[Diagram#metode-oops|Metode OOP]]''.  
-
-[[https://user-images.githubusercontent.com/36441664/71567977-f68cd400-2af5-11ea-95c5-a7d553af70a4.png]]
+[[https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png]]
 
 ===Arsitektur===
-[[Diagram#object|<img src=https://user-images.githubusercontent.com/36441664/70888142-3215a180-2012-11ea-9e30-c0803a8698e9.png width=500>]]
-
-[[<img src=https://raw.githubusercontent.com/tdwg/vocab/master/tdwg-standards-hierarchy-2017-01-23.png width=600>|https://github.com/tdwg/rs.tdwg.org#tdwg-standards-metadata]]
 
 
 ====Histori====
