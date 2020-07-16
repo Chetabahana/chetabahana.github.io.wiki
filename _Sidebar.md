@@ -1,7 +1,7 @@
 # [[Skema Kerja|Home]]
 You are on the **[wiki](https://github.com/chetabahana/chetabahana.github.io/wiki)** of our **[repo](https://github.com/chetabahana/chetabahana.github.io)**   
       
-[![Chetabahana Project](https://chetabahana.github.io/logo.png)](https://chetabahana.github.io/)    
+[![Chetabahana Project](https://chetabahana.github.io/logo.png?f=1)](https://chetabahana.github.io/)    
 
 ## [Mapping](Mapping#penelusuran)
 * [Site](https://chetabahana.github.io)
