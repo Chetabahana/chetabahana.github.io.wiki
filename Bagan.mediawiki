@@ -463,13 +463,30 @@ Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebu
 
 [[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg>]]
 
-[[Implementasi#Artifacts|<img src=https://user-images.githubusercontent.com/36441664/83940381-05e31c80-a80e-11ea-80e3-f3339c957058.jpg>]]
+[[Implementasi#Artifacts|<img 
+src=https://user-images.githubusercontent.com/36441664/83940381-05e31c80-a80e-11ea-80e3-f3339c957058.jpg>]]
+
+```json
+Kelompok  | Sifat Objek: {Statis}              | Sifat Objek: {Dinamis}
+----------+------------------------------------+------------------------
+Geometri  | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) 
+Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi) 
+Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan)
+```
 
 [[https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png]]
 
 [[Mapping#Penelusuran|<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>]]
 
 ===Arsitektur===
+
+```json
+Kelompok  | Sifat Objek: Statis                | Sifat Objek: Dinamis
+----------+------------------------------------+------------------------
+Geometri  | {BSD Conjecture (Kurva Elips)}     | {Hodge Conjecture (Topologi)}
+Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi) 
+Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan)
+```
 
 
 ====Histori====
@@ -508,6 +525,14 @@ Contoh: kelas mobil menyediakan antarmuka fungsi untuk menjalankan mobil tersebu
 [[https://user-images.githubusercontent.com/36441664/81966486-d0e70e00-9643-11ea-82d1-7a1250ced744.jpg]]
 
 ===Konfigurasi===
+
+```json
+Kelompok  | Sifat Objek: Statis                  | Sifat Objek: Dinamis
+----------+--------------------------------------+------------------------
+Geometri  | BSD Conjecture (Kurva Elips)         | Hodge Conjecture (Topologi) 
+Mekanika  | {Yang–Mills and Mass Gap (Partikel)} | {Navier–Stokes (Turbulensi)}
+Algoritma | Riemann Hypothesis (Bilangan)        | P vs NP Problem (Kerumitan)
+```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/76504082-96ad9480-6479-11ea-8b0c-8ce970378938.png width=400>]]
 
@@ -572,6 +597,14 @@ output
 ```
 
 ===Development===
+
+```json
+Kelompok  | Sifat Objek: Statis                 | Sifat Objek: Dinamis
+----------+-------------------------------------+------------------------
+Geometri  | BSD Conjecture (Kurva Elips)        | Hodge Conjecture (Topologi) 
+Mekanika  | Yang–Mills and Mass Gap (Partikel)  | Navier–Stokes (Turbulensi) 
+Algoritma | {Riemann Hypothesis (Bilangan)}     | {P vs NP Problem (Kerumitan)}
+```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70845627-8dfdf000-1e83-11ea-84ff-3c371d50cf04.png>]]
 
