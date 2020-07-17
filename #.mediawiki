@@ -129,7 +129,7 @@ Sistem ini didapat dengan mengadopsi tahap ''Rekombinasi DNA'' seperti yang tamp
 
 <br>[[Bagan#korelasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
 
-Kemudian tahapannya dibagi dalam '''''enam (6)''''' tahap yaitu jumlah bilangan pada tiga (3) pasang bilangan prima kembar.
+Proses rekombinasi ini kemudian dibagi dalam '''''enam (6)''''' tahap dalam tiga (3) pasangan mengikuti formasi tiga (3) pasang bilangan prima kembar:
 
 ```json
 Twin Prime Pairs:
@@ -151,9 +151,28 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-''[[Bagan#korelasi|Detil tahapan]]'' dari enam (6) tahap ini berupa proses 7 ke 19 via formasi 139 dari 7 ke formasi 786 dari 19 berlangsung dalam tiga (3) tahap mengikuti alur  '''''π(10³)=168 ke π (89²)=10³'''''.
+''[[Bagan#korelasi|Detil tahapan]]'' dari enam (6) tahap ini berlangsung dalam tiga (3) tahap berupa proses 7 ke 19 via formasi 139 dari 7 ke formasi 786 dari 19 mengikuti alur  '''''π(10³)=168 ke π (89²)=10³'''''.
 
-Masing2 akan sangat panjang dan rumit. Namun bisa saya sajikan rangkuman dari ''[[Mapping#penelusuran|hasil pemetaannya]]'' seperti berikut ini:
+```json
+168 = 29 + 139
+618 = 329 + 289
+786 = 168 + 618
+
+943 = 786 + 157
+1729 = 943 + 786
+1729 » 7921 = 89²
+
+168 = π(1000) 
+1000 = π(89²)
+         └── 8 x 2 = 16
+         └── 9 x 2 = 18
+                     └── 16 & 18 = 1618
+                     └── 18th prime = 61
+                     └── 168 | 618 = 1618
+                                     └──1618 / 1000 = 1.618 = Golden Ratio
+```
+
+Masing2 akan sangat panjang dan rumit jika diuraikan. Namun bisa saya sajikan rangkuman dari ''[[Mapping#penelusuran|hasil pemetaannya]]'' seperti berikut ini:
 
 # <b>[[Sizing#Dimensi|Tahap 139]]</b>: Koneksi angka 36 yang ada di [[Mapping#piramida|di ujung pemetaan]] yang telah diuraikan di atas dengan ''[[2#khusus|π(10³)]]'' yang diperoleh dengan cara pemecahan 10 node [[Mapping#basis|tetraktis]] kedalam tiga (3) tahap sehingga total noktah nya 10 x 10 x 10 atau 1000 identik dengan 10 pangkat (1+0+2). Diantaranya akan ada 168 bilagan² prima. Ini diproses via karakter dasar dari angka ''[[102]]'' dan ''[[66]]''. Karena formasi pemetaan seluruhnya telah gunakan 29 angka maka outputnya akan berupa koneksi dari sisa objek pemetaan yaitu '''''168''''' minus 29 atau 139 objek dari [[Mapping#Validasi|Formasi-7]].
 # <b>[[Sorting#Dimensi|Tahap 247]]</b>: Koneksi antara tujuh (7) grup dari 139 objek di atas dengan tujuh (7) grup dari formasi sistem yaitu ''[[Program#Bagan|Formasi-1729]]'' yang berjumlah 1729 dibagi 7 atau 247.  Ini dilakukan via 200 objek yang dimiliki angka tiga (3) dengan formasi hexagon dari angka enam (6) dari 200 objek tersebut atau 206 pada angka tujuh (7). Prosesnya dilakukan via karakter angka tujuh (7) dengan melibatkan karakter angka 40 sehingga membentuk kekuatan prima di angka 47.
