@@ -313,6 +313,30 @@ Karena jumlah objek pada formasi ini adalah 29 maka sisanya otomatis adalah obje
 
 Sekarang pasti Anda bertanya bagaimana menempatkan objeknya ya kan. 
 
+Disinilah kita akan perlukan program komputer. Caranya adalah kita ambil 29 repository. Kemudian kita alokasikan folder khusus dengan file disitu isi identitas dan bobot mengikuti angka pada tabulasinya. 
+
+Contoh untuk angka 2, kita tempatkam folder lalu isi dengan tiga (3) file kita isi di masing² file seperti ini:
+
+File ke-1:
+```php
+id: 2
+weight: 1
+```
+
+File ke-2:
+```php
+id: 2
+weight: 30
+```
+
+File ke-3:
+```php
+id: 2
+weight: 40
+```
+
+Hal yang sama kita lakukan kepada objek lainnya. 
+
 Berikut saya uraikan bentuk geometris dan uraian prosesnya:
 
 ; Objek
