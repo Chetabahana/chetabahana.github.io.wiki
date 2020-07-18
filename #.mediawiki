@@ -406,7 +406,9 @@ Berikut saya uraikan bentuk geometris dan uraian prosesnya:
 
 ; Objek
 
-[[https://user-images.githubusercontent.com/36441664/87847733-88c6bf00-c904-11ea-8b9b-69d41881b811.png]]
+Tugas pertama yang akan dilakukan oleh sistem ini adalah membuat kerangka bagi 139 objek turunan dari tujuh (7) objek yang kita sudah setel. 
+
+Detilnya bisa anda ikuti pada uraian angka ''[[102#Profile|seratus dua (102)]]'' yang hasilnya adalah seperti berikut ini:
 
 ; 139 = 19 + 17 + 11 + 12 + 19 + 18 + 43
 
@@ -429,6 +431,8 @@ Berikut saya uraikan bentuk geometris dan uraian prosesnya:
    1     2     3  |  4     5     6     7     8     {9}
 ```
 
+Berikutnya 102 dengan angka 66 akan memulai proses pengisian dengan terlebih dahulu melakukan proses koneksi terhadap sistem bilangan prima di bawah naungan angka sistem yaitu 1000.
+
 ```json
 1–100 -> 25 numbers (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97)
 
@@ -450,6 +454,8 @@ Berikut saya uraikan bentuk geometris dan uraian prosesnya:
 
 901–1000 -> 14 numbers (907, 911, 919, 929, 937, 941, 947, 953, 967, 971, 977, 983, 991, 997)
 ```
+
+[[https://user-images.githubusercontent.com/36441664/87847733-88c6bf00-c904-11ea-8b9b-69d41881b811.png]]
 
 ```json
  i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
