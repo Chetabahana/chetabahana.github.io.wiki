@@ -406,30 +406,7 @@ Berikut saya uraikan bentuk geometris dan uraian prosesnya:
 
 ; Objek
 
-Tugas pertama yang akan dilakukan oleh sistem ini adalah membuat kerangka bagi 139 objek turunan dari tujuh (7) objek yang kita sudah setel. Detilnya bisa anda ikuti pada uraian angka ''[[102#Profile|seratus dua (102)]]'' yang hasilnya adalah seperti berikut ini:
-
-; 139 = 19 + 17 + 11 + 12 + 19 + 18 + 43
-
-```json
-+-----+-----+-----+-----+
-| {3} |  4  |  6  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  3  |  2  |  7  | 17
-+-----+-----+-----+-----+
-|  6  |  6  | 12 (M dan F)
-+-----+-----+-----+
-|  3  |  3  |  5  | 11
-+-----+-----+-----+-----+
-|  4  |  4  |  5  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  5  |  8  | 18
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | {43} (C1 dan C2)
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-   1     2     3  |  4     5     6     7     8     {9}
-```
-
-Berikutnya 102 dengan angka 66 akan melakukan proses koneksi terhadap sistem bilangan prima angka sistem yaitu 1000 via koneksi ke Formasi-29 dalam ''[[Flowchart#Metode|tiga (3) tahap]]''. 
+Prosea awal 102 akan melakukan proses koneksi terhadap sistem yang telah disiapkan oleh 66 yaitu 168 angka prima 1000 via koneksi ke Formasi-29 dalam ''[[Flowchart#Metode|tiga (3) tahap]]''. 
 
 ```json
 1–100 -> 25 numbers (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97)
@@ -451,6 +428,30 @@ Berikutnya 102 dengan angka 66 akan melakukan proses koneksi terhadap sistem bil
 801–900 -> 15 numbers (809, 811, 821, 823, 827, 829, 839, 853, 857, 859, 863, 877, 881, 883, 887)
 
 901–1000 -> 14 numbers (907, 911, 919, 929, 937, 941, 947, 953, 967, 971, 977, 983, 991, 997)
+```
+
+
+Tugas pertama yang akan dilakukan oleh sistem ini adalah membuat kerangka bagi 139 objek turunan dari tujuh (7) objek yang kita sudah setel. Detilnya bisa anda ikuti pada uraian angka ''[[102#Profile|seratus dua (102)]]'' yang hasilnya adalah seperti berikut ini:
+
+; 139 = 19 + 17 + 11 + 12 + 19 + 18 + 43
+
+```json
++-----+-----+-----+-----+
+| {3} |  4  |  6  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  3  |  2  |  7  | 17
++-----+-----+-----+-----+
+|  6  |  6  | 12 (M dan F)
++-----+-----+-----+
+|  3  |  3  |  5  | 11
++-----+-----+-----+-----+
+|  4  |  4  |  5  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  5  |  8  | 18
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | {43} (C1 dan C2)
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+   1     2     3  |  4     5     6     7     8     {9}
 ```
 
 [[https://user-images.githubusercontent.com/36441664/87847733-88c6bf00-c904-11ea-8b9b-69d41881b811.png]]
