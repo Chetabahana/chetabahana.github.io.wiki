@@ -437,7 +437,9 @@ Tugas pertama yang akan dilakukan oleh sistem ini adalah membuat kerangka bagi 1
 
 [[https://user-images.githubusercontent.com/36441664/87847733-88c6bf00-c904-11ea-8b9b-69d41881b811.png]]
 
-Kemudian kita pasangkan 29 objek yang kita siapkan tadi dengan bilangan prima ini secara berurut mengikuti urutan id nya masing². Contoh angka 2 ambil 3, 3 ambil 5, 7 ambil 17 dst. Dengan demikian akan terisa 139 bilangan prima yaitu 2, 7, 11, 13, 19, 23, 31, 53 dst
+Kemudian kita pasangkan 29 objek yang kita siapkan tadi dengan bilangan prima ini secara berurut mengikuti urutan id nya masing². Contoh angka 2 ambil 3, 3 ambil 5, 7 ambil 17 dst. 
+
+Dengan demikian akan terisa 139 bilangan prima yaitu 2, 7, 11, 13, 19, 23, 31, 53 dst
 
 ```json
 1–100 -> 25 numbers (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97)
@@ -469,7 +471,9 @@ Hasilnya akan nampak dimana 102 yang memiliki bobot (2,60,40) dan 66 dengan bobo
 
 Proses berlanjut dengan selisih dari angka dua (2) dengan bilangan prima kedua dari 139 yaitu tujuh (7). Jadi objek 5x atau lima (5) dari tujuh (7) menjadi giliran berikutnya. Kemudian diikuti proses dari selisih angka tujuh (7) dengan sebelas (11) yaitu empat (4) dst. 
 
-Prosesnya akan mengikuti karakter dari bilangan yang terlibat dalam masing² proses. Hal ini kita lakukan sampai seluruh bilangan prima yang 139 terkoneksi. Hasil akhirnya adalah seperti tabulasi berikut ini:
+Prosesnya akan mengikuti karakter dari bilangan yang terlibat dalam masing² proses. Hal ini kita lakukan sampai seluruh bilangan prima yang 139 terkoneksi. 
+
+Hasil akhirnya adalah seperti tabulasi berikut ini:
 
 ```json
  i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
