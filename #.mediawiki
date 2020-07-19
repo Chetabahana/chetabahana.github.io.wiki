@@ -482,6 +482,36 @@ Tugas pertama yang akan dilakukan oleh sistem ini adalah membuat kerangka bagi 1
 
 ; Mapping
 
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (5) -------
+  1  +-----+            |
+     |  2  | (7)        |
+-----+-----+------      |
+     |  3  | (11) ‹--3x--
+  2  +-----+            |
+     |  4  | (13)       |
+-----+-----+------      |      
+     |  5  | (17) ‹--2x--
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+
+Permutation:
+66 = 6 & 6
+6 + 6 = 12
+
+5 + 7 = 12 = d(3)
+11 + 13 = 24 = d(6)
+17 + 19 = 6 x 6 = d(9)
+
+6 + 6 » d(3,6,9) » 6 x 6
+114 x 19 + 117 + 119 + 114 x 19 = 6236
+```
 [[https://user-images.githubusercontent.com/36441664/87847720-81071a80-c904-11ea-8295-6f6de0376cdd.png]]
 
 ```json
@@ -552,35 +582,6 @@ Tugas pertama yang akan dilakukan oleh sistem ini adalah membuat kerangka bagi 1
 
 [[https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg]]
 
-```
-Twin Primes: 
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (5) -------
-  1  +-----+            |
-     |  2  | (7)        |
------+-----+------      |
-     |  3  | (11) ‹--3x--
-  2  +-----+            |
-     |  4  | (13)       |
------+-----+------      |      
-     |  5  | (17) ‹--2x--
-  3  +-----+
-     |  6  | (19)
------+-----+------
-
-Permutation:
-66 = 6 & 6
-6 + 6 = 12
-
-5 + 7 = 12 = d(3)
-11 + 13 = 24 = d(6)
-17 + 19 = 6 x 6 = d(9)
-
-6 + 6 » d(3,6,9) » 6 x 6
-```
 
 [[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
