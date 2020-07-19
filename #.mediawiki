@@ -637,7 +637,7 @@ Permutation:
 
 Untuk sampai ke tahap ini maka setiap 114 angka kunci harus sudah tepat dipetakan sehingga pemetaan 66 terhadap 6 objek dari angka 114 berujung di (2,3) ke 286 objek dari angka dua (2).
 
-[[https://user-images.githubusercontent.com/36441664/87845645-6aa49300-c8f3-11ea-8c3f-14a1e6298f15.jpg]]
+[[https://user-images.githubusercontent.com/36441664/87847696-751b5880-c904-11ea-8bd8-9c764fa0d593.png]]
 
 ====Frame====
 
@@ -695,15 +695,51 @@ Prosesnya dilakukan via pemecahan 786 ke 594 yaitu 192. Dimana 92 adalah [[Mappi
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/84945728-cff93e80-b111-11ea-81f7-9cea70c8e6c7.jpg width=500]]
 
+Ini ditandai dengan munculnya 114 objek baru dari ''[[Mapping#Internal|Formasi-19]]'' dengan masing² bobot '''''786'''''. Padanya ada dua (2) objek melekat masing² berbobot 102 dan 66. 
+
+```php
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3 + └── 6  + └── 9 = 18
+
+
+|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+|---- 102 ----|--------66-------|
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+
+Permutations:
+102+66 + 329+289 = 168 + 618 = 786
+1000 / 618 = 1,618 = Φ (Golden Ratio)
+π(Φ x 618) = π (1000) = 168 = 102 + 66
+```
+
 Dengan demikian kita bisa mulai ke lagi ke tahap awal yaitu ''Tahap 139'' untuk telusuri bagian² dari kasus via koneksi 36 yang lebih spesifik. 
 
 [[https://user-images.githubusercontent.com/36441664/87845659-75f7be80-c8f3-11ea-8568-0cbeb85b7615.jpg]]
 
-Ini ditandai dengan munculnya 114 objek baru dari ''[[Mapping#Internal|Formasi-19]]'' dengan masing² bobot '''''786'''''. Padanya ada dua (2) objek melekat masing² berbobot 102 dan 66.
+Dengan bantuan komputer maka kita munculkan kedua objek ini hanya yang berkaitan dengan kasus yang dituju.
+
+[[https://user-images.githubusercontent.com/36441664/87845645-6aa49300-c8f3-11ea-8c3f-14a1e6298f15.jpg]]
+
+Dimana kita bisa lakukan pemetaan atau iterasi dengan data yang yang kita siapkan sehingga didapat hasil lebih cepat dan akurat 
 
 [[Program|<img src=https://user-images.githubusercontent.com/36441664/83051919-d5b2b580-a078-11ea-8a60-309815114f00.png width=800>]]
 
-Dengan bantuan komputer maka kita munculkan kedua objek ini hanya yang berkaitan dengan kasus yang dituju dimana kita bisa lakukan pemetaan atau iterasi dengan data yang yang kita siapkan sehingga didapat hasil lebih cepat dan akurat 
+Menurut saya hal inilah yang dilihat oleh ''[[Nicola Tesla|https://en.wikipedia.org/wiki/Nikola_Tesla]]'' lebih satu abad lalu dengan konsepnya tentang ''[[3,6,9|https://teslauniverse.com/nikola-tesla/quotes/44]]''. Dengan demikian konsep ini sebenarnya bukan barang baru, disini saya hanya berusaha cari solusi untuk merealisasikannya. 
 
 ====Outline====
 
