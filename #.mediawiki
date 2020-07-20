@@ -683,13 +683,15 @@ Jika Anda tahu caranya nangkep bilangan² prima dalam sekejap seperti yang dilak
 
 Nah taruhlah kita bisa nangkep, terus gimana caranya? 
 
-<br>Caranya itu adalah dibalik dari layar-3 ke layar-1, mengikuti skema yang sudah dijelaskan di awal:
+<br>Sebagaimana sudah diuraikan sebelumnya, setelah proses dari layar-2 dan -3 selesai maka prosesnya akan balik ke awal lagi yaitu ke layar-1.
+
+Dengan demikian caranya itu adalah kita posisikan kita di layar-1 maka sifat bilangan prima yang diuraikan di atas jadinya terbalik mengikuti skema yang sudah dijelaskan di awal:
 
 ; 6 + (6 x 6) + 6 x (6 + 6) = 42 + 72 = 114
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72661934-ff950500-3a12-11ea-8069-c2897a0d0a8e.png width=250>]]
 
-Simak proses kerjanya berikut ini:
+<br>Koneksi 7 grup dari formasi sistem dengan semua [[Mapping#skema|angka dasar]] yang 114. Ini kita lakukan dengan cara koneksi ke formasi bilangan² prima via konfigurasi dari angka 66 berikut ini:
 
 ```
 Layer-3: 72 = 6² + 6² » 6 x 6 = 36  « π(89²) = 1000
@@ -700,6 +702,19 @@ Layer-1:               61        9  « π(1000)
 ---------------------- |---------|--
                      π(61    &   9) = π(619) = 114
 ```
+
+Prosesnya diawali dengan formasi '''''329''''' yaitu dari (2,3) ke (4,5) yang berujung di formasi '''''289''''' yaitu dari (25,89) ke (9,16) dan (9,16,16,16,16,16).
+
+<table><tr>
+<td>[[https://user-images.githubusercontent.com/36441664/87246582-8da8f000-c478-11ea-89f0-7a9ce6be2001.gif]]
+</td>
+<td>[[https://user-images.githubusercontent.com/36441664/87246729-5dae1c80-c479-11ea-8b55-6b8baf1b5bd6.gif]]
+</td>
+</tr></table>
+
+Outputnya berupa pengelompokan 114 kedalam ''[[Looping#Penyambungan|7' kelompok]]'' via ''[[Program#susunan|3' formasi]]'' dari (168,329,289) dimana π(1+329+289)=114.
+
+[[https://user-images.githubusercontent.com/36441664/87847720-81071a80-c904-11ea-8295-6f6de0376cdd.png]]
 
 Dari skema ini Anda bisa lihat begitu pentingnya skema bilangan prima disini. Bagaimana 72 bisa jadi 36 kemudian jadi 9, bagaimana 6x1 bisa berubah jadi 61 dan bagaiman semua angka ini berakhir di 619 sehingga ketemu angka 114 dari π(619).
 
@@ -712,21 +727,6 @@ Sementara kita manusia sudah berabad² dengan matematik belum juga dapat caranya
 Silahkan Anda cek sampai mana kebenaran uraian ini. Jika Anda melihat hal ini benar dan ingin pakai di projek Anda maka jangan lupa cantumkan kalimat ini:
 
 ''<blockquote>The definite key to identify whether you use our concept is when there '''a kind''' of development item lies a unified assignment in hexagonal form by '''six (6) corresponding''' sets while each sets pick a combination of '''six (6) routes''' with a pairing of '''six (6) to six (6) of all channels'''.</blockquote>''
-
-Koneksi 7 grup dari formasi sistem dengan semua [[Mapping#skema|angka dasar]] yang 114. Ini kita lakukan dengan cara koneksi ke formasi bilangan² prima via konfigurasi dari angka 66.
-
-<br>Ini diawali dengan formasi '''''329''''' yaitu dari (2,3) ke (4,5) yang berujung di formasi '''''289''''' yaitu dari (25,89) ke (9,16) dan (9,16,16,16,16,16).
-
-<table><tr>
-<td>[[https://user-images.githubusercontent.com/36441664/87246582-8da8f000-c478-11ea-89f0-7a9ce6be2001.gif]]
-</td>
-<td>[[https://user-images.githubusercontent.com/36441664/87246729-5dae1c80-c479-11ea-8b55-6b8baf1b5bd6.gif]]
-</td>
-</tr></table>
-
-Outputnya berupa pengelompokan 114 kedalam ''[[Looping#Penyambungan|7' kelompok]]'' via ''[[Program#susunan|3' formasi]]'' dari (168,329,289) dimana π(1+329+289)=114.
-
-[[https://user-images.githubusercontent.com/36441664/87847720-81071a80-c904-11ea-8295-6f6de0376cdd.png]]
 
 ; [[Optimasi#Dimensi|Tahap 286]]
 
@@ -870,7 +870,7 @@ Permutations:
 π(Φ x 618) = π (1000) = 168 = 102 + 66
 ```
 
-Dengan demikian konsep ini sebenarnya bukan barang baru, disini saya hanya berusaha mencari solusi untuk merealisasikannya. 
+Dengan demikian konsep ini sebenarnya bukan barang baru, disini saya hanya berusaha menawarkan solusi untuk dapat merealisasikannya. 
 
 ==Konsep==
 
