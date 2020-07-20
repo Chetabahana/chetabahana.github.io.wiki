@@ -685,13 +685,13 @@ Nah taruhlah kita bisa nangkep, terus gimana caranya?
 
 <br>Sebagaimana sudah diuraikan sebelumnya, setelah proses dari layar-2 dan -3 selesai maka prosesnya akan balik ke awal lagi yaitu ke layar-1.
 
-Dengan demikian caranya itu adalah kita posisikan kita di layar-1 maka sifat bilangan prima yang diuraikan di atas jadinya terbalik mengikuti skema yang sudah dijelaskan di awal:
+Dengan demikian caranya itu adalah kita posisikan kita di layar-1 maka sifat bilangan prima yang diuraikan di atas jadinya terbalik dari konfigurasi dari 6 unit angka 6 yang sudah dijelaskan di awal:
 
-; 6 + (6 x 6) + 6 x (6 + 6) = 42 + 72 = 114
+; 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6) = 72 + 42 = 114
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72661934-ff950500-3a12-11ea-8069-c2897a0d0a8e.png width=250>]]
 
-<br>Koneksi 7 grup dari formasi sistem dengan semua [[Mapping#skema|angka dasar]] yang 114. Ini kita lakukan dengan cara koneksi ke formasi bilangan² prima via konfigurasi dari angka 66 berikut ini:
+<br>Disini prosesnya terjadi dengan koneksi 7 grup dari formasi sistem dengan semua [[Mapping#skema|angka dasar]] yang 114 via formasi bilangan² prima berikut ini:
 
 ```
 Layer-3: 72 = 6² + 6² » 6 x 6 = 36  « π(89²) = 1000
@@ -703,7 +703,7 @@ Layer-1:               61        9  « π(1000)
                      π(61    &   9) = π(619) = 114
 ```
 
-Prosesnya diawali dengan formasi '''''329''''' yaitu dari (2,3) ke (4,5) yang berujung di formasi '''''289''''' yaitu dari (25,89) ke (9,16) dan (9,16,16,16,16,16).
+Jadi prosesnya diawali dengan formasi '''''π(10000)''''' terkoneksinya (2,3) ke (4,5) sampai ke ujung di formasi ''''π(89²)''''' yaitu (25,89) via (9,16) dan (9,16,16,16,16,16).
 
 <table><tr>
 <td>[[https://user-images.githubusercontent.com/36441664/87246582-8da8f000-c478-11ea-89f0-7a9ce6be2001.gif]]
@@ -712,7 +712,12 @@ Prosesnya diawali dengan formasi '''''329''''' yaitu dari (2,3) ke (4,5) yang be
 </td>
 </tr></table>
 
-Outputnya berupa pengelompokan 114 kedalam ''[[Looping#Penyambungan|7' kelompok]]'' via ''[[Program#susunan|3' formasi]]'' dari (168,329,289) dimana π(1+329+289)=114.
+Outputnya berupa pengelompokan 114 kedalam ''[[Looping#Penyambungan|7' kelompok]]'' via ''tiga (3)'' formasi dari bilangan prima. 
+
+Dengan kata lain setiap objek yang tidak bisa ikut formasi akan otomatis tersisihkan. 
+Hal ini karena sifat bilangan² prima itu saklek: '''''Take It or Leave It. Finish.'''''.
+
+Disini Anda tentunya bisa paham mengapa kromosom dapat mereplikasi turunan dengan konfigurasi induk.
 
 [[https://user-images.githubusercontent.com/36441664/87847720-81071a80-c904-11ea-8295-6f6de0376cdd.png]]
 
