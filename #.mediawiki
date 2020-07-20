@@ -294,6 +294,7 @@ Permutation:
 139 = 62 + 40 + 37
 139 = 102 + 37
 ```
+===Form===
 
 Dari uraian di atas tentu timbul pertanyaan, yang 10 objek itu objek apa lagi ya kan.
 
@@ -378,7 +379,7 @@ Disinilah benang merah yang saya maksud.
 
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[Collections#kelompok|the P vs NP question]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 
-===Form===
+====Shape====
 
 Sekarang pasti Anda bertanya bagaimana menempatkan objeknya ya kan. 
 
@@ -415,6 +416,8 @@ Dari sini maka kita masuk ke ''[[Tahap-139|https://github.com/chetabahana/chetab
 Proses selanjutnya tentu Anda sudah dapat menebak. Ya betul kita akan masuk ke masing² dari enam (6) tahap yang sudah diuraikan di atas. 
 
 Berikut saya uraikan bentuk geometris dan uraian prosesnya:
+
+====Profile====
 
 ; ''[[Tahap-139|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#umum]]''. 
 
@@ -615,6 +618,8 @@ Masalahnya itu karena tidak pernah bisa beranjak meningkat dari prime '''''[[Pro
 
 Menurut saya persoalan ini akan tetap saja disitu sepanjang sifat bilangan prima di layar-2 dan -3 ini tidak tersentuh.
 
+===Node===
+
 ; [[Looping#Dimensi|Tahap 114]]
 
 Koneksi 7 grup dari formasi sistem dengan semua [[Mapping#skema|angka dasar]] yang 114. Ini kita lakukan dengan cara koneksi ke formasi bilangan² prima via konfigurasi dari angka 66.
@@ -687,7 +692,7 @@ Untuk sampai ke tahap ini maka setiap 114 angka kunci harus sudah tepat dipetaka
 
 Sampai disini tentu Anda paham mengapa kromosom itu ''[[23#pola|prime 23]]''. Karena awalnya ada di formasi (2,3) ini dan ujung siklus pemetaannya ada di ''[[46#pola|angka 46]]'' yaitu 23 kali dua (2).
 
-====Shape====
+====Theory====
 
 Selanjutnya akan diuraikan secara detil dimana pada siklusnya akan meregenerasi [[Tree#identifikasi|tunas pohon]] dengan formasi yang sama dengan formasi sistem tanpa batas seperti halnya Sistem-DNA. 
 
@@ -714,6 +719,8 @@ Mapping
 ```
 
 [[0#khusus|<img src=https://user-images.githubusercontent.com/36441664/83189806-b2146b80-a15b-11ea-869a-49a568775566.jpg>]]
+
+====Outline====
 
 ; [[Capturing#Dimensi|Tahap 157]]
 
@@ -805,11 +812,14 @@ Permutations:
 
 Dengan demikian konsep ini sebenarnya bukan barang baru, disini saya hanya berusaha mencari solusi untuk merealisasikannya. 
 
-====Profile====
+==Konsep==
 
 Uraian detil dari enam (6) tahapan ini saya sajikan masing² pada bagian tersendiri. Anda bisa ikuti dengan cara mengklik tautan² yang saya sertakan di atas. 
 
 Selanjutnya saya hanya uraikan detil referensi yang menjadi acuan. 
+
+===Logics===
+====Umum====
 
 ```
 Index Composite
@@ -1254,19 +1264,23 @@ Index TPC Idx Twin TPC
 19 (333, 334) (19422, 19428)
 ```
 
-===Node===
+====Khusus====
 
+===System===
 [[https://user-images.githubusercontent.com/36441664/72431069-86a16d80-37c6-11ea-9cd2-cfa1047945ee.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/72779762-9f3ed700-3c4f-11ea-8dcb-5989527d2f08.jpg]]
 
-====Theory====
+====Outlook====
+====Scheme====
+
+===Pattern===
 
 [[https://user-images.githubusercontent.com/36441664/72173893-1e8c0980-340b-11ea-92bf-b119d592f4ec.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/72171736-2a290180-3406-11ea-8c64-bfbf41d34336.jpg]]
 
-====Outline====
+====Grounds====
 
 Dari semua referensi salah satu yang menurut saya paling membantu dalam perumusan metoda yang digunakan dalam projek ini adalah teori perhitungan jumlah bilangan prima:
 
@@ -1304,7 +1318,15 @@ Sehubungan banyaknya web yang hilang dari peredaran saat saya perlukan lagi maka
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83912197-a1857600-a797-11ea-87dd-b2eb5a4467e6.png>|https://www.primesdemystified.com/countingprimes.html]]
 
-==Konsep==
+====Diagram====
+
+==Realisasi==
+
+===Korelasi===
+====Filosofi====
+====Analogi====
+
+===Template===
 
 Berikutnya saya akan uraikan referensi dalam bentuk geometri yang digunakan dalam projek ini dimana kita akan realisasikan pola dari sistem seperti telah diuraikan sebelumnya:
 
@@ -1312,19 +1334,11 @@ Berikutnya saya akan uraikan referensi dalam bentuk geometri yang digunakan dala
 
 [[Program|<img src=https://user-images.githubusercontent.com/36441664/83051919-d5b2b580-a078-11ea-8a60-309815114f00.png width=800>]]
 
-===Logics===
-
-====Umum====
-====Khusus====
-
-===System===
-====Outlook====
-
 Trefoil (dari trifolium Latin, "tanaman berdaun tiga") adalah bentuk grafik yang terdiri dari garis besar tiga cincin yang tumpang tindih.
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/82712410-147bf080-9cb2-11ea-8700-3519343f4404.jpg>]]
 
-====Scheme====
+====Package====
 
 Bentuk simpul memetakan kiasan dari suatu hubungan atau ikatan dengan bentuk tertentu supaya tidak mudah lepas.
 
@@ -1346,22 +1360,12 @@ Bentuk simpul memetakan kiasan dari suatu hubungan atau ikatan dengan bentuk ter
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/82712443-278ec080-9cb2-11ea-93f9-7a34b6927a8d.jpg width=800>]]
 
-===Pattern===
-====Grounds====
-====Diagram====
-
-==Realisasi==
-===Korelasi===
-====Filosofi====
-[[https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png]]
-
-====Analogi====
+====Updating====
 [[https://user-images.githubusercontent.com/36441664/72820745-008f9600-3ca2-11ea-986a-471d286689e8.jpg]]
 
-===Template===
-====Package====
-====Updating====
 ===Delivery===
+[[https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png]]
+
 ====Branching====
 
 * [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
