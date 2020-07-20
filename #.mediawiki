@@ -623,6 +623,29 @@ Menurut saya persoalan ini akan tetap saja disitu sepanjang sifat bilangan prima
 
 ===Node===
 
+Pada bagian ini kita akan masuk ke angka dasar dari sistem yaitu 114.
+
+```
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+----- 
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36 = 3 & 6 = 9 » 9 x 6 = 42
+     |  3  | 11
+  2  +-----+
+     |  4  | 13                                    } 114
+-----+-----+------
+     |  5  | 17
+  3  +-----+     } 36 = 6 x 6 » 6 x 6 + 6 x 6 = 72
+     |  6  | 19
+-----+-----+------
+```
+
+
 ====Theory====
 
 ; [[Looping#Dimensi|Tahap 114]]
