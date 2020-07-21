@@ -563,9 +563,28 @@ Hasil akhirnya adalah seperti tabulasi berikut ini:
  30 | 139 |*3:4:9 | (40,50) & (50,40) = 7 pairs | 40 + 50 = 90 = d(9) » | 10143
 ```
 
-Proses di atas ini selesai mengkoneksi 139 prima namun ini pada layar petama. Setelah selesai maka 102 dan 66 akan masuk ke tahap selanjutnya yaitu masuk ke Layar-2 dan -3.
+Jika output ini bisa virtual namun untuk menghindari beban iterasi maka saya sarankan Anda ambil satu repository buat folder dan file sesuai konfigurasinya.  
+
+Untuk propertinya kita tambahkan urutan data group dan object yang 29. Sehingga file yang paling akhir yaitu yang ke-139 akan berisi data seperti ini.
+
+```
+id: 1
+group: 7
+row: 29
+collumn: 7
+prime: 139
+weight: 50
+```
+
+Dapat Anda lihat bahwa jumlah property nya enam (6) dimana jika Anda gabung data dari tiga (3) property teratas dari file ini maka akan membentuk angka 1729 sesuai dengan formasi dasar yaitu ''[Program#Bagan|Formasi 1729]]''.
+
+Sampai tahap ini kita selesai mengkoneksi 139 prima.
+
+Congratulations! 
 
 ; [[Sorting#Dimensi|Tahap 247]]
+
+Setelah selesai maka 102 dan 66 akan masuk ke tahap selanjutnya yaitu masuk ke Layar-2 dan -3.
 
 Yang pertama Anda harus pegang adalah bahwasanya objek trtraktis dari 102 itu bekerja berdasarkan node nya yang 10. Jadi tiap proses akan selalu ada hubungan dengan jumlah 10 ini. 
 
