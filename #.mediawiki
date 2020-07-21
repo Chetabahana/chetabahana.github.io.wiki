@@ -759,7 +759,16 @@ Output 72 dan 42 ini adalah '''''Formasi 73''''' yaitu terkoneksinya ''7 (tujuh)
 
 Ini diproses mulai dengan (2,3) ke (4,5) terus sampai ke ujung di formasi '''''π(89²)''''' yaitu (25,89) via (9,16) dan (9,16,16,16,16,16) dimana 9=3x3, 16=4x4, 25=5x5=(2,3)², dan 25+89 = 114.
 
-Dengan demikian setiap objek yang tidak bisa ikut formasi akan otomatis tersisihkan. 
+Dengan demikian setiap objek yang tidak bisa ikut formasi akan otomatis tersisihkan. Contohnya jika Anda jeli tentu bertanya kenapa 9 dan 16 kan? 
+
+Dia berasal dari 89².
+Jadi karena sifat rekombinasi Layar-3 adalah via multiplikasi maka skema nya seperti ini:
+
+```
+89²
+└─ 8 x 2 = 16
+└─ 9 x 2 = 18
+```   
 
 Hal ini karena sifat bilangan² prima itu saklek: '''''Take It or Leave It. Finish.'''''.
 
