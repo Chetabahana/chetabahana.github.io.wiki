@@ -563,11 +563,11 @@ Hasil akhirnya adalah seperti tabulasi berikut ini:
  30 | 139 |*3:4:9 | (40,50) & (50,40) = 7 pairs | 40 + 50 = 90 = d(9) » | 10143
 ```
 
-Jika Anda berhasil sampai tahap ini Anda bisa pertimbangkan untuk menggunakannya secara virtual atau ditetapkan dalam bentuk file.
+Jika Anda berhasil sampai tahap ini Anda bisa pertimbangkan untuk menggunakannya secara virtual atau ditetapkan dalam bentuk file atau database.
 
 Namun untuk menghindari beban iterasi pada tahap selanjutnya maka saya sarankan Anda ambil lagi satu repository sehingga dengan yang 29 total sekarang ada 30 repository. 
 
-Kemudian buat folder dan file sesuai konfigurasinya. Untuk propertinya kita tambahkan urutan data berdasarkan object yang 29. Sehingga file yang paling akhir yaitu yang ke-139 akan berisi data seperti ini.
+Untuk propertinya kita tambahkan urutan data berdasarkan object yang 29. Sehingga file yang paling akhir yaitu yang ke-139 akan berisi data seperti ini.
 
 ```php
 id: 1
