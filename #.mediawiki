@@ -570,13 +570,12 @@ Jenis bobot ini sendiri akan mengikuti '''''[[0#pola|Pola 10x10x10]]''''' sehing
 ```php
 id: 1
 group: 7
-row: 29
-collumn: 7
+objek: 29
 prime: 139
 weight: 50
 ```
 
-Dapat Anda lihat bahwa jumlah property nya enam (6) dimana jika Anda gabung data dari tiga (3) property teratas akan membentuk angka 1729 sesuai formasi dasar yaitu '''''[[Program#Bagan|Formasi 1729]]'''''.
+Dapat Anda lihat bahwa jumlah minimum property itu adalah lima (5) dimana tiga (3) property teratas membentuk angka 1729 sesuai formasi dasar yaitu '''''[[Program#Bagan|Formasi 1729]]'''''.
 
 Sampai tahap ini kita selesai mengkoneksi 139 prima.
 
