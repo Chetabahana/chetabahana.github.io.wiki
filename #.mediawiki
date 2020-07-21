@@ -563,9 +563,11 @@ Hasil akhirnya adalah seperti tabulasi berikut ini:
  30 | 139 |*3:4:9 | (40,50) & (50,40) = 7 pairs | 40 + 50 = 90 = d(9) » | 10143
 ```
 
+Proses di atas ini selesai mengkoneksi 139 prima namun ini pada layar petama. Setelah selesai maka 102 dan 66 akan masuk ke tahap selanjutnya yaitu masuk ke Layar-2 dan -3.
+
 ; [[Sorting#Dimensi|Tahap 247]]
 
-Proses di atas ini selesai mengkoneksi 139 prima namun ini pada layar petama. Setelah selesai maka 102 dan 66 akan masuk ke tahap selanjutnya yaitu masuk ke Layar-2 dan -3.
+Yang pertama Anda harus pegang adalah bahwasanya objek trtraktis dari 102 itu bekerja berdasarkan node nya yang 10. Jadi tiap proses akan selalu ada hubungan dengan jumlah 10 ini. 
 
 <br>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
 
@@ -577,23 +579,13 @@ Prosesnya dilakukan via koneksi dengan karakter angka empat (4) sehingga membent
 
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74100073-58ad1000-4b5d-11ea-93e0-adfeb9706e07.png width=350>]]
 
+Urutan prosesnya sendiri sama seperti layar-1 dimulai dari objek 2x, lanjut yang 5x dst sampai 29 objek. 
+
 [[https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg]]
-
-Sifat bilangan prima tidak sama lagi dengan layar-1. Disini 139 tidak lagi merupakan angka seperti yang kita kenal melainkan masuk ke dimensi di atasnya seperti ini:
-
-; 139 = 13<sub>1</sub>9<sub>2</sub>
-
-[[https://user-images.githubusercontent.com/36441664/87847735-895f5580-c904-11ea-826e-5da78b17dc00.png]]
-
-Hal ini dikarenakan pada layar-2 maka bilangan prima yang dipakai naik 10 kali lipat dari 1000 ke 10000 yaitu π(1000)=168 ke [[π(10000)=1229|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#scheme]] dimana sifatnya rekombinasi dengan akar digital. 
-
-; π(10000) = 1229 = 12 & 29 » d(12) & 29 » 329
-
-Urutan prosesnya sendiri sama seperti layar-1 dimulai dari objek 2x, lanjut yang 5x dst sampaai 29 objek. Karenanya pada pemetaan ini angka 139 di layar-2 (zona 329) ada di indeks 13:9 tepat berada ditengah (lihat tabulasi pemetaan).
 
 <br>Sedangkan angka prima yang pertama kali diproses masing² adalah 9 dan 27 sesuai gabungan dari prima pertama dan kedua dari yang 139. 
 
-Di titik 9 dan 27 ini ada '''''Special Case'''''. :point_up: 
+Interupsi! Di titik 9 dan 27 ini ada '''''Special Case'''''. :point_up: 
 
 Gini ceritanya.. Hush jangan ribut perhatikan Bu Guru!
 
@@ -626,6 +618,18 @@ Istirahat tutup warung. Nanti kontraktor barunya bakal kulonuwun..
 
 Bagus :100: pinter..<br>
 Okeh lanjut.. 
+
+Sifat bilangan prima tidak sama lagi dengan layar-1. Disini 139 tidak lagi merupakan angka seperti yang kita kenal melainkan masuk ke dimensi di atasnya seperti ini:
+
+; 139 = 13<sub>1</sub>9<sub>2</sub>
+
+Karenanya pada pemetaan ini angka 139 di layar-2 (zona 329) ada di indeks 13:9 tepat berada ditengah (lihat tabulasi pemetaan).
+
+<br>[[https://user-images.githubusercontent.com/36441664/87847735-895f5580-c904-11ea-826e-5da78b17dc00.png]]
+
+Hal ini dikarenakan pada layar-2 maka bilangan prima yang dipakai naik 10 kali lipat dari 1000 ke 10000 yaitu π(1000)=168 ke [[π(10000)=1229|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#scheme]] dimana sifatnya rekombinasi dengan akar digital. 
+
+; π(10000) = 1229 = 12 & 29 » d(12) & 29 » 329
 
 Koneksi ini dilakukan berdasarkan tujuh (7) grup dari 139 objek di atas dengan tujuh (7) grup dari formasi sistem yaitu ''[[Program#Bagan|Formasi-1729]]''. Sehingga ujungnya akan masuk dimensi seperti ini:
 
