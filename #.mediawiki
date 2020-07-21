@@ -1475,26 +1475,6 @@ Index TPC Idx Twin TPC
 
 ====Khusus====
 
-; Properti dari [[100.000|https://jalu.ch/coding/primes/download.php?biglist]] bilangan prima pertama
-
-* 2 adalah bilangan prima pertama.
-* 29 adalah bilangan prima ke-10.
-* 541 yang ke-100.
-* 7919 adalah yang ke-1000,
-* 1.299.709 adalah yang ke-100.000.
-* 1287821 adalah palindrom terbesar di 100.000 bilangan prima pertama.
-* 170 palindrom yang ada dalam 100.000 bilangan prima pertama.
-* 929 adalah palindrom prime terbesar di bawah 1000.
-* 13331 adalah palindrom prime terkecil yang memiliki 3 digit berturut-turut.
-* Tidak ada palindrom dengan 4 digit berurutan dalam 100.000 bilangan prima pertama.
-
-; Penjumlahan
-
-* 129 adalah jumlah dari 10 primes pertama yang dijumlahkan.
-* 24.133 adalah jumlah dari 100 bilangan prima pertama.
-* 3.682.913 dari 1.000 pertama
-* 62.260.698.721 dari 100.000 pertama.
-
 ; π(10000)
 
 ```ruby
@@ -1600,7 +1580,7 @@ Index TPC Idx Twin TPC
 * 20,5% dari 100.000 bilangan prima pertama berada dalam kembar utama.
 * Dari 100.000 bilangan prima pertama, ada 10.250 kembar prima. Inilah 500 yang pertama:
 
-```
+```php
 {3, 5}	{5, 7}	{11, 13}	{17, 19}
 {29, 31}	{41, 43}	{59, 61}	{71, 73}
 {101, 103}	{107, 109}	{137, 139}	{149, 151}
@@ -1727,6 +1707,19 @@ Index TPC Idx Twin TPC
 {32057, 32059}	{32117, 32119}	{32141, 32143}	{32189, 32191}
 {32297, 32299}	{32321, 32323}	{32369, 32371}	{32411, 32413}
 ```
+
+; 100.000 bilangan prima pertama
+
+* 2 adalah bilangan prima pertama.
+* 29 adalah bilangan prima ke-10.
+* 541 yang ke-100.
+* 7919 adalah yang ke-1000,
+* 1.299.709 adalah yang ke-100.000 (download 500kb)|https://github.com/chetabahana/skema/files/4956914/100000_primes.zip]]''.
+* 1287821 adalah palindrom terbesar di 100.000 bilangan prima pertama.
+* 170 palindrom yang ada dalam 100.000 bilangan prima pertama.
+* 929 adalah palindrom prime terbesar di bawah 1000.
+* 13331 adalah palindrom prime terkecil yang memiliki 3 digit berturut-turut.
+* Tidak ada palindrom dengan 4 digit berurutan dalam 100.000 bilangan prima pertama.
 
 ===System===
 [[https://user-images.githubusercontent.com/36441664/72431069-86a16d80-37c6-11ea-9cd2-cfa1047945ee.jpg]]
