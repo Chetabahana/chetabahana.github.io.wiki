@@ -1148,18 +1148,25 @@ Selanjutnya kita akan bahas bagaimana metode ini diterapkan dalam rangka mendapa
 
 Jika dalam pemetaan prosedurnya dipetakan terangkum dalam sebuah huruf dengan bentuk Timur yang dikenal dengan huruf ''[[lam-alif|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]]'' maka konsep yang kita akan bahas akan terangkum dalam empat (4) huruf Barat. 
 
-Huruf tersebut berasal dari konsep pemrograman. Karena dunia pemrograman yang saat ini dikembangkam sebagian berasal dari dunia Barat. 
+Huruf tersebut berasal dari konsep pemrograman. Karena dunia pemrograman yang saat ini dikembangkam hampir semuanya berasal dari dunia Barat. 
 
-Dalam dunia pemrograman Anda bisa cek bahwa istilah yang digunakan tidak akan bisa lepas dari kata² yang berasal dari Barat utamanya bahasa Inggris berikut:
+Dalam dunia pemrograman Anda bisa cek bahwa istilah² yang digunakan dalam proses pemrograman tidak akan bisa lepas dari dua (2) kata yang berasal dari bahasa Inggris berikut:
 
-```
+```java
 input <-> output
+```
+
+Namun jika dikembangkan dengan sejumlah objek maka proses dari input ke output ini akan memerlukan pengumpulan dan pengambilan data sehingga muncul dua (2) kata lainnya: 
+
+```java
 query <-> result
 ```
 
-Dalam prosesnya dilakukan bukan dalam arah yang sama melainkan dalam dua (2) dimensi berupa arah secara vertikal dan horizontal:
+Dengan demikian prosesnya dilakukan tidak dalam satu waktu sehingga saat menggabungkan keduanya dilakukan bukan dalam arah yang sama melainkan dalam dua (2) arah.
 
-```
+Untuk menyederhanakannya kita analogikan seperti dua (2) dimensi berupa arah secara vertikal dan horizontal:
+
+```java
                 query
                   Δ
                   |
@@ -1169,7 +1176,7 @@ input <---------- | ----------> output
                 result
 ```
 
-Dengan demikian untuk merangkum kata² dengan arah di atas ini maka kita kumpulkan dengan urutan proae yaitu: ''1. input, 2. query, 3. result dan 4. output'''''. 
+Dengan demikian untuk merangkum kata² dengan arah di atas ini maka kita kumpulkan dengan urutan prosesnya yaitu: ''1. input, 2. query, 3. result dan 4. output'''''. 
 
 Untuk menyederhanakan dalam pemahaman terhadap polanya kita ambil huruf depannya maka muncul empat (4) huruf yang saya maksud di atas yaitu: huruf i yang mewakili input, huruf q mewakili query, huruf r mewakili result dan huruf o mewakili output. 
 
