@@ -1009,6 +1009,24 @@ Untuk sampai ke tahap ini maka setiap 114 angka kunci harus sudah tepat dipetaka
 
 ====Outline====
 
+Sebelumnya sudah saya indikasikan bahwa bobot ini akan mewakili proses. Contoh angka 40 berasal dari 30 dan 10 dan bobot 60 mewakili proses 30 dengan 2.
+
+Nah pada proses ini objek akan dipetakan kedalam formasi kunci prima dimana setiap bobot akan masuk ke bobot yang bersesuain di atas nya kecuali dua bobot dari 102 akan tetap ada di formasi akhir. 
+
+Objek tetraktis adalah 10 dan 2. Yang 2 akan menetap di 9 sehingga selisihnya 7. Sedangkan yang 10 akan menetap di 40 dan mengurangi yang 90 selisihnya 50. Ditambah selisih angka terakhir yaitu 900 ke 1000 maka totalnya adalah 157.
+
+; (9-2) + (90 - 40) + (1000 - 900) = 7 + 50 + 100 = 157
+
+```
+1,2,3,4,5,6,7,8,9
+10,20,30,40,50,60,70,80,90
+100,200,300,400,500,600,700,800,900,1000
+
+- 2 + 9 = 7
+- 40 + 90 = 50
+1000 - 900 = 100
+```
+
 ; [[Capturing#Dimensi|Tahap 157]]
 
 Hal ini hanya bisa dicapai jika semua tahap sebelumnya sudah dilakukan secara tepat dan akurat. 
