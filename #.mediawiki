@@ -756,7 +756,7 @@ Nah sekarang akan kita bahas prosesnya.
 
 Algoritma ini yang dipakai ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yaitu struktur sel berupa deret panjang molekul ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'' dan berbagai protein terkait yang merupakan informasi genetik suatu organisme.
 
-[[https://user-images.githubusercontent.com/36441664/87980068-34d2fa80-cafd-11ea-82b7-301ef11d14d7.gif]]
+<br>[[https://user-images.githubusercontent.com/36441664/87980068-34d2fa80-cafd-11ea-82b7-301ef11d14d7.gif]]
 
 Pada tahun 1955, [[Joe Hin Tjio|https://id.wikipedia.org/wiki/Joe_Hin_Tjio]], salah seorang ilmuwan Amerika kelahiran dari Indonesia berhasil membuktikan bahwa kromosom manusia terdiri dari ''[[23]]'' pasang, bukan 24 pasang seperti yang diyakini para ahli genetika sejak lama.
 
@@ -805,6 +805,64 @@ Dilain pihak ini juga cara termudah memastikan sistem bilangan prima di projek k
 Teori ini gak sembarang saya dapat. Bisa dicek bahwa sampai tulisan ini dibuat, dari Barat ke Timur belum ada yang bahas sampai kesini. Tidak heran kalau teori bilangan prima jalan di tempat. 
 
 Ini hasil pedekate yang melelahkan selama bertahun² dengan para kromosom akhirnya mereka mau bisikin bocorin caranya, itu juga masih sambil takut² saking gentarnya dengan angka ''7 dan 9''.
+
+Saya juga segan menyampaikan bisikan rahasia ini karena saatnya belum tepat, Kebetulan di GitHub halaman wiki ini adalah salah yang ditutup dari mesin pancaharian via ''[[robots.txt|https://github.com/robots.txt]]'':
+
+```
+If you would like to crawl GitHub contact us at support@github.com.
+# We also provide an extensive API: https://developer.github.com/
+
+User-agent: baidu
+crawl-delay: 1
+
+User-agent: *
+
+Disallow: */pulse
+Disallow: */tree/
+Disallow: */blob/
+Disallow: */wiki/    <------- Wiki disallow
+Disallow: /gist/
+Disallow: */forks
+Disallow: */stars
+Disallow: */download
+Disallow: */revisions
+Disallow: */issues/new
+Disallow: */issues/search
+Disallow: */commits/
+Disallow: */commits/*?author
+Disallow: */commits/*?path
+Disallow: */branches
+Disallow: */tags
+Disallow: */contributors
+Disallow: */comments
+Disallow: */stargazers
+Disallow: */archive/
+Disallow: */blame/
+Disallow: */watchers
+Disallow: */network
+Disallow: */graphs
+Disallow: */raw/
+Disallow: */compare/
+Disallow: */cache/
+Disallow: /.git/
+Disallow: */.git/
+Disallow: /*.git$
+Disallow: /search/advanced
+Disallow: /search
+Disallow: */search
+Disallow: /*q=
+Disallow: /*.atom
+
+Disallow: /ekansa/Open-Context-Data
+Disallow: /ekansa/opencontext-*
+Disallow: */tarball/
+Disallow: */zipball/
+
+Disallow: /account-login
+Disallow: /Explodingstuff/
+```
+
+Namun saya yakin suatu saat tiba waktunya teori ini akan sampai.
 
 Sekarang kita bahas bagaimana teori ini diterapkan pada projek. 
 
