@@ -1142,32 +1142,32 @@ Silahkan Anda cek sampai mana kebenaran uraian ini. Jika Anda melihat hal ini be
 
 ==Konsep==
 
-Uraian detil dari enam (6) tahapan ini saya sajikan masing² pada bagian tersendiri. Anda bisa ikuti dengan cara mengklik tautan² yang saya sertakan di atas. 
+Uraian detil dari ''[[6#pola|enam (6)]]'' tahapan ini saya sajikan masing² pada bagian tersendiri. Anda bisa ikuti dengan cara mengklik tautan² yang saya sertakan di atas. 
 
 Selanjutnya kita akan bahas bagaimana metode ini diterapkan dalam rangka mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek. 
 
 Solusi yang umum dilakukan pada saat ini adalah dengan memanfaatkan fasilitas komputasi melalui konsep pemrograman. 
 
-Karena dunia pemrograman yang saat ini dikembangkan hampir semuanya berasal dari dunia Barat. Kita bahas lebih dahulu bagaimana proses pemrograman yang umum dilakukan.
+Dunia pemrograman yang saat ini dikembangkan hampir semuanya berasal dari dunia Barat. Kita bahas lebih dahulu bagaimana proses pemrograman yang umum dilakukan disitu.
 
 Dalam dunia pemrograman Anda bisa cek bahwa istilah² yang digunakan dalam penulisan tidak lepas dari penggunaan dua (2) kata yang berasal dari bahasa Inggris berikut ini:
 
 ```java
-input <-> output
+input -> output
 ```
+
+Namun jika dikembangkan dengan sejumlah objek maka proses dari input ke output ini akan ada proses data baik itu berupa pengambilan maupun pengumpulannya.
 
 [[Programming|<img src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png width=300>]]
 
-Namun jika dikembangkan dengan sejumlah objek maka proses dari input ke output ini akan memerlukan proses data baik itu berupa pengambilan maupun pengumpulannya.
+Sehingga apapun bentuk prosesnya maka yang dilakukan terbagi menjadi ''[[2#pola|dua (2)]]'' kelompok input dan output yaitu proses utama dan proses data. 
 
 [[https://user-images.githubusercontent.com/36441664/88237699-faf32700-cca9-11ea-8b2f-7ef35f758264.jpg]]
-
-Sehingga apapun bentuk prosesnya maka yang dilakukan terbagi menjadi dua kelompok input dan output yaitu proses utama dan proses data. 
 
 Saat pengembangan lebih lanjut maka kedua proses ini perlu dibedakan agar memudahkan dalam pengelolaannya maka kemudian muncul penggunaan dua (2) kata lainnya: 
 
 ```java
-query <-> result
+query -> result
 ```
 
 Dengan demikian prosesnya dilakukan tidak dalam satu waktu sehingga saat menggabungkan keduanya dilakukan bukan dalam arah yang sama melainkan dalam dua (2) arah.
@@ -1195,9 +1195,9 @@ Untuk menyederhanakan dalam hal mempelajari pola urutan proses ini maka kita amb
 # huruf <b>r</b> mewakili <i>result</i>, dan 
 # huruf <b>o</b> mewakili <i>output</i>. 
 
-Pada uraian sebelumnya tetang pemetaan hasilnya terangkum dalam sebuah huruf dengan bentuk Timur yang dikenal dengan huruf ''[[lam-alif|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]]'' maka konsep yang kita akan bahas akan terangkum dalam ''empat (4)'' huruf Barat ini. 
+Pada uraian sebelumnya tetang pemetaan hasilnya terangkum dalam sebuah huruf dengan bentuk Timur yang dikenal dengan huruf ''[[lam-alif|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]]'' maka konsep yang kita akan bahas akan terangkum dalam ''[[4#pola|empat (4)]]'' huruf Barat ini. 
 
-<br>Untuk memudahkan dalam menjelaskan konsep yang akan saya uraikan, maka kita gabung terlebih dahulu semua huruf tersebut sesuai urutannya mulai dari i, kemudian q, lalu r, dan berujung di huruf o maka muncul sebuah kata dengan empat (4) huruf yaitu '''''iqro'''''. 
+<br>Untuk memudahkan dalam menjelaskan konsep yang akan saya uraikan, maka kita gabung terlebih dahulu semua huruf tersebut sesuai urutannya mulai dari i, kemudian q, lalu r, dan berujung di huruf o maka muncul sebuah kata dari empat (4) ini huruf yaitu '''''iqro'''''. 
 
 Entah kebetulan entah tidak, kata ini tidak pernah muncul di Dunia Barat. Munculnya justeru di Timur yang umum digunakan sebagai istilah dalam proses mengajari anak membaca sehingga arti populernya adalah: ''bacalah''. 
 
