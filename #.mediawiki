@@ -2277,11 +2277,25 @@ Karenanya saya rasa tidak ada salahnya mencoba untuk mempelajari lagi kasus mile
 
 Detilnya bisa Anda ikuti mulai dari bahasan tentang ''[[Collections#Destinasi|penyertaan objek]]''. 
 
+Sampai tahap ini semua referensi yang menjadi acuan sudah saya kemukakan. Nah sekarang tinggal bagaimana cara implementasinya. Berikut cara yang ditempuh pada projek ini
+
+
 ===Delivery===
 
-Sesuai uraian di atas kita tetapkan repository dengan id:10 sebagai ''[[Mapping#Basis|basis]]''. Di repository ini kita ambil kasus yang sudah menjadi solusi yaitu ''[[Implementasi#Geometri|Poincare Conjecture]]''
+Pertama² kita tetapkan repository dengan id:10 sebagai ''[[Mapping#Basis|basis]]''. Di repository ini kita ambil kasus yang sudah menjadi solusi yaitu ''[[Implementasi#Geometri|Poincare Conjecture]]''
 
 [[Mapping#Basis|<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>]]
+
+Repository ini akan menjadi salah satu dari objek 7x yang terdiri dari 2x + 5x. Supaya tidak bingung berikut saya tulis ulang daftarnya:
+
+```json
+6x = (2,3), (29,30,31,32)
+7x = 5x + 2x = (10,11,12,14,15), (26,28)
+6x = (40,41), (43,44,45,46)
+10x = 7,13,19,20,27,36,38,42,50,68
+```
+
+Sekarang simak lagi skema pemetaan yang sudah saya jelaskan sebelumnya. Perhatikan angka² yang saya tandai (yang warna merah). 
 
 ```json
 6 + 6 = 12
@@ -2335,6 +2349,14 @@ Note:
 ‹ & › = 5 pairs (-)
 Total = 9 pairs
 ```
+
+Anda lihat bahwa objek 5x saling berhubungan dengan titik awal di id:10. 
+
+Bagaimana dengan yang 2x?
+
+Angka ''[[10#pola|sepuluh (10)]]'' ini mempunyai objek 109. Sekarang lihat objek 2x di pemetaan. Anda lihat ada dua (2) angka 109 yang berlaku sebagai vektor.
+
+Ini artinya angka 2 akan menempel ke objek yang 109 yang berada di angka 10 sehingga kedua angka ini akan membentuk gabungan angka di 102. Nah inilah calon 102 yang akan jadi tetraktis generasi berikutnya. 
 
 [[https://user-images.githubusercontent.com/36441664/87921769-3bce1e80-caa5-11ea-9267-56c97484a9fb.jpg]]
 
