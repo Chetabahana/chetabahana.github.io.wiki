@@ -2048,33 +2048,18 @@ Berikut daftar dari bilangan² prima.
 * ''[[(Download 500kb)|https://github.com/chetabahana/skema/files/4956914/100000_primes.zip]]''.
 
 ===System===
-[[https://user-images.githubusercontent.com/36441664/72431069-86a16d80-37c6-11ea-9cd2-cfa1047945ee.jpg]]
-
-[[https://user-images.githubusercontent.com/36441664/72779762-9f3ed700-3c4f-11ea-8dcb-5989527d2f08.jpg]]
-
-====Filosofi====
-====Analogi====
-
-===Pattern===
-
-[[https://user-images.githubusercontent.com/36441664/72173893-1e8c0980-340b-11ea-92bf-b119d592f4ec.jpg]]
-
-[[https://user-images.githubusercontent.com/36441664/72171736-2a290180-3406-11ea-8c64-bfbf41d34336.jpg]]
-
-
-====Outlook====
-
 [[How Many Primes are There?|https://primes.utm.edu/howmany.html#pnt]]
 
 Sehubungan banyaknya web yang hilang dari peredaran saat saya perlukan lagi maka saya putuskan untuk membuat tangkapan layar seperti berikut ini:
 
 [[https://primes.utm.edu/howmany.html#pnt|<img src=https://user-images.githubusercontent.com/36441664/87951105-5ec2f780-cad2-11ea-88f3-a003ecca0adc.png>]]
 
-====Scheme====
+====Filosofi====
+====Analogi====
+
+===Pattern===
 
 Dari semua referensi salah satu yang menurut saya paling membantu dalam perumusan metoda yang digunakan dalam projek ini adalah teori perhitungan jumlah bilangan prima:
-
-; [[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]
 
 Dari uraiannya saya temukan hubungan angka 1000 berikut ini:
 
@@ -2108,7 +2093,32 @@ Seperti halnya situs sebelumnya untuk referensi ini saya juga ambil tangkapan la
 
 Kecuali kalau GitHub juga ikut tutup tentunya.. :thinking:
 
+Twin Primes
+[[<img src=https://user-images.githubusercontent.com/36441664/88350256-c7cd9800-cd7c-11ea-9cb5-285451002cbe.png>|https://www.primesdemystified.com]]
+[[<img src=https://user-images.githubusercontent.com/36441664/88350261-cbf9b580-cd7c-11ea-90af-22c010bad0d5.png>|https://www.primesdemystified.com]]
+[[<img src=https://user-images.githubusercontent.com/36441664/88350259-cac88880-cd7c-11ea-86b2-3ba9023da739.png>|https://www.primesdemystified.com]]
+
+====Outlook====
+
+; Prime Sieve
+
+[[<img src=https://user-images.githubusercontent.com/36441664/88350263-cd2ae280-cd7c-11ea-8aaf-7f88260bac19.png>|https://www.primesdemystified.com]]
+
+; Mirror Matrix
+
+[[<img src=https://user-images.githubusercontent.com/36441664/88350268-ce5c0f80-cd7c-11ea-9dc6-2e278bb36777.png>|https://www.primesdemystified.com]]
+
+====Scheme====
+
+; [[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]
+
 [[<img src=https://user-images.githubusercontent.com/36441664/83912197-a1857600-a797-11ea-87dd-b2eb5a4467e6.png>|https://www.primesdemystified.com/countingprimes.html]]
+
+; Prime 1000
+[[<img src=https://user-images.githubusercontent.com/36441664/88350270-cef4a600-cd7c-11ea-88ad-1506d2f6553f.png>|https://www.primesdemystified.com]]
+
+; Prime
+[[<img src=https://user-images.githubusercontent.com/36441664/88350273-d025d300-cd7c-11ea-82d4-36f14c604e17.png>|https://www.primesdemystified.com]]
 
 ==Realisasi==
 Selanjutnya akan diuraikan secara detil dimana pada siklusnya akan meregenerasi [[Tree#identifikasi|tunas pohon]] dengan formasi yang sama dengan formasi sistem tanpa batas seperti halnya Sistem-DNA. 
