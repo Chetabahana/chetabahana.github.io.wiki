@@ -2084,6 +2084,24 @@ Kecuali kalau GitHub juga ikut tutup tentunya.. :thinking:
 
 ====Scheme====
 
+; [[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83912197-a1857600-a797-11ea-87dd-b2eb5a4467e6.png>|https://user-images.githubusercontent.com/36441664/83912197-a1857600-a797-11ea-87dd-b2eb5a4467e6.png]]
+
+; [[The Mystery of the First 1000 Prime Numbers|http://www.primesdemystified.com/First1000Primes.html]]
+
+Di halaman ini sebenarnya sudah diindikasikan, simak kalimatnya:<br><br>
+
+<blockquote>The first 1000 prime numbers are quietly screaming: "Pay attention to us, because we hold the secret to the distribution of all prime numbers."</blockquote>
+
+[[<img src=https://user-images.githubusercontent.com/36441664/88350273-d025d300-cd7c-11ea-82d4-36f14c604e17.png>|https://user-images.githubusercontent.com/36441664/88350273-d025d300-cd7c-11ea-82d4-36f14c604e17.png]]
+
+; [[Magic Mirror Matrix Exposes Perfect Symmetry Related to 1st 1000 Prime Numbers|http://www.primesdemystified.com/magicmatrix.html]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/88350268-ce5c0f80-cd7c-11ea-9dc6-2e278bb36777.png>|https://user-images.githubusercontent.com/36441664/88350268-ce5c0f80-cd7c-11ea-9dc6-2e278bb36777.png]]
+
+; Kesimpulan
+
 Dari uraiannya saya temukan hubungan angka 1000 berikut ini:
 
 ; 168=π(1000) dan 1000=π(89²) « 89² « 289
@@ -2104,31 +2122,18 @@ Tiga (3) angka ini: ''168, 329, dan 289'' ada pada ''[[Mapping#internal|Formasi-
 : π (Φ (329 + 289)) = π (Φ x 618) = π (1000) = 168
 : Φ = 1000 / (329 + 289) = 1000 / 618 = 1,618 (Golden Ratio)
 
+<blockquote>Primes [[89#skema|89]] and [[29#skema|29]] are actually connected in the form of Golden Ratio via converting the 89² of π(89²)=1000 to 289 and the digital root of 1229=π(10000) to 329 where 1000/(289+329) = 1000/618 = 1.618</blockquote>
+
 Rumus di atas sebenarnya sederhana. Namun sampai saat tulisan ini dibuat belum ada saya temukan referensi lain yang mendekati.
 
-<br>Dengan kata lain tidak ada yang membahasnya dalam satu (1) presentasi tunggal.
+<br>Dengan kata lain tidak ada yang membahasnya dalam sebagai sebuah koneksi bilangan prima
 
 Padahal dari 168 & 618 inilah semua metoda turunan berasal. Sehingga bisa ditemukan benang merahnya dengan [[Replication Fork|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#Ekaternal]] pada Sistem DNA dan sejumlah kasus lainnya.
 
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[Collections#kelompok|the P vs NP question]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 
-; [[Magic Mirror Matrix Exposes Perfect Symmetry Related to 1st 1000 Prime Numbers|http://www.primesdemystified.com/magicmatrix.html]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/88350268-ce5c0f80-cd7c-11ea-9dc6-2e278bb36777.png>|https://user-images.githubusercontent.com/36441664/88350268-ce5c0f80-cd7c-11ea-9dc6-2e278bb36777.png]]
-
-; [[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/83912197-a1857600-a797-11ea-87dd-b2eb5a4467e6.png>|https://user-images.githubusercontent.com/36441664/83912197-a1857600-a797-11ea-87dd-b2eb5a4467e6.png]]
-
-; [[The Mystery of the First 1000 Prime Numbers|http://www.primesdemystified.com/First1000Primes.html]]
-
-Di halaman ini sebenarnya sudah diindikasikan, simak kalimat ini:
-
-<blockquote>The first 1000 prime numbers are quietly screaming: "Pay attention to us, because we hold the secret to the distribution of all prime numbers."</blockquote>
-
-[[<img src=https://user-images.githubusercontent.com/36441664/88350273-d025d300-cd7c-11ea-82d4-36f14c604e17.png>|https://user-images.githubusercontent.com/36441664/88350273-d025d300-cd7c-11ea-82d4-36f14c604e17.png]]
-
 ==Realisasi==
+
 Selanjutnya akan diuraikan secara detil dimana pada siklusnya akan meregenerasi [[Tree#identifikasi|tunas pohon]] dengan formasi yang sama dengan formasi sistem tanpa batas seperti halnya Sistem-DNA. 
 
 ```
