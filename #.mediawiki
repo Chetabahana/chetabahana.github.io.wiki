@@ -1294,7 +1294,7 @@ Prosesnya dapat dilihat pada tabulasi berikut:
 ----+--------+--------------
  93 | 11(40) |  166   | 66
 ----+--------+-------+------ } 168 + 329 + 289 = 786
- 94 |  8(27) |  102   | 102
+{94}|  8(27) |  102   | 102
 ----+--------+-------+------
  95 |  8(34) |  157   | 157
 ----+--------+-------+------
@@ -1308,9 +1308,11 @@ Prosesnya dapat dilihat pada tabulasi berikut:
 ----+--------+--------+-----
 ```
 
+Perhatikan urutan pola dari 66 ke 139 dimana angka 102 ada pola objek dari angka 94.
+
 ; Result
 
-Sekarang bandingkan dengan pola [[lam-alif|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Pola]]:<br><br>
+Sekarang bandingkan dengan pola [[lam-alif|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Pola]] dimana pola yang sama ada pada arah sebaliknya dan ujung prosesnya ada di angka '''''594''''' yang merupakan angka 94 nempel di 5:<br><br>
 
 ```json
 +-----+-----+-----+-----+-----+-----+-----+-----+
@@ -1324,7 +1326,7 @@ Sekarang bandingkan dengan pola [[lam-alif|https://github.com/chetabahana/chetab
 +-----+-----+-----+-----+-----+-----+-----+-----+
 |   - |   - |   - |   - |   - |   - |  50 | 107 | {157}
 +-----+-----+-----+-----+-----+-----+-----+-----+
-| {66}|  30 |   8 |  50 |  30 |   8 |   - | 594 | {786}
+| {66}|  30 |   8 |  50 |  30 |   8 |   - |{594}| {786}
 +-----+-----+-----+-----+-----+-----+-----+-----+
   168 |  31   208    90 |  31   208    50 | 943 | 1729
 ```
