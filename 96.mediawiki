@@ -41,7 +41,24 @@ Sebelum masuk bahasan [[96#pola|angka 96]] ini maka perlu saya inventarisir semu
 
 [[https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg]]
 
-Proses yang akan dilakukan di angka 96 ini sudah masuk ke layar-2. Anda perlu ikuti apa yang terjadi di layar-1. Untuk itu saya rangkum dalam ''[[4#pola|empat (4)]]'' topik bahasan berikut ini:
+Proses yang akan dilakukan di angka 96 ini sudah masuk ke layar-2. Secara singkat kemanya dapat dilihat pada susunan layar berikut ini:
+
+'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
+
+```json
+Layer-3: 72 = 6² + 6² » 6 x 6 = 36   « π(89²) = 1000
+-------------------------------- |--  
+Layer-2: 42 » 4+2 =  {6x1}     {3+6} « π(10000) = 1229
+---------------------- | ------- |--
+Layer-1:               61        9   « π(1000) = 168
+---------------------- |---------|--
+                     π(61    &   9)  = π(619) = 114
+
+Permutations:
+Layer-2: (6x1) & (3+6) = 6 & 9 = 69 Φ 96
+```
+
+Untuk memahami bagaimana susunan layar ini dipwroleh maka Anda perlu ikuti apa yang terjadi di layar-1. Untuk itu saya rangkum dalam ''[[4#pola|empat (4)]]'' topik bahasan berikut ini:
 
 ; [[IQRO|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Logics]]
 
@@ -250,17 +267,6 @@ Dari ''[[4#pola|empat (4)]]'' topik bahasan ini sekarang kita lanjut (4+1) ke to
 10x = 7,13,19,20,27,36,38,42,50,68
 ```
 
-'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
-
-```
-Layer-3: 72 = 6² + 6² » 6 x 6 = 36  « π(89²) = 1000
--------------------------------- |--  
-Layer-2: 42 » 4 + 2 = 6x1       3+6 « π(10000) = 1229
----------------------- | ------- |--
-Layer-1:               61        9  « π(1000) = 168
----------------------- |---------|--
-                     π(61    &   9) = π(619) = 114
-```
 
 ```php
 Modulus:
