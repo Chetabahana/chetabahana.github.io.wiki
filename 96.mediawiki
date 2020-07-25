@@ -176,6 +176,8 @@ Pada prinsipnya mekanisma pertukaran gumpalan darah dan kerusakan DNA ini memper
 10x = 7,13,19,20,27,36,38,42,50,68
 ```
 
+; XX + XY = (23,23) + (23,23) = 46 + 46 = 92
+
 ```json
 6 + 6 = 12
 7 + 7 = 14
@@ -220,7 +222,7 @@ Pada prinsipnya mekanisma pertukaran gumpalan darah dan kerusakan DNA ini memper
         |  |          +-----+-----+                               |
          --|---› 28:17| 100 | 100 (50) --------------------------»
 {168}      |          +-----+   
-|        1729 -› 29:18| 50  | 50 ({68})
+|        1729-›{29:18}| 50  | 50 ({68})
 ----------------------+-----+
 
 Note:
@@ -228,46 +230,6 @@ Note:
 ‹ & › = 5 pairs (-)
 Total = 9 pairs
 ```
-; XX + XY = (23,23) + (23,23) = 46 + 46 = 92
-
-[[<img src=https://user-images.githubusercontent.com/36441664/76145710-82a31500-60be-11ea-9b10-75201d59a31b.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Theory]]
-
-; 168 - 29 - 25 = 25 + 89 = 114
-
-Ini diproses oleh 102 dari 168 ke π(1000), 29 ke π(10000)=1229, dan 89 ke 1000=π(89²) dimana ketiganya (3) terhubung bilateral (2) dengan format (2+3)²=5²=25 via koneksi dengan 66:
-
-; 114 = 102 + 66 - 29 - 25 = 6 + (6x6) + 6 x (6+6) = 6 x (6+6) + 6 + (6x6) = 25 + 89
-
-Dapat Anda lihat bahwa proses layar-2 dan -3 jauh lebih kompleks dari layar-1. Tujuannya agar turunan yang dihasilkan akan persis kembali ke π(1000)=168 seperti sebelumnya.
-
-; 102 + 66 = π(Φ(Δ1229 + Δ89²)) = π(Φ(329 + 289)) = π(Φ x 618) = π(1000) = 168 = 102 + 66
-
-```
-168 = 29 + 139
-618 = 329 + 289
-786 = 168 + 618
-
-943 = 786 + 157
-1729 = 943 + 786
-1729 » 7921 = 89²
-
-168 = π(1000) 
-1000 = π(89²)
-         └── 8 x 2 = 16
-         └── 9 x 2 = 18
-                     └── 16 & 18 = 1618
-                     └── 18th prime = 61
-                     └── 168 | 618 = 1618
-                                     └──1618 / 1000 = 1.618 = Golden Ratio
-
-```
-
-; 289 » 89² = (8 & 9)² = (2³ & 9)² » 329
-
-Hubungan ini saya rangkum dalam satu kalimat berikut:
-
-''<blockquote>Primes '''[[89#skema|89]]''' and '''[[29#skema|29]]''' are actually connected in the form of '''Golden Ratio''' via converting the 89² of '''π(89²)=1000''' to '''289''' and the digital root of '''1229=π(10000)''' to '''329''' where '''1000/(289+329)=1000/618=1.618''' and '''π(1000)=168'''</blockquote>''
-
 
 ; [[Program#Eksternal|Sistem DNA]]
 
@@ -374,8 +336,50 @@ Permutations:
 Dengan demikian prosesnya akan berada dalam ''[[5#pola|lima (5)]]'' ruang (frame) yang masing² terbagi kedalam struktur objek dari [[96#pola|pola]] angka 96 ini.
 
 ===Form===
+
+```
+168 = 29 + 139
+618 = 329 + 289
+786 = 168 + 618
+
+943 = 786 + 157
+1729 = 943 + 786
+1729 » 7921 = 89²
+
+168 = π(1000) 
+1000 = π(89²)
+         └── 8 x 2 = 16
+         └── 9 x 2 = 18
+                     └── 16 & 18 = 1618
+                     └── 18th prime = 61
+                     └── 168 | 618 = 1618
+                                     └──1618 / 1000 = 1.618 = Golden Ratio
+
+```
+
+; 289 » 89² = (8 & 9)² = (2³ & 9)² » 329
+
+Hubungan ini saya rangkum dalam satu kalimat berikut:
+
+''<blockquote>Primes '''[[89#skema|89]]''' and '''[[29#skema|29]]''' are actually connected in the form of '''Golden Ratio''' via converting the 89² of '''π(89²)=1000''' to '''289''' and the digital root of '''1229=π(10000)''' to '''329''' where '''1000/(289+329)=1000/618=1.618''' and '''π(1000)=168'''</blockquote>''
+
 ====Shape====
+
+[[https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png]]
+
 ====Profile====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76145710-82a31500-60be-11ea-9b10-75201d59a31b.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Theory]]
+
+; 168 - 29 - 25 = 25 + 89 = 114
+
+Ini diproses oleh 102 dari 168 ke π(1000), 29 ke π(10000)=1229, dan 89 ke 1000=π(89²) dimana ketiganya (3) terhubung bilateral (2) dengan format (2+3)²=5²=25 via koneksi dengan 66:
+
+; 114 = 102 + 66 - 29 - 25 = 6 + (6x6) + 6 x (6+6) = 6 x (6+6) + 6 + (6x6) = 25 + 89
+
+Dapat Anda lihat bahwa proses layar-2 dan -3 jauh lebih kompleks dari layar-1. Tujuannya agar turunan yang dihasilkan akan persis kembali ke π(1000)=168 seperti sebelumnya.
+
+; 102 + 66 = π(Φ(Δ1229 + Δ89²)) = π(Φ(329 + 289)) = π(Φ x 618) = π(1000) = 168 = 102 + 66
 
 ===Node===
 ====Theory====
