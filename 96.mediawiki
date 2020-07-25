@@ -62,14 +62,30 @@ Untuk memahami susunan layar ini maka Anda perlu ikuti apa yang terjadi di layar
 
 ; [[IQRO|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Logics]]
 
-Ini adalah susunan ''[[4#pola|empat (4)]]'' huruf berikut: 
+Ini adalah susunan dari proses data seperti dibawah ini:
+
+; (input -> output) & (query -> result) 
+
+```java
+                query
+                  Δ
+                  |
+input <---------- | ----------> output
+                  |
+                  |
+                result
+```
+
+Susunan ini diwakili ''[[4#pola|empat (4)]]'' huruf berikut: 
 
 # huruf <b>I</b> mewakili <i>INPUT</i>, 
 # huruf <b>Q</b> mewakili <i>QUERY</i>, 
 # huruf <b>R</b> mewakili <i>RESULT</i>, dan 
 # huruf <b>O</b> mewakili <i>OUTPUT</i>. 
 
-Untuk memahami apa yang dimaksud dengan susunan huruf ini Anda dapat ikuti uraiannya pada bagian ''[[konsep|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Konsep]]'' dan ''[[implementasi|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Manusctipt]]''.
+Untuk memahami apa yang dimaksud dengan susunan huruf ini Anda dapat ikuti uraiannya pada bagian ''[[konsep|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Konsep]]'' dimana Anda akan smapai ke susunan proses ke angka 96 berikut ini:
+
+; 96(object) = 19
 
 ```json
 id | object | primes | pola
@@ -89,6 +105,8 @@ id | object | primes | pola
  99 |  8(35) |  156   | 139
 ----+--------+--------+-----
 ```
+
+Anda bisa memahami maksud dari ''IQRO'' ini dengan menyimak bagaimana metoda nya diterapkan dalam ''[[implementasi|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Manusctipt]]''.
 
 ; [[102#Skema|Tetraktis]]
 
