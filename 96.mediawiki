@@ -22,6 +22,8 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 96|https://en
 ===Pola===
 
 ```json
+id: 96
+
  i | q   | r  | o  |   primes
 ===+=====+====+====+=====+=====
  1 | 1   | 5  | 20 |  76 |  76
@@ -37,6 +39,7 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 96|https://en
 15 | 50  | 64 | 72 | 285 | 285
 
 Permutations:
+15 = 9 + 6
 72 = 4 x 18
 114 = 72 + 42
 285 = 15 x 19
@@ -325,9 +328,9 @@ Hasilnya akan berupa skema angka² yang mewakili proses yang terjadi pada ''Sist
  30 | 139 |*3:4:9 | (40,50) & (50,40) = 7 pairs | 40 + 50 = 90 = d(9) » | 10143
 ```
 
-Sampai tahap ini ''[[4#pola|empat (4)]]'' proses di layar-1 selesai saya uraikan. Kita akan masuk proses yang ke ''[[5#pola|lima (5)]]'' yaitu tahapan ''[[(2,60,40)|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#logics]]'' berupa proses '''''[[66#pola|66]]''''' terhadap '''''[[IQRO|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#manusctipt]]''''' menuju '''''[[19#pola|Formasi-19]]'''''.
+Sampai tahap ini ''[[4#pola|empat (4)]]'' proses di layar-1 selesai saya uraikan. Kita akan masuk proses yang ke ''[[5#pola|lima (5)]]'' yaitu tahapan ''[[(2,60,40)|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#logics]]'' berupa proses '''''[[66#pola|66]]''''' terhadap '''''[[IQRO|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#manusctipt]]''''' menuju '''''[[19#pola|Formasi-19]]'''''. Sehingga primes yang digunakan oleh 96 adalah (9 + 6) x 19 = 285.
 
-Setelah itu lanjut ke proses ''(1,30,30,5)'' terus lanjut lagi sampai 285 prime yang dimiliki objek 96 ini habis. Total prosesnya ada ''[[19#pola|sembilan belas (19)]]''. Semuanya nanti akan ''[[dirangkum|https://mediawiki.org/wiki/Extension:SyntaxHighlight]]'' dalam ''[[5#pola|lima (5)]]'' kelompok (frame) sesuai [[96#pola|pola]] angka 96 ini
+Setelah itu lanjut ke proses ''(1,30,30,5)'' terus lanjut lagi sampai 285 prime yang dimiliki objek 96 ini habis. Total prosesnya ada ''[[19#pola|sembilan belas (19)]]''. Semuanya nanti akan ''[[dirangkum|https://mediawiki.org/wiki/Extension:SyntaxHighlight]]'' dalam ''[[5#pola|lima (5)]]'' kelompok sesuai [[96#pola|pola]] angka 96 ini
 
 ====Frame====
 
