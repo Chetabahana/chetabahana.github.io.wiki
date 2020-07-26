@@ -203,6 +203,8 @@ Dengan demikian kita akan susun sesuai angka pada objek 7x yaitu:
 
 ; 7x = 5x + 2x = (10,11,12,14,15), (26,28)
 
+Dari 7x ini kita pilih satu kasus yang sudah close sebagai subjek:
+
 ```json
 Twin Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -213,7 +215,7 @@ layer|  i  |   f
   1  +-----+
      |  2  | (7)
 -----+-----+------
-     |  3  | (10,11,12)  <---- {10'} the 1st
+     |  3  | (10,11,12)  <---- {10'} = subject
   2  +-----+
      |  4  | (13)
 -----+-----+------
@@ -223,7 +225,7 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-Karenanya kita akan mulai dengan '''''id:10''''' ini untuk mengumpulkan sistem perhitungan dari sumber lain termasuk menganalisa solusi dari kasus ''[[Implementasi#Geometri|Poincare Conjecture]]'' yang sudah dipecahkan. 
+Karenanya kita akan mulai dengan '''''id:10''''' ini untuk menganalisa solusi dari kasus ''[[Implementasi#Geometri|Poincare Conjecture]]'' yang sudah dipecahkan. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/MarketLeader/sizing/wiki]]
 
