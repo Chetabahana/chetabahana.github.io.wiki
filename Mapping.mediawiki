@@ -101,7 +101,7 @@ Twin Prime Pairs:
 
 layer|  i  |   f
 -----+-----+------
-     |  1  | (2,3)
+     |  1  | (2,3) -----
   1  +-----+
      |  2  | (7)
 -----+-----+------
@@ -133,11 +133,11 @@ Twin Prime Pairs:
 
 layer|  i  |   f
 -----+-----+------
-     |  1  | {(2,3)}  <--- 5'
+     |  1  | {(2,3)}  
   1  +-----+
      |  2  | (7)
 -----+-----+------
-     |  3  | (10,11,12)
+     |  3  | (10,11,12) <---- 10'
   2  +-----+
      |  4  | (13)
 -----+-----+------
@@ -147,23 +147,35 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-Dengan cara memilah gambar yang ditunjukkan di atas maka pada tahap pertama dari proses rekombinasi kedua kromosom diawali dengan mengambil posisi seperti ini:
-
-[[https://user-images.githubusercontent.com/36441664/87246384-479f5c80-c477-11ea-9044-a6602bf27a4f.gif]]
-
-Dengan mengamati gambar ini maka secara kasat mata proses yang terjadi saat pengambilan posisi ini bentuknya seperti kurva linier. 
-
-[[102#pattern|<img src=https://user-images.githubusercontent.com/36441664/86430033-6a18d380-bd1b-11ea-8ce1-7e6479dec848.png>]]
-
-Namun dalam [[Sizing|realisasinya]] transformasi ini tidak terjadi dalam kurva linier melainkan bentuk eliptik, dimana perhitungan secara matematis nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''.
-
-[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png width=800>]]
-
-Dengan demikian untuk maju ke pemrograman kita perlu mencari solusi dengan mengacu ke implementasi dari ''[[Implementasi#geometri|Metoda Geometri]]''. Karenanya kita lakukan analisa objek secara lebih detil.
-
 Seperti Anda lihat pada tabulasi ini maka pemetaan untuk tahap pertama ini akan berlanjut dalam enam (6) tahap sampai batas (19). Detilnya akan saya uraikan berikut ini.
 
+Untuk jelasnya perhatikan Δ tetraktis pada tabulasi ini:
+
+```
+  Kelompok  | Sifat Objek: Statis                | Sifat Objek: Dinamis
+  ----------+------------------------------------+------------------------
+  Geometri  | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) Δ
+Δ Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  Δ
+Δ Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan) 
+```
+
+Sekarang hubungkan Δ diatas, lalu urutkan lagi. 
+
+Maka urutan yang sesuai dengan Sistem DNA adalah seperti ini:
+
+# Geometri: BSD Conjecture (Kurva Elips)
+# Geometri: Hodge Conjecture (Topologi) 
+# Mekanika: <b>Navier–Stokes (Turbulensi)</b>
+# Mekanika: Yang–Mills and Mass Gap (Partikel)
+# Algoritma: Riemann Hypothesis (Bilangan) 
+# Algoritma: P vs NP Problem (Kerumitan) 
+
+Karenanya kita akan mulai dengan mengumpulkan sistem perhitungan dari sumber lain termasuk menganalisa solusi dari kasus ''[[Implementasi#Geometri|Poincare Conjecture]]'' yang sudah dipecahkan. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/MarketLeader/sizing/wiki]]
+
 ====Basis====
+
 * [[Translasi pada Prokariotik|https://kamriantiramli.wordpress.com/tag/inisiasi/]]
 
 Dari uraian di atas kita tiba pada kesimpulan bahwa tahap pertama yang harus dilakukan adalah mendapatkan solusi pemetaan terhadap suatu bentuk khususnya kurva eliptik. 
@@ -196,16 +208,22 @@ Setelah itu kita akan gunakan dalam hubungan antara transformasi angka lima (5) 
 
 [[Hooks#directions|<img src=https://user-images.githubusercontent.com/36441664/85230835-12c25b80-b41d-11ea-9061-5487b4b8e6a5.png width=600>]]
 
-Karenanya kita akan mulai dengan mengumpulkan sistem perhitungan dari sumber lain termasuk menganalisa solusi dari kasus ''[[Implementasi#Geometri|Poincare Conjecture]]'' yang sudah dipecahkan. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/MarketLeader/sizing/wiki]]
-
 ====Ground====
 * [[The Cell: A Molecular Approach|https://www.ncbi.nlm.nih.gov/books/NBK9940/]]
 
-Sesuai dengan [[Mapping#skema|tabulasi pemetaan]] di atas maka proses berikutnya pada tahap pertama ini kita lakukan pemetaan angka tujuh (7). Disini kita akan memetakan property dari angka ini utamanya yang berhubungan dengan ''[[Program#layout|29 Faktor Replikasi]]''.
+Dengan cara memilah gambar yang ditunjukkan di atas maka pada tahap pertama dari proses rekombinasi kedua kromosom diawali dengan mengambil posisi seperti ini:
 
-<br>[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/81078410-6681ef80-8f18-11ea-923b-0d10fdf937ac.jpg width=700>]]
+[[https://user-images.githubusercontent.com/36441664/87246384-479f5c80-c477-11ea-9044-a6602bf27a4f.gif]]
+
+Dengan mengamati gambar ini maka secara kasat mata proses yang terjadi saat pengambilan posisi ini bentuknya seperti kurva linier. 
+
+[[102#pattern|<img src=https://user-images.githubusercontent.com/36441664/86430033-6a18d380-bd1b-11ea-8ce1-7e6479dec848.png>]]
+
+Namun dalam [[Sizing|realisasinya]] transformasi ini tidak terjadi dalam kurva linier melainkan bentuk eliptik, dimana perhitungan secara matematis nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''.
+
+[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png width=800>]]
+
+Dengan demikian untuk maju ke pemrograman kita perlu mencari solusi dengan mengacu ke implementasi dari ''[[Implementasi#geometri|Metoda Geometri]]''. Karenanya kita lakukan analisa objek secara lebih detil.
 
 Angka tujuh merupakan salah satu ''True Prime Pairs''. Namun tidak seperti angka lima (5) yang dipetakan ke komposisi (2,3) maka angka tujuh (7) ini tetap berada pada komposisi pemetaan. 
 
