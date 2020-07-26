@@ -664,6 +664,49 @@ grid=28
 
 ===Delivery===
 
+Pada topik bahasan selanjutnya kita akan masuk ke bilangan kembar
+
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+----- 
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------
+     |  5  | 17
+  3  +-----+     } 36
+     |  6  | 19
+-----+-----+------
+```
+
+Yang akan berujung di formasi berikut:
+
+```json
+
++-----+-----+-----+-----+-----+-----+-----+-----+
+|{102}|   1 |   - |   - |   - |   - |   - |  36 | 139
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - |  47 | 247
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |  40 |   1 |   - |   - |  73 | 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - |  86 | 286
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 |  50 |  30 |   8 |   - |{594}| 786
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208    90 |  31   208    50 | 943 | 1729
+
+```
+
 ====Branching====
 
 Untuk tema sub bahasan kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' berikut ini:
@@ -721,7 +764,51 @@ Note:
 Total = 9 pairs {3,6,9}
 ```
 
+Pemetaan ini akan berujung di ''[[96#Basis|Sistem DNA]]''. 
+
 ====Manuscript====
+
+Menurut saya inilah yang dimaksud oleh ''[[Nicola Tesla|https://en.wikipedia.org/wiki/Nikola_Tesla]]'' lebih dari satu abad lalu dengan pernyataan tentang adanya ''[[2#umum|Free Energi]]'' yang diutarakan sebagai misteri angka '''''[[3, 6, and 9|https://teslauniverse.com/nikola-tesla/quotes/44]]'''''.
+
+'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
+
+```php
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3 + └── 6  + └── 9 = 3,6,9
+
+
+|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+|---- 102 ----|--------66-------|
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+
+Permutations:
+102+66 + 329+289 = 168 + 618 = 786
+1000 / 618 = 1,618 = Φ (Golden Ratio)
+π(Φ x 618) = π (1000) = 168 = 102 + 66
+```
+
+Dengan demikian konsep ini sebenarnya bukan barang baru, disini saya hanya berusaha menawarkan solusi untuk dapat merealisasikannya. 
+
+Sekian.<br><br>
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+
 ==''Referensi''==
 
 
