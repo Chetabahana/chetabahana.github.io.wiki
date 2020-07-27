@@ -40,19 +40,23 @@ Untuk mempermudah pengembangan program dengan cara mengikuti model ini maka pros
 
 [[Diagram#model|<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png>]]  
 
-Hasilnya setiap bagian akan berlaku sebagai objek, nah objek itu sendiri merupakan gabungan beberapa objek yang lebih kecil lagi. Kita akan bagi dengan mengambil definisi dari mapping (pemetaan) sehingga terurai dalam lingkup semua yang berkaitan dengan kata ''[[hubung|https://www.artikata.com/arti-330190-hubung.html]]'':
+Hasilnya setiap bagian akan berlaku sebagai objek, nah objek itu sendiri merupakan gabungan beberapa objek yang lebih kecil lagi. 
+
+[[https://user-images.githubusercontent.com/36441664/70870922-f5bf5280-1fcb-11ea-88cf-44f7b02a7232.png]]
+
+Kita akan bagi dengan mengambil definisi dari mapping (pemetaan) sehingga terurai dalam lingkup semua yang berkaitan dengan kata ''[[hubung|https://www.artikata.com/arti-330190-hubung.html]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85876563-1c263c00-b800-11ea-8c7c-041324ca2e0c.png>|https://www.artikata.com/arti-330190-hubung.html]]
 
-Entah kebetulan atau tidak penguraian ini terdiri dari ''[[1#skema|satu (1)]]'' subjek sebagai bagian sentral dengan ''[[6|enam (6)]]'' cabang sehingga identik dengan ''[[Bagan#index|Bagan Hexagonal Terpusat]]''.  
+Entah kebetulan atau tidak penguraian ini terdiri dari ''[[1#skema|satu (1)]]'' subjek sebagai bagian sentral dengan ''[[6|enam (6)]]'' cabang sehingga identik dengan ''[[Bagan#index|Bagan Hexagonal Terpusat]]'' yang berhubungan dengan konfigurasi angka².  
 
 [[https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg]]
 
-Pada proses pemetaannya kita akan berpijak ke konfigurasi ''[[Program#konsep|true prime pairs]]'' yaitu enam (6) bilangan prima yang terbagi tiga (3) pasang masing² saya pisahkan kedalam bentuk layer:
+Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi ''[[Program#konsep|true prime pairs]]'' yaitu enam (6) bilangan prima yang terbagi tiga (3) pasang masing² saya pisahkan kedalam bentuk layer:
 
 <br>[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg>]]
 
-Secara garis besar pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' mengambil basis filosofi dari [[Program#model|Proses Rekombinasi]] pada ''Sistem-DNA'':
+Seperti telah dijelaskan pada uraian tentang ''[[Program#assessment|assessment]]'' bahwasanya angka² itu punya keistimewaan bawaan alamiah masing². Dengan alasan ini maka pemrograman yang dilakukan pada '''''[[Project Chetabahana|https://github.com/MarketLeader]]''''' mengambil basis [[Program#model|Proses Rekombinasi]] pada ''Sistem-DNA'':
 
 [[Mapping#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
 
@@ -78,19 +82,19 @@ layer|  i  |   f
 -----+-----+------
 ```
 
+Kemudian kita ambil angka 7, 13, dan 19 yang menjadi batas dari tiap layar:
+
+[[https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg]]
+
 Berikut ini saya uraikan cara yang ditempuh dan bagaimana metoda ini diterapkan dalam projek. 
 
 ===Skema===
 
 * [[DNA Recombination|https://docplayer.es/98179215-Reparacion-recombinacion-recombinacion.html]]
 
-Seperti telah dijelaskan pada uraian tentang ''[[Program#assessment|assessment]]'' keuntungan dengan diterapkannya metoda ini adalah bahwasanya angka² itu punya keistimewaan bawaan alamiah masing².
-
-<br>Sepanjang kita dapat bersahabat dengannya maka kita bisa berharap mereka mau bekerjasama sehingga kita tidak perlu mencari algoritma nan rumit dalam memecahkan suatu persoalan.
+''Rekombinasi'' pada Sistem-DNA ini melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
 
 <br>[[Program#model|<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>]]
-
-''Rekombinasi'' pada Sistem-DNA ini melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
 
 Algoritma pemecahan dan penyatuan ini akan diterapkan sesuai uraian pada ''[[Bagan]]'' dan ''[[Diagram]]'' sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seperti ini:
 
@@ -189,8 +193,6 @@ Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan)
 ```
 
 Dengan pengelompokan ini saya melihat ada benang merahnya antara satu (1) kasus yang sudah dipecahkan dan enam (6) kasus yang tersisa dengan ''Sistem DNA'' yang digunakan sebagai referensi dari perumusan metoda. 
-
-[[https://user-images.githubusercontent.com/36441664/70870922-f5bf5280-1fcb-11ea-88cf-44f7b02a7232.png]]
 
 Selain cara pengelompokan di atas maka satu hal lagi yang harus memenuhi cara Sistem DNA itu bekerja yaitu urutan prosesnya harus secara '''[[palindromik|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Theory]]'''
 
