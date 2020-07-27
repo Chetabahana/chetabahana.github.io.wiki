@@ -196,14 +196,18 @@ layer|  i    |   f
 7x = 5x + 2x = (10,11,12,14,15), (26,28)
 ```
 
-Kemudian untuk menyederhanakan pemahaman terhadap masing² kasus saya kelompokkan ke enam (6) kasus yang tersisa seperti ini:
+Pada tahap ini kita perlu tujuh (7) objek dengan formasi satu (1) tambah enam (6). Saya cari apapun yang berhubungan dengan tujuh (7). Cari sana-sini ternyata ada kasus yang namanya [[The Seven Millenium Prize Problems|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#manuscript]] dimana satu (1) kasusnya sudah close. 
+
+Kemudian untuk menyederhanakan pemahaman terhadap masing² kasus saya kelompokkan ke enam (6) kasus yang tersisa saya kelompokan mengikuti karakter angka enam (6) yaitu 1 + 2 + 3 = 1 x 2 x 3. Ternyata cocok:
 
 ```
-Kelompok  | Sifat Objek: Statis                | Sifat Objek: Dinamis
-----------+------------------------------------+------------------------
-Geometri  | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) 
-Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi) 
-Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan) 
+Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑
+----------+------------------------------------+------------------------------
+Geometri  | BSD Conjecture (Kurva Elips)     | Hodge Conjecture (Topologi) | 2
+Mekanika  | Yang–Mills & Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  | 2
+Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
+==========+==================================+=============================+==
+ ∑ items  |             3 items              |            3 items          | 6
 ```
 
 Dengan pengelompokan ini saya melihat ada benang merahnya antara satu (1) kasus yang sudah dipecahkan dan enam (6) kasus yang tersisa dengan ''Sistem DNA'' yang digunakan sebagai referensi dari perumusan metoda. 
