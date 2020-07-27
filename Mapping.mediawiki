@@ -52,7 +52,7 @@ Entah kebetulan atau tidak penguraian ini terdiri dari ''[[1#skema|satu (1)]]'' 
 
 [[https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg]]
 
-Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi ''[[Program#konsep|true prime pairs]]'' yaitu enam (6) bilangan prima yang terbagi tiga (3) pasang masing² saya pisahkan kedalam tiga (3) layar:
+Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi enam (6) bilangan yang terbagi kedalam tiga (3) layar:
 
 <br>[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg>]]
 
@@ -60,7 +60,7 @@ Seperti dijelaskan pada uraian tentang ''[[Program#assessment|assessment]]'' bah
 
 [[Mapping#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
 
-Disini kita bagi proses pemecahan dan penyatuan pada Sistem-DNA kedalam enam (6) tahap. Masing² dikelompokkan lagi menjadi tiga (3) pasang mengikuti distribusi ''true primes'' tadi.
+Disini kita bagi proses pemecahan dan penyatuan pada Sistem-DNA kedalam enam (6) tahap. Masing² dikelompokkan lagi menjadi tiga (3) pasang mengikuti distribusi angka².
 
 ```json
 Twin Prime Pairs:
@@ -81,6 +81,10 @@ layer|  i  |   f
      |  6  | 19
 -----+-----+------
 ```
+
+Antara enam (6) bilangan ini ada kesamaan sifat. Mereka merupakan tiga (3) pasang bilangan dengan selisih dua (2) yang dikenal sebagai ''[[Program#konsep|true prime pairs]]'':
+
+[[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/81159161-e65c9800-8fb2-11ea-9a12-ab10852f7ceb.png width=168>]]
 
 Kemudian kita ambil angka 7, 13, dan 19 yang menjadi batas dari tiap layar sebagai patokan:
 
