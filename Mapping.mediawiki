@@ -300,7 +300,7 @@ Pada projek ini setiap tetraktis mempunyai karakter ''[[102#pola|seratus dua (10
 
 Karena angka dua (2) sudah dialokasikan di repository dari organisasi maka kita cari property berupa angka 10 pada objek yang 7x. 
 
-Ternyata dia ada di urutan pertama dan posisinya di ''true prime pairs'' tepat di indeks ke-3. 
+Ternyata dia ada di urutan pertama dan posisinya di ''true prime pairs'' tepat di indeks ke-3. Dia ada di jangkar (10,11,12). Berarti angka 10 untuk subjek, dan 11,12 kasus ke-1 dan ke-2.
 
 ; 7x = 5x + 2x = (10,11,12,14,15), (26,28)
 
@@ -324,8 +324,7 @@ layer|  i  |   f
 -----+-----+------
 ```
 
-Karenanya kita ambil angka 10 untuk subjek dari kasus. 
-Sekaligus menerapkannya kedalam komposisi dari repository ini terhadap setiap objek yang bersesuaian dengan struktur bilangan². 
+Karenanya kita ambil angka 10 untuk subjek dari kasus. Sekaligus menerapkannya kedalam komposisi dari repository ini terhadap setiap objek yang bersesuaian dengan struktur bilangan². 
 
 [[Flowchart#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83151272-904cc180-a126-11ea-8324-18078219b651.jpg width=600>]]
 
