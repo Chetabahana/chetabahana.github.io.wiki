@@ -52,7 +52,11 @@ Entah kebetulan atau tidak penguraian ini terdiri dari ''[[1#skema|satu (1)]]'' 
 
 [[https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg]]
 
-Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi enam (6) bilangan yang terbagi kedalam tiga (3) layar:
+Penguraian subjek ini kita akan lakukan secara identik dengan metoda mind mapping dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi sub bagian seperti berikut:
+
+[[Bagan|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
+
+Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi enam (6) bilangan yang masing² kita bagi secara pasangan kemudian masing² dipisahkan maka hasilnya akan terbentuk tiga (3) layar:
 
 <br>[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg>]]
 
@@ -60,7 +64,7 @@ Seperti dijelaskan pada uraian tentang ''[[Program#assessment|assessment]]'' bah
 
 [[Mapping#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
 
-Disini kita bagi proses pemecahan dan penyatuan pada Sistem-DNA kedalam enam (6) tahap. Masing² dikelompokkan lagi menjadi tiga (3) pasang mengikuti distribusi angka².
+Disini kita bagi proses pemecahan dan penyatuan pada Sistem-DNA kedalam enam (6) tahap. Masing² dikelompokkan lagi menjadi tiga (3) pasangan bilangan prima mengikuti konfigurasi tadi:
 
 ```json
 Twin Prime Pairs:
@@ -79,14 +83,16 @@ layer|  i  |   f
      |  5  | 17
   3  +-----+     } 36
      |  6  | 19
------+-----+------
+-----+-----+-----
+
+5 + 7 + 11 + 13 = 17 + 19 = 36
 ```
 
-Antara enam (6) bilangan ini ada kesamaan sifat. Mereka merupakan tiga (3) pasang bilangan dengan selisih dua (2) yang dikenal sebagai ''[[Program#konsep|true prime pairs]]'':
+Distribusi bilangan ini memiliki hubungan simetris secara bilateral dengan format (36,36). Antara enam (6) bilangan ini juga ada kesamaan sifat. Mereka merupakan tiga (3) pasang bilangan dengan selisih dua (2):
 
 [[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/81159161-e65c9800-8fb2-11ea-9a12-ab10852f7ceb.png width=168>]]
 
-Kemudian kita ambil angka 7, 13, dan 19 yang menjadi batas dari tiap layar sebagai patokan:
+Mereka ini saya sebut sebagai ''[[Program#konsep|true prime pairs]]''. Dari sini kita ambil angka 7, 13, dan 19 yang menjadi batas dari tiap layar sebagai patokan:
 
 [[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
