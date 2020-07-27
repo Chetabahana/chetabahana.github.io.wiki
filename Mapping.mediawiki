@@ -344,25 +344,9 @@ Pada perjalanan ke tahap berikutnya kita akan menjumpai bentuk yang bahkan lebih
 
 * [[The Cell: A Molecular Approach|https://www.ncbi.nlm.nih.gov/books/NBK9940/]]
 
-Sekarang kita masuk ke kasus pertama. Kita amati gambar dari animasi Rekombinasi DNA:
+Sekarang kita masuk ke kasus pertama yaitu ''[[Implementasi#geometri|BSD Conjecture]]''. Sesuai uraian sebelumnya tentang subjek maka untuk maju ke pemrograman disini kita akan alokasikan angka 11.
 
-[[Mapping#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
-
-Dengan cara memilah gambar yang ditunjukkan di atas maka pada tahap pertama dari proses rekombinasi kedua kromosom diawali dengan mengambil posisi seperti ini:
-
-[[https://user-images.githubusercontent.com/36441664/87246384-479f5c80-c477-11ea-9044-a6602bf27a4f.gif]]
-
-Dengan mengamati gambar ini maka secara kasat mata proses yang terjadi saat pengambilan posisi ini bentuknya seperti kurva linier. 
-
-[[102#pattern|<img src=https://user-images.githubusercontent.com/36441664/86430033-6a18d380-bd1b-11ea-8ce1-7e6479dec848.png>]]
-
-Namun dalam ''[[Sizing|realisasinya]]'' transformasi ini tidak terjadi dalam kurva linier melainkan bentuk eliptik, dimana perhitungan secara matematis nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''.
-
-[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png width=800>]]
-
-Sesuai uraian sebelumnya tentang subjek maka untuk maju ke pemrograman kita alokasikan angka 11 untuk ''[[Implementasi#geometri|BSD Conjecture]]''.
-
-Berikut ini intisari dari kasusnya:
+<br>Berikut ini intisari dari kasusnya:
 
 ''<blockquote>
 * [[Konjektur Birch dan Swinnerton-Dyer|https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture]] menawarkan jenis tertentu dari persamaan, mendefinisikan kurva eliptik atas bilangan rasional. 
@@ -379,7 +363,41 @@ Berikut ini intisari dari kasusnya:
 * Secara khusus dugaan yang luar biasa ini menyatakan bahwa jika ζ (1) sama dengan 0, maka ada jumlah poin rasional (solusi) yang tak terbatas, dan sebaliknya, jika ζ (1) tidak sama dengan 0, maka hanya ada yang terbatas sejumlah poin tersebut.
 </blockquote>''
 
-Disini kita akan lakukan analisa objek secara lebih detil. Pada tahap ini kita akan menganalisa solusi yang dipublikasikan dari berbagai sumber. 
+Untuk membandingkan dengan Sistem DNA maka kita amati gambar dari animasi Rekombinasi DNA:
+
+[[Mapping#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
+
+Dengan cara memilah gambar yang ditunjukkan di atas maka pada tahap pertama dari proses rekombinasi kedua kromosom diawali dengan mengambil posisi seperti ini:
+
+[[https://user-images.githubusercontent.com/36441664/87246384-479f5c80-c477-11ea-9044-a6602bf27a4f.gif]]
+
+Dengan mengamati gambar ini maka secara kasat mata proses yang terjadi saat pengambilan posisi ini bentuknya seperti kurva, jadi ini cocok dengan kasusnya. 
+
+Yang jadi pertanyaan kurva apa ini, dan mengapa Sistem DNA mengambil posisi ini. 
+
+Sekarang bandingkan dengan kurva dari posisi bilangan² prima. 
+
+[[https://user-images.githubusercontent.com/36441664/87860712-d1fd2a00-c969-11ea-9dab-77823bcf09e2.png]]
+
+Menurut saya ini adalah pengambilan posisi bilangan² prima dari Sistem DNA yang mengharuskan kedua objek masing² mengambil posisi bilangan² prima ini agar terkoneksi.
+
+Namun bentuknya seperti kurva linier (bukan eliptik):
+
+[[102#pattern|<img src=https://user-images.githubusercontent.com/36441664/86430033-6a18d380-bd1b-11ea-8ce1-7e6479dec848.png>]]
+
+Ternyata dalam ''[[Sizing|realisasinya]]'' transformasi ini tidak terjadi dalam kurva linier melainkan bentuk eliptik.
+
+[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png width=800>]]
+
+Hal ini diperkuat dengan kalimat ini:
+
+''<blockquote>
+Ketika solusi adalah titik-titik dari varietas abelian, dugaan Birch dan Swinnerton-Dyer menegaskan bahwa ukuran kelompok titik-titik rasional terkait dengan perilaku fungsi zeta terkait ζ (s) di dekat titik s = 1. 
+</blockquote>''
+
+Katena perhitungan secara matematis nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''. Maka disini kita akan lakukan analisa objek secara lebih detil.
+
+Pada tahap ini kita akan menganalisa solusi yang dipublikasikan dari berbagai sumber. 
 
 [[Size#directions|<img src=https://user-images.githubusercontent.com/36441664/85223595-40dc7700-b3ee-11ea-9b7d-a63b5149a06c.png width=800>]]
 
