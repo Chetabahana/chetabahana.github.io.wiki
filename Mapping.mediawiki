@@ -199,34 +199,6 @@ Maka urutan yang sesuai dengan Sistem DNA adalah seperti ini:
 # Algoritma: Riemann Hypothesis (Bilangan) 
 # Algoritma: P vs NP Problem (Kerumitan) 
 
-Dengan demikian kita akan susun sesuai angka pada objek 7x. Dari 7x ini kita pilih satu kasus yang sudah close sebagai subjek:
-
-; 7x = 5x + 2x = (10,11,12,14,15), (26,28)
-
-```json
-Twin Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)  <---- {10'} = subject
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)
-  3  +-----+
-     |  6  | (19)
------+-----+------
-```
-
-Karenanya kita akan mulai dengan '''''id:10''''' ini untuk menganalisa solusi dari kasus ''[[Implementasi#Geometri|Poincare Conjecture]]'' yang sudah dipecahkan. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/chetabahana/skema/wiki]]
-
 ====Basis====
 
 * [[Translasi pada Prokariotik|https://kamriantiramli.wordpress.com/tag/inisiasi/]]
@@ -261,6 +233,34 @@ Setelah itu kita akan gunakan dalam hubungan antara transformasi angka lima (5) 
 
 [[Hooks#directions|<img src=https://user-images.githubusercontent.com/36441664/85230835-12c25b80-b41d-11ea-9061-5487b4b8e6a5.png width=600>]]
 
+Dengan demikian kita akan susun sesuai angka pada objek 7x. Dari 7x ini kita pilih satu kasus yang sudah close sebagai subjek:
+
+; 7x = 5x + 2x = (10,11,12,14,15), (26,28)
+
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | (10,11,12)  <---- {10'} = subject
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | (14,15)
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
+
+Karenanya kita akan mulai dengan '''''id:10''''' ini untuk menganalisa solusi dari kasus ''[[Implementasi#Geometri|Poincare Conjecture]]'' yang sudah dipecahkan. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/chetabahana/skema/wiki]]
+
 ====Ground====
 * [[The Cell: A Molecular Approach|https://www.ncbi.nlm.nih.gov/books/NBK9940/]]
 
@@ -280,36 +280,13 @@ Dengan demikian untuk maju ke pemrograman kita perlu mencari solusi dengan menga
 
 Angka tujuh merupakan salah satu ''True Prime Pairs''. Namun tidak seperti angka lima (5) yang dipetakan ke komposisi (2,3) maka angka tujuh (7) ini tetap berada pada komposisi pemetaan. 
 
-Karenanya repository untuk angka ini dialokasikan untuk berada pada akun user dimana kita akan lakukan pembahasan secara detil untuk kasus yang berhubungan dengan kurva eliptik. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg width=800>|https://github.com/chetabahana/attribute/wiki]]
-
 Pada tahap ini kita akan menganalisa solusi yang dipublikasikan dari berbagai sumber. 
 
 [[Size#directions|<img src=https://user-images.githubusercontent.com/36441664/85223595-40dc7700-b3ee-11ea-9b7d-a63b5149a06c.png width=800>]]
 
-Untuk tujuan ini kita perlu agar repository ini bisa beriteraksi dengan komposisi repository (2,3) dimana mereka ini berada di akun organisasi. Karenanya untuk angka tujuh (7) ini salah satunya kita salin (fork) ke akun user.
+Karenanya repository untuk angka ini dialokasikan untuk berada pada akun user dimana kita akan lakukan pembahasan secara detil untuk kasus yang berhubungan dengan kurva eliptik. 
 
-[[https://user-images.githubusercontent.com/36441664/87389453-f73c1200-c5d0-11ea-92bf-4afe7bc4afe4.png]]
-
-Komposisi angka (2) adalah ''[[repository sentral utama|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' dari akun organisasi, karenanya kita salin dari repository  [[Mapping#basis|angka (3)]] namun pengelolaannya kita akan lakukan dengan berpijak ke ''[[12#khusus|formasi hexagon]]'' dari angka dua (2).
-
-[[12#khusus|<img src=https://user-images.githubusercontent.com/36441664/87392730-38372500-c5d7-11ea-8ceb-11d468407c0e.png>]]
-
-Dengan demikian repository tujuh (7) ini akan memiliki konten berbasis ''[[2#umum|objek (2,3)]]'' namun berbeda baik secara property, komposisi maupun histori nya.
-
-''<blockquote>
-* <b>2</b> and <b>10</b> act as "doubler" alternating between the doubling of prime next to them and across (Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>).
-* The number <b>3</b> multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a [[perfect square|https://en.wikipedia.org/wiki/Quadrilateral]] covering number <b>3</b>).
-* <b>5</b> is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]]).
-* <b>7</b> is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]]).
-</blockquote>''
-
-[[Fitur-GitHub#pengembangan|<img src=https://user-images.githubusercontent.com/36441664/87389132-5cdbce80-c5d0-11ea-8620-dede8cf180e9.png>]]
-
-Hasil integrasinya akan ditandai dengan pola angka (7) yang memiliki tepat enam (6) objek berlebih dari ''[[3#pola|200 objek]]'' pada angka (3) yaitu ''[[7#pola|206 objek]]''. 
-
-; 7th (object) = (2,3) object = 2nd (form) + 3rd (object) = 6 + 200 = 206
+[[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg width=800>|https://github.com/chetabahana/attribute/wiki]]
 
 ===Delivery===
 
@@ -340,6 +317,29 @@ layer|  i  |   f
 ```
 
 [[Hooks#validasi|<img src=https://user-images.githubusercontent.com/36441664/85230294-6a5ec800-b419-11ea-86f3-1928630bef74.jpg width=600>]]
+
+Untuk tujuan ini kita perlu agar repository ini bisa beriteraksi dengan komposisi repository (2,3) dimana mereka ini berada di akun organisasi. Karenanya untuk angka tujuh (7) ini salah satunya kita salin (fork) ke akun user.
+
+[[https://user-images.githubusercontent.com/36441664/87389453-f73c1200-c5d0-11ea-92bf-4afe7bc4afe4.png]]
+
+Komposisi angka (2) adalah ''[[repository sentral utama|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' dari akun organisasi, karenanya kita salin dari repository  [[Mapping#basis|angka (3)]] namun pengelolaannya kita akan lakukan dengan berpijak ke ''[[12#khusus|formasi hexagon]]'' dari angka dua (2).
+
+[[12#khusus|<img src=https://user-images.githubusercontent.com/36441664/87392730-38372500-c5d7-11ea-8ceb-11d468407c0e.png>]]
+
+Dengan demikian repository tujuh (7) ini akan memiliki konten berbasis ''[[2#umum|objek (2,3)]]'' namun berbeda baik secara property, komposisi maupun histori nya.
+
+''<blockquote>
+* <b>2</b> and <b>10</b> act as "doubler" alternating between the doubling of prime next to them and across (Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>).
+* The number <b>3</b> multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a [[perfect square|https://en.wikipedia.org/wiki/Quadrilateral]] covering number <b>3</b>).
+* <b>5</b> is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]]).
+* <b>7</b> is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]]).
+</blockquote>''
+
+[[Fitur-GitHub#pengembangan|<img src=https://user-images.githubusercontent.com/36441664/87389132-5cdbce80-c5d0-11ea-8620-dede8cf180e9.png>]]
+
+Hasil integrasinya akan ditandai dengan pola angka (7) yang memiliki tepat enam (6) objek berlebih dari ''[[3#pola|200 objek]]'' pada angka (3) yaitu ''[[7#pola|206 objek]]''. 
+
+; 7th (object) = (2,3) object = 2nd (form) + 3rd (object) = 6 + 200 = 206
 
 ====Posture====
 
