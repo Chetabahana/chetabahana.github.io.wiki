@@ -130,14 +130,17 @@ layer|  i  |   f
   1  +-----+            |
      |  2  | (7)        |
 -----+-----+------      |
-     |  3  | ..  ‹--3x--
+     |  3  | ..  ‹--3®--
   2  +-----+            |
      |  4  | (13)       |
 -----+-----+------      |      
-     |  5  | ..  ‹--2x--
+     |  5  | ..  ‹--2®--
   3  +-----+
      |  6  | (19)
 -----+-----+------
+
+Note:
+® = Repository
 ```
 
 Berdasarkan tabulasi di atas maka proses yang pertama kali terjadi diterjemahkan sebagai proses pada baris paling awal yaitu transformasi angka 5 ke formasi (2,3).
@@ -148,18 +151,21 @@ Twin Prime Pairs:
 
 layer|  i  |   f
 -----+-----+------
-     |  1  | {(2,3)} -----> 5x
+     |  1  | {(2,3)} -----> 5®
   1  +-----+
      |  2  | (7)
 -----+-----+------
-     |  3  | (10,11,12) <-- 3x
+     |  3  | (10,11,12) <-- 3®
   2  +-----+
      |  4  | (13)
 -----+-----+------
-     |  5  | (14,15)   <--- 2x
+     |  5  | (14,15)   <--- 2®
   3  +-----+
      |  6  | (19)
 -----+-----+------
+
+Note:
+® = Repository
 ```
 
 Seperti Anda lihat pada tabulasi ini maka pemetaan untuk tahap pertama ini akan berlanjut dalam enam (6) tahap sampai batas (19). Detilnya akan saya uraikan berikut ini.
@@ -173,27 +179,30 @@ layer|  i    |   f
      +-------+------               |
      | 4,6:3 | (10,11,12) ---      |
   1  +-------+               |     |
-     |   7:4 | (13)          |{5x} |
+     |   7:4 | (13)          |{5®} |
      +-------+------         |     |
      | 8,9:5 | (14,15) ------      |
      +-------+                     |
      |  10:6 | (19)                |
------+-------+------               | 6x
+-----+-------+------               | 6®
      |  11:7 | (20)                |
      +-------+                     |
   2  |  12:8 | (26) ---------      |
      +-------+               |     |
-     |  13:9 | (27)          |{2x} |
+     |  13:9 | (27)          |{2®} |
 -----+-------+------         |     |
      | 14:10 | (28) ---------      |
      +-------+                     |
   3  |    11 | (29,30,31,32) √ ----
      +-------+
-     | 19:12 | 1x
+     | 19:12 | 1®
 -----+-------+------
 
-6x = (2,3), (29,30,31,32)
-7x = 5x + 2x = (10,11,12,14,15), (26,28)
+6® = (2,3), (29,30,31,32) --> organization
+7® = 5® + 2® = (10,11,12,14,15), (26,28) --> user
+
+Note:
+® = Repository
 ```
 
 Pada tahap ini kita perlu tujuh (7) objek dengan formasi satu (1) tambah enam (6). 
@@ -216,7 +225,7 @@ Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
  ∑ items  |             3 items              |            3 items          | 6
 ```
 
-Pada formasi 7x ini harus ada dua (2x) objek yang berkaitan dalam hal kelompok dengan subjeknya (1x). Dalam tujuh (7) kasus ini kasus yang sudah close yaitu ''[[Collections#Geometri|Poincare Conjecture]]'' berada dalam kelompok pertama (Geometri). Jadi ini cocok yang ke-2.
+Pada formasi 7® ini harus ada dua (2®) objek yang berkaitan dalam hal kelompok dengan subjeknya (1®). Dalam tujuh (7) kasus ini kasus yang sudah close yaitu ''[[Collections#Geometri|Poincare Conjecture]]'' berada dalam kelompok pertama (Geometri). Jadi ini cocok yang ke-2.
 
 ; 7 = 1 + 6 = 1 + (1 x 2 x 3) = (1 + (1 x 2)) + (1 x 2) + (1 x 2)
 
@@ -298,11 +307,11 @@ Pada projek ini setiap tetraktis mempunyai karakter ''[[102#pola|seratus dua (10
 
 [[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=600>]]
 
-Karena angka dua (2) sudah dialokasikan di repository dari organisasi maka kita cari property berupa angka 10 pada objek yang 7x. 
+Karena angka dua (2) sudah dialokasikan di repository dari organisasi maka kita cari property berupa angka 10 pada objek yang 7®. 
 
 Ternyata dia ada di urutan pertama dan posisinya di ''true prime pairs'' tepat di indeks ke-3. Dia ada di jangkar (10,11,12). Berarti angka 10 untuk subjek, dan 11,12 kasus ke-1 dan ke-2.
 
-; 7x = 5x + 2x = (10,11,12,14,15), (26,28)
+; 7® = 5® + 2® = (10,11,12,14,15), (26,28)
 
 ```json
 Twin Prime Pairs:
@@ -332,7 +341,7 @@ Setelah itu kita akan gunakan dalam hubungan antara transformasi angka lima (5) 
 
 [[Hooks#directions|<img src=https://user-images.githubusercontent.com/36441664/85230835-12c25b80-b41d-11ea-9061-5487b4b8e6a5.png width=600>]]
 
-Dengan demikian kita akan susun sesuai angka pada objek 7x. Dari 7x ini kita pilih satu kasus yang sudah close sebagai subjek.
+Dengan demikian kita akan susun sesuai angka pada objek 7®. Dari 7® ini kita pilih satu kasus yang sudah close sebagai subjek.
 
 Karenanya kita akan mulai dengan '''''id:10''''' ini untuk menganalisa solusi dari kasus ''[[Implementasi#Geometri|Poincare Conjecture]]'' yang sudah dipecahkan. 
 
@@ -610,17 +619,17 @@ layer|  i    |   f
      +-------+------               |
      | 4,6:3 | (10,11,12) ---      |
   1  +-------+               |     |
-     |   7:4 | (13)          | 5x  |
+     |   7:4 | (13)          | 5®  |
      +-------+------         |     |
      | 8,9:5 | (14,15) ------      |
      +-------+                     |
      |  10:6 | (19)                |
------+-------+------               | 6x
+-----+-------+------               | 6®
      |  11:7 | (20)                |
      +-------+                     |
   2  |  12:8 | (26) ---------      |
      +-------+               |     |
-     |  13:9 | (27)          | 2x  |
+     |  13:9 | (27)          | 2®  |
 -----+-------+------         |     |
      | 14:10 | (28)  --------      |
      +-------+                     |
@@ -631,6 +640,9 @@ layer|  i    |   f
 
 Permutation:
 36 = 2² x 3² = 6 x 6
+
+Note:
+® = Repository
 ```
 ===Struktur===
 
@@ -806,17 +818,17 @@ layer|      i   |   f
      +----------+------               |
      |    4,6:3 | (10,11,12) ---      |
   1  +----------+               |     |
-     |      7:4 | (13)          | 5x  |
+     |      7:4 | (13)          | 5®  |
      +----------+------         |     |
      |    8,9:5 | (14,15) ------      |
      +----------+                     |
      |     10:6 | (19)                |
------+----------+------               | 6x
+-----+----------+------               | 6®
      |     11:7 | (20)                |
      +----------+                     |
      |     12:8 | (26) ---------      |
      +----------+               |     |
-     |     13:9 | (27)          | 2x  |
+     |     13:9 | (27)          | 2®  |
   2  +----------+------         |     |
      |    14:10 | (28)  --------      |
      +----------+                     |
@@ -828,7 +840,7 @@ layer|      i   |   f
      +----------+            
      | 21,22:14 | (40,41) ------------
      +----------+                     |
-     |    23:15 | (42)                | 6x
+     |    23:15 | (42)                | 6®
   3  +----------+                     |
      | 24,27:16 | (43,44,45,46) ------
      +----------+
@@ -840,6 +852,10 @@ layer|      i   |   f
 Permutation:
 114 - 46 = 68
 d(29) + 66 = 2 + 66 = 68
+
+
+Note:
+® = Repository
 ```
 
 ===Internal===
@@ -1027,12 +1043,15 @@ layer|  i    |   f
      +-------+------              
      | 4,6:3 | (10,11,12) ---     
   1  +-------+               |    
-     |   7:4 | (13)          | 5x 
+     |   7:4 | (13)          | 5® 
      +-------+------         |    
      | 8,9:5 | (14,15) ------     
      +-------+                     
      |{10}:6 | (19)                
------+-------+------   
+-----+-------+------
+
+Note:
+® = Repository
 ```
 
 Sekarang kita hitung jumlah repository yang diperlukan dalam paket pemetaan ini. 
@@ -1064,17 +1083,17 @@ Untuk vektornya kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' dim
      |  |             +-----+-----+-----+-----+             |          |
      |  |  6 ‹-- 4,6:3|  1  |  30 | 200 | 231 (10,11,12) ‹--|---       |
      |  |  |          +-----+-----+-----+-----+             |   |      |
-      --|--|-----» 7:4|  1  |  30 |  40 | 200 | 271 (13) --›    | 5x   |
+      --|--|-----» 7:4|  1  |  30 |  40 | 200 | 271 (13) --›    | 5®   |
         |  |          +-----+-----+-----+-----+                 |      |
          --|---› 8,9:5|  1  |  30 | 200 | 231 (14,15) ---------›       |
 {329}      |          +-----+-----+-----+-----+-----+                  |
- |          ----› 10:6| 20  |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6x
+ |          ----› 10:6| 20  |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6®
   --------------------+-----+-----+-----+-----+-----+                  |
      67 --------› 11:7|  5  |   9 |  14 (20) --------› Δ               |
      |                +-----+-----+-----+                              |
      |  78 ‹----- 12:8|  9  |  60 |  40 | 109 (26) «------------       |
      |  |             +-----+-----+-----+                       |      |
-     |  |  86 ‹-- 13:9| 60  |   9 |  69 (27) «--- ¤             | 2x   |
+     |  |  86 ‹-- 13:9| 60  |   9 |  69 (27) «--- ¤             | 2®   |
      |  |  |          +-----+-----+-----+                       |      |
      |  |   ---› 14:10|  9  |  60 |  40 | 109 (28) -------------       |
      |  |             +-----+-----+-----+                              |
@@ -1086,7 +1105,7 @@ Untuk vektornya kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' dim
      |                +-----+-----+   
      | 618 ‹- 21,22:14| 40  |   8 |  48 (40,41) ‹---------------------- 
      |  |             +-----+-----+-----+-----+-----+                  |
-     |  | 943 ‹- 23:15|  8  |  40 |  70 |  60 | 100 | 278 (42) «--     | 6x
+     |  | 943 ‹- 23:15|  8  |  40 |  70 |  60 | 100 | 278 (42) «--     | 6®
      |  |  |          +-----+-----+-----+-----+-----+             |    |
       --|--|-»24,27:16|  40 |   8 |  48 (43,44,45,46) ------------|----
         |  |          +-----+-----+                               |
@@ -1095,20 +1114,24 @@ Untuk vektornya kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' dim
 |        1729 -› 29:18| 50  | 50 ({68})
 ----------------------+-----+
 
+
 Note:
+® = Repository
+
 « & » = 4 pairs (+)
 ‹ & › = 5 pairs (-)
 Total = 9 pairs
+
 ```
 
 Perhatikan bahwa angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' ketiganya mempunyai karakter yang berdiri sendiri. Pada kelompok pertama karakter ini ada di faktor nya '''''{167 (7), 271 (13), 195 (19)}''''' sedangkan pada kelompok kedua ada di index nya '''''{11:7, 13:9. 19:12}'''''.
 
-Karakter ini tidak nampak pada kelompok ketiga, namun jika kita ambil replikasi dari index dan faktor selain dari ketiga angka tersebut dengan dimulai dari grup pertama akan didapat urutan '''''{5x, 2x, 6x dan 6x}''''', yang jika dijumlahkan secara berurutan maka karakter itu akan muncul:
+Karakter ini tidak nampak pada kelompok ketiga, namun jika kita ambil replikasi dari index dan faktor selain dari ketiga angka tersebut dengan dimulai dari grup pertama akan didapat urutan '''''{5®, 2®, 6® dan 6®}''''', yang jika dijumlahkan secara berurutan maka karakter itu akan muncul:
 
 ```
-5x + 2x = 7x
-7x + 6x = 13x
-13x + 6x = 19x
+5® + 2® = 7®
+7® + 6® = 13®
+13® + 6® = 19®
 ```
 
 Dengan demikian konfigurasi ini tak lain adalah refleksi dari ''[[Programming#bagan|formasi-1729]]'' namun sudah dengan menyertakan vektor sehingga untuk pemetaan dalam pemrograman kita akan perlu pustaka javascript yang dapat dikelola secara kustom. 
