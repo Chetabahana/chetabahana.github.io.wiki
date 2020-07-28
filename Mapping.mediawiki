@@ -1337,13 +1337,13 @@ Setiap angka merepresentasikan proses pemetaan antar baris dan kolom.
 
 Jika Anda sudah mulai puyeng harap tahan sedikit. Kita sudah hampir di ujung..
 
-Prinsipnya ujung pemetaan adalah angka dari formasi dasar yaitu angka 1729. 
+[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
+Pada prinsipnya ujung pemetaan adalah angka dari formasi dasar yaitu angka 1729. Hal ini dicapai dengan format berikut:
 
 ; 1729 = 7 x 13 x 19 = (1 + 6) x (1 + 6 + 6) x (1 + 6 + 6 + 6)
 
-[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
-
-Sekarang kita buat kotak untuk sumbu X dan Y.
+Untuk menjelaskannya coba sekarang kita buat kotak untuk sumbu X dan Y.
 
 # Angka² X,Y diatur secara horizontal dan vertikal.
 # Untuk mudahnya kita belum cocokkan jumlah angkanya
