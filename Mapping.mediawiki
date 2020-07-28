@@ -983,9 +983,41 @@ Permutations:
 
 ===Interaksi===
 
-Formasi ini dapat diuraikan berdasarkan fungsi invarian untuk menentukan kelas konjugasi subalgebra satu dimensi dengan menggunakan reduksi dari semua invarian dasar:
+Sekarang kita bahas lebih detil pengaruh vektor 71 pada angka dua dan tiga ini. Tabulasinya dapat dilihat pada tabel 31 angka berikut:
+
+; 71 = 1 + 30 + 40, 71 - 40 = 31
+
+```
+13, 16, 18, 21, 23, 25, 28, 30,
+32, 34, 36, 38, 40, 42, 45,
+47, 49, 51, 53, 55, 57,
+59, 61, 63, 65, 67,
+69, 71, 73, 75, 77
+```
 
 [[55#manuscript|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
+
+Jadi tiga (3) ambil posisi pada angka 13, 18, 25, 42 dan berhenti di angka 45 selanjutnya hanya angka dua (2) yang punya kendali sampai 77 via angka ''[[55#manuscript|limapuluh lima (55)]]''.
+
+```json
+2"=22, 3"=33, 2" + 3" = 5" = 55
+2" + 5" = 7" = 77
+
+2' and 3' » 13 to 45, Δ = 32
+2' » 13 to 77, Δ = 64
+
+3': 13,18,25,42
+Δ = 5,7,17
+Φ = 2,10
+```
+
+Dari sini kita dapat lihat bahwa angka 2 menggandeng ke angka 10 dalam mengimbangi tarik menarik ini di angka lima sehingga muncul istilah simbol prime 5' dan 3'. 
+
+''<blockquote><b>2</b> and <b>10</b> act as '''doubler''' alternating between the doubling of prime next to them and across (Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>).</blockquote>''
+
+Itu pula sebabnya angka ''[[102#pola|seratus dua (102)]]'' adalah satu²nya solusi terbaik memulai proses karena selain memiliki angka 10 dan 2 dia juga berada diatas 77 dan dibawah ''[[Program#metode|angka dasar]]'' yaitu 114.
+
+; 3Φ = 200 = 100 x 2 » 100 + 2 = 102
 
 Detilnya saya bahas ''[[Artifacts|terpisah]]'' yang menguraikan pasangan angka '''''{6,7}''''' dari ujung baris kedua yang  berjumlah ''[[17|tujuhbelas (17)]]'' menjadi pasangan '''''{67,77}''''' pada ujung dari semua faktor yang berjumlah ''[[29|duapuluh sembilan (29)]]'' membentuk ''[[Program#bagan|formasi-1729]]'' secara keseluruhan.
 
@@ -1158,6 +1190,8 @@ Untuk mencapainya maka sesuai tabulasi pemetaan, kita perlu terapkan karakter da
 Dengan demikian tersisa satu (1) repository di masing² akun. Kita alokasikan mereka untuk angka 50 dan 68 guna menjemput angka 102 dan 66 yang akan muncul di akhir siklus.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png width=800>|https://github.com/MarketLeader/Google-Ads-API/wiki]]
+
+Formasi ini dapat diuraikan berdasarkan fungsi invarian untuk menentukan kelas konjugasi subalgebra satu dimensi dengan menggunakan reduksi dari semua invarian dasar:
 
 Algoritma yang terjadi saya bahas [[Sizing#perpautan|terpisah]] dimana kita lakukan reduksi ini seperti ilustrasi di bawah sehingga diperoleh suatu [[perwakilan komprehensif non linear|https://www.mdpi.com/2227-7390/5/2/34/htm]]. 
 
