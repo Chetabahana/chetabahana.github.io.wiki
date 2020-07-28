@@ -866,9 +866,11 @@ Note:
 
 Formasi ini bergerak dengan titik awal ''[[Method|formasi-168]]'' pada ''[[60|modulus-60]]'' sebagai poros tengah dan ''[[Attribute|formasi-329]]'' sebagai picu sehingga secara system akan membentuk formasi ''{3,6,9}''.
 
+'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
+
 [[Attribute#branching|<img src=https://user-images.githubusercontent.com/36441664/81991337-38fd1a80-966b-11ea-9d5b-46b979740134.png>]]
 
-'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
+; 102 + 66 = π(Φ(Δ1229 + Δ89²)) = π(Φ(329 + 289)) = π(Φ x 618) = π(1000) = 168 = 102 + 66
 
 ```php
 
@@ -909,7 +911,7 @@ Angka ''[[102#pola|seratus dua (102)]]'' merupakan solusi titik singggung antara
 
 ''Formasi-7'' adalah transformasi dari ''[[3#pola|tiga (3)]]'' pasang bilangan prima kembar yang semuanya berjumlah ''[[6#pola|enam (6)]]'' ke ''tujuh (7)'' alokasi dari [[Program#bagan|formasi sistem]]. 
 
-; 62 + 40 = 102
+; 139 = 168 - 29 = (102 + 66) - 29
 
 ```json
 True Prime Pairs:
@@ -1017,7 +1019,7 @@ Dari sini kita dapat lihat bahwa angka 2 menggandeng ke angka 10 dalam mengimban
 
 Itu pula sebabnya angka ''[[102#pola|seratus dua (102)]]'' adalah satu²nya solusi terbaik memulai proses karena selain memiliki angka 10 dan 2 dia juga berada diatas 77 dan dibawah ''[[Program#metode|angka dasar]]'' yaitu 114.
 
-; 3Φ = 200 = 100 x 2 » 100 + 2 = 102
+; 114 = 102 + 66 - 29 - 25 = 6 + (6x6) + 6 x (6+6) = 6 x (6+6) + 6 + (6x6) = 25 + 89
 
 Detilnya saya bahas ''[[Artifacts|terpisah]]'' yang menguraikan pasangan angka '''''{6,7}''''' dari ujung baris kedua yang  berjumlah ''[[17|tujuhbelas (17)]]'' menjadi pasangan '''''{67,77}''''' pada ujung dari semua faktor yang berjumlah ''[[29|duapuluh sembilan (29)]]'' membentuk ''[[Program#bagan|formasi-1729]]'' secara keseluruhan.
 
@@ -1053,6 +1055,8 @@ Permutations:
 ```
 
 ====Package====
+
+; 1729 = 7 x 13 x 19 = (1 + 6) x (1 + 6 + 6) x (1 + 6 + 6 + 6)
 
 [[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
@@ -1294,6 +1298,7 @@ Dapat Anda lihat bahwa konfigurasi ini merefleksikan transformasi ''{3,6,9}'' ya
 [[7|<img src=https://user-images.githubusercontent.com/36441664/82686190-a4547700-9c7f-11ea-9def-e939fe13a4c7.jpg width=200>]]
 
 ; 1729 = XX + XY
+
 ```
 X: 139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
 X: 248 = 19 + 1 + 12 + 28 + 28 + 80 + 80
@@ -1327,6 +1332,7 @@ Setiap angka merepresentasikan proses pemetaan antar baris dan kolom.
 ====Faktorisasi====
 
 Sekarang kita buat kotak untuk sumbu X dan Y.
+
 # Angka² X,Y diatur secara horizontal dan vertikal.
 # Untuk mudahnya kita belum cocokkan jumlah angkanya
 
@@ -1391,7 +1397,7 @@ Selanjutnya kita dekatkan angka²nya agar penjumlahan kedua sumbu cocok.
 
 Hasil akhirnya adalah berupa ''[[3#skema|tiga (3)]]'' struktur dengan formasi hexagonal yang terletak baik di bidang datar, vertikal maupun diagonal. Ini adalah [[struktur dasar|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#pola]] dari ''[[Program#bagan|formasi-1729]]''.
 
-; 786 - 594 = 192 = 1 & 92 = 1 & (2 x 46) = 1 & (2x23 + 2x23) = XX + XY
+; 5' & 3' : 594 = 5' & 94 » 94 & 3' = 943
 
 ```json
 +-----+-----+-----+-----+-----+-----+-----+-----+
@@ -1430,7 +1436,9 @@ Perkalian angka 13 dan 16 ada di angka '''''208''''' (lihat tabulasi) merupakan 
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/69991764-e4f9f000-157a-11ea-8062-36419bc7479f.png width=800>|https://github.com/MarketLeader/Cloud-Site-API/wiki]]
 
-Dengan begitu bisa kita munculkan bagian² dari tiap kasus yang ditelusuri guna mendapatkan akurasi dari solusi yang [[Mapping#skema|diterapkan]] atau menelusuri lebih lanjut seperti berikut ini:
+Dengan begitu kita bisa munculkan bagian² dari tiap kasus yang ditelusuri guna mendapatkan akurasi dari solusi yang [[Mapping#skema|diterapkan]] atau menelusuri lebih lanjut seperti berikut ini:
+
+; 3Φ = 200 = 100 x 2 » 100 + 2 = 102
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png>|https://github.com/chetabahana/route/wiki]]
 
@@ -1438,7 +1446,7 @@ Dengan begitu bisa kita munculkan bagian² dari tiap kasus yang ditelusuri guna 
 
 Sesuai uraian di atas berikut ini [[Program#konfigurasi|konfigurasi pemetaan]] dari ''formasi-168'' (M dan F) ke ''formasi-943'' (C1 dan C2) via interface ''formasi-618'' berupa matriks ''6x6'' sebagai proyeksi angka ''[[66#skema|66]]'':
 
-; 102 + 66 = π(Φ(Δ1229 + Δ89²)) = π(Φ(329 + 289)) = π(Φ x 618) = π(1000) = 168 = 102 + 66
+; 786 - 594 = 192 = 1 & 92 = 1 & (2 x 46) = 1 & (2x23 + 2x23) = XX + XY
 
 <table>
 <tr><th rowspan="3">[[Bagan]]</th><th rowspan="3">[[Diagram]]</th><th colspan="2">[[Internal|https://github.com/chetabahana/skema/wiki]]</th><th colspan="6">[[Mapping#Interaksi|Interface]]</th><th colspan="2">[[Github-API|Eksternal]]</th><th rowspan="3">[[All|https://marketleader.github.io/#bagan-projek]]</th></tr>
