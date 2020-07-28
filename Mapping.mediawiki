@@ -94,7 +94,11 @@ Mereka ini saya sebut sebagai ''[[Program#konsep|true prime pairs]]''. Untuk men
 
 [[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
-Berikut ini saya uraikan cara yang ditempuh dan bagaimana metoda ini diterapkan dalam projek. 
+Berikut ini saya uraikan cara yang ditempuh dan bagaimana metoda ini diterapkan dalam projek. Namun sebelumnya saya mohon maklum bila dalam uraian skema saya gunakan istilah² bahasa Inggris. 
+
+Alasannya ada kemungkinan orang asing juga menyimak tulisan ini. 
+
+Orang kita senangnya diuraikan panjang lebar, kalau mereka itu sifatnya ''to the point'' gak mau bertele². Jadi mereka tidak payah menterjemahkan tinggal lihat skema langsung paham. 
 
 ===Skema===
 
@@ -353,9 +357,31 @@ Pada perjalanan ke tahap berikutnya kita akan menjumpai bentuk yang bahkan lebih
 
 * [[The Cell: A Molecular Approach|https://www.ncbi.nlm.nih.gov/books/NBK9940/]]
 
-Sekarang kita masuk ke kasus pertama yaitu ''[[Implementasi#geometri|BSD Conjecture]]''. Sesuai uraian sebelumnya tentang subjek maka untuk maju ke pemrograman disini kita akan alokasikan angka 11.
+Sekarang kita masuk ke kasus pertama yaitu ''[[Implementasi#geometri|BSD Conjecture]]''. 
 
-<br>Berikut ini intisari dari kasusnya:
+<br>Sesuai uraian sebelumnya tentang subjek maka untuk maju ke pemrograman disini kita akan alokasikan angka 11.
+
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | (10,11,12)  <---- 11' = 1st case
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | (14,15)
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
+
+Berikut ini intisari dari kasusnya:
 
 ''<blockquote>
 * [[Konjektur Birch dan Swinnerton-Dyer|https://en.wikipedia.org/wiki/Birch_and_Swinnerton-Dyer_conjecture]] menawarkan jenis tertentu dari persamaan, mendefinisikan kurva eliptik atas bilangan rasional. 
@@ -434,15 +460,8 @@ Kita lanjut ke kasus berikutnya untuk memastikan sampai mana bisa cocok nya.
 
 ===Delivery===
 
-Dari uraian di atas kita tiba pada kesimpulan bahwa tahap pertama yang harus dilakukan adalah mendapatkan solusi pemetaan terhadap suatu bentuk khususnya kurva eliptik. 
+Sekarang kita masuk ke kasus ke-2. Disini kita alan terapkan angka ''[[12#pola|duabelas (12)]]''.
 
-Nah simak lagi gambarnya, apa yang terjadi dengan proses ke-2?
-
-<table><tr>
-<td>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
-</td>
-<td>[[https://user-images.githubusercontent.com/36441664/87281186-298c3780-c51d-11ea-9fee-9b1d0969497d.gif]]</td>
-</tr></table>
 
 ```json
 Twin Prime Pairs:
@@ -454,7 +473,7 @@ layer|  i  |   f
   1  +-----+
      |  2  | (7)
 -----+-----+------
-     |  3  | {(10,11,12)}  <---- 11'
+     |  3  | (10,11,12)  <---- 12' = 2nd case
   2  +-----+
      |  4  | (13)
 -----+-----+------
@@ -511,6 +530,17 @@ Hasil integrasinya akan ditandai dengan pola angka (7) yang memiliki tepat enam 
 
 ====Resource====
 
+Sekarang kita kembali ke kasus ke-2 dimana kita alan terapkan angka ''[[12#pola|duabelas (12)]]''.
+
+Dari uraian di atas kita tiba pada kesimpulan bahwa tahap pertama yang harus dilakukan adalah mendapatkan solusi pemetaan terhadap suatu bentuk khususnya kurva eliptik. 
+
+Nah simak lagi gambarnya, apa yang terjadi dengan proses ke-2?
+
+<table><tr>
+<td>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
+</td>
+<td>[[https://user-images.githubusercontent.com/36441664/87281186-298c3780-c51d-11ea-9fee-9b1d0969497d.gif]]</td>
+</tr></table>
 [[Artifacts#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82737425-31203300-9d5b-11ea-9871-c50cafdd979d.gif width=300>]]
 
 [[Artifacts#formulasi|<img src=https://user-images.githubusercontent.com/36441664/82737446-3ed5b880-9d5b-11ea-99d8-41f67bb1a8df.png width=400>]]
