@@ -572,9 +572,94 @@ Sekrang kita bandingkan dengan kasusnya yaitu ''[[Collections#Bentuk|Hodge Conje
 
 [[Sizing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84574574-7fac7480-add1-11ea-9687-2e04b58d3f0a.png  width=800>]]
 
-Dengan kesesuaian ini maka kita terapkan kasus ini dengan '''''id:12''''' jika dihitung dari awal ini merupakan cocok yang ke-5.
+Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan '''''id:12''''' dimana jika dihitung dari awal ini merupakan cocok yang ke-5.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg width=800>|https://github.com/chetabahana/artifacts/wiki]]
+
+===Struktur===
+
+[[Route#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83518883-39b7fc80-a505-11ea-8f98-9eb0708977c6.gif width=500>]]
+
+<table><tr>
+<td>[[https://user-images.githubusercontent.com/36441664/87246582-8da8f000-c478-11ea-89f0-7a9ce6be2001.gif]]
+</td>
+<td>[[https://user-images.githubusercontent.com/36441664/87246729-5dae1c80-c479-11ea-8b55-6b8baf1b5bd6.gif]]
+</td>
+</tr></table>
+
+====Layout====
+[[Listener|<img src=https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif width=300>]]
+
+[[Package#validasi|<img src=https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg width=400>]]
+
+[[Program#matriks|<img src=https://user-images.githubusercontent.com/36441664/85039447-f373c600-b1b1-11ea-8e2c-508ccfcf2d68.png width=500>]]
+
+[[Model#komposisi|<img src=https://user-images.githubusercontent.com/36441664/85039712-32098080-b1b2-11ea-80f0-3e7e767a2ba1.jpg width=600>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/68462116-7311dd80-023e-11ea-9e08-1c2338c0d3e7.png width=800>|https://github.com/MarketLeader/Cloud-Site-API]]
+
+====Objects====
+
+[[Model#eksternal|<img src=https://user-images.githubusercontent.com/36441664/85412349-b0d83200-b593-11ea-8cb0-15de138a96bc.gif width=300>]]
+
+[[Model#formulasi|<img src=https://user-images.githubusercontent.com/36441664/83337655-a6ee4680-a2e7-11ea-9444-433bfcc66b2b.jpg width=400>]]
+
+[[Channel#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83331977-f53d1e80-a2c2-11ea-9e1c-e7ed1b2923e9.png width=600>]]
+
+[[Optimasi#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/85527340-fc8ee800-b634-11ea-9e11-5c3f58a30132.jpg width=700>]]
+
+[[Package#directions|<img src= https://user-images.githubusercontent.com/36441664/85527351-fef14200-b634-11ea-92a1-1295e93a291d.jpeg width=800>]]
+
+Dengan kesesuaian ini maka kita terapkan kasus ke-4 ini dengan '''''id:14''''' dan jika dihitung dari awal ini merupakan cocok yang ke-6
+
+[[<img src=https://user-images.githubusercontent.com/36441664/85907724-ae4c3580-b83c-11ea-85c5-c9c20e13bd08.png>|https://github.com/chetabahana/model/wiki]]
+
+Urutan prosesnya yang sesuai dengan palindromik juga harus dihitung terpisah karena merupakan salah satu prinsip dari Sistem DNA sehingga sekaligus merupakan cocok yang ke-7.
+
+Sampai angka batas 19 ini maka pemetaan karakter untuk tahap pertama selesai dilakukan maka kita masuk ke tahap yang kedua sekaligus untuk memeriksa validitas dari urutan proses yang terbalik antara kasus -3 dan ke-4 ini 
+
+==Penetapan==
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86283081-90028300-bc0a-11ea-9ad3-0f870e509e0f.png>|https://github.com/chetabahana]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png>|https://www.chetabahana.com/]]
+
+Detilnya saya bahas [[Flowchart#standar|terpisah]] yang hasilnya berupa tabulasi yang akan kita terapkan selanjutnya sama seperti halnya pada sesi sebelumnya:
+
+```json
+layer|  i    |   f
+-----+-------+------
+     | 1,2:1 | (2,3) --------------
+     +-------+                     |
+     |   3:2 | (7)                 |
+     +-------+------               |
+     | 4,6:3 | (10,11,12) ---      |
+  1  +-------+               |     |
+     |   7:4 | (13)          | 5®  |
+     +-------+------         |     |
+     | 8,9:5 | (14,15) ------      |
+     +-------+                     |
+     |  10:6 | (19)                |
+-----+-------+------               | 6®
+     |  11:7 | (20)                |
+     +-------+                     |
+  2  |  12:8 | (26) ---------      |
+     +-------+               |     |
+     |  13:9 | (27)          | 2®  |
+-----+-------+------         |     |
+     | 14:10 | (28)  --------      |
+     +-------+                     |
+  3  |    11 | (29,30,31,32) ------
+     +-------+
+     | 19:12 | (36) √
+-----+-------+------
+
+Permutation:
+36 = 2² x 3² = 6 x 6
+
+Note:
+® = Repository
+```
 
 ===Korelasi===
 
@@ -654,94 +739,9 @@ Baik 14 maupun 15 adalah bilangan komposit. Faktor prima dari 14 adalah 2 dan 7 
 
 [[Looping#Penyambungan|<img src=https://user-images.githubusercontent.com/36441664/83331905-ba3aeb00-a2c2-11ea-9943-e67e7b3c0f1b.png width=600>]]
 
-Dengan kesesuaian ini maka kita terapkan kasus ini dengan '''''id:15''''' dan jika dihitung dari awal ini merupakan cocok yang ke-6.
+Kesesuaian ini sekaligus merupakan validitas dari cocok yang ke-7 sehingga kita terapkan kasus ke-3 ini dengan '''''id:15''''' dimana terhitung dari cocok yang ke-7 maka dia ini merupakan cocok yang ke-8.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85888653-3538e800-b814-11ea-85ba-23a56243e9e0.jpg width=800>|https://github.com/chetabahana/method/wiki]]
-
-Urutan prosesnya yang sesuai dengan palindromik juga harus dihitung terpisah karena merupakan salah satu prinsip dari Sistem DNA sehingga sekaligus merupakan cocok yang ke-7.
-
-Sampai angka batas 19 ini maka pemetaan karakter untuk tahap pertama selesai dilakukan. Selanjutnya kita akan masuk ke tahap kedua.
-
-==Penetapan==
-
-[[<img src=https://user-images.githubusercontent.com/36441664/86283081-90028300-bc0a-11ea-9ad3-0f870e509e0f.png>|https://github.com/chetabahana]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png>|https://www.chetabahana.com/]]
-
-Detilnya saya bahas [[Flowchart#standar|terpisah]] yang hasilnya berupa tabulasi yang akan kita terapkan selanjutnya sama seperti halnya pada sesi sebelumnya:
-
-```json
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------
-     +-------+                     |
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          | 5®  |
-     +-------+------         |     |
-     | 8,9:5 | (14,15) ------      |
-     +-------+                     |
-     |  10:6 | (19)                |
------+-------+------               | 6®
-     |  11:7 | (20)                |
-     +-------+                     |
-  2  |  12:8 | (26) ---------      |
-     +-------+               |     |
-     |  13:9 | (27)          | 2®  |
------+-------+------         |     |
-     | 14:10 | (28)  --------      |
-     +-------+                     |
-  3  |    11 | (29,30,31,32) ------
-     +-------+
-     | 19:12 | (36) √
------+-------+------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-
-Note:
-® = Repository
-```
-
-===Struktur===
-
-[[Route#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83518883-39b7fc80-a505-11ea-8f98-9eb0708977c6.gif width=500>]]
-
-<table><tr>
-<td>[[https://user-images.githubusercontent.com/36441664/87246582-8da8f000-c478-11ea-89f0-7a9ce6be2001.gif]]
-</td>
-<td>[[https://user-images.githubusercontent.com/36441664/87246729-5dae1c80-c479-11ea-8b55-6b8baf1b5bd6.gif]]
-</td>
-</tr></table>
-
-====Layout====
-[[Listener|<img src=https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif width=300>]]
-
-[[Package#validasi|<img src=https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg width=400>]]
-
-[[Program#matriks|<img src=https://user-images.githubusercontent.com/36441664/85039447-f373c600-b1b1-11ea-8e2c-508ccfcf2d68.png width=500>]]
-
-[[Model#komposisi|<img src=https://user-images.githubusercontent.com/36441664/85039712-32098080-b1b2-11ea-80f0-3e7e767a2ba1.jpg width=600>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/68462116-7311dd80-023e-11ea-9e08-1c2338c0d3e7.png width=800>|https://github.com/MarketLeader/Cloud-Site-API]]
-
-====Objects====
-
-[[Model#eksternal|<img src=https://user-images.githubusercontent.com/36441664/85412349-b0d83200-b593-11ea-8cb0-15de138a96bc.gif width=300>]]
-
-[[Model#formulasi|<img src=https://user-images.githubusercontent.com/36441664/83337655-a6ee4680-a2e7-11ea-9444-433bfcc66b2b.jpg width=400>]]
-
-[[Channel#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83331977-f53d1e80-a2c2-11ea-9e1c-e7ed1b2923e9.png width=600>]]
-
-[[Optimasi#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/85527340-fc8ee800-b634-11ea-9e11-5c3f58a30132.jpg width=700>]]
-
-[[Package#directions|<img src= https://user-images.githubusercontent.com/36441664/85527351-fef14200-b634-11ea-92a1-1295e93a291d.jpeg width=800>]]
-
-Dengan kesesuaian ini maka kita terapkan kasus ini dengan '''''id:15''''' dan jika dihitung dari awal ini merupakan cocok yang ke-8
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85907724-ae4c3580-b83c-11ea-85c5-c9c20e13bd08.png>|https://github.com/chetabahana/model/wiki]]
 
 ===Weights===
 
