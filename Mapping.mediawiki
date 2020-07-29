@@ -747,9 +747,56 @@ Kesesuaian ini sekaligus merupakan validitas dari cocok yang ke-7. Maka kita ter
 
 Sampai disini kita sudah bahas kesesuaian sampai kasus ke-4. Jadi masih ada dua kasus lagi yaitu kasus ke-5 dan ke-6. Terus terang kedua kasus ini yang paling membingungkan dalam hal letak kesesuaiannya dengan Sistem DNA.
 
-Silahkan ikuti.. 
+Namun jika dilihat dari karakter angka nya yang berada di 2® maka saya bisa maklum. Jika angka di 5® itu berkelompok dengan masing² kelompok itu ada tiga (3) dan dua (2) maka 2® ini masing² hanya ditempati satu angka saja yaitu 26 dan 28. 
+
+Jadi filosofinya karakter mereka itu ibarat penyendiri atau sebuah unit yang maunya kerja sendiri kira² semacam itu. 
+
+Jika saya boleh buka sedikit maka angka 26 ini memiliki objek 227 merupakan jumlah terbanyak berikutnya setelah angka dua (2) yang memiliki objek terbanyak yaitu 286. 
+
+Angka tiga (3) dan tujuh (7) yang merupakan keluarga dari angka dua (2) malah lebih sedikit dari objek yang dimiliki angka 26 yaitu 200 dan 206.
+
+Kemudian angka 28 yang juga penyendiri memiliki objek jauh lebih sedikit yaitu 88. Suatu angka yang terdiri dari angka 8 sebanyak dua (2) kali.
+
+Di projek ini selain 28 maka objek yang sama ada di angka 38. Semuanya ada angka 8 nya. Menandakan suatu proses bolak-balik yang berbelit² terjadi pada keduanya karena karakter 88 ini. 
+
+Silahkan ikuti selanjutnya.. 
 
 ===Weights===
+
+```
+layer|  i    |   f
+-----+-------+------
+     | 1,2:1 | (2,3) --------------
+     +-------+                     |
+     |   3:2 | (7)                 |
+     +-------+------               |
+     | 4,6:3 | (10,11,12) ---      |
+  1  +-------+               |     |
+     |   7:4 | (13)          | 5®  |
+     +-------+------         |     |
+     | 8,9:5 | (14,15) ------      |
+     +-------+                     |
+     |  10:6 | (19)                |
+-----+-------+------               | 6®
+     |  11:7 | (20)                |
+     +-------+                     |
+  2  |  12:8 | (26) ---------      |
+     +-------+               |     |
+     |  13:9 | (27)          | 2®  |
+-----+-------+------         |     |
+     | 14:10 | (28)  --------      |
+     +-------+                     |
+  3  |    11 | (29,30,31,32) ------
+     +-------+
+     | 19:12 | (36)
+-----+-------+------
+
+Permutation:
+36 = 2² x 3² = 6 x 6
+
+Note:
+® = Repository
+```
 
 [[https://user-images.githubusercontent.com/36441664/87246837-f2b11580-c479-11ea-92e8-94522314c61e.gif]]
 
