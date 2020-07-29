@@ -381,7 +381,7 @@ layer|  i  |   f
   1  +-----+
      |  2  | (7)
 -----+-----+------
-     |  3  | (10,11,12)  <---- 11' = 1st case
+     |  3  | (10,11,12)  <---- {11'} = 1st case
   2  +-----+
      |  4  | (13)
 -----+-----+------
@@ -470,7 +470,7 @@ Kita lanjut ke kasus berikutnya untuk memastikan sampai mana bisa cocok nya.
 
 ===Delivery===
 
-Sekarang kita masuk ke kasus ke-2. Disini kita alan terapkan angka ''[[12#pola|duabelas (12)]]''.
+Sekarang kita masuk ke kasus ke-2. Disini kita akan terapkan angka ''[[12#pola|duabelas (12)]]''.
 
 
 ```json
@@ -483,7 +483,7 @@ layer|  i  |   f
   1  +-----+
      |  2  | (7)
 -----+-----+------
-     |  3  | (10,11,12)  <---- 12' = 2nd case
+     |  3  | (10,11,12)  <---- {12'} = 2nd case
   2  +-----+
      |  4  | (13)
 -----+-----+------
@@ -492,58 +492,6 @@ layer|  i  |   f
      |  6  | (19)
 -----+-----+------
 ```
-
-Untuk tujuan ini kita perlu agar repository ini bisa beriteraksi dengan komposisi repository (2,3) dimana mereka ini berada di akun organisasi. Karenanya untuk angka tujuh (7) ini salah satunya kita salin (fork) ke akun user.
-
-Komposisi angka (2) adalah ''[[repository sentral utama|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' dari akun organisasi, karenanya kita salin dari repository  [[Mapping#basis|angka (3)]] namun pengelolaannya kita akan lakukan dengan berpijak ke ''[[12#khusus|formasi hexagon]]'' dari angka dua (2).
-
-[[https://user-images.githubusercontent.com/36441664/87389453-f73c1200-c5d0-11ea-92bf-4afe7bc4afe4.png]]
-
-[[12#khusus|<img src=https://user-images.githubusercontent.com/36441664/87392730-38372500-c5d7-11ea-8ceb-11d468407c0e.png>]]
-
-Dengan demikian repository tujuh (7) ini akan memiliki konten berbasis ''[[2#umum|objek (2,3)]]'' namun berbeda baik secara property, komposisi maupun histori nya.
-
-''<blockquote>
-* <b>2</b> and <b>10</b> act as "doubler" alternating between the doubling of prime next to them and across (Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>).
-* The number <b>3</b> multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a [[perfect square|https://en.wikipedia.org/wiki/Quadrilateral]] covering number <b>3</b>).
-* <b>5</b> is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]]).
-* <b>7</b> is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]]).
-</blockquote>''
-
-[[Fitur-GitHub#pengembangan|<img src=https://user-images.githubusercontent.com/36441664/87389132-5cdbce80-c5d0-11ea-8620-dede8cf180e9.png>]]
-
-Hasil integrasinya akan ditandai dengan pola angka (7) yang memiliki tepat enam (6) objek berlebih dari ''[[3#pola|200 objek]]'' pada angka (3) yaitu ''[[7#pola|206 objek]]''. 
-
-; 7th (object) = (2,3) object = 2nd (form) + 3rd (object) = 6 + 200 = 206
-
-''<blockquote>
-* <b>1</b> or <b>13</b> is rather the top right prime position it mirrors 11, cascading out to the right and back around the system (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]]).
-* All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.
-</blockquote>''
-
-====Posture====
-
-[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/81160907-e8bff180-8fb4-11ea-99d2-a32870457c11.png width=300>]]
-
-[[Artifacts#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82737425-31203300-9d5b-11ea-9871-c50cafdd979d.gif width=350>]]
-
-[[Artifacts#formulasi|<img src=https://user-images.githubusercontent.com/36441664/82737446-3ed5b880-9d5b-11ea-99d8-41f67bb1a8df.png width=400>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=500>|https://github.com/MarketLeader/docker/wiki]]
-
-[[Artifacts#komposisi|<img src=https://user-images.githubusercontent.com/36441664/75611063-980dc180-5b49-11ea-996b-64eeaba0f2b2.png width=800>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/87509073-fe2f5700-c69a-11ea-91f4-eb21820beec6.gif width=800>|https://github.com/MarketLeader/looping/wiki]]
-
-''<blockquote>
-* <b>2</b> and <b>10</b> act as "doubler" alternating between the doubling of prime next to them and across (Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>).
-* The number <b>3</b> multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a [[perfect square|https://en.wikipedia.org/wiki/Quadrilateral]] covering number <b>3</b>).
-* <b>11</b> is the top left prime position it cascades out to the left and circles back around the system (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]]).
-</blockquote>''
-
-====Resource====
-
-Sekarang kita kembali ke kasus ke-2 dimana kita akan terapkan angka ''[[12#pola|duabelas (12)]]''.
 
 Dari uraian di atas kita tiba pada kesimpulan bahwa tahap pertama yang harus dilakukan adalah mendapatkan solusi pemetaan terhadap suatu bentuk khususnya kurva eliptik. 
 
@@ -586,7 +534,55 @@ Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan '''''id:12''''' d
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg width=800>|https://github.com/chetabahana/artifacts/wiki]]
 
-Sampai disini kita sudah setengah jalan. Sofar cocok terus. Silahkan Anda nilai sendiri apakah ini sebuah [[cocoklogi|https://www.kompasiana.com/nurcahyo_aj/cocoklogi-konspirasi-diatas-konspirasi_5707aaa1d57e61b608824316]]. Disini saya jelaskan apa adanya berikut referensi dan rujukan².
+====Posture====
+
+[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/81160907-e8bff180-8fb4-11ea-99d2-a32870457c11.png width=300>]]
+
+[[Artifacts#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82737425-31203300-9d5b-11ea-9871-c50cafdd979d.gif width=350>]]
+
+[[Artifacts#formulasi|<img src=https://user-images.githubusercontent.com/36441664/82737446-3ed5b880-9d5b-11ea-99d8-41f67bb1a8df.png width=400>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=500>|https://github.com/MarketLeader/docker/wiki]]
+
+[[Artifacts#komposisi|<img src=https://user-images.githubusercontent.com/36441664/75611063-980dc180-5b49-11ea-996b-64eeaba0f2b2.png width=800>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/87509073-fe2f5700-c69a-11ea-91f4-eb21820beec6.gif width=800>|https://github.com/MarketLeader/looping/wiki]]
+
+''<blockquote>
+* <b>2</b> and <b>10</b> act as "doubler" alternating between the doubling of prime next to them and across (Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>).
+* The number <b>3</b> multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a [[perfect square|https://en.wikipedia.org/wiki/Quadrilateral]] covering number <b>3</b>).
+* <b>11</b> is the top left prime position it cascades out to the left and circles back around the system (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]]).
+</blockquote>''
+
+====Resource====
+
+Untuk tujuan ini kita perlu agar repository ini bisa beriteraksi dengan komposisi repository (2,3) dimana mereka ini berada di akun organisasi. Karenanya untuk angka tujuh (7) ini salah satunya kita salin (fork) ke akun user.
+
+Komposisi angka (2) adalah ''[[repository sentral utama|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' dari akun organisasi, karenanya kita salin dari repository  [[Mapping#basis|angka (3)]] namun pengelolaannya kita akan lakukan dengan berpijak ke ''[[12#khusus|formasi hexagon]]'' dari angka dua (2).
+
+[[https://user-images.githubusercontent.com/36441664/87389453-f73c1200-c5d0-11ea-92bf-4afe7bc4afe4.png]]
+
+[[12#khusus|<img src=https://user-images.githubusercontent.com/36441664/87392730-38372500-c5d7-11ea-8ceb-11d468407c0e.png>]]
+
+Dengan demikian repository tujuh (7) ini akan memiliki konten berbasis ''[[2#umum|objek (2,3)]]'' namun berbeda baik secara property, komposisi maupun histori nya.
+
+''<blockquote>
+* <b>2</b> and <b>10</b> act as "doubler" alternating between the doubling of prime next to them and across (Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>).
+* The number <b>3</b> multiplies itself trough the system as a perfect square. It bounces from position 3 to 6, to 9, to 12. All multiplies of 3 are found in these positions (Red: illustrated by a [[perfect square|https://en.wikipedia.org/wiki/Quadrilateral]] covering number <b>3</b>).
+* <b>5</b> is the first prime position. It functions as a star in some respects bouncing back and forth across the system counter clockwise (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]]).
+* <b>7</b> is the second prime position. It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]]).
+</blockquote>''
+
+[[Fitur-GitHub#pengembangan|<img src=https://user-images.githubusercontent.com/36441664/87389132-5cdbce80-c5d0-11ea-8620-dede8cf180e9.png>]]
+
+Hasil integrasinya akan ditandai dengan pola angka (7) yang memiliki tepat enam (6) objek berlebih dari ''[[3#pola|200 objek]]'' pada angka (3) yaitu ''[[7#pola|206 objek]]''. 
+
+; 7th (object) = (2,3) object = 2nd (form) + 3rd (object) = 6 + 200 = 206
+
+''<blockquote>
+* <b>1</b> or <b>13</b> is rather the top right prime position it mirrors 11, cascading out to the right and back around the system (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]]).
+* All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.
+</blockquote>''
 
 ===Struktur===
 
@@ -628,9 +624,11 @@ Dengan kesesuaian ini maka kita terapkan kasus ke-4 ini dengan '''''id:14''''' d
 
 Urutan prosesnya yang sesuai dengan [[Mapping#skema|palindromik]] juga harus dihitung terpisah karena merupakan salah satu prinsip dari Sistem DNA sehingga sekaligus merupakan cocok yang ke-7.
 
-Sampai angka batas 19 ini maka pemetaan karakter untuk tahap pertama selesai dilakukan maka kita masuk ke tahap yang kedua sekaligus untuk memeriksa validitas dari urutan proses yang terbalik antara kasus -3 dan ke-4 ini 
+Sampai disini kita sudah setengah jalan. Sofar cocok terus. Silahkan Anda nilai sendiri apakah ini sebuah [[cocoklogi|https://www.kompasiana.com/nurcahyo_aj/cocoklogi-konspirasi-diatas-konspirasi_5707aaa1d57e61b608824316]]. Disini saya jelaskan apa adanya berikut referensi dan rujukan².
 
 ==Penetapan==
+
+Sampai angka batas 19 ini maka pemetaan karakter untuk tahap pertama selesai dilakukan maka kita masuk ke tahap yang kedua sekaligus untuk memeriksa validitas dari urutan proses yang terbalik antara kasus -3 dan ke-4 ini.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86283081-90028300-bc0a-11ea-9ad3-0f870e509e0f.png>|https://github.com/chetabahana]]
 
