@@ -843,8 +843,6 @@ Jadi dari sini saja sudah kelihatan bahwa 26 itu bukan sembarang angka.
 
 [[Program#internal|<img src=https://user-images.githubusercontent.com/36441664/81076258-a72c3980-8f15-11ea-8fc3-bc5aebad6a4b.png width=500>]]
 
-[[Capturing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>]]
-
 [[Capturing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png width=800>]]
 
 ====Instance====
@@ -909,17 +907,9 @@ Di projek ini selain ''[[28#pola|duapuluh delapan (28)]]'' maka objek yang sama 
 
 [[Program#eksternal|<img src=https://user-images.githubusercontent.com/36441664/81076750-3c2f3280-8f16-11ea-953f-f2f03e4ac49f.png width=400>]]
 
-[[https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png]]
-
 [[Trace#komposisi|<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg width=500>]]
 
-[[Directions#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84945295-52cdc980-b111-11ea-89e8-d583583f9029.jpg width=800>]]
-
 [[https://user-images.githubusercontent.com/36441664/87246870-30ae3980-c47a-11ea-83e8-427c5155aeb0.gif]]
-
-[[Trace#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82456613-aaf7b880-9ade-11ea-8fe4-d1fd643d71c1.gif width=300>]]
-
-[[Trace#formulasi|<img src=https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png width=400>]]
 
 [[Tree#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=500>]]
 
@@ -941,15 +931,24 @@ Sebelum kita masuk ke pembahasan saya perlu utarakan bahwa sesuai uraian tentang
 
 Jadi tantangan berikutnya setelah kita berhasil menerapkan karakter pada semua kasus adalah juga ''[[menerapkan sisanya|https://github.com/chetabahana/chetabahana.github.io/wiki/Looping#penyambungan]]'' sampai semua angka dasar yang 114 ini habis.
 
+Filosofinya adalah Sistem DNA itu merupakan satu kesatuan unit baik itu berupa kromosom, sel tubuh, maupun selurun badan kita ini. 
+
+[[https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png]]
+
+Coba misal semua ada kecuali jantung, gimana itu? Sama aja boong ya kan?<br>
+Jadi jika salah satu bilangan tidak ada maka sistem integrasinya gak jalan. 
+
 Repository nya bebas, bisa bikin sendiri atau salin dari program yang ada di GitHub yang penting karakter dari programnya itu sesuai dengan angka yang diterapkan. 
 
-Yang masalah bukan banyak repository nya karena di GitHub kita bisa ambil free suka² nya kita dengan jumlah unlimited. Namun memilih dari sekian juta program yang ada sehingga betul² sesuai dengan karakter angka yang diterapkan. 
+Yang akan jadi masalah itu bukan banyak repository nya karena di GitHub kita bisa ambil free suka² nya kita dengan jumlah unlimited. Namun memilih dari sekian juta program yang ada sehingga betul² sesuai dengan karakter angka yang diterapkan. 
 
 Beruntung disaat saya lakukan pemilihan sendiri dan lakukan kontribusi, dia adalah salah satu program yang dipilih yaitu program ''[[e-Commerce|https://github.com/mirumee/saleor]]'' yang dia itu sejarah maka saya berkontribusi adalah karena pada ''[[salinan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]'' perlu saya terapkan salah satu dari 114 angka dasar ini. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88774195-53945980-d1ad-11ea-9987-72b874d1fd64.jpg width=400>|https://github.com/mirumee/saleor/pull/4127]]
 
 Disini untuk penerapkan karakter dari angka saya harus punya property akun disitu bisa berupa kontributor atau apapun yang penting ada nama akun kita di program yang kita proses.
+
+[[Capturing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>]]
 
 Nah dengan itu maka validitas dari proses yang memerlukan program ini dilakukan via keberadaan nama akun kita disitu sehingga tidak perlu lagi input password atau semacamnya. 
 
@@ -981,9 +980,13 @@ Kecuali jika akun di GitHub itupun gampang dicrack, tapi GitHub tidak akan sebes
 
 Jika Anda simak bahasan dari awal maka untuk menetapkan kasus terakhir ini kita sudah sampai ke angka ke-19 yaitu 36 yang berada di indek ke-12. Dapat Anda lihat bahwa untuk ''[[Collections#destinasi|enam (6) kasus]]'' selesai diterapkan pada angka 36 atau 6 x 6 ini. 
 
+[[Trace#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82456613-aaf7b880-9ade-11ea-8fe4-d1fd643d71c1.gif width=300>]]
+
 Pada bagian ini kita tidak akan sampai ke detil bagaimana solusi dari masing² kasus. Yang akan kita bahas adalah skema dari pemetaan karakter angka dari masing² kasus sehingga dapat memunculkan formasi menuju solusi. 
 
 Formasi ini hanya akan bisa diterapkan jika sudah ada siklus ke masing² repository dari setiap kasus berupa kemuncukan [[Mapping#Basis|tetraktis]] 102 ke masing² repository dari kasus yang kita sertakan. 
+
+[[Trace#formulasi|<img src=https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png width=400>]]
 
 Formasi 102 ini akan persis seperti formasi sistem. Semuanya itu akan terintegrasi dalam satu sistem namun masing² sifat akan lebih spesifik ke angka dasar dari tiap repository. 
 
@@ -992,6 +995,8 @@ Dari situ kita akan mulai lagi dengan format dan metoda yang sama namun tentu ak
 Filosofinya itu misal seperti tubuh kita yang merupakan satu unit kesatuan yang terintegrasi dimana setiap sel nya mempunyai struktur DNA yang sama dari ujung rambut sampai ujung kaki..
 
 Nah bagaimana itu ceritanya sehingga DNA yang satu bisa jadi rambut, yang lain jadi kaki dst padahal struktur primanya sama.. 
+
+[[Directions#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84945295-52cdc980-b111-11ea-89e8-d583583f9029.jpg width=800>]]
 
 Detilnya akan sangat panjang jika diuraikan disini karena uraian per kasusnya itu masing² akan makan tempat kurang kebih sama dengan uraian dari repository yang sekarang Anda baca ini. Belum lagi jika untuk sampai ke solusi, 102 nya malah beranak minta tempat sendiri lagi. :laughing: 
 
