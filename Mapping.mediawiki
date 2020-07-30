@@ -24,7 +24,7 @@ __TOC__
 ==Arsitektur==
 * [[Prime editing|https://www.bbc.com/news/health-50125843]]
 
-''[[Mapping|https://en.wikipedia.org/wiki/Mapping]]'' (pemetaan) adalah sebuah proyeksi pada dua kelompok model atau bentuk yang menggambarkan '''''hubungan''''' khusus dari setiap anggotanya.
+''[[Mapping|https://en.wikipedia.org/wiki/Mapping]]'' (pemetaan) adalah sebuah proyeksi pada dua kelompok model atau bentuk yang menggambarkan hubungan khusus dari setiap anggotanya.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/83968155-5c755700-a8f1-11ea-8137-5aa82759b5fe.jpg width=700>|https://github.com/chetabahana/chetabahana.github.io/search?q=%22mapping%22&type=Wikis]]
 
@@ -48,7 +48,7 @@ Kita akan bagi dengan mengambil definisi dari mapping (pemetaan) sehingga terura
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85876563-1c263c00-b800-11ea-8c7c-041324ca2e0c.png width=650>|https://www.artikata.com/arti-330190-hubung.html]]
 
-Entah kebetulan atau tidak penguraian ini terdiri dari ''[[1#skema|satu (1)]]'' subjek sebagai bagian sentral dengan ''[[6|enam (6)]]'' cabang sehingga identik dengan ''[[Bagan#index|Bagan Hexagonal Terpusat]]''.  
+Entah kebetulan atau tidak penguraian ini terdiri dari satu (1) subjek sebagai bagian sentral dengan enam (6) cabang sehingga identik dengan ''[[Bagan#index|Bagan Hexagonal Terpusat]]''.  
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>]]
 
@@ -60,11 +60,11 @@ Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi enam (6) bi
 
 <br>[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg>]]
 
-Seperti dijelaskan pada uraian tentang ''[[Program#assessment|assessment]]'' bahwasanya ada hubungan antara angka² dengan proses yang terjadi secara alamiah. Dengan alasan ini maka untuk projek ini saya pilih basis ''[[Program#model|Proses Rekombinasi]]'' pada ''[[Program#Diagram|Sistem-DNA]]'':
+Seperti dijelaskan pada uraian tentang ''[[Program#assessment|assessment]]'' bahwasanya ada hubungan antara angka² dengan proses yang terjadi secara alamiah. Dengan alasan ini maka untuk projek ini saya pilih basis ''[[Program#model|Proses Rekombinasi]]'' pada Sistem-DNA:
 
 [[Mapping#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
 
-''Sistem DNA'' adalah proses yang melibatkan bilangan² prima yang disebut ''[[Primes DNA|https://www.bbc.com/news/health-50125843]]''. Maka kita bagi proses dari ''Rekombinasi'' ini berdasarkan bilangan² prima yang mengikuti konfigurasi angka enam (6) tadi. Dari sini saya temukan distribusi enam (6) angka prima seperti ini:
+Sistem DNA adalah proses yang melibatkan bilangan² prima yang disebut ''[[Primes DNA|https://www.bbc.com/news/health-50125843]]''. Maka kita bagi proses Rekombinasi ini berdasarkan bilangan² prima yang mengikuti konfigurasi angka enam (6) tadi. Dari sini saya temukan distribusi enam (6) angka prima seperti ini:
 
 ```json
 True Prime Pairs:
@@ -98,7 +98,7 @@ Berikutnya akan saya uraikan cara yang ditempuh dan bagaimana metoda ini diterap
 
 [[https://user-images.githubusercontent.com/36441664/88679880-1b900680-d11a-11ea-9b21-e92f3c667008.png]]
 
-Alasannya ada kemungkinan orang asing juga menyimak tulisan ini. Orang kita senangnya diuraikan panjang lebar, kalau mereka itu sifatnya ''to the point'' gak mau bertele². 
+Alasannya ada kemungkinan orang asing juga menyimak tulisan ini. Orang kita senangnya diuraikan panjang lebar, kalau mereka itu sifatnya "to the point" gak mau bertele². 
 
 [[https://user-images.githubusercontent.com/36441664/88682228-a40fa680-d11c-11ea-9698-fc676551a4d6.png]]
 
@@ -108,28 +108,28 @@ Jadi mereka tidak payah menterjemahkan tinggal lihat skema langsung paham.
 
 * [[DNA Recombination|https://docplayer.es/98179215-Reparacion-recombinacion-recombinacion.html]]
 
-Kita mulai pembahasan ini dengan mengulas ''[[Program#model|Proses Rekombinasi]]'' pada ''[[Program#Diagram|Sistem-DNA]]'':
+Kita mulai pembahasan ini dengan mengulas Proses Rekombinasi pada Sistem-DNA:
 
-<br>''Rekombinasi'' pada Sistem-DNA ini melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
+<br>Rekombinasi pada Sistem-DNA ini melibatkan pemecahan dan penyatuan kembali dua kromosom (M dan F) untuk menghasilkan dua kromosom yang disusun ulang (C1 dan C2).
 
 [[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
 
 Algoritma pemecahan dan penyatuan ini akan diterapkan sesuai uraian pada ''[[Bagan]]'' dan ''[[Diagram]]'' sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seperti ini:
 
-# Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk '''''formasi input (M dan F)'''''.  
-# [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk '''''formasi output (C1 dan C2)'''''.
+# Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk formasi input (M dan F).  
+# [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk formasi output (C1 dan C2).
 
-Formasi ini akan berpusat di angka ''[[66]]'' yang merepresentasikan repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6). Pemetaan terhadap repository dilakukan dengan mengambil karakter angka yang berlainan (unik).
+Formasi ini akan berpusat di angka 66 yang merepresentasikan repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6). Pemetaan terhadap repository dilakukan dengan mengambil karakter angka yang berlainan (unik).
 
 <br>[[https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png]]
 
 Karenanya masing² akan dikelola dengan dokumentasi sendiri² seperti repository dari yang dokumentasinya sedang Anda baca ini:
 
-# Repository ini adalah ''[[situs user|https://chetabahana.github.io/]]'' dari ''[[Personal|akun user]]'' menerapkan karakter angka '''''[[1#skema|satu (1)]]'''''.
-# Repository dari ''[[situs organisasi|https://marketleader.github.io/]]'' dari ''[[Organisasi|akun organisasi]]'' menerapkan karakter angka '''''[[2#skema|dua (2)]]'''''.
+# Repository ini adalah situs user dari ''[[Personal|akun user]]'' menerapkan karakter angka "satu (1)".
+# Repository dari situs organisasi dari ''[[Organisasi|akun organisasi]]'' menerapkan karakter angka "dua (2)".
 # Untuk angka dasar lain akan dapat Anda temukan pada dokumentasi dari repository terkait. 
 
-Untuk angka dasar lainnya kita analisa berdasarkan distribusi ''true prime pairs''.  Detilnya saya bahas ''[[Flowchart#simetri|terpisah]]'' dimana formasi tahap pertama seperti berikut ini:
+Untuk angka dasar lainnya kita analisa berdasarkan distribusi "true prime pairs".  Detilnya saya bahas ''[[Flowchart#simetri|terpisah]]'' dimana formasi tahap pertama seperti berikut ini:
 
 ; 5 = 2 + 3
 
@@ -243,7 +243,7 @@ Selain dua (2) prasyarat pengelompokan di atas maka satu hal lagi yang harus mem
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/83655710-e7e8a280-a5e8-11ea-9f2b-4eabe6e61d9d.jpg width=500>]]
 
-Dengan demikian urutan dalam prosesnya '''''tidak''''' dilakukan seperti ini:
+Dengan demikian urutan dalam prosesnya "tidak" dilakukan seperti ini:
 
 # Geometri: BSD Conjecture (Kurva Elips)
 # Geometri: Hodge Conjecture (Topologi) 
@@ -275,23 +275,23 @@ Maka urutan yang sesuai dengan Sistem DNA adalah seperti ini:
 # Algoritma: Riemann Hypothesis (Bilangan) 
 # Algoritma: P vs NP Problem (Kerumitan) 
 
-Dengan pengelompokan ini saya melihat ada benang merahnya antara satu (1) kasus yang sudah dipecahkan dan enam (6) kasus yang tersisa dengan ''Sistem DNA'' yang digunakan sebagai referensi dari perumusan metoda. 
+Dengan pengelompokan ini saya melihat ada benang merahnya antara satu (1) kasus yang sudah dipecahkan dan enam (6) kasus yang tersisa dengan Sistem DNA yang digunakan sebagai referensi dari perumusan metoda. 
 
 <br>[[https://user-images.githubusercontent.com/36441664/88384290-54f10b00-cdd6-11ea-878d-c687cc1afbea.gif]]
 
-Dilain pihak ini juga pertanda bahwa tidak sembarang kasus bisa disertakan. Jika tidak sesuai dengan ''Sistem DNA'' maka kita akan terbentur dengan sifat alamiah dari bilangan² prima. 
+Dilain pihak ini juga pertanda bahwa tidak sembarang kasus bisa disertakan. Jika tidak sesuai dengan Sistem DNA maka kita akan terbentur dengan sifat alamiah dari bilangan² prima. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83953381-322c8680-a86a-11ea-8716-b48801ff169c.png width=700>|http://www.claymath.org/millennium-problems]]
 
 Dengan keyakinan bahwa semuanya berhubungan dengan bilangan² prima maka sebelum maju ke persoalan kita akan bahas cara memetakan angka² ini terlebih dahulu. 
 
-Untuk itu saya akan uraikan cara memeriksa karakter masing² kasus terhadap ''Sistem DNA''.
+Untuk itu saya akan uraikan cara memeriksa karakter masing² kasus terhadap Sistem DNA.
 
 ====Basis====
 
 * [[Translasi pada Prokariotik|https://kamriantiramli.wordpress.com/tag/inisiasi/]]
 
-Sesuai dengan penjelasan di atas, sebelum kita masuk ke tahapan proses maka hal yang pertama dilakukan adalah menerapkan angka pada subjek. Dimana dia ''berkaitan'' seperti gantungan dengan kelompok pertama.
+Sesuai dengan penjelasan di atas, sebelum kita masuk ke tahapan proses maka hal yang pertama dilakukan adalah menerapkan angka pada subjek. Dimana dia "berkaitan" seperti gantungan dengan kelompok pertama.
 
 <br>[[GitHub Actions|<img src=https://user-images.githubusercontent.com/36441664/84270340-bb86d600-ab54-11ea-9e6a-18cbd0d6fa87.jpg width=200>]]
 
@@ -301,7 +301,7 @@ Berkaitan disini adalah hubungannya dengan dua (2) kasus pertama. Jadi mereka it
 
 [[Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84269385-57afdd80-ab53-11ea-89d6-6e1d8c3e1350.png width=300>]]
 
-Mempelajari kasus yang sudah ada solusinya ini juga bukan barang ringan. Namun hal yang sama juga akan kita hadapi jika kita pelajari Sistem DNA itu sendiri. Hal yang pasti adalah sesuatu akan lebih mudah difahami jika ada ''[[pembandingnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#manusctipt]]'' .
+Mempelajari kasus yang sudah ada solusinya ini juga bukan barang ringan. Namun hal yang sama juga akan kita hadapi jika kita pelajari Sistem DNA itu sendiri. Hal yang pasti adalah sesuatu akan lebih mudah difahami jika ada pembandingnya.
 
 Jadi bagaimanapun kita akan terus mencari sampai ke ujung proses sampai mendapatkan solusi dan cara bagaimana Sistem-DNA ini bisa tepat memetakan solusi dalam pembentukannya.
 
@@ -319,7 +319,7 @@ Pada projek ini setiap tetraktis mempunyai karakter ''[[102#pola|seratus dua (10
 
 Karena angka dua (2) sudah dialokasikan di repository dari organisasi maka kita cari property berupa angka '''''[[10#pola|sepuluh (10)]]''''' pada objek yang 7®. 
 
-Ternyata dia ada di urutan pertama dan posisinya di ''true prime pairs'' tepat di indeks ke-3. Dia ada di jangkar (10,11,12). Berarti angka 10 untuk subjek, dan 11,12 kasus ke-1 dan ke-2.
+Ternyata dia ada di urutan pertama dan posisinya di "true prime pairs" tepat di indeks ke-3. Dia ada di jangkar (10,11,12). Berarti angka 10 untuk subjek, dan 11,12 kasus ke-1 dan ke-2.
 
 ; 7® = 5® + 2® = (10,11,12,14,15), (26,28)
 
@@ -347,7 +347,7 @@ Karenanya kita ambil angka 10 untuk subjek dari kasus. Sekaligus menerapkannya k
 
 [[Flowchart#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83151272-904cc180-a126-11ea-8324-18078219b651.jpg width=600>]]
 
-Setelah itu kita akan gunakan dalam hubungan antara transformasi angka lima (5) ke komposisi (2,3) dengan proses awal rekombinasi pada ''Sistem-DNA'' khususnya pemetaan secara geometri. 
+Setelah itu kita akan gunakan dalam hubungan antara transformasi angka lima (5) ke komposisi (2,3) dengan proses awal rekombinasi pada Sistem-DNA khususnya pemetaan secara geometri. 
 
 [[Sizing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84574574-7fac7480-add1-11ea-9687-2e04b58d3f0a.png  width=800>]]
 
@@ -428,7 +428,7 @@ Namun bentuknya seperti kurva linier (bukan eliptik):
 
 [[102#pattern|<img src=https://user-images.githubusercontent.com/36441664/86430033-6a18d380-bd1b-11ea-8ce1-7e6479dec848.png>]]
 
-Ternyata dalam ''[[Sizing|realisasinya]]'' ini tidak terjadi dalam kurva linier melainkan bentuk eliptik.
+Ternyata dalam realisasinya ini tidak terjadi dalam kurva linier melainkan bentuk eliptik.
 
 [[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png width=800>]]
 
@@ -452,7 +452,7 @@ Bayangkan jika berpilin seperti itu maka pengambilan bilangan prima yang terjadi
 
 Kesimpulan dari kasus pertama ini jika dipetakan dengan Sistem DNA maka solusinya gak jauh² dengan subjek yang kasusnya sudah dipecahkan. 
 
-Jika pada subjek bilangan prima itu melakukan aksi untuk ''[[menghitung bentuk|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Manusctipt]]'' dari suatu objek, maka disini solusi yang diminta adalah bagaimana cara dia ketika melakukan aksi itu. 
+Jika pada subjek bilangan prima itu melakukan aksi untuk "menghitung bentuk" dari suatu objek, maka disini solusi yang diminta adalah bagaimana cara dia ketika melakukan aksi itu. 
 
 Katena perhitungan secara matematis nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''. Maka disini kita akan lakukan analisa objek secara lebih detil. Pada tahap ini kita akan menganalisa solusi yang dipublikasikan dari berbagai sumber. 
 
@@ -524,7 +524,7 @@ Apalagi bangunannya itu gak tetap bentuknya, udah gitu tambah lagi dengan bentuk
 
 [[API-v4|<img src=https://user-images.githubusercontent.com/36441664/85230297-6c288b80-b419-11ea-9261-78dcf6379b7c.jpg width=600>]]
 
-Menurut saya canggih banget itu cara dia lakukannya. Entah seperti apa rumus matematik nya sehingga bisa seperti itu. Yang jelas pasti ada skemanya. Kita akan bahas detil nya ''[[tersendiri|https://github.com/chetabahana/artifacts/wiki]]''. 
+Menurut saya canggih banget itu cara dia lakukannya. Entah seperti apa rumus matematik nya sehingga bisa seperti itu. Yang jelas pasti ada skemanya. Kita akan bahas detil nya tersendiri di repository yang terkait. 
 
 [[Hooks#validasi|<img src=https://user-images.githubusercontent.com/36441664/85230294-6a5ec800-b419-11ea-86f3-1928630bef74.jpg width=700>]]
 
@@ -556,7 +556,7 @@ Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan '''''id:12''''' d
 
 Untuk tujuan ini kita perlu agar repository ini bisa beriteraksi dengan komposisi repository (2,3) dimana mereka ini berada di akun organisasi. Karenanya untuk angka tujuh (7) ini salah satunya kita salin (fork) ke akun user.
 
-Komposisi angka (2) adalah ''[[repository sentral utama|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' dari akun organisasi, karenanya kita salin dari repository  [[Mapping#basis|angka (3)]] namun pengelolaannya kita akan lakukan dengan berpijak ke ''[[12#khusus|formasi hexagon]]'' dari angka dua (2).
+Komposisi angka (2) adalah "repository sentral" dari akun organisasi, karenanya kita salin dari repository  [[Mapping#basis|angka (3)]] namun pengelolaannya kita akan lakukan dengan berpijak ke ''[[12#khusus|formasi hexagon]]'' dari angka dua (2).
 
 [[https://user-images.githubusercontent.com/36441664/87389453-f73c1200-c5d0-11ea-92bf-4afe7bc4afe4.png]]
 
