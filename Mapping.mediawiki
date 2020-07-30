@@ -1239,31 +1239,35 @@ Sampai disini maka pemetaan karakter angka selesai dilakukan pada seluruh kasus 
 
 ====Piramida====
 
-Jika Anda simak bahasan dari awal maka untuk menetapkan kasus terakhir ini kita sudah sampai ke angka ke-19 yaitu 36 yang berada di indek ke-12. Dapat Anda lihat bahwa untuk ''[[Collections#destinasi|enam (6) kasus]]'' selesai diterapkan pada angka 36 atau 6 x 6 ini. 
-
-[[Trace#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82456613-aaf7b880-9ade-11ea-8fe4-d1fd643d71c1.gif width=300>]]
-
 Pada bagian ini kita tidak akan sampai ke detil bagaimana solusi dari masing² kasus. Yang akan kita bahas adalah skema dari pemetaan karakter angka dari masing² kasus sehingga dapat memunculkan formasi menuju solusi. 
 
 Formasi ini hanya akan bisa diterapkan jika sudah ada siklus ke masing² repository dari setiap kasus berupa kemuncukan [[Mapping#Basis|tetraktis]] 102 ke masing² repository dari kasus yang kita sertakan. 
-
-[[Trace#formulasi|<img src=https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png width=350>]]
 
 Formasi 102 ini akan persis seperti formasi sistem. Semuanya itu akan terintegrasi dalam satu sistem namun masing² sifat akan lebih spesifik ke angka dasar dari tiap repository. 
 
 Dari situ kita akan mulai lagi dengan format dan metoda yang sama namun tentu akan mengikuti sifatnya yang lebih spesifik ke masing² kasus tadi.
 
-Selanjutnya kita akan masuk ke tahap ketiga sebagai tahap terakhir yaitu bagaimana cara memunculkan 102 ini pada tiap kasus.
+Jika Anda simak bahasan dari awal maka untuk menetapkan kasus terakhir ini kita sudah sampai ke angka ke-19 yaitu 36 yang berada di indek ke-12. 
 
-Sebelum kita masuk ke pembahasan saya perlu utarakan bahwa sesuai uraian tentang ''[[Program#Metode|angka dasar]]'' maka sistem ini akan menerapkan 114 angka.
+Dapat Anda lihat bahwa untuk ''[[Collections#destinasi|enam (6) kasus]]'' selesai diterapkan pada angka 36 yang merupakan gabungan angka 3 & 6 dan juga perkalian  6 x 6. 
 
-; 114 = 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6)
+Disini kita berhubungan dengan 3 + 6 yaitu angka ''[[9#pola|sembilan (9)]]'' sebagai angka gabungan untuk formst penjumlahan.
 
-Jadi tantangan berikutnya setelah kita berhasil menerapkan karakter pada semua kasus adalah juga ''[[menerapkan sisanya|https://github.com/chetabahana/chetabahana.github.io/wiki/Looping#penyambungan]]'' sampai semua angka dasar yang 114 ini habis.
+[[Trace#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82456613-aaf7b880-9ade-11ea-8fe4-d1fd643d71c1.gif width=300>]]
+
+Sedangkan multiplikasi angka enam (6) yaitu 6 x 6 ini adalah skema sampai layar kedua (2). Pada tahap ketiga (3) angka enam (6) bertambah lagi menjadi tiga (3) namun formatnya bukan perkalian dari ketiganya melainkan gabungan pertambahan dan perkalian bentuk palindromik:
+
+; 6 + (6 x 6) + 6 x (6 + 6) = 114
+
+Tahap ketiga sebagai tahap terakhir yaitu formasi dimana kita akan dapat memunculkan 102 pada tiap kasus. Dimana siklusnya juga berlaku palindromik.
+
+[[Trace#formulasi|<img src=https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png width=350>]]
+
+Karenanya sesuai uraian tentang ''[[Program#Metode|angka dasar]]'' maka sistem ini akan menerapkan 114 angka. Jadi tahap berikutnya setelah kita berhasil menerapkan karakter pada semua kasus adalah juga ''[[menerapkan sisanya|https://github.com/chetabahana/chetabahana.github.io/wiki/Looping#penyambungan]]'' sampai semua angka dasar yang 114 ini habis.
+
+<br>[[https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png]]
 
 Filosofinya adalah Sistem DNA itu merupakan satu kesatuan unit baik itu berupa kromosom, sel tubuh, maupun selurun badan kita ini. 
-
-[[https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png]]
 
 Coba misal semua ada kecuali jantung, gimana itu? Sama aja boong ya kan?<br>
 Jadi jika salah satu bilangan tidak ada maka sistem integrasinya gak jalan. 
