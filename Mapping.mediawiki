@@ -586,6 +586,27 @@ Hasil integrasinya akan ditandai dengan pola angka (7) yang memiliki tepat enam 
 
 ===Struktur===
 
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | (10,11,12) 
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | (14,15) <----- {14'} = 4th case (not 3rd case}
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
+
+
 [[Route#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83518883-39b7fc80-a505-11ea-8f98-9eb0708977c6.gif width=500>]]
 
 <table><tr>
@@ -634,6 +655,30 @@ Sampai angka batas 19 ini maka pemetaan karakter untuk tahap pertama selesai dil
 
 [[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png>|https://www.chetabahana.com/]]
 
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | (10,11,12)
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | (14,15)   <--- {15'} = 3rd case (not 4th case) 
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+
+Permutations:
+14 x 12 = 168
+15 x 2 = 30
+```
+
 Detilnya saya bahas [[Flowchart#standar|terpisah]] yang hasilnya berupa tabulasi yang akan kita terapkan selanjutnya sama seperti halnya pada sesi sebelumnya:
 
 ```json
@@ -674,30 +719,6 @@ Note:
 ===Korelasi===
 
 [[https://user-images.githubusercontent.com/36441664/87288077-0f565780-c525-11ea-964c-894ed5d998b1.gif]]
-
-```json
-Twin Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)   <--- 17'
-  3  +-----+
-     |  6  | (19)
------+-----+------
-
-Permutations:
-14 x 12 = 168
-15 x 2 = 30
-```
 
 [[Program#proses|<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png width=400>]]
 
