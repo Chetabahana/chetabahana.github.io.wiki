@@ -624,6 +624,8 @@ Kita akan bahas mengenai kaitan ini pada bagian [[Mapping#Penetapan|kasus-3]]. D
 ```
 ===Struktur===
 
+Sekarang kita masuk ke proses urutan ke-3 dimana sesuai palindrome kita alan ambil bukan kasus ke-3 melainkan kasus ke-4 yaitu Navier-Stroke (Turbulensi). Disini kita akan terapkan angka [[14#pola|empatbelas (14)]]:
+
 ```json
 Twin Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -644,6 +646,8 @@ layer|  i  |   f
 -----+-----+------
 ```
 
+Berikut ini ihtisar dari kasusnya. 
+
 ''<blockquote>
 * Teori Navier-Stokes menjelaskan gerak fluida. Meskipun masalah ini ditemukan pada abad ke-19, mereka masih tidak dipahami dengan baik.
 * Masalahnya adalah untuk membuat kemajuan menuju teori matematika yang akan memberikan wawasan tentang persamaan ini.
@@ -651,6 +655,8 @@ layer|  i  |   f
 * Matematikawan dan ahli fisika percaya bahwa penjelasan untuk dan prediksi angin dan turbulensi dapat ditemukan melalui pemahaman solusi untuk persamaan Navier-Stokes.
 * Meskipun persamaan ini ditulis pada abad ke-19, pemahaman kita tentang mereka tetap minimal. Tantangannya adalah membuat kemajuan substansial menuju teori matematika yang akan membuka kunci rahasia yang tersembunyi dalam persamaan Navier-Stokes.
 </blockquote>''
+
+Kita ambil lagi bagian dari gambar animasi untuk proses yang ke-3:
 
 <table><tr>
 <td>[[https://user-images.githubusercontent.com/36441664/87246582-8da8f000-c478-11ea-89f0-7a9ce6be2001.gif]]
@@ -871,6 +877,45 @@ Karena referensi ini penting sebagai rujukan palindromatik pada kasus-3 dan -4 s
 [[<img src=https://user-images.githubusercontent.com/36441664/88973013-ac184380-d2e0-11ea-9d58-7f645cc16304.png>|https://curvaturasvariantes.com/2014/09/02/the-mass-gap-and-hodge-conjecture-link/amp/]]
 
 ====Objects====
+
+Sekarang kita masuk ke proses urutan ke-4 dimana sesuai palindrome kita akan ambil bukan kasus ke-4 melainkan kasus ke-3 yaitu Navier-Stroke (Turbulensi). Disini kita akan terapkan angka [[15#pola|limabelas (15)]]:
+
+```json
+layer|  i    |   f
+-----+-------+------
+     | 1,2:1 | (2,3) --------------
+     +-------+                     |
+     |   3:2 | (7)                 |
+     +-------+------               |
+     | 4,6:3 | (10,11,12) ---      |
+  1  +-------+               |     |
+     |   7:4 | (13)          | 5®  |
+     +-------+------         |     |
+     | 8,9:5 | ({14},15) ----    |
+     +-------+                     |
+     |  10:6 | (19)                |
+-----+-------+------               | 6®
+     |  11:7 | (20)                |
+     +-------+                     |
+  2  |  12:8 | (26) ---------      |
+     +-------+               |     |
+     |  13:9 | (27)          | 2®  |
+-----+-------+------         |     |
+     | 14:10 | (28)  --------      |
+     +-------+                     |
+  3  |    11 | (29,30,31,32) ------
+     +-------+
+     | 19:12 | (36)
+-----+-------+------
+
+Permutation:
+36 = 2² x 3² = 6 x 6
+
+Note:
+® = Repository
+```
+
+Berikut ihtisar dari kasusnya:
 
 ''<blockquote>
 * Teori Yang-Mills dan selisih massa adalah generalisasi dari teori elektromagnetisme Maxwell dimana medan elektromagnetik khrom itu sendiri membawa dugaan.
