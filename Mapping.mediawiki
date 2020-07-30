@@ -552,8 +552,6 @@ Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan '''''id:12''''' d
 * <b>11</b> is the top left prime position it cascades out to the left and circles back around the system (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]]).
 </blockquote>''
 
-====Resource====
-
 Untuk tujuan ini kita perlu agar repository ini bisa beriteraksi dengan komposisi repository (2,3) dimana mereka ini berada di akun organisasi. Karenanya untuk angka tujuh (7) ini salah satunya kita salin (fork) ke akun user.
 
 Komposisi angka (2) adalah "repository sentral" dari akun organisasi, karenanya kita salin dari repository  [[Mapping#basis|angka (3)]] namun pengelolaannya kita akan lakukan dengan berpijak ke ''[[12#khusus|formasi hexagon]]'' dari angka dua (2).
@@ -581,6 +579,28 @@ Hasil integrasinya akan ditandai dengan pola angka (7) yang memiliki tepat enam 
 * <b>1</b> or <b>13</b> is rather the top right prime position it mirrors 11, cascading out to the right and back around the system (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]]).
 * All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.
 </blockquote>''
+
+====Resource====
+
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | (10,11,12)  <---- {12'} = 2nd case ----
+  2  +-----+                                        |
+     |  4  | (13)                                   Δ 2nd and 3rd are connected
+-----+-----+------                                  |
+     |  5  | (14,15)  <--------{15'} = 3rd case ----
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
 
 Quantum entanglement disebut juga dengan Bell state adalah fenomena fisik yang terjadi ketika pasangan atau sekelompok partikel saling mempengaruhi walaupun dipisahkan oleh jarak yang sangat jauh
 
