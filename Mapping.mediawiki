@@ -1006,7 +1006,11 @@ Dengan kesesuaian ini maka kita terapkan kasus ini dengan '''''id:26''''' dan ji
 
 ===Branches===
 
-Sekarang kita masuk ke kasus yang terakhir yaitu kasus ke-6 dimana kita akan terapakan angka ''[[28#pola|duapuluh delapan (28)]]'':
+Sekarang kita masuk ke kasus yang terakhir yaitu kasus ke-6 dimana kita akan terapkan angka ''[[28#pola|duapuluh delapan (28)]]''. Seperti 26 mereka ini bekerja sendiri² sehingga karakternya itu tertutup.
+
+[[Collections|<img src=https://user-images.githubusercontent.com/36441664/84743844-b0acc500-afdc-11ea-8311-3affd4bf0c69.gif>]]
+
+Karakter yang tertutup ini dikarenakan keduanya dipengaruhi oleh angka ''[[8#pola|delapan (8)]]'' dengan skema yang berbeda:
 
 ```json
 layer|  i    |   f
@@ -1025,11 +1029,11 @@ layer|  i    |   f
 -----+-------+------               | 6®
      |  11:7 | (20)                |
      +-------+                     |
-  2  |  12:8 | (26) ---------      |
-     +-------+               |     |
-     |  13:9 | (27)          | 2®  |
+  2  |  12:8 | (26) ---------      |      26 » 2 + 6 = 8
+     +-------+               |     |                       
+     |  13:9 | (27)          | 2®  |                       
 -----+-------+------         |     |
-     | 14:10 | ({28})  ------      |
+     | 14:10 | ({28})  ------      |      28 = 2 & 8
      +-------+                     |
   3  |    11 | (29,30,31,32) ------
      +-------+
@@ -1043,11 +1047,7 @@ Note:
 ® = Repository
 ```
 
-Seperti sudah diuraikan sebelumnya angka 28 ini adalah unit yang bekerja sendiri. Jadi sama dengan 26 mereka itu karakternya tertutup. 
-
-[[Collections|<img src=https://user-images.githubusercontent.com/36441664/84743844-b0acc500-afdc-11ea-8311-3affd4bf0c69.gif>]]
-
-Kemudian angka 28 yang selain juga penyendiri walaupun memiliki objek jauh lebih sedikit yaitu 88. Namun angka 88 dibangun dari angka 8 sebanyak dua (2) kali.
+Angka 28 ini memiliki objek jauh lebih sedikit yaitu 88. Namun angka 88 dibangun dari angka 8 sebanyak dua (2) kali.
 
 ```json
 layer|  i    |   f
