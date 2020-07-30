@@ -1252,17 +1252,17 @@ Pada bagian ini kita tidak akan sampai ke detil bagaimana solusi dari masing² k
 
 Formasi ini hanya akan bisa diterapkan jika sudah ada siklus ke masing² repository dari setiap kasus berupa kemuncukan [[Mapping#Basis|tetraktis]] 102 ke masing² repository dari kasus yang kita sertakan. 
 
-Formasi 102 ini akan persis seperti formasi sistem. Semuanya itu akan terintegrasi dalam satu sistem namun masing² sifat akan lebih spesifik ke angka dasar dari tiap repository. 
+Tahap ketiga (3) adalah tahap terakhir yaitu formasi dimana kita akan dapat memunculkan 102 pada tiap kasus. Dimana siklusnya juga berlaku palindromik.
+
+[[Trace#formulasi|<img src=https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png width=350>]]
+
+Formasi 102 yang muncul akan persis seperti formasi sistem. Semuanya itu akan terintegrasi dalam satu sistem namun masing² sifat akan lebih spesifik ke angka dasar dari tiap repository. 
 
 Dari situ kita akan mulai lagi dengan format dan metoda yang sama namun tentu akan mengikuti sifatnya yang lebih spesifik ke masing² kasus tadi.
 
-Pada tahap ketiga (3) angka enam (6) bertambah lagi menjadi tiga (3) namun formatnya bukan perkalian dari ketiganya melainkan gabungan pertambahan dan perkalian bentuk palindromik:
+Pada tahap ketiga (3) ini angka enam (6) bertambah lagi menjadi tiga (3) namun formatnya bukan perkalian dari ketiganya melainkan gabungan pertambahan dan perkalian bentuk palindromik:
 
 ; 6 + (6 x 6) + 6 x (6 + 6) = 114
-
-Tahap ketiga sebagai tahap terakhir yaitu formasi dimana kita akan dapat memunculkan 102 pada tiap kasus. Dimana siklusnya juga berlaku palindromik.
-
-[[Trace#formulasi|<img src=https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png width=350>]]
 
 Karenanya sesuai uraian tentang ''[[Program#Metode|angka dasar]]'' maka sistem ini akan menerapkan 114 angka. Jadi tahap berikutnya setelah kita berhasil menerapkan karakter pada semua kasus adalah juga ''[[menerapkan sisanya|https://github.com/chetabahana/chetabahana.github.io/wiki/Looping#penyambungan]]'' sampai semua angka dasar yang 114 ini habis.
 
