@@ -600,6 +600,11 @@ layer|  i  |   f
   3  +-----+
      |  6  | (19)
 -----+-----+------
+
+Note:
+2nd case: Hodge Conjecture
+3rd case: Yang–Mills and Mass Gap ({not} Navier–Stokes)
+4th case: Navier–Stokes
 ```
 
 Quantum entanglement disebut juga dengan Bell state adalah fenomena fisik yang terjadi ketika pasangan atau sekelompok partikel saling mempengaruhi walaupun dipisahkan oleh jarak yang sangat jauh
@@ -610,6 +615,14 @@ Quantum entanglement disebut juga dengan Bell state adalah fenomena fisik yang t
 
 Kita akan bahas mengenai kaitan ini pada bagian [[Mapping#Penetapan|kasus-3]]. 
 
+```json
+  Kelompok  | Sifat Objek: Statis                | Sifat Objek: Dinamis
+  ----------+------------------------------------+------------------------
+  Geometri  | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) Δ
+Δ Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  Δ
+Δ Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan) 
+
+```
 ===Struktur===
 
 ```json
