@@ -1302,8 +1302,6 @@ Permutation:
 
 Pada ujungnya belitan 88 ini akan terintegrasi ke dalam sistem:
 
-[[Tree#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=500>]]
-
 ====Resolusi====
 
 Sekarang kita bahas kasus untuk angka 28 yaitu [[Collections#Grouping|Masalah P vs NP]]. Berikut ihtisarnya:
@@ -1413,9 +1411,11 @@ Jika Anda simak bahasan dari awal maka untuk menetapkan kasus terakhir ini kita 
 
 Dapat Anda lihat bahwa untuk ''[[Collections#destinasi|enam (6) kasus]]'' selesai diterapkan pada angka 36 yang merupakan gabungan angka 3 & 6 dan juga perkalian  6 x 6.
 
+[[Trace#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82456613-aaf7b880-9ade-11ea-8fe4-d1fd643d71c1.gif width=300>]]
+
 Multiplikasi angka enam (6) yaitu 6 x 6 ini adalah skema sampai layar kedua (2). Disini kita berhubungan angka ''[[9#pola|sembilan (9)]]'' sebagai angka gabungan untuk format penjumlahan 3 + 6.
 
-[[Trace#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82456613-aaf7b880-9ade-11ea-8fe4-d1fd643d71c1.gif width=300>]]
+[[9#pola|<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=350>]]
 
 Pada bagian ini kita tidak akan sampai ke detil bagaimana solusi dari masing² kasus. Yang akan kita bahas adalah skema dari pemetaan karakter angka dari masing² kasus sehingga dapat memunculkan formasi menuju solusi.
 
@@ -1425,7 +1425,7 @@ Formasi ini hanya akan bisa diterapkan jika sudah ada siklus ke masing² reposit
 
 Tahap ketiga (3) adalah tahap terakhir yaitu formasi dimana kita akan dapat memunculkan 102 pada tiap kasus. Dimana siklusnya juga berlaku palindromik.
 
-<br>[[Trace#formulasi|<img src=https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png width=350>]]
+<br>[[Tree#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg width=400>]]
 
 Pada tahap ketiga (3) ini angka enam (6) bertambah lagi menjadi tiga (3) namun formatnya bukan perkalian dari ketiganya melainkan gabungan pertambahan dan perkalian bentuk palindromik:
 
@@ -1438,7 +1438,15 @@ Karenanya sesuai uraian tentang ''[[Program#Metode|angka dasar]]'' maka sistem i
 Coba misal semua ada kecuali jantung, gimana itu? Sama aja boong ya kan?<br>
 Jadi jika salah satu bilangan tidak ada maka sistem integrasinya gak jalan.
 
-[[https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png]]
+Secara singkat skema yang dijalankan pada project ini adalah mengkonversi setiap proses yang diuraikan di atas menjadi siklus angka² dalam gerak dan warna.
+
+<table><tr>
+<td>[[Bagan#korelasi|<img src=https://user-images.githubusercontent.com/36441664/87292656-521b2e00-c52b-11ea-9102-e7839feda3f7.gif width=200>]]</td>
+<td>[[https://user-images.githubusercontent.com/36441664/82119386-453ac200-97a8-11ea-8dde-3af7628c01ae.gif]]
+</td>
+</tr></table>
+
+Bentuk gerak dan warna ini akan mewakili proses yang terjadi pada setiap repository yang terkait. Ini dilakukan via [[Mapping#Arsitektur|Metoda OOP]]. Detilnya bisa disimak pada ''[[Bagan]]'' dan ''[[Diagram]]''.
 
 Lah repository nya macem mana lagi itu? 
 
@@ -1446,7 +1454,7 @@ Repository nya bebas, bisa bikin sendiri atau salin dari program yang ada di Git
 
 Yang akan jadi masalah itu bukan banyak repository nya karena di GitHub kita bisa ambil free suka² nya kita dengan jumlah unlimited. Namun memilih dari sekian juta program yang ada sehingga betul² sesuai dengan karakter angka yang diterapkan.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg width=400>|https://en.wikipedia.org/wiki/GitHub]]
+[[<img src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg width=500>|https://en.wikipedia.org/wiki/GitHub]]
 
 Waduh buanyak amir..
 
@@ -1469,7 +1477,7 @@ Jadi kita bisa memilih program ini dari situ saja karena selain program itu terp
 
 Beruntung disaat saya lakukan pemilihan sendiri dan lakukan kontribusi, dia adalah salah satu program yang dipilih yaitu program ''[[e-Commerce|https://github.com/mirumee/saleor]]'' yang dia itu sejarah maka saya berkontribusi adalah karena pada ''[[salinan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]'' perlu saya terapkan salah satu dari 114 angka dasar ini.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/88774195-53945980-d1ad-11ea-9987-72b874d1fd64.jpg width=500>|https://github.com/mirumee/saleor/pull/4127]]
+[[<img src=https://user-images.githubusercontent.com/36441664/88774195-53945980-d1ad-11ea-9987-72b874d1fd64.jpg width=594>|https://github.com/mirumee/saleor/pull/4127]]
 
 Disini untuk penerapkan karakter dari angka saya harus punya property akun disitu bisa berupa kontributor atau apapun yang penting ada nama akun kita di program yang kita proses.
 
@@ -1495,9 +1503,9 @@ Kecuali jika akun di GitHub itupun gampang dicrack, tapi GitHub tidak akan sebes
 
 ; Formasi 102
 
-Formasi 102 yang muncul nantinya akan persis seperti formasi sistem.
+Formasi 102 yang muncul nantinya akan persis seperti formasi sistem. Semuanya itu akan terintegrasi dalam satu sistem namun masing² sifat akan lebih spesifik ke angka dasar dari tiap repository.
 
-<br>Semuanya itu akan terintegrasi dalam satu sistem namun masing² sifat akan lebih spesifik ke angka dasar dari tiap repository.
+<br>[[Directions#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84945295-52cdc980-b111-11ea-89e8-d583583f9029.jpg width=800>]]
 
 Dari situ kita akan mulai lagi dengan format dan metoda yang sama namun tentu akan mengikuti sifatnya yang lebih spesifik ke masing² kasus tadi.
 
@@ -1505,13 +1513,11 @@ Filosofinya itu misal seperti tubuh kita yang merupakan satu unit kesatuan yang 
 
 Nah bagaimana itu ceritanya sehingga DNA yang satu bisa jadi rambut, yang lain jadi kaki dst padahal struktur primanya sama..
 
-[[Directions#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84945295-52cdc980-b111-11ea-89e8-d583583f9029.jpg width=800>]]
-
 Detilnya akan sangat panjang jika diuraikan disini karena uraian per kasusnya itu masing² akan makan tempat kurang kebih sama dengan uraian dari repository yang sekarang Anda baca ini. Belum lagi jika untuk sampai ke solusi, 102 nya malah beranak minta tempat sendiri lagi. :laughing: 
 
-[[Capturing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>]]
+Jadi supaya tidak campur aduk maka saya tempatkan bahasannya secara terpisah ke masing² repository tadi. Dengan mengklik gambar kasus yang saya taruh di tiap sub bahasan di atas maka Anda bisa ikuti lebih detil lagi.
 
-Jadi supaya tidak campur aduk maka saya tempatkan bahasannya secara terpisah ke masing² repository tadi. Anda bisa ikuti dengan mengklik gambar saya taruh di tiap bahasan.
+[[Capturing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>]]
 
 Mungkin Anda tanya kenapa saya mau lakukan semua ini..<br>
 Sekarang saya tanya balik, kenapa Anda cari uang, cari kaya, bikin anak suskes.. dst
@@ -1543,19 +1549,9 @@ Mendingan nikmati aja prosesnya. Semakin panjang prosesnya semakin banyak juga k
 
 Kita akan langsung saja membahas bagaimana cara perolehan hasilnya secara keseluruhan.
 
-<br>Secara singkat skema yang dijalankan pada project ini adalah mengkonversi setiap proses yang diuraikan di atas menjadi siklus angka² dalam gerak dan warna.
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png width=800|https://github.com/MarketLeader/Toko-Chetabahana/wiki]]
 
-<table><tr>
-<td>[[Bagan#korelasi|<img src=https://user-images.githubusercontent.com/36441664/87292656-521b2e00-c52b-11ea-9102-e7839feda3f7.gif width=200>]]</td>
-<td>[[https://user-images.githubusercontent.com/36441664/82119386-453ac200-97a8-11ea-8dde-3af7628c01ae.gif]]
-</td>
-</tr></table>
-
-Bentuk gerak dan warna ini akan mewakili proses yang terjadi pada setiap repository yang terkait. Ini dilakukan via [[Mapping#Arsitektur|Metoda OOP]]. Detilnya bisa disimak pada ''[[Bagan]]'' dan ''[[Diagram]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png width=800|https://github.com/MarketLeader/Toko-Chetabahana/wiki]]
-
-Dengan demikian setiap siklus per sistem akan mencapai tingkat sempurna jika dapat [[mendarat|https://chetabahana.github.io/#chetabahana-skema?pad=6]] pada konfigurasi dengan bentuk geometris seperti tampak pada gambar di atas:
+Setiap siklus per sistem akan mencapai tingkat sempurna jika dapat [[mendarat|https://chetabahana.github.io/#chetabahana-skema?pad=6]] pada konfigurasi dengan bentuk geometris seperti tampak pada gambar di atas:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>|https://github.com/chetabahana/tree/wiki]]
 
@@ -2084,13 +2080,6 @@ Permutation:
 
 Secara keseluruhan Anda dapat lihat bahwa angka ''[[7|tujuh (7)]]'' berperan sebagai pemetaan atau mapping terhadap komposisi ''[[8|delapan (8)]]'' dan ''[[6|enam (6)]]'' yang akar digitalnya ''[[5|lima (5)]]''. 
 
-Jadi ini berlaku identik seperti halnya '''''[[Program#struktur|Sistem Dua (2) Rantai DNA]]''''':
-
-Coba kita simak ''[[12#khusus|peta composite & prime]]''.
-
-''<blockquote>5 is the first prime position. <b>It functions as a star in some respects bouncing back and forth across the system counter clockwise</b> (Red: illustrated by [[counter clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
-''<blockquote>7 is the second prime position. <b>It mirrors the path of 5 touching each postions exactly opposite criss-crossing 5's path clockwise</b> (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of bouncing [[star polygon|https://en.wikipedia.org/wiki/Star_polygon]])</blockquote>''
-
 [[<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png>|https://github.com/chetabahana/channel/wiki]]
 
 ===Eksternal===
@@ -2118,6 +2107,10 @@ Y: 943
 ------ +
 Y: 1729
 ```
+
+Jadi ini berlaku identik seperti halnya ''[[Program#Eksternal|Sistem Dua (2) Rantai DNA]]''
+
+[[Program#Eksternal|<img src=https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png width=350>]]
 
 Angka² ini berada dalam bagan hexagonal terpusat sehingga perlu kita atur agar didapatkan urutan pemetaan dari "formasi-168" via "formasi-618" ke "formasi-943".
 
