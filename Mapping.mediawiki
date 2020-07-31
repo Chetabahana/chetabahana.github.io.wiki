@@ -492,47 +492,6 @@ layer|  i  |   f
 
 Dari uraian di atas kita tiba pada kesimpulan bahwa tahap pertama yang harus dilakukan adalah mendapatkan solusi pemetaan terhadap suatu bentuk khususnya kurva eliptik. 
 
-Berikut ini ihtisar dari kasusnya yaitu ''[[Collections#Bentuk|Hodge Conjecture]]'':
-
-''<blockquote>
-* Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah.
-* Teknik ini ternyata sangat berguna sehingga digeneralisasikan dalam banyak cara yang berbeda, akhirnya mengarah ke alat yang kuat yang memungkinkan ahli matematika untuk membuat kemajuan besar dalam membuat katalog berbagai objek yang mereka temui dalam penyelidikan mereka.
-* Sayangnya, asal-usul geometris prosedur menjadi tidak jelas dalam generalisasi ini. Dalam beberapa hal perlu menambahkan potongan-potongan yang tidak memiliki interpretasi geometris.
-* Dugaan Hodge menegaskan bahwa untuk jenis ruang yang sangat bagus yang disebut varietas aljabar projektif
-</blockquote>''
-
-Nah simak lagi gambarnya, apa yang terjadi dengan proses ke-2?
-
-<table><tr>
-<td>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
-</td>
-<td>[[https://user-images.githubusercontent.com/36441664/87281186-298c3780-c51d-11ea-9fee-9b1d0969497d.gif]]</td>
-</tr></table>
-
-Simak lagi kalimat ini:
-
-''<blockquote>Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah.</blockquote>''
-
-Dapet kan? Jadi disini DNA sedang nempelin blok-blok dimana dimensi nya itu bertambah. Nah tentu dia harus ngukur dulu supaya blok-blok yang diapasang itu pas pada tempatnya. 
-
-Gak mungkin dia asal nempelin, kalau asal pasti kacau tu bangunan dia. Jadi disini ada mekanisme perhitungan geometris. 
-
-[[Hooks#directions|<img src=https://user-images.githubusercontent.com/36441664/85230835-12c25b80-b41d-11ea-9061-5487b4b8e6a5.png width=600>]]
-
-Apalagi bangunannya itu gak tetap bentuknya, udah gitu tambah lagi dengan bentuknya yang berpilin² pake muter² juga. 
-
-[[API-v4|<img src=https://user-images.githubusercontent.com/36441664/85230297-6c288b80-b419-11ea-9261-78dcf6379b7c.jpg width=600>]]
-
-Menurut saya canggih banget itu cara dia lakukannya. Entah seperti apa rumus matematik nya sehingga bisa seperti itu. Yang jelas pasti ada skemanya. Kita akan bahas detil nya tersendiri di repository yang terkait. 
-
-[[Hooks#validasi|<img src=https://user-images.githubusercontent.com/36441664/85230294-6a5ec800-b419-11ea-86f3-1928630bef74.jpg width=700>]]
-
-Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan '''''id:12''''' dimana jika dihitung dari awal ini merupakan cocok yang ke-5.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg width=800>|https://github.com/chetabahana/artifacts/wiki]]
-
-====Posture====
-
 [[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/81160907-e8bff180-8fb4-11ea-99d2-a32870457c11.png width=300>]]
 
 [[Artifacts#eksternal|<img src=https://user-images.githubusercontent.com/36441664/82737425-31203300-9d5b-11ea-9871-c50cafdd979d.gif width=350>]]
@@ -581,7 +540,7 @@ Hasil integrasinya akan ditandai dengan pola angka (7) yang memiliki tepat enam 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/68462116-7311dd80-023e-11ea-9e08-1c2338c0d3e7.png width=800>|https://github.com/MarketLeader/Cloud-Site-API]]
 
-====Resource====
+====Posture====
 
 ```json
 Twin Prime Pairs:
@@ -623,6 +582,48 @@ Kita akan bahas mengenai kaitan ini pada bagian [[Mapping#Penetapan|kasus-3]]. D
 Δ Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  Δ
 Δ Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan) 
 ```
+
+====Resource====
+
+Berikut ini ihtisar dari kasusnya yaitu ''[[Collections#Bentuk|Hodge Conjecture]]'':
+
+''<blockquote>
+* Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah.
+* Teknik ini ternyata sangat berguna sehingga digeneralisasikan dalam banyak cara yang berbeda, akhirnya mengarah ke alat yang kuat yang memungkinkan ahli matematika untuk membuat kemajuan besar dalam membuat katalog berbagai objek yang mereka temui dalam penyelidikan mereka.
+* Sayangnya, asal-usul geometris prosedur menjadi tidak jelas dalam generalisasi ini. Dalam beberapa hal perlu menambahkan potongan-potongan yang tidak memiliki interpretasi geometris.
+* Dugaan Hodge menegaskan bahwa untuk jenis ruang yang sangat bagus yang disebut varietas aljabar projektif
+</blockquote>''
+
+Nah simak lagi gambarnya, apa yang terjadi dengan proses ke-2?
+
+<table><tr>
+<td>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
+</td>
+<td>[[https://user-images.githubusercontent.com/36441664/87281186-298c3780-c51d-11ea-9fee-9b1d0969497d.gif]]</td>
+</tr></table>
+
+Simak lagi kalimat ini:
+
+''<blockquote>Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah.</blockquote>''
+
+Dapet kan? Jadi disini DNA sedang nempelin blok-blok dimana dimensi nya itu bertambah. Nah tentu dia harus ngukur dulu supaya blok-blok yang diapasang itu pas pada tempatnya. 
+
+Gak mungkin dia asal nempelin, kalau asal pasti kacau tu bangunan dia. Jadi disini ada mekanisme perhitungan geometris. 
+
+[[Hooks#directions|<img src=https://user-images.githubusercontent.com/36441664/85230835-12c25b80-b41d-11ea-9061-5487b4b8e6a5.png width=600>]]
+
+Apalagi bangunannya itu gak tetap bentuknya, udah gitu tambah lagi dengan bentuknya yang berpilin² pake muter² juga. 
+
+[[API-v4|<img src=https://user-images.githubusercontent.com/36441664/85230297-6c288b80-b419-11ea-9261-78dcf6379b7c.jpg width=600>]]
+
+Menurut saya canggih banget itu cara dia lakukannya. Entah seperti apa rumus matematik nya sehingga bisa seperti itu. Yang jelas pasti ada skemanya. Kita akan bahas detil nya tersendiri di repository yang terkait. 
+
+[[Hooks#validasi|<img src=https://user-images.githubusercontent.com/36441664/85230294-6a5ec800-b419-11ea-86f3-1928630bef74.jpg width=700>]]
+
+Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan '''''id:12''''' dimana jika dihitung dari awal ini merupakan cocok yang ke-5.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg width=800>|https://github.com/chetabahana/artifacts/wiki]]
+
 ===Struktur===
 
 Sekarang kita masuk ke proses urutan ke-3 dimana sesuai palindrome kita alan ambil bukan kasus ke-3 melainkan kasus ke-4 yaitu Navier-Stroke (Turbulensi).
