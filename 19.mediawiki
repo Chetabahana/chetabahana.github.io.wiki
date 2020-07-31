@@ -423,8 +423,24 @@ Sampai tahap ini semua kotak sudah terisi, kita bahkan dapat mengisi ''[[3|tiga 
 ; 1 + 30 + 40 = 71
 
 ==Konsep==
+[[Big-Size#directions|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png width=600>]]
 
-[[Programming#matriks|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
+Dari semula:
+''<blockquote>
+* <b>1</b> or <b>13</b> is rather the top right prime position it mirrors 11, cascading out to the right and back around the system (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]]).
+* All other exception are multiplies of 5 and 7 or 11 and 13. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.
+</blockquote>''
+
+Menjadi seperti ini:
+
+''<blockquote>
+* <b>13</b> is rather the top right prime position it mirrors 17, cascading out to the right and back around the system (Red: illustrated by [[clockwise|https://en.wikipedia.org/wiki/Clockwise]] of [[golden ratio|https://en.wikipedia.org/wiki/Golden_ratio]]).
+* <b>1</b> or <b>19</b> is the top right prime position it mirrors 11, cascading out to the right and back around the system.
+* All other exception are multiplies of 5 and 7 or 11 and 19. All squarred primes land in position 1. All twin primes (pairs on the sides of 6 and 12 up) to be a multiplies of 12.
+</blockquote>''
+
+[[<img src=https://user-images.githubusercontent.com/36441664/85267819-e996df00-b49f-11ea-8581-de6907d96853.jpg width=700>|https://github.com/MarketLeader/sorting/wiki]]
+
 
 ===Logics===
 
