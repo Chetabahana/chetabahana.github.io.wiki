@@ -252,7 +252,7 @@ Dengan demikian urutan dalam prosesnya "tidak" dilakukan seperti ini:
 # Kasus-5: (Algoritma): Riemann Hypothesis (Bilangan) 
 # Kasus-6: (Algoritma): P vs NP Problem (Kerumitan) 
 
-Untuk jelasnya perhatikan Δ tetraktis pada tabulasi ini:
+Untuk jelasnya perhatikan simbol Δ pada tabulasi ini:
 
 ; a b c » c b a
 
@@ -309,13 +309,19 @@ Jadi bagaimanapun kita akan terus mencari sampai ke ujung proses sampai mendapat
 
 Angka satu (1) dan dua (2) kita sudah tetapkan di repository situs maka kita terapkan karakter pada repository lainnya. Disini kita akan inventarisir property dari angka angka (3).
 
-Sesuai uraian di atas pada tahap awal ini kita lakukan pemetaan angka lima (5) ke komposisi (2,3). Proses ini kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]''.
+Sesuai uraian di atas pada tahap awal ini kita lakukan pemetaan angka lima (5) ke komposisi (2,3).
+
+Proses ini kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]] yaitu segitiga dengan tujuh (7) titik hexagonal sebagai central sehingga semuanya ada ''[[10#pola|sepuluh (10)]]'' titik.
+
+Berikut definisinya menurut Wikipedia:
+
+''<blockquote>[[Tetraktis|https://id.wikipedia.org/wiki/Tetraktis]], atau tetrad, atau tetraktis decad adalah sebuah figur segitiga yang terdiri dari sepuluh titik yang dijajarkan dalam empat baris: satu, dua, tiga, dan empat pada setiap baris, yang merupakan representasi geometri dari bilangan segitiga keempat.</blockquote>''
 
 [[Collections#routing|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=500>]]
 
 Pada projek ini setiap tetraktis mempunyai karakter ''[[102#pola|seratus dua (102)]]'' memiliki dua (2) angka yang membentuknya jadi tetraktis berupa node nya yang 10 dan angka 2 itu sendiri.
 
-[[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=600>]]
+[[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=500>]]
 
 Karena angka dua (2) sudah dialokasikan di repository dari organisasi maka kita cari property berupa angka sepuluh (10) pada objek yang 7®.
 
@@ -349,7 +355,7 @@ Karenanya kita ambil angka 10 untuk subjek dari kasus. Sekaligus menerapkannya k
 
 Setelah itu kita akan gunakan dalam hubungan antara transformasi angka lima (5) ke komposisi (2,3) dengan proses awal rekombinasi pada Sistem-DNA khususnya pemetaan secara geometri.
 
-[[Sizing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84574574-7fac7480-add1-11ea-9687-2e04b58d3f0a.png  width=800>]]
+[[Sizing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84574574-7fac7480-add1-11ea-9687-2e04b58d3f0a.png  width=700>]]
 
 Dengan demikian kita akan susun sesuai angka pada objek 7®. Dari 7® ini kita simak satu kasus yang sudah close sebagai subjek untuk memastikan apakah bisa kita terapkan angka 10 ini.
 
@@ -430,7 +436,7 @@ Namun bentuknya seperti kurva linier (bukan eliptik):
 
 Ternyata dalam realisasinya ini tidak terjadi dalam kurva linier melainkan bentuk eliptik.
 
-[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png width=800>]]
+[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png width=700>]]
 
 Hal ini diperkuat dengan kalimat ini:
 
@@ -456,11 +462,11 @@ Jika pada subjek bilangan prima itu melakukan aksi untuk "menghitung bentuk" dar
 
 Katena perhitungan secara matematis nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''. Maka disini kita akan lakukan analisa objek secara lebih detil. Pada tahap ini kita akan menganalisa solusi yang dipublikasikan dari berbagai sumber. 
 
-[[Size#directions|<img src=https://user-images.githubusercontent.com/36441664/85223595-40dc7700-b3ee-11ea-9b7d-a63b5149a06c.png width=800>]]
+[[Size#directions|<img src=https://user-images.githubusercontent.com/36441664/85223595-40dc7700-b3ee-11ea-9b7d-a63b5149a06c.png width=700>]]
 
 Karenanya repository untuk '''''id:11''''' ini dialokasikan untuk berada pada akun user dimana kita akan lakukan pembahasan secara detil untuk kasus yang berhubungan dengan kurva eliptik. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg width=800>|https://github.com/chetabahana/attribute/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg width=700>|https://github.com/chetabahana/attribute/wiki]]
 
 Karena kasus pertama ini sesuai dengan proses pertama dari Sistem DNA maka jika saya hitung mulai dari pengelompokan kesesuaian ini saya anggap sebagai cocok yang ke-4.
 
@@ -588,7 +594,7 @@ Menurut saya canggih banget itu cara dia lakukannya. Entah seperti apa rumus mat
 
 Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan '''''id:12''''' dimana jika dihitung dari awal ini merupakan cocok yang ke-5.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg width=800>|https://github.com/chetabahana/artifacts/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg width=700>|https://github.com/chetabahana/artifacts/wiki]]
 
 ===Struktur===
 
@@ -957,7 +963,7 @@ Jadi bener kan dugaan saya, memang kehilangan massa ini ada di tengah² proses y
 
 Kesesuaian ini sekaligus merupakan validitas dari cocok yang ke-7. Maka kita terapkan kasus ke-3 ini dengan '''''id:15''''' dimana terhitung dari cocok yang ke-7 maka ini merupakan cocok yang ke-8.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/85888653-3538e800-b814-11ea-85ba-23a56243e9e0.jpg width=800>|https://github.com/chetabahana/method/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/85888653-3538e800-b814-11ea-85ba-23a56243e9e0.jpg width=700>|https://github.com/chetabahana/method/wiki]]
 
 Sampai disini kita sudah bahas kesesuaian sampai kasus ke-4. Jadi masih ada dua kasus lagi yaitu kasus ke-5 dan ke-6. Silahkan ikuti selanjutnya..
 
@@ -1156,7 +1162,7 @@ Disitu kita akan pelajari solusi yang dipublikasikan dari berbagai referensi. Se
 
 Dengan kesesuaian ini maka kita terapkan kasus ini dengan '''''id:26''''' dan jika dihitung dari awal ini merupakan cocok yang ke-9
 
-[[<img src=https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png width=800>|https://github.com/chetabahana/trace/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png width=700>|https://github.com/chetabahana/trace/wiki]]
 
 "Sehr gute Herr Riemann. Leute können den Fall immer noch nicht lösen.."
 
@@ -1377,7 +1383,7 @@ Padahal mereka itu bekerja bukan dengan ratusan siswa, berikut ini gambaran baga
 Kebayang kan gimana cepet kerjanya tu DNA?<br>
 Apakah komputer sekarang bisa kerja secepat itu? 
 
-[[Application#directions|<img src=https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif width=800>]]
+[[Application#directions|<img src=https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif width=700>]]
 
 Pasti udah ngebul tu komputer.. Jadi ini pasti ada skemanya maka Sistem DNA bisa kerja secepat itu. Kalo gak pake skema yang tepat pasti udah ngebul juga mereka itu..
 
@@ -1387,7 +1393,7 @@ Jadi jawabannya itu ada. Alam sudah lakukan hal itu sejak dia tercipta. Yang jad
 
 Dengan kesesuaian ini maka kita terapkan kasus yang berada di urutan terakhir ini dengan '''''id:28'''''. Jika dihitung dari awal maka kesesuaian ini merupakan cocok yang ke-10 persis tepat '''''2 + 8''''' dari angka 28 ini dengan jumlahnode dari [[Mapping#Basis|tetraktis]] yaitu '''''[[10#pola|sepuluh (10)]]'''''.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg width=800>|https://github.com/chetabahana/track/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg width=700>|https://github.com/chetabahana/track/wiki]]
 
 Sampai disini maka pemetaan karakter angka selesai dilakukan pada seluruh kasus dimana semuanya ini bisa dicapai pada akhir dari tahap yang kedua.
 
@@ -1475,7 +1481,7 @@ Ini identik dengan keamanan pada smartphone atau komputer pribadi Anda dimana or
 
 Jadi sepanjang Anda tidak perlukan validitas proses diluar yang sudah ada maka Anda gak perlu repot jadi kontributor karena nama akun projek ini sudah ada di program yang harus Anda salin.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/58239025-7f7aaa80-7d72-11e9-8951-ccd0fa1fca22.png width=800>|https://github.com/MarketLeader/Toko-Chetabahana/releases/tag/v1.4]]
+[[<img src=https://user-images.githubusercontent.com/36441664/58239025-7f7aaa80-7d72-11e9-8951-ccd0fa1fca22.png width=700>|https://github.com/MarketLeader/Toko-Chetabahana/releases/tag/v1.4]]
 
 Dilain pihak jika Anda salin projek ini maka nama akun projek inipun juga akan tetap ada pada proses² yang memerlukan validitas keberadaan akun.
 
@@ -1491,7 +1497,7 @@ Kecuali jika akun di GitHub itupun gampang dicrack, tapi GitHub tidak akan sebes
 
 Formasi 102 yang muncul nantinya akan persis seperti formasi sistem. Semuanya itu akan terintegrasi dalam satu sistem namun masing² sifat akan lebih spesifik ke angka dasar dari tiap repository.
 
-<br>[[Directions#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84945295-52cdc980-b111-11ea-89e8-d583583f9029.jpg width=800>]]
+<br>[[Directions#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84945295-52cdc980-b111-11ea-89e8-d583583f9029.jpg width=700>]]
 
 Dari situ kita akan mulai lagi dengan format dan metoda yang sama namun tentu akan mengikuti sifatnya yang lebih spesifik ke masing² kasus tadi.
 
@@ -1503,7 +1509,7 @@ Detilnya akan sangat panjang jika diuraikan disini karena uraian per kasusnya it
 
 Jadi supaya tidak campur aduk maka saya tempatkan bahasannya secara terpisah ke masing² repository tadi. Dengan mengklik gambar kasus yang saya taruh di tiap sub bahasan di atas maka Anda bisa ikuti lebih detil lagi.
 
-[[Capturing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=800>]]
+[[Capturing#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png width=700>]]
 
 Mungkin Anda tanya kenapa saya mau lakukan semua ini..<br>
 Sekarang saya tanya balik, kenapa Anda cari uang, cari kaya, bikin anak suskes.. dst
@@ -1551,7 +1557,7 @@ Berikut ini akan diuraikan alokasi repository di GitHub secara keseluruhan.
 
 Formasi-168 dibentuk berdasarkan karakter angka ''[[102#pola|seratus dua (102)]]'' dan ''[[66#pola|enampuluh enam (66)]]''. Untuk "Karakter-102" dibentuk pada Repository dari ''[[Situs Organisasi|https://marketleader.github.io/]]''.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72468147-0d7a3880-380f-11ea-80bf-7f0b8d196dc3.png width=800>|https://github.com/MarketLeader/marketleader.github.io]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72468147-0d7a3880-380f-11ea-80bf-7f0b8d196dc3.png width=700>|https://github.com/MarketLeader/marketleader.github.io]]
 
 Sedangkan "Karakter-66" dibentuk pada ''[[Repository e-Commerce|https://github.com/MarketLeader/Toko-Chetabahana]]'' sebagai implementasi dari Metoda Classes untuk ''[[Mapping#grouping|Sesi Grouping]]''.
 
@@ -1565,7 +1571,7 @@ Sedangkan "Karakter-66" dibentuk pada ''[[Repository e-Commerce|https://github.c
 
 Kita akan langsung saja membahas bagaimana cara perolehan hasilnya secara keseluruhan.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png width=800|https://github.com/MarketLeader/Toko-Chetabahana/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png width=700|https://github.com/MarketLeader/Toko-Chetabahana/wiki]]
 
 ; [[Mapping#eksternal|Formasi-1729 (786+943)]]
 
@@ -1704,7 +1710,7 @@ Permutation:
 139 = 102 + 37
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg width=800>|https://github.com/MarketLeader/Cloud-Tasks-API/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg width=700>|https://github.com/MarketLeader/Cloud-Tasks-API/wiki]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
 
@@ -1743,9 +1749,9 @@ Permutations:
 19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png width=800>|https://github.com/MarketLeader/Google-Trend-API/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png width=700>|https://github.com/MarketLeader/Google-Trend-API/wiki]]
 
-[[Mapping#Objects|<img src=https://user-images.githubusercontent.com/36441664/85226704-2234ab00-b403-11ea-9662-0b2003862c09.jpg width=800>]]
+[[Mapping#Objects|<img src=https://user-images.githubusercontent.com/36441664/85226704-2234ab00-b403-11ea-9662-0b2003862c09.jpg width=700>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
@@ -1827,14 +1833,6 @@ Permutations:
 ```
 
 ====Package====
-
-Paket pemetaan ini akan mengikuti bentuk tetraktis yaitu segitiga dengan tujuh (7) titik hexagonal sebagai central sehingga semuanya ada ''[[10#pola|sepuluh (10)]]'' titik.
-
-[[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/73048998-8f243300-3ead-11ea-8d8a-c7ed6017d8d7.png>]]
-
-Berikut definisinya menurur Wikipedia:
-
-''<blockquote>[[Tetraktis|https://id.wikipedia.org/wiki/Tetraktis]], atau tetrad, atau tetraktis decad adalah sebuah figur segitiga yang terdiri dari sepuluh titik yang dijajarkan dalam empat baris: satu, dua, tiga, dan empat pada setiap baris, yang merupakan representasi geometri dari bilangan segitiga keempat.</blockquote>''
 
 Dapat Anda lihat bahwa formasi layar pertama akan tepat mengisi sepuluh (10) titik dari tetraktis.
 
@@ -1986,13 +1984,13 @@ Untuk mencapainya maka sesuai tabulasi pemetaan, kita perlu terapkan karakter da
 
 Dengan demikian tersisa satu (1) repository di masing² akun. Kita alokasikan mereka untuk angka 50 dan 68 guna menjemput angka 102 dan 66 yang akan muncul di akhir siklus.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png width=800>|https://github.com/MarketLeader/Google-Ads-API/wiki]]
+[[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png width=700>|https://github.com/MarketLeader/Google-Ads-API/wiki]]
 
 Formasi ini dapat diuraikan berdasarkan fungsi invarian untuk menentukan kelas konjugasi subalgebra satu dimensi dengan menggunakan reduksi dari semua invarian dasar:
 
 Algoritma yang terjadi saya bahas [[Sizing#perpautan|terpisah]] dimana kita lakukan reduksi ini seperti ilustrasi di bawah sehingga diperoleh suatu [[perwakilan komprehensif non linear|https://www.mdpi.com/2227-7390/5/2/34/htm]].
 
-[[2#branching|<img src=https://user-images.githubusercontent.com/36441664/81476226-e5d63280-923a-11ea-8853-1a4b24419561.png width=800>]]
+[[2#branching|<img src=https://user-images.githubusercontent.com/36441664/81476226-e5d63280-923a-11ea-8853-1a4b24419561.png width=700>]]
 
 Prosesnya akan terjadi secara berurut via angka ''[[86|delapanpuluh enam (86)]]'' kemudian ''[[78|tujuhpuluh delapan (78)]]'' dengan batas picu di angka ''[[66#skema|enampuluh enam (66)]]'' ke ''[[67|enampuluh tujuh (67)]]'':
 
@@ -2230,7 +2228,7 @@ Sesuai uraian sebelumnya, 66 adalah representasi enam (6) repository yang disema
 
 Perkalian angka 13 dan 16 ada di angka '''''208''''' (lihat tabulasi) merupakan siklus bilateral '''''[[Mapping#Interaksi|31]]''''' untuk sistem ''[[Mapping#Internal|(168,329,289)]]''. Pada setiap siklus kita bisa lakukan koneksi ke '''''[[Mapping#Package|200]]''''' objek dari '''''id:3''''' via metode pewarisan (Inheritance) dari Metoda OOP seperti tampak pada contoh berikut:
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/69991764-e4f9f000-157a-11ea-8062-36419bc7479f.png width=800>|https://github.com/MarketLeader/Cloud-Site-API/wiki]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/69991764-e4f9f000-157a-11ea-8062-36419bc7479f.png width=700>|https://github.com/MarketLeader/Cloud-Site-API/wiki]]
 
 Dengan begitu kita bisa munculkan bagian² dari tiap kasus yang ditelusuri guna mendapatkan akurasi dari solusi yang [[Mapping#skema|diterapkan]] atau menelusuri lebih lanjut seperti berikut ini:
 
