@@ -46,6 +46,26 @@ Dengan formasi ini akan diterapkan konfigurasi secara berurut yaitu angka ''[[3|
 
 [[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+----- 
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36 = 5 + 7 + 11 + 13 = 12 + 24
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------
+     |  5  | 17
+  3  +-----+     } 36 = 17 + 19
+     |  6  | 19
+-----+-----+-----
+```
+
 ===Geometri===
 * [[Poincare Conjecture Presentation by Numberphile (Youtube 8:52) |https://youtu.be/GItmC9lxeco]]
 
