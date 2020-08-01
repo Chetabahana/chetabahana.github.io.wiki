@@ -598,9 +598,7 @@ Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan '''''id:12''''' d
 
 Sekarang kita masuk ke proses urutan ke-3 dimana sesuai palindrome kita alan ambil bukan kasus ke-3 melainkan kasus ke-4 yaitu Navier-Stroke (Turbulensi).
 
-Disini kita akan terapkan angka [[14#pola|empatbelas (14)]] dimana dia berasala dari pemetaan angka 17 ke (14,15). Baik 14 maupun 15 adalah bilangan komposit.
-
-Faktor prima dari 14 adalah 2 dan 7 sedangkan 15 adalah 3 dan 5, dengan demikian transformasi ini berkaitan dengan formasi dari pemetaan 5 ke (2,3) dan pasangan prima kembar (5,7).
+Disini kita akan terapkan angka [[14#pola|empatbelas (14)]] dimana dia berasal dari pemetaan angka 17 ke (14,15). Baik 14 maupun 15 adalah bilangan komposit.
 
 ```json
 Twin Prime Pairs:
@@ -730,6 +728,10 @@ Kita akan terapkan berdasarkan karakter angka dari objek tersebut pada akun orga
 
 ===Korelasi===
 
+Seperti telah dijelaskan sebelumnya angka (14,15) berasal dari pemetaan angka 17.
+
+Faktor prima dari 14 adalah 2 dan 7 sedangkan 15 adalah 3 dan 5, dengan demikian transformasi ini berkaitan dengan formasi dari pemetaan 5 ke (2,3) dan pasangan prima kembar (5,7).
+
 ```json
 Twin Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -753,6 +755,10 @@ Permutations:
 14 x 12 = 168
 15 x 2 = 30
 ```
+
+Angka 14 dan 15 tepat berada di indeks ke lima (5). Proyeksi terhada oasangan prima (5,7) maka angka 15 dan 7 membentuk formasi di angka 157
+
+Karena berada di sistem angka 5 yang merupakan zona Replikasi pada Sistem DNA maka formasi angka 157 ini tidak lain adalah formasi dari: ''[[Program#Eksternal|Replication Fork]]''.
 
 [[Program#Eksternal|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png width=700>]]
 
