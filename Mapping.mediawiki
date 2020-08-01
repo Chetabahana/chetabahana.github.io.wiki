@@ -730,14 +730,6 @@ Kita akan terapkan berdasarkan karakter angka dari objek tersebut pada akun orga
 
 Seperti telah dijelaskan sebelumnya angka (14,15) berasal dari pemetaan angka 17.
 
-Faktor prima dari 14 adalah 2 dan 7 sedangkan 15 adalah 3 dan 5, dengan demikian transformasi ini berkaitan dengan formasi dari pemetaan 5 ke (2,3) dan pasangan prima kembar (5,7).
-
-
-Angka 14 dan 15 tepat berada di indeks ke lima (5). Proyeksi terhada oasangan prima (5,7) maka angka 15 dan 7 membentuk formasi di angka 157
-
-Karena berada di sistem angka 5 yang merupakan zona Replikasi pada Sistem DNA maka formasi angka 157 ini tidak lain adalah formasi dari: ''[[Program#Eksternal|Replication Fork]]''.
-
-[[Program#Eksternal|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png width=700>]]
 
 ```
 layer|  i  |   f
@@ -759,7 +751,7 @@ Note:
 ® = Repository
 ```
 
-[[Program#Realisasi|<img src=https://user-images.githubusercontent.com/36441664/83518883-39b7fc80-a505-11ea-8f98-9eb0708977c6.gif width=500>]]
+Faktor prima dari 14 adalah 2 dan 7 sedangkan 15 adalah 3 dan 5, dengan demikian transformasi ini berkaitan dengan formasi dari pemetaan 5 ke (2,3) dan pasangan prima kembar (5,7).
 
 ```json
 layer|  i    |   f
@@ -796,7 +788,7 @@ Note:
 ® = Repository
 ```
 
-Detilnya saya bahas [[Flowchart#standar|terpisah]] yang hasilnya berupa tabulasi yang akan kita terapkan selanjutnya sama seperti halnya pada sesi sebelumnya:
+Angka 14 dan 15 tepat berada di indeks ke lima (5). Dengan proyeksinya terhadap pasangan prima kembar (5,7) maka angka 15 dan 7 membentuk formasi di angka 157.
 
 [[Program#Interaksi|<img src=https://user-images.githubusercontent.com/36441664/81179011-4105ec00-8fd3-11ea-95dc-8489fbcb524b.png>]]
 
@@ -825,7 +817,7 @@ layer|  i    |   f
      +-------+                     |
   3  |    11 | (29,30,31,32) ------
      +-------+
-     | 19:12 | (36) √
+     | 19:12 | (36) 
 -----+-------+------
 
 Permutation:
@@ -835,17 +827,21 @@ Note:
 ® = Repository
 ```
 
-[[https://user-images.githubusercontent.com/36441664/81074442-33892d00-8f13-11ea-88d0-cd2c86635050.png]]
+[[Program#Realisasi|<img src=https://user-images.githubusercontent.com/36441664/83518883-39b7fc80-a505-11ea-8f98-9eb0708977c6.gif width=600>]]
+
+Karena berada di sistem angka 5 yang merupakan zona Replikasi pada Sistem DNA maka formasi angka 157 ini tidak lain adalah formasi dari: ''[[Program#Eksternal|Replication Fork]]''.
+
+[[Program#Eksternal|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png width=700>]]
+
+====Layout====
 
 Selanjutnya kita bahas kaitan angka 15 ini dengan kasusnya.
 
 [[Method#eksternal|<img src=https://user-images.githubusercontent.com/36441664/83946824-5faf0b00-a83d-11ea-8e48-b3551297b17a.png width=200>]]
 
-====Layout====
-
 Jika melihat kasusnya saya melihat ini ada hubungannya dengan siklus "157248" yang bersifat palindromik. Terdiri dari dua (2) siklus yaitu 157 dan 248.
 
-[[Program#Interaksi|<img src=https://user-images.githubusercontent.com/36441664/81159930-b4980100-8fb3-11ea-963c-58f28b2e3926.png width=200>]]
+[[Program#Interaksi|<img src=https://user-images.githubusercontent.com/36441664/81159930-b4980100-8fb3-11ea-963c-58f28b2e3926.png width=250>]]
 
 Kedua siklus ini bersifat anti paralel seperti pada dua (2) rantai DNA. Siklus 157 terjadi dari gabungan angka 15 dan 7. Hal ini sudah saya jelaskan pada bagian sebelumnya.
 
