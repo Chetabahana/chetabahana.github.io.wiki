@@ -600,7 +600,9 @@ Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan '''''id:12''''' d
 
 Sekarang kita masuk ke proses urutan ke-3 dimana sesuai palindrome kita alan ambil bukan kasus ke-3 melainkan kasus ke-4 yaitu Navier-Stroke (Turbulensi).
 
-Disini kita akan terapkan angka [[14#pola|empatbelas (14)]]:
+Disini kita akan terapkan angka [[14#pola|empatbelas (14)]] dimana dia berasala dari pemetaan angka 17 ke (14,15). Baik 14 maupun 15 adalah bilangan komposit.
+
+Faktor prima dari 14 adalah 2 dan 7 sedangkan 15 adalah 3 dan 5, dengan demikian transformasi ini berkaitan dengan formasi dari pemetaan 5 ke (2,3) dan pasangan prima kembar (5,7).
 
 ```json
 Twin Prime Pairs:
@@ -854,21 +856,19 @@ Note:
 
 [[https://user-images.githubusercontent.com/36441664/81074442-33892d00-8f13-11ea-88d0-cd2c86635050.png]]
 
+Selanjutnya kita bahas kasusnya.
+
 [[Method#eksternal|<img src=https://user-images.githubusercontent.com/36441664/83946824-5faf0b00-a83d-11ea-8e48-b3551297b17a.png width=200>]]
 
 ====Layout====
 
-Selanjutnya kita akan lakukan pemetan angka 17 ini ke (14,15).
+[[Plugin|<img src=https://user-images.githubusercontent.com/36441664/81159930-b4980100-8fb3-11ea-963c-58f28b2e3926.png width=300>]]
 
-[[Method#formulasi|<img src=https://user-images.githubusercontent.com/36441664/84525028-2b3bc300-ad05-11ea-8e08-710ab1fea0e6.png width=300>]]
+[[Sequence#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=400>]]
 
-Baik 14 maupun 15 adalah bilangan komposit. Faktor prima dari 14 adalah 2 dan 7 sedangkan 15 adalah 3 dan 5, dengan demikian transformasi ini berkaitan dengan formasi dari pemetaan 5 ke (2,3) dan pasangan prima kembar (5,7).
+[[Program#proses|<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png width=500>]]
 
-[[Big-Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84525026-2971ff80-ad05-11ea-934e-1fb3cab8cc01.gif width=400>]]
-
-[[Program#proses|<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png width=400>]]
-
-[[Sequence#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/74364063-62a16e00-4dfe-11ea-821f-936bd3f27728.png width=600>]]
+[[Big-Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84525026-2971ff80-ad05-11ea-934e-1fb3cab8cc01.gif width=600>]]
 
 [[Optimasi#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/84525042-2f67e080-ad05-11ea-9f9c-e07492446240.jpg width=700>]]
 
@@ -943,7 +943,10 @@ Aktifitas ini pun adanya ditengah² urutan yang ketiga, yaitu diantara gerak gel
 
 Jadi ini tidak persis setelah prosesnya sebelumnya selesai. Namun justeru karena ada ditengah maka dia merupakan aktifitas yang tidak sama dengan proses gelombang.
 
-Akhirnya ketemu..<br>
+Akhirnya ketemu..
+
+[[Method#formulasi|<img src=https://user-images.githubusercontent.com/36441664/84525028-2b3bc300-ad05-11ea-8e08-710ab1fea0e6.png width=300>]]
+
 Kuncinya ada di situs yang saya tangkap layarnya (screen shot) sesuai uraian sebelumnya.
 
 Disitu ada kata² yang jika diterjemahkan hasilnya seperti ini:
@@ -955,7 +958,8 @@ Disitu ada kata² yang jika diterjemahkan hasilnya seperti ini:
 
 Jadi bener kan dugaan saya, memang kehilangan massa ini ada di tengah² proses yang ke-3. Prinsipnya itu DNA nya nari², goyang poco² berat badan jadi turun.. Tapi sebentar aja itu berat badan turun. Begitu dia istirahat makan.. Balik normal lagi..  :smile: 
 
-[[Plugin|<img src=https://user-images.githubusercontent.com/36441664/81159930-b4980100-8fb3-11ea-963c-58f28b2e3926.png width=300>]]
+
+
 
 [[Grammar#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/81161516-df835480-8fb5-11ea-937a-d868e8b4de5a.jpg width=400>]]
 
