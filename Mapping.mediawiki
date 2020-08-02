@@ -126,12 +126,12 @@ Formasi ini akan berpusat di repository yang disematkan di akun user dan organis
 
 Detilnya saya bahas ''[[Flowchart#simetri|terpisah]]'' dimana formasi tahap pertama adalah seperti berikut ini:
 
-; 5 = 2 + 3
+; (5,7) » (2+3, 7)
 
 ```json
 layer|  i  |   f
 -----+-----+------
-     |  1  | 2x3 -------
+     |  1  | (2+3) -----
   1  +-----+            |
      |  2  | (7)        |
 -----+-----+------      |
