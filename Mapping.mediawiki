@@ -129,6 +129,9 @@ Detilnya saya bahas ''[[Flowchart#simetri|terpisah]]'' dimana formasi tahap pert
 ; (5,7) » (2+3, 7)
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 layer|  i  |   f
 -----+-----+------
      |  1  | (2+3) -----
@@ -151,7 +154,7 @@ Note:
 Berdasarkan tabulasi di atas maka proses yang pertama kali terjadi diterjemahkan sebagai proses pada baris paling awal yaitu transformasi angka 5 ke formasi (2,3).
 
 ```json
-Twin Prime Pairs:
+True Prime Pairs:
 (5,7), (11,13), (17,19)
 
 layer|  i  |   f
@@ -176,6 +179,9 @@ Note:
 Seperti Anda lihat pada tabulasi ini maka pemetaan untuk tahap pertama ini akan berlanjut dalam enam (6) tahap sampai batas (19). Detilnya akan saya uraikan berikut ini.
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) --------------
@@ -325,7 +331,7 @@ Ternyata dia ada di urutan pertama dan posisinya di "true prime pairs" tepat di 
 ; 7® = 5® + 2® = (10,11,12,14,15), (26,28)
 
 ```json
-Twin Prime Pairs:
+True Prime Pairs:
 (5,7), (11,13), (17,19)
 
 layer|  i  |   f
@@ -371,7 +377,7 @@ Sekarang kita masuk ke kasus pertama yaitu ''[[Implementasi#geometri|BSD Conject
 <br>Sesuai uraian sebelumnya tentang subjek maka untuk maju ke pemrograman disini kita akan alokasikan angka 11.
 
 ```json
-Twin Prime Pairs:
+True Prime Pairs:
 (5,7), (11,13), (17,19)
 
 layer|  i  |   f
@@ -506,7 +512,7 @@ Dengan demikian fungsinya adalah central operasi angka² dengan implikasi yang s
 ====Posture====
 
 ```json
-Twin Prime Pairs:
+True Prime Pairs:
 (5,7), (11,13), (17,19)
 
 layer|  i  |   f
@@ -596,7 +602,7 @@ Sekarang kita masuk ke proses urutan ke-3 dimana sesuai palindrome kita alan amb
 Disini kita akan terapkan angka [[14#pola|empatbelas (14)]] dimana dia berasal dari pemetaan angka 17 ke (14,15). Baik 14 maupun 15 adalah bilangan komposit.
 
 ```json
-Twin Prime Pairs:
+True Prime Pairs:
 (5,7), (11,13), (17,19)
 
 layer|  i  |   f
@@ -829,7 +835,7 @@ Dilain pihak urutan secara palindromik dari kromosom yang diteliti cabang biolog
 Sekarang kita bahas kasus dari angka 15 atau proses urutan ke-4. Sesuai dengan urutan palindromik kita ambil kasus ke-3 yaitu ''[[Collections#Partikel|Yang-Mills and Mass Gap]]''.
 
 ```json
-Twin Prime Pairs:
+True Prime Pairs:
 (5,7), (11,13), (17,19)
 
 layer|  i  |   f
@@ -904,6 +910,9 @@ Sampai disini kita sudah bahas kesesuaian sampai kasus ke-4. Jadi masih ada dua 
 Jika dilihat dari karakter angka nya yang berada di 2® maka saya bisa maklum. Jika angka di 5® itu berkelompok dengan masing² kelompok itu ada tiga (3) dan dua (2) maka 2® ini masing² hanya ditempati satu angka saja yaitu 26 dan 28. 
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) --------------
@@ -1002,6 +1011,9 @@ Layer-1:               61        9  « π(1000) = 168
 Jadi saat proses dengan susunan bilangan prima maka mereka bisa jadi 2, 6, 2x6=12, 6^2=36, 2^6=64, dan juga 2+6=8. Dimana 2 dan 6 masing² adalah pemimpinnya bilangan² prima.
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) --------------
@@ -1105,6 +1117,9 @@ Sekarang kita masuk ke kasus yang terakhir yaitu kasus ke-6 dimana kita akan ter
 Karakter yang tertutup ini dikarenakan keduanya dipengaruhi oleh angka ''[[8#pola|delapan (8)]]'' dengan skema yang berbeda:
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) --------------
@@ -1142,6 +1157,9 @@ Note:
 Angka 28 ini memiliki objek jauh lebih sedikit yaitu 88. Namun angka 88 dibangun dari angka 8 sebanyak dua (2) kali.
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) --------------            <-------
@@ -1179,6 +1197,9 @@ Note:
 Di projek ini selain 28 maka objek yang sama ada di angka ''[[38#pola|tigapuluh delapan (38)]]''. Semua ada angka 8 nya. Pertanda adanya suatu proses bolak-balik yang berbelit² terjadi pada keduanya karena karakter 88 ini.
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 layer|      i   |   f
 -----+----------+------
      |    1,2:1 | (2,3) --------------              -------------
@@ -1508,6 +1529,9 @@ Formasi-168 dibentuk berdasarkan karakter angka ''[[102#pola|seratus dua (102)]]
 Detilnya saya bahas ''[[Flowchart#metode|terpisah]]'' yang hasilnya berupa tabulasi dari angka² yang akan kita terapkan pada repository untuk keseluruhan layar dari pemetaan "true prime pairs":
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 6 + 6 = 12
 7 + 7 = 14
 12 x 14 = 168
@@ -1838,6 +1862,9 @@ Urutan akhir yang 28® ini terbagi lagi dalam dua (2) formasi masing² dengan 14
 Dapat Anda lihat bahwa formasi layar pertama akan tepat mengisi sepuluh (10) titik dari tetraktis.
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) 
