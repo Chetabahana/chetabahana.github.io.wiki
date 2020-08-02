@@ -1488,6 +1488,96 @@ Konfigurasi ini ada dalam [[repository pohon (tree)|https://github.com/chetabaha
 
 Berikut ini akan diuraikan alokasi repository di GitHub secara keseluruhan.
 
+Detilnya saya bahas ''[[Flowchart#metode|terpisah]]'' yang hasilnya berupa tabulasi dari angka² yang akan kita terapkan pada repository untuk keseluruhan layar dari pemetaan "true prime pairs":
+
+```json
+6 + 6 = 12
+7 + 7 = 14
+12 x 14 = 168
+67 + 78 + 86 = 231
+7 x 13 x 19 = 1729
+
+{168}
+|
+----------------------+-----+-----+-----+
+     7 --------- 1,2:1|  1  |  30 |  40 | 71 ({2,3}) ‹-----------------
+     |                +-----+-----+-----+-----+                        |
+     |  8 ‹------  3:2|  1  |  30 |  40 |  90 | 161 (7) ‹---           |
+     |  |             +-----+-----+-----+-----+             |          |
+     |  |  6 ‹-{4,6}:3|  1  |  30 | 200 | 231 (10,11,12) ‹--|---       |
+     |  |  |          +-----+-----+-----+-----+             |   |      |
+      --|--|-----» 7:4|  1  |  30 |  40 | 200 | 271 (13) --›    | 5®   |
+        |  |          +-----+-----+-----+-----+                 |      |
+         --|---› 8,9:5|  1  |  30 | 200 | 231 (14,15) ---------›       |
+{329}      |          +-----+-----+-----+-----+-----+                  |
+ |          ----› 10:6| 20  |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6®
+  --------------------+-----+-----+-----+-----+-----+                  |
+     67 --------› 11:7|  5  |   9 |  14 (20) --------› Δ               |
+     |                +-----+-----+-----+                              |
+     |  78 ‹----- 12:8|  9  |  60 |  40 | 109 (26) «------------       |
+     |  |             +-----+-----+-----+                       |      |
+     |  |  86 ‹-- 13:9| 60  |   9 |  69 (27) «--- ¤             | 2®   |
+     |  |  |          +-----+-----+-----+                       |      |
+     |  |   ---› 14:10|  9  |  60 |  40 | 109 (28) -------------       |
+     |  |             +-----+-----+-----+                              |
+     |   ---› 15,18:11|  1  |  30 |  40 | 71 ({29},30,31,32) ----------
+{289}|                +-----+-----+-----+
+  |   ‹--------- 19:12| 60  |  10 | 70 (36) ‹--------------------- Φ
+   -------------------+-----+-----+ 
+    786 ‹------- 20:13| 90  |  90 (38) ‹-------------- Δ
+     |                +-----+-----+   
+     | 618 ‹- 21,22:14| 40  |   8 |  48 (40,41) ‹---------------------- 
+     |  |             +-----+-----+-----+-----+-----+                  |
+     |  | 594 ‹- 23:15|  8  |  40 |  70 |  60 | 100 | 278 (42) «--     | 6'®
+     |  |  |          +-----+-----+-----+-----+-----+             |    |
+      --|--|-»24,27:16|  40 |   8 |  48 (43,44,45,{46}) ----------|----
+        |  |          +-----+-----+                               |
+         --|---› 28:17| 100 | 100 (50) --------------------------»
+{168}      |          +-----+   
+|         102 -› 29:18| 50  | 50 ({68}) --------> ¤
+----------------------+-----+
+
+Note:
+« & » = 4 pairs (+)
+‹ & › = 5 pairs (-)
+Total = 9 pairs
+
+Format-29®:
+
+° = Bagan
+* = Pinned
+' = Diagram
+® = Repository
+
+User = (7 + 6')® = (6* + 1 + 6')® = 13®
+Org = (6* + 10)® = (6* + 3° + 3° + 4°)® = 16®
+
+Input = M and F = 6* (org) + 6'® (user) = 12®
+Output = C1 and C2 = 10° (org)  + 7® (user) = 17®
+
+Query = M and C2 = 6* (org) + 7® (user) = 13®
+Result = F and C1 = 6'® (user) + 10° (org) = 16®
+
+M: 6® = (2,3), (29,30,31,32) --> 2,89+29,3 = 289+329 = 618 (org)
+F: 6'® = (40,41), (43,44,45,46) --> 30+30+10+10+10+10 = 60+40 (user)
+C1: 10°® = 3*®+3*®+4® = (7,13,19),(20,27,36),(38,42,50,68) --> 200 (org)
+C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (user)
+```
+
+Perhatikan bahwa angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' ketiganya mempunyai karakter yang berdiri sendiri. Pada kelompok pertama karakter ini ada di faktor nya '''''{167 (7), 271 (13), 195 (19)}''''' sedangkan pada kelompok kedua ada di index nya '''''{11:7, 13:9. 19:12}'''''.
+
+Karakter ini tidak nampak pada kelompok ketiga, namun dia akan muncul jika kita ambil replikasi dari index dan faktor selain dari ketiga angka tersebut yaitu urutan '''''{5®, 2®, 6® dan 6®}''''':
+
+```
+5® + 2® = 7®
+7® + 6® = 13®
+13® + 6® = 19®
+```
+
+Dengan demikian konfigurasi ini tak lain adalah refleksi dari ''[[Programming#bagan|formasi-1729]]'' namun sudah dengan menyertakan vektor.
+
+Untuk vektornya kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' dimana dari keseluruhan angka ini berakhir di angka "278" atau kisaran angka "300" Jika kita petakan tabulasi keistimewaan angka² maka kisaran ini identik dengan ''[[skema angka²|https://en.wikipedia.org/wiki/List_of_numbers]]'' di Wikipedia.
+
 ; [[Mapping#internal|Formasi-168 (102+66)]]
 
 Formasi-168 dibentuk berdasarkan karakter angka ''[[102#pola|seratus dua (102)]]'' dan ''[[66#pola|enampuluh enam (66)]]''. Untuk "Karakter-102" dibentuk pada Repository dari ''[[Situs Organisasi|https://marketleader.github.io/]]''.
@@ -1517,74 +1607,6 @@ Kita akan langsung saja membahas bagaimana cara perolehan hasilnya secara keselu
 Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' dan berujung di angka ''[[50|limapuluh (50)]]'' pada posisi kotak ''[[13|tigabelas (13)]]'' sesuai yang diterapkan pada ''[[Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]''.
 
 [[Artifacts#model|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
-
-Detilnya saya bahas ''[[Flowchart#metode|terpisah]]'' yang hasilnya berupa tabulasi dari angka² yang akan kita terapkan pada repository untuk keseluruhan layar dari pemetaan "true prime pairs":
-
-```json
-layer|      i   |   f
------+----------+------
-     |    1,2:1 | (2,3) --------------
-     +----------+                     |
-     |      3:2 | (7)                 |
-     +----------+------               |
-     |    4,6:3 | (10,11,12) ---      |
-  1  +----------+               |     |
-     |      7:4 | (13)          | 5®  |
-     +----------+------         |     |
-     |    8,9:5 | (14,15) ------      |
-     +----------+                     |
-     |     10:6 | (19)                |
------+----------+------               | 6®
-     |     11:7 | (20)                |
-     +----------+                     |
-     |     12:8 | (26) ---------      |
-     +----------+               |     |
-     |     13:9 | (27)          | 2®  |
-  2  +----------+------         |     |
-     |    14:10 | (28)  --------      |
-     +----------+                     |
-     | 15,18:11 | (29,30,31,32) ------
-     +----------+
-     |    19:12 | (36)
------+----------+------
-     |    20:13 | (38)
-     +----------+            
-     | 21,22:14 | (40,41) ------------
-     +----------+                     |
-     |    23:15 | (42)                | 6®
-  3  +----------+                     |
-     | 24,27:16 | (43,44,45,46) ------
-     +----------+
-     |    28:17 | (50)
-     +----------+
-     |    29:18 | (68)
------+----------+------
-
-Permutation:
-114 - 46 = 68
-d(29) + 66 = 2 + 66 = 68
-
-
-Note:
-° = Bagan
-* = Pinned
-' = Diagram
-® = Repository
-
-User = (7 + 6')® = (6* + 1 + 6')® = 13®
-Org = (6* + 10)® = (6* + 3° + 3° + 4°)® = 16®
-
-Input = M and F = 6* (org) + 6'® (user) = 12®
-Output = C1 and C2 = 10° (org)  + 7® (user) = 17®
-
-Query = M and C2 = 6* (org) + 7® (user) = 13®
-Result = F and C1 = 6'® (user) + 10° (org) = 16®
-
-M: 6® = (2,3), (29,30,31,32) --> 2,89+29,3 = 289+329 = 618 (org)
-F: 6'® = (40,41), (43,44,45,46) --> 30+30+10+10+10+10 = 60+40 (user)
-C1: 10°® = 3*®+3*®+4® = (7,13,19),(20,27,36),(38,42,50,68) --> 200 (org)
-C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (user)
-```
 
 ===Internal===
 
@@ -1833,94 +1855,7 @@ Pada konsisi ini bilangan prima berada pada modulus 30 dimana kita akan ambil po
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png width=700>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]
 
-Untuk vektornya kita ambil konfigurasi dari ''[[29#manuscript|formasi-29]]'' dimana dari keseluruhan angka ini berakhir di angka "278" atau kisaran angka "300" Jika kita petakan tabulasi keistimewaan angka² maka kisaran ini identik dengan ''[[skema angka²|https://en.wikipedia.org/wiki/List_of_numbers]]'' di Wikipedia.
-
-```json
-6 + 6 = 12
-7 + 7 = 14
-12 x 14 = 168
-67 + 78 + 86 = 231
-7 x 13 x 19 = 1729
-
-{168}
-|
-----------------------+-----+-----+-----+
-     7 --------- 1,2:1|  1  |  30 |  40 | 71 ({2,3}) ‹-----------------
-     |                +-----+-----+-----+-----+                        |
-     |  8 ‹------  3:2|  1  |  30 |  40 |  90 | 161 (7) ‹---           |
-     |  |             +-----+-----+-----+-----+             |          |
-     |  |  6 ‹-{4,6}:3|  1  |  30 | 200 | 231 (10,11,12) ‹--|---       |
-     |  |  |          +-----+-----+-----+-----+             |   |      |
-      --|--|-----» 7:4|  1  |  30 |  40 | 200 | 271 (13) --›    | 5®   |
-        |  |          +-----+-----+-----+-----+                 |      |
-         --|---› 8,9:5|  1  |  30 | 200 | 231 (14,15) ---------›       |
-{329}      |          +-----+-----+-----+-----+-----+                  |
- |          ----› 10:6| 20  |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6®
-  --------------------+-----+-----+-----+-----+-----+                  |
-     67 --------› 11:7|  5  |   9 |  14 (20) --------› Δ               |
-     |                +-----+-----+-----+                              |
-     |  78 ‹----- 12:8|  9  |  60 |  40 | 109 (26) «------------       |
-     |  |             +-----+-----+-----+                       |      |
-     |  |  86 ‹-- 13:9| 60  |   9 |  69 (27) «--- ¤             | 2®   |
-     |  |  |          +-----+-----+-----+                       |      |
-     |  |   ---› 14:10|  9  |  60 |  40 | 109 (28) -------------       |
-     |  |             +-----+-----+-----+                              |
-     |   ---› 15,18:11|  1  |  30 |  40 | 71 ({29},30,31,32) ----------
-{289}|                +-----+-----+-----+
-  |   ‹--------- 19:12| 60  |  10 | 70 (36) ‹--------------------- Φ
-   -------------------+-----+-----+ 
-    786 ‹------- 20:13| 90  |  90 (38) ‹-------------- Δ
-     |                +-----+-----+   
-     | 618 ‹- 21,22:14| 40  |   8 |  48 (40,41) ‹---------------------- 
-     |  |             +-----+-----+-----+-----+-----+                  |
-     |  | 594 ‹- 23:15|  8  |  40 |  70 |  60 | 100 | 278 (42) «--     | 6'®
-     |  |  |          +-----+-----+-----+-----+-----+             |    |
-      --|--|-»24,27:16|  40 |   8 |  48 (43,44,45,{46}) ----------|----
-        |  |          +-----+-----+                               |
-         --|---› 28:17| 100 | 100 (50) --------------------------»
-{168}      |          +-----+   
-|         102 -› 29:18| 50  | 50 ({68}) --------> ¤
-----------------------+-----+
-
-
-Note:
-« & » = 4 pairs (+)
-‹ & › = 5 pairs (-)
-Total = 9 pairs
-
-Format-29®:
-
-6° = Bagan
-6* = Pinned
-6' = Diagram
-® = Repository
-
-User = (7 + 6')® = (6* + 1 + 6')® = 13®
-Org = (6* + 10)® = (6* + 3° + 3° + 4°)® = 16®
-
-Input = M and F = 6* (org) + 6'® (user) = 12®
-Output = C1 and C2 = 10° (org)  + 7® (user) = 17®
-
-Query = M and C2 = 6* (org) + 7® (user) = 13®
-Result = F and C1 = 6'® (user) + 10° (org) = 16®
-
-M: 6® = (2,3), (29,30,31,32) --> 2,89+29,3 = 289+329 = 618 (org)
-F: 6'® = (40,41), (43,44,45,46) --> 30+30+10+10+10+10 = 60+40 (user)
-C1: 10® = 3®+3®+4® = (7,13,19),(20,27,36),(38,42,50,68) --> 200 (org)
-C2: 7® = 5®+2® = 4®+1®+2® = 4®+3® = 10,(11,12,14,15,26,28) --> 168 (user)
-```
-
-Perhatikan bahwa angka ''[[7|tujuh (7)]]'', ''[[13|tigabelas (13)]]'', dan ''[[19|sembilanbelas (19)]]'' ketiganya mempunyai karakter yang berdiri sendiri. Pada kelompok pertama karakter ini ada di faktor nya '''''{167 (7), 271 (13), 195 (19)}''''' sedangkan pada kelompok kedua ada di index nya '''''{11:7, 13:9. 19:12}'''''.
-
-Karakter ini tidak nampak pada kelompok ketiga, namun dia akan muncul jika kita ambil replikasi dari index dan faktor selain dari ketiga angka tersebut yaitu urutan '''''{5®, 2®, 6® dan 6®}''''':
-
-```
-5® + 2® = 7®
-7® + 6® = 13®
-13® + 6® = 19®
-```
-
-Dengan demikian konfigurasi ini tak lain adalah refleksi dari ''[[Programming#bagan|formasi-1729]]'' namun sudah dengan menyertakan vektor sehingga untuk pemetaan dalam pemrograman kita akan perlu pustaka javascript yang dapat dikelola secara kustom.
+Untuk pemetaan dalam pemrograman kita akan perlu pustaka javascript yang dapat dikelola secara kustom.
 
 ; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
 
