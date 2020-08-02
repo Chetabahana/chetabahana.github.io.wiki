@@ -1737,7 +1737,7 @@ Untuk menetapkan enam (6) kasus kita sampai ke angka ke-19 yaitu 36 yang berada 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg width=700>|https://github.com/MarketLeader/Cloud-Tasks-API/wiki]]
 
-Titik akhir diagram sampai di angka 46 yaitu angka ke-27 yang berada di indek ke-16. Titik awal ada di indek ke-14 yaitu empatpuluh (40). Jadi id diagram pertama adalah '''''id:40''''.
+Titik akhir diagram sampai di angka 46 yaitu angka ke-27 yang berada di indek ke-16. Titik awal ada di indek ke-14 yaitu empatpuluh (40). Jadi id diagram pertama adalah '''''id:40'''''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
 
@@ -2191,6 +2191,19 @@ Dengan begitu kita bisa munculkan bagian² dari tiap kasus yang ditelusuri guna 
 Titik ke-4 diagram ada di indek ke-16 yaitu empatpuluh (44). Titik ke-5 ada pada indek yang sama yaitu empatpuluh dua (45) Jadi id diagram ke-5 ini adalah '''''id: 45'''''.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png>|https://github.com/chetabahana/route/wiki]]
+
+Jika kita hitung maka yang tersisa adalah 9 repository.
+
+; 29® - 1® (Angka 2) - 7® (kasus) - 6® (bagan) - 6® (7diagram) = 29® - 20® = 9®
+
+```json
+M: 6® = (2,{3}), ({29,30,31,32}) --> 2,89+29,3 = 289+329 = 618 (org)
+F: 6'® = (40,41), (43,44,45,46) --> 30+30+10+10+10+10 = 60+40 (user)
+C1: 10°® = 3*®+3*®+4® = (7,13,19),(20,27,36),({38,42,50,68}) --> 200 (org)
+C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (user
+```
+
+Seperti telah diuraikan sebelumnya angka yang mengikat sebenarnya ada di angka 1,2 dan 12 repository yang disematkan. Diaini kebetulan saya sudah pilih repository untuk diagram.
 
 ====Penelusuran====
 
