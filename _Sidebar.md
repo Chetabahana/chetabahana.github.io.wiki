@@ -32,7 +32,7 @@ You are on the **[[wiki|Home]]** of our **repo**
     * [[Fitur GitHub]]
       * [[GitHub API]]
       * [[Situs GitHub]]
-      * [[GitHub Actions]]
+    * [[GitHub Actions]]
 * [[Skema]]
     * [[Interface]]
       * [[Form]]
