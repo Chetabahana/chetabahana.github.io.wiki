@@ -996,58 +996,6 @@ Sedangkan angka enam (6) sendiri itu adalah dirigen atau pengatur dari semua bil
 
 [[6#pola|<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png>]]
 
-Sekarang mereka gabung kekuatan masing² di angka 26. Padahal susunan bilangan prima adalah susunan yang bisa ''[[rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#theory]]'' suatu bilangan.
-
-```json
-Layer-3: 72 = 6² + 6² » 6 x 6 = 36  « π(89²) = 1000
--------------------------------- |--  
-Layer-2: 42 » 4 + 2 = 6x1       3+6 « π(10000) = 1229
----------------------- | ------- |--
-Layer-1:               61        9  « π(1000) = 168
----------------------- |---------|--
-                     π(61    &   9) = π(619) = 114
-```
-
-Jadi saat proses dengan susunan bilangan prima maka mereka bisa jadi 2, 6, 2x6=12, 6^2=36, 2^6=64, dan juga 2+6=8. Dimana 2 dan 6 masing² adalah pemimpinnya bilangan² prima.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------
-     +-------+                     |
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          | 5®  |
-     +-------+------         |     |
-     | 8,9:5 | (14,15) ------      |
-     +-------+                     |
-     |  10:6 | (19)                |
------+-------+------               | 6® <-------
-     |  11:7 | (20)                |            |
-     +-------+                     |            |
-  2  |  12:8 | ({26}) -------      |   26 = 2 & 6 = 2 & (2x3)
-     +-------+               |     |        |             |
-     |  13:9 | (27)          | 2®  | <------              |
------+-------+------         |     |                2 & (3 x (3')²)
-     | 14:10 | (28)  --------      |                      |
-     +-------+                     |                      |
-  3  |    11 | (29,30,31,32) ------               2 & 27' = 227 objects
-     +-------+
-     | 19:12 | (36)
------+-------+------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-
-Note:
-® = Repository
-```
-
 Dari sini saja sudah kelihatan bahwa 26 itu bukan sembarang angka.
 
 ====Instance====
