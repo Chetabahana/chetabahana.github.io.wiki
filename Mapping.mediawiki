@@ -1518,7 +1518,7 @@ Sistem yang kita bahas ini dimulai dengan angka ''[[2|dua (2)]]'' dan berujung d
 
 [[Artifacts#model|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
 
-Detilnya saya bahas ''[[Flowchart#metode|terpisah]]'' yang hasilnya berupa tabulasi yang akan kita terapkan selanjutnya sama seperti halnya pada sesi sebelumnya:
+Detilnya saya bahas ''[[Flowchart#metode|terpisah]]'' yang hasilnya berupa tabulasi dari angka² yang akan kita terapkan pada repository seperti berikut ini:
 
 ```json
 layer|      i   |   f
@@ -1566,7 +1566,24 @@ d(29) + 66 = 2 + 66 = 68
 
 
 Note:
+° = Bagan
+* = Pinned
+' = Diagram
 ® = Repository
+
+User = (7 + 6')® = (6* + 1 + 6')® = 13®
+Org = (6* + 10)® = (6* + 3° + 3° + 4°)® = 16®
+
+Input = M and F = 6* (org) + 6'® (user) = 12®
+Output = C1 and C2 = 10° (org)  + 7® (user) = 17®
+
+Query = M and C2 = 6* (org) + 7® (user) = 13®
+Result = F and C1 = 6'® (user) + 10° (org) = 16®
+
+M: 6® = (2,3), (29,30,31,32) --> 2,89+29,3 = 289+329 = 618 (org)
+F: 6'® = (40,41), (43,44,45,46) --> 30+30+10+10+10+10 = 60+40 (user)
+C1: 10°® = 3*®+3*®+4® = (7,13,19),(20,27,36),(38,42,50,68) --> 200 (org)
+C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (user)
 ```
 
 ===Internal===
