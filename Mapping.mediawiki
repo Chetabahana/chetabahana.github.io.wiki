@@ -735,7 +735,10 @@ Seperti telah dijelaskan sebelumnya angka (14,15) berasal dari pemetaan angka 17
 
 Faktor prima dari 14 adalah 2 dan 7 sedangkan 15 adalah 3 dan 5, dengan demikian transformasi ini berkaitan dengan formasi dari pemetaan 5 ke (2,3) dan pasangan prima kembar (5,7).
 
-```
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 layer|  i  |   f
 -----+-----+------
      |  1  | 2x3 -------
@@ -759,7 +762,10 @@ Angka 14 dan 15 tepat berada di indeks ke lima (5). Dengan proyeksinya terhadap 
 
 [[Program#Interaksi|<img src=https://user-images.githubusercontent.com/36441664/81179011-4105ec00-8fd3-11ea-95dc-8489fbcb524b.png>]]
 
-```json
+```jsonjson
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) --------------          <------
