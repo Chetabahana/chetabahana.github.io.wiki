@@ -36,6 +36,14 @@ Karenanya repository untuk '''''id:11''''' ini dialokasikan untuk berada pada ak
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg width=700>|https://github.com/chetabahana/attribute/wiki]]
 
+Titik akhir diagram yaitu 46 berada di indek ke-16. Titik awal pada indek ini ada di angka empatpuluh tiga (43). Titik temu keduanya (2) & (43+46) atau 289. Jadi id diagram pertama adalah '''''id:43'''''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png width=700>|https://github.com/chetabahana/flowchart/wiki]]
+
+Untuk menetapkan enam (6) kasus kita sampai ke angka ke-19 yaitu 36 yang berada di indek ke-12. Titik awal ada di index ke-2 yaitu tujuh (7). Jadi id bagan pertama adalah '''''id: 7'''''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg width=700>|https://github.com/MarketLeader/Cloud-Tasks-API/wiki]]
+
 Pada ''[[Mapping#Faktorisasi|bagian akhir]]'' kita sudah sampai pada 9 sisa dari penerapan 29 angka² yang mengikat yaitu angka 1,2 dan 12 repository yang disematkan.
 
 ; 29® - 2® (Angka 2 & 10) - 6*® (kasus) - 6*® (bagan) - 6°(diagram) = 29® - 20® = 9®
@@ -49,6 +57,36 @@ C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (u
 
 Diantara 9 ini, 7 saya salin berurut ke id dari kasus: (3,10),(29,11),(30,12),(31,14),(32,15),(38,26) dan (42,28). Dengan demikian akhirnya tersisa 2 saja yaitu [[50|https://github.com/MarketLeader/docker/wiki]] dan [[68|https://github.com/MarketLeader/storefront/wiki]]. 
 
+```json
+True Prime Pairs:
+(5,7), (11,13), (13,19)
+
+                         |  1    2    3    4    5    6    7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5'|  7'| 11'| 13'| 17'| 19 | 17 | 11 | 12 | 19 | 18 |    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------36'-------|---36'---|                       18+5²=43
+   |                                                      ^
+   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
+
+                         |  1    2    3    4    5    6   7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  - |  - |  - |  - |  - | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |--------------- 139 --------------|
+
+Permutation:
+139 = 19 + 17 + 11 + 12 + 19 + 18 + 43
+139 = (43,19) + (17,11,12) + (19,18)
+139 = 62 + 40 + 37
+139 = 102 + 37
+```
+
+Angka seratus dua (102) merupakan solusi titik singggung antara "Formasi-7" dan "Formasi-19".
+
+; 139 = 168 - 29 = (102 + 66) - 29
+
+[[66#pattern|<img src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg width=500>]]
 
 ===Definisi===
 [[Program#node|<img src=https://user-images.githubusercontent.com/36441664/83335849-b8c8ed00-a2d9-11ea-830f-dd4b2ad810c7.gif width=400>]]
