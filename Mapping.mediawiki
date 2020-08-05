@@ -308,7 +308,7 @@ Jadi bagaimanapun kita akan terus mencari sampai ke ujung proses sampai mendapat
 
 Angka satu (1) dan dua (2) kita sudah tetapkan di repository situs maka kita terapkan karakter pada repository lainnya. Disini kita akan inventarisir property dari angka angka (3).
 
-Proses ini kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]'' yaitu segitiga yang memiliki ''[[10#pola|sepuluh (10)]]'' node dengan tujuh (7) titik hexagonal sebagai central.
+Proses ini kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]'' yaitu segitiga yang memiliki sepuluh (10) node dengan tujuh (7) titik hexagonal sebagai central.
 
 Berikut definisinya menurut Wikipedia:
 
@@ -316,7 +316,7 @@ Berikut definisinya menurut Wikipedia:
 
 [[Collections#routing|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=500>]]
 
-Pada projek ini setiap tetraktis mempunyai karakter ''[[102#pola|seratus dua (102)]]'' memiliki dua (2) angka yang membentuknya jadi tetraktis berupa node nya yang 10 dan angka 2 itu sendiri.
+Pada projek ini setiap tetraktis mempunyai karakter seratus dua (102) memiliki dua (2) angka yang membentuknya jadi tetraktis berupa node nya yang 10 dan angka 2 itu sendiri.
 
 [[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=500>]]
 
@@ -467,7 +467,7 @@ Kita lanjut ke kasus berikutnya untuk memastikan sampai mana bisa cocok nya.
 
 ===Delivery===
 
-Sekarang kita masuk ke kasus ke-2. Disini kita akan terapkan angka ''[[12#pola|duabelas (12)]]''.
+Sekarang kita masuk ke kasus ke-2. Disini kita akan terapkan angka duabelas (12).
 
 ```json
 Twin Prime Pairs:
@@ -597,7 +597,7 @@ Selanjutnya kita masuk ke urutan ke-3 yang berlaku urutan palindromik.
 
 Sekarang kita masuk ke proses urutan ke-3 dimana sesuai palindrome kita alan ambil bukan kasus ke-3 melainkan kasus ke-4 yaitu ''[[Collections#Turbulen|Navier–Stokes existence and smoothness]]''.
 
-Disini kita akan terapkan angka ''[[14#pola|empatbelas (14)]]'' dimana dia berasal dari pemetaan angka 17 ke (14,15). Baik 14 maupun 15 adalah bilangan komposit.
+Disini kita akan terapkan angka empatbelas (14) dimana dia berasal dari pemetaan angka 17 ke (14,15). Baik 14 maupun 15 adalah bilangan komposit.
 
 ```json
 True Prime Pairs:
@@ -958,7 +958,7 @@ Ternyata dari semua struktur angka² maka hanya 2, 3, 7 dan 26 yang memiliki obj
 Kalau 2, 3, 7 bisa maklum karena mereka itu bilangan prima.<br>
 Tapi 26? Apa istimewanya? Kenapa dia bisa memiliki begitu banyak objek.. 
 
-Angka ''[[26#pola|duapuluh enam (26)]]'' ini memiliki objek 227 merupakan jumlah terbanyak berikutnya setelah angka dua (2) yang memiliki objek terbanyak yaitu 286. 
+Angka duapuluh enam (26) ini memiliki objek 227 merupakan jumlah terbanyak berikutnya setelah angka dua (2) yang memiliki objek terbanyak yaitu 286. 
 
 Angka tiga (3) dan tujuh (7) yang merupakan keluarga dari angka dua (2) malah lebih sedikit dari objek yang dimiliki angka 26 yaitu 200 dan 206.
 
@@ -996,7 +996,7 @@ Dari sini saja sudah kelihatan bahwa 26 itu bukan sembarang angka.
 
 ====Instance====
 
-Sekarang kita masuk ke kasus yang akan di wakili angka ''[[26#pola|duapuluh enam (26)]]'' ini yaitu ''[[Collections#Bilangan|Hipotesis Riemann]]''. Berikut ini ihtisar dari kasusnya:
+Sekarang kita masuk ke kasus yang akan di wakili angka duapuluh enam (26) ini yaitu ''[[Collections#Bilangan|Hipotesis Riemann]]''. Berikut ini ihtisar dari kasusnya:
 
 ''<blockquote>
 * Hipotesis Riemann adalah bahwa semua nol nontrivial dari kelanjutan analitis dari fungsi zeta Riemann memiliki bagian nyata dari 1/2.
@@ -1056,9 +1056,9 @@ Dengan kesesuaian ini maka kita terapkan kasus ini dengan '''''id:26''''' dan ji
 
 ===Branches===
 
-Sekarang kita masuk ke kasus yang terakhir yaitu kasus ke-6 dimana kita akan terapkan angka ''[[28#pola|duapuluh delapan (28)]]''. Seperti 26 mereka ini bekerja sendiri² sehingga karakternya itu tertutup.
+Sekarang kita masuk ke kasus yang terakhir yaitu kasus ke-6 dimana kita akan terapkan angka duapuluh delapan (28). Seperti 26 mereka ini bekerja sendiri² sehingga karakternya itu tertutup.
 
-Karakter yang tertutup ini dikarenakan keduanya dipengaruhi oleh angka ''[[8#pola|delapan (8)]]'' dengan skema yang berbeda:
+Karakter yang tertutup ini dikarenakan keduanya dipengaruhi oleh angka delapan (8) dengan skema yang berbeda:
 
 ```json
 True Prime Pairs:
@@ -1138,7 +1138,7 @@ Note:
 ® = Repository
 ```
 
-Di projek ini selain 28 maka objek yang sama ada di angka ''[[38#pola|tigapuluh delapan (38)]]''. Semua ada angka 8 nya. Pertanda adanya suatu proses bolak-balik yang berbelit² terjadi pada keduanya karena karakter 88 ini.
+Di projek ini selain 28 maka objek yang sama ada di angka tigapuluh delapan (38). Semua ada angka 8 nya. Pertanda adanya suatu proses bolak-balik yang berbelit² terjadi pada keduanya karena karakter 88 ini.
 
 ```json
 True Prime Pairs:
@@ -1301,7 +1301,7 @@ Dapat Anda lihat bahwa untuk ''[[Collections#destinasi|enam (6) kasus]]'' selesa
 
 <br>[[36#pola|<img src=https://user-images.githubusercontent.com/36441664/82456613-aaf7b880-9ade-11ea-8fe4-d1fd643d71c1.gif width=300>]]
 
-Multiplikasi angka enam (6) yaitu 6 x 6 ini adalah skema sampai layar kedua (2). Disini kita berhubungan angka ''[[9#pola|sembilan (9)]]'' sebagai angka gabungan untuk format penjumlahan 3 + 6.
+Multiplikasi angka enam (6) yaitu 6 x 6 ini adalah skema sampai layar kedua (2). Disini kita berhubungan angka sembilan (9) sebagai angka gabungan untuk format penjumlahan 3 + 6.
 
 [[9#pola|<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=350>]]
 
@@ -1449,7 +1449,7 @@ Berikut ini akan diuraikan alokasi repository di GitHub secara keseluruhan.
 
 ; [[Mapping#internal|Formasi-168 (102+66)]]
 
-Formasi-168 dibentuk berdasarkan karakter angka ''[[102#pola|seratus dua (102)]]'' dan ''[[66#pola|enampuluh enam (66)]]''. Untuk "Karakter-102" dibentuk pada Repository dari ''[[Situs Organisasi|https://marketleader.github.io/]]''.
+Formasi-168 dibentuk berdasarkan karakter angka seratus dua (102) dan enampuluh enam (66). Untuk "Karakter-102" dibentuk pada Repository dari ''[[Situs Organisasi|https://marketleader.github.io/]]''.
 
 <br>Sedangkan "Karakter-66" dibentuk pada ''[[Repository e-Commerce|https://github.com/MarketLeader/Toko-Chetabahana]]'' sebagai implementasi dari Metoda Classes untuk ''[[Mapping#grouping|Sesi Grouping]]''.
 
@@ -1576,7 +1576,7 @@ Kita akan langsung saja membahas bagaimana cara penerapannya secara keseluruhan.
 
 ===Internal===
 
-Sistem yang kita bahas ini dimulai dengan angka dua (2) dan berujung di angka ''[[50|limapuluh (50)]]'' pada posisi kotak ''[[13|tigabelas (13)]]'' sesuai yang diterapkan pada ''[[Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]''.
+Sistem yang kita bahas ini dimulai dengan angka dua (2) dan berujung di angka ''[[50|limapuluh (50)]]'' pada posisi kotak tigabelas (13) sesuai yang diterapkan pada ''[[Prime Hexagon|http://www.hexspin.com/defining-the-prime-hexagon/]]''.
 
 [[Artifacts#model|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
 
@@ -1746,7 +1746,7 @@ Pengaruhnya pada akun user dan organisasi yang jumlah masing² adalah 13® dan 1
 
 ; 71 = 1 + 30 + 40, 71 - 40 = 31
 
-Tabulasi dari kedua (2) formasi 13 dan 16 ini dalam format 29 dapat dilihat pada tabel vektor yang berjumlah ''[[31#pola|tigapuluh satu (31)]]'' berikut ini:
+Tabulasi dari kedua (2) formasi 13 dan 16 ini dalam format 29 dapat dilihat pada tabel vektor yang berjumlah tigapuluh satu (31) berikut ini:
 
 ; 2 + 29 = 1 + 30 = 31
 
@@ -1760,7 +1760,7 @@ Tabulasi dari kedua (2) formasi 13 dan 16 ini dalam format 29 dapat dilihat pada
 
 [[55#manuscript|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
 
-Jadi tiga (3) ambil posisi pada angka 13, 18, 25, 42 dan berhenti di angka 45 selanjutnya hanya angka dua (2) yang punya kendali sampai 77 via angka ''[[55#manuscript|limapuluh lima (55)]]''.
+Jadi tiga (3) ambil posisi pada angka 13, 18, 25, 42 dan berhenti di angka 45 selanjutnya hanya angka dua (2) yang punya kendali sampai 77 via angka limapuluh lima (55).
 
 ```json
 2"=22, 3"=33, 2" + 3" = 5" = 55
@@ -1780,7 +1780,7 @@ Itu pula sebabnya angka seratus dua (102) adalah satu²nya solusi terbaik memula
 
 ; 114 = 102 + 66 - 29 - 25 = 6 + (6x6) + 6 x (6+6) = 6 x (6+6) + 6 + (6x6) = 25 + 89
 
-Detilnya saya bahas ''[[Artifacts|terpisah]]'' yang menguraikan pasangan angka "{6,7}" dari ujung baris kedua yang  berjumlah tujuhbelas (17) menjadi pasangan "{67,77}" pada ujung dari semua faktor yang berjumlah ''[[29|duapuluh sembilan (29)]]'' membentuk formasi sistem secara keseluruhan.
+Detilnya saya bahas ''[[Artifacts|terpisah]]'' yang menguraikan pasangan angka "{6,7}" dari ujung baris kedua yang  berjumlah tujuhbelas (17) menjadi pasangan "{67,77}" pada ujung dari semua faktor yang berjumlah duapuluh sembilan (29) membentuk formasi sistem secara keseluruhan.
 
 ; 7 + 11 + 13 + 17 + 19 = 67 = 19th prime
 
@@ -1846,7 +1846,7 @@ Note:
 ® = Repository
 ```
 
-Sedikitnya diperlukan ''[[29#pola|duapuluh sembilan (29)]]'' repository. Jika kita sertakan repositori utama dari angka satu (1) maka semuanya tepat ''[[30#pola|tigapuluh (30)]]''.
+Sedikitnya diperlukan duapuluh sembilan (29) repository. Jika kita sertakan repositori utama dari angka satu (1) maka semuanya tepat tigapuluh (30).
 
 <br>[[Mapping#Korelasi|<img src=https://user-images.githubusercontent.com/36441664/81179011-4105ec00-8fd3-11ea-95dc-8489fbcb524b.png width=500>]]
 
@@ -1870,7 +1870,7 @@ Titik temu dari proses angka 30 dan 10 direpresentasikan dengan jumlah keduanya 
 
 ====Formulasi====
 
-Ujung formasi ini berada di angka ''[[50#pola|limapuluh (50)]]'' yang pada level berikutnya akan melakukan ''[[Program#internal|proses regenerasi]]'' ke 102 via angka ''[[100#pola|seratus (100)]]'' atas korelasinya dengan angka dua (2).
+Ujung formasi ini berada di angka limapuluh (50) yang pada level berikutnya akan melakukan ''[[Program#internal|proses regenerasi]]'' ke 102 via angka seratus (100) atas korelasinya dengan angka dua (2).
 
 [[Program#internal|<img src=https://user-images.githubusercontent.com/36441664/81296848-b8538280-909c-11ea-98ec-a75475f0ad52.png>]]
 
