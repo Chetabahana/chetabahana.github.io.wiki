@@ -1689,9 +1689,11 @@ Berpijak titik awal bagan yang ada di index ke-2 yaitu tujuh (7) maka titik kedu
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png width=700>|https://github.com/MarketLeader/Google-Trend-API/wiki]]
 
-Dengan bagan ini kita akan mengkapsul (enkapsulasi) formasi 139 dari proses pertama kedalam blok² dengan mengambil titik tengah "true prime pairs" yang bergeser dari 11' dan 13' ke 11'.
+Dengan bagan ini kita akan mengkapsul (enkapsulasi) formasi 139 dari proses pertama kedalam blok².
 
 [[Mapping#Resource|<img src=https://user-images.githubusercontent.com/36441664/85226704-2234ab00-b403-11ea-9662-0b2003862c09.jpg width=700>]]
+
+Prosesnya dilakukan dengan mengambil titik tengah (mid zone) dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11' seperti berikut ini:
 
 ```json
 ---+-----+-----+-----+-----+     -----------------------------------------------
@@ -1715,7 +1717,7 @@ Permutations:
 19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
 ```
 
-Titik awal diagram nya ada di indek ke-16 yaitu empatpuluh tiga (43). Titik keduanya ada pada indek yang sama yaitu empatpuluh dua (44) titik temunya di angka 8 dari vektor (40+8).
+Titik awal diagram nya ada di indek ke-16 yaitu empatpuluh tiga (43). Titik keduanya ada pada indek yang sama yaitu empatpuluh empat (44) titik temunya di angka 8 dari vektor (40+8).
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
