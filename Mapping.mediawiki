@@ -1595,7 +1595,7 @@ Sesuai dengan tabulasi maka semua bagan dialokasikan di akun organisasi. Posisi 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png width=700|https://github.com/MarketLeader/Toko-Chetabahana/wiki]]
 
-Dengan demikian siklus 102 terhadap 66 akan mengikuti susunan bilangan prima pada ketiga layar. Detilnya saya bahas ''[[19#pola|terpisah]]'' dimana susunan akhirnya akan sesuai formasi berikut:
+Siklus 102 terhadap 66 ini akan mengikuti susunan bilangan prima pada ketiga layar. Detilnya sangat panjang jika dibahas sekarang. Kita langsung saja ke susunan akhirnya yaitu formasi berikut ini:
 
 ; 102 + 66 = π(Φ(Δ1229 + Δ89²)) = π(Φ(329 + 289)) = π(Φ x 618) = π(1000) = 168 = 102 + 66
 
@@ -1640,7 +1640,7 @@ Setiap siklus per sistem akan mencapai tingkat sempurna jika dapat [[mendarat|ht
 
 Semua diagram dialokasikan di akun user dimana posisi akhir ada pada diagram ini yaitu '''''id:46''''', jumlah 4 dan 6 adalah 10 sesuai dengan jumlah node tetraktis. 
 
-Selanjutnya saya akan uraikan proses yang terjadi pada setiap tahap. 
+Selanjutnya saya akan uraikan rangkuman proses yang terjadi pada setiap tahap sehingga akhirnya didapatkan formasi di atas. 
 
 ====Validasi====
 
@@ -1709,21 +1709,21 @@ Demikian juga halnya dengan "Formasi-19" dimana kedua angka "102 dan 66" berada 
 [[Mapping#Objects|<img src=https://user-images.githubusercontent.com/36441664/85226704-2234ab00-b403-11ea-9662-0b2003862c09.jpg width=700>]]
 
 ```json
-+-----+-----+-----+-----+
-|  3  |  4  |  6  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  3  |  2  |  7  | 17
-+-----+-----+-----+-----+
-|  6  |  6  | 12 (M dan F)
-+-----+-----+-----+
-|  3  |  3  |  5  | 11
-+-----+-----+-----+-----+
-|  4  |  4  |  5  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  5  |  8  | 18
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+---+-----+-----+-----+-----+     ----------------------------------------------------
+   |  3  |  4  |  6  |  6  | 19                                               |
+19'+-----+-----+-----+-----+                                                  |                                       
+   |  5  |  3  |  2  |  7  | 17                                               |
+17'+-----+-----+-----+-----+                                                  |
+---|  6  |  6  | 12 (M dan F) ----> Δ                                         |
+13'+-----+-----+-----+                                                        |
+   |  3  |  3  |  5  | 11 <----------------------------------------------- Mid Zone
+11'+-----+-----+-----+-----+                                                  |
+---|  4  |  4  |  5  |  6  | 19                                               |
+ 7'+-----+-----+-----+-----+                                                  |
+   |  5  |  5  |  8  | 18                                                     |
+ 5'+-----+-----+-----+-----+-----+-----+-----+-----+-----+                    |
+   |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)  <----Δ
+---+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 -----------
    1     2     3     4     5     6     7     8     9
 
 Permutations:
