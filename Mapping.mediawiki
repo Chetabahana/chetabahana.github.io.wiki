@@ -884,7 +884,7 @@ Terus terang kasus ini yang paling membingungkan dalam hal letak kesesuaiannya d
 
 [[https://user-images.githubusercontent.com/36441664/87288077-0f565780-c525-11ea-964c-894ed5d998b1.gif]]
 
-Aktifitas ini pun adanya ditengah² urutan yang ketiga, yaitu diantara gerak gelombang yang horizontal dan yang vertikal. 
+Aktifitas ini pun adanya ditengah² urutan yang ketiga, yaitu diantara gerak gelombang yang horizontal dan yang vertikal.
 
 Jadi ini tidak persis setelah prosesnya sebelumnya selesai. Namun justeru karena ada ditengah maka dia merupakan aktifitas yang tidak sama dengan proses gelombang.
 
@@ -911,7 +911,7 @@ Sampai disini kita sudah bahas kesesuaian sampai kasus ke-4. Jadi masih ada dua 
 
 ===Weights===
 
-Jika dilihat dari karakter angka nya yang berada di 2® maka saya bisa maklum. Jika angka di 5® itu berkelompok dengan masing² kelompok itu ada tiga (3) dan dua (2) maka 2® ini masing² hanya ditempati satu angka saja yaitu 26 dan 28. 
+Jika dilihat dari karakter angka nya yang berada di 2® maka saya bisa maklum. Jika angka di 5® itu berkelompok dengan masing² kelompok itu ada tiga (3) dan dua (2) maka 2® ini masing² hanya ditempati satu angka saja yaitu 26 dan 28.
 
 ```json
 True Prime Pairs:
@@ -951,32 +951,32 @@ Note:
 ® = Repository
 ```
 
-Ternyata dari semua struktur angka² maka hanya 2, 3, 7 dan 26 yang memiliki objek dengan jumlah 200 ke atas. Jadi kalau dibaratkan dengan pohon maka mereka itu adalah pohon angka yang paling besar diantara angka² lainnya. 
+Ternyata dari semua struktur angka² maka hanya 2, 3, 7 dan 26 yang memiliki objek dengan jumlah 200 ke atas. Jadi kalau dibaratkan dengan pohon maka mereka itu adalah pohon angka yang paling besar diantara angka² lainnya.
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg width=700>]]
 
 Kalau 2, 3, 7 bisa maklum karena mereka itu bilangan prima.<br>
-Tapi 26? Apa istimewanya? Kenapa dia bisa memiliki begitu banyak objek.. 
+Tapi 26? Apa istimewanya? Kenapa dia bisa memiliki begitu banyak objek..
 
-Angka duapuluh enam (26) ini memiliki objek 227 merupakan jumlah terbanyak berikutnya setelah angka dua (2) yang memiliki objek terbanyak yaitu 286. 
+Angka duapuluh enam (26) ini memiliki objek 227 merupakan jumlah terbanyak berikutnya setelah angka dua (2) yang memiliki objek terbanyak yaitu 286.
 
 Angka tiga (3) dan tujuh (7) yang merupakan keluarga dari angka dua (2) malah lebih sedikit dari objek yang dimiliki angka 26 yaitu 200 dan 206.
 
-Namun jika Anda simak di ''[[Wikipedia|https://en.wikipedia.org/wiki/26_(number)]]'' ternyata angka 26 ini relatif hanya sedikit keistimewaannya dibanding angka² lainnya yang memiliki objek lebih sedikit. 
+Namun jika Anda simak di ''[[Wikipedia|https://en.wikipedia.org/wiki/26_(number)]]'' ternyata angka 26 ini relatif hanya sedikit keistimewaannya dibanding angka² lainnya yang memiliki objek lebih sedikit.
 
 Padahal salah satu keistimewaan dari 26 ini adalah sanggup menutupi solusi dari kasus yang akan dia wakili yaitu ''[[Branching|Hipotesa Riemann]]''. Kasus yang paling tua di antara kasus2 lainnya, sudah berumur hampir dua abad lamanya sejak muncul tahun 1859.
 
-Jadi sifat 26 ini karakternya betul² tertutup sehingga orang hanya bisa gali sedikit saja dari keiistimewaan² yang sebenarnya dia miliki. 
+Jadi sifat 26 ini karakternya betul² tertutup sehingga orang hanya bisa gali sedikit saja dari keiistimewaan² yang sebenarnya dia miliki.
 
 Memang jika dilihat dari angkanya sekilas tak nampak istimewa.
 
-Tenang namun menghanyutkan.. 
+Tenang namun menghanyutkan..
 
 ====Classes====
 
 Sebelum masuk ke kasus yang ke-5 terlebih dahulu sebaiknya kita bahas lebih detil tentang angka 26 ini. Kita mulai dari yang paling dasar yaitu angka 2 dan 6 yang membentuknya menjadi 26.
 
-Jika dilihat dari akar digitalnya yaitu delapan (8) berikut masing² angka pembentuknya yaitu dua (2) dan enam (6) akan mulai terkuak. 
+Jika dilihat dari akar digitalnya yaitu delapan (8) berikut masing² angka pembentuknya yaitu dua (2) dan enam (6) akan mulai terkuak.
 
 Utamanya karena kedua angka 2 dan 6 ini adalah yang angka mendominasi semua proses yang terjadi pada "seluruh bilangan² prima".
 
@@ -2143,7 +2143,7 @@ Dengan begitu kita bisa munculkan bagian² dari tiap kasus yang ditelusuri guna 
 
 Seperti telah diuraikan sebelumnya angka yang mengikat ada di angka 1,2 dan 12 repository yang disematkan. Dari 29 sekarang tersisa 9 repository. Padahal seharusnya yang bebas ada 15.
 
-Ini karena saya sudah pilih program² untuk diagram jadi sisa 15 - 6 atau 9. 
+Ini karena saya sudah pilih program² untuk diagram jadi sisa 15 - 6 atau 9.
 
 ; 29® - 2® (Angka 2 & 10) - 6*® (kasus) - 6*® (bagan) - 6°(diagram) = 29® - 20® = 9®
 
@@ -2154,7 +2154,7 @@ C1: 10°® = 3*®+3*®+4® = (7,13,19),(20,27,36),({38,42,50,68}) --> 200 (org)
 C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (user
 ```
 
-Diantara 9 ini, 7 saya ''[[Sizing#Definisi|salin berurut]]'' ke id dari kasus: (3,10),(29,11),(30,12),(31,14),(32,15),(38,26) dan (42,28). Dengan demikian akhirnya tersisa 2 saja yaitu [[50|https://github.com/MarketLeader/docker/wiki]] dan [[68|https://github.com/MarketLeader/storefront/wiki]]. 
+Diantara 9 ini, 7 saya ''[[Sizing#Definisi|salin berurut]]'' ke id dari kasus: (3,10),(29,11),(30,12),(31,14),(32,15),(38,26) dan (42,28). Dengan demikian akhirnya tersisa 2 saja yaitu [[50|https://github.com/MarketLeader/docker/wiki]] dan [[68|https://github.com/MarketLeader/storefront/wiki]].
 
 Sampai disini selesai.
 
