@@ -300,11 +300,7 @@ Hal ini terlenuhi dengan cara menempatkan kasus geometri di kelompok pertama seh
 
 [[Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84269385-57afdd80-ab53-11ea-89d6-6e1d8c3e1350.png width=300>]]
 
-Prosesnya kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]'' yaitu segitiga yang memiliki sepuluh (10) node dengan tujuh (7) titik hexagonal sebagai central.
-
-[[Collections#routing|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=500>]]
-
-Pada projek ini setiap tetraktis mempunyai karakter seratus dua (102) memiliki dua (2) angka yang membentuknya jadi tetraktis berupa node nya yang 10 dan angka 2 itu sendiri.
+Prosesnya kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]'' yaitu segitiga  karakter seratus dua (102) memiliki dua (2) angka yang membentuknya berupa 10 node dan angka 2 itu sendiri.
 
 [[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=500>]]
 
@@ -1626,7 +1622,11 @@ Secara geometris angka tetraktis seratus dua (102) adalah solusi titik singgung 
 
 ; 102 + 66 - 29 = 168 - 29 = 139
 
-<br>[[Mapping#Ground|<img src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg width=500>]]
+<br>[[Mapping#Ground|<img src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg width=400>]]
+
+Ini dapat tercapai karena sepuluh (10) node nya terintegrasi dengan tujuh (7) titik sentrak hexagonal dengan kaitan simetris antara 139 dan 248 dimana 48 adalah base pair pada formasi 139.
+
+[[Collections#routing|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=500>]]
 
 Angka 139 ini merupakan kunci pertama dari sistem sebagai alokasi "true prime pairs" kedalam tujuh (7) bagian terdiri dari 4+3 kolom dengan formasi (48,48,43) seperti berikut ini:
 
