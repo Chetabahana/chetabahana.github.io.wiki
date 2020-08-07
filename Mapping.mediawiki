@@ -1865,7 +1865,7 @@ Titik ke-3 bagan ada di index ke-7 yaitu 20. Sesuai palindromik maka titik ke-4 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png width=700>|https://github.com/MarketLeader/Google-Ads-API/wiki]]
 
-Algoritma yang terjadi saya bahas terpisah dimana kita lakukan reduksi ini seperti ilustrasi di bawah sehingga diperoleh suatu [[perwakilan komprehensif non linear|https://www.mdpi.com/2227-7390/5/2/34/htm]].
+Algoritma yang terjadi saya bahas terpisah dimana kita lakukan reduksi ini seperti ilustrasi di bawah sehingga diperoleh suatu [[perwakilan komprehensif non linear|https://www.mdpi.com/2227-7390/5/2/34/htm]] antara Input (M+F) dan Output (C1+C2).
 
 [[2#branching|<img src=https://user-images.githubusercontent.com/36441664/81476226-e5d63280-923a-11ea-8853-1a4b24419561.png width=700>]]
 
@@ -1953,11 +1953,9 @@ Sampai disini kita tinggal satu lagi proses yang belum ditetapkan id nya karena 
 
 ===Eksternal===
 
-Dapat Anda lihat bahwa konfigurasi ini merefleksikan transformasi "{3,6,9}" dengan akar digital tiga (3) ke enam (6) dan sembilan (9) via ''[[Program#konfigurasi|formasi {3,4,6,6}]]'' sehingga muncul [[Mapping#Internal|formasi akhir]] .
+Perhatikan bahwa Input (M+F) dan Output (C1+C2) pada tabulasi di atas, angka²nya terkoneksi dalam bentuk rantai. Ini akan berlaku identik seperti halnya ''[[Mapping#Korelasi|Sistem Dua (2) Rantai DNA]]''.
 
 [[7|<img src=https://user-images.githubusercontent.com/36441664/82686190-a4547700-9c7f-11ea-9def-e939fe13a4c7.jpg width=200>]]
-
-Jadi ini berlaku identik seperti halnya ''[[Program#Eksternal|Sistem Dua (2) Rantai DNA]]''.
 
 Angka² ini berada dalam bagan hexagonal terpusat sehingga perlu kita atur agar didapatkan urutan pemetaan dari "formasi-168" via "formasi-618" ke "formasi-943".
 
@@ -1985,11 +1983,11 @@ Dengan menerapkan skema ini terhadap ke angka dasar pada akar digital kita dapat
 
 [[Programming#penampilan|<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>]]
 
-Setiap angka merepresentasikan proses pemetaan antar baris dan kolom.
+Setiap angka merepresentasikan proses pemetaan antar baris dan kolom. Konfigurasi ini merefleksikan transformasi "{3,6,9}" dengan akar digital tiga (3) ke enam (6) dan sembilan (9) via ''[[Program#konfigurasi|formasi {3,4,6,6}]]''.
 
 [[Implementasi#method|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
 
-Jika Anda sudah mulai puyeng harap tahan sedikit. Kita sudah hampir di ujung..
+Berikutnya saya akan uraikan cara mengambil hasil output dari proses pemetaan baris dan kolom ini sehingga dapat memunculkan [[Mapping#Internal|formasi akhir]] .
 
 ====Faktorisasi====
 
