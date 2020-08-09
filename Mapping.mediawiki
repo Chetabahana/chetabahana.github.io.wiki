@@ -1651,10 +1651,13 @@ True Prime Pairs:
                          |--- Base Replication Pair ---| ΔΔ | --> System
                                                         Fork
 Permutation:
-139 = 19 + 17 + 11 + 12 + 19 + 18 + 43
-139 = (43,19) + (17,11,12) + (19,18)
-139 = 62 + 40 + 37
-139 = 102 + 37
+139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
+139 = (19,17,12) + (11,19,18) + 43
+139 = (17,12) + (11,19,18) + (43+19)
+139 = (29 + 48 + 62 + 29) - 29
+139 = (77 + 29 + 62) - 29
+139 = (102 + 66) - 29
+139 = 168 - 29
 ```
 
 Formasi 48 ini merupakan gabungan vektor 40 dan 8 yang berada di indek-14 dan -16. Skema ini berasal dari pemetaan angka 43 dan 46. Kita akan proses via bagan dan diagram berikut ini:
