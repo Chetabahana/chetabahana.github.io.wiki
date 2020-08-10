@@ -1854,7 +1854,7 @@ Pada 20 ini berlaku pemetaan mid zone 11' sehingga dalam pemrograman kita akan p
 
 ; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
 
-[[https://user-images.githubusercontent.com/36441664/69498957-302f5580-0f20-11ea-8f18-2bad9e5475fe.png]]
+[[Optimasi#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/69498957-302f5580-0f20-11ea-8f18-2bad9e5475fe.png>]]
 
 Titik temu dari proses angka 30 dan 10 direpresentasikan dengan jumlah keduanya yaitu angka empatpuluh (40), angka ini ada di indek ke-14. Jadi id diagram ke-3 ini adalah '''''id: 40'''''.
 
@@ -1878,7 +1878,7 @@ Titik ke-3 bagan ada di index ke-7 yaitu 20. Sesuai palindromik maka titik ke-4 
 
 Pada algoritma yang terjadi kita lakukan reduksi via diagram sehingga diperoleh suatu [[perwakilan komprehensif non linear|https://www.mdpi.com/2227-7390/5/2/34/htm]] antara Input (M+F) dan Output (C1+C2).
 
-[[2#branching|<img src=https://user-images.githubusercontent.com/36441664/81476226-e5d63280-923a-11ea-8853-1a4b24419561.png width=700>]]
+[[Capturing#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/81476226-e5d63280-923a-11ea-8853-1a4b24419561.png width=700>]]
 
 Prosesnya akan terjadi berurut via angka delapanpuluh enam (86), tujuhpuluh delapan (78) via batas picu di angka enampuluh tujuh (67) yang tidak lain adalah bilangan prima ke-19:
 
@@ -1966,7 +1966,7 @@ Sampai disini kita tinggal satu lagi proses yang belum ditetapkan id nya karena 
 
 Perhatikan bahwa Input (M+F) dan Output (C1+C2) pada tabulasi di atas, angka²nya terkoneksi dalam bentuk rantai. Ini akan berlaku identik seperti halnya ''[[Mapping#Korelasi|Sistem Dua (2) Rantai DNA]]''.
 
-[[7|<img src=https://user-images.githubusercontent.com/36441664/82686190-a4547700-9c7f-11ea-9def-e939fe13a4c7.jpg width=200>]]
+[[Program#Skema|<img src=https://user-images.githubusercontent.com/36441664/82686190-a4547700-9c7f-11ea-9def-e939fe13a4c7.jpg width=200>]]
 
 Angka² ini berada dalam bagan hexagonal terpusat sehingga perlu kita atur agar didapatkan urutan pemetaan dari "formasi-168" via "formasi-618" ke "formasi-943".
 
@@ -1996,7 +1996,7 @@ Dengan menerapkan skema ini terhadap ke angka dasar pada akar digital kita dapat
 
 Setiap angka merepresentasikan proses pemetaan antar baris dan kolom pada ''[[Program#konfigurasi|formasi {3,4,6,6}]]'' yang merefleksikan transformasi "{3,6,9}" via akar digital tiga (3) ke enam (6) dan sembilan (9).
 
-[[Implementasi#method|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
+[[Directions#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
 
 Berikutnya saya akan uraikan cara mengambil hasil output dari proses pemetaan baris dan kolom ini sehingga dapat memunculkan [[Mapping#Internal|formasi akhir]] .
 
@@ -2004,7 +2004,7 @@ Berikutnya saya akan uraikan cara mengambil hasil output dari proses pemetaan ba
 
 Pada prinsipnya ujung pemetaan adalah angka dari formasi sistem.
 
-[[Programming#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
 Hal ini dicapai dengan format berikut:
 
@@ -2012,7 +2012,7 @@ Hal ini dicapai dengan format berikut:
 
 Untuk menjelaskannya coba sekarang kita buat kotak untuk sumbu X dan Y.
 
-[[https://user-images.githubusercontent.com/36441664/88644447-2aac8f80-d0ed-11ea-8690-0b56a5c2f58a.png]]
+[[Directions#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/88644447-2aac8f80-d0ed-11ea-8690-0b56a5c2f58a.png>]]
 
 # Angka² X,Y diatur secara horizontal dan vertikal.
 # Untuk mudahnya kita belum cocokkan jumlah angkanya
