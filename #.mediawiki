@@ -127,8 +127,6 @@ Dengan begitu sistem 5' dan 3' dapat memunculkan kembali rantainya (lihat: new s
 
 ; 5' & 3' : 594 = 5' & 94 » 94 & 3' = 943
 
-====Basis====
-
 Sistem ini didapat dengan mengadopsi tahap ''[[Program#Diagram|Rekombinasi DNA]]'' seperti yang tampak pada gambar animasi berikut. 
 
 <br>[[Bagan#korelasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
@@ -197,7 +195,7 @@ Pada setiap siklus kita bisa lakukan koneksi ini via metode ''[[Bagan#warisan|In
 
 <br>[[Mapping#Package|<img src=https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png>]]
 
-====Frame====
+====Basis====
 
 Selanjutnya saya uraikan detil dari masing² prosesnya. 
 
@@ -225,7 +223,7 @@ Dalam realisasinya tentu tidak setiap objek akan perlu dipecah. Namun misalkan s
 
 ; d(114) = d(1 + 1 + 4) = d(6)
 
-===Form===
+====Frame====
 
 Berikutnya saya ajak Anda untuk simak gambar berikut:
 
@@ -303,8 +301,6 @@ Permutation:
 
 Dengan demikian diluar 19 objek yang sudah ada maka kita perlu 29 - 19 = 10 objek baru untuk disertakan. 
 
-====Shape====
-
 Dari uraian di atas tentu timbul pertanyaan, yang 10 objek itu objek apa lagi ya kan.
 
 Nah untuk menjawabnya kita lihat ''[[Mapping#Konfigurasi|True Prime Vektors]]''. Disitu saya kasih tanda 6®, 5®, 2®, 6®. Ini maksudnya adalah posisi dimana kita akan tempatkan 19 objek yang kita sudah siapkan.
@@ -332,8 +328,6 @@ Nyambung semuanya kan..<br>
 Disinilah benang merah yang saya maksud.
 
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[Collections#kelompok|the P vs NP question]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
-
-====Profile====
 
 Sekarang pasti Anda bertanya bagaimana menempatkan objeknya ya kan. 
 
@@ -467,6 +461,8 @@ Sampai tahap ini kita selesai mengkoneksi 139 prima.
 
 Congratulations! 
 
+===Form===
+
 ; [[Sorting#Dimensi|Tahap 247]]
 
 Setelah selesai maka 102 dan 66 akan masuk ke tahap selanjutnya yaitu masuk ke Layar-2. Prosesnya akan mensimulasi Proses DNA tahap kedua seperti animasi berikut:
@@ -486,6 +482,8 @@ Prosesnya dilakukan via koneksi dengan karakter angka empat (4) sehingga membent
 [[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74100073-58ad1000-4b5d-11ea-93e0-adfeb9706e07.png width=350>]]
 
 Sedangkan angka prima yang pertama kali diproses masing² adalah 9 dan 27 sesuai gabungan dari prima pertama dan kedua dari yang 139. 
+
+====Shape====
 
 Interupsi! Penting!<br>
 Di titik 9 dan 27 ini ada '''''Special Case'''''. :point_up: 
@@ -527,6 +525,8 @@ Paham Bu.. <br>
 Okeh lanjut.. 
 
 Baik mari kita lanjutkan.. 
+
+====Profile====
 
 Sifat bilangan prima tidak sama lagi dengan layar-1. Disini 139 tidak lagi merupakan angka seperti yang kita kenal melainkan masuk ke dimensi di atasnya seperti ini:
 
