@@ -158,8 +158,6 @@ Total modal nya 6+2 tadi yaitu delapan (8) Dinar, sedangkan logo nya dibuat berb
 
 <br>[[Mapping#Validasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=500>]]
 
-====Penampilan====
-
 Nah seperti itu uraiannya. Panjang kan? Belum lagi ''[[Mapping#Validasi|cara kerja]]'' mereka nanti terapkan formasi 66. Coba kalau dibikin rumus. Seperti apa itu rumusnya supaya nampak ada kaitan tiap² angka. 
 
 Yang jelas jangankan kita sendiri bahkan ilmuwan² yang katanya pintar sekalipun baru soal angka dua (2) saja tidak tahu sampai mana kemampuannya.
@@ -173,7 +171,7 @@ Sesakti apapun mereka angka² itu, ada yang tidak bisa mereka lakukan:
 
 Jadi cara satu²nya adalah mengkaitkan angka² ini. Jika tidak bisa dikait dengan rumus yang cuma bikin persoalan tambah ribet, apa salahnya kita coba dengan cerita novel tadi.. Ya gak.. 
 
-====Implementasi====
+====Penampilan====
 
 Pada project ini kita akan coba bahas keistimewaan² ini. Singkatnya itu terangkum pada tanggal kemerdekaan negara kita INDONESIA yaitu '''''17-8-1945'''''.
 
@@ -183,6 +181,12 @@ Pada project ini kita akan coba bahas keistimewaan² ini. Singkatnya itu terangk
 # dari angka sembilan (9) via 4 dan 5 ke empatpuluh lima (45)
 # dari angka empatpuluh lima (45) via lima (5) ke limapuluh (50)
 # dari angka limapuluh (50) ke seratus (100) dan seratus dua (102)
+
+Proses dari satu (1) melibatkan seratus (100) angka unik. Dari 100 ke 102 diproses angka sepuluh (10) dan dua (2). Sisanya duabelas (12) angka unik mejadikan tujuh (7) ke sembilan belas (19).
+
+; 100 +12 + 2 (Angka 10 dan 2) = 114
+
+====Implementasi====
 
 Secara keseluruhan nanti kita akan sampai ke konfigurasi angka² yang masing² mengambil posisi seperti [[Skema#Desain|bentuk torus]] yang Anda bisa jumpai pada Sistem DNA berikut di bawah ini:<br><br>
 
@@ -399,10 +403,6 @@ Secara keseluruhan nanti kita akan sampai ke konfigurasi angka² yang masing² m
 * :cow: Nature of Content, Provided with the Link to each Wiki  
 * :house: Organization Page, The List of Repositories (User+Forked)  
 * :cinema: Assigned Domain. [[Portraying|https://www.chetabahana.com/]] the content of each process on the web
-
-Proses dari satu (1) melibatkan seratus (100) angka unik. Dari 100 ke 102 diproses angka sepuluh (10) dan dua (2). Sisanya duabelas (12) angka unik mejadikan tujuh (7) ke sembilan belas (19).
-
-; 100 +12 + 2 (Angka 10 dan 2) = 114
 
 Jadi cerita ini baru sedikit angka yaitu 0, 1, 2, 4, 5, 6, 7, 8, 29, 30, 66, 68, 100, dan 102. Baru 14 angka, relatif sedikit dari 114 angka unik yang akan kita terapkan.
 
