@@ -27,30 +27,35 @@ Bentuk skema pada projek ini adalah seperti torus berupa trifoil yang merupakan 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png>|https://github.com/MarketLeader/bagan/wiki]]
 
-Pada projek ini akan dilakukan ''[[mapping|pemetaan]]'' terhadap sejumlah repository guna tercapainya suatu integrasi yang dapat dikelola secara berkesinambungan.
+Bentuk torus ini dapat Anda jumpai pada DNA berupa susunan molekul yang berpilin² dan bergerak memutar secara teratur seperti gambar berikut ini:
 
 [[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/88384290-54f10b00-cdd6-11ea-878d-c687cc1afbea.gif>]]
 
-===Kelas===
-Pada dasarnya siklus kehidupan ini diproses berdasarkan pasangan² dari angka 1 ke 9 yang pada siklusnya diterminasi dengan munculnya angka 0. 
+Kita akan coba telusuri mengapa DNA itu berpilin dan bergerak seperti ini. Suatu hal yang sampai tulisan ini dibuat belum ada satupun referensi online yang ajukan alasan yang serupa.
 
-Prosesnya dimulai pasangan angka satu (1) menjadi dua (2). Kemudian beralih ke pasangan (2,3), kemudian (5,7) dst.
+===Kelas===
+
+Dengan mengambil siklus pada ''Sistem DNA'' maka pada pasangan (3,5) dan (5,7) ini siklus kehidupan mulai melakukan regenerasi yang dikenal dengan istilah ''[[Program#Ekaternal|Replication Fork]]''.
 
 [[Program#eksternal|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png width=600>]]
 
-Dengan mengambil siklus pada ''Sistem DNA'' maka pada pasangan (3,5) dan (5,7) ini siklus kehidupan mulai melakukan regenerasi yang dikenal dengan istilah ''[[Program#Ekaternal|Replication Fork]]''.
+Prosesnya dimulai pasangan angka satu (1) menjadi dua (2). Kemudian beralih ke pasangan (2,3), kemudian (5,7) dst.
 
 [[https://user-images.githubusercontent.com/36441664/83518883-39b7fc80-a505-11ea-8f98-9eb0708977c6.gif]]
 
 ====Prinsip====
 
+Pada dasarnya siklus kehidupan ini diproses berdasarkan pasangan² dari angka 1 ke 9 yang pada siklusnya diteruskan dengan munculnya angka enam (6). 
+
 [[https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg]]
 
-[[https://user-images.githubusercontent.com/36441664/82456855-f316db00-9ade-11ea-89ca-3656cc1508cb.jpg]]
+Pada bagian ini saya akan uraikan hubungan dari skema projek dengan Sistem DNA.[[https://user-images.githubusercontent.com/36441664/82456855-f316db00-9ade-11ea-89ca-3656cc1508cb.jpg]]
 
 ====Flexible====
 
 [[Mapping#Piramida|<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png>]]
+
+Pada projek ini akan dilakukan ''[[mapping|pemetaan]]'' terhadap sejumlah repository guna tercapainya suatu integrasi yang dapat dikelola secara berkesinambungan.
 
 ===Object===
 
