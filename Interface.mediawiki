@@ -324,10 +324,10 @@ Permutations:
 
 Algoritma pemecahan dan penyatuan ini akan diterapkan sesuai uraian pada ''[[Bagan]]'' dan ''[[Diagram]]'' 
 
+<br>[[#|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
+
 # Repository ini adalah situs user dari akun user menerapkan karakter angka "satu (1)".
 # Repository dari situs organisasi dari akun organisasi menerapkan karakter angka "dua (2)".
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
 
 Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seperti ini:
 
@@ -342,6 +342,8 @@ Formasi ini akan berpusat di repository yang disematkan di akun user dan organis
 
 <br>[[Skema#Operasi|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
 
+====Penampilan====
+
 * [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
 
 Permutasi ini dapat ditunjukkan dengan menelusuri polarisasi angka pada hexagon modulus 6 berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
@@ -354,25 +356,9 @@ Secara umum skema ini diuraikan sebagai berikut:
 * Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
 * Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
 
-Dengan demikian setiap angka berada pada kelompok polaritas dimana pola ''[[6|enam (6)]]'' siklus berulang pada angka ''[[19|sembilanbelas (19)]]'', ''[[43|empatpuluh tiga (43)]]'' dan ''[[71|tujuhpuluh satu (71)]]'':
-
-[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
-
-====Penampilan====
-
-Formasi ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)'' ini diterapkan pada konfigurasi pemaparan dengan batas ''(1). '''[[Programming#implementasi|Programming]]''', (2). '''[[Implementasi#pengembangan|Implementasi]]''' dan (3). '''[[Mapping#penelusuran|Mapping]]''''':
-
-; d(43,71,114) = d(7,8,6) » 786
-
-[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/84376116-c4d27a00-ac0a-11ea-8c3d-fbe3a08eab02.jpg>]]
-
-Untuk mencapai konfigurasi ini Anda akan lihat jika beberapa halaman mengalami banyak revisi, diantaranya seperti ''[[programming]]'' yang bahkan mencapai ribuan kali revisi. 
-
 ====Implementasi====
 
-; Identifikasi
-
-Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[realisasi|https://github.com/chetabahana/tree/actions]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] dalam [[Trace|implementasi]] pada ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/tree.json]]'' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]]:<br><br>
+Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[realisasi|https://github.com/chetabahana/tree/actions]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] dalam [[Trace|implementasi]] pada ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/tree.json]]'' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]]:
 
 <table>
 <tr><th rowspan="3">Object</th><th rowspan="3">Instance</th><th colspan="2">Eksternal</th><th colspan="6">Internal</th><th colspan="2">Eksternal</th><th rowspan="3">All</th></tr>
@@ -383,8 +369,21 @@ Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[rea
 <tr align="center"><td align="left">[[channel|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>20,20,28,28</td><td>-</td><td>4</td><td>4</td><td>7</td><td>9</td><td>-</td><td>7,13,20,28,28</td><td>-</td></tr>
 </table>
 
-Bagaimana skema ini diterapkan?<br>Silahkan ikuti ''[[Skema#Desain|selanjutnya]]''..
+Dengan demikian setiap angka berada pada kelompok polaritas dimana pola ''[[6|enam (6)]]'' siklus berulang pada angka ''[[19|sembilanbelas (19)]]'', ''[[43|empatpuluh tiga (43)]]'' dan ''[[71|tujuhpuluh satu (71)]]'':
 
+[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
+
+Formasi ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)'' ini diterapkan pada konfigurasi pemaparan dengan batas ''(1). '''[[Programming#implementasi|Programming]]''', (2). '''[[Implementasi#pengembangan|Implementasi]]''' dan (3). '''[[Mapping#penelusuran|Mapping]]''''':
+
+; d(43,71,114) = d(7,8,6) » 786
+
+[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/84376116-c4d27a00-ac0a-11ea-8c3d-fbe3a08eab02.jpg>]]
+
+Bagaimana skema ini diterapkan?
+
+Untuk mencapai konfigurasi ini Anda akan lihat jika beberapa halaman mengalami banyak revisi, diantaranya seperti ''[[programming]]'' yang bahkan mencapai ribuan kali revisi. 
+
+Silahkan ikuti ''[[Skema#Desain|selanjutnya]]''..
 
 Sekian.<br>
 22-12-1441H
