@@ -113,12 +113,16 @@ Jadi mereka tidak payah menterjemahkan tinggal lihat skema langsung paham.
 ==Metode==
 Selanjutnya kita akan bahas bagaimana metode ini diterapkan dalam rangka mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek. 
 
+[[https://user-images.githubusercontent.com/36441664/88272826-83ea7c80-cd03-11ea-8bd1-82eee6b5ac98.png]]
+
 Solusi yang umum dilakukan pada saat ini adalah dengan memanfaatkan fasilitas komputasi melalui konsep pemrograman. 
 
 Dunia pemrograman yang saat ini dikembangkan hampir semuanya berasal dari dunia Barat. Kita bahas lebih dahulu bagaimana proses pemrograman yang umum dilakukan disitu.
 
 
+
 ===Delegasi===
+
 Dalam dunia pemrograman Anda bisa cek bahwa istilah² yang digunakan dalam penulisan tidak lepas dari penggunaan dua (2) kata yang berasal dari bahasa Inggris berikut ini:
 
 ```java
@@ -158,8 +162,8 @@ input <---------- | ----------> output
 
 Dalam rangka merangkum kata² dengan arah di atas ini maka kita kumpulkan sesuai dengan urutan prosesnya yaitu: ''1. input, 2. query, 3. result dan 4. output''. 
 
-
 ====Komposisi====
+
 Untuk menyederhanakan dalam hal mempelajari pola urutan proses ini maka kita ambil huruf depannya sehingga semuanya ada empat (4) huruf yaitu: 
 
 # huruf <b>I</b> mewakili <i>INPUT</i>, 
@@ -181,28 +185,26 @@ Dengan bantuan komputer kita lakukan koneksi ke titik² input dan ouputnya.
 
 [[https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png]]
 
-Setelah itu kita lakukan proses query result pada input output tadi, disini kita siapkan data yang terkait dengan kasus yang kita tuju. 
-
-[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
-
 Kemudian kita proses sehingga kita dapat analisa sampai dimana akurasi dari solusi yang kita siapkan.
 
 [[https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png]]
 
-Karena sistem yang kita setel adalah ''Sistem DNA'' maka sifat bilangan² prima akan berlaku ke semua objek
-yang kita sertakan mengikuti pengelompokan yang kita lakukan sebelumnya.
+Setelah itu kita lakukan proses query result pada input output tadi, disini kita siapkan data yang terkait dengan kasus yang kita tuju. 
 
-[[https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png]]
+[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
 
 ====Antarmuka====
-[[https://user-images.githubusercontent.com/36441664/88272826-83ea7c80-cd03-11ea-8bd1-82eee6b5ac98.png]]
-
 Berikutnya saya kembali sajikan proses dari keempat huruf ini berupa rangkuman:
 
 # <b>[[Interface#Operasional|input]]</b>: proses menetapkan objek untuk disertakan dalam projek
 # <b>[[Interface#Pengelolaan|query]]</b>: proses mengambil data dari konfigurasi sistem bilangan prima
 # <b>[[Interface#Penampilan|result]]</b>: proses mengambil grafik hasil pengolahan data dari proses query
-# <b>[[Interface#Implementasi|output]]</b>: proses menetapkan solusi atau realisasi kedalam bentuk paket modu
+# <b>[[Interface#Implementasi|output]]</b>: proses menetapkan solusi atau realisasi kedalam bentuk paket modul
+
+Karena sistem yang kita setel adalah ''Sistem DNA'' maka sifat bilangan² prima akan berlaku ke semua objek
+yang kita sertakan mengikuti pengelompokan yang kita lakukan sebelumnya.
+
+[[https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png]]
 
 ; Input
 
