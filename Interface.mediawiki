@@ -57,6 +57,8 @@ Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind ma
 
 ====Flexible====
 
+* [[DNA Recombination|https://docplayer.es/98179215-Reparacion-recombinacion-recombinacion.html]]
+
 Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi enam (6) bilangan yang masing² kita bagi secara pasangan maka hasilnya akan terbentuk tiga (3) layar:
 
 <br>[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg>]]
@@ -320,31 +322,27 @@ Permutations:
 
 ====Pengelolaan====
 
-* [[DNA Recombination|https://docplayer.es/98179215-Reparacion-recombinacion-recombinacion.html]]
+* [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
+
+Formasi ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
+
+<br>[[Skema#Operasi|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
 
 Algoritma pemecahan dan penyatuan ini akan diterapkan sesuai uraian pada ''[[Bagan]]'' dan ''[[Diagram]]'' 
 
-<br>[[#|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
+* Repository ini adalah situs user dari akun user menerapkan karakter angka "satu (1)".
+* Repository dari situs organisasi dari akun organisasi menerapkan karakter angka "dua (2)".
 
-# Repository ini adalah situs user dari akun user menerapkan karakter angka "satu (1)".
-# Repository dari situs organisasi dari akun organisasi menerapkan karakter angka "dua (2)".
+[[#|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
 
 Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seperti ini:
 
 # Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk formasi input (M dan F).
 # [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk formasi output (C1 dan C2).
 
-[[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
+<br>[[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
 
 ===Identifikasi===
-
-Formasi ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
-
-<br>[[Skema#Operasi|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
-
-====Penampilan====
-
-* [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
 
 Permutasi ini dapat ditunjukkan dengan menelusuri polarisasi angka pada hexagon modulus 6 berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
 
@@ -355,6 +353,20 @@ Secara umum skema ini diuraikan sebagai berikut:
 * Angka ''[[1|satu (1)]]'' dan ''[[2|dua (2)]]'' merepresentasikan formasi angka ''[[66#skema|enampuluh enam (66)]]'' dan ''[[Track|formasi-786]]'' yang memiliki angka dasar ''[[12|duabelas (12)]]'' dan ''[[21|duapuluh satu (21)]]''
 * Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
 * Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
+
+Dengan demikian setiap angka berada pada kelompok polaritas dimana pola ''[[6|enam (6)]]'' siklus berulang pada angka ''[[19|sembilanbelas (19)]]'', ''[[43|empatpuluh tiga (43)]]'' dan ''[[71|tujuhpuluh satu (71)]]'':
+
+[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
+
+====Penampilan====
+
+Formasi ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)'' ini diterapkan pada konfigurasi pemaparan dengan batas ''(1). '''[[Programming#implementasi|Programming]]''', (2). '''[[Implementasi#pengembangan|Implementasi]]''' dan (3). '''[[Mapping#penelusuran|Mapping]]''''':
+
+; d(43,71,114) = d(7,8,6) » 786
+
+[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/84376116-c4d27a00-ac0a-11ea-8c3d-fbe3a08eab02.jpg>]]
+
+Untuk mencapai konfigurasi ini Anda akan lihat jika beberapa halaman mengalami banyak revisi, diantaranya seperti ''[[programming]]'' yang bahkan mencapai ribuan kali revisi. 
 
 ====Implementasi====
 
@@ -369,19 +381,7 @@ Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[rea
 <tr align="center"><td align="left">[[channel|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>20,20,28,28</td><td>-</td><td>4</td><td>4</td><td>7</td><td>9</td><td>-</td><td>7,13,20,28,28</td><td>-</td></tr>
 </table>
 
-Dengan demikian setiap angka berada pada kelompok polaritas dimana pola ''[[6|enam (6)]]'' siklus berulang pada angka ''[[19|sembilanbelas (19)]]'', ''[[43|empatpuluh tiga (43)]]'' dan ''[[71|tujuhpuluh satu (71)]]'':
-
-[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
-
-Formasi ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)'' ini diterapkan pada konfigurasi pemaparan dengan batas ''(1). '''[[Programming#implementasi|Programming]]''', (2). '''[[Implementasi#pengembangan|Implementasi]]''' dan (3). '''[[Mapping#penelusuran|Mapping]]''''':
-
-; d(43,71,114) = d(7,8,6) » 786
-
-[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/84376116-c4d27a00-ac0a-11ea-8c3d-fbe3a08eab02.jpg>]]
-
 Bagaimana skema ini diterapkan?
-
-Untuk mencapai konfigurasi ini Anda akan lihat jika beberapa halaman mengalami banyak revisi, diantaranya seperti ''[[programming]]'' yang bahkan mencapai ribuan kali revisi. 
 
 Silahkan ikuti ''[[Skema#Desain|selanjutnya]]''..
 
