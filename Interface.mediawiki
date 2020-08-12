@@ -216,6 +216,9 @@ Berikutnya saya kembali sajikan proses dari keempat huruf ini berupa rangkuman:
 
 [[Interface#Penampilan|<img src=https://user-images.githubusercontent.com/36441664/70690599-915d7400-1ce9-11ea-8f87-f09a9154d4e8.png>]]
 
+Oleh karenanya maka seperti halnya diagram lain pola ini ''[[Tree#identifikasi|identifikasi]]'' disetel mengikuti pola query output untuk <code>class</code> turunan (bukan pola input untuk <code>class</code> induk). 
+
+[[https://user-images.githubusercontent.com/36441664/83331878-a55e5780-a2c2-11ea-87de-1af329720069.png]]
 
 ; Output
 
@@ -236,18 +239,6 @@ Dengan demikian kita akan banyak berurusan dengan property dan data. Utamanya ad
 
 ===Modulasi===
 
-* [[Top 10 tools & extensions to pimp your GraphQL APIs|https://divante.com/blog/top-10-tools-extensions-pimp-graphql-apis/]]
-
-Hasil dari ''Diagram Tree'' adalah <code>class</code> baru berdasarkan query. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari ''[[Flowchart|Diagram Flowchart]]'' dengan dasar hasil query.  
-
-<br>[[https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg]]
-
-====Operasional====
-
-Oleh karenanya maka seperti halnya diagram lain pola ini ''[[Tree#identifikasi|identifikasi]]'' disetel mengikuti pola query output untuk <code>class</code> turunan (bukan pola input untuk <code>class</code> induk). 
-
-[[https://user-images.githubusercontent.com/36441664/83331878-a55e5780-a2c2-11ea-87de-1af329720069.png]]
-
 Formasi ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)'' ini diterapkan pada konfigurasi pemaparan dengan batas ''(1). '''[[Programming#implementasi|Programming]]''', (2). '''[[Implementasi#pengembangan|Implementasi]]''' dan (3). '''[[Mapping#penelusuran|Mapping]]''''':
 
 ; d(43,71,114) = d(7,8,6) » 786
@@ -256,41 +247,15 @@ Formasi ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (
 
 Untuk mencapai konfigurasi ini Anda akan lihat jika beberapa halaman mengalami banyak revisi, diantaranya seperti ''[[programming]]'' yang bahkan mencapai ribuan kali revisi. 
 
-Namun persoalan bilangan prima tetap saja tidak ada titik terangnya.. 
+====Operasional====
 
+* [[Top 10 tools & extensions to pimp your GraphQL APIs|https://divante.com/blog/top-10-tools-extensions-pimp-graphql-apis/]]
+
+Hasil dari ''Diagram Tree'' adalah <code>class</code> baru berdasarkan query. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari ''[[Flowchart|Diagram Flowchart]]'' dengan dasar hasil query.  
+
+<br>[[https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg]]
 
 ====Pengelolaan====
-
-Pola pada angka 96 ini adalah berupa pemetaan dalam '''[[19#pola|19]]''' tahapan terdiri dari gabungan hasil skema '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' berikutnya untuk menuju sistem '''''[[Looping|114]]''''' berikut ini:
-
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
-
-```json
-id: 96
-
- i | q   | r  | o  |   primes
-===+=====+====+====+=====+=====
- 1 | 1   | 5  | 20 |  76 |  76
----+-----+----+----+-----+-----
- 2 | 6   | 8  | 11 |  11 |  87
----+-----+----+----+-----+-----
- 3 | 9   | 14 | 23 | 116 | 203
----+-----+----+----+-----+-----
- 4 | 15  | 18 | 13 |  62 | 265
----+-----+----+----+-----+-----
- 5 | 19  | 19 |  5 |  20 | 285
-===+=====+====+====+=====+=====
-15 | 50  | 64 | 72 | 285 | 285
-
-Permutations:
-5 = 1 + 4
-15 = 9 + 6
-19 = 5 + 14
-72 = 4 x 18
-114 = 72 + 42
-285 = 15 x 19
-47 = 15th prime
-```
 
 Sesuai pola di atas maka 30 topik bahasan saya bagi untuk angka 96 ini seperti berikut:
 
@@ -329,20 +294,69 @@ Sesuai pola di atas maka 30 topik bahasan saya bagi untuk angka 96 ini seperti b
    3:4:9 --- Manuscript ... XX + XY = 1729
 ```
 
+Pola pada angka 96 ini adalah berupa pemetaan dalam '''[[19#pola|19]]''' tahapan terdiri dari gabungan hasil skema '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' berikutnya untuk menuju sistem '''''[[Looping|114]]''''' berikut ini:
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
+```json
+id: 96
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 1   | 5  | 20 |  76 |  76
+---+-----+----+----+-----+-----
+ 2 | 6   | 8  | 11 |  11 |  87
+---+-----+----+----+-----+-----
+ 3 | 9   | 14 | 23 | 116 | 203
+---+-----+----+----+-----+-----
+ 4 | 15  | 18 | 13 |  62 | 265
+---+-----+----+----+-----+-----
+ 5 | 19  | 19 |  5 |  20 | 285
+===+=====+====+====+=====+=====
+15 | 50  | 64 | 72 | 285 | 285
+
+Permutations:
+5 = 1 + 4
+15 = 9 + 6
+19 = 5 + 14
+72 = 4 x 18
+114 = 72 + 42
+285 = 15 x 19
+47 = 15th prime
+```
+
 ===Identifikasi===
 
 * [[DNA Recombination|https://docplayer.es/98179215-Reparacion-recombinacion-recombinacion.html]]
 
+Formasi ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
+
 <br>[[Skema#Operasi|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
 
-[[https://user-images.githubusercontent.com/36441664/81076750-3c2f3280-8f16-11ea-953f-f2f03e4ac49f.png]]
+Algoritma pemecahan dan penyatuan ini akan diterapkan sesuai uraian pada ''[[Bagan]]'' dan ''[[Diagram]]'' 
+
+# Repository ini adalah situs user dari akun user menerapkan karakter angka "satu (1)".
+# Repository dari situs organisasi dari akun organisasi menerapkan karakter angka "dua (2)".
+
+[[https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png]]
+
+Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seperti ini:
+
+# Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk formasi input (M dan F).
+# [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk formasi output (C1 dan C2).
+
+[[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
 
 ====Penampilan====
+
+Selanjutnya setiap objek dari Proses Rekombinasi ''[[Collections#destinasi|diterjemahkan]]'' kedalam bentuk program dengan mengambil topik ''[[Home|e-Commerce]]'' sehingga seluruhnya terkoneksi online dalam format ''[[json|https://chetabahana.github.io/feed.json]]'' atau  ''[[xml|https://chetabahana.github.io/feed.xml]]''.
+
 [[<img src=https://camo.githubusercontent.com/3c6d86d6739e35db0bc4b47c919fe821090c64b3/68747470733a2f2f6a6178656e7465722e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031372f30382f636f646566726573682d312d31303234783537382e706e67>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Continuous-Delivery#project-delivery]]
 
 ====Implementasi====
 
 ; Identifikasi
+
 Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[realisasi|https://github.com/chetabahana/tree/actions]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] dalam [[Trace|implementasi]] pada ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/tree.json]]'' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]]:<br><br>
 
 <table>
