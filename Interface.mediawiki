@@ -96,6 +96,7 @@ layer|  i  |   f
 ```
 
 ====Operasi====
+
 Distribusi ini memiliki hubungan simetris secara bilateral dengan format (36,36) berikut kesamaan sifat. Mereka merupakan tiga (3) pasang bilangan prima dengan selisih dua (2):
 
 [[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/81159161-e65c9800-8fb2-11ea-9a12-ab10852f7ceb.png width=168>]]
@@ -105,6 +106,7 @@ Mereka ini saya sebut sebagai ''[[Program#konsep|true prime pairs]]''. Untuk men
 [[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
 ====Orientasi====
+
 Berikutnya saya uraikan bagaimana metoda ini diterapkan. Mohon maklum bila dalam uraian terutama bagan dan skema saya gunakan istilah² dalam bahasa Inggris.
 
 [[https://user-images.githubusercontent.com/36441664/88679880-1b900680-d11a-11ea-9b21-e92f3c667008.png]]
@@ -114,7 +116,6 @@ Alasannya ada kemungkinan orang asing juga menyimak tulisan ini. Orang kita sena
 [[https://user-images.githubusercontent.com/36441664/88682228-a40fa680-d11c-11ea-9698-fc676551a4d6.png]]
 
 Jadi mereka tidak payah menterjemahkan tinggal lihat skema langsung paham.
-
 
 ==Metode==
 Selanjutnya kita akan bahas bagaimana metode ini diterapkan dalam rangka mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek. 
@@ -227,9 +228,13 @@ Dengan demikian kita akan banyak berurusan dengan property dan data. Utamanya ad
 
 * [[Top 10 tools & extensions to pimp your GraphQL APIs|https://divante.com/blog/top-10-tools-extensions-pimp-graphql-apis/]]
 
+Selanjutnya setiap objek dari proses ini ''[[Collections#destinasi|diterjemahkan]]'' kedalam bentuk program dengan mengambil topik ''[[Home|e-Commerce]]'' sehingga seluruhnya terkoneksi online dalam format ''[[json|https://chetabahana.github.io/feed.json]]'' atau  ''[[xml|https://chetabahana.github.io/feed.xml]]''.
+
+<br>[[Home|<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg>]]
+
 Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua cabang yang ada. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari hasil query.  
 
-<br>[[https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg]]
+[[https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg]]
 
 Hasilnya akan berupa <code>class</code> baru berdasarkan query. Untuk memudahkan dalam identifikasi semua proses maka kita gabung dalam sebuah diagram. Diagram ini saya sebut Digran Tree. 
 
