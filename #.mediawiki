@@ -63,32 +63,6 @@ Jika pola Timur diurutkan terbalik kemudian didekatkan akan membentuk pola berik
 
 Ini adalah bentuk huruf lam-alif dengan unicode ''[[U+FEFC|https://codepoints.net/U+FEFC]]''. Bentuk ini akan berlaku sebagai [[Mapping#penelusuran|formasi dasar]] dari sistem secara keseluruhan yaitu ''[[Program#bagan|Formasi-1729]]''. 
 
-Berikut pola dari formasi lam alif yang dimaksud: 
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|{102}|   1 |   - |   - |   - |   - |   - |  36 | 139
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  47 | 247
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |  40 |   1 |   - |   - |  73 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  86 | 286
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - |{594}| 786
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208    90 |  31   208    50 | 943 | 1729
-
-Permutations:
-943 - 594 = 349, 786 - 594 = 192
-31 + 208 + 90 + 31 + 208 + 50 = 618
-102 + 1 + 200 + 40 + 1 + 200 + 50 = 594
-66 + (31,8,50,31,8) = 78 + (50+66) » 786
-168+618=786, 786+157=943, 786+786+157=1729
-```
-
 Pada pola ''lam-alif'' ini angka ''[[9#skema|sembilan (۹)]]'' berada di posisi paling kiri dimana akarnya menempel ke ''lam''. Jika dia tidak munculkan maka tersisa pola dua (2) rantai seperti halnya pada [[Sistem-DNA|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#skema]].
 
 Pada siklusnya angka ''sembilan (9)'' ini akan bertransformasi di angka ''594'' (lihat tabulasi di atas) untuk kemudian bertransformasi dimana sistem memulai proses. 
@@ -100,57 +74,6 @@ Dengan begitu sistem 5' dan 3' dapat memunculkan kembali rantainya (lihat: new s
 Sistem ini didapat dengan mengadopsi tahap ''[[Program#Diagram|Rekombinasi DNA]]'' seperti yang tampak pada gambar animasi berikut. 
 
 <br>[[Bagan#korelasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
-
-Proses rekombinasi ini kemudian dibagi dalam '''''enam (6)''''' tahap dan dikelompokkan menjadi tiga (3) pasangan mengikuti formasi tiga (3) pasang bilangan prima kembar:
-
-```json
-Twin Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+----- 
-     |  1  | 5
-  1  +-----+
-     |  2  | 7
------+-----+---  } 36
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+------
-     |  5  | 17
-  3  +-----+     } 36
-     |  6  | 19
------+-----+------
-```
-
-''[[Bagan#korelasi|Detil tahapan]]'' dari enam (6) tahap ini berlangsung dalam tiga (3) susunan proses yaitu angka batas dari masing² layar: (7,13,19)
-
-[[https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg]]
-
-Prosesnya dilakukan via ''[[Mapping#Validasi|Formasi-139]]'' dari 7 ke ''[[Mapping#Internal|Formasi-786]]'' dari 19 mengikuti alur  ''[[168=π(10³) ke 10³=π(89²)|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#scheme]]'' yang secara keseluruhannya berada dalam format ''[[Program#Realisasi|Golden Ratio]]''.
-
-```json
-168 = 29 + 139
-618 = 329 + 289
-786 = 168 + 618
-
-943 = 786 + 157
-1729 = 943 + 786
-1729 » 7921 = 89²
-
-168 = π(1000) 
-1000 = π(89²)
-         └── 8 x 2 = 16
-         └── 9 x 2 = 18
-                     └── 16 & 18 = 1618
-                     └── 18th prime = 61
-                     └── 168 | 618 = 1618
-                                     └──1618 / 1000 = 1.618 = Golden Ratio
-```
-
-Selanjutnya setiap objek dari masing² proses ini ''[[Collections#destinasi|diterjemahkan]]'' kedalam bentuk program dengan mengambil topik ''[[Home|e-Commerce]]'' sehingga terkoneksi secara online dalam format ''[[json|https://chetabahana.github.io/feed.json]]'' atau  ''[[xml|https://chetabahana.github.io/feed.xml]]''.
-
-[[Home|<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg>]]
 
 Detilnya akan sangat panjang dan rumit jika diuraikan. Namun bisa saya sajikan rangkuman dari ''[[Mapping#Penelusuran|hasil pemetaannya]]'' seperti berikut ini:
 
@@ -167,9 +90,9 @@ Pada setiap siklus kita bisa lakukan koneksi ini via metode ''[[Bagan#warisan|In
 
 [[Mapping#Validasi|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]
 
-===Pola===
-
 Selanjutnya saya uraikan detil dari masing² prosesnya. 
+
+===Pola===
 
 Dapat Anda amati bahwa siklus proses ini dimulai dari angka ''[[102#pola|102]]'' dan ''[[66#pola|66]]'' yang akan berujung pada angka yang sama seberapa besar dan atau kecil pun dari kasus yang ditelusuri. 
 
