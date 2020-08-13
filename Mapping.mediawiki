@@ -1882,8 +1882,6 @@ Titik ke-3 diagram ada di indek ke-14 yaitu 40. Titik temu dengan yang ke-4 ada 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png>|https://github.com/chetabahana/channel/wiki]]
 
-Sampai disini kita tinggal satu lagi proses yang belum ditetapkan id nya karena bagan dan diagram yang ke-6 dengan id 36 dan 46 sudah saya jelaskan di awal. 
-
 Berikutnya saya akan uraikan cara mengambil hasil output dari proses pemetaan baris dan kolom ini sehingga dapat memunculkan [[Mapping#Internal|formasi akhir]] .
 
 ===Eksternal===
@@ -1891,8 +1889,6 @@ Berikutnya saya akan uraikan cara mengambil hasil output dari proses pemetaan ba
 Setiap angka kunci pada ''[[Program#konfigurasi|formasi {3,4,6,6}]]'' akan merefleksikan transformasi "{3,6,9}" via akar digital tiga (3) ke enam (6) dan sembilan (9).
 
 ; 1729 = XX + XY
-
-Angka² ini berada dalam bagan hexagonal terpusat sehingga perlu kita atur agar didapatkan urutan pemetaan dari "formasi-168" via "formasi-618" ke "formasi-943".
 
 ```
 X: 139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
@@ -1911,6 +1907,8 @@ Y: 943
 ------ +
 Y: 1729
 ```
+
+Angka² ini berada dalam bagan hexagonal terpusat sehingga perlu kita atur agar didapatkan urutan pemetaan dari "formasi-168" via "formasi-618" ke "formasi-943".
 
 Untuk menjelaskannya coba sekarang kita buat kotak untuk sumbu X dan Y.
 
@@ -2030,6 +2028,8 @@ Titik ke-4 diagram yaitu 41 berada di indek ke-14. Titik ke-5 ada di angka empat
 Maka bagan ke-5 adalah <b><i>id: 45</i></b>. Titik temu ke diagram akhir adalah 45+46 atau 91. Berikut id: 27 pada bagan yang sama² di akar sembilan (9) akan menuju proses terminasi kembali ke satu (1).
 
 [[Directions#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
+
+Bagan dan diagram yang ke-6 dengan id 36 dan 46 sudah saya jelaskan di awal. Jadi semua proses sudah ditetapkan id nya. 
 
 Sampai tahap ini pemetaan angka² untuk repository dari bagan dan diagram selesai.
 
