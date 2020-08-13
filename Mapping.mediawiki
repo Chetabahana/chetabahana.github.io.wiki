@@ -1882,6 +1882,8 @@ Sampai disini kita tinggal satu lagi proses yang belum ditetapkan id nya karena 
 
 ===Eksternal===
 
+Berikutnya saya akan uraikan cara mengambil hasil output dari proses pemetaan baris dan kolom ini sehingga dapat memunculkan [[Mapping#Internal|formasi akhir]] .
+
 Perhatikan bahwa Input (M+F) dan Output (C1+C2) pada tabulasi di atas, angka²nya terkoneksi dalam bentuk rantai. Ini akan berlaku identik seperti halnya ''[[Mapping#Korelasi|Sistem Dua (2) Rantai DNA]]''.
 
 [[Skema#Penampilan|<img src=https://user-images.githubusercontent.com/36441664/82686190-a4547700-9c7f-11ea-9def-e939fe13a4c7.jpg width=400>]]
@@ -1911,18 +1913,6 @@ Y: 1729
 Setiap angka merepresentasikan proses pemetaan antar baris dan kolom pada ''[[Program#konfigurasi|formasi {3,4,6,6}]]'' yang merefleksikan transformasi "{3,6,9}" via akar digital tiga (3) ke enam (6) dan sembilan (9).
 
 [[Directions#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
-
-Berikutnya saya akan uraikan cara mengambil hasil output dari proses pemetaan baris dan kolom ini sehingga dapat memunculkan [[Mapping#Internal|formasi akhir]] .
-
-====Faktorisasi====
-
-Pada prinsipnya ujung pemetaan adalah angka dari formasi sistem.
-
-[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
-
-Hal ini dicapai dengan format berikut:
-
-; 1729 = 7 x 13 x 19 = (1 + 6) x (1 + 6 + 6) x (1 + 6 + 6 + 6)
 
 Untuk menjelaskannya coba sekarang kita buat kotak untuk sumbu X dan Y.
 
@@ -2019,6 +2009,8 @@ Permutations:
 168+618=786, 786+157=943, 786+786+157=1729
 ```
 
+====Faktorisasi====
+
 Pada ujung pemetaan muncul angka 594 dimana selisihnya dengan 786 adalah 192. Angka ini merepresentasikan pemisahan kromosom dari 192 - 100 atau 92 ke 46 ke 23 via kelipatan <b><i>1/2</i></b>.
 
 ; XX + XY = 92 = 46 + 46 = (23,23) + (23,23)
@@ -2084,14 +2076,16 @@ Diantara 9® ini, 7®: (3,29,30,31,32,38,42) bisa ''[[Sizing#Definisi|disalin be
 
 Dengan pemetaan ini Anda bisa lihat bahwa pada akhirnya akan muncul turunan dengan formasi kembali ke sistem yaitu <b><i>[[Program#Bagan|Formasi-1729]]</i></b>. Identik seperti halnya regenerasi pada Sistem-DNA.
 
-Sekian.<br>21.11.1441H<br><br>
-'''SALAM Sukses!'''<br>
-'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
-[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+; 1729 = 7 x 13 x 19 = (1 + 6) x (1 + 6 + 6) x (1 + 6 + 6 + 6)
 
 ''<blockquote><b>[[Program#mapping|If you knew the magnificence of 1729 you would have a key to the universe.]]</b></blockquote>''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83333093-06892980-a2c9-11ea-9fa6-cac006391646.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Basis]]
+
+Sekian.<br>21.11.1441H<br><br>
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
 
 ==''Referensi''==
 * [[Hierarchical Model: Clustering of Large Datasets|https://www.slideserve.com/aglaia/hierarchical-model-based-clustering-of-large-datasets-through-fractionation-and-refractionation]]
