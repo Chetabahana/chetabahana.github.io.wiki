@@ -1884,13 +1884,15 @@ Titik ke-3 diagram ada di indek ke-14 yaitu 40. Titik temu dengan yang ke-4 ada 
 
 Sampai disini kita tinggal satu lagi proses yang belum ditetapkan id nya karena bagan dan diagram yang ke-6 dengan id 36 dan 46 sudah saya jelaskan di awal. 
 
-===Eksternal===
-
 Berikutnya saya akan uraikan cara mengambil hasil output dari proses pemetaan baris dan kolom ini sehingga dapat memunculkan [[Mapping#Internal|formasi akhir]] .
 
-Angka² ini berada dalam bagan hexagonal terpusat sehingga perlu kita atur agar didapatkan urutan pemetaan dari "formasi-168" via "formasi-618" ke "formasi-943".
+===Eksternal===
+
+Setiap angka kunci pada ''[[Program#konfigurasi|formasi {3,4,6,6}]]'' akan merefleksikan transformasi "{3,6,9}" via akar digital tiga (3) ke enam (6) dan sembilan (9).
 
 ; 1729 = XX + XY
+
+Angka² ini berada dalam bagan hexagonal terpusat sehingga perlu kita atur agar didapatkan urutan pemetaan dari "formasi-168" via "formasi-618" ke "formasi-943".
 
 ```
 X: 139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
@@ -1909,10 +1911,6 @@ Y: 943
 ------ +
 Y: 1729
 ```
-
-Setiap angka merepresentasikan proses pemetaan antar baris dan kolom pada ''[[Program#konfigurasi|formasi {3,4,6,6}]]'' yang merefleksikan transformasi "{3,6,9}" via akar digital tiga (3) ke enam (6) dan sembilan (9).
-
-[[Directions#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
 
 Untuk menjelaskannya coba sekarang kita buat kotak untuk sumbu X dan Y.
 
@@ -2030,6 +2028,8 @@ Titik ke-4 diagram yaitu 41 berada di indek ke-14. Titik ke-5 ada di angka empat
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png>|https://github.com/chetabahana/route/wiki]]
 
 Maka bagan ke-5 adalah <b><i>id: 45</i></b>. Titik temu ke diagram akhir adalah 45+46 atau 91. Berikut id: 27 pada bagan yang sama² di akar sembilan (9) akan menuju proses terminasi kembali ke satu (1).
+
+[[Directions#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
 
 Sampai tahap ini pemetaan angka² untuk repository dari bagan dan diagram selesai.
 
