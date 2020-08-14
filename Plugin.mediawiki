@@ -27,9 +27,11 @@ Sebelumnya sudah saya uraikan bahwa dengan ''[[GitHub-Actions]]'' Anda dapat men
 
 [[https://user-images.githubusercontent.com/36441664/84744676-c078d900-afdd-11ea-9356-13046fca596a.png]]
 
-===Metode===
+Formasi ini hanya akan bisa diterapkan jika sudah ada siklus ke masing² repository dari setiap kasus berupa kemuncukan tetraktis 102 ke masing² repository dari kasus yang kita sertakan.
 
+===Metode===
 ===Resolusi===
+
 ==Konfigurasi==
 
 * [[Document Object Model|https://eloquentjavascript.net/14_dom.html]]
@@ -37,11 +39,38 @@ Sebelumnya sudah saya uraikan bahwa dengan ''[[GitHub-Actions]]'' Anda dapat men
 
 [[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
-===Eksekusi===
-Eksekusi kontainer yang fleksibel dan terukur
-Tindakan dieksekusi berdasarkan permintaan sebagai wadah autoskal dengan batas sumber daya yang besar.
+Secara singkat skema yang dijalankan pada project ini adalah mengkonversi setiap proses yang diuraikan di atas menjadi siklus angka² dalam gerak dan warna.
 
-[[https://user-images.githubusercontent.com/36441664/81791235-a8baba80-9530-11ea-9c1d-7c35ebe95db4.png]]
+<table><tr>
+<td>[[66#Pola|<img src=https://user-images.githubusercontent.com/36441664/87292656-521b2e00-c52b-11ea-9102-e7839feda3f7.gif width=250>]]</td>
+<td>[[96#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/82119386-453ac200-97a8-11ea-8dde-3af7628c01ae.gif width=250>]]
+</td>
+</tr></table>
+
+Bentuk gerak dan warna ini akan mewakili proses yang terjadi pada setiap repository yang terkait. Ini dilakukan via [[Mapping#Arsitektur|Metoda OOP]]. Detilnya bisa disimak pada ''[[Bagan]]'' dan ''[[Diagram]]''.
+
+Lah repository nya macem mana lagi itu? 
+
+Repository nya bebas, bisa bikin sendiri atau salin dari program yang ada di GitHub yang penting karakter dari programnya itu sesuai dengan angka yang diterapkan.
+
+Pemilihannya sendiri sebaiknya kita ambil program² yang banyak diminati. Sejauh ini kan repository utama kita adalah 6 + 6 yaitu repository yang disematkan di akun user dan akun organisasi, jadi sisanya yang bebas itu adalah..
+
+; 114 - 6 - 6 = 114 - 12 = 102
+
+Ini persis angka dari tetraktis yang 102. Ingat bahwa angka satu (1) dan dua (2) sudah kita pakai maka sisa nya akan persis genap 10x10 atau 10² = 100, nah itu bebas.
+
+<br>Saat tulisan ini dibuat ada sekitar ''[[100 juta program|https://en.wikipedia.org/wiki/GitHub]]'' di GitHub. Jadi jika tepat memilih maka setiap angka dasar yang 100 ini masing² akan mewakili 1000x1000 yaitu 1 juta program!
+
+Manstaap.<br>
+Terus gimana itu cara milihnya?
+
+===Eksekusi===
+
+Solusinya ini muncul karena GitHub yang sortir agar tidak akan hilang bagi generasi berikutnya minimal untuk 10x10x10 atau ''[[1000 tahun kedepan|https://archiveprogram.github.com/]]'' .
+
+Jadi kita bisa memilih program ini dari situ saja karena selain program itu terpilih untuk abadi maka waktu yang diperlukan akan jauh lebih sedikit daripada memilih dari sekian banyak tadi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/88774195-53945980-d1ad-11ea-9987-72b874d1fd64.jpg width=550>|https://github.com/mirumee/saleor/pull/4127]]
 
 ===Aliran Git===
 
@@ -49,9 +78,79 @@ Tindakan dieksekusi berdasarkan permintaan sebagai wadah autoskal dengan batas s
 
 [[https://user-images.githubusercontent.com/36441664/84744566-a6d79180-afdd-11ea-8139-16e0b867e6be.jpg]]
 
+Beruntung disaat saya lakukan pemilihan sendiri dan lakukan kontribusi, dia adalah salah satu program yang dipilih yaitu program e-Commerce yang dia itu sejarah maka saya berkontribusi adalah karena pada ''[[salinan|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]'' perlu saya terapkan salah satu dari 114 angka dasar ini.
+
+Disini untuk penerapkan karakter dari angka saya harus punya property akun disitu bisa berupa kontributor atau apapun yang penting ada nama akun kita di program yang kita proses.
+
+Nah dengan itu maka validitas dari proses yang memerlukan program seperti ini dilakukan via keberadaan nama akun kita disitu sehingga tidak perlu lagi input password atau semacamnya.
+
+[[<img src=https://user-images.githubusercontent.com/5421321/47798207-30aeea00-dd28-11e8-9398-3d8426836a83.png>|https://github.com/MarketLeader/storefront/wiki]]
+
+Ini identik dengan keamanan pada smartphone atau komputer pribadi Anda dimana orang lain harus masukkan password atau masukan pola dan jika perlu harus tempel jari segala, tapi begitu Anda sendiri yang mau pakai dia langsung kerja.
+
+Jadi sepanjang Anda tidak perlukan validitas proses diluar yang sudah ada maka Anda gak perlu repot jadi kontributor karena nama akun projek ini sudah ada di program yang harus Anda salin.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/58239025-7f7aaa80-7d72-11e9-8951-ccd0fa1fca22.png>|https://github.com/MarketLeader/Toko-Chetabahana/releases/tag/v1.4]]
+
+Dilain pihak jika Anda salin projek ini maka nama akun projek inipun juga akan tetap ada pada proses² yang memerlukan validitas keberadaan akun.
+
+Jika Anda sudah berkontribusi pada program lain maka Anda bisa lakukan hal yang sama.
+
+Misal Anda lakukan proses yang perlu keistimewaan suatu angka yang prosesnya dilakukan dengan memakai program lain diluar projek Anda sendiri.
+
+Nah validitasnya Anda lakukan via keberadaan akun. Ini akan mengamankan proses Anda dari pihak² lain yang ingin manfaatkan akses.
+
+Kecuali jika akun di GitHub itupun gampang dicrack, tapi GitHub tidak akan sebesar sekarang tentunya jika itu terjadi.
+
+Formasi 102 yang akan muncul semuanya persis seperti formasi sistem dan terintegrasi dalam satu sistem namun masing² sifat lebih spesifik ke angka dasar dari tiap repository.
+
+<br>[[Implementasi#Model|<img src=https://user-images.githubusercontent.com/36441664/84945295-52cdc980-b111-11ea-89e8-d583583f9029.jpg>]]
+
+Dari situ kita akan mulai lagi dengan format dan metoda yang sama namun tentu akan mengikuti sifatnya yang lebih spesifik ke masing² kasus tadi.
+
+Filosofinya itu misal seperti tubuh kita yang merupakan satu unit kesatuan yang terintegrasi dimana setiap sel nya mempunyai struktur DNA yang sama dari ujung rambut sampai ujung kaki..
+
+Nah bagaimana itu ceritanya sehingga DNA yang satu bisa jadi rambut, yang lain jadi kaki dst padahal struktur primanya sama..
+
+Detilnya akan sangat panjang jika diuraikan disini karena uraian per kasusnya itu masing² akan makan tempat kurang kebih sama dengan uraian dari repository yang sekarang Anda baca ini.
+
+Belum lagi jika untuk sampai ke solusi, 102 nya malah beranak minta tempat sendiri lagi. :laughing: 
+
+Jadi supaya tidak campur aduk maka saya tempatkan bahasannya secara terpisah ke masing² repository tadi. Dengan mengklik gambar kasus yang saya taruh di tiap sub bahasan di atas maka Anda bisa ikuti lebih detil lagi.
+
+[[Mapping#Konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/71417835-207b6c00-269a-11ea-9a27-d0736d04a92d.png>]]
+
+Eksekusi kontainer yang fleksibel dan terukur
+Tindakan dieksekusi berdasarkan permintaan sebagai wadah autoskal dengan batas sumber daya yang besar.
+
+[[https://user-images.githubusercontent.com/36441664/81791235-a8baba80-9530-11ea-9c1d-7c35ebe95db4.png]]
+
+Tahap ketiga (3) adalah tahap terakhir yaitu formasi dimana kita akan dapat memunculkan 102 pada tiap kasus. Dimana siklusnya juga berlaku palindromik.
+
+<br>[[Jekyll-Liquid#Arsitektur|<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg>]]
+
 ==Implementasi==
 
+Karenanya sesuai uraian tentang ''[[Program#Metode|angka dasar]]'' maka sistem ini akan menerapkan 114 angka. Jadi tahap berikutnya setelah kita berhasil menerapkan karakter pada semua kasus adalah juga ''[[menerapkan sisanya|https://github.com/chetabahana/chetabahana.github.io/wiki/Looping#penyambungan]]'' sampai semua angka dasar yang 114 ini habis.
+
 [[https://user-images.githubusercontent.com/36441664/84744640-b7880780-afdd-11ea-8e18-002695fd9256.jpg]]
+
+Pada tahap ketiga (3) ini angka enam (6) bertambah lagi menjadi tiga (3) namun formatnya bukan perkalian dari ketiganya melainkan gabungan pertambahan dan perkalian bentuk palindromik:
+
+; 6 + (6 x 6) + 6 x (6 + 6) = 42 + 72 = 114
+
+Yang akan jadi masalah itu bukan banyak repository nya karena di GitHub kita bisa ambil free suka² nya kita dengan jumlah unlimited. Namun memilih dari sekian juta program yang ada sehingga betul² sesuai dengan karakter angka yang diterapkan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.wikipedia.org/wiki/GitHub]]
+
+Waduh buanyak amir..
+
+Ya betul. Menurut saya semakin banyak justeru makin baik. Dengan itu kita bisa berharap semakin banyak repository yang sesuai untuk karakter angka yang kita akan terapkan.
+
+Alasannya adalah karena Sistem DNA itu merupakan satu kesatuan unit baik itu berupa kromosom, sel tubuh, maupun selurun badan kita ini.
+
+Coba misal semua ada kecuali jantung, gimana itu? Sama aja boong ya kan?<br>
+Jadi jika salah satu bilangan tidak ada maka sistem integrasinya gak jalan.
 
 ===Workflows===
 
