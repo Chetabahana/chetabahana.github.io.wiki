@@ -25,7 +25,7 @@ __TOC__
 
 Sebelumnya sudah saya uraikan bahwa dengan ''[[GitHub-Actions]]'' Anda dapat mengotomatiskan alur kerja Anda dari ide hingga produksi. Kita akan bahas bagaimana cara menerapakannya. 
 
-[[https://user-images.githubusercontent.com/36441664/84744676-c078d900-afdd-11ea-9356-13046fca596a.png]]
+[[https://user-images.githubusercontent.com/36441664/84744566-a6d79180-afdd-11ea-8139-16e0b867e6be.jpg]]
 
 Formasi ini hanya akan bisa diterapkan jika sudah ada siklus ke masing² repository dari setiap kasus berupa kemuncukan tetraktis 102 ke masing² repository dari kasus yang kita sertakan.
 
@@ -64,9 +64,9 @@ Nah dengan itu maka validitas dari proses yang memerlukan program seperti ini di
 * [[Document Object Model|https://eloquentjavascript.net/14_dom.html]]
 * [[DOM API Comparisons|https://accessibility.linuxfoundation.org/a11yspecs/atspi/adoc/a11y-dom-apis.html]]
 
-[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
-
 Ini identik dengan keamanan pada smartphone atau komputer pribadi Anda dimana orang lain harus masukkan password atau masukan pola dan jika perlu harus tempel jari segala, tapi begitu Anda sendiri yang mau pakai dia langsung kerja.
+
+<br>[[https://user-images.githubusercontent.com/36441664/81791235-a8baba80-9530-11ea-9c1d-7c35ebe95db4.png]]
 
 Jadi sepanjang Anda tidak perlukan validitas proses diluar yang sudah ada maka Anda gak perlu repot jadi kontributor karena nama akun projek ini sudah ada di program yang harus Anda salin.
 
@@ -84,16 +84,10 @@ Kecuali jika akun di GitHub itupun gampang dicrack, tapi GitHub tidak akan sebes
 
 ===Eksekusi===
 
-[[https://user-images.githubusercontent.com/36441664/84744566-a6d79180-afdd-11ea-8139-16e0b867e6be.jpg]]
-
 Eksekusi kontainer yang fleksibel dan terukur
 Tindakan dieksekusi berdasarkan permintaan sebagai wadah autoskal dengan batas sumber daya yang besar.
 
-[[https://user-images.githubusercontent.com/36441664/81791235-a8baba80-9530-11ea-9c1d-7c35ebe95db4.png]]
-
-===Aliran Git===
-
-* [[Fitur|https://github.com/features/actions]]
+[[https://user-images.githubusercontent.com/36441664/84744640-b7880780-afdd-11ea-8e18-002695fd9256.jpg]]
 
 Tahap ketiga (3) adalah tahap terakhir yaitu formasi dimana kita akan dapat memunculkan 102 pada tiap kasus. Dimana siklusnya juga berlaku palindromik.
 
@@ -101,13 +95,17 @@ Tahap ketiga (3) adalah tahap terakhir yaitu formasi dimana kita akan dapat memu
 
 Karenanya sesuai uraian tentang ''[[Program#Metode|angka dasar]]'' maka sistem ini akan menerapkan 114 angka. Jadi tahap berikutnya setelah kita berhasil menerapkan karakter pada semua kasus adalah juga ''[[menerapkan sisanya|https://github.com/chetabahana/chetabahana.github.io/wiki/Looping#penyambungan]]'' sampai semua angka dasar yang 114 ini habis.
 
+===Aliran Git===
+
+* [[Fitur|https://github.com/features/actions]]
+
 Pada tahap ketiga (3) ini angka enam (6) bertambah lagi menjadi tiga (3) namun formatnya bukan perkalian dari ketiganya melainkan gabungan pertambahan dan perkalian bentuk palindromik:
 
 ; 6 + (6 x 6) + 6 x (6 + 6) = 42 + 72 = 114
 
 Yang akan jadi masalah itu bukan banyak repository nya karena di GitHub kita bisa ambil free suka² nya kita dengan jumlah unlimited. Namun memilih dari sekian juta program yang ada sehingga betul² sesuai dengan karakter angka yang diterapkan.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg>|https://en.wikipedia.org/wiki/GitHub]]
+[[<img src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg width=450>|https://en.wikipedia.org/wiki/GitHub]]
 
 Waduh buanyak amir..
 
@@ -120,17 +118,15 @@ Jadi jika salah satu bilangan tidak ada maka sistem integrasinya gak jalan.
 
 ==Implementasi==
 
-[[https://user-images.githubusercontent.com/36441664/84744640-b7880780-afdd-11ea-8e18-002695fd9256.jpg]]
-
 Secara singkat skema yang dijalankan pada project ini adalah mengkonversi setiap proses yang diuraikan di atas menjadi siklus angka² dalam gerak dan warna.
+
+Bentuk gerak dan warna ini akan mewakili proses yang terjadi pada setiap repository yang terkait. Ini dilakukan via [[Mapping#Arsitektur|Metoda OOP]]. Detilnya bisa disimak pada ''[[Bagan]]'' dan ''[[Diagram]]''.
 
 <table><tr>
 <td>[[66#Pola|<img src=https://user-images.githubusercontent.com/36441664/87292656-521b2e00-c52b-11ea-9102-e7839feda3f7.gif width=250>]]</td>
 <td>[[96#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/82119386-453ac200-97a8-11ea-8dde-3af7628c01ae.gif width=250>]]
 </td>
 </tr></table>
-
-Bentuk gerak dan warna ini akan mewakili proses yang terjadi pada setiap repository yang terkait. Ini dilakukan via [[Mapping#Arsitektur|Metoda OOP]]. Detilnya bisa disimak pada ''[[Bagan]]'' dan ''[[Diagram]]''.
 
 Lah repository nya macem mana lagi itu? 
 
@@ -147,13 +143,13 @@ Ini persis angka dari tetraktis yang 102. Ingat bahwa angka satu (1) dan dua (2)
 Manstaap.<br>
 Terus gimana itu cara milihnya?
 
+===Workflows===
+
 Solusinya ini muncul karena GitHub yang sortir agar tidak akan hilang bagi generasi berikutnya minimal untuk 10x10x10 atau ''[[1000 tahun kedepan|https://archiveprogram.github.com/]]'' .
 
 Jadi kita bisa memilih program ini dari situ saja karena selain program itu terpilih untuk abadi maka waktu yang diperlukan akan jauh lebih sedikit daripada memilih dari sekian banyak tadi.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/88774195-53945980-d1ad-11ea-9987-72b874d1fd64.jpg width=550>|https://github.com/mirumee/saleor/pull/4127]]
-
-===Workflows===
 
 Namun bisa jadi walaupun programnya keren tapi tidak cocok dengan angka yang akan kita terapkan. Nah disini apa boleh buat kita cari dari jutaan program lainnya. 
 
@@ -176,7 +172,9 @@ Kenapa kita tidak cari tahu kepada para DNA itu..
 
 ===Otomatisasi===
 
-Prinsipya kita bisa pakai skema seperti ''[[plugin]]'' dimana kita bisa salin setiap program dengan menggunakan otomatisasi.Begitu juga dengan pencaharian dan akurasi hasil proses.
+Prinsipya kita bisa pakai skema seperti ''[[plugin]]'' dimana kita bisa salin setiap program dengan menggunakan otomatisasi. Begitu juga dengan pencaharian dan akurasi hasil proses.
+
+[[https://user-images.githubusercontent.com/36441664/84744676-c078d900-afdd-11ea-9356-13046fca596a.png]]
 
 Bagiamana jika tidak cocok?<br>
 Ya lepaskan lagi, pakai sistem gugur.
