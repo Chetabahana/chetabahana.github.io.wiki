@@ -56,6 +56,8 @@ Tindakan dieksekusi berdasarkan permintaan sebagai wadah autoskal dengan batas s
 ===Workflows===
 ===Otomatisasi===
 
+Namun bisa jadi walaupun programnya keren tapi tidak cocok dengan angka yang akan kita terapkan. Nah disini apa boleh buat kita cari dari jutaan program lainnya. 
+
 Anda mungkin berpikir saya mengada²..
 
 Tapi kita disini bicara soal Sistem DNA:
@@ -70,11 +72,18 @@ Semua itu ada ''[[Skema#Desain|skemanya]]''..<br>Masalahnya kan cuma satu.
 Yaitu kita tidak tahu bagaimana caranya.. Ya kan?<br>
 Kenapa kita tidak cari tahu kepada para DNA itu.. 
 
-Prinsipya alur kerja yang kuat untuk menambah biaya repo Anda. Alur kerja ini dapat dipicu oleh peristiwa platform GitHub (mis. Push, masalah, rilis) dan dapat menjalankan serangkaian tindakan serial atau paralel sebagai respons.
+Prinsipya kita bisa pakai skema seperti ''[[plugin]]'' dimana kita bisa salin setiap program dengan menggunakan otomatisasi pencaharian dan akurasi hasil proses.
+
+Bagiamana jika tidak cocok?<br>
+Ya lepaskan lagi. 
+
+Kita bisa pakai sistem gugur. Tidak perlu repot catat repository mana yang sudah gugur supaya tidak mengulangi pemyalinan repository yang sama. Semua tercatat di aliran data di GitHub.
+
+Alur kerja yang kuat untuk menambah kualitas repo Anda. Alur kerja ini dapat dipicu oleh peristiwa platform GitHub (mis. Push, masalah, rilis) dan dapat menjalankan serangkaian tindakan serial atau paralel sebagai respons.
 
 Gabungkan dan konfigurasikan tindakan untuk layanan yang Anda kenal dan cintai yang dibuat dan dikelola oleh komunitas.
 
-Ingin menjelajah dari jalan yang belum terpikul?
+Ingin menjelajah dari jalan yang belum Anda pahami?
 
 Tindakan dapat ditulis dalam bahasa apa pun menggunakan jutaan pustaka Sumber Terbuka yang tersedia di GitHub dan dapat berinteraksi dengan ''[[API-v4|API Lengkap]]'' dan ''[[API-v3|API Publik]]''.
 
