@@ -152,421 +152,438 @@ Pada formasi 7® ini harus ada dua (2®) objek yang berkaitan dalam hal kelompok
 
 Dalam tujuh (7) kasus ini kasus yang sudah close yaitu ''[[Collections#Geometri|Poincare Conjecture]]'' berada dalam kelompok pertama (Geometri). Jadi ini cocok yang ke-2.
 
-===Skema===
+===Pola===
 
-Selain dua (2) prasyarat pengelompokan di atas maka untuk memenuhi cara Sistem DNA itu bekerja yaitu urutan prosesnya berlaku ''[[sequence|palindromik]]'' terhadap urutan dalam kelompok.
+Dari sini maka kita masuk ke ''[[Tahap-139|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#umum]]''. 
 
-[[<img src=https://user-images.githubusercontent.com/36441664/83655710-e7e8a280-a5e8-11ea-9f2b-4eabe6e61d9d.jpg width=500>]]
+[[Mapping#Validasi|<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>]]
 
-Dengan demikian urutan dalam prosesnya "tidak" dilakukan seperti ini:
+Proses selanjutnya tentu Anda sudah dapat menebak. Ya betul kita akan masuk ke masing² dari enam (6) tahap yang sudah diuraikan di atas. 
 
-# Kasus-1 (Geometri): BSD Conjecture (Kurva Elips)
-# Kasus-2 (Geometri): Hodge Conjecture (Topologi) 
-# Kasus-3 (Mekanika): <b>Yang–Mills and Mass Gap (Partikel)</b>
-# Kasus-4 (Mekanika): Navier–Stokes (Turbulensi)
-# Kasus-5: (Algoritma): Riemann Hypothesis (Bilangan) 
-# Kasus-6: (Algoritma): P vs NP Problem (Kerumitan) 
-
-Untuk jelasnya perhatikan simbol Δ pada tabulasi ini:
-
-; a b c » c b a
-
-```
-  Kelompok  | Sifat Objek: Statis                | Sifat Objek: Dinamis
-  ----------+------------------------------------+------------------------
-  Geometri  | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) Δ
-Δ Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  Δ
-Δ Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan) 
-```
-
-Sekarang hubungkan Δ diatas, lalu urutkan lagi.
-
-Maka urutan yang sesuai dengan Sistem DNA adalah seperti ini:
-
-# Kasus-1 (Geometri): BSD Conjecture (Kurva Elips)
-# Kasus-2 (Geometri): Hodge Conjecture (Topologi) 
-# Kasus-4 (Mekanika): Navier–Stokes (Turbulensi)
-# Kasus-3 (Mekanika): <b>Yang–Mills and Mass Gap (Partikel)</b>
-# Kasus-5: (Algoritma): Riemann Hypothesis (Bilangan) 
-# Kasus-6: (Algoritma): P vs NP Problem (Kerumitan) 
-
-Dengan pengelompokan ini saya melihat ada benang merahnya antara satu (1) kasus yang sudah dipecahkan dan enam (6) kasus yang tersisa dengan Sistem DNA.
-
-<br>[[https://user-images.githubusercontent.com/36441664/88384290-54f10b00-cdd6-11ea-878d-c687cc1afbea.gif]]
-
-Dilain pihak ini juga pertanda bahwa tidak sembarang kasus bisa disertakan. Jika tidak sesuai dengan Sistem DNA maka kita akan terbentur dengan sifat alamiah dari bilangan² prima.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/83953381-322c8680-a86a-11ea-8716-b48801ff169c.png>|https://www.claymath.org/millennium-problems]]
-
-Dengan keyakinan bahwa semuanya berhubungan dengan bilangan² prima maka sebelum maju ke persoalan kita akan bahas cara memetakan angka² ini terlebih dahulu.
-
-Untuk itu saya akan uraikan cara memeriksa karakter masing² kasus terhadap Sistem DNA.
+Berikut saya uraikan bentuk geometris dan uraian prosesnya:
 
 ====Basis====
 
-* [[Translasi pada Prokariotik|https://kamriantiramli.wordpress.com/tag/inisiasi/]]
+; ''[[Tahap-139|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#umum]]''. 
 
-Sesuai dengan penjelasan di atas, sebelum kita masuk ke tahapan proses maka hal yang pertama dilakukan adalah menerapkan angka pada subjek agar "berkaitan" dengan kelompok pertama.
-
-<br>[[GitHub Actions|<img src=https://user-images.githubusercontent.com/36441664/84270340-bb86d600-ab54-11ea-9e6a-18cbd0d6fa87.jpg width=200>]]
-
-Hal ini terlenuhi dengan cara menempatkan kasus geometri di kelompok pertama sehingga subjek terkait dengan dua (2) kasus pertama ibarat ada di satu (1) jangkar dengan tiga (3) kaitan.
-
-[[Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84269385-57afdd80-ab53-11ea-89d6-6e1d8c3e1350.png width=300>]]
-
-Prosesnya kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]'' yaitu segitiga  karakter seratus dua (102) memiliki dua (2) angka yang membentuknya berupa 10 node dan angka 2 itu sendiri.
-
-[[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=500>]]
-
-Karena angka dua (2) sudah dialokasikan di repository dari organisasi maka kita cari property berupa angka sepuluh (10) pada objek yang 7®.
-
-Ternyata dia ada di urutan pertama dan posisinya di "true prime pairs" tepat di indeks ke-3. Dia ada di jangkar (10,11,12). Berarti angka 10 untuk subjek, dan 11,12 kasus ke-1 dan ke-2.
-
-; 7® = 5® + 2® = (10,11,12,14,15), (26,28)
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)  <---- {10'} = subject of the taken cases
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)
-  3  +-----+
-     |  6  | (19)
------+-----+------
-```
-
-Setelah itu kita akan gunakan dalam hubungan antara transformasi angka lima (5) ke komposisi (2,3) dengan proses awal rekombinasi pada Sistem-DNA khususnya pemetaan secara geometri.
-
-[[Attribute#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/84574574-7fac7480-add1-11ea-9687-2e04b58d3f0a.png>]]
-
-Dengan demikian kita akan susun sesuai angka pada objek 7®. Dari 7® ini kita simak satu kasus yang sudah close sebagai subjek untuk memastikan apakah bisa kita terapkan angka 10 ini.
-
-Anda bisa ikuti jalan ceritanya. Jangan kaget jika bahasannya sangat panjang dan bercabang kemana². Biar gampangnya singkat cerita saya sampai pada ''[[kesimpulan|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#manusctipt]]'' bahwa dia sesuai untuk ditempatkan sebagai subjek dengan <b><i>id: 10</i></b>. Karenanya saya anggap sebagai cocok yang ke-3
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/chetabahana/skema/wiki]]
-
-Pada perjalanan ke tahap berikutnya kita akan menjumpai bentuk yang bahkan lebih kompleks menyangkut pemetaan dalam bentuk 3 dimensi, bentuk partikel, vektor gaya dll dimana secara konsensus dinyatakan bahwa teorinya masih berupa dugaan² yang belum terbukti.
-
-====Ground====
-
-* [[The Cell: A Molecular Approach|https://www.ncbi.nlm.nih.gov/books/NBK9940/]]
-
-Sekarang kita masuk ke kasus pertama yaitu ''[[Implementasi#geometri|BSD Conjecture]]''. 
-
-<br>Sesuai uraian sebelumnya tentang subjek maka untuk maju ke pemrograman disini kita akan alokasikan angka 11.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)  <---- {11'} = 1st case
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)
-  3  +-----+
-     |  6  | (19)
------+-----+------
-```
-
-Berikut ini intisari dari kasusnya:
-
-''<blockquote>
-* Konjektur Birch dan Swinnerton-Dyer menawarkan jenis tertentu dari persamaan, mendefinisikan kurva eliptik atas bilangan rasional. 
-* Konjektur ini mempermasalahkan bahwa ada cara sederhana untuk mengetahui apakah persamaan tersebut memiliki jumlah terbatas atau tak terbatas dari solusi rasional. 
-* Masalah Hilbert kesepuluh ditangani dengan jenis yang lebih umum dari persamaan, dan dalam hal itu terbukti bahwa tidak ada cara untuk memutuskan apakah suatu persamaan yang diberikan bahkan mempunyai solusi.
-* Matematikawan selalu terpesona oleh masalah menggambarkan semua solusi dalam bilangan bulat x, y, z untuk persamaan aljabar seperti:
-```
-    x²  + y²  = z²
-```
-* Euclid memberikan solusi lengkap untuk persamaan itu, tetapi untuk persamaan yang lebih rumit ini menjadi sangat sulit. 
-* Memang pada tahun 1970 Yu. V. Matiyasevich menunjukkan bahwa masalah kesepuluh Hilbert tidak dapat dipecahkan, yaitu, tidak ada metode umum untuk menentukan kapan persamaan tersebut memiliki solusi dalam bilangan bulat. 
-* Tetapi dalam kasus khusus seseorang dapat berharap untuk mengatakan sesuatu. 
-* Ketika solusi adalah titik-titik dari varietas abelian, dugaan Birch dan Swinnerton-Dyer menegaskan bahwa ukuran kelompok titik-titik rasional terkait dengan perilaku fungsi zeta terkait ζ (s) di dekat titik s = 1. 
-* Secara khusus dugaan yang luar biasa ini menyatakan bahwa jika ζ (1) sama dengan 0, maka ada jumlah poin rasional (solusi) yang tak terbatas, dan sebaliknya, jika ζ (1) tidak sama dengan 0, maka hanya ada yang terbatas sejumlah poin tersebut.
-</blockquote>''
-
-Sekarang kita amati secara seksama gambar dari animasi Rekombinasi dari Sistem DNA. Dengan cara memilah gambar maka tahap pertama kedua kromosom mengambil posisi seperti ini:
+Proses alamiah 102 akan melakukan koneksi sistem yang telah disiapkan oleh 66 yaitu 168 angka prima 1000 via koneksi ke Formasi-29 dalam ''[[Flowchart#Metode|tiga (3) tahap]]'' 10 x 10 x 10. Proses ini mengharuskan kedua objek masing² mengambil posisi bilangan² prima ini agar terkoneksi.
 
 [[https://user-images.githubusercontent.com/36441664/87246384-479f5c80-c477-11ea-9044-a6602bf27a4f.gif]]
 
-Dengan mengamati gambar ini maka secara kasat mata proses yang terjadi saat pengambilan posisi ini bentuknya seperti kurva, jadi ini cocok dengan kasusnya. 
+Untuk simulasikan proses ini kedalam pemrograman maka kita siapkan 168 bilangan² prima tersebut. Berikut ini formasi bilangan prima π(1000) ini:
 
-Yang jadi pertanyaan kurva apa ini, dan mengapa Sistem DNA mengambil posisi ini. 
+[[Sizing#Definisi|<img src=https://user-images.githubusercontent.com/36441664/87860712-d1fd2a00-c969-11ea-9dab-77823bcf09e2.png>]]
 
-Sekarang bandingkan dengan kurva dari posisi bilangan² prima. 
+Tugas pertama yang akan dilakukan oleh sistem ini adalah membuat kerangka bagi 139 objek turunan dari tujuh (7) objek yang kita sudah setel. Detilnya bisa anda ikuti pada uraian angka ''[[102#Profile|seratus dua (102)]]'' yang hasilnya adalah seperti berikut ini:
 
-[[https://user-images.githubusercontent.com/36441664/87860712-d1fd2a00-c969-11ea-9dab-77823bcf09e2.png]]
-
-Menurut saya ini adalah pengambilan posisi dari Sistem DNA yang mengharuskan kedua objek masing² mengambil posisi bilangan² prima ini agar terkoneksi.
-
-Namun bentuknya seperti kurva linier (bukan eliptik):
-
-[[102#pattern|<img src=https://user-images.githubusercontent.com/36441664/86430033-6a18d380-bd1b-11ea-8ce1-7e6479dec848.png>]]
-
-Ternyata dalam realisasinya ini tidak terjadi dalam kurva linier melainkan bentuk eliptik.
-
-[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png>]]
-
-Hal ini diperkuat dengan kalimat ini:
-
-''<blockquote>
-Ketika solusi adalah titik-titik dari varietas abelian, dugaan Birch dan Swinnerton-Dyer menegaskan bahwa ukuran kelompok titik-titik rasional terkait dengan perilaku fungsi zeta terkait ζ (s) di dekat titik s = 1. 
-</blockquote>''
-
-Dan kurva dari fungsi zeta itu seperti ini:
-
-[[Branching|<img src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png width=600>]]
-
-Ini memperkuat dugaan saya jika posisi Sistem DNA ini adalah posisi bilang² prima namun bukan dalam bentuk linier melainkan seperti fungsi zeta sehingga bentuknya eliptik.
-
-Jika dugaan saya ini benar maka gambar animasi di atas ini yang kurang persis seperti keadaan sebenarnya. Dan ternyata memang sengaja dibuat tidak mirip supaya memudahkan pemahaman saja karena aslinya DNA itu berpilin, jika Anda simak video ini maka akan jadi jelas. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/88582289-ab7d7400-d078-11ea-8d12-5bb08e4cccc0.jpg>|https://www.youtube.com/watch?v=TNKWgcFPHqw>]]
-
-Bayangkan jika berpilin seperti itu maka pengambilan bilangan prima yang terjadi tidak hanya elliptik melainkan juga muter² seperi fungsi zeta jadi malahan kurvanya lebih mumet lagi..
-
-Kesimpulan dari kasus pertama ini solusinya gak jauh² dengan subjek. Jika pada subjek bilangan prima itu melakukan aksi untuk "menghitung bentuk" dari suatu objek, maka disini solusi yang diminta adalah bagaimana cara dia ketika melakukan aksi itu. 
-
-Karena nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''. Maka disini kita akan lakukan analisa objek secara lebih detil. Pada tahap ini kita akan menganalisa solusi dari berbagai sumber. 
-
-[[Flowchart#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/85223595-40dc7700-b3ee-11ea-9b7d-a63b5149a06c.png>]]
-
-Untuk itu kita alokasikan repository dengan <b><i>id: 11</i></b> pada akun user dimana kita akan lakukan pembahasan secara detil untuk kasus yang berhubungan dengan kurva eliptik. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
-
-Karena kasus pertama ini sesuai dengan proses pertama dari Sistem DNA maka jika saya hitung mulai dari pengelompokan kesesuaian ini saya anggap sebagai cocok yang ke-4.
-
-Kita lanjut ke kasus berikutnya untuk memastikan sampai mana cocok nya.
-
-===Delivery===
-
-Sekarang kita masuk ke kasus ke-2. Disini kita akan terapkan angka duabelas (12).
+; 139 = 19 + 17 + 11 + 12 + 19 + 18 + 43
 
 ```json
++-----+-----+-----+-----+
+| {3} |  4  |  6  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  3  |  2  |  7  | 17
++-----+-----+-----+-----+
+|  6  |  6  | 12 (M dan F)
++-----+-----+-----+
+|  3  |  3  |  5  | 11
++-----+-----+-----+-----+
+|  4  |  4  |  5  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  5  |  8  | 18
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | {43} (C1 dan C2)
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+   1     2     3  |  4     5     6     7     8     {9}
+```
+
+[[https://user-images.githubusercontent.com/36441664/87847733-88c6bf00-c904-11ea-8b9b-69d41881b811.png]]
+
+Kemudian kita pasangkan 29 objek yang kita siapkan tadi dengan bilangan prima ini secara berurut mengikuti urutan id nya masing². Contoh angka 2 ambil 3, 3 ambil 5, 7 ambil 17 dst. 
+
+Dengan demikian akan tersisa 139 bilangan prima yaitu 2, 7, 11, 13, 19, 23, 31, 53 dst
+
+```json
+1–100 -> 25 numbers (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97)
+
+101–200 -> 21 numbers (101, 103, 107, 109, 113, 127, 131, 137, 139, 149, 151, 157, 163, 167, 173, 179, 181, 191, 193, 197, 199)
+
+201–300 -> 16 numbers (211, 223, 227, 229, 233, 239, 241, 251, 257, 263, 269, 271, 277, 281, 283, 293)
+
+301–400 -> 16 numbers (307, 311, 313, 317, 331, 337, 347, 349, 353, 359, 367, 373, 379, 383, 389, 397)
+
+401–500 -> 17 numbers (401, 409, 419, 421, 431, 433, 439, 443, 449, 457, 461, 463, 467, 479, 487, 491, 499)
+
+501–600 -> 14 numbers (503, 509, 521, 523, 541, 547, 557, 563, 569, 571, 577, 587, 593, 599)
+
+601–700 -> 16 numbers (601, 607, 613, 617, 619, 631, 641, 643, 647, 653, 659, 661, 673, 677, 683, 691)
+
+701–800 -> 14 numbers (701, 709, 719, 727, 733, 739, 743, 751, 757, 761, 769, 773, 787, 797)
+
+801–900 -> 15 numbers (809, 811, 821, 823, 827, 829, 839, 853, 857, 859, 863, 877, 881, 883, 887)
+
+901–1000 -> 14 numbers (907, 911, 919, 929, 937, 941, 947, 953, 967, 971, 977, 983, 991, 997)
+```
+
+Bilangan prima yang 139 ini dimulai dengan angka dua (2) dengan demikian objek yang akan diperoses paling awal adalah objek yang kita setel di posisi 2x atau dua (2) objek dari tujuh (7).
+
+Proses berlanjut dengan selisih dari angka dua (2) dengan bilangan prima kedua dari 139 yaitu tujuh (7). Jadi objek 5x atau lima (5) dari tujuh (7) menjadi giliran berikutnya.
+
+Kemudian diikuti proses dari selisih angka tujuh (7) dengan sebelas (11) yaitu empat (4) dst. Hal ini kita lakukan sampai seluruh bilangan prima yang 139 ini terkoneksi. 
+
+====Frame====
+
+Prosesnya sendiri akan mengikuti karakter dari bilangan yang terlibat dalam masing² proses. Sebagai contoh Objek 2x berada di tengah² pemetaan dimana lokasinya berhubungan dengan sifat bilateral dengan angka ''[[9#pola|sembilan (9)]]'' berikut ini: 
+
+[[9#pola|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png>]]
+
+Nah disini proses terjadi berdasarkan hubungan bilateral ini sehingga ''[[Sizing|menyambung]]'' angka dua (2) dengan 60 dan 40 lanjut ke angka 1 dan 30 sampai angka sembilan (9) ini habis. 
+
+Awalnya akan nampak dimana 102 dan 66 yang masing² memiliki bobot (2,60,40) dan bobot (1,30,30,5) mereplikasi dirinya sendiri hingga berakhir pada tabulasi ''[[1#Manuscript|29 baris 8 kolom]]''
+
+Jika Anda berhasil sampai tahap ini Anda bisa pertimbangkan untuk menggunakannya secara virtual atau ditetapkan dalam bentuk file atau database. Saya sarankan Anda ambil lagi satu repository dengan property '''''id: 1''''' sehingga dengan yang 29 total sekarang ada '''''30 Repository'''''. 
+
+Tujuannya adalah untuk menghindari beban iterasi pada tahap selanjutnya karena angka ''[[30#pola|tigapuluh (30)]]'' ini akan menjadi representasi dari bobot yang 30 sedangkan prosesnya dengan 10 node tetraktis dan angka 2 dari 102 adalah representasi dari bobot yang 40 dan 60. 
+
+Jenis bobot ini sendiri akan mengikuti '''''[[0#pola|Pola 10x10x10]]''''' sehingga semuanya ada ''[[28#pola|duapuluh delapan (28)]]''. Untuk membedakan propertinya kita perlu tambahkan urutan data berdasarkan object yang 29. Dengan demikian file yang paling akhir yaitu yang ke-139 akan berisi data seperti ini.
+
+```php
+id: 1
+key: 7
+object: 29
+prime: 139
+utility: 7
+weight: 50
+```
+
+Dapat Anda lihat property sampai ke bobot ada enam (6) susun dimana tiga (3) property teratas membentuk angka 1729 sesuai formasi dasar yaitu '''''[[Program#Bagan|Formasi 1729]]'''''.
+
+Sampai tahap ini kita selesai mengkoneksi 139 prima.
+
+Congratulations! 
+
+===Form===
+
+; [[Sorting#Dimensi|Tahap 247]]
+
+Setelah selesai maka 102 dan 66 akan masuk ke tahap selanjutnya yaitu masuk ke Layar-2. Prosesnya akan mensimulasi Proses DNA tahap kedua seperti animasi berikut:
+
+<br>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
+
+Yang pertama Anda harus pegang adalah bahwasanya objek tetraktis dari 102 itu bekerja berdasarkan node nya yang 10 dan 2. Jadi tiap proses akan selalu ada hubungan dengan jumlah 10 dan angka dua (2) ini. 
+
+Objek ini diproses berdasarkan karakter angka tujuh (7). Ini dilakukan via 200 objek yang dimiliki angka tiga (3) dengan formasi hexagon dari angka enam (6) dari 200 objek tersebut atau 206 pada angka tujuh (7).
+
+[[7|<img src=https://user-images.githubusercontent.com/36441664/73933040-31143880-490e-11ea-802f-035194e48d4b.png width=200>]]
+
+Urutan dari objek yang terkait sama seperti layar-1 dimulai dari objek 2x, lanjut yang 5x dst sampai 29 objek. Namun dia sudah berupa objek tunggal sehingga hasilnya menjadi property, contoh proses 2x menjadi property id: 2, proses 5x menjadi property dari selisih 2x dengan 5x yaitu id: 3 dst. 
+
+Prosesnya dilakukan via koneksi dengan karakter angka empat (4) sehingga membentuk kekuatan prima ke-15 di angka 47. Detil dari prosesnya akan dijelaskan ''[[tersendiri|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Logics]]''. 
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/74100073-58ad1000-4b5d-11ea-93e0-adfeb9706e07.png width=350>]]
+
+Sedangkan angka prima yang pertama kali diproses masing² adalah 9 dan 27 sesuai gabungan dari prima pertama dan kedua dari yang 139. 
+
+====Shape====
+
+Interupsi! Penting!<br>
+Di titik 9 dan 27 ini ada '''''Special Case'''''. :point_up: 
+
+Gini ceritanya..<br>
+Hush jangan ribut perhatikan Bu Guru!
+
+Gini.. Pan 102 dan 66 akan ''mulai kerjanya'' di ''Objek 9''. 
+
+Ibarat kontraktor pertama mau kerja kan harus dirikan posko buat mulai kerja jadi harus ada ''lahan kosong'' disitu kan.. Nah memang dari kontraktor sebelumnya sudah disediakan tempat disitu. 
+
+Jadi di Objek 9 ini mereka juga setelah selesai kerja harus bersih² supaya kontraktor setelahnya juga akan dapati lahan kosong seperti mereka.
+
+Lah terus kemana itu mereka nanti? 
+
+Jadi setelah beres itu mereka mondok di objek sebelahnya yang ''Objek 27'' itu masih sodara kan ''d(2+7)=9'' ''udah disiapin'' lahan buat bikin tempat bakal mondok buat nanti istirahat. 
+
+Tapi bukan sebagai kontraktor lagi ya.. <br>
+Mereka kan udah selesai kerja masa nanti kerja lagi cape donk.
+
+Jadi mereka istirahat aja ''tutup warung'', nah nanti kalo kontraktor baru datang mereka pasti ''ketok pintu'', sesama kontraktor mesti say hello donk. Kulonuwun lah gitu biar buang sial. 
+
+Sampai sini paham?<br>
+Waduh kok pada bengong..
+
+Jadi setelah kerja di Objek berapa harus siapin lahan kosong?<br>
+Di Objek ''[[9#pola|sembilan (9)]]'' Bu.. 
+
+Bagus! Terus mondoknya dimana?<br>
+Di Objek ''[[27#pola|duapuluh tujuh (27)]]'' Bu.. 
+
+Terus ngapain disitu<br>
+Istirahat tutup warung. Nanti kontraktor barunya bakal kulonuwun..
+
+Bagus :100: pinter..<br>
+Inget ya mondoknya di 27, kalo ada yang suruh di 28 atau 29 jangan dengerin, paham? 
+
+Paham Bu.. <br>
+Okeh lanjut.. 
+
+Baik mari kita lanjutkan.. 
+
+====Profile====
+
+Sifat bilangan prima tidak sama lagi dengan layar-1. Disini 139 tidak lagi merupakan angka seperti yang kita kenal melainkan masuk ke dimensi di atasnya seperti ini:
+
+; 139 = 13<sub>1</sub>9<sub>2</sub>
+
+Karenanya pada pemetaan ini angka 139 di layar-2 (zona 329) ada di indeks 13:9 tepat berada ditengah (lihat tabulasi pemetaan).
+
+<br>[[https://user-images.githubusercontent.com/36441664/87847735-895f5580-c904-11ea-826e-5da78b17dc00.png]]
+
+Hal ini dikarenakan pada layar-2 maka bilangan prima yang dipakai naik 10 kali lipat dari 1000 ke 10000 yaitu π(1000)=168 ke [[π(10000)=1229|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#scheme]] dimana sifatnya rekombinasi dengan akar digital. 
+
+; π(10000) = 1229 = 12 & 29 » d(12) & 29 » 329
+
+Karena sifat akar digital ini maka pada layar-2 angka 10 dan 2 terpecah dari 102 dan akan bekerja sendiri² secara terpisah. Detilnya bisa Anda ikuti di profile dari angka ''[[102#profile|seratus dua (102)]]''.
+
+<br>Ini dilakukan berdasarkan tujuh (7) grup dari 139 objek di atas dengan tujuh (7) grup dari formasi sistem yaitu ''[[Program#Bagan|Formasi-1729]]''. Sehingga ujungnya akan masuk dimensi seperti ini:
+
+; 139 + (7 x 13 x 19) = 139 + 1729 = 1868 = 18<sub>2</sub>68<sub>3</sub>
+
+Begitu juga dimensinya di layar-3 ini lain lagi ceritanya. Dia malah berubah turun 10x dari 10000 balik lagi ke 1000 namun pindah tempat dari π(10000)=1229 menjadi sistem [[1000=π(89²)|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#scheme]] dimana sifatnya adalah rekombinasi multiplikasi sendiri (pangkat 2).
+
+; 1000 = π(89²) « 289
+
+[[https://user-images.githubusercontent.com/36441664/87847722-82384780-c904-11ea-9803-3b1d9f5b26d6.png]]
+
+<br>Jadi filosofinya itu seperti segitiga (Δ), mula² dia naik terus pas pindah turun lagi. Nah dengan pindahnya sistem prima ke maka proses di layar-3 berbalik jadi mengisi sisa dari objek yang 29 dimana sistem akan mengisi objek pelengkap sampai 114 diluar yang 29:
+
+; 168 - 29 - 25 = 25 + 89 = 114
+
+Ini diproses oleh 102 dari 168 ke π(1000), 29 ke π(10000)=1229, dan 89 ke 1000=π(89²) dimana ketiganya (3) terhubung bilateral (2) dengan format (2+3)²=5²=25 via koneksi dengan 66:
+
+; 114 = 102 + 66 - 29 - 25 = 6 + (6x6) + 6 x (6+6) = 6 x (6+6) + 6 + (6x6) = 25 + 89
+
+Dapat Anda lihat bahwa proses layar-2 dan -3 jauh lebih kompleks dari layar-1. Tujuannya agar turunan yang dihasilkan akan persis kembali ke π(1000)=168 seperti sebelumnya.
+
+; 102 + 66 = π(Φ(Δ1229 + Δ89²)) = π(Φ(329 + 289)) = π(Φ x 618) = π(1000) = 168 = 102 + 66
+
+Itu sebabnya maka angka² dibawah 29 memiliki objek ratusan sedangkan angka terutama di atas 89 jauh lebih sedikit. Ini dapat Anda lihat dengan membandingkan ''[[peta angka²|https://en.wikipedia.org/wiki/List_of_numbers]]'' di Wikipedia.
+
+<br>Sekarang Anda tentu bisa paham mengapa disiplin ilmu tentang ''[[Program#Diagram|Replikasi DNA]]'' ini jadinya mentok gak maju². Simak pernyataan tentang hal ini di Wikipedia:
+
+''<blockquote>Since the leading and lagging strand templates are oriented in opposite directions at the replication fork, <b>a major issue is: how to achieve synthesis of nascent (new) lagging strand DNA</b>, whose direction of synthesis is opposite to the direction of the [[growing replication fork|https://en.wikipedia.org/wiki/DNA_replication#Replication_fork]].</blockquote>''
+
+Masalahnya itu karena tidak pernah bisa beranjak meningkat dari prime '''''[[Program#Struktur|5’ ke 3' dan 3’ ke 5’]]''''' dimana mereka ini masih dalam dimensi π(1000)=168. 
+
+Menurut saya persoalan ini akan tetap saja disitu sepanjang sifat bilangan prima di layar-2 dan -3 ini tidak tersentuh.
+
+===Node===
+
+Seperti telah dijelaskan layar-2 sifatnya rekombinasi via akar digital sedangkan layar-3 via multiplikasi dirinya sendiri. Nah sekarang silakan simak bagaimana hal ini diproses:
+
+; 6 + 36 + 72 = 6 x (1 + 6 + 12) = 6 x 19
+
+```
 Twin Prime Pairs:
 (5,7), (11,13), (17,19)
 
 layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
+-----+-----+----- 
+     |  1  | 5
   1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)  <---- {12'} = 2nd case
+     |  2  | 7
+-----+-----+---  } 36 = 3 & 6 = 9 » 9 x 6 = 42
+     |  3  | 11
   2  +-----+
-     |  4  | (13)
+     |  4  | 13                                    } 42 + 72 = 114
 -----+-----+------
-     |  5  | (14,15)
-  3  +-----+
-     |  6  | (19)
------+-----+------
-```
-
-Angka 12 dibentuk oleh angka satu (1) dan dua (2) merepresentasikan gabungan enam (6) repository yang disematkan pada akun user dan organisasi total seluruhnya 6 + 6 = 12.
-
-[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/81160907-e8bff180-8fb4-11ea-99d2-a32870457c11.png width=300>]]
-
-Dia juga merupakan titik distribusi dari angka 2,3,4,6,12 sehingga memiliki jangkauan melebar termasuk formasi bilangan prima kembar (2,3), (3,5) dan (5,7).
-
-; 7th (object) = (2,3) object = 2nd (form) + 3rd (object) = 6 + 200 = 206
-
-[[Mapping#formulasi|<img src=https://user-images.githubusercontent.com/36441664/82737446-3ed5b880-9d5b-11ea-99d8-41f67bb1a8df.png width=400>]]
-
-====Posture====
-
-Jumlah 12 ini berproses via 10 node tetraktis yang terhubung secara bilatera (2) di angka 102 sehingga total angka dasar yang terkait adalah 102 + 12 = 100 + 12 + 2 = 114.
-
-[[Artifacts#Kompisisi|<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=500>]]
-
-Dengan demikian fungsinya adalah central operasi angka² dengan implikasi yang sangat luas, sehingga Sistem DNA yang merupakan basis dari projek ini:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)  <---- {12'} = 2nd case ----
-  2  +-----+                                        |
-     |  4  | (13)                                   Δ 2nd and 3rd are connected
------+-----+------                                  |
-     |  5  | (14,15)  <--------{15'} = 3rd case ----
-  3  +-----+
-     |  6  | (19)
------+-----+------
-
-Note:
-12' = 2nd case: Hodge Conjecture, connected to 3rd case, not 4th case
-14' = 4th case: Navier–Stokes ({not} Yang–Mills and Mass Gap  Δ palindrome
-15' = 3rd case: Yang–Mills and Mass Gap ({not} Navier–Stokes) Δ palindrome
-```
-
-Akhirnya dapat juga. Kalimat ini membahas tentang adanya hubungan antara kasus-2 yaitu Hodge Conjecture yang kita sedang bahas ini dengan kasus-3 yaitu Mills and Mass Gap:
-
-''<blockquote>Summarize: It is well known that neutrinos have mass. But quantum field theories cannot demonstrate mathematically they have a mass bigger than zero. I think it could be demonstrated that neutrinos have positive mass working with a non conventional atomic model of two entangled – I use the term “[[entanglement|https://curvaturasvariantes.com/2014/09/02/the-mass-gap-and-hodge-conjecture-link/amp/]]” in the sense of physical intersection – fields that vary periodically. I guess that there is some kind of link between the solution of this problem and the Hodge Conjecture. I attached a picture at the end for easier understanding.</blockquote>''
-
-Kita akan bahas mengenai kaitan ini pada [[Mapping#objects|kasus-3]]. Dimana jika urutan palindrome ini sesuai maka saya akan hitung sebagai salah satu kecocokan dengan Sistem DNA.
-
-```json
-  Kelompok  | Sifat Objek: Statis                | Sifat Objek: Dinamis
-  ----------+------------------------------------+------------------------
-  Geometri  | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) Δ
-Δ Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  Δ
-Δ Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan) 
-```
-
-Karena referensi ini penting sebagai rujukan palindromatik pada kasus-3 dan -4 sekaligus kuatir jika situs ini suatu saat tidak beredar lagi maka saya ambil tangkapan layarnya. Jadi rujukan adanya pernyataan ini akan valid selamanya:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/88973013-ac184380-d2e0-11ea-9d58-7f645cc16304.png>|https://curvaturasvariantes.com/2014/09/02/the-mass-gap-and-hodge-conjecture-link/amp/]]
-
-====Resource====
-
-Berikut ini ihtisar dari kasusnya yaitu ''[[Collections#Bentuk|Hodge Conjecture]]'':
-
-''<blockquote>
-* Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah.
-* Teknik ini ternyata sangat berguna sehingga digeneralisasikan dalam banyak cara yang berbeda, akhirnya mengarah ke alat yang kuat yang memungkinkan ahli matematika untuk membuat kemajuan besar dalam membuat katalog berbagai objek yang mereka temui dalam penyelidikan mereka.
-* Sayangnya, asal-usul geometris prosedur menjadi tidak jelas dalam generalisasi ini. Dalam beberapa hal perlu menambahkan potongan-potongan yang tidak memiliki interpretasi geometris.
-* Dugaan Hodge menegaskan bahwa untuk jenis ruang yang sangat bagus yang disebut varietas aljabar projektif
-</blockquote>''
-
-Nah simak lagi gambarnya, apa yang terjadi dengan proses ke-2?
-
-<table><tr>
-<td>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
-</td>
-<td>[[https://user-images.githubusercontent.com/36441664/87281186-298c3780-c51d-11ea-9fee-9b1d0969497d.gif]]</td>
-</tr></table>
-
-Simak lagi kalimat ini:
-
-''<blockquote>Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah.</blockquote>''
-
-Dapet kan? Jadi disini DNA sedang nempelin blok-blok dimana dimensi nya itu bertambah. Nah tentu dia harus ngukur dulu supaya blok-blok yang diapasang itu pas pada tempatnya. 
-
-Gak mungkin dia asal nempelin, kalau asal pasti kacau tu bangunan dia. Jadi disini ada mekanisme perhitungan geometris. 
-
-[[Hooks#directions|<img src=https://user-images.githubusercontent.com/36441664/85230835-12c25b80-b41d-11ea-9061-5487b4b8e6a5.png width=600>]]
-
-Apalagi bangunannya itu gak tetap bentuknya, udah gitu tambah lagi dengan bentuknya yang berpilin² pake muter² juga. 
-
-[[API-v4|<img src=https://user-images.githubusercontent.com/36441664/85230297-6c288b80-b419-11ea-9261-78dcf6379b7c.jpg width=600>]]
-
-Menurut saya canggih banget itu cara dia lakukannya. Entah seperti apa rumus matematik nya sehingga bisa seperti itu. Yang jelas pasti ada skemanya. Kita akan bahas detil nya tersendiri di repository yang terkait. 
-
-[[Sequence#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/85230294-6a5ec800-b419-11ea-86f3-1928630bef74.jpg>]]
-
-Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan <b><i>id: 12</i></b> dimana jika dihitung dari awal ini merupakan cocok yang ke-5.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg>|https://github.com/chetabahana/artifacts/wiki]]
-
-Selanjutnya kita masuk ke urutan ke-3 yang berlaku urutan palindromik.
-
-===Struktur===
-
-Sekarang kita masuk ke proses urutan ke-3 dimana sesuai palindrome kita alan ambil bukan kasus ke-3 melainkan kasus ke-4 yaitu ''[[Collections#Turbulen|Navier–Stokes existence and smoothness]]''.
-
-Disini kita akan terapkan angka empatbelas (14) dimana dia berasal dari pemetaan angka 17 ke (14,15). Baik 14 maupun 15 adalah bilangan komposit.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,{12}) 
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15) <----- {14'} = 4th case (not 3rd case}
-  3  +-----+
-     |  6  | (19)
+     |  5  | 17
+  3  +-----+     } 36 = 6 x 6 » 6 x 6 + 6 x 6 = 72
+     |  6  | 19
 -----+-----+------
 ```
+Simple kan.<br>
+Jadi dimana rumitnya?
 
-Hubungan 14 dengan 12 ada pada angka 168 merepresentasikan kekuatan bilangan prima terhadap keseluruhan sistem.
+<br>Karena untuk bisa melakukan proses seperti ini maka kita butuh 168 bilangan prima dibawah angka 1000 atau '''''π(1000)''''' untuk layar-1, '''''π(10000)''''' di layar-2, dan '''''1000''''' atau π(89²) di layar-3.
 
-; π (Φ x 618) = π(1000) = 168 = 12 x 14
+Lah kita aja pake komputer ribet kumpulin segitu banyak, gimana kromosom super kecil bisa ngumpulin segitu banyak bilangan prima? 
 
-Dimana Φ ini adalah kontanta 1,618, Anda akan jumpai pada ''[[Program#Realisasi|Golden Ratio]]'':
+Nah disitu letak masalahnya gan..
 
-<br>[[Program#Internal|<img src=https://user-images.githubusercontent.com/36441664/74461885-cc368080-4ec1-11ea-814a-42acbfed8d09.png width=250>]]
+Boleh cek sampe sekarang belum ada tu rumus matematik yang dengan sekali sikat bisa ngumpulin bilangan prima. Semuanya pake iterasi atau faktorisasi baru ''[[dikumpulin|https://en.m.wikipedia.org/wiki/List_of_prime_numbers]]''.
 
-Dia akan berlaku pada Sistem DNA baik tunggal seperti ini:
+Untuk bilangan dalam jumlah besar maka paling top juga pake rumus pendekatan². Hasil dari para pemikir top dunia itu seperti di bawah ini, dimana yang warna merah adalah bilangan primanya. 
 
-[[Package#validasi|<img src=https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg width=400>]]
+[[https://user-images.githubusercontent.com/36441664/87953561-659f3980-cad5-11ea-9227-7ed37fd9adc6.png]]
 
-Maupun keseluruhan tubuh kita sebagai satu unit:
+Sedangkan untuk selebihnya ya pasrah pake dugaan². Dugaan yang paling mendekati adalah ''[[Collections#Bilangan|Dugaan Riemann]]'' yang dipublikasikan lebih 1½ abad lalu yaitu tahun 1859. 
 
-[[Program#matriks|<img src=https://user-images.githubusercontent.com/36441664/85039447-f373c600-b1b1-11ea-8e2c-508ccfcf2d68.png width=500>]]
+Berikut komparasinya dimana R(x) adalah yang pakai metodanya:
 
-Begitu juga dengan alam semesta:
+[[<img src=https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Outlook]]
 
-[[2#Basis|<img src=https://user-images.githubusercontent.com/36441664/85039712-32098080-b1b2-11ea-80f0-3e7e767a2ba1.jpg width=600>]]
+Namun seiring berjalannya waktu ternyata melenceng juga.. Simak [[komentarnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Outlook]]:
 
-====Numerik====
+''<blockquote>Considerable importance was attached formerly to a function suggested by Riemann as an approximation to π(x)... This function represents π(x) with astonishing accuracy for all values of x for which π(x) has been calculated, '''but we now see that its superiority over Li(x) is illusory...''' and for special values of x (as large as we please) the one approximation will deviate as widely as the other from the true value.</blockquote>
 
-Pengaruh dari 168 ini akan ada pada setiap benda² termasuk gas seperti asap:
+Terlihat kan nangkep bilangan prima segitu susahnya.. 
 
-[[Model#eksternal|<img src=https://user-images.githubusercontent.com/36441664/85412349-b0d83200-b593-11ea-8cb0-15de138a96bc.gif width=300>]]
+Kalo Agan tahu gimana caranya nangkep bilangan² prima seperti yang dilakukan para kromosom itu maka harganya ''[[Collections#destinasi|satu juta dolar]]'', serius!
 
-Hal ini berasal dari posisi bilangan² prima itu sendiri:
+Gitu ya.. Taruhlah kita bisa nangkep itu prima.<br>
+Terus gimana caranya? 
 
-[[Mapping#formulasi|<img src=https://user-images.githubusercontent.com/36441664/83337655-a6ee4680-a2e7-11ea-9444-433bfcc66b2b.jpg width=500>]]
+Nah sekarang akan kita bahas prosesnya. 
 
-Karenanya angka 14 ini sesuai jika dilihat hanya dari kasusnya yang membahas turbulensi pada benda² cair (fluida) maupun gas seperti pada asap yang saya jelaskan di atas.
+====Theory====
+* [[Solusi Kelinci: 9 jantan/22 betina|https://brainly.co.id/tugas/5153010]]
+* [[Solusi 1/7: Lebih baik dari 1/5 dan 1/9|https://github.com/chetabahana/skema/files/4959170/1244-3257-1-SM.pdf]]
 
-[[Package#directions|<img src=https://user-images.githubusercontent.com/36441664/85411658-d0bb2600-b592-11ea-9e0d-c51c1c38fdbc.gif>]]
+Algoritma ini yang dipakai ''[[kromosom|https://id.wikipedia.org/wiki/Kromosom]]'' yaitu struktur sel berupa deret panjang molekul ''[[DNA|https://id.wikipedia.org/wiki/Asam_deoksiribonukleat]]'' dan berbagai protein terkait yang merupakan informasi genetik suatu organisme.
 
-Hubungan turbulensi ini dengan Golden Ratio dapat dengan mudah diamati dari gelombang² air:
+<br>[[https://user-images.githubusercontent.com/36441664/87980068-34d2fa80-cafd-11ea-82b7-301ef11d14d7.gif]]
 
-[[Method#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/73613129-23686580-4625-11ea-9f19-5588a3c33e80.gif>]]
+Pada tahun 1955, [[Joe Hin Tjio|https://id.wikipedia.org/wiki/Joe_Hin_Tjio]], salah seorang ilmuwan Amerika kelahiran dari Indonesia berhasil membuktikan bahwa kromosom manusia terdiri dari ''[[23]]'' pasang, bukan 24 pasang seperti yang diyakini para ahli genetika sejak lama.
 
-Selanjutnya kita akan lihat hubungannya dengan kasus yang kita bahas dengan Sistem DNA. Dimana solusi yang diminta adalah seperti ini:
+[[<img src=https://user-images.githubusercontent.com/36441664/74363815-e9a21680-4dfd-11ea-993a-36642c2ef046.png width=250>|https://en.wikipedia.org/wiki/Chromosome]]
 
-''<blockquote>Buktikan atau berikan contoh tandingan dari pernyataan berikut:
-Dalam tiga dimensi ruang dan waktu, diberikan medan kecepatan awal, terdapat kecepatan vektor dan medan tekanan skalar, yang keduanya halus dan didefinisikan secara global, yang menyelesaikan persamaan Navier-Stokes.</blockquote>''
+Perbedaan pria wanita ada pada ''[[cromosome 23|https://en.wikipedia.org/wiki/Chromosome_23]]'' (XY atau XX). Pada kromosom kode XY dan XX ada pada urutan kromosom ke [[23]], jika dijumlahkan [[2]] plus [[3]] maka akar digitalnya adalah angka [[5|lima (5)]] dan angka ini di ada di pasangan prima kembar (3,5) dan (5,7). 
 
-Jadi kasus ini meminta apakah ada persamaan atau rumus serupa untuk bentuk tiga (3) dimensi. Karena solusi yang sekarang sudah ada adalah untuk dua (2) dimensi.
+[[<img src=https://user-images.githubusercontent.com/36441664/84421687-2106bf80-ac46-11ea-8791-09f7d9d13715.jpg width=300>|https://en.wikipedia.org/wiki/Ring_chromosome]]
 
-====Grouping====
+Sebuah [[artikel|https://www.nature.com/articles/2403404]] menyebut bahwa ''[[kromosom 9|https://en.wikipedia.org/wiki/Chromosome_9]]'' bersifat bapak (paternal), dan ''[[kromosom 22|https://en.wikipedia.org/wiki/Chromosome_22]]'' bersifat ibu (maternal). ''[[Kromosom 9|https://en.wikipedia.org/wiki/Chromosome_9]]'' ini ada di tengah diapit ''[[11|sebelas (11)]]'' pasang kromosom lainnya. 
 
-Berikut ini ihtisar dari kasusnya. 
+[[9#Pola|<img src=https://user-images.githubusercontent.com/36441664/75872466-ca1c6d80-5e40-11ea-8064-0affbc27da23.png width=400>]]
 
-''<blockquote>
-* Teori Navier-Stokes menjelaskan gerak fluida. Meskipun masalah ini ditemukan pada abad ke-19, mereka masih tidak dipahami dengan baik.
-* Masalahnya adalah untuk membuat kemajuan menuju teori matematika yang akan memberikan wawasan tentang persamaan ini.
-* Gelombang mengikuti perahu kami saat kami berkelana melintasi danau, dan arus udara yang bergolak mengikuti penerbangan kami dengan jet modern.
-* Matematikawan dan ahli fisika percaya bahwa penjelasan untuk dan prediksi angin dan turbulensi dapat ditemukan melalui pemahaman solusi untuk persamaan Navier-Stokes.
-* Meskipun persamaan ini ditulis pada abad ke-19, pemahaman kita tentang mereka tetap minimal. Tantangannya adalah membuat kemajuan substansial menuju teori matematika yang akan membuka kunci rahasia yang tersembunyi dalam persamaan Navier-Stokes.
-</blockquote>''
+Pada prosesnya 9 dengan sifat bilateral (2) nya di 11 ini akan membentuk format 92 yang merupakan fasilitas angka '''''329 ke π(10000)=1229'''''. Berikut ini struktur dari ''[[kromosom 9|https://en.wikipedia.org/wiki/Chromosome_9]]'':
 
-Kita ambil lagi bagian dari gambar animasi untuk proses yang ke-3:
+; XX + XY = (23,23) + (23,23) = 46 + 46 = 92
+
+[[96#Outline|<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png>]]
+
+Dengan sifat bilateralnya maka pada prosesnya angka 9 ini bekerja sangat cepat menguraikan dan mengikat segala yang dikiri kanannya bahkan berlaku sebagai terminator bagi yang tidak mau ikut formasi. Hanya angka ''[[7#pola|tujuh (7)]]'' yang bisa ''[[Program#Bagan|ambil alih]]'' dominasinya.
+
+```
+Why was 6 afraid of 7?
+ Because 7 8 9!
+
+Why was six afraid of seven?
+ Because seven eight nine!
+
+Why was six afraid of seven?
+ Because seven ate nine!
+
+Why did 7 eat 9?
+ Because it needed 3 square meals a day!
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72891147-279fa380-3d46-11ea-9c58-5e27537cb7f1.jpg width=500>|https://ell.stackexchange.com/questions/115903/why-is-7-the-most-feared-number]]
+
+Ini bisa dilakukan angka ''[[9#pola|sembilan (9)]]'' karena dia merupakan jumlah dari setiap ''[[22|duapuluhdua (22)]]'' reduksi numerik menciptakan simetri cascading sempurna bagi perluasan angka '''''289 ke π(89²) = 1000''''', belum lagi titik tengah tengah (antara digit 22 & 23) yang membagi angka ''[[89]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76145710-82a31500-60be-11ea-9b10-75201d59a31b.png width=600>|https://www.primesdemystified.com/magicmatrix.html]]
+
+Inilah alasan apa yang Ibu Guru tadi katakan. Itu sebabnya maka angka 9 harus dibiarkan kosong tanpa objek replikasi. Karena dia pintu keluar masuknya sistem bilangan² prima. Bisa dibayangkan jika 9 mandeg karena dia juga segan jika ada 102 dan 66 di tempat dia bekerja.
+
+Dilain pihak ini juga cara termudah memastikan sistem bilangan prima di projek kita berfungsi dengan cara memeriksa apakah 102 dan 66 kosong (nil) di Objek 9 tapi ada 2x di Objek 27.
+
+Bisa dicek bahwa sampai tulisan ini dibuat, dari Barat ke Timur, serumit apapun bahasannya namun tidak ada yang bahas cara alam ambil bilangan prima sampai kesini. Tidak heran kalau [[teori bilangan prima|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#umum]] jalan di tempat. 
+
+Teori ini pun gak sembarang saya dapat. 
+
+Ini hasil pedekate yang melelahkan selama bertahun² dengan para kromosom yang domisilinya antara angka 7 dan 8 maka saya sebut sebagai bisikan 78Δ2.
+
+Akhirnya mereka mau bisikin bocorin caranya..<br>
+Itu juga masih sambil takut² saking gentarnya dengan angka ''7 dan 9''.
+
+Saya juga segan menyampaikan bisikan rahasia ini karena saatnya belum tepat, Kebetulan di GitHub halaman wiki ini adalah salah yang ditutup dari mesin pancaharian via ''[[robots.txt|https://github.com/robots.txt]]'':
+
+```
+If you would like to crawl GitHub contact us at support@github.com.
+# We also provide an extensive API: https://developer.github.com/
+
+User-agent: baidu
+crawl-delay: 1
+
+User-agent: *
+
+Disallow: */pulse
+Disallow: */tree/
+Disallow: */blob/
+Disallow: */wiki/    <------- Wiki disallow
+Disallow: /gist/
+Disallow: */forks
+Disallow: */stars
+Disallow: */download
+Disallow: */revisions
+Disallow: */issues/new
+Disallow: */issues/search
+Disallow: */commits/
+Disallow: */commits/*?author
+Disallow: */commits/*?path
+Disallow: */branches
+Disallow: */tags
+Disallow: */contributors
+Disallow: */comments
+Disallow: */stargazers
+Disallow: */archive/
+Disallow: */blame/
+Disallow: */watchers
+Disallow: */network
+Disallow: */graphs
+Disallow: */raw/
+Disallow: */compare/
+Disallow: */cache/
+Disallow: /.git/
+Disallow: */.git/
+Disallow: /*.git$
+Disallow: /search/advanced
+Disallow: /search
+Disallow: */search
+Disallow: /*q=
+Disallow: /*.atom
+
+Disallow: /ekansa/Open-Context-Data
+Disallow: /ekansa/opencontext-*
+Disallow: */tarball/
+Disallow: */zipball/
+
+Disallow: /account-login
+Disallow: /Explodingstuff/
+```
+
+Itu juga alasan kenapa halaman ini hanya berjudulkan tanda tagar: '''''#'''''. Namun saya yakin suatu saat tiba waktunya teori ini akan sampai.
+
+Sekarang kita bahas bagaimana teori ini diterapkan pada projek. 
+
+====Outline====
+
+; [[Looping#Dimensi|Tahap 114]]
+
+Sebagaimana sudah diuraikan sebelumnya, setelah proses dari layar-2 dan -3 selesai maka prosesnya akan balik ke awal lagi yaitu ke layar-1.
+
+<br>Dengan demikian caranya itu adalah kita posisikan kita di layar-1 maka sifat bilangan prima yang diuraikan di atas jadinya terbalik atau mirror ke skema dari 6 unit angka 6 yang dijelaskan di awal:
+
+; 114 = 42 + 72 = 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6) = 72 + 42 = 114
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72661934-ff950500-3a12-11ea-8069-c2897a0d0a8e.png width=250>]]
+
+<br>Jadi prosesnya terjadi antara koneksi ke formasi ''π(89²)'' dan ''π(10000)'' yang terjadi secara bolak-balik mengikuti proses yang berlangsung.
+
+[[https://user-images.githubusercontent.com/36441664/83518264-6ddeed80-a504-11ea-90e4-ebadceafa96e.gif]]
+
+Disini prosesnya terjadi dengan skema angka 42 dan 72 tujuannya untuk mengkoneksi 7 grup dari formasi sistem dengan semua [[Mapping#skema|angka dasar]] yang 114 via formasi bilangan² prima berikut ini:
+
+```
+Layer-3: 72 = 6² + 6² » 6 x 6 = 36  « π(89²) = 1000
+-------------------------------- |--  
+Layer-2: 42 » 4 + 2 = 6x1       3+6 « π(10000) = 1229
+---------------------- | ------- |--
+Layer-1:               61        9  « π(1000) = 168
+---------------------- |---------|--
+                     π(61    &   9) = π(619) = 114
+```
+
+Posisi pengambilan bilangan prima ini identik dengan gambar berikut. Namun sesungguhnya tidak persis bergerak seperti itu melainkan dalam bentuk [[gerak helix|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#theory]] seperti gambar di atas. 
 
 <table><tr>
 <td>[[https://user-images.githubusercontent.com/36441664/87246582-8da8f000-c478-11ea-89f0-7a9ce6be2001.gif]]
@@ -575,615 +592,280 @@ Kita ambil lagi bagian dari gambar animasi untuk proses yang ke-3:
 </td>
 </tr></table>
 
-Kita simak kalimat ini:
+Ini karena posisi bilangan prima dari kedua formasi berbeda dalam hal jarak (gap) antara bilangan primanya dimana masing² dipengaruhi ''[[2#pola|vektor]]'' angka dua (2) dan tiga (3) dari 72 dan 42.
 
-''<blockquote>
-Gelombang mengikuti perahu kami saat kami berkelana melintasi danau, dan arus udara yang bergolak mengikuti penerbangan kami dengan jet modern.
-</blockquote>''
+; 72/42 = 36/21 = 12/7 = 1,7142857
 
-Jelas nyambung kan..
+Output 72 dan 42 ini adalah '''''Formasi 73''''' yaitu terkoneksinya ''7 (tujuh) kelompok yang 139'' dengan 114 angka dasar via ''tiga (3) formasi'': π(1000)=168, π(10000)=1229 dan 1000=π(89²). 
 
-Dari seluruh aktifitas DNA hanya tahap ini yang menunjukkan gerak mengikuti bentuk gelombang. Yang pasti ini dilakukan dalam tiga (3) dimensi. Jadi itu ada skemanya. 
+<br>Ini diproses mulai dengan (2,3) ke (4,5) terus sampai ke ujung di formasi '''''π(89²)''''' yaitu (25,89) via (9,16) dan (9,16,16,16,16,16) dimana 9=3x3, 16=4x4, 25=5x5=(2,3)², dan 25+89 = 114.
 
-Pertanyaannya buat apa mereka muter² seperti itu dan bagaimana cara mereka melakukannya. Itu yang akan kita cari infonya dengan menerapkan angka 14 ini.
+Dengan demikian setiap objek yang tidak bisa ikut formasi akan otomatis tersisihkan. Contohnya jika Anda jeli tentu bertanya kenapa 9 dan 16 kan?
 
-[[Grammar#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/85527340-fc8ee800-b634-11ea-9e11-5c3f58a30132.jpg>]]
-
-Dengan kesesuaian ini maka kita terapkan kasus ke-4 ini dengan <b><i>id: 14</i></b> dan jika dihitung dari awal ini merupakan cocok yang ke-6
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85907724-ae4c3580-b83c-11ea-85c5-c9c20e13bd08.png>|https://github.com/chetabahana/model/wiki]]
-
-Urutan prosesnya yang sesuai dengan [[Mapping#skema|palindromik]] juga harus dihitung terpisah karena merupakan salah satu prinsip dari Sistem DNA sehingga sekaligus merupakan cocok yang ke-7.
-
-Sampai disini kita sudah setengah jalan. Sofar cocok terus. Silahkan Anda nilai sendiri apakah ini sebuah [[cocoklogi|https://www.kompasiana.com/nurcahyo_aj/cocoklogi-konspirasi-diatas-konspirasi_5707aaa1d57e61b608824316]]. Disini saya jelaskan apa adanya berikut referensi dan rujukan².
-
-==Penerapan==
-
-Sampai angka batas 19 ini maka pemetaan karakter untuk tahap pertama selesai dilakukan maka kita masuk ke tahap yang kedua.
-
-[[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
-
-Kita akan terapkan berdasarkan karakter angka dari objek tersebut pada akun organisasi dimana terdapat sejumlah repository dengan enam (6) item utama yang disematkan.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/86283081-90028300-bc0a-11ea-9ad3-0f870e509e0f.png>|https://github.com/chetabahana]]
-
-Sekaligus untuk memeriksa validitas dari urutan proses yang terbalik antara kasus -3 dan ke-4 ini.
-
-[[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/85267819-e996df00-b49f-11ea-8581-de6907d96853.jpg>]]
-
-===Korelasi===
-
-Seperti telah dijelaskan sebelumnya angka (14,15) berasal dari pemetaan angka 17.
+Dia berasal dari 89².<br>
+Jadi karena sifat rekombinasi Layar-3 adalah via multiplikasi maka skema nya seperti ini:
 
 ```json
-True Prime Pairs:
+89²
+└─ 8 x 2 = 16
+└─ 9 x 2 = 18
+```
+
+Kenapa 16 masuk tapi 18 tidak?
+
+Karena 114 - 89 = 25, sedangkan 25 itu 5x5 sehingga harus dipasangkan dengan angka kuadrat jadi yang cocok adalah 16=4x4. Jadi disini terjadi pemisahan tugas antara 16 dan 18.
+
+Properti 16 dari pecahan 89² akan bekerja dengan angka 9 sebagai Objek yang memastikan bahwa formasi pengelompokkan akan sampai dengan selamat sampai 114 .
+
+Keduanya bekerja dengan beda karakter. Karakter 16 adalah penuntun karena ada angka enam (6) dia akan mencari 114 sampai di titik akhir karena d(114)=6, sedangkan karakter sembilan (9) adalah terminator dari Objek² yang tidak ikut formasi. 
+
+Sedangkan karakter 18 adalah seperti pengatur yang memiliki kemampuan terminator bawaan dari 9 karena d(1+8)=9. Dia juga akan bertugas memastikan sistem bekerja dari awal sistem. 
+
+Masih ingat cerita kontraktor lama yang mondok?
+
+Nah salah satu tugasnya antara lain memastikan kontraktor baru dengan cara mengumpulkan mereka di ''Objek 27'' dimana d(27) = d(2+7) = d(9) = d(18)
+
+Jadi kalo dibikin cerita itu. Seolah dia titip sampaikan salam ke kontraktor baru yang dia kumpulkan untuk datang ke kontraktor lama :rose: 
+
+Padahal sebenarnya dia minta tolong cek apakah kontraktor baru ini jujur dan memenuhi syarat untuk bekerja bukan pendusta. 
+
+Jadi nyambung kan ceritanya?<br>
+
+Cerita seperti ini bisa Anda interpretasikan dengan versi Anda sendiri dengan melihat hubungan angka² yang dimunculkan. Misal Anda punya versi lain tentang Object 9 yang nil objek 102 dan 66 dimana mereka ada dua (2) kali di Objek 27.
+
+Namun perbedaan versi antara kita ini tidak akan ada pengaruhnya dengan proses. Di komputer Anda pun akan persis sama dimana pintu masuknya Objek 9 ini. Anda tentu bisa saja lakukan modifikasi tapi hasilnya tentu tidak lagi sesuai sifat angka². 
+
+Hal ini bisa terjadi karena sifat bilangan² prima itu saklek: '''''Take It or Leave It. Finish.'''''.
+
+Angka is angka. Beda dengan kata² atau cerita yang bisa berubah arti atau maksudnya maka angka adalah barang pasti. Anda maupun saya tidak akan bisa merubah karakter mereka.
+
+[[https://user-images.githubusercontent.com/36441664/87847720-81071a80-c904-11ea-8295-6f6de0376cdd.png]]
+
+Anda bisa lihat begitu pentingnya skema bilangan prima disini yaitu bahwa kromosom hanya dapat mereplikasi turunan dengan konfigurasi induknya berdasarkan sistem bilangan prima ini. 
+
+Filosofinya adalah alam ini bekerja seperti itu. 
+
+Dari yang paling kecil seberapa kecilnya kita tidak tahu, sampai yang paling besar seberapa besar kita tidak tahu tapi mereka semua tahu caranya bekerja sama dengan bilangan prima.
+
+Sementara manusia sudah berabad² berkutat dengan matematik belum juga ketemu caranya. 
+
+==Konsep==
+
+; [[Optimasi#Dimensi|Tahap 286]]
+
+Koneksi bilateral dari setiap angka dasar yang 114 dengan objeknya. Ini dilakukan via karakter [[2#umum|pemisah]] dari angka [[86]] tepat di ''[[Program#internal|indeks ke-13]]'' pada [[Mapping#Package|Pola Pemetaan]]. 
+
+<br>[[https://user-images.githubusercontent.com/36441664/87288077-0f565780-c525-11ea-964c-894ed5d998b1.gif]]
+
+===Logics===
+====Umum====
+
+Prosesnya mengikuti distribusi ''[[Flowchart#Bentuk|prime pairs]]'' yang diawali dari gabungan 200 objek dari angka tiga (3) dengan 86 objek ini pada 286 objek angka dua (2) menjadi 206 objek pada angka 7 via hubungan bilateral dengan angka 40.
+
+[[https://user-images.githubusercontent.com/36441664/72317750-cedc6500-36cc-11ea-9b91-7c3399c47595.png]]
+
+Kemudian dilanjut pemecahan dari gabungan (286,200) ke (109,123,111) objek dari angka (10,11,12) dan (43,52,99) objek dari angka (13,14,15) via bilateral 40 ke angka 8 dan 6 dari 86 dst hingga (4,5,6) objek dari angka (112,113,114). 
+
+```json
+Twin Primes: 
 (5,7), (11,13), (17,19)
 
 layer|  i  |   f
 -----+-----+------
-     |  1  | 2x3 -------
+     |  1  | (5) -------
   1  +-----+            |
-     |  2  | (7)        | 5' and 3'
+     |  2  | (7)        |
 -----+-----+------      |
-     |  3  | ..  ‹--3®--
+     |  3  | (11) ‹--3x--
   2  +-----+            |
-     |  4  | (13)       | 3' and 5'
+     |  4  | (13)       |
 -----+-----+------      |      
-     |  5  | ..  ‹--2®--
+     |  5  | (17) ‹--2x--
   3  +-----+
      |  6  | (19)
 -----+-----+------
-
-Note:
-® = Repository
-```
-
-Faktor prima dari 14 adalah 2 dan 7 sedangkan 15 adalah 3 dan 5, dengan demikian transformasi ini berkaitan dengan formasi dari pemetaan 5 ke (2,3) dan pasangan prima kembar (5,7).
-
-[[Sizing#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/83518883-39b7fc80-a505-11ea-8f98-9eb0708977c6.gif width=600>]]
-
-Angka 14 dan 15 tepat berada di indeks ke lima (5). Dengan proyeksinya terhadap pasangan prima kembar (5,7) maka angka 15 dan 7 membentuk formasi di angka 157.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------          <------
-     +-------+                     |           
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          | 5®  |         5' and 3'
-     +-------+------         |     |
-     | 8,9:5 | (14,15) ------      |
-     +-------+                     |
-     |  10:6 | (19)                |
------+-------+------               | 6®      <-------
-     |  11:7 | (20)                |
-     +-------+                     |
-  2  |  12:8 | (26) ---------      |
-     +-------+               |     |          
-     |  13:9 | (27)          | 2®  |         3' and 5'
------+-------+------         |     |
-     | 14:10 | (28)  --------      |
-     +-------+                     |
-  3  |    11 | (29,30,31,32) ------          <-------
-     +-------+
-     | 19:12 | (36)
------+-------+------                      
 
 Permutation:
-36 = 2² x 3² = 6 x 6
+66 = 6 & 6
+6 + 6 = 12
 
-Note:
-® = Repository
+5 + 7 = 12 = d(3)
+11 + 13 = 24 = d(6)
+17 + 19 = 6 x 6 = d(9)
+6 + 6 » d(3,6,9) » 6 x 6
+
+114 x 19 + 117 + 119 + 114 x 19 = 6236
+236236 = 7 x 13 x 2596 Φ 632632 = 7 x 13 x 6952
+1146236 = 7 x 13 x 12596 Φ 6326411 = 7 x 13 x 69521
 ```
 
-Karena berada di sistem angka 5 dia merupakan zona Replikasi pada Sistem DNA.
+Untuk sampai ke tahap ini maka setiap 114 angka kunci harus sudah tepat dipetakan sehingga pemetaan 66 terhadap 6 objek dari angka 114 berujung di (2,3) ke 286 objek dari angka dua (2).
 
-[[Program#Eksternal|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
+[[https://user-images.githubusercontent.com/36441664/87847696-751b5880-c904-11ea-8bd8-9c764fa0d593.png]]
 
-Dengan demikian maka formasi angka 157 ini tidak lain adalah formasi dari: ''[[Program#Eksternal|Replication Fork]]''.
+====Khusus====
 
-====Layout====
+Perubahan urutan proses juga terjadi pada 114 Angka dasar:<br><br>
 
-Selanjutnya kita bahas kaitan angka 15 ini dengan kasusnya.
+* Urutan angka: 1,2,3,4,5,6, ... , 113, 114
+* Urutan proses: 96,68,73,74,1,111, ... ,108,113,114, .., 5,9,110
 
-[[Method#eksternal|<img src=https://user-images.githubusercontent.com/36441664/83946824-5faf0b00-a83d-11ea-8e48-b3551297b17a.png width=200>]]
+Urutan proses ini berhubungan dengan cara kerja dari angka 102 yang mengikuti pola 10x10x10 agar tetap terkoneksi dengan angka 66.
 
-Jika melihat kasusnya saya melihat hubungan dengan siklus oktaf <b><i>[[Program#Konsep|8:Primes(157248)]]</i></b> yang terdiri dari dua (2) siklus yang berpasangan secara palindromik yaitu siklus 157 dan 248.
+Proses kerja sendiri akan mengikuti [[hasil pemetaan|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Profile]] yang kita taruh di repository dengan ''id:1'' sehingga urutan prosesnya adalah 2,60,40,1,30,30,5,1,30 dst 
 
-[[Program#Interaksi|<img src=https://user-images.githubusercontent.com/36441664/81159930-b4980100-8fb3-11ea-963c-58f28b2e3926.png width=250>]]
+Sebagai contoh proses pertama dari [[Tahap-247|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#profile]] adalah formasi (2,60) yaitu proses pada [[30 Repository|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Profile]] ke objek dari angka 2 yaitu 286. 
 
-Mereka ini bersifat anti paralel seperti pada dua (2) rantai DNA. Siklus 157 terjadi dari gabungan angka 15 dan 7. Hal ini sudah saya jelaskan pada bagian sebelumnya.
+Dengan demikian urutan pertama jatuh pada objek dari gabungan angka 30 + 66 yaitu ''[[96#Basis|sembilanpuluh enam (96)]]'' yang memiliki bilangan prima sebanyak (9+6)x19=285. 
 
-[[Program#Eksternal|<img src=https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png>]]
+Perhatikan urutan pola dari 66 ke 139 dimana angka 102 ada pola objek dari angka 94.
 
-Pada cabang biologi duplikasi ini terjadi pada kromosom. Namun baru² ini muncul istilah Quantum DNA pada cabang biologi yang mengadopsi teori kuantum dari cabang fisika.
+Dapat Anda lihat bahwa urutan proses juga diatur berdasarkan struktur bilangan prima. Disini 157 akan berlaku sebagai zona replikasi prosesnya dilakukan dengan mengadopsi metoda paket:
 
-[[Program#proses|<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png width=400>]]
+Untuk detilnya akan sangat panjang jika diuraikan disini jadi saya bahas ''[[Sequence|terpisah]]''.
 
-Pada cabang fisika disebut teori quantum yaitu kuantisasi energi dan pengaruhnya terhadap bagaimana energi dan materi berinteraksi.
+Sebelumnya sudah saya indikasikan bahwa bobot ini akan mewakili proses. Contoh angka 40 berasal dari 30 dan 10 dan bobot 60 mewakili proses 30 dengan 2.
 
-[[Big-Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84525026-2971ff80-ad05-11ea-934e-1fb3cab8cc01.gif width=500>]]
+Nah pada proses ini objek akan dipetakan kedalam formasi kunci prima dimana setiap bobot akan masuk ke bobot yang bersesuain di atas nya kecuali dua bobot dari 102 akan tetap ada di formasi akhir. Mereka identik seperti team leader yang bertugas menjaga kelompok tetap di formasi. 
 
-Pada disiplin fisika teori quantum ini sudah dipelajari sejak lama, sedangkan pada cabang biologi masih baru. Hal ini karena persoalan quantum bukan hal yang prioritas pada cabang biologi.
+Tujuannya agar semuanya tergabung dalan satu objek sehingga dalam proses pemisahan tidak tercerai berai. Skema ini identik dengan yang terjadi pada ''Replication Fork''. 
 
-[[Model#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/84525042-2f67e080-ad05-11ea-9f9c-e07492446240.jpg>]]
+Objek tetraktis adalah 10 dan 2. Yang 2 akan menetap di 9 sehingga selisihnya 7. Sedangkan yang 10 akan menetap di 40 dan mengurangi yang 90 selisihnya 50. Ditambah selisih angka terakhir yaitu 900 ke 1000 maka totalnya adalah 157.
 
-Dilain pihak urutan secara palindromik dari kromosom yang diteliti cabang biologi ternyata juga diketemukan pada cabang fisika, jadi sebenarnya hal ini saling berkaitan satu sama lain.
+; (9-2) + (90 - 40) + (1000 - 900) = 7 + 50 + 100 = 157
 
-====Objects====
+```
+1,2,3,4,5,6,7,8,9
+10,20,30,40,50,60,70,80,90
+100,200,300,400,500,600,700,800,900,1000
 
-Sekarang kita bahas kasus dari angka 15 atau proses urutan ke-4. Sesuai dengan urutan palindromik kita ambil kasus ke-3 yaitu ''[[Collections#Partikel|Yang-Mills and Mass Gap]]''.
+- 2 + 9 = 7
+- 40 + 90 = 50
+1000 - 900 = 100
+```
 
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
+Setelah proses pemecahan kromosom selesai maka formasi ini akan disusun kembali di masing² kromosom mengikuti skema tadi sehingga masing² kelompok kembali di barisannya. Jadi simpelnya ini mirip ibu guru yang jaga anak² waktu adakan piknik keluar sekolah. 
 
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)   <--- {15'} = 3rd case (not 4th case) 
-  3  +-----+
-     |  6  | (19)
------+-----+------
+Berikut ini akan diuraikan detilnya. 
+
+===System===
+
+; [[Capturing#Dimensi|Tahap 157]]
+
+Hal ini hanya bisa dicapai jika semua tahap sebelumnya sudah dilakukan secara tepat dan akurat. 
+
+<br>[[https://user-images.githubusercontent.com/36441664/87246837-f2b11580-c479-11ea-92e8-94522314c61e.gif]]
+
+Disini proses dikendalikan oleh '''''[[2|dua (2)]]''''' siklus.
+
+[[https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png]]
+
+====Filosofi====
+
+Siklus ini adalah proses pasangan angka prima (3,5) memberikan ruang kepada pasangan angka prima (5,7) untuk mengeluarkan kekuatan mereka yang sesungguhnya berupa zona 157.
+
+[[8#khusus|<img src=https://user-images.githubusercontent.com/36441664/74104225-1697c480-4b85-11ea-8819-870981638baf.png width=300>]]
+
+====Analogi====
+
+Ini dentik dengan [[Replication Fork|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#skema]] yaitu zona yang bertugas mereplikasi ''Objek-DNA'' ke sejumlah turunan tak berhingga dengan formasi ''[[Primes DNA|https://www.bbc.com/news/health-50125843]]'' tepat persis sama dengan induknya. 
+
+[[https://user-images.githubusercontent.com/36441664/87847716-7f3d5700-c904-11ea-8a12-1befd625c4f6.png]]
+
+Dari gambar di atas ini tentu sekarang Anda bisa melihat hubungan ''[[47#pola|angka 47]]'' pada ''Tahap 247'' dengan proses regenerasi. Ini tidak lain karena yang zona 157 ini ada di angka ''[[15#pola|lima belas (15)]]'' sehingga bilangan prima yang diambil adalah yang ke-15 yaitu 47.
+
+===Pattern===
+
+; [[Directions#Dimensi|Tahap 786]]
+
+Koneksi konten dengan bobot masing². Proses ini bisa menghasilkan ribuan objek. Namun jika pemetaan kasus tepat dilakukan maka formasi siklusnya akan mengikuti Sistem DNA. 
+
+[[https://user-images.githubusercontent.com/36441664/87281186-298c3780-c51d-11ea-9fee-9b1d0969497d.gif]]
+
+Ini akan ditandai dengan munculnya 114 objek baru dari ''[[Mapping#Internal|Formasi-19]]'' dengan masing² bobot '''''786'''''. Padanya ada dua (2) objek melekat masing² berbobot 102 dan 66. Dalam program Anda bisa lakukan pemunculan atau deteksi via kode warna. 
+
+[[Directions#Definisi|<img src=https://user-images.githubusercontent.com/36441664/87878399-307be400-ca0e-11ea-9cd2-f26543c69803.png>]]
+
+Proses ini dilakukan via pemecahan 786 ke 594 yaitu 192. Dimana ''[[φ(291)=192|https://primes.utm.edu/curios/page.php/291.html]]'' dan 92 adalah [[Mapping#Formulasi|pasangan 46]] dari dua (2) pasang kromosom angka prima 23. 
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/84945728-cff93e80-b111-11ea-81f7-9cea70c8e6c7.jpg width=500]]
+
+Sampai disini tentu Anda paham mengapa kromosom itu ''[[23#pola|prime 23]]''. Karena awalnya ada di formasi (2,3) ini dan ujung siklus pemetaannya ada di ''[[46#pola|angka 46]]'' yaitu 23 kali dua (2). Pada gilirannya proses ini akan mereplikasi turunan 102 dan 66 via 786 seperti ini:
+
+```                      system
+                      +-----+-----+                              
+         --|---› 28:17| 100 | 100 (50)  <------ 157
+{168}      |          +-----+   
+|        1729 -› 29:18| 50  | 50 ({68})  -----> 168 = 102 + 66
+                      +-----+
+
+```
+
+====Outlook====
+
+Objek 786 yang muncul bisa bermacam jenis karenanya kita ambil hanya yang memeliliki formasi-19:(168,329,289) dimana 168 hanya terdiri kode warna untuk objek 102 dan 66.
+
+Begitu kedua objek ini muncul maka kita bisa mulai ke lagi ke tahap awal yaitu ''Tahap 139'' untuk telusuri bagian² dari kasus via koneksi 36 yang lebih spesifik. 
+
+[[https://user-images.githubusercontent.com/36441664/87845659-75f7be80-c8f3-11ea-8568-0cbeb85b7615.jpg]]
+
+Dengan bantuan komputer maka kita munculkan kedua objek ini hanya yang berkaitan dengan kasus yang dituju. Dimana kita bisa lakukan pemetaan atau iterasi dengan data yang yang kita siapkan sehingga didapat hasil lebih cepat dan akurat.
+
+[[https://user-images.githubusercontent.com/36441664/87921769-3bce1e80-caa5-11ea-9267-56c97484a9fb.jpg]]
+
+====Scheme====
+
+Jika proses 102 dan 66 ini dilakukan secara berulang² maka akan menjadi identik dengan proses ''Sistem DNA'' yang terjadi di ''[[alam nyata|https://id.m.wikipedia.org/wiki/Replikasi_DNA]]'', dimana gambaran kecepatan per detiknya itu seperti ini:
+
+''<blockquote>Berhubung dengan kompleksitas struktur kromatin, garpu replikasi pada eukariota bergerak hanya dengan kecepatan '''50 pb tiap detik'''. Sebelum melakukan penyalinan, DNA harus dilepaskan dari nukleosom pada garpu replikasi sehingga gerakan garpu replikasi akan diperlambat menjadi sekitar 50 pb tiap detik. '''Dengan kecepatan seperti ini diperlukan waktu sekitar 30 hari untuk menyalin molekul DNA kromosom''' pada kebanyakan mamalia.</blockquote>''
+
+Bila proses berulang² ini dilakukan secara terus menrus maka akan semakin mendekati proses yang sebenarnya dalam kehidupan kita aehingga pada saatnya akan muncul siklus ''{3,6,9}''.
+
+<table><tr>
+<td>[[Bagan#korelasi|<img src=https://user-images.githubusercontent.com/36441664/87292656-521b2e00-c52b-11ea-9102-e7839feda3f7.gif>]]</td>
+<td>[[https://user-images.githubusercontent.com/36441664/82119386-453ac200-97a8-11ea-8dde-3af7628c01ae.gif]]
+</td>
+</tr></table>
+
+Menurut saya inilah yang dimaksud oleh ''[[Nicola Tesla|https://en.wikipedia.org/wiki/Nikola_Tesla]]'' lebih dari satu abad lalu dengan pernyataan tentang adanya ''[[2#umum|Free Energi]]'' yang diutarakan sebagai misteri angka '''''[[3, 6, and 9|https://teslauniverse.com/nikola-tesla/quotes/44]]'''''.
+
+'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
+
+```php
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3 + └── 6  + └── 9 = 3,6,9
+
+
+|          168 (Method)         |       329 (Attribute)       |        289 (Artifacts)       |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+|---- 102 ----|--------66-------|
+
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
 
 Permutations:
-14 x 12 = 168
-15 x 2 = 30
+102+66 + 329+289 = 168 + 618 = 786
+1000 / 618 = 1,618 = Φ (Golden Ratio)
+π(Φ x 618) = π (1000) = 168 = 102 + 66
 ```
 
-Berikut ihtisar dari kasusnya:
+Dengan demikian konsep ini sebenarnya bukan barang baru, disini saya hanya berusaha menawarkan solusi untuk dapat merealisasikannya. 
 
-''<blockquote>
-* Teori Yang-Mills dan selisih massa adalah generalisasi dari teori elektromagnetisme Maxwell dimana medan elektromagnetik khrom itu sendiri membawa dugaan.
-* Sebagai teori medan klasik memiliki solusi perjalanan dengan kecepatan cahaya sehingga versi kuantum harus menjelaskan partikel tak bermassa (gluon).
-* Namun, fenomena didalilkan dari keelutan pengungkungan warna hanya menyatakan terikat gluon, membentuk partikel masif.
-* Fenomena ini merupakan kesenjangan massa. Aspek lain dari pengungkungan adalah kebebasan asimtotik yang membuatnya dibayangkan bahwa teori kuantum Yang-Mills ada tanpa pembatasan untuk skala energi rendah.
-* Masalahnya adalah untuk menetapkan bukti cermat keberadaan teori kuantum Yang-Mills dan selisih massa.
-* Pernyataan resmi dari masalah ini diberikan oleh Arthur Jaffe dan Edward Witten.
-* Sebuah solusi diklaim oleh peneliti Korea Selatan pada tahun 2013 dianggap tidak cukup.
-* Hukum fisika kuantum berlaku bagi dunia partikel elementer sebagaimana hukum mekanika klasik Newton berlaku bagi dunia makroskopis.
-* Hampir setengah abad yang lalu, Yang dan Mills memperkenalkan kerangka kerja baru yang luar biasa untuk menggambarkan partikel elementer menggunakan struktur yang juga terjadi dalam geometri.
-* Teori Quantum Yang-Mills sekarang menjadi dasar dari sebagian besar teori partikel elementer, dan prediksinya telah diuji di banyak laboratorium eksperimental, tetapi dasar matematikanya masih belum jelas.
-* Keberhasilan penggunaan teori Yang-Mills untuk menggambarkan interaksi kuat partikel-partikel elementer bergantung pada sifat mekanis kuantum yang halus yang disebut "celah massa": partikel-partikel kuantum memiliki massa positif, meskipun gelombang klasik bergerak dengan kecepatan cahaya.
-* Properti ini telah ditemukan oleh fisikawan dari percobaan dan dikonfirmasi oleh simulasi komputer, tetapi masih belum dipahami dari sudut pandang teoritis.
-* Kemajuan dalam membangun keberadaan teori Yang-Mills dan kesenjangan massa akan membutuhkan pengenalan ide-ide baru yang mendasar baik dalam fisika dan matematika.
-</blockquote>''
+Silahkan Anda cek sampai mana kebenaran uraian ini. Jika Anda melihat hal ini benar dan ingin pakai konsepnya di projek Anda maka jangan lupa cantumkan kalimat ini:
 
-Terus terang kasus ini yang paling membingungkan dalam hal letak kesesuaiannya dengan Sistem DNA. Satu²nya aktifitas yang bisa saya ambil adalah seperti berikut ini:
-
-[[https://user-images.githubusercontent.com/36441664/87288077-0f565780-c525-11ea-964c-894ed5d998b1.gif]]
-
-Aktifitas ini pun adanya ditengah² urutan yang ketiga, yaitu diantara gerak gelombang yang horizontal dan yang vertikal.
-
-Jadi ini tidak persis setelah prosesnya sebelumnya selesai. Namun justeru karena ada ditengah maka dia merupakan aktifitas yang tidak sama dengan proses gelombang.
-
-Akhirnya ketemu..
-
-[[Mapping#formulasi|<img src=https://user-images.githubusercontent.com/36441664/84525028-2b3bc300-ad05-11ea-8e08-710ab1fea0e6.png width=300>]]
-
-Kuncinya ada di situs yang saya tangkap layarnya (screenshot) di [[Mapping#Posture|kasus-2]]. Disitu ada kata² yang jika diterjemahkan hasilnya seperti ini:
-
-''<blockquote>
-* Di sisi kiri, medan neutron dikelilingi oleh tiga kekuatan tekanan yang membentuk massanya; '''dua kekuatan yang datang dari sisi kanan, dan satu kekuatan yang datang dari sisi kiri'''. Ketika kemudian medan neutron berubah menjadi neutrino, (atau ketika proton berubah menjadi antineutrino), '''terjadi kehilangan massa'''. Massa yang kehilangan neutron ketika ditransformasikan menjadi neutrino diperoleh di tempat yang berlawanan oleh proton ketika antineutrino mentransformasikannya.
-* Sehubungan dengan dugaan Hodge, saya kira itu terkait erat dengan model atom yang telah saya jelaskan. Karena volume subatomik 3D dibentuk oleh wajah 2D atau dinding 3D medan gravitasi terjerat yang bervariasi secara berkala. Dan masing-masing medan gravitasi terjerat itu '''ada di persimpangan setidaknya dua medan gravitasi''' terjerat besar yang bervariasi secara berkala juga. Dan seterusnya dengan cara besar yang tak terbatas. Hal yang sama dapat dikatakan di dalam masing-masing partikel subatomik yang diciptakan, jika kita melihat pada perspektif yang sangat kecil.
-</blockquote>''
-
-Jadi bener kan dugaan saya, memang kehilangan massa ini ada di tengah² proses yang ke-3. Prinsipnya itu DNA nya putar² sebentar ke kiri sebentar ke kanan, kalau di kita mah seperti ibu² olah raga goyang poco² biar berat badan jadi turun.. :smile:
-
-[[Channel#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83331905-ba3aeb00-a2c2-11ea-9943-e67e7b3c0f1b.png width=600>]]
-
-Kesesuaian ini sekaligus merupakan validitas dari cocok yang ke-7. Maka kita terapkan kasus ke-3 ini dengan <b><i>id: 15</i></b> dimana terhitung dari cocok yang ke-7 maka ini merupakan cocok yang ke-8.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85888653-3538e800-b814-11ea-85ba-23a56243e9e0.jpg>|https://github.com/chetabahana/method/wiki]]
-
-Sampai disini kita sudah bahas kesesuaian sampai kasus ke-4. Jadi masih ada dua kasus lagi yaitu kasus ke-5 dan ke-6. Silahkan ikuti selanjutnya..
-
-===Weights===
-
-Jika dilihat dari karakter angka nya yang berada di 2® maka saya bisa maklum. Jika angka di 5® itu berkelompok dengan masing² kelompok itu ada tiga (3) dan dua (2) maka 2® ini masing² hanya ditempati satu angka saja yaitu 26 dan 28.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------
-     +-------+                     |
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          | 5®  |
-     +-------+------         |     |
-     | 8,9:5 | (14,15) ------      |
-     +-------+                     |
-     |  10:6 | (19)                |
------+-------+------               | 6®
-     |  11:7 | (20)                |
-     +-------+                     |
-  2  |  12:8 | ({26}) -------      |
-     +-------+               |     |
-     |  13:9 | (27)          | 2®  |
------+-------+------         |     |
-     | 14:10 | (28)  --------      |
-     +-------+                     |
-  3  |    11 | (29,30,31,32) ------
-     +-------+
-     | 19:12 | (36)
------+-------+------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-
-Note:
-® = Repository
-```
-
-Ternyata dari semua struktur angka² maka hanya 2, 3, 7 dan 26 yang memiliki objek dengan jumlah 200 ke atas. Jadi kalau dibaratkan dengan pohon maka mereka itu adalah pohon angka yang paling besar diantara angka² lainnya.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg>]]
-
-Kalau 2, 3, 7 bisa maklum karena mereka itu bilangan prima.<br>
-Tapi 26? Apa istimewanya? Kenapa dia bisa memiliki begitu banyak objek..
-
-Angka duapuluh enam (26) ini memiliki objek 227 merupakan jumlah terbanyak berikutnya setelah angka dua (2) yang memiliki objek terbanyak yaitu 286.
-
-Angka tiga (3) dan tujuh (7) yang merupakan keluarga dari angka dua (2) malah lebih sedikit dari objek yang dimiliki angka 26 yaitu 200 dan 206.
-
-====Classes====
-
-Sebelum masuk ke kasus yang ke-5 terlebih dahulu sebaiknya kita bahas lebih detil tentang angka 26 ini. Kita mulai dari yang paling dasar yaitu angka 2 dan 6 yang membentuknya menjadi 26.
-
-Jika dilihat dari akar digitalnya yaitu delapan (8) berikut masing² angka pembentuknya yaitu dua (2) dan enam (6) akan mulai terkuak.
-
-Utamanya karena kedua angka 2 dan 6 ini adalah yang angka mendominasi semua proses yang terjadi pada "seluruh bilangan² prima".
-
-[[Program#Node|<img src=https://user-images.githubusercontent.com/36441664/83151272-904cc180-a126-11ea-8324-18078219b651.jpg width=600>]]
-
-Singkatnya angka dua (2) adalah.. pembentuk semua bilangan² prima yang ada:
-
-[[2#pola|<img src=https://user-images.githubusercontent.com/36441664/88474530-93f79b80-cf51-11ea-989f-b8a464b1ab6a.png>]]
-
-Diantaranya adalah bilangan² prima kembar:
-
-Sedangkan angka enam (6) sendiri itu adalah dirigen atau pengatur dari semua bilangan prima kembar. Dimana bilangan prima kembar itu selisihnya itu adalah..  dua (2):
-
-[[Trace#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png>]]
-
-Dari sini saja sudah kelihatan bahwa 26 itu bukan sembarang angka.
-
-Namun jika Anda simak di ''[[Wikipedia|https://en.wikipedia.org/wiki/26_(number)]]'' ternyata angka 26 ini relatif hanya sedikit keistimewaannya dibanding angka² lainnya yang memiliki objek lebih sedikit.
-
-Jadi sifat 26 ini karakternya betul² tertutup sehingga orang hanya bisa gali sedikit saja dari keiistimewaan² yang sebenarnya dia miliki.
-
-====Instance====
-
-Padahal salah satu keistimewaan dari 26 ini adalah sanggup menutupi solusi dari kasus yang akan dia wakili yaitu ''[[collections#Bilangan|Hipotesa Riemann]]''. Kasus yang paling tua di antara kasus2 lainnya.
-
-Kasus ini sudah berumur hampir dua abad sejak muncul tahun 1859. Betul² sebuah kasus tunggal murni dari penemunya tanpa campur tangan atau olahan lagi seperti kasus² lainnya.
-
-Berikut ihtisarnya:
-
-''<blockquote>
-* Hipotesa Riemann adalah bahwa semua nol nontrivial dari kelanjutan analitis dari fungsi zeta Riemann memiliki bagian nyata dari 1/2.
-* Sebuah bukti atau pembantahan ini akan memiliki implikasi yang luas di teori bilangan, khususnya untuk distribusi bilangan prima.
-* Hipotesis ini merupakan masalah kedelapan Hilbert, dan masih dianggap masalah terbuka yang penting pada abad kemudian.
-* Beberapa angka memiliki sifat khusus yang tidak dapat dinyatakan sebagai produk dari dua angka yang lebih kecil, misalnya, 2, 3, 5, 7, dll.
-* Angka tersebut disebut bilangan prima, dan mereka memainkan peran penting, baik dalam matematika murni maupun aplikasinya.
-* Distribusi bilangan prima tersebut di antara semua bilangan asli tidak mengikuti pola reguler.
-* Namun, ahli matematika Jerman GFB Riemann (1826 - 1866) mengamati bahwa frekuensi bilangan prima sangat erat kaitannya dengan perilaku fungsi yang rumit yang disebut fungsi Riemann Zeta
-```
-    ζ = 1 + 1/2 s  + 1/3 s  + 1/4 s  + ...
-```
-* Riemann hipotesis menegaskan bahwa semua  menarik  solusi dari persamaan ini berbaring di garis lurus vertikal tertentu.
-```
-    ζ (s) = 0
-```
-* Ini telah diperiksa untuk 10.000.000.000.000 solusi pertama.
-* Sebuah bukti bahwa itu benar untuk setiap solusi yang menarik akan menjelaskan banyak misteri di sekitar distribusi bilangan prima.
-</blockquote>''
-
-Kita pilah lagi gambar animasi dari Sistem DNA kita ambil nagian penting yang ada pada proses yang ke-5 dimana kita akan dapatkan seperti berikut ini:
-
-[[https://user-images.githubusercontent.com/36441664/87246837-f2b11580-c479-11ea-92e8-94522314c61e.gif]]
-
-Simak lagi kalimat ini:
-
-''<blockquote>Hipotesis Riemann adalah bahwa semua nol nontrivial dari kelanjutan analitis dari fungsi zeta Riemann memiliki bagian nyata dari '''1/2'''.<blockquote>''
-
-Coba lihat itu DNA lagi ngapain?<br>
-Lagi mutusin kan? 
-
-Gak ada kegiatan lain entah itu bikin kurva, isi blok, atau muter². Gak ada yang lain yang dia kerjakan sama sekali selain daripada mutusin..
-
-Coba perhatikan, dimana mutusinnya..<br>
-Di tengah kan? 
-
-Tengah tu berapa kalau bukan <b><i>1/2</i></b>.<br>
-Dari sini mulai nyambung kan? 
-
-Sebelumnya saya masukkan gambar fungsi zeta tapi itu angka 1/2 nya kecil hampir gak kliatan, nah sekarang saya masukkan lagi. Saya kasih yang angka 1/2 nya gede sendiri:
-
-[[Branching#validasi|<img src=https://user-images.githubusercontent.com/36441664/84536499-2cc2b680-ad18-11ea-926d-5b877b17afd4.jpg width=400>]]
-
-Ingat bahwa kita belum bicara solusi. Kita hanya sampai titik adanya kecocokan dengan Sistem DNA. Jangan kawatir kita akan bahas detil di repository yang terkait.
-
-[[Program#internal|<img src=https://user-images.githubusercontent.com/36441664/84902369-f2219b00-b0d6-11ea-9ad7-0d5cb984289d.png width=600>]]
-
-Disitu kita akan pelajari solusi yang dipublikasikan dari berbagai referensi. Setelah itu baru bicara solusi. Yang jelas solusi ini sudah hampir 200 tahun tak tersentuh. Saya harus lakukan pendekatan baik² kulonuwun gitu sama angka 26.
-
-[[Route#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83908974-25d4fa80-a792-11ea-97e2-43bf33fbdc3a.jpg>]]
-
-Dengan kesesuaian ini maka kita terapkan kasus ini dengan <b><i>id: 26</i></b> dan jika dihitung dari awal ini merupakan cocok yang ke-9
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png>|https://github.com/chetabahana/trace/wiki]]
-
-"Sehr leider Herr Riemann. Leute können den Fall immer noch nicht lösen.."
-
-===Branches===
-
-Sekarang kita masuk ke kasus yang terakhir yaitu kasus ke-6 dimana kita akan terapkan angka duapuluh delapan (28). Seperti 26 mereka ini bekerja sendiri² sehingga karakternya itu tertutup.
-
-Karakter yang tertutup ini dikarenakan keduanya dipengaruhi oleh angka delapan (8) dengan skema yang berbeda:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------
-     +-------+                     |
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          | 5®  |
-     +-------+------         |     |
-     | 8,9:5 | (14,15) ------      |
-     +-------+                     |
-     |  10:6 | (19)                |
------+-------+------               | 6®
-     |  11:7 | (20)                |
-     +-------+                     |
-  2  |  12:8 | (26) ---------      |      26 » 2 + 6 = 8
-     +-------+               |     |                       
-     |  13:9 | (27)          | 2®  |                       
------+-------+------         |     |
-     | 14:10 | ({28})  ------      |      28 = 2 & 8
-     +-------+                     |
-  3  |    11 | (29,30,31,32) ------
-     +-------+
-     | 19:12 | (36)
------+-------+------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-
-Note:
-® = Repository
-```
-
-Angka 28 ini memiliki objek jauh lebih sedikit yaitu 88. Namun angka 88 dibangun dari angka 8 sebanyak dua (2) kali.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------            <-------
-     +-------+                     |           
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          | 5®  |           5' and 3' = 8' <-
-     +-------+------         |     |                            |
-     | 8,9:5 | (14,15) ------      |                            |
-     +-------+                     |                            |
-     |  10:6 | (19)                |                            |
------+-------+------               | 6®         -------         |
-     |  11:7 | (20)                |                            |
-     +-------+                     |                            |
-  2  |  12:8 | (26) ---------      |                            |
-     +-------+               |     |                            |
-     |  13:9 | (27)          | 2®  |           3' and 5' = 8'   |
------+-------+------         |     |                       |    |
-     | 14:10 | ({28})  ------      | 28 = 2 & 8 = 2 x 8' = 8' & 8' » 88 objects
-     +-------+                     |
-  3  |    11 | (29,30,31,32) ------            <--------
-     +-------+
-     | 19:12 | (36) √
------+-------+------                      
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-
-Note:
-® = Repository
-```
-
-Di projek ini selain 28 maka objek yang sama ada di angka tigapuluh delapan (38). Semua ada angka 8 nya. Pertanda adanya suatu proses bolak-balik yang berbelit² terjadi pada keduanya karena karakter 88 ini.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|      i   |   f
------+----------+------
-     |    1,2:1 | (2,3) --------------              -------------
-     +----------+                     |
-     |      3:2 | (7)                 |
-     +----------+------               |
-     |    4,6:3 | (10,11,12) ---      |
-  1  +----------+               |     |
-     |      7:4 | (13)          | 5®  |             5' and 3' = 8'
-     +----------+------         |     |
-     |    8,9:5 | (14,15) ------      |
-     +----------+                     |
-     |     10:6 | (19)                |
------+----------+------               | 6®          ------------- } 2 x 8' = 28Δ
-     |     11:7 | (20)                |
-     +----------+                     |
-     |     12:8 | (26) ---------      |
-     +----------+               |     |  
-     |     13:9 | (27)          | 2®  |            3' and 5' = 8'
-  2  +----------+------         |     |
-     |    14:10 | (28)  --------      |
-     +----------+                     |
-     | 15,18:11 | (29,30,31,32) ------
-     +----------+
-     |    19:12 | (36)            28Δ
------+----------+----------------  | ------       <-------
-     |    20:13 | (38) = 3 & 8 = 2 & 8' + 1 & 8' 
-     +----------+                             |
-     | 21,22:14 | (40,41) ------------        |
-     +----------+                     |       |
-     |    23:15 | (42)                | 6®    8'= 3' and 5'
-  3  +----------+                     |
-     | 24,27:16 | (43,44,45,46) ------
-     +----------+
-     |    28:17 | (50) √
-     +----------+
-     |    29:18 | (68) √
------+----------+------                           <-------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-```
-
-Pada ujungnya belitan² 88 ini akan terintegrasi ke dalam sistem. Bagaimana cara mereka melakukannya? Silahkan ikuti selanjutnya.
-
-====Resolusi====
-
-Sekarang kita bahas kasus untuk angka 28 yaitu [[Collections#Grouping|Masalah P vs NP]]. Berikut ihtisarnya:
-
-''<blockquote>
-* Masalah P versus NP adalah apakah, untuk semua masalah algoritme dapat memverifikasi sebuah solusi yang diberikan cepat (yaitu, dalam waktu polinomial), algoritme juga dapat menemukan solusi yang cepat. 
-* Yang pertama menggambarkan kelas masalah disebut NP, sedangkan yang kedua menggambarkan P. Pertanyaannya adalah apakah atau tidak semua masalah di NP juga di P.
-* Ini umumnya dianggap salah satu pertanyaan terbuka yang paling penting dalam matematika dan ilmu komputer teoretis karena memiliki konsekuensi yang luas dengan masalah lain dalam matematika, biologi, filsafat, dan kriptografi.
-* Matematikawan dan ilmuwan komputer berharap bahwa P ≠ NP.
-* Misalkan Anda sedang mengatur akomodasi perumahan untuk sekelompok empat ratus mahasiswa. Ruang terbatas dan hanya seratus siswa yang akan menerima tempat di asrama.
-* Untuk memperumit masalah, Dekan telah memberi Anda daftar pasangan siswa yang tidak kompatibel, dan meminta agar tidak ada pasangan dari daftar ini muncul dalam pilihan akhir Anda.
-* Ini adalah contoh dari apa yang oleh para ilmuwan komputer disebut sebagai masalah NP, karena mudah untuk memeriksa apakah pilihan yang diberikan dari seratus siswa yang diusulkan oleh rekan kerja memuaskan (yaitu, tidak ada pasangan yang diambil dari daftar rekan kerja Anda juga muncul pada daftar dari kantor Dean), namun tugas menghasilkan daftar seperti itu dari awal tampaknya sangat sulit sehingga sama sekali tidak praktis.
-* Memang, jumlah total cara memilih seratus siswa dari empat ratus pelamar lebih besar dari jumlah atom di alam semesta yang diketahui! 
-* Dengan demikian tidak ada peradaban masa depan yang bisa berharap untuk membangun superkomputer yang mampu menyelesaikan masalah dengan kekerasan; yaitu dengan memeriksa setiap kemungkinan kombinasi 100 siswa. 
-* Namun, kesulitan yang tampak ini mungkin hanya mencerminkan kurangnya kecerdikan programmer Anda. 
-* Bahkan, salah satu masalah yang menonjol dalam ilmu komputer adalah menentukan apakah ada pertanyaan yang jawabannya dapat dengan cepat diperiksa, tetapi yang membutuhkan waktu yang sangat lama untuk diselesaikan dengan prosedur langsung apa pun.
-* Masalah-masalah seperti yang tercantum di atas tentu saja tampaknya seperti ini, tetapi sejauh ini belum ada yang berhasil membuktikan bahwa salah satu dari mereka benar-benar sangat keras seperti yang terlihat, yaitu, bahwa memang tidak ada cara yang layak untuk menghasilkan jawaban dengan bantuan komputer. 
-</blockquote>''
-
-Jadi simpelnya ini ibarat induk ayam sama telor.<br>
-Itu mana yang duluan ada di dunia ini?
-
-Misal Anda jawab salah satunya, pake alasan ini dan itu..<br>
-Taruhlah Anda benar. Lalu apa buktinya? 
-
-Ribet kan?
-
-Jadi kasusnya itu memecahkan suatu persoalan yang berbelit² gak bisa ditarik ujungnya itu dimana. Sekaligus kalaupun mau ditarik solusinya itu juga terus buktinya apa? 
-
-Ya persis seperti induk ayam sama telor tadi..<br>
-Ini yang saya maksud dengan karakter 88.
-
-Terus apakah Sistem DNA juga begitu?<br>
-Ya gak lah.. Buktinya badan kita aman² aja. Gak kenapa² ya kan? 
-
-Nah disini letak solusinya gimana itu angka 28 bekerja memecahkan maslaah seperti ini dengan karakter 88 yang dimilikinya.
-
-[[Collections|<img src=https://user-images.githubusercontent.com/36441664/84743844-b0acc500-afdc-11ea-8311-3affd4bf0c69.gif>]]
-
-Angka 88 ini ibarat dua ekor ular melingkar membentuk angka 8, tapi kepala sama ekornya gak keliatan yang mana saking mirip semua badannya.
-
-Nah sekarang kembali ke Sistem DNA, kita ambil posisi terakhir.
-
-[[https://user-images.githubusercontent.com/36441664/87246870-30ae3980-c47a-11ea-83e8-427c5155aeb0.gif]]
-
-Disini proses yang terjadi mirip kasus ke-2 yaitu [[Mapping|Hodge Conjecture]] tentang mengisi blok² geometris suatu bentuk.
-
-Apakah kasusnya sama?
-
-Prinsipnya sama. Tapi solusi yang diminta gak sama. Ini identik seperti kasus-1 dengan subjek. Jika subjek adalah aksi menghitung objek maka kasus-1 minta cara untuk lakukan aksinya.
-
-Jadi kaitannya disitu antara kasus-6 dan kasus-2. Jika kasus-2 menghitung objeknya maka kasus-6 minta caranya. Kasus-2 kan taunya kasus-1 deket sama subjek maka dia nanya lagi ke kasus-1.
-
-Nah kasus-1 deket memang sama subjek. Subjek ini yang kasih ke kasus-1, karena yang nanya kasus-6 maka supaya gak bocor pakai sms 26 spasi bla bla. Lalu kasus-2 ini bisa kasi bocorannya sms 26 ini ke kasus-6 pakai sms ketik reg 28 spasi bla bla.
-
-Maka semua kasus milenial ini sebenarnya saling berkaitan kalau berkaca dari Sistem DNA. Kita aja yang gak tau karena mereka pakai sms.. :rofl:
-
-[[Application#validasi|<img src=https://user-images.githubusercontent.com/36441664/84656283-a2a76780-af3c-11ea-930d-049952522888.png width=350>]]
-
-Sekarang amati gambar ini. Ini adalah cara Sistem DNA mengisi blok²nya:
-
-[[Trace#komposisi|<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg width=500>]]
-
-Coba amati..<br>
-Ada benang merahnya gak? 
-
-Belum dapet?<br>
-Coba simak lagi kalimat ini:
-
-''<blockquote>
-Ini adalah contoh dari apa yang oleh para ilmuwan komputer disebut sebagai masalah NP, karena mudah untuk memeriksa apakah pilihan yang diberikan dari seratus siswa yang diusulkan oleh rekan kerja memuaskan (yaitu, tidak ada pasangan yang diambil dari daftar rekan kerja Anda juga muncul pada daftar dari kantor Dean), namun tugas menghasilkan daftar seperti itu dari awal tampaknya sangat sulit sehingga sama sekali tidak praktis.</blockquote>''
-
-Nah sekarang coba bayangkan jika pada gambar di atas blok² itu bangku siswa²..<br>
-Ketemu kan.. Nyambungnya gimana..
-
-Jadi pada Sistem DNA juga sama. Itu ada mekanisme pemilihan siswa² untuk isi blok². Apakah mereka punya daftar siswa² untuk memilih mereka isi blok? 
-
-Nah realisasinya gak hanya itu. Mereka juga bahkan harus perbaiki siswa² yang error. Bayangkan kalau Sistem DNA ditubuh kita ini isinya siswa² error. Buyar kan? 
-
-[[Directions#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/83518651-e6de4500-a504-11ea-9f2e-f9fbdba089be.jpg width=600>]]
-
-Padahal mereka itu bekerja bukan dengan ratusan siswa, berikut ini gambaran bagaimana kecepatan yang dilakukan dalam per detiknya:
-
-''<blockquote>Berhubung dengan kompleksitas struktur kromatin, garpu replikasi pada eukariota bergerak hanya dengan kecepatan '''[[50 pb tiap detik|https://id.m.wikipedia.org/wiki/Replikasi_DNA]]'''. Sebelum melakukan penyalinan, DNA harus dilepaskan dari nukleosom pada garpu replikasi sehingga gerakan garpu replikasi akan diperlambat menjadi sekitar 50 pb tiap detik. Dengan kecepatan seperti ini '''diperlukan waktu sekitar 30 hari untuk menyalin molekul DNA kromosom''' pada kebanyakan mamalia.<blockquote>''
-
-Kebayang kan gimana cepet kerjanya tu DNA?<br>
-Apakah komputer sekarang bisa kerja secepat itu? 
-
-[[Track#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif>]]
-
-Pasti udah ngebul tu komputer.. Jadi ini pasti ada skemanya maka Sistem DNA bisa kerja secepat itu. Kalo gak pake skema yang tepat pasti udah ngebul juga mereka itu..
-
-Jadi jawabannya itu ada. Alam sudah lakukan hal itu sejak dia tercipta. Yang jadi masalah gimana itu caranya ya kan.. Nah menurut saya rahasianya ada di karakter angka 28.
-
-[[Tree#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/81787622-870b0480-952b-11ea-909e-46327ca94c31.png>]]
-
-Dengan kesesuaian ini maka kita terapkan kasus yang berada di urutan terakhir ini dengan <b><i>id: 28</i></b>. Jika dihitung dari awal maka kesesuaian ini merupakan cocok yang ke-10 persis tepat 2 + 8 dari angka 28 ini dengan jumlahnode dari [[Mapping#Basis|tetraktis]] yaitu sepuluh (10).
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/track/wiki]]
-
-Sampai disini maka pemetaan karakter angka selesai dilakukan pada seluruh kasus.
-
-====Piramida====
-
-* [[Complementary lattice arrays for coded 2 aperture imaging (Pdf 7.5Mb)|https://github.com/chetabahana/skema/files/5011812/JA-255120_AUTHOR_1.pdf]]
-
-Dapat Anda lihat bahwa untuk ''[[Collections#destinasi|enam (6) kasus]]'' selesai diterapkan pada angka 36 yang merupakan gabungan angka 3 & 6 dan juga perkalian  6 x 6.
-
-<br>[[Interface#Desain|<img src=https://user-images.githubusercontent.com/36441664/82456613-aaf7b880-9ade-11ea-8fe4-d1fd643d71c1.gif width=300>]]
-
-Multiplikasi angka enam (6) yaitu 6 x 6 ini adalah skema sampai layar kedua (2). Disini kita berhubungan angka sembilan (9) sebagai angka gabungan untuk format penjumlahan 3 + 6.
-
-[[Skema#Desain|<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=350>]]
-
-Pada bagian ini kita tidak akan sampai ke detil bagaimana solusi dari masing² kasus. Yang akan kita bahas adalah skema dari pemetaan karakter angka dari masing² kasus sehingga dapat memunculkan formasi menuju solusi.
+''<blockquote>The definite key to identify whether you use our concept is when there '''a kind''' of development item lies a unified assignment in hexagonal form by '''six (6) corresponding''' sets while each sets pick a combination of '''six (6) routes''' with a pairing of '''six (6) to six (6) of all channels'''.</blockquote>''
 
 ==Konfigurasi==
 
