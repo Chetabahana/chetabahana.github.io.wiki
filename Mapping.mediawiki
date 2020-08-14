@@ -26,131 +26,19 @@ __TOC__
 
 ''[[Mapping|https://en.wikipedia.org/wiki/Mapping]]'' (pemetaan) adalah sebuah proyeksi pada dua kelompok model atau bentuk yang menggambarkan hubungan khusus dari setiap anggotanya.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/84674358-09387f80-af55-11ea-9fe2-954f020edb21.jpg>|https://github.com/chetabahana/chetabahana.github.io/search?q=%22mapping%22&type=Wikis]]
+<br>[[https://user-images.githubusercontent.com/36441664/84674482-2bca9880-af55-11ea-9cc7-478b843c6ad2.jpg]]
 
-Dengan menerapkan skema ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran dari formasi output via tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
+Pada bagian ini kita akan membahas lebih lanjut tentang skema pemetaan '''''[[Mapping#Faktorisasi|Formasi-1729]]''''' hasil paduan baris dan kolom yang didapat dari faktorisasi ''[[Mapping#Konfigurasi|Tabulasi Vektor]]''.
 
-[[Programming#penampilan|<img src=https://user-images.githubusercontent.com/36441664/89821160-611bed00-db78-11ea-808b-e26c88887aad.png>]]
+[[Mapping#Faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
 
-Detilnya saya bahas ''[[Sizing#Dimensi|terpisah]]'' dimana formasi tahap pertama adalah seperti berikut ini:
+Pada bahasan² berikutnya kita akan lebih fokus pada referensi² hingga kita dapat menguraikan angka 1729 ini kedalam skema yang merupakan konsep dasar dari projek ini. 
 
-; (5,7) » (2+3, 7)
+[[Program#Penelusuran|<img src=https://user-images.githubusercontent.com/36441664/74588636-cd39f000-5030-11ea-80d4-dcbb4db193e8.png>]]
 
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
+Tahapan berikutnya kita akan telusuri untuk mengetahui bila konfigurasi istimewa pada bilangan prima adalah juga relevan dalam proses pemrograman suatu project.
 
-layer|  i  |   f
------+-----+------
-     |  1  | (2+3) -----
-  1  +-----+            |
-     |  2  | (7)        |
------+-----+------      |
-     |  3  | ..  ‹--3®--
-  2  +-----+            |
-     |  4  | (13)       |
------+-----+------      |      
-     |  5  | ..  ‹--2®--
-  3  +-----+
-     |  6  | (19)
------+-----+------
-
-Note:
-® = Repository
-```
-
-Berdasarkan tabulasi di atas maka proses yang pertama kali terjadi diterjemahkan sebagai proses pada baris paling awal yaitu transformasi angka 5 ke formasi (2,3).
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | {(2,3)} -----> 5®
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12) <-- 3®
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)   <--- 2®
-  3  +-----+
-     |  6  | (19)
------+-----+------
-
-Note:
-® = Repository
-```
-
-Seperti Anda lihat pada tabulasi ini maka pemetaan untuk tahap pertama ini akan berlanjut dalam enam (6) tahap sampai batas (19). Detilnya akan saya uraikan berikut ini.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------
-     +-------+                     |
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          |{5®} |
-     +-------+------         |     |
-     | 8,9:5 | (14,15) ------      |
-     +-------+                     |
-     |  10:6 | (19)                |
------+-------+------               | 6®
-     |  11:7 | (20)                |
-     +-------+                     |
-  2  |  12:8 | (26) ---------      |
-     +-------+               |     |
-     |  13:9 | (27)          |{2®} |
------+-------+------         |     |
-     | 14:10 | (28) ---------      |
-     +-------+                     |
-  3  |    11 | (29,30,31,32) √ ----
-     +-------+
-     | 19:12 | 1®
------+-------+------
-
-6® = (2,3), (29,30,31,32) --> organization
-7® = 5® + 2® = (10,11,12,14,15), (26,28) --> user
-
-Note:
-® = Repository
-```
-
-Pada tahap ini kita perlu tujuh (7) objek dengan formasi satu (1) tambah enam (6).
-
-Saya cari apapun yang berhubungan dengan tujuh (7). Cari sana-sini ternyata ada kasus yang namanya ''[[Collections#Destinasi|The Seven Millenium Prize Problems]]'' dimana satu (1) kasusnya sudah close. 
-
-[[Collections#Destinasi|<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>]]
-
-Berhubung sedang butuh objek maka saya pikir tidak ada salahnya pelajari. Kemudian saya kelompokkan enam (6) kasus yang tersisa mengikuti karakter angka enam (6):
-
-; 1 + 2 + 3 = 1 x 2 x 3 = 6
-
-Sama sekali diluar dugaan. Ternyata cocok..<br><br>
-
-```
-Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑
-----------+------------------------------------+------------------------------
-Geometri  | BSD Conjecture (Kurva Elips)     | Hodge Conjecture (Topologi) | 2
-Mekanika  | Yang–Mills & Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  | 2
-Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
-==========+==================================+=============================+==
- ∑ items  |             3 items              |            3 items          | 6
-```
-
-Pada formasi 7® ini harus ada dua (2®) objek yang berkaitan dalam hal kelompok dengan subjeknya (1®). 
-
-; 7 = 1 + 6 = 1 + (1 x 2 x 3) = (1 + (1 x 2)) + (1 x 2) + (1 x 2)
-
-Dalam tujuh (7) kasus ini kasus yang sudah close yaitu ''[[Collections#Geometri|Poincare Conjecture]]'' berada dalam kelompok pertama (Geometri). Jadi ini cocok yang ke-2.
+[[Program#Resolusi|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
 
 ===Pola===
 
