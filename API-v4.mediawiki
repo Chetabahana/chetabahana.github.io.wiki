@@ -3,7 +3,6 @@ __TOC__
 https://github.blog/2016-09-14-the-github-graphql-api/<br>
 https://developer.github.com/v4/
 
-
 ==Perubahan==
 
 Alasan tentang perpindahan ke GraphQL adalah bahwa tidak ada standar yang benar-benar cocok dengan persyaratan berikut ini:
@@ -15,5 +14,190 @@ Alasan tentang perpindahan ke GraphQL adalah bahwa tidak ada standar yang benar-
 * menghasilkan klien alih-alih memasok tambalan secara manual ke rangkaian Octokit kami
 * mempelajari berbagai spesifikasi API yang dibuat untuk membuatnya lebih mudah
 
+==Korelasi==
 
+[[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>|http://www.tiem.utk.edu/~gross/c++man/]]
+
+[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg>]]
+
+[[Implementasi#Artifacts|<img 
+src=https://user-images.githubusercontent.com/36441664/83940381-05e31c80-a80e-11ea-80e3-f3339c957058.jpg>]]
+
+```json
+Kelompok  | Sifat Objek: {Statis}              | Sifat Objek: {Dinamis}
+----------+------------------------------------+------------------------
+Geometri  | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) 
+Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi) 
+Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan)
+```
+
+[[https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png]]
+
+[[Mapping#Penelusuran|<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>]]
+
+===Arsitektur===
+
+```json
+Kelompok  | Sifat Objek: Statis                | Sifat Objek: Dinamis
+----------+------------------------------------+------------------------
+Geometri  | {BSD Conjecture (Kurva Elips)}     | {Hodge Conjecture (Topologi)}
+Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi) 
+Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan)
+```
+
+
+====Histori====
+
+[[Attribute#Prinsip|<img src=https://user-images.githubusercontent.com/36441664/87246384-479f5c80-c477-11ea-9044-a6602bf27a4f.gif>]]
+
+[[https://user-images.githubusercontent.com/36441664/83331801-692af700-a2c2-11ea-8586-d98aab036c11.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/83331802-6a5c2400-a2c2-11ea-9109-56d85d351a75.png]]
+
+[[https://user-images.githubusercontent.com/36441664/72424845-3374ee00-37b9-11ea-8348-aba31f2c6a12.png]]
+
+[[https://user-images.githubusercontent.com/36441664/71369262-c1a3ed00-25dc-11ea-8fd9-0845528b8f47.png]]
+
+====Struktur====
+
+* [[Comprehensive review of antimicrobial activities of plant flavonoids|https://link.springer.com/article/10.1007/s11101-018-9591-z]]
+
+<table><tr>
+<td>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
+</td>
+<td>[[https://user-images.githubusercontent.com/36441664/87281186-298c3780-c51d-11ea-9fee-9b1d0969497d.gif]]</td>
+</tr></table>
+
+
+[[https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/72318281-6ee6be00-36ce-11ea-8d86-f718511ce55f.png]]
+
+[[https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png]]
+
+[[https://user-images.githubusercontent.com/36441664/72318952-524b8580-36d0-11ea-83cf-7626818bc269.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/81967619-659e3b80-9645-11ea-9759-7d240669c3f5.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/81966486-d0e70e00-9643-11ea-82d1-7a1250ced744.jpg]]
+
+===Konfigurasi===
+
+```json
+Kelompok  | Sifat Objek: Statis                  | Sifat Objek: Dinamis
+----------+--------------------------------------+------------------------
+Geometri  | BSD Conjecture (Kurva Elips)         | Hodge Conjecture (Topologi) 
+Mekanika  | {Yang–Mills and Mass Gap (Partikel)} | {Navier–Stokes (Turbulensi)}
+Algoritma | Riemann Hypothesis (Bilangan)        | P vs NP Problem (Kerumitan)
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76504082-96ad9480-6479-11ea-8b0c-8ce970378938.png width=400>]]
+
+====Hubungan====
+
+[[Method#Prinsip|<img src=https://user-images.githubusercontent.com/36441664/87288077-0f565780-c525-11ea-964c-894ed5d998b1.gif>]]
+
+```
+|                168 (Method)              |          329 (Attribute)          |          289 (Artifacts)          |
++-----+------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|   1 |    2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |  10 |  11 |  12 |  13 |  14 |  15 |  16 |  17 |  18 |  19 |
++-----+------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|   2 |   60 |  40 |   1 |  30 |  30 |   5 |   1 |  30 | 200 |   8 |  40 |  50 |   1 |  30 | 200 |   8 |  10 |  40 |
++-----+------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+| 786 | 1729 | 289 | 139 | 157 | 157 | 168 | 139 | 157 | 114 | 248 | 289 | 329 | 139 | 157 | 114 | 248 | 285 | 289 |
++-----+------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  °  | ΔΔΔΔ    ΦΦ |  •     ΔΔ    ΔΔ    ¤  |  •     ΔΔ   ΦΦΦ    Φ     ΦΦ  ¤¤¤¤ |  •     ΔΔ   ΦΦΦ    Φ     ¤¤ |  ΦΦ |  
+                                                                               |        786 + 157 » ΦΦ       |
+Note:
+• = Init
+¤ = Terms
+Φ = Mirror
+Δ = Modulus
+```
+====Komponen====
+
+* [[JSON Blob: create, edit, view, format, and share JSON|https://jsonblob.com/]]
+
+<br><table><tr>
+<td>[[https://user-images.githubusercontent.com/36441664/87246582-8da8f000-c478-11ea-89f0-7a9ce6be2001.gif]]
+</td>
+<td>[[https://user-images.githubusercontent.com/36441664/87246729-5dae1c80-c479-11ea-8b55-6b8baf1b5bd6.gif]]
+</td>
+</tr></table>
+
+[[Implementasi#interaksi|<img src=https://user-images.githubusercontent.com/36441664/72319879-f8988a80-36d2-11ea-9ff1-1143c2b44962.png>]]
+
+```
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "{{ site.title | xml_escape }}",
+    "description": {{ site.description | jsonify }},
+    "home_page_url": "{{ "/" | absolute_url }}",
+    "feed_url": "{{ page.url | absolute_url }}",{% if page.redirect.from %}
+    "redirect_from": "{{ page.redirect.from | absolute_url }}",{% endif %}
+    "user_comment": "This feed allows you to read the skema from this site..",
+    "items": []
+}
+```
+output
+```
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Chetabahana Project - A Way To Win The Market | GitHub Page",
+    "description": "Halaman Presentasi dari 'Chetabahana Project' berikut Tutorial Situs GitHub dengan Jeckyll",
+    "home_page_url": "https://chetabahana.github.io/",
+    "feed_url": "https://chetabahana.github.io/01/feed.json",
+    "redirect_from": "https://chetabahana.github.io/01/feed.json",
+    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
+    "items": []
+}
+```
+
+===Development===
+
+```json
+Kelompok  | Sifat Objek: Statis                 | Sifat Objek: Dinamis
+----------+-------------------------------------+------------------------
+Geometri  | BSD Conjecture (Kurva Elips)        | Hodge Conjecture (Topologi) 
+Mekanika  | Yang–Mills and Mass Gap (Partikel)  | Navier–Stokes (Turbulensi) 
+Algoritma | {Riemann Hypothesis (Bilangan)}     | {P vs NP Problem (Kerumitan)}
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70845627-8dfdf000-1e83-11ea-84ff-3c371d50cf04.png>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/68163833-f6f16e80-ff8d-11e9-9ac5-7ab4415920b0.png width=800>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71186381-b33d9480-22af-11ea-898a-11f0b3de129f.png>|https://heartbeat.fritz.ai/automl-the-next-wave-of-machine-learning-5494baac615f]]
+
+====Penelusuran====
+
+[[Track#Prinsip|<img src=https://user-images.githubusercontent.com/36441664/87246837-f2b11580-c479-11ea-92e8-94522314c61e.gif>]]
+
+[[https://user-images.githubusercontent.com/36441664/82582678-9b4ea180-9bbc-11ea-923c-f2899003a9c0.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/83051871-c6cc0300-a078-11ea-9026-6c377ddbe241.jpg]]
+
+====Implementasi====
+
+[[Trace#Prinsip|<img src=https://user-images.githubusercontent.com/36441664/87246870-30ae3980-c47a-11ea-83e8-427c5155aeb0.gif>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71578135-88fa9b00-2b29-11ea-8287-c6ac6aae1358.png width=500>|https://www.researchgate.net/figure/Scientometrics-Co-authorship-Network-of-Institutions_fig3_233927862]]
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png width=600>]]
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/73434998-5dfaa580-437a-11ea-9a00-7ce5884a2bad.png width=700>]]
+
+[[Mapping#Basis|<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png width=700>]]
+
+Sekian.<br><br>
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+
+==''Referensi''==
+* [[Spec Compliance: Strict input coercion for scalars|https://github.com/graphql/graphql-js/issues/1324#issuecomment-390011471]]
+* [[GraphQL error: Schema must be an instance of GraphQLSchema|https://github.com/apollographql/react-apollo/issues/742]]
+* [[Error: Cannot use GraphQLObjectType “__Directive” from another module or realm|https://stackoverflow.com/a/55026878/4058484]]
 .
