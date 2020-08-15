@@ -1,921 +1,521 @@
+''[[Optimasi]]'' adalah pengejawantahan dari uraian tentang ''[[Program#matriks|formasi 2-8-6]]'' berupa detil [[konsep|https://marketleader.github.io/]] dan ''[[Diagram#modul|modul²]]'' yang dipakai sebagai dasar [[programming#implementasi|pemrograman]].
+
 __TOC__
 
-==Arsitektur==
-[[https://user-images.githubusercontent.com/36441664/84744663-be167f00-afdd-11ea-89ec-0a89f3e7b94f.jpg]]
+==Definisi==
+[[<img src=https://user-images.githubusercontent.com/36441664/85039396-e22ab980-b1b1-11ea-9399-f9c29ab5f301.jpg width=700>|https://github.com/MarketLeader/optimasi/wiki]]
 
-===Mekanisme===
-[[https://user-images.githubusercontent.com/36441664/84744616-b22abd00-afdd-11ea-8e41-1fbe57183b3c.jpg]]
+[[https://user-images.githubusercontent.com/36441664/85040878-777a7d80-b1b3-11ea-8b34-91781d38ccad.jpg]]
 
-===Githooks===
-
-* [[Dokumentasi - githooks|https://mirrors.edge.kernel.org/pub/software/scm/git/docs/githooks.html]]
-* [[How can I get Git to follow symlinks?|https://stackoverflow.com/a/18692600/4058484]]
+[[https://user-images.githubusercontent.com/36441664/85040867-73e6f680-b1b3-11ea-9469-7fcca4f2c10d.png]]
 
 ```
-#!/bin/sh
-# (replace "find ." with "find ./<path>" below, to work with only specific paths)
-
-# (these lines are really all one line, on multiple lines for clarity)
-# ...find symlinks which do not dereference to directories...
-find . -type l -exec test '!' -d {} ';' -print -exec sh -c \
-# ...remove the symlink blob, and add the content diff, to the index/cache
-    'git rm --cached "$1"; diff -au /dev/null "$1" | git apply --cached -p1 -' \
-# ...and call out to "sh".
-    "process_links_to_nondir" {} ';'
-
-# the end
+Φ = 0.1618
+16 + 18 = 34
+34/55 = 0.1618
 ```
-Dalam pemrograman Hooks dapat Anda tempatkan di direktori hooks untuk memicu tindakan pada titik tertentu dalam eksekusi git. Kait yang tidak memiliki set bit yang dapat dieksekusi diabaikan.
+[[https://user-images.githubusercontent.com/36441664/85040790-5fa2f980-b1b3-11ea-8c57-4cfbc980a184.jpg]]
 
-<br>Tehnik ini sering sekali digunakan dalam pembuatan plugin,component dalam suatu aplikasi baik cms,ecommerce,intranet aplikasi.
+[[https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg]]
 
-Secara default direktori hooks adalah $ GIT_DIR / hooks, tetapi itu dapat diubah melalui variabel konfigurasi core.hooksPath (lihat git-config (1)).
+[[https://user-images.githubusercontent.com/36441664/85040840-6cbfe880-b1b3-11ea-85a0-2502a7e425a2.png]]
 
-Sebelum Git memanggil sebuah hook, ia mengubah direktori kerjanya menjadi $ GIT_DIR dalam repositori kosong atau root dari pohon yang berfungsi dalam repositori non-telanjang. 
+===Dimensi===
+[[https://user-images.githubusercontent.com/36441664/86006504-41a18880-ba40-11ea-974c-12883aba9348.gif]]
 
-Pengecualian adalah kait yang dipicu selama push (pra-terima, perbarui, pasca-terima, pasca-pembaruan, push-to-checkout) yang selalu dijalankan dalam $ GIT_DIR.
+[[https://user-images.githubusercontent.com/36441664/85039106-95df7980-b1b1-11ea-8ec8-3c351c6a57bd.png]]
 
-Hooks bisa mendapatkan argumen mereka melalui lingkungan, argumen command-line, dan stdin. Lihat dokumentasi untuk setiap kait di bawah ini untuk detailnya.
+[[https://user-images.githubusercontent.com/36441664/85039123-9a0b9700-b1b1-11ea-92e6-8bb7a8de1f09.jpg]]
 
-git init dapat menyalin kait ke repositori baru, tergantung pada konfigurasinya. Lihat bagian "TEMPLATE DIRECTORY" di git-init (1) untuk detailnya. Ketika sisa dokumen ini mengacu pada "kait default", itu berbicara tentang templat default yang dikirimkan bersama Git.
+[[https://user-images.githubusercontent.com/36441664/85039116-9841d380-b1b1-11ea-8af9-1eff3cb33b0e.jpg]]
 
-==Struktur==
+[[https://user-images.githubusercontent.com/36441664/85039113-96781000-b1b1-11ea-8795-1243ce73fbec.jpg]]
 
-* [[Document Object Model|https://eloquentjavascript.net/14_dom.html]]
-* [[DOM API Comparisons|https://accessibility.linuxfoundation.org/a11yspecs/atspi/adoc/a11y-dom-apis.html]]
+[[https://user-images.githubusercontent.com/36441664/85039447-f373c600-b1b1-11ea-8e2c-508ccfcf2d68.png]]
 
-[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
-
-<source lang="Ruby">
-directory _assets  
-   directory a  
-     file a1 <- weight: 1    
-     file a2 <- weight: 2       
-   directory b    
-     file b1 <- weight: 1    
-     file b2 <- weight: 2        
-     directory c    
-        file c1 <- weight: 1    
-        file c2 <- weight: 2  
-</source>
-
-===Metoda Saring===
-https://jekyllrb.com/docs/templates/ <br>
-sort: 'weight'
-
-<source lang="Ruby">
-{% assign assets = site.assets | sort: 'weight' %}
-{% for asset in assets %} 
-{ 
-    "title": {{ asset.title }}
-} 
-{% unless forloop.last %},{% endunless %}
-{% endfor %}
-</source>
-
-===Hasil Saring===
-<source lang="Ruby">
-{  
-    "title": file a1     <- weight: 1 
-}, 
-{  
-    "title": file b1     <- weight: 1
-}, 
-{  
-    "title": file c1     <- weight: 1
-}, 
-{  
-    "title": file a2     <- weight: 2
-}, 
-{  
-    "title": file b2     <- weight: 2
-}, 
-{  
-    "title": file c2     <- weight: 2
-}
-</source>
+Silahkan Anda ikuti ''[[cerita selanjutnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Logics]]'' dengan klik tautan atau gambar. Ikuti terus tautan² yang saya cantumkan di ujung uraian. Nanti Anda akan kembali ke sub persis dibawah ini. 
 
 
-===Target Saring===
-<source lang="Ruby">
-{   
-   "title": directory a,   
-   "files": [               
-      {   
-         "title": file a1     <-- weight: 1 
-      },                       
-      {   
-         "title": file a2     <-- weight: 2
-      }                       
-   ]                       
-}, 
-{   
-   "title": directory b,
-   "files": [             
-      {   
-         "title": file b1     <-- weight: 1
-      },                        
-      {   
-         "title": file b2     <-- weight: 2   
-      },                        
-      {   
-         "title": directory c,
-         "files": [            
-            {   
-               "title": file c1      <-- weight: 1 
-            },                        
-            {   
-               "title": file c2      <-- weight: 2  
-            }                                         
-         ]           
-      }                                         
-   ]                                                       
-}   
-</source>
+====Korelasi====
+[[https://user-images.githubusercontent.com/36441664/85039165-a7288600-b1b1-11ea-859b-be1a1b99498d.jpg]]
 
-==Pemetaan==
-* [[Jekyll Liquid Template: Use Variable of Layout in Page|https://stackoverflow.com/questions/44782518/jekyll-liquid-template-use-variable-of-layout-in-page]]
-* [[How can I pass variables between DRY templates and ncludes in Jekyll|https://stackoverflow.com/questions/26742959/how-can-i-pass-variables-between-dry-templates-and-ncludes-in-jekyll]]
+[[https://user-images.githubusercontent.com/36441664/85039243-b9a2bf80-b1b1-11ea-91c9-1dbb20395bd3.png]]
 
-<code>{{ asset.title }}</code> => Capital
+[[https://user-images.githubusercontent.com/36441664/85039249-bb6c8300-b1b1-11ea-8291-99f3f911728f.jpg]]
 
-===Titik Awal===
-<source lang="Ruby">
-{% assign assets = site.assets | sort: 'weight' %}
-{% for asset in assets %} 
-{ 
-    "title": {{ asset.title }}
-} 
-{% unless forloop.last %},{% endunless %}
-{% endfor %}
-</source>
+[[https://user-images.githubusercontent.com/36441664/85039242-b90a2900-b1b1-11ea-9537-a8555b77b716.gif]]
 
-[[<img src=https://chetabahana.files.wordpress.com/2018/06/assets.png>|https://chetabahana.github.io/images/github/skema/assets-sort-weight.png?raw=true]]
+[[https://user-images.githubusercontent.com/36441664/85039125-9b3cc400-b1b1-11ea-9c01-c5aef0d6555d.png]]
 
-===Konversi Awal===
-<source lang="Ruby">
-_assets/head/head.md
-_assets/skema/sequence.md
-_assets/skema/sequence/object.md
-_assets/head/beranda.md
-_assets/skema/flowchart.md
-_assets/skema/sequence/method.md
-_assets/head/abstrak.md
-_assets/skema/railroad.md
-_assets/head/skema.md
-_assets/head/eksekusi.md
-_assets/head/portfolio.md
-_assets/head/network.md
-_assets/head/publikasi.md
-_assets/head/diskusi.md
-_assets/head/bottom.md
-</source>
+[[https://user-images.githubusercontent.com/36441664/85039129-9c6df100-b1b1-11ea-8982-080deb492576.png]]
+
+====Bilateral====
+[[https://user-images.githubusercontent.com/36441664/85039163-a55ec280-b1b1-11ea-8a9c-49625c751ef8.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85039154-a394ff00-b1b1-11ea-9976-8b2e00a99efa.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/85039190-abed3a00-b1b1-11ea-971a-9c18c59a6f57.png]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85039194-adb6fd80-b1b1-11ea-909a-b5fbe0b56a30.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85039169-a859b300-b1b1-11ea-83f6-a564078fa74b.png]]
+
+===Mediasi===
+[[https://user-images.githubusercontent.com/36441664/85039193-ad1e6700-b1b1-11ea-935a-6d102c59b456.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/85039186-aabc0d00-b1b1-11ea-88e3-6aad4c120fa2.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85039177-a98ae000-b1b1-11ea-9bec-cc70678dd224.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039210-b27bb180-b1b1-11ea-99f0-d969c615373f.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039289-c45d5480-b1b1-11ea-9bae-2439088ea1c6.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85039297-c58e8180-b1b1-11ea-9fb9-415153dfe5af.png]]
+
+====Asosiasi====
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85039433-ed7de500-b1b1-11ea-9210-b043f26e122f.gif]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85039423-ea82f480-b1b1-11ea-8dd0-f635d68c1014.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85039427-ebb42180-b1b1-11ea-9207-527d31157f59.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039444-f1aa0280-b1b1-11ea-8e0c-b9b83221906a.jpg]]
+
+====Delegasi====
+[[https://user-images.githubusercontent.com/36441664/85039469-fa023d80-b1b1-11ea-9ec1-0ea575c8326b.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/85039467-f969a700-b1b1-11ea-8e94-76510f17f0d1.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039472-fa9ad400-b1b1-11ea-8c4d-2a42f6e0b047.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039479-fd95c480-b1b1-11ea-9b09-88d96a88d17f.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85039479-fd95c480-b1b1-11ea-9b09-88d96a88d17f.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85039481-fe2e5b00-b1b1-11ea-9e7a-dd117db1b0c2.gif]]
+
+===Wasilah===
+[[https://user-images.githubusercontent.com/36441664/85039509-05edff80-b1b2-11ea-9e94-26adf38fb6b2.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039497-038ba580-b1b2-11ea-9c17-a42f55b631b9.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039505-05556900-b1b2-11ea-896d-4f4554b3ff8b.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039504-04bcd280-b1b2-11ea-9437-b4ab21ed10d2.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039529-0a1a1d00-b1b2-11ea-9aa1-d889dd7bbe8b.gif]]
+
+[[]]
+
+====Integrasi====
+[[https://user-images.githubusercontent.com/36441664/85039526-09818680-b1b2-11ea-820c-6155a0f84b1b.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039532-0b4b4a00-b1b2-11ea-8f64-71d6ad4c212f.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/85039540-0c7c7700-b1b2-11ea-9582-29e0d373fa84.jpg]]
+
+[[]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85039486-ff5f8800-b1b1-11ea-9e80-04eab050c474.png]]
+
+====Penengah====
+
+[[https://user-images.githubusercontent.com/36441664/85040471-0b981500-b1b3-11ea-990a-88c46e1fbc5a.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040465-0935bb00-b1b3-11ea-91e8-5119479c2081.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/85039732-36ce3480-b1b2-11ea-969c-536a01c115b6.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039673-2a49dc00-b1b2-11ea-9bcd-bb8a36b1c534.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039679-2c139f80-b1b2-11ea-924d-7834a603f444.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85039732-36ce3480-b1b2-11ea-969c-536a01c115b6.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039740-37ff6180-b1b2-11ea-9921-be10c80da344.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039712-32098080-b1b2-11ea-80f0-3e7e767a2ba1.jpg]]
+
+==Algoritma==
+[[https://user-images.githubusercontent.com/36441664/85039095-91b35c00-b1b1-11ea-9f5e-aaef8e1d32bf.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040459-076bf780-b1b3-11ea-97e7-0c648d163b74.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040452-063aca80-b1b3-11ea-8411-d3dad2eb2a46.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040445-04710700-b1b3-11ea-8751-36be8653cb7e.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040482-0dfa6f00-b1b3-11ea-819f-7a7de3200163.png]]
+
+[[]]
+
+===Patokan===
+[[]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85040594-2b2f3d80-b1b3-11ea-84fd-1891e64c9560.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040585-29657a00-b1b3-11ea-9b51-3b7195d44add.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85040570-25d1f300-b1b3-11ea-96c2-79edb258d898.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040559-24082f80-b1b3-11ea-8da1-6e27b86c1d01.jpg]]
+
+====Jembatan====
+[[https://user-images.githubusercontent.com/36441664/85040613-308c8800-b1b3-11ea-9f58-0f643a777df6.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/85040625-34200f00-b1b3-11ea-91a7-803e1fa3929c.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040606-2ec2c480-b1b3-11ea-8e5c-7bcb9ea6a67c.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/85040790-5fa2f980-b1b3-11ea-8c57-4cfbc980a184.jpg]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85040715-4a2dcf80-b1b3-11ea-94d4-4b9b3fbabd77.jpg]]
+
+====Permutasi====
+[[https://user-images.githubusercontent.com/36441664/85040666-3c784a00-b1b3-11ea-9925-afff7b8ba46b.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040698-44d08500-b1b3-11ea-82d9-04757de58648.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040721-4b5efc80-b1b3-11ea-9761-635f1a6e11e6.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040741-51ed7400-b1b3-11ea-8275-3e82863f79ae.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040744-53b73780-b1b3-11ea-85e9-0bd5267e22ce.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg]]
+
+===Piramida===
+
+[[https://user-images.githubusercontent.com/36441664/85040749-5580fb00-b1b3-11ea-8c06-aa8a96497ee9.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040752-56b22800-b1b3-11ea-9981-ccb5146797c4.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040764-59148200-b1b3-11ea-81bf-1ec3d17eaaf8.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040774-5ade4580-b1b3-11ea-800b-cc948542e306.jpg]]
+
+[[]]
+
+[[]]
+
+====Formulasi====
+[[https://user-images.githubusercontent.com/36441664/85041042-a1cc3b00-b1b3-11ea-9c7d-95bc9398030e.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85041047-a2fd6800-b1b3-11ea-8816-a97bc4aa7007.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85041038-a133a480-b1b3-11ea-8e75-6ef08cebd41f.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85041057-a55fc200-b1b3-11ea-918c-7037c131a7ed.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85041052-a42e9500-b1b3-11ea-83c5-7df995da17a8.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040902-7ea18b80-b1b3-11ea-8a3e-6bc100eb0700.jpg]]
+
+====Komposisi====
+[[]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85040901-7d705e80-b1b3-11ea-97f0-0a52c2a3b858.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040774-5ade4580-b1b3-11ea-800b-cc948542e306.jpg]]
+
+[[]]
+
+[[]]
+
+===Pertalian===
+[[https://user-images.githubusercontent.com/36441664/85040641-371aff80-b1b3-11ea-9b1d-876b2a11d716.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040670-3e420d80-b1b3-11ea-9e6e-1dc20b6b0dab.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85040570-25d1f300-b1b3-11ea-96c2-79edb258d898.jpg]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85040559-24082f80-b1b3-11ea-8da1-6e27b86c1d01.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040613-308c8800-b1b3-11ea-9f58-0f643a777df6.gif]]
+
+====Faktorisasi====
+[[https://user-images.githubusercontent.com/36441664/85040652-3a15f000-b1b3-11ea-9db5-bb49473a133e.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040632-35e9d280-b1b3-11ea-8f93-b5b21ea36639.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040625-34200f00-b1b3-11ea-91a7-803e1fa3929c.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040622-32eee200-b1b3-11ea-9208-04ff1d5319d3.jpg]]
+
+[[]]
+
+[[]]
+
+====Kekerabatan====
+[[https://user-images.githubusercontent.com/36441664/85040521-18b50400-b1b3-11ea-9e51-f5b2b98935eb.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040534-1baff480-b1b3-11ea-953b-171dc55a6428.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040540-1ce12180-b1b3-11ea-8d44-96ab1654063b.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040543-1e124e80-b1b3-11ea-87ac-928c09bdb42c.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85040553-210d3f00-b1b3-11ea-8eff-32047a391e24.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040557-223e6c00-b1b3-11ea-869d-35d19cbc23df.jpg]]
+
+==Hubungan==
+[[https://user-images.githubusercontent.com/36441664/84944181-958ea200-b10f-11ea-8ef2-f689ca98e41c.jpg]]
+
+[[]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85040491-105cc900-b1b3-11ea-83a8-ba7e090e5c7f.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040497-12268c80-b1b3-11ea-9d9e-02cc6b9e0ef1.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85040505-1488e680-b1b3-11ea-9d30-c9ba6851b3a4.png]]
 
 
-<source lang="Ruby">
-_assets/head/head.md
-_assets/head/beranda.md
-_assets/head/abstrak.md
-_assets/head/skema.md
-_assets/skema/sequence.md
-_assets/skema/sequence/object.md
-_assets/skema/sequence/method.md
-_assets/skema/flowchart.md
-_assets/skema/railroad.md
-_assets/head/eksekusi.md
-_assets/head/portfolio.md
-_assets/head/network.md
-_assets/head/publikasi.md
-_assets/head/diskusi.md
-_assets/head/bottom.md
-</source>
+===Perkaitan===
 
-===Penyederhanaan===
-<source lang="Ruby">
-_assets/head/
-_assets/head/
-_assets/head/
-_assets/head/
-_assets/skema/sequence/
-_assets/skema/sequence/
-_assets/skema/
-_assets/skema/
-_assets/skema/
-_assets/head/
-_assets/head/
-_assets/head/
-_assets/head/
-_assets/head/
-_assets/head/
-</source>
+[[https://user-images.githubusercontent.com/36441664/84944241-a5a68180-b10f-11ea-923e-a606b38ec6f5.jpg]]
 
-<source lang="Ruby">
-_assets/head/
-_assets/skema/sequence/
-_assets/skema/
-</source>
+[[https://user-images.githubusercontent.com/36441664/85040482-0dfa6f00-b1b3-11ea-819f-7a7de3200163.png]]
 
-<source lang="Ruby">
-_assets/skema/sequence/
-_assets/head/
-_assets/skema/
-</source>
+[[]]
 
-<source lang="Ruby">
-_assets/skema/sequence/
-_assets/skema/sequence/object.md
-_assets/skema/sequence/method.md
-</source>
+[[]]
 
-===Konversi Ahir===
-<source lang="Ruby">
-_assets/skema/sequence/md
-_assets/skema/sequence/object.md
-_assets/skema/sequence/method.md
-_assets/skema/flowchart.md
-_assets/skema/railroad.md
-</source>
+[[]]
 
-<source lang="Ruby">
-_assets/head/skema/md
-_assets/skema/sequence/md
-_assets/skema/sequence/object.md
-_assets/skema/sequence/method.md
-_assets/skema/flowchart.md
-_assets/skema/railroad.md
-</source>
+[[]]
 
-<source lang="Ruby">
-_assets/head/md
-_assets/head/beranda.md
-_assets/head/abstrak.md
-_assets/head/skema/md
-_assets/skema/sequence/md
-_assets/skema/sequence/object.md
-_assets/skema/sequence/method.md
-_assets/skema/flowchart.md
-_assets/skema/railroad.md
-_assets/head/eksekusi.md
-_assets/head/portfolio.md
-_assets/head/network.md
-_assets/head/publikasi.md
-_assets/head/diskusi.md
-_assets/head/bottom.md
-</source>
+[[https://user-images.githubusercontent.com/36441664/85039666-28801880-b1b2-11ea-95df-6848edcf51e4.jpg]]
 
-<source lang="Ruby">
-_assets/head/md
-   _assets/head/beranda.md
-   _assets/head/abstrak.md
-   _assets/head/skema/md
-      _assets/skema/sequence/md
-         _assets/skema/sequence/object.md
-         _assets/skema/sequence/method.md
-      _assets/skema/flowchart.md
-      _assets/skema/railroad.md
-   _assets/head/eksekusi.md
-   _assets/head/portfolio.md
-   _assets/head/network.md
-   _assets/head/publikasi.md
-   _assets/head/diskusi.md
-   _assets/head/bottom.md
-</source>
+====Pengikatan====
+[[https://user-images.githubusercontent.com/36441664/85039609-1dc58380-b1b2-11ea-99c8-48f4413839b6.jpg]]
 
-===Struktur Ahir===
-<source lang="Ruby">
-{   
-   "title": "Beranda",
-   --> atribut..   
-}, 
-{   
-   "title": "Abstrak",
-   --> atribut..   
-}, 
-{   
-   "title": "Skema",
-   --> atribut..,     
-   "files": [             
-      {   
-         "title": "Sequence",
-          --> atribut..,     
-         "files": [            
-            {   
-               "title": "Object",
-               --> atribut..     
-            },                        
-            {   
-               "title": "Method",
-                --> atribut..      
-            }                                         
-         ]           
-      },
-      {   
-         "title": "Flowchart",
-         --> atribut..     
-      },                        
-      {   
-         "title": "Railroad",
-         --> atribut..     
-      },                        
-   ]                                                       
-}, 
-{   
-   "title": "Eksekusi",
-   --> atribut..        
-}, 
-{   
-   "title": "Portfolio",
-   --> atribut..          
-}, 
-{   
-   "title": "Publikasi",
-   --> atribut..         
-}, 
-{   
-   "title": "Diskusi",
-   --> atribut..        
-}, 
-{   
-   "title": "Bottom",
-   --> atribut..       
-}
-</source>
+[[https://user-images.githubusercontent.com/36441664/85039614-1ef6b080-b1b2-11ea-9091-7d4d3758c93d.jpg]]
 
-==Pemrograman==
-https://github.com/chetabahana/chetabahana.github.io/blob/master/feed.json
-https://github.com/chetabahana/chetabahana.github.io/blob/master/_includes/feed/Json
-===Size===
-size: https://shopify.github.io/liquid/filters/size/
+[[]]
 
-<source lang="Ruby">
-    [
-{% assign my_assets = site.assets | sort: 'weight' %}
-{% assign my_size = 0 %}
-{% for asset in my_assets %}
-   {% assign my_split = asset.path | split: "/" %}
-   {% assign size = my_split | size %}
-   {% if my_size < size  %}
-      {% assign my_size = size %}
-   {% endif %}
-        { 
-            "size": {{ my_size }}
-        }{% unless forloop.last %},{% endunless %}
-{% endfor %}
-    ]
-</source>
+[[]]
 
-Catatan: Bila dijumpai Error [[nil:NilClass|https://github.com/chetabahana/chetabahana.github.io/commit/dda092196c3a1628ff02a4c10383896c097481ff/checks#step:3:12]] sbb:
+[[]]
 
+[[https://user-images.githubusercontent.com/36441664/85039554-100ffe00-b1b2-11ea-8ef2-8f2da30fb9db.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039600-1b632980-b1b2-11ea-9b65-977c5d5032bb.jpg]]
+
+====Transformasi====
+[[https://user-images.githubusercontent.com/36441664/85039584-17370c00-b1b2-11ea-81d2-82561785917e.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039591-19996600-b1b2-11ea-861e-99c32a32cb9e.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/73613129-23686580-4625-11ea-9f19-5588a3c33e80.gif]]
+
+[[]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85039574-143c1b80-b1b2-11ea-8b74-b20d0897fc89.jpg]]
+
+
+===Perpautan===
+[[https://user-images.githubusercontent.com/36441664/85039165-a7288600-b1b1-11ea-859b-be1a1b99498d.jpg]]
+
+[[]]
+
+[[]]
+
+[[]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85039102-9415b600-b1b1-11ea-842b-260aab07a179.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039142-9f68e180-b1b1-11ea-8e89-c6a399e869fa.jpg]]
+
+[[]]
+
+[[]]
+
+[[]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85039083-8e1fd500-b1b1-11ea-84c4-2cb8de055675.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039177-a98ae000-b1b1-11ea-9bec-cc70678dd224.jpg]]
+
+[[]]
+
+[[]]
+
+[[]]
+
+[[]]
+
+[[]]
+
+====Pengulangan====
+[[https://user-images.githubusercontent.com/36441664/85039327-cb846280-b1b1-11ea-8946-aacf8326a071.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039308-c7584500-b1b1-11ea-9fd9-e7965c3e4e83.jpg]]
+
+[[]]
+
+[[]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/84902433-04033e00-b0d7-11ea-8bf8-756d505814af.jpg]]
+
+====Penyampaian====
+
+[[https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/84902344-eafa8d00-b0d6-11ea-893b-592f24425e82.png]]
+
+[[https://user-images.githubusercontent.com/36441664/84902350-ecc45080-b0d6-11ea-80f6-4392e1ac1066.jpg]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85039339-cf17e980-b1b1-11ea-936f-35ca96f404ee.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039348-d0491680-b1b1-11ea-80ed-515d2356062f.jpg]]
+
+
+===Pewarisan===
+[[https://user-images.githubusercontent.com/36441664/84902195-ad95ff80-b0d6-11ea-9c6f-6771897df0af.jpg]]
+
+[[]]
+
+[[https://user-images.githubusercontent.com/36441664/85039367-d6d78e00-b1b1-11ea-975d-a65c8a444ce9.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/85039457-f66eb680-b1b1-11ea-89ae-d65459e74e81.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039461-f8387a00-b1b1-11ea-834a-13bcd89f38a5.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85039514-071f2c80-b1b2-11ea-86dd-8e3b27dc0957.jpg]]
+
+====Penghubungan====
+[[<img src=https://user-images.githubusercontent.com/36441664/71642381-f569cb80-2cdc-11ea-8645-47c6a8a6d2a0.png width=500>|http://www.tonymarston.co.uk/php-mysql/infrastructure.html]]  
+
+[[Diagram#piramida|Piramida data]] disusun [[Channel#identifikasi|identifikasinya]] pada ''[[Bagan-Json#collections|file² collections]]'' berikut ini:
+
+Path: [[_feeds/section/skema/channel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel]]
+```js
+├── lexer.md
+├── parser.md
+├── syntax.md
+├── lexer/
+│   ├── lexer1.md
+│   ├── lexer2.md
+│   ├── lexer3.md
+│   ├── lexer4.md
+│   ├── lexer5.md
+│   ├── lexer6.md
+│   ├── lexer7.md
+│   └── lexer8.md
+├── parser/
+│   ├── parser1.md
+│   ├── parser2.md
+│   ├── parser3.md
+│   ├── parser4.md
+│   ├── parser5.md
+│   ├── parser6.md
+│   ├── parser7.md
+│   └── parser8.md
+├── syntax/
+│   ├── syntax1.md
+│   ├── syntax2.md
+│   ├── syntax3.md
+│   ├── syntax4.md
+│   ├── syntax5.md
+│   ├── syntax6.md
+│   ├── syntax7.md
+│   └── syntax8.md
+└── tree.md
 ```
-Error: could not read file /srv/jekyll/_assets/docs/Header: undefined method `split' for nil:NilClass
 
-```
-[[Solusinya|https://stackoverflow.com/questions/16678473/how-to-fix-undefined-method-split-for-nilnilclass-error]] adalah [[safe navigation operator (&.):|http://mitrev.net/ruby/2015/11/13/the-operator-in-ruby/]]
-```
-nil&.split(",")
-```
+====Penyambungan====
+Sesuai ''[[Channel#pola|pola]]'' maka [[Grammar#identifikasi|identifikasi]] dalam [[realisasi|https://github.com/chetabahana/channel/actions]] dari [[Channel#Instantiate|instance]] yang [[Channel#model|dimodelkan]] pada [[Model|implementasi]] via ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/channel.json]]' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=4]] dari [[diagram|https://chetabahana.github.io/channel/]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/channel]] di [[Channel#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Channel.js]] dengan [[konfigurasi|https://github.com/chetabahana/channel/blob/gh-pages/package.json]] berikut:
+
+<table>
+<tr><th rowspan="3">[[Model]]</th><th rowspan="3">[[Channel]]</th><th colspan="2">[[Internal|https://github.com/chetabahana/skema/wiki]]</th><th colspan="6">[[Optimasi#Perpautan|Interface]]</th><th colspan="2">[[Github-API|Eksternal]]</th><th rowspan="3">[[All|https://marketleader.github.io/#bagan-projek]]</th></tr>
+<tr><th rowspan="2" textAlign='center' verticalAlign='middle'>[[Get|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Kerja]]</th><th rowspan="2">[[&nbsp;Input&nbsp;|https://github.com/MarketLeader/Cloud-Site-API/wiki]]</th><th colspan="3">[[Optimasi#Perkaitan|Interaksi Input (Query)]]</th><th colspan="3">[[Optimasi#Pewarisan|Interaksi Output (Result)]]</th><th rowspan="2">[[Output|https://chetabahana.github.io/]]</th><th rowspan="2">[[GitHub-Actions|Set]]</th></tr>
+<tr><th>[[Optimasi#Definisi|Fix]]</th><th>[[Optimasi#Mediasi|Let]]</th><th>[[Optimasi#Wasilah|Uji]]</th><th>[[Optimasi#Patokan|Let]]</th><th>[[Optimasi#Piramida|Uji]]</th><th>[[Optimasi#Pewarisan|Fix*]]</th></tr>
+<tr align="center"><td rowspan="4">[[Start|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[tiers|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer8.md]]</td><td>-</td><td title="2+5">''[[Flowchart#pola|7]]''</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>7</td></tr>
+<tr align="center"><td align="left">[[controllers|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser8.md]]</td><td>-</td><td>-</td><td>-</td><td title="7+6">''[[Sequence#pola|13]]''</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>20</td></tr>
+<tr align="center"><td align="left">[[viewers|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td title="13+7">''[[Grammar#pola|20]]''</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>40</td></tr>
+<tr align="center"><td align="left">[[models|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td title="20+8">''[[Channel#pola|28]]''</td><td>-</td><td>-</td><td>68</td></tr>
+<tr align="center"><td rowspan="4">[[Input|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[tiers1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer2.md]]</td><td>-</td><td title="Start">3</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>71</td></tr>
+<tr align="center"><td align="left">[[tiers2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser2.md]]</td><td>-</td><td>4</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>75</td></tr>
+<tr align="center"><td align="left">[[tiers3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax2.md]]</td><td>-</td><td>6</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>81</td></tr>
+<tr align="center"><td align="left">[[tiers4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax2.md]]</td><td>-</td><td>6</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>87</td></tr>
+<tr align="center"><td rowspan="4">[[Fix Input|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[lexers1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer3.md]]</td><td>-</td><td title="Start">-</td><td>5</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>92</td></tr>
+<tr align="center"><td align="left">[[lexers2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser3.md]]</td><td>-</td><td>-</td><td>3</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>95</td></tr>
+<tr align="center"><td align="left">[[lexers3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax3.md]]</td><td>-</td><td>-</td><td>2</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>97</td></tr>
+<tr align="center"><td align="left">[[lexers4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax3.md]]</td><td>-</td><td>-</td><td>7</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>104</td></tr>
+<tr align="center"><td rowspan="2">[[Sub Input|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[controllers1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer4.md]]</td><td>-</td><td title="Start">-</td><td>-</td><td>''[[6|https://github.com/MarketLeader]]''</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>110</td></tr>
+<tr align="center"><td align="left">[[controllers2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser4.md]]</td><td>-</td><td>-</td><td>-</td><td>''[[6|https://github.com/chetabahana]]''</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>116</td></tr>
+<tr align="center"><td rowspan="3">[[Uji Input|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[viewers1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer5.md]]</td><td>-</td><td title="Start">-</td><td>-</td><td>-</td><td>3</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>119</td></tr>
+<tr align="center"><td align="left">[[viewers2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser5.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>3</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>122</td></tr>
+<tr align="center"><td align="left">[[viewers3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax5.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>5</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>127</td></tr>
+<tr align="center"><td rowspan="4">[[Sub Output|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[parsers1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer6.md]]</td><td>-</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>4</td><td>-</td><td>-</td><td>-</td><td>-</td><td>131</td></tr>
+<tr align="center"><td align="left">[[parsers2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser6.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>4</td><td>-</td><td>-</td><td>-</td><td>-</td><td>135</td></tr>
+<tr align="center"><td align="left">[[parsers3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax6.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>5</td><td>-</td><td>-</td><td>-</td><td>-</td><td>140</td></tr>
+<tr align="center"><td align="left">[[parsers4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax6.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>6</td><td>-</td><td>-</td><td>-</td><td>-</td><td>146</td></tr>
+<tr align="center"><td rowspan="3">[[Uji Hasil|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[syntaxes1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer7.md]]</td><td>-</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>5</td><td>-</td><td>-</td><td>-</td><td>151</td></tr>
+<tr align="center"><td align="left">[[syntaxes2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser7.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>5</td><td>-</td><td>-</td><td>-</td><td>156</td></tr>
+<tr align="center"><td align="left">[[syntaxes3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax7.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>8</td><td>-</td><td>-</td><td>-</td><td>164</td></tr>
+<tr align="center"><td rowspan="9">[[Fix Output*|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[models1|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer8.md]]</td><td>-</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>3</td><td>-</td><td>-</td><td>167</td></tr>
+<tr align="center"><td align="left">[[models2|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>5</td><td>-</td><td>-</td><td>172</td></tr>
+<tr align="center"><td align="left">[[models3|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>5</td><td>-</td><td>-</td><td>177</td></tr>
+<tr align="center"><td align="left">[[models4|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>5</td><td>-</td><td>-</td><td>182</td></tr>
+<tr align="center"><td align="left">[[models5|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>3</td><td>-</td><td>-</td><td>185</td></tr>
+<tr align="center"><td align="left">[[models6|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>7</td><td>-</td><td>-</td><td>192</td></tr>
+<tr align="center"><td align="left">[[models7|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>5</td><td>-</td><td>-</td><td>197</td></tr>
+<tr align="center"><td align="left">[[models8|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>3</td><td>-</td><td>-</td><td>200</td></tr>
+<tr align="center"><td align="left">[[models9|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax8.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>7</td><td>-</td><td>-</td><td>207</td></tr>
+<tr align="center"><td rowspan="3">[[Output|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[lexers|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer1.md]]</td><td title="Start">-</td><td>-</td><td>''[[Tree#Relevansi|29]]''</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>236</td></tr>
+<tr align="center"><td align="left">[[parsers|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/parser/parser1.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>''[[Tree#Relevansi|28]]''</td><td>-</td><td>-</td><td>-</td><td>-</td><td>264</td></tr>
+<tr align="center"><td align="left">[[syntaxes|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/syntax/syntax1.md]]</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>''[[Tree#Relevansi|20]]''</td><td>-</td><td>-</td><td>-</td><td>284</td></tr>
+<tr align="center"><td>[[End|https://github.com/MarketLeader/marketleader.github.io/wiki/Portfolio-ke-Network]]</td><td align="left">[[tree|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/grammar/lexer/lexer.md]]</td><td title="Start">-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td>''[[Tree#pola|2]]''</td><td>-</td><td>286</td></tr>
+<tr align="center"><th colspan="2">[[Mapping#konfigurasi|Konfigurasi]]</th><th>[[-|https://github.com/MarketLeader/marketleader.github.io/wiki/Implementasi]]</th><th>[[<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=50>|https://github.com/MarketLeader]]</th><th>[[Mapping#Validasi|-]]</th><th>[[Mapping#Relevansi|-]]</th><th>[[Mapping#Package|-]]</th><th>[[Mapping#Formulasi|-]]</th><th>[[Mapping#Faktorisasi|200]]</th><th>[[-|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th><th>[[<img src=https://user-images.githubusercontent.com/36441664/82021995-12b09c80-96b6-11ea-9ac2-c264992998f6.gif>|https://www.chetabahana.com/]]</th><th>[[Mapping#eksternal|86]]</th><th>'''''[[Program#bagan|286]]'''''</th></tr>
+</table>
+
+Catatan (lihat tanda bintang <code>(*)</code>pada tabel di atas & bagan di bawah):
+
+[[Mapping#formulasi|<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png>]]
+
+Anda dapat menambahkan atau memodifikasi variabel kelas dan metode. Misalnya, setiap bentuk yang Anda buat diwariskan dari, atau berasal dari, kelas yang sudah ada.  
+
+Berikutnya kita akan melakukan [[Channel#pewarisan|pewarisan]] ini dengan menggunakan  ''[[Route|Diagram Route]]''.
 
 
-<source lang="Ruby">
-    [
-        {
-            "size": 3
-        },
-        {
-            "size": 3
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        },
-        {
-            "size": 4
-        }
-    ]
-</source>
-
-===Reversed===
-
-[[optional|https://github.com/Shopify/liquid/wiki/Liquid-for-Designers#optional-arguments]]
-
-<source lang="Ruby">
-    [
-{% assign my_assets = site.assets | sort: 'weight' %}
-{% assign my_size = 2 %}
-{% assign my_path = "" | split: "," %}
-{% for asset in my_assets %}
-   {% assign my_split = asset.path | split: "/" %}
-   {% assign size = my_split | size %}
-   {% if size > my_size %}
-      {% assign my_path = my_path | push:size %}
-      {% assign my_size = size %}
-   {% endif %}
-{% endfor %}
-{% for my_size in my_path reversed %}
-        {
-            "size": {{ my_size }}
-        }{% unless forloop.last %},{% endunless %}
-{% endfor %}
-    ]
-</source>
-
-<source lang="Ruby">
-    [
-        {
-            "size": 4
-        },
-        {
-            "size": 3
-        }
-    ]
-</source>
-
-===Path===
-
-[[optional|https://github.com/Shopify/liquid/wiki/Liquid-for-Designers#optional-arguments]]
-
-<source lang="Ruby">
-    [
-{% assign my_assets = site.assets | sort: 'weight' %}
-{% assign my_size = 2 %}
-{% assign my_path = "" | split: "," %}
-{% for asset in my_assets %}
-   {% assign my_split = asset.path | split: "/" %}
-   {% assign size = my_split | size %}
-   {% if size > my_size %}
-      {% assign my_path = my_path | push:size %}
-      {% assign my_size = size %}
-   {% endif %}
-{% endfor %}
-{% for my_size in my_path reversed %}
-   {% for asset in my_assets %}
-      {% assign my_split = asset.path | split: "/" %}
-      {% assign size = my_split | size %}
-      {% if size == my_size %}
-         {
-            "path": {{ asset.path | jsonify }}
-         }{% unless forloop.last %},{% endunless %}
-      {% endif %}
-   {% endfor %}
-{% endfor %}
-    ]
-</source>
-
-<source lang="Ruby">
-    [
-        {
-            "path": "_assets/skema/sequence/object.md"
-        },
-        {
-            "path": "_assets/skema/sequence/method.md"
-        },
-        {
-            "path": "_assets/head/head.md"
-        },
-        {
-            "path": "_assets/skema/sequence.md"
-        },
-        {
-            "path": "_assets/head/beranda.md"
-        },
-        {
-            "path": "_assets/skema/flowchart.md"
-        },
-        {
-            "path": "_assets/head/abstrak.md"
-        },
-        {
-            "path": "_assets/skema/railroad.md"
-        },
-        {
-            "path": "_assets/head/skema.md"
-        },
-        {
-            "path": "_assets/head/eksekusi.md"
-        },
-        {
-            "path": "_assets/head/portfolio.md"
-        },
-        {
-            "path": "_assets/head/network.md"
-        },
-        {
-            "path": "_assets/head/publikasi.md"
-        },
-        {
-            "path": "_assets/head/diskusi.md"
-        },
-        {
-            "path": "_assets/head/bottom.md"
-        }
-    ] 
-</source>
-
-===Capture===
-<source lang="Ruby">
-    [
-{% assign my_assets = site.assets | sort: 'weight' %}
-{% assign my_tab = "    " %}
-{% assign my_size = 2 %}
-{% assign my_path = "" | split: "," %}
-{% for asset in my_assets %}
-   {% assign my_split = asset.path | split: "/" %}
-   {% assign size = my_split | size %}
-   {% if size > my_size %}
-      {% assign my_path = my_path | push:size %}
-      {% assign my_size = size %}
-   {% endif %}
-{% endfor %}
-{% assign my_paths = "" | split: "," %}
-{% for my_size in my_path reversed %}
-   {% for asset in my_assets %}
-      {% unless asset.path contains "/head/" %}   
-         {% assign my_split = asset.path | split: "/" %}
-         {% assign size = my_split | size %}
-         {% if size == my_size %}
-            {% assign my_paths = my_paths | push:asset %}
-         {% endif %}
-      {% endunless %}
-   {% endfor %}
-{% endfor %}
-{% assign my_captures = "" | split: "::" %}
-{% for my_path in my_paths %}
-   {% assign my_size = my_path.path | split: "/" | size %}
-   {% capture my_capture %}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"path": {{ my_path.path | jsonify }}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}}{% unless forloop.last %},{% endunless %}
-   {% endcapture %}
-   {% assign my_captures =  my_captures | push:my_capture %}
-{% endfor %}
-{% for my_capture in my_captures %}
-   {{ my_capture }}
-{% endfor %}
-{% assign my_asset = "" | split: "," %}
-{% for asset in my_assets %}
-   {% if asset.path contains "/head/" %} 
-      {% assign my_asset = my_asset | push:asset %}
-   {% endif %}
-{% endfor %}
-{% for asset in my_asset %}
-{{ my_tab }}{{ my_tab }}{
-{{ my_tab }}{{ my_tab }}{{ my_tab }}"path": {{ asset.path | jsonify }}
-{{ my_tab }}{{ my_tab }}}{% unless forloop.last %},{% endunless %}
-{% endfor %}
-{{ my_tab }}]
-</source>
-
-<source lang="Ruby">
-    [
-                {
-                    "path": "_assets/skema/sequence/object.md"
-                },
-                {
-                    "path": "_assets/skema/sequence/method.md"
-                },
-            {
-                "path": "_assets/skema/sequence.md"
-            },
-            {
-                "path": "_assets/skema/flowchart.md"
-            },
-            {
-                "path": "_assets/skema/railroad.md"
-            },
-        {
-            "path": "_assets/head/head.md"
-        },
-        {
-            "path": "_assets/head/beranda.md"
-        },
-        {
-            "path": "_assets/head/abstrak.md"
-        },
-        {
-            "path": "_assets/head/skema.md"
-        },
-        {
-            "path": "_assets/head/eksekusi.md"
-        },
-        {
-            "path": "_assets/head/portfolio.md"
-        },
-        {
-            "path": "_assets/head/network.md"
-        },
-        {
-            "path": "_assets/head/publikasi.md"
-        },
-        {
-            "path": "_assets/head/diskusi.md"
-        },
-        {
-            "path": "_assets/head/bottom.md"
-        }
-    ]
-</source>
-
-===Index===
-<source lang="Ruby">
-    [
-{% assign my_assets = site.assets | sort: 'weight' %}
-{% assign my_tab = "    " %}
-{% assign my_size = 2 %}
-{% assign my_path = "" | split: "," %}
-{% for asset in my_assets %}
-   {% assign my_split = asset.path | split: "/" %}
-   {% assign size = my_split | size %}
-   {% if size > my_size %}
-      {% assign my_path = my_path | push:size %}
-      {% assign my_size = size %}
-   {% endif %}
-{% endfor %}
-{% assign my_paths = "" | split: "," %}
-{% for my_size in my_path reversed %}
-   {% for asset in my_assets %}
-      {% unless asset.path contains "/head/" %}
-         {% assign my_split = asset.path | split: "/" %}
-         {% assign size = my_split | size %}
-         {% if size == my_size %}
-             {% assign my_paths = my_paths | push:asset %}
-         {% endif %}
-      {% endunless %}
-   {% endfor %}
-{% endfor %}
-{% assign my_captures = "" | split: "," %}
-{% for my_path in my_paths %}
-   {% assign my_split = my_path.path | split: "/" %}
-   {% assign my_part = my_split | size | minus:2 %}
-   {% assign my_size = my_split | size | | times: 2 | minus:2 %}
-   {% assign my_dir = my_split[my_part] | prepend: "/" | append: "/" %}
-   {% assign my_title = my_path.title | downcase | prepend: my_dir | append: "/" %}
-   {% assign my_index = "" | split: "," %}
-   {% for my_push in my_paths %}
-      {% if my_push.path contains my_title %}
-         {% assign my_index = my_index | push:forloop.index0 %}
-      {% endif %}
-   {% endfor %}
-   {% capture my_capture %}
-        {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{
-        {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"path": {{ my_path.path | jsonify }}{% assign my_index_size = my_index | size %}{% if my_index_size > 0 %},
-        {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"item": [{% for index in my_index %}{{ my_captures[index] }}{% unless forloop.last %},{% endunless %}{% endfor %}
-        {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}]{% endif %}
-        {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}}
-   {% endcapture %}
-   {% assign my_captures =  my_captures | push:my_capture %}
-{% endfor %}
-{% assign my_asset = "" | split: "," %}
-{% for asset in my_assets %}
-   {% if asset.path contains "/head/" %}
-      {% assign my_asset = my_asset | push:asset %}
-   {% endif %}
-{% endfor %}
-{% for asset in my_asset %}
-   {% assign my_title = asset.title | downcase | prepend: "_assets/" | append: "/" %}
-   {% assign my_index = "" | split: "," %}
-   {% for my_path in my_paths %}
-      {% assign my_size = my_path.path | split: "/" | size %}
-      {% if my_size == 3 and my_path.path contains my_title %}
-          {% assign my_index = my_index | push:forloop.index0 %}
-      {% endif %}
-   {% endfor %}
-   {{ my_tab }}{{ my_tab }}{
-   {{ my_tab }}{{ my_tab }}{{ my_tab }}"path": {{ asset.path | jsonify }}{% assign my_index_size = my_index | size %}{% if my_index_size > 0 %},
-   {{ my_tab }}{{ my_tab }}{{ my_tab }}"item": [{% for index in my_index %}{{ my_captures[index] }}{% unless forloop.last %},{% endunless %}{% endfor %}
-   {{ my_tab }}{{ my_tab }}{{ my_tab }}]{% endif %}
-   {{ my_tab }}{{ my_tab }}}{% unless forloop.last %},{% endunless %}
-{% endfor %}
-{{ my_tab }}]
-</source>
-
-<source lang="Ruby">
-    [
-        {
-            "path": "_assets/head/head.md"
-        },
-        {
-            "path": "_assets/head/beranda.md"
-        },
-        {
-            "path": "_assets/head/abstrak.md"
-        },
-        {
-            "path": "_assets/head/skema.md",
-            "item": [
-                {
-                    "path": "_assets/skema/sequence.md",
-                    "item": [
-                        {
-                            "path": "_assets/skema/sequence/object.md"
-                        },
-                        {
-                            "path": "_assets/skema/sequence/method.md"
-                        }
-                    ]
-                },
-                {
-                    "path": "_assets/skema/flowchart.md"
-                },
-                {
-                    "path": "_assets/skema/railroad.md"
-                }
-            ]
-        },
-        {
-            "path": "_assets/head/eksekusi.md"
-        },
-        {
-            "path": "_assets/head/portfolio.md"
-        },
-        {
-            "path": "_assets/head/network.md"
-        },
-        {
-            "path": "_assets/head/publikasi.md"
-        },
-        {
-            "path": "_assets/head/diskusi.md"
-        },
-        {
-            "path": "_assets/head/bottom.md"
-        }
-    ]
-</source>
-
-===Atribut===
-* [[Jekyll array contains check|https://stackoverflow.com/a/50782089/4058484]]
-Dengan beberapa penyempurnaan didapat [[code|https://github.com/chetabahana/chetabahana.github.io/blob/master/_includes/feed/Json]] dengan hasil yang cukup stabil sbb:
-
-<source lang="Ruby">
-{
-    "version": "https://jsonfeed.org/version/1",
-    "title": "{{ site.title | xml_escape }}",
-    "description": {{ site.description | jsonify }},
-    "home_page_url": "{{ "/" | absolute_url }}",
-    "feed_url": "{{ "/feed.json" | absolute_url }}",
-    "user_comment": "This feed allows you to read the posts from this site in any feed reader that supports the JSON Feed format.",
-    "items": [{% assign assets = site.assets | sort:0 %}{% assign my_tab = "    " %}{% assign my_size = 2 %}{% assign my_path = "" | split: "," %}{% assign atributs = "weight, title, next, content, output, previous, relative_path, id, collection, excerpt, categories, ext, tags, path, url, draft, slug" | split:", " %}{% for asset in assets %}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size > my_size %}{% assign my_path = my_path | push:size %}{% assign my_size = size %}{% endif %}{% endfor %}{% assign assets = site.assets | sort: 'weight' %}{% assign my_paths = "" | split: "," %}{% for my_size in my_path reversed %}{% for asset in assets %}{% unless asset.path contains "/head/" %}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size == my_size %}{% assign my_paths = my_paths | push:asset %}{% endif %}{% endunless %}{% endfor %}{% endfor %}{% assign my_captures = "" | split: "," %}{% for my_asset in my_paths %}{% assign my_split = my_asset.path | split: "/" %}{% assign my_path_size = my_split | size %}{% assign my_part = my_split | size | minus:2 %}{% assign my_size = my_split | size | times:2 | minus:2 %}{% assign my_dir = my_split[my_part] | prepend: "/" | append: "/" %}{% assign my_title = my_asset.title | downcase | prepend: my_dir | append: "/" %}{% assign my_index = "" | split: "," %}{% for my_push in my_paths %}{% assign my_num = my_push.path | split: "/" | size | minus:my_path_size %}{% if my_num == 1 and my_push.path contains my_title %}{% assign my_index = my_index | push:forloop.index0 %}{% endif %}{% endfor %}{% capture my_capture %}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"weight": {{ my_asset.weight | jsonify }},
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"title": {{ my_asset.title | jsonify }},{% for item in my_asset %}{% unless atributs contains item %} 
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}{{ item | jsonify }}: {{ my_asset[item] | jsonify }},{% endunless %}{% endfor %}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"path": {{ my_asset.path | jsonify }},
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"input": {% assign input = "" %}{% for item_hash in site.data.skema %}{% assign item = item_hash[1] %}{% unless item.title == null %}{% if item.title == my_asset.slug %}{% assign input = item.content %}{% endif %}{% endunless %}{% endfor %}{{ input | jsonify }},
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"content": {{ my_asset.content | jsonify }},
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"output": {{ my_asset.output | jsonify }},{% assign my_index_size = my_index | size %}{% if my_index_size > 0 %}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"items": [{% for index in my_index %}{{ my_captures[index] }}{% unless forloop.last %},{% endunless %}{% endfor %}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}]{% else %}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"items": []{% endif %}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}}{% endcapture %}{% assign my_captures =  my_captures | push:my_capture %}{% endfor %}{% assign my_assets = "" | split: "," %}{% for asset in assets %}{% if asset.path contains "/head/" %}{% assign my_assets = my_assets | push:asset %}{% endif %}{% endfor %}{% for my_asset in my_assets %}{% assign my_title = my_asset.title | downcase | prepend: "_assets/" | append: "/" %}{% assign my_index = "" | split: "," %}{% for my_path in my_paths %}{% assign my_size = my_path.path | split: "/" | size %}{% if my_size == 3 and my_path.path contains my_title %}{% assign my_index = my_index | push:forloop.index0 %}{% endif %}{% endfor %}
-{{ my_tab }}{{ my_tab }}{
-{{ my_tab }}{{ my_tab }}{{ my_tab }}"weight": {{ my_asset.weight | jsonify }},
-{{ my_tab }}{{ my_tab }}{{ my_tab }}"title": {{ my_asset.title | jsonify }},{% for item in my_asset %}{% unless atributs contains item %}
-{{ my_tab }}{{ my_tab }}{{ my_tab }}{{ item | jsonify }}: {{ my_asset[item] | jsonify }},{% endunless %}{% endfor %}
-{{ my_tab }}{{ my_tab }}{{ my_tab }}"path": {{ my_asset.path | jsonify }},
-{{ my_tab }}{{ my_tab }}{{ my_tab }}"input": {% assign input = "" %}{% for item_hash in site.data %}{% assign item = item_hash[1] %}{% if item.title == my_asset.slug %}{% assign input = item.content %}{{ input | jsonify }}{% endif %}{% endfor %}{% if input == "" %}{{ input | jsonify }}{% endif %},
-{{ my_tab }}{{ my_tab }}{{ my_tab }}"content": {{ my_asset.content | jsonify }},
-{{ my_tab }}{{ my_tab }}{{ my_tab }}"output": {{ my_asset.output | jsonify }},{% assign my_index_size = my_index | size %}{% if my_index_size > 0 %}
-{{ my_tab }}{{ my_tab }}{{ my_tab }}"items": [{% for index in my_index %}{{ my_captures[index] }}{% unless forloop.last %},{% endunless %}{% endfor %}
-{{ my_tab }}{{ my_tab }}{{ my_tab }}]{% else %}
-{{ my_tab }}{{ my_tab }}{{ my_tab }}"items": []{% endif %}
-{{ my_tab }}{{ my_tab }}}{% unless forloop.last %},{% endunless %}{% endfor %}
-{{ my_tab }}]
-}
-</source>
-
-Penyederhanaan Hasil:  
-[[https://chetabahana.github.io/feed.json|https://chetabahana.github.io/feed.json]]
-
-<source lang="Ruby">
-    [
-        { 
-            "weight": 1,
-            "title": "Head",
-            "items": []
-        },
-        { 
-            "weight": 2,
-            "title": "Beranda",
-            "items": []
-        },
-        { 
-            "weight": 3,
-            "title": "Abstrak",
-            "items": []
-        },
-        { 
-            "weight": 4,
-            "title": "Skema",
-            "items": [
-                { 
-                "weight": 1,
-                "title": "Sequence",
-                    "item": [
-                        { 
-                        "weight": 1,
-                        "title": "Object",
-                            "items": []
-                        },
-                        { 
-                        "weight": 2,
-                        "title": "Method",
-                            "items": []
-                        }
-                    ]
-                },
-                { 
-                "weight": 2,
-                "title": "Flowchart",
-                    "items": []
-                },
-                { 
-                "weight": 3,
-                "title": "Railroad",
-                    "items": []
-                }
-            ]
-        },
-        { 
-            "weight": 5,
-            "title": "Eksekusi",
-            "items": []
-        },
-        { 
-            "weight": 6,
-            "title": "Portfolio",
-            "items": []
-        },
-        { 
-            "weight": 7,
-            "title": "Network",
-            "items": []
-        },
-        { 
-            "weight": 8,
-            "title": "Publikasi",
-            "items": []
-        },
-        { 
-            "weight": 9,
-            "title": "Diskusi",
-            "items": []
-        },
-        { 
-            "weight": 10,
-            "title": "Bottom",
-            "items": []
-        }
-    ]
-</source>
-
-==Penerapan Hasil==
-* Input API: [[https://github.com/MarketLeader|https://github.com/MarketLeader]] 
-* Dokumentasi: [[https://github.com/MarketLeader/marketleader.github.io/wiki|https://github.com/MarketLeader/marketleader.github.io/wiki]]
-* Implementasi: [[https://chetabahana.github.io/#chetabahana-skema|https://chetabahana.github.io/#chetabahana-skema]] 
-* Dokumentasi Implementasi: [[https://github.com/MarketLeader/marketleader.github.io/wiki|https://github.com/MarketLeader/marketleader.github.io/wiki]]
-
-[[https://user-images.githubusercontent.com/36441664/83467417-0db85f00-a4a4-11ea-8d68-22bb7e9e24bd.jpg]]
+Sekian.<br><br>
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
 
 ==''Referensi''==
-* [[DOM|https://docs.w3cub.com/dom/]]
-* [[WebGLQuery|https://developer.mozilla.org/en-US/docs/Web/API/WebGLQuery]]
-* [[Ace and CodeMirror|https://blog.aeste.my/2014/04/11/witty-with-ace-and-codemirror/]]
-* [[DOMSubtreeModified event|http://help.dottoro.com/ljrmcldi.php]]
-* [[Event : Detect changes to the html/text of a div|https://stackoverflow.com/questions/15657686/jquery-event-detect-changes-to-the-html-text-of-a-div]]
-* [[Panduan Komplit Asynchronous Programming pada Javascript |https://medium.com/coderupa/panduan-komplit-asynchronous-programming-pada-javascript-part-1-fca22279c056]]
-
-
 
 
