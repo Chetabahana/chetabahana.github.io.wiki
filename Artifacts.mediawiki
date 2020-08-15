@@ -1,48 +1,21 @@
-''[[Artifacts|https://github.com/chetabahana/artifacts]]'' adalah manifestasi yang dibuat secara langsung atau tidak langsung sebagai konsekuensi dari interaksi antara sumber daya.
-
 __TOC__
 
 ==Prinsip==
 * [[Artifacts - GitHub Developer: REST API v3|https://developer.github.com/v3/actions/artifacts/]]
 
+''[[Artifacts|https://github.com/chetabahana/artifacts]]'' adalah manifestasi yang dibuat secara langsung atau tidak langsung sebagai konsekuensi dari interaksi antara sumber daya.
+
 Artefak memungkinkan Anda berbagi data antara pekerjaan dalam alur kerja dan menyimpan data setelah alur kerja selesai. 
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg>|https://github.com/chetabahana/artifacts/wiki]]
-
-Dalam project ini kita akan menggunakan ''[[Artifacts|https://developer.github.com/v3/actions/artifacts/]]'' via Aplikasi ''[[GitHub Developer|https://developer.github.com/]]''. 
-
-Untuk informasi lebih lanjut, lihat ''[[Persisting workflow data using artifacts|https://help.github.com/actions/automating-your-workflow-with-github-actions/persisting-workflow-data-using-artifacts]]'' di dokumentasi Bantuan GitHub.
-
-```
-   1:1:0 - Arsitektur ... 289 (Attribute) 
-   1:2:1 -- Skema 7:√ ... 7:Primes(142857) 
-   1:2:2 --- Pola • ... 139
-   1:3:3 --- Node ΔΔ ... 248
-   1:3:4 -- Konsep 8:Φ ... 8:Primes(157248)
-   1:3:5 --- Logics ΦΦΦ ... 114
-   1:4:6 --- Pattern Φ ... 285
-   1:4:7 -- Korelasi 6:Δ ... 6:Primes(124875)
-   1:4:8 --- Delivery ¤¤ ... 157  <---------- ¤
-┌  1:4:9 --- Realisasi ΦΦ ... 786             |
-|                                             |
-|  2:1:0 - Konfigurasi ... 168 (Artifacts)    |
-|  2:2:1 -- Struktur ... 6:Δ                  |
-|  2:2:2 --- Model ΔΔΔΔ ... 139 (Flowchart)   |
-|  2:3:3 --- Hirarki ΦΦ ... 248 (Sequence)    |
-|  2:3:4 -- Metode ... 5:π                    |
-|  2:3:5 --- Proses • ... 114 (Grammar)       |
-|  2:4:6 --- Matriks ΔΔ ... 285 (Channel)     |
-|  2:4:7 -- Interaksi ... 6:Δ                 |
-|  2:4:8 --- Internal ΔΔ ... 786 (Route)      |
-|  2:4:9 --- Eksternal ¤ ... 157 (Tree) –---- ¤
-|
-```
 
 <table><tr>
 <td>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
 </td>
 <td>[[https://user-images.githubusercontent.com/36441664/87281186-298c3780-c51d-11ea-9fee-9b1d0969497d.gif]]</td>
 </tr></table>
+
+Dalam project ini kita akan menggunakan ''[[Artifacts|https://developer.github.com/v3/actions/artifacts/]]'' via Aplikasi ''[[GitHub Developer|https://developer.github.com/]]''. Untuk informasi lebih lanjut, lihat ''[[Persisting workflow data using artifacts|https://help.github.com/actions/automating-your-workflow-with-github-actions/persisting-workflow-data-using-artifacts]]'' di dokumentasi Bantuan GitHub.
 
 ===Model===
 
