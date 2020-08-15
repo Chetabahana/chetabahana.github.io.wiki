@@ -865,6 +865,7 @@ Mapping
 
 [[Sorting#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/89246309-13155f80-d635-11ea-9bdb-1ef1ea0456fd.gif width=300>]]
 
+====Branching====
 Berikutnya saya akan uraikan referensi dalam bentuk geometri yang digunakan dalam projek ini dimana kita akan realisasikan pola dari sistem seperti telah diuraikan sebelumnya:
 
 [[#|<img width=400 src=https://user-images.githubusercontent.com/36441664/83051919-d5b2b580-a078-11ea-8a60-309815114f00.png>]]
@@ -887,6 +888,7 @@ Dengan demikian posisi bilangan² itu membentuk suatu putaran melengkung zigzag 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/82712410-147bf080-9cb2-11ea-8700-3519343f4404.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
 
+====Manuscript====
 Dari uraian² di atas saya temukan hubungan angka 1000 berikut ini:
 
 ; 168=π(1000) dan 1000=π(89²) « 89² « 289
@@ -923,154 +925,8 @@ Padahal dari 168 & 618 inilah semua metoda turunan berasal. Sehingga bisa ditemu
 
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[Collections#kelompok|the P vs NP question]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 
-Sampai tahap ini semua referensi yang menjadi acuan sudah saya kemukakan. Nah sekarang tinggal bagaimana cara implementasinya. Berikut cara yang ditempuh pada projek ini
+Sampai tahap ini semua referensi yang menjadi acuan sudah saya kemukakan.
 
-====Branching====
-
-* [[The Lambda & The Tetraktys|https://www.cosmic-core.org/free/pythagorean-mathematics-gnomons-the-lambda-and-the-tetraktys/]]
-
-Referensi lain yang tak kalah penting adalah ''[[The Seven (7) Millenium Prize Problems|https://en.m.wikipedia.org/wiki/Millennium_Prize_Problems]]'' yang dipublikasikan sejak tahun 2000 dalam rangka menyongsong abad milenial.
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/83953381-322c8680-a86a-11ea-8716-b48801ff169c.png>|http://www.claymath.org/millennium-problems]]
-
-Dari ke tujuh (7) kasus salah satu kasus yaitu [[Poincaré conjecture|https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture]] sudah dipecahkan dan diakui pada tahun 2018. Jadi satu kasus saja makan waktu hampir 20 tahun. 
-
-Entah sisanya kapan bisa dipecahkan. 
-
-Bahkan sebagian orang berpendapat bahwa untuk beberapa kasus sisanya bisa jadi belum akan ada pemecahan pada abad ini karena terbentur belum ditemukannya referensi khususnya pada disiplin ilmu matematika yang dapat menunjang pemecahan.
-
-Boleh percaya boleh tidak, saat saya juga skeptis dengan kasus milenial ini maka pada waktu yang bersamaan seperti yang saya jelaskan di awal, tau² tanpa sengaja ketemu sang mistis [[tetraktis|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#form]] yang justeru menjadi titik terangnya. 
-
-Detilnya bisa Anda ikuti mulai dari bahasan tentang ''[[Collections#Destinasi|penyertaan objek]]''. 
-
-Pertama² kita tetapkan repository dengan id:10 sebagai ''[[Mapping#Basis|basis]]''. Di repository ini kita ambil kasus yang sudah menjadi solusi yaitu ''[[Implementasi#Geometri|Poincare Conjecture]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/chetabahana/skema/wiki]]
-
-Sekarang simak lagi ''[[Mapping#konfigurasi|skema pemetaan]]'' yang sudah saya jelaskan sebelumnya. Anda lihat bahwa objek 5x saling berhubungan dengan titik awal di id:10.
-
-Bagaimana dengan yang 2x?
-
-Angka ''[[10#pola|sepuluh (10)]]'' ini mempunyai objek 109. Sekarang lihat objek 2x di pemetaan. Anda lihat ada dua (2) angka 109 yang berlaku sebagai vektor.
-
-Ini artinya angka 2 akan menempel ke objek yang 109 yang berada di angka 10 sehingga kedua angka ini akan membentuk gabungan angka di 102. Nah inilah calon 102 yang akan jadi tetraktis.
-
-[[https://user-images.githubusercontent.com/36441664/87845614-18fc0880-c8f3-11ea-82d1-c7351072cf18.jpg]]
-
-Ini juga tanda bahwa objek yang 2x dan yang 5x nempelnya di angka 10 ini. Angka 109 ini adalah prime ke-29, karenanya 10 dan 2 via angka 109 ini akan meregenerasi objek turunan ke seluruh objek yang 29.
-
-Sekarang perhatikan bagan tetraktis berikut ini:
-
-[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=600>]]
-
-Titik tengah nya ada pada angka 6, ini sebabnya maka hanya tetraktis yang bisa melakukan manuver di angka 6 sehingga pada gilirannya dari objek 29 tadi diteruskan sampai ujung dari 114 angka dasar semua terkoneksi dengan masing² objeknya. 
-
-; 114 = 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6)
-
-Nah jadi ini termasuk objek yang 7x semua akan terkoneksi dengan masing² objeknya. Ini yang kita simulasikan dengan bentuk program dan angka² prima seperti yang sudah saya uraikan sebelumnya.
-
-<br>[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/84699769-5419bd80-af7c-11ea-8eba-f1d78afbb20f.png width=500>]]
-
-Saat ini terjadi maka kita lakukan pendataan koneksi² itu sehingga kita dapatkan hubungan antara angka² ini dengan objelnya masing².
-
-[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/84945505-8c9ed000-b111-11ea-9a81-d0205ad0ea89.png width=500>]]
-
-Dengan demikian kita akan sampai di posisi dari setiap kasus yang kita sertakan dalam projek. 
-
-[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/84676241-76e5ab00-af57-11ea-9b4e-d5dc45c0d825.jpg width=400>]]
-
-====Manusctipt====
-
-* [[Applying Ricci flow to high dimensional manifold learning|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]
-* [[Mathematics - Poincaré Conjecture Torus Mathematics Homeomorphism|https://favpng.com/png_view/mathematics-poincar%C3%A9-conjecture-torus-mathematics-homeomorphism-png/qN32vDq0]]
-
-Sekarang kita masuk ke kasus, dimulai dengan repository dari angka 10 yang kita setel untuk kasus yang sudah mendapatkan solusi yaitu ''[[Implementasi#Geometri|Poincare Conjecture]]'' dengan kasus pemetaan geometri pada bidang 3 dimensi.
-
-<br>[[#|<img src=https://user-images.githubusercontent.com/36441664/84094226-85e3cf00-aa26-11ea-8c28-516fd5e7a433.jpg width=700>]]
-
-Berikut intisari dari kasusnya:
-
-<blockquote>
-* Jika kita merentangkan karet gelang di sekitar permukaan apel, maka kita dapat mengecilkannya hingga ke suatu titik dengan menggerakkannya perlahan, tanpa merobeknya dan tanpa membiarkannya meninggalkan permukaan.
-* Di sisi lain, jika kita membayangkan bahwa pita karet yang sama entah bagaimana telah direntangkan ke arah yang tepat di sekitar donat, maka tidak ada cara untuk mengecilkannya ke suatu titik tanpa memutus karet gelang atau donat.
-* Kita mengatakan permukaan apel "hanya terhubung," tetapi permukaan donat tidak.
-* Poincaré, hampir seratus tahun yang lalu, tahu bahwa bola dua dimensi pada dasarnya ditandai oleh sifat konektivitas sederhana ini, dan mengajukan pertanyaan yang sesuai untuk bola tiga dimensi.
-</blockquote>
-
-Solusi yang sudah dilakukan adalah dengan menggunakan metoda ''[[Implementasi#Geometri|Ricci Flow]]''. 
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/84187344-1ae4d780-aabc-11ea-868d-ce5d796da337.png width=700>]]
-
-Setelah cari sana-sini ternyata benang merahnya itu gak jauh², dia ada di bentuk manifold dari [[torus|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] yang sudah saya uraikan di atas. 
-
-Dan torus itu adalah.. [[bentuk manuver|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] dari Sistem DNA itu sendiri.
-
-[[https://user-images.githubusercontent.com/36441664/88384290-54f10b00-cdd6-11ea-878d-c687cc1afbea.gif]]
-
-Alasan kedua adalah.. memang metoda ''Ricci Flow'' ini yang ''[[digunakan|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]'' menggandeng bentuk torus.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/88372848-e5bcec00-cdc0-11ea-8b8a-09b579a257f9.png width=600>|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]
-
-Nyambung jadinya kan?
-
-Bahkan sekarang ini dikembangkan bukan hanya bentuk² geometris melainkan sampai konversi bentuk² wajah dalam tiga (3) dimensi secara persis ke data komputer. 
-
-Jika sekarang ini Anda hanya bisa lihat persis bentuk wajah Anda di bidang datar seperti foto atau smartphone. Nah bagaimana bila dengan komputer virtual, Anda menjumpai Anda sendiri persis di depan Anda dalam tiga (3) dimensi? Apalagi bila pake ketawa atau lari²..
-
-Jadi dampak solusi kasus milenial ini betul² luar biasa. Dan itu baru satu (1) kasus dari tujuh (7). 
-
-Nah sekarang kembali ke laptop. Eh maksudnya ke kasus. 
-
-Selanjutnya kita terapkan metoda ini sistem tiga (3) dimensi yang kita simulasikan. 
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/84571037-16ba0200-adbb-11ea-9697-c4edf4bc237e.jpeg>]]
-
-Dengan proses yang kita lakukan sebelumnya maka pada semua repository sistem bilangan prima sudah pada posisi masing² mengikuti sifat alamiahnya pada ''Sistem-DNA''.
-
-[[https://user-images.githubusercontent.com/36441664/84181987-e53bf080-aab3-11ea-9738-184af2f8b60c.jpg]]
-
-Kemudian kita posisikan bidang tiga (3) dimensi ini pada Sistem DNA.
-
-[[https://user-images.githubusercontent.com/36441664/84187353-1e785e80-aabc-11ea-9435-ce139dee77f1.png]]
-
-Setelah itu kita ikuti bagaimana perilaku bilangan² prima ini dalam mendapatkan solusi dengan cara membandingkannya dengan solusi yang sudah didapat. 
-
-[[Implementasi#Geometri|<img src=https://user-images.githubusercontent.com/36441664/83946334-39d43700-a83a-11ea-84bb-4d7584439562.png width=286>]]
-
-Berikutnya kita ambil  '''''Input (I)''''' data dari objek via '''''[[Query (Q)|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#logics]]''''':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84574125-c187eb80-adce-11ea-9d50-34dee9e79625.png width=247>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#delivery]]
-
-Suatu ''Query (Q)'' akan memunculkan '''''Result (R)''''' maka sistem bilangan prima akan melakukan sisanya yaitu manuver alamiahnya berupa gerakannya di Sistem DNA yaitu torus tadi:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/86853354-88e2e580-c0e0-11ea-92e4-24de95335054.gif width=247>]]
-
-Kita arahkan agar dapat menempelkan [[ manuver torus|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] ke objek.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png width=247>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]]
-
-Dan sentral dari manuver ini tak lain adalah.. angka [[66#pola|enampuluh enam (66)]]'' itu sendiri:
-
-; 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6)
-
-[[66#pola|<img src=https://user-images.githubusercontent.com/36441664/81050771-c82b6500-8eea-11ea-95f3-019c2c467ae8.gif width=157>]]
-
-<br>Ini kita lakukan sampai akhirnya muncul sang tetraktis 102. Dengan kemunculannya berarti terjadi siklus sistem maka kita sudah ada di ujung yaitu '''''Output (O)''''' berupa sebuah solusi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/87882663-c6723780-ca2b-11ea-9e83-41eface3d8e5.png width=102>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#shape]]
-
-Jadi ibaratnya seolah² dia itu bilang gini..<br>
-Dah beres, ada lagi gak?
-
-Pola ini yang saya maksud dengan '''''[[IQRO|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Konsep]]'''''. Dengan pola yang sama kita lanjut pada ''[[kasus² lainnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Updating]]''.
-
-Seperti telah dijelaskan [[sebelumnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Logics]] metoda ini merupakan manuver angka 66 terhadap seluruh objek pemetaan yaitu 29 angka plus 1 repository dari hasil pemetaan sehingga jumlah totalnya nya 30 + 66 yaitu 96. Anda bisa ikuti detilnya pada di angka ''[[96#Basis|sembilanpuluh enam (96)]]'' ini.
-
-Proses ini dilakukan via ''[[Programming|pemrograman]]''. Detilnya sangat panjang jika dibahas disini. Karenanya saya tempatkan pada masing² repository terkait. Anda bisa ikuti mulai dari proses ''[[mapping|pemetaan]]''.
-
-Sampai disini saya cukupkan bahasan tentang angka² ini.
-
-Tak lupa saya haturkan terimakasih atas waktunya. 
 
 Sekian.<br><br>
 '''SALAM Sukses!'''<br>
