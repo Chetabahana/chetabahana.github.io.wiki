@@ -1,127 +1,697 @@
-Package adalah sarana/cara pengelompokkan dan pengorganisasian kelas-kelas dan interface yang sekelompok menjadi suatu unit tunggal.
+<table>
+  <thead>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[wiki|https://github.com/chetabahana/chetabahana.github.io/wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[:arrow_backward:|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]] [[Prev|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]]</th>
+      <th>[[:repeat:|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]] [[Repo|https://github.com/chetabahana/chetabahana.github.io]]</th>
+      <th>[[Next|https://github.com/MarketLeader/Google-Sites-API/wiki]] [[:arrow_forward:|https://github.com/MarketLeader/Google-Sites-API/wiki]]</th>
+      <th>[[Last|https://github.com/MarketLeader/Google-Content-API/wiki]] [[:fast_forward:|https://github.com/MarketLeader/Google-Content-API/wiki]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/Google-AdWords-API/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/MarketLeader/Toko-Chetabahana/wiki]]</th>
+    </tr>
+  </tbody>
+</table>
 
 __TOC__
 
-==Konsep==
-* [[Millennium Prize: the Navier–Stokes existence and uniqueness problem|https://theconversation.com/millennium-prize-the-navier-stokes-existence-and-uniqueness-problem-4244]]
+==Model==
+* [[The Millennium Prize Problems - Pdf (4.8MB)|https://people.maths.ox.ac.uk/cmi/library/monographs/MPPc.pdf]]
+* [[Online Books: Clay Mathematics Intstitute - Publications|https://www.claymath.org/publications/online-books]]
 
-Di antara tujuh masalah dalam matematika yang diajukan oleh Clay Mathematics Institute pada tahun 2000 adalah salah satu yang berhubungan secara mendasar dengan pemahaman kita tentang dunia fisik tempat kita hidup.
+''[[Implementasi|https://en.wikipedia.org/wiki/Implementation]]'' adalah sebuah tindakan atau proses gagasan yang sudah disusun dengan cermat dan detail. Implementasi ini umumnya tuntas sesudah di anggap permanen.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/84323508-1c3c0000-aba1-11ea-99b5-d8d0a10727c9.png>|https://github.com/MarketLeader/package/wiki]]
+<br>[[Programming#desain|<img src=https://user-images.githubusercontent.com/36441664/83968203-ad854b00-a8f1-11ea-9c75-e3e0c72bfc30.jpg>]]
 
-Ini adalah masalah keberadaan dan keunikan Navier-Stokes , berdasarkan persamaan yang ditulis pada abad ke-19. Penjelasan di [[Wikipedia|https://en.m.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations]] adalah seperti ini:
+Pada project ini kita akan bahas tentang pengejawantahan dari implementasi lebih ke realisasi aplikasi, atau pelaksanaan rencana, ide, model, desain, spesifikasi, standar, algoritma, atau kebijakan untuk spesifikasi atau standar perhitungan kedalam [[Programming#desain|bahasa pemrograman]].
 
-''<blockquote>The Navier–Stokes equations are also of great interest in a purely mathematical sense. Despite their wide range of practical uses, it has not yet been proven whether solutions always exist in three dimensions and, if they do exist, whether they are smooth – i.e. they are infinitely differentiable at all points in the domain. These are called the [[Navier–Stokes existence and smoothness problems|https://en.m.wikipedia.org/wiki/Navier%E2%80%93Stokes_existence_and_smoothness]]</blockquote>''
+Di dunia nyata, objek sering menyembunyikan informasi mereka dan cara kerjanya. Hal ini juga berlaku pada standar perhitungan dalam berbagai kasus.
 
-Jika [[diterjemahkan|https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations]]:
+Dari sekian banyak kasus ada tujuh (7) masalah matematika yang paling sulit untuk dipecahkan yang dinyatakan oleh [[Clay Mathematics Intstitute|https://en.wikipedia.org/wiki/Clay_Mathematics_Institute]] pada tahun 2000. 
 
-Persamaan Navier-Stokes juga sangat menarik dalam arti matematika murni. 
+[[Collections#destinasi|<img src=https://user-images.githubusercontent.com/36441664/83940343-e77d2100-a80d-11ea-8327-588f13ff4b16.jpg>]]
 
-Terlepas dari jangkauan luas penggunaan praktisnya, belum terbukti apakah solusi selalu ada dalam tiga dimensi dan, jika memang ada, apakah mulus , yaitu solusi yang dapat dibedakan secara tak terbatas di semua titik dalam domain. 
+Millenium Prize Problem diberikan dalam rangka menyambut millenium baru yang kadua. Dari ''tujuh (7) masalah'' yang diberikan disediakan [[hadiah total $ 7.000.000|https://www.claymath.org/millennium-problems/millennium-prize-problems]], dengan hadiah masing-masing masalah sebesar $ 1.000.000. 
 
-Ini disebut masalah keberadaan dan kelancaran Navier – Stokes, dimana solusi yang diminta adalah seperti ini. 
+''<blockquote>[[The Millennium Prize Problems|https://en.wikipedia.org/wiki/Millennium_Prize_Problems]] are '''seven (7) problems in mathematics''' that were stated by the Clay Mathematics Institute on May 24, 2000. The problems are the : 
+# Birch and Swinnerton-Dyer conjecture,
+# Hodge conjecture, 
+# Navier–Stokes existence and smoothness,
+# P versus NP problem,
+# Poincaré conjecture,
+# Riemann hypothesis, and
+# Yang–Mills existence and mass gap.'''</blockquote>''
 
-''<blockquote>Buktikan atau berikan contoh tandingan dari pernyataan berikut:
-Dalam tiga dimensi ruang dan waktu, diberikan medan kecepatan awal, terdapat kecepatan vektor dan medan tekanan skalar, yang keduanya halus dan didefinisikan secara global, yang menyelesaikan persamaan Navier-Stokes.</blockquote>''
+Sampai saat ini baru satu masalah yang dapat dipecahkan yaitu [[Poincaré Conjecture|https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture]], masih ada '''''enam (6)''''' masalah yang masih belum terpecahkan:
 
-Solusi dari masalah hadiah ini akan memiliki dampak mendalam pada pemahaman kita tentang perilaku cairan yang, tentu saja, ada di mana-mana di alam. Udara dan air adalah cairan yang paling dikenal; bagaimana mereka bergerak dan berperilaku telah memesona para ilmuwan dan ahli matematika sejak lahirnya sains.
+[[<img src=https://user-images.githubusercontent.com/36441664/84576634-7a0a5b00-ade0-11ea-937d-c610dee009d4.gif>|https://www.facebook.com/MillenniumPrizeProblems/]]
 
-Tetapi apa yang disebut persamaan Navier-Stokes? Apa yang mereka gambarkan?
+Salah satu sumber yang digunakan sebagai metode dasar saya gunakan cara pengintegrasian berbagai sumber data dari suatu penelitian yang hasilnya berupa matriks berikut:
 
-;Persamaan
-Untuk memahami persamaan Navier-Stokes dan derivasi mereka, kita perlu pelatihan matematika yang cukup dan juga pemahaman yang baik tentang fisika dasar.
+[[<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Skema]]
 
-<br>[[https://user-images.githubusercontent.com/36441664/84303169-b8094400-ab80-11ea-92b2-95358f927dcd.jpg]]
+Dengan metoda ini selanjutnya kita akan terapkan untuk mendapatkan korelasi antara kasus ''Poincare Conjecture'' dengan ''enam (6)'' kasus lainnya.
 
-Tanpa itu, kita harus menggunakan dasar-dasar yang sangat sederhana dan berbicara dalam hal generalisasi luas - tetapi itu sudah cukup untuk memberi pembaca rasa bagaimana kita sampai pada persamaan mendasar ini, dan pentingnya pertanyaan.
+[[https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png]]
 
-Dari titik ini, saya akan merujuk ke persamaan Navier-Stokes sebagai “persamaan”.
+[[Collections#content|<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=600>]]
 
-Persamaan yang mengatur gerak fluida paling sederhana digambarkan sebagai pernyataan Hukum Kedua Newton tentang gerak karena berlaku untuk pergerakan massa fluida (apakah itu udara, air atau fluida yang lebih eksotis). Hukum kedua Newton menyatakan bahwa:
+Dengan formasi ini akan diterapkan konfigurasi secara berurut yaitu angka ''[[3|tiga (3)]]'' ke ''[[Sizing|formasi-139]]'', angka ''[[4|empat (4)]]'' ke ''[[Sorting|formasi-248]]'', angka ''[[5|lima (5)]]'' ke ''[[Optimasi|formasi-285]]'', angka
+''[[6|enam (6)]]'' ke ''[[Looping|formasi-114]]'' dan berujung di angka ''[[7|tujuh (7)]]'' ke ''[[Directions|formasi-157]]''.
 
-Mass x Acceleration = Gaya yang bekerja pada tubuh
+[[https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif]]
 
-Untuk fluida, "massa" adalah massa tubuh fluida; "akselerasi" adalah akselerasi partikel cairan tertentu; "kekuatan yang bekerja pada tubuh" adalah kekuatan total yang bekerja pada fluida kita.
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
-Tanpa merinci lebih lengkap, dimungkinkan untuk menyatakan di sini bahwa Hukum Kedua Newton menghasilkan sistem persamaan diferensial yang menghubungkan laju perubahan kecepatan fluida dengan gaya yang bekerja pada fluida. Kami membutuhkan satu kendala fisik lain untuk diterapkan pada cairan kami, yang dapat secara sederhana dinyatakan sebagai:
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
 
-Massa dilestarikan! - Yaitu cairan tidak muncul atau menghilang dari sistem kami.
+layer|  i  |   f
+-----+-----+----- 
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36 = 5 + 7 + 11 + 13 = 12 + 24
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------
+     |  5  | 17
+  3  +-----+     } 36 = 17 + 19
+     |  6  | 19
+-----+-----+-----
+```
 
-; Solusinya
-Dengan memahami persamaan Navier-Stokes, kami dapat mendiskusikan mengapa solusi Hadiah Milenium sangat penting. Masalah hadiah dapat dibagi menjadi dua bagian. Yang pertama berfokus pada adanya solusi untuk persamaan. Yang kedua berfokus pada apakah solusi ini dibatasi (tetap terbatas).
+===Geometri===
+* [[Poincare Conjecture Presentation by Numberphile (Youtube 8:52) |https://youtu.be/GItmC9lxeco]]
 
-<br>[[Implementasi|<img src=https://user-images.githubusercontent.com/36441664/84528464-ef572c80-ad09-11ea-9af7-f06ba2bcda96.png width=300>]]
+Permasalahan Poincare Conjecture dimunculkan oleh Henry Poincare, ahli matematika dan fisika asal Perancis yang sangat dikenal di bidang optik, termodinamika, dan mekanika fluida. 
 
-Tidak mungkin untuk memberikan deskripsi matematis yang tepat dari dua komponen ini sehingga saya akan mencoba menempatkan dua bagian dari masalah dalam konteks fisik.
+Dia juga mengerjakan teori-teori relativitas sebelum Einstein. Pada 1904, dia mengeluarkan pertanyaan yang sangat mendasar: apa bentuk dari ruang yang kita tempati ini ?
 
-1) Untuk model matematika, betapapun rumitnya, untuk merepresentasikan dunia fisik yang kita coba pahami, model tersebut harus terlebih dahulu memiliki solusi.
+[[Collections#geometri|<img src=https://user-images.githubusercontent.com/36441664/83947381-c7b32080-a840-11ea-98f5-18ba60830abf.png width=250>]]
 
-Pada pandangan pertama, ini sepertinya pernyataan yang agak aneh - mengapa mempelajari persamaan jika kita tidak yakin mereka punya solusi? Dalam praktiknya kami tahu banyak solusi yang memberikan kesepakatan sempurna dengan banyak aliran fluida yang relevan secara fisik dan penting.
+"Begitu Anda masuk ke dalam empat dimensi, Anda berbicara tentang ruang yang tidak dapat Anda visualisasikan. Cara termudah untuk memvisualisasikannya adalah dengan mempelajari apa yang terjadi dengan satu dimensi di dalam permukaan-permukaan dua dimensi", ujar Devlin, yang juga Direktur Eksekutif Pusat Studi Bahasa dan Informasi di Stanford.
 
-Tetapi solusi ini adalah perkiraan untuk solusi dari persamaan Navier-Stokes penuh (perkiraan muncul karena, biasanya, tidak ada rumus matematika sederhana yang tersedia - kita harus menggunakan penyelesaian persamaan pada komputer menggunakan perkiraan numerik).
+Teorema yang diciptakan Poincare memang mampu terbukti dalam dunia-dunia imajinasi sehingga obyek-obyek memiliki empat, lima, atau lebih dimensi. Tetapi, tidak dengan tiga dimensi
 
-Meskipun kami sangat yakin bahwa solusi kami (perkiraan) sudah benar, bukti matematika formal tentang keberadaan solusi masih kurang. Itu memberikan bagian pertama dari tantangan Hadiah Milenium.
+[[Size#model|<img src=https://user-images.githubusercontent.com/36441664/83946334-39d43700-a83a-11ea-84bb-4d7584439562.png>]]
 
-2) Bagian kedua bertanya apakah solusi dari persamaan Navier-Stokes dapat menjadi tunggal (atau tumbuh tanpa batas).
+Clay Mathematics Intstitute mengumukan pada tanggal 18 Maret 2010 bahwa masalah ini dipecahkan oleh [[Grigori Perelman|https://en.wikipedia.org/wiki/Grigori_Perelman]] dari St Petersburg, Rusia, namun beliau menolak untuk mendapatkan hadiahnya.
 
-Sekali lagi, banyak matematika diperlukan untuk menjelaskan ini. Tetapi kita dapat memeriksa mengapa ini merupakan pertanyaan penting.
+[[<img src=https://user-images.githubusercontent.com/36441664/83952014-060c0800-a860-11ea-9da2-e356706d9443.jpeg>|https://mathshistory.st-andrews.ac.uk/Biographies/Perelman/]]
 
-Ada pepatah lama bahwa “alam membenci kekosongan”. Ini memiliki paralel modern dalam pernyataan oleh fisikawan Stephen Hawking, sementara mengacu pada lubang hitam, bahwa "alam membenci singularitas telanjang". Singularitas, dalam hal ini, mengacu pada titik di mana gaya gravitasi - yang menarik benda ke arah lubang hitam - muncul (menurut teori kita saat ini) menjadi tak terbatas.
+Para pengurus lembaga tersebut kemudian mengalihkan uang hadiah yang ditolak untuk kemajuan Matematika. 
 
-Dalam konteks persamaan Navier-Stokes, dan keyakinan kami bahwa mereka menggambarkan pergerakan cairan dalam berbagai kondisi, singularitas akan mengindikasikan bahwa kami mungkin telah melewatkan beberapa fisika penting yang belum diketahui. Mengapa? Karena matematika tidak berurusan dengan tak terhingga.
+====Kurva====
+* [[Konjektur Birch dan Swinnerton-Dyer, Masih Perlu Pembuktian Luas Lebih Lanjut|https://sinarharapan.net/2018/01/konjektur-birch-dan-swinnerton-dyer-masih-perlu-pembuktian-luas-lebih-lanjut/]]
 
-Sejarah mekanika fluida dibumbui dengan solusi versi sederhana dari persamaan Navier-Stokes yang menghasilkan solusi tunggal. Dalam kasus seperti itu, solusi tunggal sering mengisyaratkan beberapa fisika baru yang sebelumnya tidak dipertimbangkan dalam model yang disederhanakan.
+Konjektur Birch dan Swinnerton-Dyer dipilih sebagai salah satu dari 7 Millenium Problems yang dinyatakan oleh Clay Mathematics Institute.
 
-Mengidentifikasi fisika baru ini telah memungkinkan para peneliti untuk lebih menyempurnakan model matematika mereka sehingga meningkatkan kesepakatan antara model dan kenyataan.
+<br>Konjektur ini dinamai menurut matematikawan Bryan Birch dan Peter Swinnerton-Dyer yang mengembangkan pernyataan terkaan tersebut pada paruh pertama tahun 1960an dengan bantuan perhitungan mesin.
 
-Jika, seperti yang diyakini banyak orang, persamaan Navier-Stokes memiliki solusi tunggal maka mungkin Hadiah Milenium berikutnya akan diberikan kepada orang yang menemukan apa yang diperlukan fisika baru untuk menghilangkan singularitas.
+Dalam matematika, Konjektur Birch dan Swinnerton-Dyer (The Birch dan Swinnerton-Dyer Conjecture) menggambarkan serangkaian solusi rasional terhadap persamaan yang mendefinisikan kurva elips. 
 
-Kemudian alam dapat, seperti yang dilakukan oleh semua mekanik fluida, menikmati persamaan yang diberikan kepada kita oleh Claude-Louis Navier dan George Gabriel Stokes .
+[[Collections#singularitas|<img src=https://user-images.githubusercontent.com/36441664/83951493-ec68c180-a85b-11ea-8237-a830100348c3.png width=400>]]
 
-===Model===
-[[https://user-images.githubusercontent.com/36441664/84528479-f4b47700-ad09-11ea-9a58-cd2fc55b1e94.jpg]]
+Ini adalah masalah terbuka di bidang teori bilangan dan secara luas diakui sebagai salah satu soal matematika yang paling menantang yang masih belum terpecahkan.
 
-====Track====
-====Batas====
-===Histori===
-====Koleksi====
-====Korelasi====
-===Formasi===
-====Resolusi====
-====Interaksi====
-==Kendala==
-===Atribut===
-====Trace====
-====Metoda====
-===Artifact===
-====Delivery====
+Penyataan dari terkaan tersebut adalah bahwa kurva eliptik memiliki banyak solusi rasional. Jadi, menyelesaikan persamaan seperti itu akan terurai ke satu angka tunggal untuk memberi tahu kita apakah ada banyak solusi tanpa batas atau tak terbatas. 
+
+Solusi ini terkait dengan perilaku fungsi Zeta yang terkait dengan ukuran kelompok titik rasional pada kurva.
+
+[[Collections#faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/83947379-c5e95d00-a840-11ea-811f-5031ff4e8924.png width=600>]]
+
+Pada tahun 2017 ini, hanya kasus khusus dari terkaan tersebut yang telah terbukti. 
+
+Terkaannya sudah didukung oleh bukti eksperimental, namun bukti yang benar masih tersisa untuk diberikan, sehingga menjadikan konjektur ini terpilih sebagai salah satu dari Millennium Prize Problems.
+
+====Bentuk====
+
+* [[Konjektur Hodge, Salah Satu Soal yang Paling Sulit Dijelaskan|https://sinarharapan.net/2018/01/konjektur-hodge-salah-satu-soal-yang-paling-sulit-dijelaskan/]]
+
+Konjektur Hodge adalah salah satu yang paling sulit untuk dijelaskan. 
+
+<br>Jika digambarkan secara sederhana sekalipun, masalahnya menanyakan apakah bentuk matematika kompleks bisa dibangun dari yang sederhana. 
+
+Sedikit banyak pertanyaannya mirip dengan objek bangunan yang tersusun dari blok mainan Lego. 
+
+Ide dasarnya adalah bertanya sejauh mana bentuk objek yang diberikan dapat didekati dengan menempelkan blok bangunan geometris sederhana dari dimensi yang meningkat.
+
+Teknik ini menjadi populer dan mendapat generalisasi dalam banyak hal, memungkinkan para matematikawan untuk maju dalam mempelajari berbagai objek dalam penyelidikan mereka. 
+
+Namun, generalisasi akhirnya malah mengabaikan asal-usul geometris dan menjadi penting untuk menambahkan potongan yang tidak memiliki interpretasi geometris. 
+
+Konjektur Hodge mengatakan bahwa potongan-potongan yang disebut siklus Hodge ini sebenarnya hanyalah kombinasi dari potongan geometris yang disebut siklus aljabar.
+
+Jika diuraikan dalam bahasa matematika, Konjektur Hodge adalah masalah utama yang belum terpecahkan dalam bidang geometri aljabar. 
+
+Konjektur / dugaan ini menghubungkan topologi aljabar dari suatu varietas aljabar kompleks nonsingular dan subvarietas dari varietas tersebut. 
+
+Secara spesifik, konjektur ini menyatakan bahwa de Rham cohomology tertentu termasuk ke dalam kelas aljabar, yaitu, perangkat yang termasuk ke topologi aljabar dan topologi diferensial adalah sejumlah Dualisme Poincaré dari kelas homologi subvarietasnya.
+
+Konjektur ini dirumuskan oleh matematikawan Skotlandia William Vallance Douglas Hodge sebagai hasil kerja antara tahun 1930 hingga 1940 dalam rangka memperkaya deskripsi de Rham cohomology untuk memasukkan struktur tambahan yang hadir dalam kasus varietas aljabar kompleks. 
+
+Masalah ini hanya mendapat sedikit perhatian sebelum Hodge mempresentasikannya pada suatu kesempatan selama kongres matematikawan internasional pada tahun 1950, yang diadakan di Cambridge, Massachusetts, Amerika Serikat.
+
+===Mekanika===
+
+Mekanika kuantum adalah salah satu teori paling sukses dalam sejarah, memungkinkan kita untuk memahami perilaku materi dan energi pada tingkat partikel atom dan subatomik. 
+
+[[https://user-images.githubusercontent.com/36441664/84569489-3d733b00-adb1-11ea-94eb-a7de0366d561.png]]
+
+Sedikit mengherankan, mengingat penggunaan praktisnya yang begitu luas, para ahli matematika belum dapat membuktikan bahwa, dalam tiga dimensi, solusi selalu ada (eksistensi), atau jika memang ada, maka tidak mengandung keistimewaan. 
+
+====Partikel====
+* [[Yang-Mills and Mass Gap|https://sinarharapan.net/2018/01/yang-mills-mass-gap/]]
+
+Yang dan Mills memberikan kerangka penting untuk menggambarkan partikel elementer ini dengan menggunakan struktur matematis, dan teori ini memainkan peran penting dalam teori partikel tingkat dasar.
+
+<br>[[Collections#turbulen|<img src=https://user-images.githubusercontent.com/36441664/83946824-5faf0b00-a83d-11ea-8e48-b3551297b17a.png width=250>]]
+
+Teori tersebut mengemukakan bahwa partikel kuantum memiliki massa positif yang didefinisikan oleh “celah massa” untuk menggambarkan interaksi partikel elementer. 
+
+[[Collections#partikel|<img src=https://user-images.githubusercontent.com/36441664/83946733-dc8db500-a83c-11ea-9e07-4b19116c4d73.png>]]
+
+Teori ini telah diverifikasi lewat banyak eksperimen, namun hasilnya belum jelas bagi lembaga CMI. Dengan kata lain, partikel tidak bisa menjadi nol massa bahkan ketika partikel-partikel itu analog dengan foton tanpa massa.
+
+Kesenjangan massa (mass gap) merupakan bagian penting untuk menjelaskan mengapa kekuatan nuklir sangat kuat dan mendekati jarak pendek dibandingkan dengan elektromagnetisme dan gravitasi. 
+
+Hal ini telah ditemukan oleh fisikawan melalui eksperimen dan divalidasi dengan simulasi komputer. Jadi Millennium Problem adalah bagaimana membangun teori matematika dan fisika umum untuk menjelaskan kesenjangan massa.
+
+====Turbulen====
+
+* [[Persamaan Navier-Stokes, Hanya Bisa Menjelaskan Fenomena yang Sederhana|https://sinarharapan.net/2018/01/persamaan-navier-stokes-hanya-bisa-menjelaskan-fenomena-yang-sederhana/]]
+
+Persamaan Navier-Stokes juga sangat menarik dalam matematis murni. Soal ini disebut eksistensi Navier-Stokes dan masalah keluwesan (smooth).
+
+Persamaan Navier-Stokes sangat erat hubungannya dengan dinamika fluida yang merupakan subdisiplin dari mekanika fluida. Disiplin ilmu tersebut mempelajari fluida bergerak, yakni terutama yang berhubungan dengan cairan dan gas. 
+
+Penyelesaian dari masalah dinamika fluida biasanya melibatkan perhitungan banyak properti dari fluida, seperti kecepatan, tekanan, kepadatan, dan suhu, sebagai fungsi ruang dan wakt
+
+===Algoritma===
+
+Angka-angka prima selalu menjadi salah satu bidang penting yang menarik bagi matematikawan. Angka-angka ini hanya terbagi oleh diri mereka sendiri dan 1, yang sebenarnya membangun keseluruhan bilangan. 
+
+[[0#pola|<img src=https://user-images.githubusercontent.com/36441664/83189774-a9239a00-a15b-11ea-87e7-83c560a343ce.jpg width=600>]]
+
+Dengan sangat pentingnya dalam matematika dan aplikasi, ada sejumlah besar minat untuk mengetahui bagaimana bilangan prima ini didistribusikan sepanjang garis angka.
+
+Meskipun diyakini bahwa bilangan prima tidak mengikuti pola tertentu dibandingkan dengan bilangan asli lainnya, pada abad ke-19 matematikawan menemukan Teorema Perdana yang memberi perkiraan gagasan tentang jarak rata-rata antara bilangan prima. 
+
+Tapi, tetap tidak diketahui seberapa dekat distribusi sebenarnya tetap pada rata-rata itu.
+
+====Bilangan====
+* [[Rieman Hypothesis presentation by Numberphile (Youtube 17:04)|https://youtu.be/d6c6uIyieoo]]
+* [[Hipotesis Riemann Hampir Terpecahkan Tahun 2004|https://sinarharapan.net/2018/01/hipotesis-riemann-hampir-terpecahkan-tahun-2004/]]
+
+Para matematikawan percaya bahwa hipotesis Riemann merupakan kunci untuk memecahkan misteri bilangan prima, selama ini kita tahu bahwa bilangan prima muncul secara acak dan tidak berpola. 
+
+<br>[[Collections#bilangan|<img src=https://user-images.githubusercontent.com/36441664/83189782-ab85f400-a15b-11ea-9e11-21f05bbbaa9c.jpg>]]
+
+Bilangan prima itu dianalogikan sebagai atom-atom dari aritmetika yang merupakan kunci dari kode penyandian (kriptografi) internet.
+
+Hipotesis Riemann, bagaimanapun, membatasi kemungkinan ini dengan menyarankan bahwa frekuensi bilangan prima berhubungan erat dengan perilaku fungsi yang rumit, yang dikenal sebagai fungsi Riemann Zeta. 
+
+[[https://user-images.githubusercontent.com/36441664/83334998-3d187180-a2d4-11ea-839f-8bd182b7de0d.jpg]]
+
+Hipotesis tersebut menyatakan bahwa setiap nilai input pada persamaan yang menghasilkan nol (kecuali bilangan bulat negatif) jatuh pada garis yang sama persis. 
+
+[[Collections#bilangan|<img src=https://user-images.githubusercontent.com/36441664/84040800-463cc900-a9cd-11ea-829e-dc1a06e63c20.jpg>]]
+
+Meskipun ini telah diperiksa untuk solusi 10 triliun pertama, masih memerlukan bukti yang ketat untuk setiap solusi menarik, menjadikannya salah satu Masalah Milenium yang belum terpecahkan.
+
+Para matematikawan meyakini bahwa jika kita dapat membuktikan hipotesis Riemann dan mampu melihat pola dari bilangan prima, maka kita dapat dengan mudah melihat pola acak dari peristiwa alam seperti gempa, gunung meletus, dan tsunami. 
+
+Meski De Branges hampir menyelesaikannya pada tahun 2004, namun menurut Profesor Marcus Du Sautoy dari University of Oxford, hal yang belum ditemukan para ahli matematika adalah semacam spektrometer bilangan prima matematis sehingga bukti yang diumumkan De Branges kurang komprehensif 
+
+====Kelompok====
+* [[Masalah P vs NP: Mudah untuk Diperiksa tapi Tak Mudah Dilakukan Komputer|https://sinarharapan.net/2018/01/problem-p-vs-np-masalah-yang-tak-mudah-dilakukan-komputer-namun-mudah-untuk-diperiksa/]]
+
+Satu lagi soal yang belum terpecahkan dalam 7 Millenium Problems yang dikemukakan Clay Mathematics Institute adalah solusi dari masalah P vs NP. 
+
+<br>[[Collections#polinomial|<img src=https://user-images.githubusercontent.com/36441664/83947957-71e07780-a844-11ea-9076-1cc768c7d851.png width=400>]]
+
+Isu yang mendasari masalah ini pertama kali dibahas pada tahun 1950-an, dalam sebuah surat dari John Forbes Nash Jr. ke National Security Agency, dan surat Kurt Gödel ke John von Neumann.
+
+P (mudah ditemukan) Vs NP (mudah diperiksa) adalah masalah yang belum terpecahkan di dunia ilmu komputer teoritis. Secara sederhana, masalahnya pada dasarnya menanyakan hal ini: jika mudah untuk memastikan bahwa solusi atas sebuah masalah sudah benar, apakah ini juga mudah untuk memecahkan masalah?
+
+“P” di sini adalah singkatan dari waktu polinomial, yaitu masalah yang lebih mudah dipecahkan oleh komputer dan “NP” adalah singkatan dari waktu polinomial nondeterministik, yaitu masalah yang tidak mudah dilakukan komputer, namun mudah untuk diperiksa. Salah satu contohnya adalah menemukan faktor utama bilangan besar.
+
+Jika Anda memiliki semua daftar faktor yang mungkin, Anda dapat dengan mudah memperbanyaknya bersama-sama dan memeriksa apakah Anda bisa mendapatkan kembali nomor aslinya. Namun, tidak ada cara yang mungkin untuk menemukan faktor jumlah itu. 
+
+Matematikawan percaya bahwa tidak ada bukti yang memungkinkan hal itu terjadi, namun membuktikan hal yang sama itu sendiri adalah tugas yang menakutkan dan karena itu tetap merupakan salah satu Masalah Milenium yang belum terpecahkan. 
+
+[[https://user-images.githubusercontent.com/36441664/84744114-02ede600-afdd-11ea-9cf3-43e5b52c232d.jpg]]
+
+==Modul==
+* [[Integrate different sources of 'omics data' in environmental science|https://userweb.eng.gla.ac.uk/umer.ijaz/]]
+
+Sekarang kita akan masuk ke detil dari tiap² kasus. Seperti telah dijelaskan pada bagian sebelumnya kita akan telusuri jika terdapat korelasi antara tiap kasus. 
+
+<br>[[https://user-images.githubusercontent.com/36441664/85226697-1d6ff700-b403-11ea-82f9-e733acd5c442.png]]
+
+Tujuannya adalah untuk mendapatkan metode yang sekiranya dapat diimplementasikan sebagai modul terhadap kasus lain berdasarkan suatu kaitan yang dapat dimanfaatkan. 
+
+[[Programming|<img src=https://user-images.githubusercontent.com/36441664/84181956-d9e8c500-aab3-11ea-8fa4-bfa50c4f0b20.jpg width=600>]]
+
+[[https://user-images.githubusercontent.com/36441664/84677991-aac1d000-af59-11ea-804f-225ed913f9d6.gif]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84680031-49e7c700-af5c-11ea-9c5b-84b84c67dc0f.png>|https://www.ma.utexas.edu/search-results?q=Birch%20and%20Swinnerton-Dyer%20conjecture]]
+
+Di pustaka ini Anda juga bisa telusuri solusi untuk salah satu kasus yang sudah dipecahkan, silahkan masukan input dengan nama kunci ''[[Grisha Perelman|https://arxiv.org/search/?query=Grisha+Perelman&searchtype=author&source=header]]'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84682472-e069b780-af5f-11ea-9cb0-6a0a55f8e85a.png>|https://arxiv.org/search/?query=Grisha+Perelman&searchtype=author&source=header]]
+
+Jika kita pelajari kasus² ini jelas merupakan perkara yang extra rumit. Jika Anda memang punya bakat matematika sedari kecil tentu lebih mudah untuk paham. 
+
+[[Program#struktur|<img src=https://user-images.githubusercontent.com/36441664/83940407-1c897380-a80e-11ea-878b-4d599fc07064.jpg>]]
+
+Namun disini bakat saja tidak akan cukup karena begitu banyak sudah makalah diajukan dari berbagai sumber namun sudah sekian puluh tahun berlalu belum ada yang lain berhasil mengajukan bukti dari solusi. 
+
+[[https://user-images.githubusercontent.com/36441664/84685902-3ab94700-af65-11ea-99b2-c3f0929d47e7.jpg]]
+
+Seperti kata pepatah, tidak ada ruginya untuk coba paham, minimal kita tahu bahwa ada kasus semacam ini. Dengan demikian kita akan lakukan penelusuran ini dimulai dengan kasus yang sudah dipecahkan yaitu ''Poincare Conjecture''.
+
+===Package===
+* [[Poincaré Conjecture - Cantor's Paradays|https://medium.com/cantors-paradise/the-poincar%C3%A9-conjecture-cb4ca7014cc5]]
+
+[[Collections#geometri|<img src=https://user-images.githubusercontent.com/36441664/84284036-e9c0e180-ab65-11ea-8d83-58a1102b4c76.jpg>]]
+
+[[https://user-images.githubusercontent.com/36441664/84181987-e53bf080-aab3-11ea-9738-184af2f8b60c.jpg]]
+
+''<blockquote>'''[["If God speaks to man, he undoubtedly uses the language of mathematics."|https://wiki.c2.com/?FavoriteQuotations]]'''<br>(Henri Poincaré)</blockquote>''
+
+====Disjointed====
+
+[[https://user-images.githubusercontent.com/36441664/84181975-e2d99680-aab3-11ea-8cf0-7da54cf0eb3f.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/84181982-e4a35a00-aab3-11ea-848a-89c1a1f8c9cf.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/84094221-80868480-aa26-11ea-9284-f04983d6c75a.png]]
+
+====Recombine====
+* [[Poincaré Conjecture and Homotopy - Lê Nguyên Hoang|https://www.science4all.org/article/poincare-conjecture/]]
+
+[[https://user-images.githubusercontent.com/36441664/84599532-e6e32b00-ae9c-11ea-8a77-6ed06e4c6329.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/84599868-64a83600-ae9f-11ea-8ea5-a07ae86c3b91.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84187330-17515080-aabc-11ea-8e53-47f12a248d4c.jpg width=800>]]
+
+===Branching===
+* [[Manifolds with Density and Perelman’s Proof of the Poincaré Conjecture|https://www.sciencedirect.com/topics/mathematics/poincare-conjecture]]
+
+Telah lama diketahui bahwa di antara manifold kompak dua dimensi yang terhubung, seperti bola, torus , dan torus dua-lubang, bola dicirikan oleh fakta bahwa setiap loop dapat dikontrak ke suatu titik, sedangkan loop di sekitar torus, misalnya, tidak dapat dikontrak ke suatu titik. 
+
+<br>Poincaré Conjecture, yang disarankan oleh Henri Poincaré pada tahun 1904, mengusulkan hasil analog untuk manifold tiga dimensi: manifold kompak tiga dimensi yang terhubung sederhana harus berupa bola . 
+
+Pada Kongres Internasional Matematika 2006, Grigori Perelman dianugerahi Medali Fields untuk buktinya, meskipun ia menolak untuk menerimanya.
+
+[[https://user-images.githubusercontent.com/36441664/84685920-3ee56480-af65-11ea-81a4-f44ebc656a19.jpg]]
+
+Versi dimensi tinggi dari Poincaré Conjecture, dengan lebih banyak ruang untuk melakukan konstruksi geometris, lebih mudah. Stephen Smale membuktikan dugaan analog untuk dimensi setidaknya 5 dan memenangkan Fields Medal pada tahun 1966. Michael Freedman membuktikan kasus 4-dimensi dan memenangkan medali Fields pada tahun 1986.
+
+si dimensi tinggi dari Poincaré Conjecture, dengan lebih banyak ruang untuk melakukan konstruksi geometris, lebih mudah. Stephen Smale membuktikan dugaan analog untuk dimensi setidaknya 5 dan memenangkan Fields Medal pada tahun 1966. Michael Freedman membuktikan kasus 4-dimensi dan memenangkan medali Fields pada tahun 1986.
+
+Gagasan dasar dari bukti Perelman, menurut Richard Hamilton, adalah untuk memulai dengan manifold tiga-kompak yang terhubung dan membiarkannya menyusut pada setiap titik pada setiap arah dengan kecepatan yang sebanding dengan kelengkungan Ricci -nya . Jika Anda dapat menunjukkan bahwa Anda akhirnya berakhir dengan bola bundar, dengan bola-bola lain mungkin terjepit di sepanjang jalan, Anda dapat menyimpulkan bahwa Anda harus memulai dengan bola (cacat).
+
+Kesulitan mendasar adalah untuk mendapatkan kontrol atas pembentukan singularitas. Untuk memfokuskan perhatian tentang hal yang menjadi perhatian, Perelman [ Sect. 1.1 ] memberikan kepadatan berlipat ganda tentang titik itu dan memungkinkan aliran metrik oleh kelengkungan Ricci umum yang terkait, Ric ψ 18,3 ( 4 ). Jika seseorang memperbaiki ukuran, maka kerapatan berkembang sebagai persamaan panas terbalik yang dimodifikasi dan mendekati fungsi delta pada hal . Monotonitas energinya yang umum sekarang menyediakan informasi lokal yang diperlukan alih-alih informasi global yang biasa. (Sebenarnya, dalam buktinya, untuk memfasilitasi operasi, Perelman [Bagian 7] pindah ke versi lokal kepadatan yang disebut fungsi panjang.)
+
+Hebatnya, modulo difeomorfisme , aliran Ricci yang digeneralisasi ini setara dengan aliran Ricci standar. Seperti yang dikatakan Perelman, “Fakta yang luar biasa di sini adalah bahwa pilihan [kepadatan] yang berbeda mengarah ke aliran yang sama, hingga difeomorfisme; yaitu, pilihan [kepadatan] analog dengan pilihan pengukur. ” Ini berarti bahwa selama pembuktian, seseorang dapat memilih kepadatan apa pun untuk kenyamanan. Singkatnya, manifold dengan kepadatan menyediakan konteks teknis yang nyaman untuk menerapkan difeomorfisme untuk memusatkan perhatian pada wilayah yang menjadi perhatian.
+
+[[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
+
+Selain manifold umum dengan kepadatan, contoh utama ruang Gauss membuat penampilan penting dalam bukti Perelman. Secara khusus, ketimpangan isoperimetri pada ruang Gauss dalam bentuk fungsional, yang dikenal sebagai ketimpangan Sobolev logaritmik Gaussian, merupakan unsur teknis yang penting.
+
+Manifol umum dengan kepadatan belum muncul di sebagian besar paparan karya Perelman. Ini sebagian karena mereka muncul hanya di bagian pengantar dan digantikan oleh fungsi panjangnya di bukti yang sebenarnya. Ini juga sebagian karena manifold dengan kepadatan tidak begitu akrab dengan komunitas matematika sebagaimana mestinya. Mereka muncul dalam kalimat pertama dari tubuh kertas Perelman, di mana ia mulai dengan mempertimbangkan bermacam-macam dengan kepadatan e - f dan kelengkungan skalar R :
+
+Pertimbangkan fungsional F = ∫ M ( R + | ∇ f | 2 ) e - f dV untuk metrik Riemannian g ij dan fungsi f pada manifold tertutup M .
+
+Anderson, dalam survei Pemberitahuannya , membuat komentar berikut tentang diskusi Perelman tentang aliran Ricci dalam manifold dengan kepadatan:
+
+Ternyata, mengingat setiap metrik awal g (0) dan t > 0, fungsi [kerapatan] f ... dapat ditentukan secara bebas di g ( t )…. Perelman kemudian menggunakan kebebasan ini untuk menyelidiki geometri g ( t ) dengan pilihan f . Sebagai contoh, ia menunjukkan dengan studi yang sangat sederhana tentang bentuk [energi] F bahwa keruntuhan atau noncollapse dari metrik g ( t ) di dekat titik x 0 dapat dideteksi dari ukuran F dengan memilih f untuk menjadi perkiraan untukfungsi delta berpusat di x . Semakin runtuh g ( t ) dekat x , semakin negatif nilai F . Runtuhnya metrik g ( t ) pada skala apa pun dalam waktu yang terbatas kemudian dikesampingkan dengan menggabungkan ini dengan fakta bahwa F fungsional meningkat di sepanjang aliran Ricci. Bahkan, argumen ini dilakukan sehubungan dengan fungsional invarian skala yang agak lebih rumit daripada F ; termotivasi oleh analogi tertentu dalam fisika statistik, Perelman menyebut ini fungsional entropi .
+
+Perelman, dalam kutipan berikut dari Pendahuluannya, merujuk pada hasil nonkolaps dari §4 ini. Dia juga menyebutkan penggunaan dalam § 3 Gaussian isoperimetric kesenjangannya untuk membuktikan bahwa Anda tidak mendapatkan periodisitas alih-alih perilaku pembatasan yang diinginkan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84181962-dc4b1f00-aab3-11ea-9e9b-5eb4bc9c784f.png width=500>]]
+
+Kami membuktikan bahwa aliran Ricci, yang dianggap sebagai sistem dinamis pada ruang metrik Riemannian modulo difeomorfisme dan penskalaan, tidak memiliki orbit periodik nontrivial. Kasus metrik yang mudah (dan diketahui) dengan kelengkungan skalar minimum negatif diperlakukan dalam §2; kasus lainnya dibahas dalam §3, menggunakan rumus monotonisitas utama kami (3.4) dan ketidaksetaraan Sobolev logaritmik Gaussian, karena L. Gross. Dalam §4 kami menerapkan rumus monotonisitas kami untuk membuktikan bahwa untuk solusi yang halus pada interval waktu yang terbatas , jari-jari injeksi pada setiap titik dikontrol oleh lengkungan pada titik-titik terdekat. Hasil ini menghilangkan batu sandungan utama dalam pendekatan Hamilton untuk geometriisasi.
+
+====Konsentris====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84570977-b75bf200-adba-11ea-9eca-911a8cfeca77.png width=400>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84570975-b62ac500-adba-11ea-800f-8701e72aee09.jpeg width=400>]]
+
+[[https://user-images.githubusercontent.com/36441664/84181971-e0773c80-aab3-11ea-8ceb-d02686758816.png]]
+
+[[https://user-images.githubusercontent.com/36441664/84181972-e1a86980-aab3-11ea-96bc-d519c1e36dc2.jpg]]
+
+====Duplication====
+Dalam matematika, [[dugaan Hodge|https://en.m.wikipedia.org/wiki/Hodge_conjecture]] adalah masalah besar yang belum terpecahkan dalam geometri aljabar yang menghubungkan topologi aljabar dari variasi aljabar kompleks non-singular dengan subvarietasnya. 
+
+Lebih khusus lagi, dugaan tersebut menyatakan bahwa kelas kohomologi de Rham tertentu bersifat aljabar; yaitu, mereka adalah '''''jumlah dual Poincaré''''' dari kelas - kelas homologi subvarieties.
+
+===Application===
+[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/83274805-77144580-a1f8-11ea-9813-f4bc7d82af99.jpeg>]]
+
+====Palindromik====
+* [[Philosophy of Geometry from Riemann to Poincaré|https://archive.org/details/PhilosophyOfGeometryFromRiemannToPoincare]]
+
+Dugaan Poincaré telah menjadi landasan untuk klasifikasi manifold tertutup. 
+
+<br>Sementara permukaan tertutup telah diklasifikasikan terutama oleh Bernhard Riemann, klasifikasi manifold tertutup memiliki hubungan yang dalam dengan dugaan Poincaré. 
+
+Pada tahun 1982, William Thurston, mungkin topologi terhebat abad ke-20, menduga bahwa geometri dari bermacam-macam 3-manifold dapat diklasifikasikan sebagai salah satu dari 8 kemungkinan geometri. 
+
+Bukti Perelman, bersama dengan dugaan Poincaré, menjawab dugaan Thurston secara positif.
+
+====Replications====
+
+* [[Hamilton circuit|https://www.britannica.com/science/Hamilton-circuit]]
+* [[Poincaré sections of Hamiltonian|https://www.researchgate.net/figure/Poincare-sections-of-Hamiltonian-2-for-j-7-4-left-column-and-j-9-4-right-column_fig1_235438798]]
+
+Dalam bidang matematika teori graf, ''[[Jalur Hamiltonian|https://en.m.wikipedia.org/wiki/Hamiltonian_path]]'' (atau jalur yang dapat dilacak ) adalah jalur dalam grafik tidak berarah atau terarah yang mengunjungi setiap simpul tepat sekali. 
+
+<br>[[https://user-images.githubusercontent.com/36441664/84659635-e9e42700-af41-11ea-996a-a5d6ee6e9864.png]]
+
+Sebuah siklus Hamiltonian (atau sirkuit Hamilton ) adalah jalur Hamiltonian yang merupakan siklus . [[https://user-images.githubusercontent.com/36441664/84571439-4e29ae00-adbd-11ea-9292-e80ddc85b3eb.png]]
+
+[[https://user-images.githubusercontent.com/36441664/84659967-670f9c00-af42-11ea-8c98-1998f63f3936.jpg]]
+
+[[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/84571441-4f5adb00-adbd-11ea-8ce6-4e5a169e68a8.jpeg>]]
+
+[[Fkowchart|<img src=https://user-images.githubusercontent.com/36441664/84571442-4ff37180-adbd-11ea-9012-3b53fc35b84e.jpeg>]]
+
+Menentukan apakah suatu jalur dan siklus ada dalam grafik adalah masalah jalur Hamiltonian, yang merupakan ''[[NP-complete|https://en.m.wikipedia.org/wiki/NP-complete_problem]]'' sehingga masuk dalam salah satu kasus dari ''[[Application#Model|Masalah P vs NP]]''.
+
+==Method==
+
+* [[The Lambda & The Tetraktys|https://www.cosmic-core.org/free/pythagorean-mathematics-gnomons-the-lambda-and-the-tetraktys/]]
+
+Dari ke tujuh (7) kasus ''[[Millenium Prize Problems|https://en.m.wikipedia.org/wiki/Millennium_Prize_Problems]]'' yang dipublikasikan sejak tahun 2000 dalam rangka menyongsong abad milenial, satu kasus yaitu [[Poincaré conjecture|https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture]] sudah dipecahkan dan diakui pada tahun 2018.
+
+<br>[[Project-Online#definisi|<img src=https://user-images.githubusercontent.com/36441664/71641952-46c28c80-2cd6-11ea-8974-5e3028b3ee65.jpg>]]
+
+Jadi satu kasus saja makan waktu hampir 20 tahun. 
+
+Entah sisanya kapan bisa dipecahkan. 
+
+Bahkan sebagian orang berpendapat bahwa untuk beberapa kasus sisanya bisa jadi belum akan ada pemecahan pada abad ini karena terbentur belum ditemukannya referensi khususnya pada disiplin ilmu matematika yang dapat menunjang pemecahan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83953381-322c8680-a86a-11ea-8716-b48801ff169c.png>|http://www.claymath.org/millennium-problems]]
+
+Boleh percaya boleh tidak, saat saya juga skeptis dengan kasus milenial ini maka pada waktu yang bersamaan tau² tanpa sengaja ketemu sang mistis [[tetraktis|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#form]] yang justeru menjadi titik terangnya. 
+
+Detilnya bisa Anda ikuti mulai dari bahasan tentang ''[[Collections#Destinasi|penyertaan objek]]''. 
+
+Pertama² kita tetapkan repository dengan id:10 sebagai ''[[Mapping#Basis|basis]]''. Di repository ini kita ambil kasus yang sudah menjadi solusi yaitu ''[[Implementasi#Geometri|Poincare Conjecture]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/chetabahana/skema/wiki]]
+
+Sekarang simak lagi ''[[Mapping#konfigurasi|skema pemetaan]]'' yang sudah saya jelaskan sebelumnya. Anda lihat bahwa objek 5x saling berhubungan dengan titik awal di id:10.
+
+Bagaimana dengan yang 2x?
+
+Angka ''[[10#pola|sepuluh (10)]]'' ini mempunyai objek 109. Sekarang lihat objek 2x di pemetaan. Anda lihat ada dua (2) angka 109 yang berlaku sebagai vektor.
+
+Ini artinya angka 2 akan menempel ke objek yang 109 yang berada di angka 10 sehingga kedua angka ini akan membentuk gabungan angka di 102. Nah inilah calon 102 yang akan jadi tetraktis.
+
+[[https://user-images.githubusercontent.com/36441664/87845614-18fc0880-c8f3-11ea-82d1-c7351072cf18.jpg]]
+
+Ini juga tanda bahwa objek yang 2x dan yang 5x nempelnya di angka 10 ini. Angka 109 ini adalah prime ke-29, karenanya 10 dan 2 via angka 109 ini akan meregenerasi objek turunan ke seluruh objek yang 29.
+
+Sekarang perhatikan bagan tetraktis berikut ini:
+
+[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=600>]]
+
+Titik tengah nya ada pada angka 6, ini sebabnya maka hanya tetraktis yang bisa melakukan manuver di angka 6 sehingga pada gilirannya dari objek 29 tadi diteruskan sampai ujung dari 114 angka dasar semua terkoneksi dengan masing² objeknya. 
+
+; 114 = 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6)
+
+Nah jadi ini termasuk objek yang 7x semua akan terkoneksi dengan masing² objeknya. Ini yang kita simulasikan dengan bentuk program dan angka² prima seperti yang sudah saya uraikan sebelumnya.
+
+<br>[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/84699769-5419bd80-af7c-11ea-8eba-f1d78afbb20f.png width=500>]]
+
+Saat ini terjadi maka kita lakukan pendataan koneksi² itu sehingga kita dapatkan hubungan antara angka² ini dengan objelnya masing².
+
+[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/84945505-8c9ed000-b111-11ea-9a81-d0205ad0ea89.png width=500>]]
+
+Dengan demikian kita akan sampai di posisi dari setiap kasus yang kita sertakan dalam projek. 
+
+[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/84676241-76e5ab00-af57-11ea-9b4e-d5dc45c0d825.jpg width=400>]]
+
+
+* [[Applying Ricci flow to high dimensional manifold learning|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]
+* [[Mathematics - Poincaré Conjecture Torus Mathematics Homeomorphism|https://favpng.com/png_view/mathematics-poincar%C3%A9-conjecture-torus-mathematics-homeomorphism-png/qN32vDq0]]
+
+Sekarang kita masuk ke kasus, dimulai dengan repository dari angka 10 yang kita setel untuk kasus yang sudah mendapatkan solusi yaitu ''[[Implementasi#Geometri|Poincare Conjecture]]'' dengan kasus pemetaan geometri pada bidang 3 dimensi.
+
+<br>[[#|<img src=https://user-images.githubusercontent.com/36441664/84094226-85e3cf00-aa26-11ea-8c28-516fd5e7a433.jpg width=700>]]
+
+Berikut intisari dari kasusnya:
+
+<blockquote>
+* Jika kita merentangkan karet gelang di sekitar permukaan apel, maka kita dapat mengecilkannya hingga ke suatu titik dengan menggerakkannya perlahan, tanpa merobeknya dan tanpa membiarkannya meninggalkan permukaan.
+* Di sisi lain, jika kita membayangkan bahwa pita karet yang sama entah bagaimana telah direntangkan ke arah yang tepat di sekitar donat, maka tidak ada cara untuk mengecilkannya ke suatu titik tanpa memutus karet gelang atau donat.
+* Kita mengatakan permukaan apel "hanya terhubung," tetapi permukaan donat tidak.
+* Poincaré, hampir seratus tahun yang lalu, tahu bahwa bola dua dimensi pada dasarnya ditandai oleh sifat konektivitas sederhana ini, dan mengajukan pertanyaan yang sesuai untuk bola tiga dimensi.
+</blockquote>
+
+Solusi yang sudah dilakukan adalah dengan menggunakan metoda ''[[Implementasi#Geometri|Ricci Flow]]''. 
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/84187344-1ae4d780-aabc-11ea-868d-ce5d796da337.png width=700>]]
+
+Setelah cari sana-sini ternyata benang merahnya itu gak jauh², dia ada di bentuk manifold dari [[torus|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] yang sudah saya uraikan di atas. 
+
+Dan torus itu adalah.. [[bentuk manuver|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] dari Sistem DNA itu sendiri.
+
+[[https://user-images.githubusercontent.com/36441664/88384290-54f10b00-cdd6-11ea-878d-c687cc1afbea.gif]]
+
+Alasan kedua adalah.. memang metoda ''Ricci Flow'' ini yang ''[[digunakan|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]'' menggandeng bentuk torus.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/88372848-e5bcec00-cdc0-11ea-8b8a-09b579a257f9.png width=600>|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]
+
+Nyambung jadinya kan?
+
+Bahkan sekarang ini dikembangkan bukan hanya bentuk² geometris melainkan sampai konversi bentuk² wajah dalam tiga (3) dimensi secara persis ke data komputer. 
+
+Jika sekarang ini Anda hanya bisa lihat persis bentuk wajah Anda di bidang datar seperti foto atau smartphone. Nah bagaimana bila dengan komputer virtual, Anda menjumpai Anda sendiri persis di depan Anda dalam tiga (3) dimensi? Apalagi bila pake ketawa atau lari²..
+
+Jadi dampak solusi kasus milenial ini betul² luar biasa. Dan itu baru satu (1) kasus dari tujuh (7). 
+
+Nah sekarang kembali ke laptop. Eh maksudnya ke kasus. 
+
+Selanjutnya kita terapkan metoda ini sistem tiga (3) dimensi yang kita simulasikan. 
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/84571037-16ba0200-adbb-11ea-9697-c4edf4bc237e.jpeg>]]
+
+Dengan proses yang kita lakukan sebelumnya maka pada semua repository sistem bilangan prima sudah pada posisi masing² mengikuti sifat alamiahnya pada ''Sistem-DNA''.
+
+[[https://user-images.githubusercontent.com/36441664/84181987-e53bf080-aab3-11ea-9738-184af2f8b60c.jpg]]
+
+Kemudian kita posisikan bidang tiga (3) dimensi ini pada Sistem DNA.
+
+[[https://user-images.githubusercontent.com/36441664/84187353-1e785e80-aabc-11ea-9435-ce139dee77f1.png]]
+
+Setelah itu kita ikuti bagaimana perilaku bilangan² prima ini dalam mendapatkan solusi dengan cara membandingkannya dengan solusi yang sudah didapat. 
+
+[[Implementasi#Geometri|<img src=https://user-images.githubusercontent.com/36441664/83946334-39d43700-a83a-11ea-84bb-4d7584439562.png width=286>]]
+
+Berikutnya kita ambil  '''''Input (I)''''' data dari objek via '''''[[Query (Q)|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#logics]]''''':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84574125-c187eb80-adce-11ea-9d50-34dee9e79625.png width=247>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#delivery]]
+
+Suatu ''Query (Q)'' akan memunculkan '''''Result (R)''''' maka sistem bilangan prima akan melakukan sisanya yaitu manuver alamiahnya berupa gerakannya di Sistem DNA yaitu torus tadi:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86853354-88e2e580-c0e0-11ea-92e4-24de95335054.gif width=247>]]
+
+Kita arahkan agar dapat menempelkan [[ manuver torus|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] ke objek.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png width=247>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]]
+
+Dan sentral dari manuver ini tak lain adalah.. angka [[66#pola|enampuluh enam (66)]]'' itu sendiri:
+
+; 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6)
+
+[[66#pola|<img src=https://user-images.githubusercontent.com/36441664/81050771-c82b6500-8eea-11ea-95f3-019c2c467ae8.gif width=157>]]
+
+<br>Ini kita lakukan sampai akhirnya muncul sang tetraktis 102. Dengan kemunculannya berarti terjadi siklus sistem maka kita sudah ada di ujung yaitu '''''Output (O)''''' berupa sebuah solusi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/87882663-c6723780-ca2b-11ea-9e83-41eface3d8e5.png width=102>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#shape]]
+
+Jadi ibaratnya seolah² dia itu bilang gini..<br>
+Dah beres, ada lagi gak?
+
+Pola ini yang saya maksud dengan '''''[[IQRO|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Konsep]]'''''. Dengan pola yang sama kita lanjut pada ''[[kasus² lainnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Updating]]''.
+
+Seperti telah dijelaskan [[sebelumnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Logics]] metoda ini merupakan manuver angka 66 terhadap seluruh objek pemetaan yaitu 29 angka plus 1 repository dari hasil pemetaan sehingga jumlah totalnya nya 30 + 66 yaitu 96. Anda bisa ikuti detilnya pada di angka ''[[96#Basis|sembilanpuluh enam (96)]]'' ini.
+
+Proses ini dilakukan via ''[[Programming|pemrograman]]''. Detilnya sangat panjang jika dibahas disini. Karenanya saya tempatkan pada masing² repository terkait. Anda bisa ikuti mulai dari proses ''[[mapping|pemetaan]]''.
+
+===Komputasi===
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (5) -------
+  1  +-----+            |
+     |  2  | (7)        |
+-----+-----+------      |
+     |  3  | (11) ‹--3x--
+  2  +-----+            |
+     |  4  | (13)       |
+-----+-----+------      |      
+     |  5  | (17) ‹--2x--
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+
+Permutation:
+66 = 6 & 6
+6 + 6 = 12
+
+5 + 7 = 12 = d(3)
+11 + 13 = 24 = d(6)
+17 + 19 = 6 x 6 = d(9)
+
+6 + 6 » d(3,6,9) » 6 x 6
+```
+
+[[https://user-images.githubusercontent.com/36441664/81183345-40705400-8fd9-11ea-8b28-a1637454cb1d.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83337637-90e08600-a2e7-11ea-8ff8-a02753d64891.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83338365-ed46a400-a2ed-11ea-8382-f81d6e496763.jpg width=400>|https://www.omnicalculator.com/math/prime-factorization]]
+
+[[https://user-images.githubusercontent.com/36441664/83550497-21f66d80-a531-11ea-96ac-7e1cc29ab37d.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/84945588-a5a78100-b111-11ea-90af-b14c9ddcb0d4.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83814864-53b23480-a6e9-11ea-9822-2f77dce9c7ca.png]]
+
 ====Realisasi====
-===Properti===
-====Orientasi====
-====Objective====
-==Pemetaan==
-===Prinsip===
-====Sizing====
-====Sorting====
-===Akurasi===
-====Looping====
-====Optimasi====
-===Validasi===
-====Capturing====
-[[https://user-images.githubusercontent.com/36441664/85527369-044e8c80-b635-11ea-8f32-25a6b813a9b1.gif ]]
 
-====Directions====
+[[https://user-images.githubusercontent.com/36441664/84945601-a809db00-b111-11ea-835c-0ff511e1217a.png]]
 
-[[Package#validasi|<img src=https://user-images.githubusercontent.com/36441664/85412158-7e2e3980-b593-11ea-83ba-99185632ccff.png width=300>]]
+[[https://user-images.githubusercontent.com/36441664/84944645-4eed7780-b110-11ea-9a06-74d100e0b044.jpg]]
 
-[[Package#capturing|<img src=https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif width=400>>]]
+[[https://user-images.githubusercontent.com/36441664/84945743-d38cc580-b111-11ea-85b4-596cf182faed.jpg]]
 
-[[Program#matriks|<img src=https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg width=500>]]
+[[Programming|<img src=https://user-images.githubusercontent.com/36441664/83189874-c5273b80-a15b-11ea-8200-1be0401e4b44.jpg>]]
 
-[[Model#komposisi|<img src=https://user-images.githubusercontent.com/36441664/85039447-f373c600-b1b1-11ea-8e2c-508ccfcf2d68.png width=700>]]
+====Spesifikasi====
+[[https://user-images.githubusercontent.com/36441664/81182809-80830700-8fd8-11ea-9090-c134e5f02c66.png]]
 
-[[Channel#identifikasi|<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png width=800>]]
+[[https://user-images.githubusercontent.com/36441664/81160907-e8bff180-8fb4-11ea-99d2-a32870457c11.png]]
 
-[[Optimasi#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/85039712-32098080-b1b2-11ea-80f0-3e7e767a2ba1.jpg idth=800>]]
+[[https://user-images.githubusercontent.com/36441664/83655738-ee771a00-a5e8-11ea-8080-fcad157a0808.jpg]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83655561-c5568980-a5e8-11ea-9b09-c28b01d6cd25.png width=600>]]
+
+[[https://user-images.githubusercontent.com/36441664/83334950-12c6b400-a2d4-11ea-8e98-c64ede21db16.png]]
+
+===Penelusuran===
+
+[[https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg]]
+
+[[Mapping#penelusuran|<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>]]
+
+[[Implementasi#method|<img src=https://user-images.githubusercontent.com/36441664/84674358-09387f80-af55-11ea-9fe2-954f020edb21.jpg>]]
+
+[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/83151523-ddc92e80-a126-11ea-97c1-d8c00c68dac2.jpg>]]
+
+====Perhitungan====
+
+[[https://user-images.githubusercontent.com/36441664/82581031-224e4a80-9bba-11ea-8387-6b2eb838dc0c.gif]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76535461-7c8da980-64ad-11ea-817c-450c5582e725.png width=300>]]
+
+[[https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png]]
+
+[[https://user-images.githubusercontent.com/36441664/76538970-b2815c80-64b2-11ea-80ca-32cd8ce0f861.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85147789-8af01c00-b279-11ea-8792-dc60e891c093.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/83940391-10051b00-a80e-11ea-8f3d-835ee688e9db.jpg]]
+
+====Pelaksanaan====
+
+[[https://user-images.githubusercontent.com/36441664/81184258-677b5580-8fda-11ea-860a-e73a9c08ec60.png]]
+
+[[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83814910-64fb4100-a6e9-11ea-97a0-f5d555491f5b.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
+
+[[https://user-images.githubusercontent.com/36441664/59960235-aeaa4600-94ef-11e9-9fc6-687d1ead7aab.png]]
+
+===Dokumentasi===
+[[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
+
+[[Attribute#node|<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=500>]]
+
+[[Tree#struktur|<img src=https://user-images.githubusercontent.com/36441664/83331567-3c2a1480-a2c1-11ea-9e12-9ed8cde9ea03.png>]]
+
+====Penyelarasan====
+[[https://user-images.githubusercontent.com/36441664/81076258-a72c3980-8f15-11ea-8fc3-bc5aebad6a4b.png]]
+
+[[Collections#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg>]]
+
+[[https://user-images.githubusercontent.com/36441664/83331879-a7281b00-a2c2-11ea-8ee0-bfe46e9475f5.png]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/71577062-52bb1c80-2b25-11ea-83db-0e5484fbaa37.png width=800>]]
+
+====Pengembangan====
+[[Collections#geometri|<img src=https://user-images.githubusercontent.com/36441664/81076750-3c2f3280-8f16-11ea-953f-f2f03e4ac49f.png>]]
+
+[[Collections#mekanika|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png>]]
+
+[[Collections#algoritma|<img src=https://user-images.githubusercontent.com/36441664/85364724-f6720c00-b54d-11ea-82bc-1130a86bd80e.png>]]
+
+[[Program|<img src=https://user-images.githubusercontent.com/36441664/82954903-dc3d2080-9fd7-11ea-86a8-be28abf4f529.jpg>]]
+
+Sampai disini saya cukupkan bahasan tentang topik implementasi angka² ini.<br>Jika Anda ingin lanjut sampai tuntas silahkan simak ''[[Program#Bagan|bagian berikutnya]]''.
+
+Tak lupa saya haturkan terimakasih atas waktunya. 
+
+Sekian.<br><br>
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
 
 ==''Referensi''==
+* [[Cyclic Addition Mathematics that repairs & perfects An old invention: Number|https://id.scribd.com/document/273971563/A-New-Invention-Cyclic-Addition-Maths]]
+* [[Detecting critical node structures on graphs: A mathematical programming approach|https://onlinelibrary.wiley.com/doi/full/10.1002/net.21834]]
+
+<table>
+  <thead>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[:arrow_backward:|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]] [[Prev|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]]</th>
+      <th>[[:repeat:|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]] [[Repo|https://github.com/chetabahana/chetabahana.github.io]]</th>
+      <th>[[Next|https://github.com/MarketLeader/Google-Sites-API/wiki]] [[:arrow_forward:|https://github.com/MarketLeader/Google-Sites-API/wiki]]</th>
+      <th>[[Last|https://github.com/MarketLeader/Google-Content-API/wiki]] [[:fast_forward:|https://github.com/MarketLeader/Google-Content-API/wiki]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/Google-AdWords-API/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/MarketLeader/Toko-Chetabahana/wiki]]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[Implementasi#table-of-contents|wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </tbody>
+</table>
