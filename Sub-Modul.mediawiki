@@ -1,19 +1,41 @@
 [[Submodule|https://git-scm.com/docs/gitsubmodules]] adalah repositori yang tertanam di dalam repositori lain. 
 __TOC__
 
-==Arsitektur==
+==Desain==
+
+* [[Git Submodules basic explanation|https://gist.github.com/gitaarik/8735255]]
+* [[Using submodules in Git - Tutorial|https://git-scm.com/book/en/v2/Git-Tools-Submodules]]
+
 Submodule memiliki sejarahnya sendiri terpisah dari repository yang menanam. Dengan hanya melakukan rutin <code>git pull --rebase</code> di tingkat atas akan [[memperbarui|https://stackoverflow.com/a/37903039/4058484]] semua submodule dan juga [[otomatis|https://help.github.com/en/articles/using-submodules-with-pages]] di [[Situs-GitHub|Situs GitHub]].
 
 [[https://user-images.githubusercontent.com/36441664/84674474-28371180-af55-11ea-9b21-a6b86ae3b835.jpg]]
 
-==Konfigurasi==
+<br>[[<img src=http://jr0cket.co.uk/images/git-submodules-abstract.png>|http://jr0cket.co.uk/2014/05/git-submodules-pros-and-cons.html]]
+
+===Kelas===
+====Prinsip====
+====Flexible====
+===Object===
+====Operasi====
+====Orientasi====
+
+==Metode==
 [[https://user-images.githubusercontent.com/36441664/84674459-22d9c700-af55-11ea-9d29-0afbf367fc1f.jpg]]
 
-==Pengembangan==
-* [[Git Submodules basic explanation|https://gist.github.com/gitaarik/8735255]]
-* [[Using submodules in Git - Tutorial|https://git-scm.com/book/en/v2/Git-Tools-Submodules]]
+===Delegasi===
+====Pewarisan====
+====Komposisi====
+===Property===
+====Antarmuka====
+====Mekanisme====
+==Integrasi==
 
-[[<img src=http://jr0cket.co.uk/images/git-submodules-abstract.png>|http://jr0cket.co.uk/2014/05/git-submodules-pros-and-cons.html]]
+===Modulasi===
+====Operasional====
+====Pengelolaan====
+===Identifikasi===
+====Penampilan====
+====Implementasi====
 
 
 ==''Referensi''==
