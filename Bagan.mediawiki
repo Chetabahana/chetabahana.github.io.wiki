@@ -2,1169 +2,6 @@
 
 __TOC__
 
-==Interface==
-* [[Prime editing|https://www.bbc.com/news/health-50125843]]
-
-''[[Mapping|https://en.wikipedia.org/wiki/Mapping]]'' (pemetaan) adalah sebuah proyeksi pada dua kelompok model atau bentuk yang menggambarkan hubungan khusus dari setiap anggotanya.
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/84674358-09387f80-af55-11ea-9fe2-954f020edb21.jpg>|https://github.com/chetabahana/chetabahana.github.io/search?q=%22mapping%22&type=Wikis]]
-
-Dengan menerapkan skema ini terhadap ke angka dasar pada akar digital kita dapat lakukan penelusuran dari formasi output via tata letak di ''[[Jekyll/Liquid]]'' via file ''[[Collections]]'':
-
-[[Programming#penampilan|<img src=https://user-images.githubusercontent.com/36441664/89821160-611bed00-db78-11ea-808b-e26c88887aad.png>]]
-
-Detilnya saya bahas ''[[Sizing#Dimensi|terpisah]]'' dimana formasi tahap pertama adalah seperti berikut ini:
-
-; (5,7) » (2+3, 7)
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2+3) -----
-  1  +-----+            |
-     |  2  | (7)        |
------+-----+------      |
-     |  3  | ..  ‹--3®--
-  2  +-----+            |
-     |  4  | (13)       |
------+-----+------      |      
-     |  5  | ..  ‹--2®--
-  3  +-----+
-     |  6  | (19)
------+-----+------
-
-Note:
-® = Repository
-```
-
-Berdasarkan tabulasi di atas maka proses yang pertama kali terjadi diterjemahkan sebagai proses pada baris paling awal yaitu transformasi angka 5 ke formasi (2,3).
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | {(2,3)} -----> 5®
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12) <-- 3®
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)   <--- 2®
-  3  +-----+
-     |  6  | (19)
------+-----+------
-
-Note:
-® = Repository
-```
-
-Seperti Anda lihat pada tabulasi ini maka pemetaan untuk tahap pertama ini akan berlanjut dalam enam (6) tahap sampai batas (19). Detilnya akan saya uraikan berikut ini.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------
-     +-------+                     |
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          |{5®} |
-     +-------+------         |     |
-     | 8,9:5 | (14,15) ------      |
-     +-------+                     |
-     |  10:6 | (19)                |
------+-------+------               | 6®
-     |  11:7 | (20)                |
-     +-------+                     |
-  2  |  12:8 | (26) ---------      |
-     +-------+               |     |
-     |  13:9 | (27)          |{2®} |
------+-------+------         |     |
-     | 14:10 | (28) ---------      |
-     +-------+                     |
-  3  |    11 | (29,30,31,32) √ ----
-     +-------+
-     | 19:12 | 1®
------+-------+------
-
-6® = (2,3), (29,30,31,32) --> organization
-7® = 5® + 2® = (10,11,12,14,15), (26,28) --> user
-
-Note:
-® = Repository
-```
-
-Pada tahap ini kita perlu tujuh (7) objek dengan formasi satu (1) tambah enam (6).
-
-Saya cari apapun yang berhubungan dengan tujuh (7). Cari sana-sini ternyata ada kasus yang namanya ''[[Collections#Destinasi|The Seven Millenium Prize Problems]]'' dimana satu (1) kasusnya sudah close. 
-
-[[Collections#Destinasi|<img src=https://user-images.githubusercontent.com/36441664/88532912-903a4680-d02f-11ea-90f8-f26f972daf9e.jpg width=400>]]
-
-Berhubung sedang butuh objek maka saya pikir tidak ada salahnya pelajari. Kemudian saya kelompokkan enam (6) kasus yang tersisa mengikuti karakter angka enam (6):
-
-; 1 + 2 + 3 = 1 x 2 x 3 = 6
-
-Sama sekali diluar dugaan. Ternyata cocok..<br><br>
-
-```
-Kelompok  | Sifat Objek: Statis              | Sifat Objek: Dinamis        | ∑
-----------+------------------------------------+------------------------------
-Geometri  | BSD Conjecture (Kurva Elips)     | Hodge Conjecture (Topologi) | 2
-Mekanika  | Yang–Mills & Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  | 2
-Algoritma | Riemann Hypothesis (Bilangan)    | P vs NP Problem (Kerumitan) | 2
-==========+==================================+=============================+==
- ∑ items  |             3 items              |            3 items          | 6
-```
-
-Pada formasi 7® ini harus ada dua (2®) objek yang berkaitan dalam hal kelompok dengan subjeknya (1®). 
-
-; 7 = 1 + 6 = 1 + (1 x 2 x 3) = (1 + (1 x 2)) + (1 x 2) + (1 x 2)
-
-Dalam tujuh (7) kasus ini kasus yang sudah close yaitu ''[[Collections#Geometri|Poincare Conjecture]]'' berada dalam kelompok pertama (Geometri). Jadi ini cocok yang ke-2.
-
-===Skema===
-
-Selain dua (2) prasyarat pengelompokan di atas maka untuk memenuhi cara Sistem DNA itu bekerja yaitu urutan prosesnya berlaku ''[[sequence|palindromik]]'' terhadap urutan dalam kelompok.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/83655710-e7e8a280-a5e8-11ea-9f2b-4eabe6e61d9d.jpg width=500>]]
-
-Dengan demikian urutan dalam prosesnya "tidak" dilakukan seperti ini:
-
-# Kasus-1 (Geometri): BSD Conjecture (Kurva Elips)
-# Kasus-2 (Geometri): Hodge Conjecture (Topologi) 
-# Kasus-3 (Mekanika): <b>Yang–Mills and Mass Gap (Partikel)</b>
-# Kasus-4 (Mekanika): Navier–Stokes (Turbulensi)
-# Kasus-5: (Algoritma): Riemann Hypothesis (Bilangan) 
-# Kasus-6: (Algoritma): P vs NP Problem (Kerumitan) 
-
-Untuk jelasnya perhatikan simbol Δ pada tabulasi ini:
-
-; a b c » c b a
-
-```
-  Kelompok  | Sifat Objek: Statis                | Sifat Objek: Dinamis
-  ----------+------------------------------------+------------------------
-  Geometri  | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) Δ
-Δ Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  Δ
-Δ Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan) 
-```
-
-Sekarang hubungkan Δ diatas, lalu urutkan lagi.
-
-Maka urutan yang sesuai dengan Sistem DNA adalah seperti ini:
-
-# Kasus-1 (Geometri): BSD Conjecture (Kurva Elips)
-# Kasus-2 (Geometri): Hodge Conjecture (Topologi) 
-# Kasus-4 (Mekanika): Navier–Stokes (Turbulensi)
-# Kasus-3 (Mekanika): <b>Yang–Mills and Mass Gap (Partikel)</b>
-# Kasus-5: (Algoritma): Riemann Hypothesis (Bilangan) 
-# Kasus-6: (Algoritma): P vs NP Problem (Kerumitan) 
-
-Dengan pengelompokan ini saya melihat ada benang merahnya antara satu (1) kasus yang sudah dipecahkan dan enam (6) kasus yang tersisa dengan Sistem DNA.
-
-<br>[[https://user-images.githubusercontent.com/36441664/88384290-54f10b00-cdd6-11ea-878d-c687cc1afbea.gif]]
-
-Dilain pihak ini juga pertanda bahwa tidak sembarang kasus bisa disertakan. Jika tidak sesuai dengan Sistem DNA maka kita akan terbentur dengan sifat alamiah dari bilangan² prima.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/83953381-322c8680-a86a-11ea-8716-b48801ff169c.png>|https://www.claymath.org/millennium-problems]]
-
-Dengan keyakinan bahwa semuanya berhubungan dengan bilangan² prima maka sebelum maju ke persoalan kita akan bahas cara memetakan angka² ini terlebih dahulu.
-
-Untuk itu saya akan uraikan cara memeriksa karakter masing² kasus terhadap Sistem DNA.
-
-====Track====
-
-* [[Translasi pada Prokariotik|https://kamriantiramli.wordpress.com/tag/inisiasi/]]
-
-Sesuai dengan penjelasan di atas, sebelum kita masuk ke tahapan proses maka hal yang pertama dilakukan adalah menerapkan angka pada subjek agar "berkaitan" dengan kelompok pertama.
-
-<br>[[GitHub Actions|<img src=https://user-images.githubusercontent.com/36441664/84270340-bb86d600-ab54-11ea-9e6a-18cbd0d6fa87.jpg width=200>]]
-
-Hal ini terlenuhi dengan cara menempatkan kasus geometri di kelompok pertama sehingga subjek terkait dengan dua (2) kasus pertama ibarat ada di satu (1) jangkar dengan tiga (3) kaitan.
-
-[[Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84269385-57afdd80-ab53-11ea-89d6-6e1d8c3e1350.png width=300>]]
-
-Prosesnya kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]'' yaitu segitiga  karakter seratus dua (102) memiliki dua (2) angka yang membentuknya berupa 10 node dan angka 2 itu sendiri.
-
-[[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=500>]]
-
-Karena angka dua (2) sudah dialokasikan di repository dari organisasi maka kita cari property berupa angka sepuluh (10) pada objek yang 7®.
-
-Ternyata dia ada di urutan pertama dan posisinya di "true prime pairs" tepat di indeks ke-3. Dia ada di jangkar (10,11,12). Berarti angka 10 untuk subjek, dan 11,12 kasus ke-1 dan ke-2.
-
-; 7® = 5® + 2® = (10,11,12,14,15), (26,28)
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)  <---- {10'} = subject of the taken cases
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)
-  3  +-----+
-     |  6  | (19)
------+-----+------
-```
-
-Setelah itu kita akan gunakan dalam hubungan antara transformasi angka lima (5) ke komposisi (2,3) dengan proses awal rekombinasi pada Sistem-DNA khususnya pemetaan secara geometri.
-
-[[Attribute#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/84574574-7fac7480-add1-11ea-9687-2e04b58d3f0a.png>]]
-
-Dengan demikian kita akan susun sesuai angka pada objek 7®. Dari 7® ini kita simak satu kasus yang sudah close sebagai subjek untuk memastikan apakah bisa kita terapkan angka 10 ini.
-
-Anda bisa ikuti jalan ceritanya. Jangan kaget jika bahasannya sangat panjang dan bercabang kemana². Biar gampangnya singkat cerita saya sampai pada ''[[kesimpulan|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#manusctipt]]'' bahwa dia sesuai untuk ditempatkan sebagai subjek dengan <b><i>id: 10</i></b>. Karenanya saya anggap sebagai cocok yang ke-3
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/chetabahana/skema/wiki]]
-
-Pada perjalanan ke tahap berikutnya kita akan menjumpai bentuk yang bahkan lebih kompleks menyangkut pemetaan dalam bentuk 3 dimensi, bentuk partikel, vektor gaya dll dimana secara konsensus dinyatakan bahwa teorinya masih berupa dugaan² yang belum terbukti.
-
-====Sizing====
-
-* [[The Cell: A Molecular Approach|https://www.ncbi.nlm.nih.gov/books/NBK9940/]]
-
-Sekarang kita masuk ke kasus pertama yaitu ''[[Implementasi#geometri|BSD Conjecture]]''. 
-
-<br>Sesuai uraian sebelumnya tentang subjek maka untuk maju ke pemrograman disini kita akan alokasikan angka 11.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)  <---- {11'} = 1st case
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)
-  3  +-----+
-     |  6  | (19)
------+-----+------
-```
-
-Berikut ini intisari dari kasusnya:
-
-''<blockquote>
-* Konjektur Birch dan Swinnerton-Dyer menawarkan jenis tertentu dari persamaan, mendefinisikan kurva eliptik atas bilangan rasional. 
-* Konjektur ini mempermasalahkan bahwa ada cara sederhana untuk mengetahui apakah persamaan tersebut memiliki jumlah terbatas atau tak terbatas dari solusi rasional. 
-* Masalah Hilbert kesepuluh ditangani dengan jenis yang lebih umum dari persamaan, dan dalam hal itu terbukti bahwa tidak ada cara untuk memutuskan apakah suatu persamaan yang diberikan bahkan mempunyai solusi.
-* Matematikawan selalu terpesona oleh masalah menggambarkan semua solusi dalam bilangan bulat x, y, z untuk persamaan aljabar seperti:
-```
-    x²  + y²  = z²
-```
-* Euclid memberikan solusi lengkap untuk persamaan itu, tetapi untuk persamaan yang lebih rumit ini menjadi sangat sulit. 
-* Memang pada tahun 1970 Yu. V. Matiyasevich menunjukkan bahwa masalah kesepuluh Hilbert tidak dapat dipecahkan, yaitu, tidak ada metode umum untuk menentukan kapan persamaan tersebut memiliki solusi dalam bilangan bulat. 
-* Tetapi dalam kasus khusus seseorang dapat berharap untuk mengatakan sesuatu. 
-* Ketika solusi adalah titik-titik dari varietas abelian, dugaan Birch dan Swinnerton-Dyer menegaskan bahwa ukuran kelompok titik-titik rasional terkait dengan perilaku fungsi zeta terkait ζ (s) di dekat titik s = 1. 
-* Secara khusus dugaan yang luar biasa ini menyatakan bahwa jika ζ (1) sama dengan 0, maka ada jumlah poin rasional (solusi) yang tak terbatas, dan sebaliknya, jika ζ (1) tidak sama dengan 0, maka hanya ada yang terbatas sejumlah poin tersebut.
-</blockquote>''
-
-Sekarang kita amati secara seksama gambar dari animasi Rekombinasi dari Sistem DNA. Dengan cara memilah gambar maka tahap pertama kedua kromosom mengambil posisi seperti ini:
-
-[[https://user-images.githubusercontent.com/36441664/87246384-479f5c80-c477-11ea-9044-a6602bf27a4f.gif]]
-
-Dengan mengamati gambar ini maka secara kasat mata proses yang terjadi saat pengambilan posisi ini bentuknya seperti kurva, jadi ini cocok dengan kasusnya. 
-
-Yang jadi pertanyaan kurva apa ini, dan mengapa Sistem DNA mengambil posisi ini. 
-
-Sekarang bandingkan dengan kurva dari posisi bilangan² prima. 
-
-[[https://user-images.githubusercontent.com/36441664/87860712-d1fd2a00-c969-11ea-9dab-77823bcf09e2.png]]
-
-Menurut saya ini adalah pengambilan posisi dari Sistem DNA yang mengharuskan kedua objek masing² mengambil posisi bilangan² prima ini agar terkoneksi.
-
-Namun bentuknya seperti kurva linier (bukan eliptik):
-
-[[102#pattern|<img src=https://user-images.githubusercontent.com/36441664/86430033-6a18d380-bd1b-11ea-8ce1-7e6479dec848.png>]]
-
-Ternyata dalam realisasinya ini tidak terjadi dalam kurva linier melainkan bentuk eliptik.
-
-[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png>]]
-
-Hal ini diperkuat dengan kalimat ini:
-
-''<blockquote>
-Ketika solusi adalah titik-titik dari varietas abelian, dugaan Birch dan Swinnerton-Dyer menegaskan bahwa ukuran kelompok titik-titik rasional terkait dengan perilaku fungsi zeta terkait ζ (s) di dekat titik s = 1. 
-</blockquote>''
-
-Dan kurva dari fungsi zeta itu seperti ini:
-
-[[Branching|<img src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png width=600>]]
-
-Ini memperkuat dugaan saya jika posisi Sistem DNA ini adalah posisi bilang² prima namun bukan dalam bentuk linier melainkan seperti fungsi zeta sehingga bentuknya eliptik.
-
-Jika dugaan saya ini benar maka gambar animasi di atas ini yang kurang persis seperti keadaan sebenarnya. Dan ternyata memang sengaja dibuat tidak mirip supaya memudahkan pemahaman saja karena aslinya DNA itu berpilin, jika Anda simak video ini maka akan jadi jelas. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/88582289-ab7d7400-d078-11ea-8d12-5bb08e4cccc0.jpg>|https://www.youtube.com/watch?v=TNKWgcFPHqw>]]
-
-Bayangkan jika berpilin seperti itu maka pengambilan bilangan prima yang terjadi tidak hanya elliptik melainkan juga muter² seperi fungsi zeta jadi malahan kurvanya lebih mumet lagi..
-
-Kesimpulan dari kasus pertama ini solusinya gak jauh² dengan subjek. Jika pada subjek bilangan prima itu melakukan aksi untuk "menghitung bentuk" dari suatu objek, maka disini solusi yang diminta adalah bagaimana cara dia ketika melakukan aksi itu. 
-
-Karena nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''. Maka disini kita akan lakukan analisa objek secara lebih detil. Pada tahap ini kita akan menganalisa solusi dari berbagai sumber. 
-
-[[Flowchart#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/85223595-40dc7700-b3ee-11ea-9b7d-a63b5149a06c.png>]]
-
-Untuk itu kita alokasikan repository dengan <b><i>id: 11</i></b> pada akun user dimana kita akan lakukan pembahasan secara detil untuk kasus yang berhubungan dengan kurva eliptik. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85223584-39b56900-b3ee-11ea-9fb8-94ccf6d62009.jpg>|https://github.com/chetabahana/attribute/wiki]]
-
-Karena kasus pertama ini sesuai dengan proses pertama dari Sistem DNA maka jika saya hitung mulai dari pengelompokan kesesuaian ini saya anggap sebagai cocok yang ke-4.
-
-Kita lanjut ke kasus berikutnya untuk memastikan sampai mana cocok nya.
-
-===Delivery===
-
-Sekarang kita masuk ke kasus ke-2. Disini kita akan terapkan angka duabelas (12).
-
-```json
-Twin Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)  <---- {12'} = 2nd case
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)
-  3  +-----+
-     |  6  | (19)
------+-----+------
-```
-
-Angka 12 dibentuk oleh angka satu (1) dan dua (2) merepresentasikan gabungan enam (6) repository yang disematkan pada akun user dan organisasi total seluruhnya 6 + 6 = 12.
-
-[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/81160907-e8bff180-8fb4-11ea-99d2-a32870457c11.png width=300>]]
-
-Dia juga merupakan titik distribusi dari angka 2,3,4,6,12 sehingga memiliki jangkauan melebar termasuk formasi bilangan prima kembar (2,3), (3,5) dan (5,7).
-
-; 7th (object) = (2,3) object = 2nd (form) + 3rd (object) = 6 + 200 = 206
-
-[[Mapping#formulasi|<img src=https://user-images.githubusercontent.com/36441664/82737446-3ed5b880-9d5b-11ea-99d8-41f67bb1a8df.png width=400>]]
-
-====Trace====
-
-Jumlah 12 ini berproses via 10 node tetraktis yang terhubung secara bilatera (2) di angka 102 sehingga total angka dasar yang terkait adalah 102 + 12 = 100 + 12 + 2 = 114.
-
-[[Artifacts#Kompisisi|<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=500>]]
-
-Dengan demikian fungsinya adalah central operasi angka² dengan implikasi yang sangat luas, sehingga Sistem DNA yang merupakan basis dari projek ini:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)  <---- {12'} = 2nd case ----
-  2  +-----+                                        |
-     |  4  | (13)                                   Δ 2nd and 3rd are connected
------+-----+------                                  |
-     |  5  | (14,15)  <--------{15'} = 3rd case ----
-  3  +-----+
-     |  6  | (19)
------+-----+------
-
-Note:
-12' = 2nd case: Hodge Conjecture, connected to 3rd case, not 4th case
-14' = 4th case: Navier–Stokes ({not} Yang–Mills and Mass Gap  Δ palindrome
-15' = 3rd case: Yang–Mills and Mass Gap ({not} Navier–Stokes) Δ palindrome
-```
-
-Akhirnya dapat juga. Kalimat ini membahas tentang adanya hubungan antara kasus-2 yaitu Hodge Conjecture yang kita sedang bahas ini dengan kasus-3 yaitu Mills and Mass Gap:
-
-''<blockquote>Summarize: It is well known that neutrinos have mass. But quantum field theories cannot demonstrate mathematically they have a mass bigger than zero. I think it could be demonstrated that neutrinos have positive mass working with a non conventional atomic model of two entangled – I use the term “[[entanglement|https://curvaturasvariantes.com/2014/09/02/the-mass-gap-and-hodge-conjecture-link/amp/]]” in the sense of physical intersection – fields that vary periodically. I guess that there is some kind of link between the solution of this problem and the Hodge Conjecture. I attached a picture at the end for easier understanding.</blockquote>''
-
-Kita akan bahas mengenai kaitan ini pada [[Mapping#objects|kasus-3]]. Dimana jika urutan palindrome ini sesuai maka saya akan hitung sebagai salah satu kecocokan dengan Sistem DNA.
-
-```json
-  Kelompok  | Sifat Objek: Statis                | Sifat Objek: Dinamis
-  ----------+------------------------------------+------------------------
-  Geometri  | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) Δ
-Δ Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  Δ
-Δ Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan) 
-```
-
-Karena referensi ini penting sebagai rujukan palindromatik pada kasus-3 dan -4 sekaligus kuatir jika situs ini suatu saat tidak beredar lagi maka saya ambil tangkapan layarnya. Jadi rujukan adanya pernyataan ini akan valid selamanya:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/88973013-ac184380-d2e0-11ea-9d58-7f645cc16304.png>|https://curvaturasvariantes.com/2014/09/02/the-mass-gap-and-hodge-conjecture-link/amp/]]
-
-====Sorting====
-
-Berikut ini ihtisar dari kasusnya yaitu ''[[Collections#Bentuk|Hodge Conjecture]]'':
-
-''<blockquote>
-* Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah.
-* Teknik ini ternyata sangat berguna sehingga digeneralisasikan dalam banyak cara yang berbeda, akhirnya mengarah ke alat yang kuat yang memungkinkan ahli matematika untuk membuat kemajuan besar dalam membuat katalog berbagai objek yang mereka temui dalam penyelidikan mereka.
-* Sayangnya, asal-usul geometris prosedur menjadi tidak jelas dalam generalisasi ini. Dalam beberapa hal perlu menambahkan potongan-potongan yang tidak memiliki interpretasi geometris.
-* Dugaan Hodge menegaskan bahwa untuk jenis ruang yang sangat bagus yang disebut varietas aljabar projektif
-</blockquote>''
-
-Nah simak lagi gambarnya, apa yang terjadi dengan proses ke-2?
-
-<table><tr>
-<td>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
-</td>
-<td>[[https://user-images.githubusercontent.com/36441664/87281186-298c3780-c51d-11ea-9fee-9b1d0969497d.gif]]</td>
-</tr></table>
-
-Simak lagi kalimat ini:
-
-''<blockquote>Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah.</blockquote>''
-
-Dapet kan? Jadi disini DNA sedang nempelin blok-blok dimana dimensi nya itu bertambah. Nah tentu dia harus ngukur dulu supaya blok-blok yang diapasang itu pas pada tempatnya. 
-
-Gak mungkin dia asal nempelin, kalau asal pasti kacau tu bangunan dia. Jadi disini ada mekanisme perhitungan geometris. 
-
-[[Hooks#directions|<img src=https://user-images.githubusercontent.com/36441664/85230835-12c25b80-b41d-11ea-9061-5487b4b8e6a5.png width=600>]]
-
-Apalagi bangunannya itu gak tetap bentuknya, udah gitu tambah lagi dengan bentuknya yang berpilin² pake muter² juga. 
-
-[[API-v4|<img src=https://user-images.githubusercontent.com/36441664/85230297-6c288b80-b419-11ea-9261-78dcf6379b7c.jpg width=600>]]
-
-Menurut saya canggih banget itu cara dia lakukannya. Entah seperti apa rumus matematik nya sehingga bisa seperti itu. Yang jelas pasti ada skemanya. Kita akan bahas detil nya tersendiri di repository yang terkait. 
-
-[[Sequence#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/85230294-6a5ec800-b419-11ea-86f3-1928630bef74.jpg>]]
-
-Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan <b><i>id: 12</i></b> dimana jika dihitung dari awal ini merupakan cocok yang ke-5.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg>|https://github.com/chetabahana/artifacts/wiki]]
-
-Selanjutnya kita masuk ke urutan ke-3 yang berlaku urutan palindromik.
-
-===Struktur===
-
-Sekarang kita masuk ke proses urutan ke-3 dimana sesuai palindrome kita alan ambil bukan kasus ke-3 melainkan kasus ke-4 yaitu ''[[Collections#Turbulen|Navier–Stokes existence and smoothness]]''.
-
-Disini kita akan terapkan angka empatbelas (14) dimana dia berasal dari pemetaan angka 17 ke (14,15). Baik 14 maupun 15 adalah bilangan komposit.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,{12}) 
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15) <----- {14'} = 4th case (not 3rd case}
-  3  +-----+
-     |  6  | (19)
------+-----+------
-```
-
-Hubungan 14 dengan 12 ada pada angka 168 merepresentasikan kekuatan bilangan prima terhadap keseluruhan sistem.
-
-; π (Φ x 618) = π(1000) = 168 = 12 x 14
-
-Dimana Φ ini adalah kontanta 1,618, Anda akan jumpai pada ''[[Program#Realisasi|Golden Ratio]]'':
-
-<br>[[Program#Internal|<img src=https://user-images.githubusercontent.com/36441664/74461885-cc368080-4ec1-11ea-814a-42acbfed8d09.png width=250>]]
-
-Dia akan berlaku pada Sistem DNA baik tunggal seperti ini:
-
-[[Package#validasi|<img src=https://user-images.githubusercontent.com/36441664/85040788-5e71cc80-b1b3-11ea-962f-cf26ee3419e2.jpg width=400>]]
-
-Maupun keseluruhan tubuh kita sebagai satu unit:
-
-[[Program#matriks|<img src=https://user-images.githubusercontent.com/36441664/85039447-f373c600-b1b1-11ea-8e2c-508ccfcf2d68.png width=500>]]
-
-Begitu juga dengan alam semesta:
-
-[[2#Basis|<img src=https://user-images.githubusercontent.com/36441664/85039712-32098080-b1b2-11ea-80f0-3e7e767a2ba1.jpg width=600>]]
-
-====Model====
-
-Pengaruh dari 168 ini akan ada pada setiap benda² termasuk gas seperti asap:
-
-[[Model#eksternal|<img src=https://user-images.githubusercontent.com/36441664/85412349-b0d83200-b593-11ea-8cb0-15de138a96bc.gif width=300>]]
-
-Hal ini berasal dari posisi bilangan² prima itu sendiri:
-
-[[Mapping#formulasi|<img src=https://user-images.githubusercontent.com/36441664/83337655-a6ee4680-a2e7-11ea-9444-433bfcc66b2b.jpg width=500>]]
-
-Karenanya angka 14 ini sesuai jika dilihat hanya dari kasusnya yang membahas turbulensi pada benda² cair (fluida) maupun gas seperti pada asap yang saya jelaskan di atas.
-
-[[Package#directions|<img src=https://user-images.githubusercontent.com/36441664/85411658-d0bb2600-b592-11ea-9e0d-c51c1c38fdbc.gif>]]
-
-Hubungan turbulensi ini dengan Golden Ratio dapat dengan mudah diamati dari gelombang² air:
-
-[[Method#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/73613129-23686580-4625-11ea-9f19-5588a3c33e80.gif>]]
-
-Selanjutnya kita akan lihat hubungannya dengan kasus yang kita bahas dengan Sistem DNA. Dimana solusi yang diminta adalah seperti ini:
-
-''<blockquote>Buktikan atau berikan contoh tandingan dari pernyataan berikut:
-Dalam tiga dimensi ruang dan waktu, diberikan medan kecepatan awal, terdapat kecepatan vektor dan medan tekanan skalar, yang keduanya halus dan didefinisikan secara global, yang menyelesaikan persamaan Navier-Stokes.</blockquote>''
-
-Jadi kasus ini meminta apakah ada persamaan atau rumus serupa untuk bentuk tiga (3) dimensi. Karena solusi yang sekarang sudah ada adalah untuk dua (2) dimensi.
-
-====Looping====
-
-Berikut ini ihtisar dari kasusnya. 
-
-''<blockquote>
-* Teori Navier-Stokes menjelaskan gerak fluida. Meskipun masalah ini ditemukan pada abad ke-19, mereka masih tidak dipahami dengan baik.
-* Masalahnya adalah untuk membuat kemajuan menuju teori matematika yang akan memberikan wawasan tentang persamaan ini.
-* Gelombang mengikuti perahu kami saat kami berkelana melintasi danau, dan arus udara yang bergolak mengikuti penerbangan kami dengan jet modern.
-* Matematikawan dan ahli fisika percaya bahwa penjelasan untuk dan prediksi angin dan turbulensi dapat ditemukan melalui pemahaman solusi untuk persamaan Navier-Stokes.
-* Meskipun persamaan ini ditulis pada abad ke-19, pemahaman kita tentang mereka tetap minimal. Tantangannya adalah membuat kemajuan substansial menuju teori matematika yang akan membuka kunci rahasia yang tersembunyi dalam persamaan Navier-Stokes.
-</blockquote>''
-
-Kita ambil lagi bagian dari gambar animasi untuk proses yang ke-3:
-
-<table><tr>
-<td>[[https://user-images.githubusercontent.com/36441664/87246582-8da8f000-c478-11ea-89f0-7a9ce6be2001.gif]]
-</td>
-<td>[[https://user-images.githubusercontent.com/36441664/87246729-5dae1c80-c479-11ea-8b55-6b8baf1b5bd6.gif]]
-</td>
-</tr></table>
-
-Kita simak kalimat ini:
-
-''<blockquote>
-Gelombang mengikuti perahu kami saat kami berkelana melintasi danau, dan arus udara yang bergolak mengikuti penerbangan kami dengan jet modern.
-</blockquote>''
-
-Jelas nyambung kan..
-
-Dari seluruh aktifitas DNA hanya tahap ini yang menunjukkan gerak mengikuti bentuk gelombang. Yang pasti ini dilakukan dalam tiga (3) dimensi. Jadi itu ada skemanya. 
-
-Pertanyaannya buat apa mereka muter² seperti itu dan bagaimana cara mereka melakukannya. Itu yang akan kita cari infonya dengan menerapkan angka 14 ini.
-
-[[Grammar#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/85527340-fc8ee800-b634-11ea-9e11-5c3f58a30132.jpg>]]
-
-Dengan kesesuaian ini maka kita terapkan kasus ke-4 ini dengan <b><i>id: 14</i></b> dan jika dihitung dari awal ini merupakan cocok yang ke-6
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85907724-ae4c3580-b83c-11ea-85c5-c9c20e13bd08.png>|https://github.com/chetabahana/method/wiki]]
-
-Urutan prosesnya yang sesuai dengan [[Mapping#skema|palindromik]] juga harus dihitung terpisah karena merupakan salah satu prinsip dari Sistem DNA sehingga sekaligus merupakan cocok yang ke-7.
-
-Sampai disini kita sudah setengah jalan. Sofar cocok terus. Silahkan Anda nilai sendiri apakah ini sebuah [[cocoklogi|https://www.kompasiana.com/nurcahyo_aj/cocoklogi-konspirasi-diatas-konspirasi_5707aaa1d57e61b608824316]]. Disini saya jelaskan apa adanya berikut referensi dan rujukan².
-
-==Orientasi==
-
-Sampai angka batas 19 ini maka pemetaan karakter untuk tahap pertama selesai dilakukan maka kita masuk ke tahap yang kedua.
-
-[[<img src=https://chetabahana.files.wordpress.com/2018/06/market-leader.png>|https://github.com/MarketLeader]]
-
-Kita akan terapkan berdasarkan karakter angka dari objek tersebut pada akun organisasi dimana terdapat sejumlah repository dengan enam (6) item utama yang disematkan.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/86283081-90028300-bc0a-11ea-9ad3-0f870e509e0f.png>|https://github.com/chetabahana]]
-
-Sekaligus untuk memeriksa validitas dari urutan proses yang terbalik antara kasus -3 dan ke-4 ini.
-
-[[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/85267819-e996df00-b49f-11ea-8581-de6907d96853.jpg>]]
-
-===Korelasi===
-
-Seperti telah dijelaskan sebelumnya angka (14,15) berasal dari pemetaan angka 17.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | 2x3 -------
-  1  +-----+            |
-     |  2  | (7)        | 5' and 3'
------+-----+------      |
-     |  3  | ..  ‹--3®--
-  2  +-----+            |
-     |  4  | (13)       | 3' and 5'
------+-----+------      |      
-     |  5  | ..  ‹--2®--
-  3  +-----+
-     |  6  | (19)
------+-----+------
-
-Note:
-® = Repository
-```
-
-Faktor prima dari 14 adalah 2 dan 7 sedangkan 15 adalah 3 dan 5, dengan demikian transformasi ini berkaitan dengan formasi dari pemetaan 5 ke (2,3) dan pasangan prima kembar (5,7).
-
-[[Sizing#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/83518883-39b7fc80-a505-11ea-8f98-9eb0708977c6.gif width=600>]]
-
-Angka 14 dan 15 tepat berada di indeks ke lima (5). Dengan proyeksinya terhadap pasangan prima kembar (5,7) maka angka 15 dan 7 membentuk formasi di angka 157.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------          <------
-     +-------+                     |           
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          | 5®  |         5' and 3'
-     +-------+------         |     |
-     | 8,9:5 | (14,15) ------      |
-     +-------+                     |
-     |  10:6 | (19)                |
------+-------+------               | 6®      <-------
-     |  11:7 | (20)                |
-     +-------+                     |
-  2  |  12:8 | (26) ---------      |
-     +-------+               |     |          
-     |  13:9 | (27)          | 2®  |         3' and 5'
------+-------+------         |     |
-     | 14:10 | (28)  --------      |
-     +-------+                     |
-  3  |    11 | (29,30,31,32) ------          <-------
-     +-------+
-     | 19:12 | (36)
------+-------+------                      
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-
-Note:
-® = Repository
-```
-
-Karena berada di sistem angka 5 dia merupakan zona Replikasi pada Sistem DNA.
-
-[[Program#Eksternal|<img src=https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png>]]
-
-Dengan demikian maka formasi angka 157 ini tidak lain adalah formasi dari: ''[[Program#Eksternal|Replication Fork]]''.
-
-====Method====
-
-Selanjutnya kita bahas kaitan angka 15 ini dengan kasusnya.
-
-[[Method#eksternal|<img src=https://user-images.githubusercontent.com/36441664/83946824-5faf0b00-a83d-11ea-8e48-b3551297b17a.png width=200>]]
-
-Jika melihat kasusnya saya melihat hubungan dengan siklus oktaf <b><i>[[Program#Konsep|8:Primes(157248)]]</i></b> yang terdiri dari dua (2) siklus yang berpasangan secara palindromik yaitu siklus 157 dan 248.
-
-[[Program#Interaksi|<img src=https://user-images.githubusercontent.com/36441664/81159930-b4980100-8fb3-11ea-963c-58f28b2e3926.png width=250>]]
-
-Mereka ini bersifat anti paralel seperti pada dua (2) rantai DNA. Siklus 157 terjadi dari gabungan angka 15 dan 7. Hal ini sudah saya jelaskan pada bagian sebelumnya.
-
-[[Program#Eksternal|<img src=https://user-images.githubusercontent.com/36441664/81163688-566e1c80-8fb9-11ea-9556-2c6ec6321fd8.png>]]
-
-Pada cabang biologi duplikasi ini terjadi pada kromosom. Namun baru² ini muncul istilah Quantum DNA pada cabang biologi yang mengadopsi teori kuantum dari cabang fisika.
-
-[[Program#proses|<img src=https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png width=400>]]
-
-Pada cabang fisika disebut teori quantum yaitu kuantisasi energi dan pengaruhnya terhadap bagaimana energi dan materi berinteraksi.
-
-[[Big-Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84525026-2971ff80-ad05-11ea-934e-1fb3cab8cc01.gif width=500>]]
-
-Pada disiplin fisika teori quantum ini sudah dipelajari sejak lama, sedangkan pada cabang biologi masih baru. Hal ini karena persoalan quantum bukan hal yang prioritas pada cabang biologi.
-
-[[Model#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/84525042-2f67e080-ad05-11ea-9f9c-e07492446240.jpg>]]
-
-Dilain pihak urutan secara palindromik dari kromosom yang diteliti cabang biologi ternyata juga diketemukan pada cabang fisika, jadi sebenarnya hal ini saling berkaitan satu sama lain.
-
-====Optimasi====
-
-Sekarang kita bahas kasus dari angka 15 atau proses urutan ke-4. Sesuai dengan urutan palindromik kita ambil kasus ke-3 yaitu ''[[Collections#Partikel|Yang-Mills and Mass Gap]]''.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)   <--- {15'} = 3rd case (not 4th case) 
-  3  +-----+
-     |  6  | (19)
------+-----+------
-
-Permutations:
-14 x 12 = 168
-15 x 2 = 30
-```
-
-Berikut ihtisar dari kasusnya:
-
-''<blockquote>
-* Teori Yang-Mills dan selisih massa adalah generalisasi dari teori elektromagnetisme Maxwell dimana medan elektromagnetik khrom itu sendiri membawa dugaan.
-* Sebagai teori medan klasik memiliki solusi perjalanan dengan kecepatan cahaya sehingga versi kuantum harus menjelaskan partikel tak bermassa (gluon).
-* Namun, fenomena didalilkan dari keelutan pengungkungan warna hanya menyatakan terikat gluon, membentuk partikel masif.
-* Fenomena ini merupakan kesenjangan massa. Aspek lain dari pengungkungan adalah kebebasan asimtotik yang membuatnya dibayangkan bahwa teori kuantum Yang-Mills ada tanpa pembatasan untuk skala energi rendah.
-* Masalahnya adalah untuk menetapkan bukti cermat keberadaan teori kuantum Yang-Mills dan selisih massa.
-* Pernyataan resmi dari masalah ini diberikan oleh Arthur Jaffe dan Edward Witten.
-* Sebuah solusi diklaim oleh peneliti Korea Selatan pada tahun 2013 dianggap tidak cukup.
-* Hukum fisika kuantum berlaku bagi dunia partikel elementer sebagaimana hukum mekanika klasik Newton berlaku bagi dunia makroskopis.
-* Hampir setengah abad yang lalu, Yang dan Mills memperkenalkan kerangka kerja baru yang luar biasa untuk menggambarkan partikel elementer menggunakan struktur yang juga terjadi dalam geometri.
-* Teori Quantum Yang-Mills sekarang menjadi dasar dari sebagian besar teori partikel elementer, dan prediksinya telah diuji di banyak laboratorium eksperimental, tetapi dasar matematikanya masih belum jelas.
-* Keberhasilan penggunaan teori Yang-Mills untuk menggambarkan interaksi kuat partikel-partikel elementer bergantung pada sifat mekanis kuantum yang halus yang disebut "celah massa": partikel-partikel kuantum memiliki massa positif, meskipun gelombang klasik bergerak dengan kecepatan cahaya.
-* Properti ini telah ditemukan oleh fisikawan dari percobaan dan dikonfirmasi oleh simulasi komputer, tetapi masih belum dipahami dari sudut pandang teoritis.
-* Kemajuan dalam membangun keberadaan teori Yang-Mills dan kesenjangan massa akan membutuhkan pengenalan ide-ide baru yang mendasar baik dalam fisika dan matematika.
-</blockquote>''
-
-Terus terang kasus ini yang paling membingungkan dalam hal letak kesesuaiannya dengan Sistem DNA. Satu²nya aktifitas yang bisa saya ambil adalah seperti berikut ini:
-
-[[https://user-images.githubusercontent.com/36441664/87288077-0f565780-c525-11ea-964c-894ed5d998b1.gif]]
-
-Aktifitas ini pun adanya ditengah² urutan yang ketiga, yaitu diantara gerak gelombang yang horizontal dan yang vertikal.
-
-Jadi ini tidak persis setelah prosesnya sebelumnya selesai. Namun justeru karena ada ditengah maka dia merupakan aktifitas yang tidak sama dengan proses gelombang.
-
-Akhirnya ketemu..
-
-[[Mapping#formulasi|<img src=https://user-images.githubusercontent.com/36441664/84525028-2b3bc300-ad05-11ea-8e08-710ab1fea0e6.png width=300>]]
-
-Kuncinya ada di situs yang saya tangkap layarnya (screenshot) di [[Mapping#Posture|kasus-2]]. Disitu ada kata² yang jika diterjemahkan hasilnya seperti ini:
-
-''<blockquote>
-* Di sisi kiri, medan neutron dikelilingi oleh tiga kekuatan tekanan yang membentuk massanya; '''dua kekuatan yang datang dari sisi kanan, dan satu kekuatan yang datang dari sisi kiri'''. Ketika kemudian medan neutron berubah menjadi neutrino, (atau ketika proton berubah menjadi antineutrino), '''terjadi kehilangan massa'''. Massa yang kehilangan neutron ketika ditransformasikan menjadi neutrino diperoleh di tempat yang berlawanan oleh proton ketika antineutrino mentransformasikannya.
-* Sehubungan dengan dugaan Hodge, saya kira itu terkait erat dengan model atom yang telah saya jelaskan. Karena volume subatomik 3D dibentuk oleh wajah 2D atau dinding 3D medan gravitasi terjerat yang bervariasi secara berkala. Dan masing-masing medan gravitasi terjerat itu '''ada di persimpangan setidaknya dua medan gravitasi''' terjerat besar yang bervariasi secara berkala juga. Dan seterusnya dengan cara besar yang tak terbatas. Hal yang sama dapat dikatakan di dalam masing-masing partikel subatomik yang diciptakan, jika kita melihat pada perspektif yang sangat kecil.
-</blockquote>''
-
-Jadi bener kan dugaan saya, memang kehilangan massa ini ada di tengah² proses yang ke-3. Prinsipnya itu DNA nya putar² sebentar ke kiri sebentar ke kanan, kalau di kita mah seperti ibu² olah raga goyang poco² biar berat badan jadi turun.. :smile:
-
-[[Channel#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83331905-ba3aeb00-a2c2-11ea-9943-e67e7b3c0f1b.png width=600>]]
-
-Kesesuaian ini sekaligus merupakan validitas dari cocok yang ke-7. Maka kita terapkan kasus ke-3 ini dengan <b><i>id: 15</i></b> dimana terhitung dari cocok yang ke-7 maka ini merupakan cocok yang ke-8.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85888653-3538e800-b814-11ea-85ba-23a56243e9e0.jpg>|https://github.com/chetabahana/model/wiki]]
-
-Sampai disini kita sudah bahas kesesuaian sampai kasus ke-4. Jadi masih ada dua kasus lagi yaitu kasus ke-5 dan ke-6. Silahkan ikuti selanjutnya..
-
-===Weights===
-
-Jika dilihat dari karakter angka nya yang berada di 2® maka saya bisa maklum. Jika angka di 5® itu berkelompok dengan masing² kelompok itu ada tiga (3) dan dua (2) maka 2® ini masing² hanya ditempati satu angka saja yaitu 26 dan 28.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------
-     +-------+                     |
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          | 5®  |
-     +-------+------         |     |
-     | 8,9:5 | (14,15) ------      |
-     +-------+                     |
-     |  10:6 | (19)                |
------+-------+------               | 6®
-     |  11:7 | (20)                |
-     +-------+                     |
-  2  |  12:8 | ({26}) -------      |
-     +-------+               |     |
-     |  13:9 | (27)          | 2®  |
------+-------+------         |     |
-     | 14:10 | (28)  --------      |
-     +-------+                     |
-  3  |    11 | (29,30,31,32) ------
-     +-------+
-     | 19:12 | (36)
------+-------+------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-
-Note:
-® = Repository
-```
-
-Ternyata dari semua struktur angka² maka hanya 2, 3, 7 dan 26 yang memiliki objek dengan jumlah 200 ke atas. Jadi kalau dibaratkan dengan pohon maka mereka itu adalah pohon angka yang paling besar diantara angka² lainnya.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg>]]
-
-Kalau 2, 3, 7 bisa maklum karena mereka itu bilangan prima.<br>
-Tapi 26? Apa istimewanya? Kenapa dia bisa memiliki begitu banyak objek..
-
-Angka duapuluh enam (26) ini memiliki objek 227 merupakan jumlah terbanyak berikutnya setelah angka dua (2) yang memiliki objek terbanyak yaitu 286.
-
-Angka tiga (3) dan tujuh (7) yang merupakan keluarga dari angka dua (2) malah lebih sedikit dari objek yang dimiliki angka 26 yaitu 200 dan 206.
-
-====Artifacts====
-
-Sebelum masuk ke kasus yang ke-5 terlebih dahulu sebaiknya kita bahas lebih detil tentang angka 26 ini. Kita mulai dari yang paling dasar yaitu angka 2 dan 6 yang membentuknya menjadi 26.
-
-Jika dilihat dari akar digitalnya yaitu delapan (8) berikut masing² angka pembentuknya yaitu dua (2) dan enam (6) akan mulai terkuak.
-
-Utamanya karena kedua angka 2 dan 6 ini adalah yang angka mendominasi semua proses yang terjadi pada "seluruh bilangan² prima".
-
-[[Program#Node|<img src=https://user-images.githubusercontent.com/36441664/83151272-904cc180-a126-11ea-8324-18078219b651.jpg width=600>]]
-
-Singkatnya angka dua (2) adalah.. pembentuk semua bilangan² prima yang ada:
-
-[[2#pola|<img src=https://user-images.githubusercontent.com/36441664/88474530-93f79b80-cf51-11ea-989f-b8a464b1ab6a.png>]]
-
-Diantaranya adalah bilangan² prima kembar:
-
-Sedangkan angka enam (6) sendiri itu adalah dirigen atau pengatur dari semua bilangan prima kembar. Dimana bilangan prima kembar itu selisihnya itu adalah..  dua (2):
-
-[[Trace#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/73700083-28f2a800-4718-11ea-97b3-2e9a738dc09e.png>]]
-
-Dari sini saja sudah kelihatan bahwa 26 itu bukan sembarang angka.
-
-Namun jika Anda simak di ''[[Wikipedia|https://en.wikipedia.org/wiki/26_(number)]]'' ternyata angka 26 ini relatif hanya sedikit keistimewaannya dibanding angka² lainnya yang memiliki objek lebih sedikit.
-
-Jadi sifat 26 ini karakternya betul² tertutup sehingga orang hanya bisa gali sedikit saja dari keiistimewaan² yang sebenarnya dia miliki.
-
-====Capturing====
-
-Padahal salah satu keistimewaan dari 26 ini adalah sanggup menutupi solusi dari kasus yang akan dia wakili yaitu ''[[collections#Bilangan|Hipotesa Riemann]]''. Kasus yang paling tua di antara kasus2 lainnya.
-
-Kasus ini sudah berumur hampir dua abad sejak muncul tahun 1859. Betul² sebuah kasus tunggal murni dari penemunya tanpa campur tangan atau olahan lagi seperti kasus² lainnya.
-
-Berikut ihtisarnya:
-
-''<blockquote>
-* Hipotesa Riemann adalah bahwa semua nol nontrivial dari kelanjutan analitis dari fungsi zeta Riemann memiliki bagian nyata dari 1/2.
-* Sebuah bukti atau pembantahan ini akan memiliki implikasi yang luas di teori bilangan, khususnya untuk distribusi bilangan prima.
-* Hipotesis ini merupakan masalah kedelapan Hilbert, dan masih dianggap masalah terbuka yang penting pada abad kemudian.
-* Beberapa angka memiliki sifat khusus yang tidak dapat dinyatakan sebagai produk dari dua angka yang lebih kecil, misalnya, 2, 3, 5, 7, dll.
-* Angka tersebut disebut bilangan prima, dan mereka memainkan peran penting, baik dalam matematika murni maupun aplikasinya.
-* Distribusi bilangan prima tersebut di antara semua bilangan asli tidak mengikuti pola reguler.
-* Namun, ahli matematika Jerman GFB Riemann (1826 - 1866) mengamati bahwa frekuensi bilangan prima sangat erat kaitannya dengan perilaku fungsi yang rumit yang disebut fungsi Riemann Zeta
-```
-    ζ = 1 + 1/2 s  + 1/3 s  + 1/4 s  + ...
-```
-* Riemann hipotesis menegaskan bahwa semua  menarik  solusi dari persamaan ini berbaring di garis lurus vertikal tertentu.
-```
-    ζ (s) = 0
-```
-* Ini telah diperiksa untuk 10.000.000.000.000 solusi pertama.
-* Sebuah bukti bahwa itu benar untuk setiap solusi yang menarik akan menjelaskan banyak misteri di sekitar distribusi bilangan prima.
-</blockquote>''
-
-Kita pilah lagi gambar animasi dari Sistem DNA kita ambil nagian penting yang ada pada proses yang ke-5 dimana kita akan dapatkan seperti berikut ini:
-
-[[https://user-images.githubusercontent.com/36441664/87246837-f2b11580-c479-11ea-92e8-94522314c61e.gif]]
-
-Simak lagi kalimat ini:
-
-''<blockquote>Hipotesis Riemann adalah bahwa semua nol nontrivial dari kelanjutan analitis dari fungsi zeta Riemann memiliki bagian nyata dari '''1/2'''.<blockquote>''
-
-Coba lihat itu DNA lagi ngapain?<br>
-Lagi mutusin kan? 
-
-Gak ada kegiatan lain entah itu bikin kurva, isi blok, atau muter². Gak ada yang lain yang dia kerjakan sama sekali selain daripada mutusin..
-
-Coba perhatikan, dimana mutusinnya..<br>
-Di tengah kan? 
-
-Tengah tu berapa kalau bukan <b><i>1/2</i></b>.<br>
-Dari sini mulai nyambung kan? 
-
-Sebelumnya saya masukkan gambar fungsi zeta tapi itu angka 1/2 nya kecil hampir gak kliatan, nah sekarang saya masukkan lagi. Saya kasih yang angka 1/2 nya gede sendiri:
-
-[[Branching#validasi|<img src=https://user-images.githubusercontent.com/36441664/84536499-2cc2b680-ad18-11ea-926d-5b877b17afd4.jpg width=400>]]
-
-Ingat bahwa kita belum bicara solusi. Kita hanya sampai titik adanya kecocokan dengan Sistem DNA. Jangan kawatir kita akan bahas detil di repository yang terkait.
-
-[[Program#internal|<img src=https://user-images.githubusercontent.com/36441664/84902369-f2219b00-b0d6-11ea-9ad7-0d5cb984289d.png width=600>]]
-
-Disitu kita akan pelajari solusi yang dipublikasikan dari berbagai referensi. Setelah itu baru bicara solusi. Yang jelas solusi ini sudah hampir 200 tahun tak tersentuh. Saya harus lakukan pendekatan baik² kulonuwun gitu sama angka 26.
-
-[[Route#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/83908974-25d4fa80-a792-11ea-97e2-43bf33fbdc3a.jpg>]]
-
-Dengan kesesuaian ini maka kita terapkan kasus ini dengan <b><i>id: 26</i></b> dan jika dihitung dari awal ini merupakan cocok yang ke-9
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84902414-fe0d5d00-b0d6-11ea-917b-26ad8f0cf154.png>|https://github.com/chetabahana/trace/wiki]]
-
-"Sehr leider Herr Riemann. Leute können den Fall immer noch nicht lösen.."
-
-===Branches===
-
-Sekarang kita masuk ke kasus yang terakhir yaitu kasus ke-6 dimana kita akan terapkan angka duapuluh delapan (28). Seperti 26 mereka ini bekerja sendiri² sehingga karakternya itu tertutup.
-
-Karakter yang tertutup ini dikarenakan keduanya dipengaruhi oleh angka delapan (8) dengan skema yang berbeda:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------
-     +-------+                     |
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          | 5®  |
-     +-------+------         |     |
-     | 8,9:5 | (14,15) ------      |
-     +-------+                     |
-     |  10:6 | (19)                |
------+-------+------               | 6®
-     |  11:7 | (20)                |
-     +-------+                     |
-  2  |  12:8 | (26) ---------      |      26 » 2 + 6 = 8
-     +-------+               |     |                       
-     |  13:9 | (27)          | 2®  |                       
------+-------+------         |     |
-     | 14:10 | ({28})  ------      |      28 = 2 & 8
-     +-------+                     |
-  3  |    11 | (29,30,31,32) ------
-     +-------+
-     | 19:12 | (36)
------+-------+------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-
-Note:
-® = Repository
-```
-
-Angka 28 ini memiliki objek jauh lebih sedikit yaitu 88. Namun angka 88 dibangun dari angka 8 sebanyak dua (2) kali.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i    |   f
------+-------+------
-     | 1,2:1 | (2,3) --------------            <-------
-     +-------+                     |           
-     |   3:2 | (7)                 |
-     +-------+------               |
-     | 4,6:3 | (10,11,12) ---      |
-  1  +-------+               |     |
-     |   7:4 | (13)          | 5®  |           5' and 3' = 8' <-
-     +-------+------         |     |                            |
-     | 8,9:5 | (14,15) ------      |                            |
-     +-------+                     |                            |
-     |  10:6 | (19)                |                            |
------+-------+------               | 6®         -------         |
-     |  11:7 | (20)                |                            |
-     +-------+                     |                            |
-  2  |  12:8 | (26) ---------      |                            |
-     +-------+               |     |                            |
-     |  13:9 | (27)          | 2®  |           3' and 5' = 8'   |
------+-------+------         |     |                       |    |
-     | 14:10 | ({28})  ------      | 28 = 2 & 8 = 2 x 8' = 8' & 8' » 88 objects
-     +-------+                     |
-  3  |    11 | (29,30,31,32) ------            <--------
-     +-------+
-     | 19:12 | (36) √
------+-------+------                      
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-
-Note:
-® = Repository
-```
-
-Di projek ini selain 28 maka objek yang sama ada di angka tigapuluh delapan (38). Semua ada angka 8 nya. Pertanda adanya suatu proses bolak-balik yang berbelit² terjadi pada keduanya karena karakter 88 ini.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|      i   |   f
------+----------+------
-     |    1,2:1 | (2,3) --------------              -------------
-     +----------+                     |
-     |      3:2 | (7)                 |
-     +----------+------               |
-     |    4,6:3 | (10,11,12) ---      |
-  1  +----------+               |     |
-     |      7:4 | (13)          | 5®  |             5' and 3' = 8'
-     +----------+------         |     |
-     |    8,9:5 | (14,15) ------      |
-     +----------+                     |
-     |     10:6 | (19)                |
------+----------+------               | 6®          ------------- } 2 x 8' = 28Δ
-     |     11:7 | (20)                |
-     +----------+                     |
-     |     12:8 | (26) ---------      |
-     +----------+               |     |  
-     |     13:9 | (27)          | 2®  |            3' and 5' = 8'
-  2  +----------+------         |     |
-     |    14:10 | (28)  --------      |
-     +----------+                     |
-     | 15,18:11 | (29,30,31,32) ------
-     +----------+
-     |    19:12 | (36)            28Δ
------+----------+----------------  | ------       <-------
-     |    20:13 | (38) = 3 & 8 = 2 & 8' + 1 & 8' 
-     +----------+                             |
-     | 21,22:14 | (40,41) ------------        |
-     +----------+                     |       |
-     |    23:15 | (42)                | 6®    8'= 3' and 5'
-  3  +----------+                     |
-     | 24,27:16 | (43,44,45,46) ------
-     +----------+
-     |    28:17 | (50) √
-     +----------+
-     |    29:18 | (68) √
------+----------+------                           <-------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-```
-
-Pada ujungnya belitan² 88 ini akan terintegrasi ke dalam sistem. Bagaimana cara mereka melakukannya? Silahkan ikuti selanjutnya.
-
-====Attribute====
-
-* [[Complementary lattice arrays for coded 2 aperture imaging (Pdf 7.5Mb)|https://github.com/chetabahana/skema/files/5011812/JA-255120_AUTHOR_1.pdf]]
-
-Dapat Anda lihat bahwa untuk ''[[Collections#destinasi|enam (6) kasus]]'' selesai diterapkan pada angka 36 yang merupakan gabungan angka 3 & 6 dan juga perkalian  6 x 6.
-
-<br>[[Interface#Desain|<img src=https://user-images.githubusercontent.com/36441664/82456613-aaf7b880-9ade-11ea-8fe4-d1fd643d71c1.gif width=300>]]
-
-Multiplikasi angka enam (6) yaitu 6 x 6 ini adalah skema sampai layar kedua (2). Disini kita berhubungan angka sembilan (9) sebagai angka gabungan untuk format penjumlahan 3 + 6.
-
-[[Skema#Desain|<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=350>]]
-
-Pada bagian ini kita tidak akan sampai ke detil bagaimana solusi dari masing² kasus. Yang akan kita bahas adalah skema dari pemetaan karakter angka dari masing² kasus sehingga dapat memunculkan formasi menuju solusi.
-
-====Directions====
-
-Sekarang kita bahas kasus untuk angka 28 yaitu [[Collections#Grouping|Masalah P vs NP]]. Berikut ihtisarnya:
-
-''<blockquote>
-* Masalah P versus NP adalah apakah, untuk semua masalah algoritme dapat memverifikasi sebuah solusi yang diberikan cepat (yaitu, dalam waktu polinomial), algoritme juga dapat menemukan solusi yang cepat. 
-* Yang pertama menggambarkan kelas masalah disebut NP, sedangkan yang kedua menggambarkan P. Pertanyaannya adalah apakah atau tidak semua masalah di NP juga di P.
-* Ini umumnya dianggap salah satu pertanyaan terbuka yang paling penting dalam matematika dan ilmu komputer teoretis karena memiliki konsekuensi yang luas dengan masalah lain dalam matematika, biologi, filsafat, dan kriptografi.
-* Matematikawan dan ilmuwan komputer berharap bahwa P ≠ NP.
-* Misalkan Anda sedang mengatur akomodasi perumahan untuk sekelompok empat ratus mahasiswa. Ruang terbatas dan hanya seratus siswa yang akan menerima tempat di asrama.
-* Untuk memperumit masalah, Dekan telah memberi Anda daftar pasangan siswa yang tidak kompatibel, dan meminta agar tidak ada pasangan dari daftar ini muncul dalam pilihan akhir Anda.
-* Ini adalah contoh dari apa yang oleh para ilmuwan komputer disebut sebagai masalah NP, karena mudah untuk memeriksa apakah pilihan yang diberikan dari seratus siswa yang diusulkan oleh rekan kerja memuaskan (yaitu, tidak ada pasangan yang diambil dari daftar rekan kerja Anda juga muncul pada daftar dari kantor Dean), namun tugas menghasilkan daftar seperti itu dari awal tampaknya sangat sulit sehingga sama sekali tidak praktis.
-* Memang, jumlah total cara memilih seratus siswa dari empat ratus pelamar lebih besar dari jumlah atom di alam semesta yang diketahui! 
-* Dengan demikian tidak ada peradaban masa depan yang bisa berharap untuk membangun superkomputer yang mampu menyelesaikan masalah dengan kekerasan; yaitu dengan memeriksa setiap kemungkinan kombinasi 100 siswa. 
-* Namun, kesulitan yang tampak ini mungkin hanya mencerminkan kurangnya kecerdikan programmer Anda. 
-* Bahkan, salah satu masalah yang menonjol dalam ilmu komputer adalah menentukan apakah ada pertanyaan yang jawabannya dapat dengan cepat diperiksa, tetapi yang membutuhkan waktu yang sangat lama untuk diselesaikan dengan prosedur langsung apa pun.
-* Masalah-masalah seperti yang tercantum di atas tentu saja tampaknya seperti ini, tetapi sejauh ini belum ada yang berhasil membuktikan bahwa salah satu dari mereka benar-benar sangat keras seperti yang terlihat, yaitu, bahwa memang tidak ada cara yang layak untuk menghasilkan jawaban dengan bantuan komputer. 
-</blockquote>''
-
-Jadi simpelnya ini ibarat induk ayam sama telor.<br>
-Itu mana yang duluan ada di dunia ini?
-
-Misal Anda jawab salah satunya, pake alasan ini dan itu..<br>
-Taruhlah Anda benar. Lalu apa buktinya? 
-
-Ribet kan?
-
-Jadi kasusnya itu memecahkan suatu persoalan yang berbelit² gak bisa ditarik ujungnya itu dimana. Sekaligus kalaupun mau ditarik solusinya itu juga terus buktinya apa? 
-
-Ya persis seperti induk ayam sama telor tadi..<br>
-Ini yang saya maksud dengan karakter 88.
-
-Terus apakah Sistem DNA juga begitu?<br>
-Ya gak lah.. Buktinya badan kita aman² aja. Gak kenapa² ya kan? 
-
-Nah disini letak solusinya gimana itu angka 28 bekerja memecahkan maslaah seperti ini dengan karakter 88 yang dimilikinya.
-
-[[Collections|<img src=https://user-images.githubusercontent.com/36441664/84743844-b0acc500-afdc-11ea-8311-3affd4bf0c69.gif>]]
-
-Angka 88 ini ibarat dua ekor ular melingkar membentuk angka 8, tapi kepala sama ekornya gak keliatan yang mana saking mirip semua badannya.
-
-Nah sekarang kembali ke Sistem DNA, kita ambil posisi terakhir.
-
-[[https://user-images.githubusercontent.com/36441664/87246870-30ae3980-c47a-11ea-83e8-427c5155aeb0.gif]]
-
-Disini proses yang terjadi mirip kasus ke-2 yaitu [[Mapping|Hodge Conjecture]] tentang mengisi blok² geometris suatu bentuk.
-
-Apakah kasusnya sama?
-
-Prinsipnya sama. Tapi solusi yang diminta gak sama. Ini identik seperti kasus-1 dengan subjek. Jika subjek adalah aksi menghitung objek maka kasus-1 minta cara untuk lakukan aksinya.
-
-Jadi kaitannya disitu antara kasus-6 dan kasus-2. Jika kasus-2 menghitung objeknya maka kasus-6 minta caranya. Kasus-2 kan taunya kasus-1 deket sama subjek maka dia nanya lagi ke kasus-1.
-
-Nah kasus-1 deket memang sama subjek. Subjek ini yang kasih ke kasus-1, karena yang nanya kasus-6 maka supaya gak bocor pakai sms 26 spasi bla bla. Lalu kasus-2 ini bisa kasi bocorannya sms 26 ini ke kasus-6 pakai sms ketik reg 28 spasi bla bla.
-
-Maka semua kasus milenial ini sebenarnya saling berkaitan kalau berkaca dari Sistem DNA. Kita aja yang gak tau karena mereka pakai sms.. :rofl:
-
-[[Application#validasi|<img src=https://user-images.githubusercontent.com/36441664/84656283-a2a76780-af3c-11ea-930d-049952522888.png width=350>]]
-
-Sekarang amati gambar ini. Ini adalah cara Sistem DNA mengisi blok²nya:
-
-[[Trace#komposisi|<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg width=500>]]
-
-Coba amati..<br>
-Ada benang merahnya gak? 
-
-Belum dapet?<br>
-Coba simak lagi kalimat ini:
-
-''<blockquote>
-Ini adalah contoh dari apa yang oleh para ilmuwan komputer disebut sebagai masalah NP, karena mudah untuk memeriksa apakah pilihan yang diberikan dari seratus siswa yang diusulkan oleh rekan kerja memuaskan (yaitu, tidak ada pasangan yang diambil dari daftar rekan kerja Anda juga muncul pada daftar dari kantor Dean), namun tugas menghasilkan daftar seperti itu dari awal tampaknya sangat sulit sehingga sama sekali tidak praktis.</blockquote>''
-
-Nah sekarang coba bayangkan jika pada gambar di atas blok² itu bangku siswa²..<br>
-Ketemu kan.. Nyambungnya gimana..
-
-Jadi pada Sistem DNA juga sama. Itu ada mekanisme pemilihan siswa² untuk isi blok². Apakah mereka punya daftar siswa² untuk memilih mereka isi blok? 
-
-Nah realisasinya gak hanya itu. Mereka juga bahkan harus perbaiki siswa² yang error. Bayangkan kalau Sistem DNA ditubuh kita ini isinya siswa² error. Buyar kan? 
-
-[[Directions#penyambungan|<img src=https://user-images.githubusercontent.com/36441664/83518651-e6de4500-a504-11ea-9f2e-f9fbdba089be.jpg width=600>]]
-
-Padahal mereka itu bekerja bukan dengan ratusan siswa, berikut ini gambaran bagaimana kecepatan yang dilakukan dalam per detiknya:
-
-''<blockquote>Berhubung dengan kompleksitas struktur kromatin, garpu replikasi pada eukariota bergerak hanya dengan kecepatan '''[[50 pb tiap detik|https://id.m.wikipedia.org/wiki/Replikasi_DNA]]'''. Sebelum melakukan penyalinan, DNA harus dilepaskan dari nukleosom pada garpu replikasi sehingga gerakan garpu replikasi akan diperlambat menjadi sekitar 50 pb tiap detik. Dengan kecepatan seperti ini '''diperlukan waktu sekitar 30 hari untuk menyalin molekul DNA kromosom''' pada kebanyakan mamalia.<blockquote>''
-
-Kebayang kan gimana cepet kerjanya tu DNA?<br>
-Apakah komputer sekarang bisa kerja secepat itu? 
-
-[[Track#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/84532586-b2daff00-ad10-11ea-9880-ff7e97858cd3.gif>]]
-
-Pasti udah ngebul tu komputer.. Jadi ini pasti ada skemanya maka Sistem DNA bisa kerja secepat itu. Kalo gak pake skema yang tepat pasti udah ngebul juga mereka itu..
-
-Jadi jawabannya itu ada. Alam sudah lakukan hal itu sejak dia tercipta. Yang jadi masalah gimana itu caranya ya kan.. Nah menurut saya rahasianya ada di karakter angka 28.
-
-[[Tree#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/81787622-870b0480-952b-11ea-909e-46327ca94c31.png>]]
-
-Dengan kesesuaian ini maka kita terapkan kasus yang berada di urutan terakhir ini dengan <b><i>id: 28</i></b>. Jika dihitung dari awal maka kesesuaian ini merupakan cocok yang ke-10 persis tepat 2 + 8 dari angka 28 ini dengan jumlahnode dari [[Mapping#Basis|tetraktis]] yaitu sepuluh (10).
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84623744-1b410080-af0a-11ea-978b-e1fd1961985d.jpg>|https://github.com/chetabahana/track/wiki]]
-
-Sampai disini maka pemetaan karakter angka selesai dilakukan pada seluruh kasus.
 
 ==Konsep==
 ===Metoda===
@@ -1177,7 +14,418 @@ Sampai disini maka pemetaan karakter angka selesai dilakukan pada seluruh kasus.
 ====Capturing====
 ====Directions====
 
-Kita akan bahas detil masing² mulai ''[[Attribute#Prinsip|kasus pertama]]''.. 
+==Modul==
+* [[Integrate different sources of 'omics data' in environmental science|https://userweb.eng.gla.ac.uk/umer.ijaz/]]
+
+Sekarang kita akan masuk ke detil dari tiap² kasus. Seperti telah dijelaskan pada bagian sebelumnya kita akan telusuri jika terdapat korelasi antara tiap kasus. 
+
+<br>[[https://user-images.githubusercontent.com/36441664/85226697-1d6ff700-b403-11ea-82f9-e733acd5c442.png]]
+
+Tujuannya adalah untuk mendapatkan metode yang sekiranya dapat diimplementasikan sebagai modul terhadap kasus lain berdasarkan suatu kaitan yang dapat dimanfaatkan. 
+
+[[Programming|<img src=https://user-images.githubusercontent.com/36441664/84181956-d9e8c500-aab3-11ea-8fa4-bfa50c4f0b20.jpg width=600>]]
+
+[[https://user-images.githubusercontent.com/36441664/84677991-aac1d000-af59-11ea-804f-225ed913f9d6.gif]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84680031-49e7c700-af5c-11ea-9c5b-84b84c67dc0f.png>|https://www.ma.utexas.edu/search-results?q=Birch%20and%20Swinnerton-Dyer%20conjecture]]
+
+Di pustaka ini Anda juga bisa telusuri solusi untuk salah satu kasus yang sudah dipecahkan, silahkan masukan input dengan nama kunci ''[[Grisha Perelman|https://arxiv.org/search/?query=Grisha+Perelman&searchtype=author&source=header]]'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84682472-e069b780-af5f-11ea-9cb0-6a0a55f8e85a.png>|https://arxiv.org/search/?query=Grisha+Perelman&searchtype=author&source=header]]
+
+Jika kita pelajari kasus² ini jelas merupakan perkara yang extra rumit. Jika Anda memang punya bakat matematika sedari kecil tentu lebih mudah untuk paham. 
+
+[[Program#struktur|<img src=https://user-images.githubusercontent.com/36441664/83940407-1c897380-a80e-11ea-878b-4d599fc07064.jpg>]]
+
+Namun disini bakat saja tidak akan cukup karena begitu banyak sudah makalah diajukan dari berbagai sumber namun sudah sekian puluh tahun berlalu belum ada yang lain berhasil mengajukan bukti dari solusi. 
+
+[[https://user-images.githubusercontent.com/36441664/84685902-3ab94700-af65-11ea-99b2-c3f0929d47e7.jpg]]
+
+Seperti kata pepatah, tidak ada ruginya untuk coba paham, minimal kita tahu bahwa ada kasus semacam ini. Dengan demikian kita akan lakukan penelusuran ini dimulai dengan kasus yang sudah dipecahkan yaitu ''Poincare Conjecture''.
+
+===Package===
+* [[Poincaré Conjecture - Cantor's Paradays|https://medium.com/cantors-paradise/the-poincar%C3%A9-conjecture-cb4ca7014cc5]]
+
+[[Collections#geometri|<img src=https://user-images.githubusercontent.com/36441664/84284036-e9c0e180-ab65-11ea-8d83-58a1102b4c76.jpg>]]
+
+[[https://user-images.githubusercontent.com/36441664/84181987-e53bf080-aab3-11ea-9738-184af2f8b60c.jpg]]
+
+''<blockquote>'''[["If God speaks to man, he undoubtedly uses the language of mathematics."|https://wiki.c2.com/?FavoriteQuotations]]'''<br>(Henri Poincaré)</blockquote>''
+
+====Disjointed====
+
+[[https://user-images.githubusercontent.com/36441664/84181975-e2d99680-aab3-11ea-8cf0-7da54cf0eb3f.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/84181982-e4a35a00-aab3-11ea-848a-89c1a1f8c9cf.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/84094221-80868480-aa26-11ea-9284-f04983d6c75a.png]]
+
+====Recombine====
+* [[Poincaré Conjecture and Homotopy - Lê Nguyên Hoang|https://www.science4all.org/article/poincare-conjecture/]]
+
+[[https://user-images.githubusercontent.com/36441664/84599532-e6e32b00-ae9c-11ea-8a77-6ed06e4c6329.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/84599868-64a83600-ae9f-11ea-8ea5-a07ae86c3b91.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84187330-17515080-aabc-11ea-8e53-47f12a248d4c.jpg width=800>]]
+
+===Branching===
+* [[Manifolds with Density and Perelman’s Proof of the Poincaré Conjecture|https://www.sciencedirect.com/topics/mathematics/poincare-conjecture]]
+
+Telah lama diketahui bahwa di antara manifold kompak dua dimensi yang terhubung, seperti bola, torus , dan torus dua-lubang, bola dicirikan oleh fakta bahwa setiap loop dapat dikontrak ke suatu titik, sedangkan loop di sekitar torus, misalnya, tidak dapat dikontrak ke suatu titik. 
+
+<br>Poincaré Conjecture, yang disarankan oleh Henri Poincaré pada tahun 1904, mengusulkan hasil analog untuk manifold tiga dimensi: manifold kompak tiga dimensi yang terhubung sederhana harus berupa bola . 
+
+Pada Kongres Internasional Matematika 2006, Grigori Perelman dianugerahi Medali Fields untuk buktinya, meskipun ia menolak untuk menerimanya.
+
+[[https://user-images.githubusercontent.com/36441664/84685920-3ee56480-af65-11ea-81a4-f44ebc656a19.jpg]]
+
+Versi dimensi tinggi dari Poincaré Conjecture, dengan lebih banyak ruang untuk melakukan konstruksi geometris, lebih mudah. Stephen Smale membuktikan dugaan analog untuk dimensi setidaknya 5 dan memenangkan Fields Medal pada tahun 1966. Michael Freedman membuktikan kasus 4-dimensi dan memenangkan medali Fields pada tahun 1986.
+
+si dimensi tinggi dari Poincaré Conjecture, dengan lebih banyak ruang untuk melakukan konstruksi geometris, lebih mudah. Stephen Smale membuktikan dugaan analog untuk dimensi setidaknya 5 dan memenangkan Fields Medal pada tahun 1966. Michael Freedman membuktikan kasus 4-dimensi dan memenangkan medali Fields pada tahun 1986.
+
+Gagasan dasar dari bukti Perelman, menurut Richard Hamilton, adalah untuk memulai dengan manifold tiga-kompak yang terhubung dan membiarkannya menyusut pada setiap titik pada setiap arah dengan kecepatan yang sebanding dengan kelengkungan Ricci -nya . Jika Anda dapat menunjukkan bahwa Anda akhirnya berakhir dengan bola bundar, dengan bola-bola lain mungkin terjepit di sepanjang jalan, Anda dapat menyimpulkan bahwa Anda harus memulai dengan bola (cacat).
+
+Kesulitan mendasar adalah untuk mendapatkan kontrol atas pembentukan singularitas. Untuk memfokuskan perhatian tentang hal yang menjadi perhatian, Perelman [ Sect. 1.1 ] memberikan kepadatan berlipat ganda tentang titik itu dan memungkinkan aliran metrik oleh kelengkungan Ricci umum yang terkait, Ric ψ 18,3 ( 4 ). Jika seseorang memperbaiki ukuran, maka kerapatan berkembang sebagai persamaan panas terbalik yang dimodifikasi dan mendekati fungsi delta pada hal . Monotonitas energinya yang umum sekarang menyediakan informasi lokal yang diperlukan alih-alih informasi global yang biasa. (Sebenarnya, dalam buktinya, untuk memfasilitasi operasi, Perelman [Bagian 7] pindah ke versi lokal kepadatan yang disebut fungsi panjang.)
+
+Hebatnya, modulo difeomorfisme , aliran Ricci yang digeneralisasi ini setara dengan aliran Ricci standar. Seperti yang dikatakan Perelman, “Fakta yang luar biasa di sini adalah bahwa pilihan [kepadatan] yang berbeda mengarah ke aliran yang sama, hingga difeomorfisme; yaitu, pilihan [kepadatan] analog dengan pilihan pengukur. ” Ini berarti bahwa selama pembuktian, seseorang dapat memilih kepadatan apa pun untuk kenyamanan. Singkatnya, manifold dengan kepadatan menyediakan konteks teknis yang nyaman untuk menerapkan difeomorfisme untuk memusatkan perhatian pada wilayah yang menjadi perhatian.
+
+[[https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png]]
+
+Selain manifold umum dengan kepadatan, contoh utama ruang Gauss membuat penampilan penting dalam bukti Perelman. Secara khusus, ketimpangan isoperimetri pada ruang Gauss dalam bentuk fungsional, yang dikenal sebagai ketimpangan Sobolev logaritmik Gaussian, merupakan unsur teknis yang penting.
+
+Manifol umum dengan kepadatan belum muncul di sebagian besar paparan karya Perelman. Ini sebagian karena mereka muncul hanya di bagian pengantar dan digantikan oleh fungsi panjangnya di bukti yang sebenarnya. Ini juga sebagian karena manifold dengan kepadatan tidak begitu akrab dengan komunitas matematika sebagaimana mestinya. Mereka muncul dalam kalimat pertama dari tubuh kertas Perelman, di mana ia mulai dengan mempertimbangkan bermacam-macam dengan kepadatan e - f dan kelengkungan skalar R :
+
+Pertimbangkan fungsional F = ∫ M ( R + | ∇ f | 2 ) e - f dV untuk metrik Riemannian g ij dan fungsi f pada manifold tertutup M .
+
+Anderson, dalam survei Pemberitahuannya , membuat komentar berikut tentang diskusi Perelman tentang aliran Ricci dalam manifold dengan kepadatan:
+
+Ternyata, mengingat setiap metrik awal g (0) dan t > 0, fungsi [kerapatan] f ... dapat ditentukan secara bebas di g ( t )…. Perelman kemudian menggunakan kebebasan ini untuk menyelidiki geometri g ( t ) dengan pilihan f . Sebagai contoh, ia menunjukkan dengan studi yang sangat sederhana tentang bentuk [energi] F bahwa keruntuhan atau noncollapse dari metrik g ( t ) di dekat titik x 0 dapat dideteksi dari ukuran F dengan memilih f untuk menjadi perkiraan untukfungsi delta berpusat di x . Semakin runtuh g ( t ) dekat x , semakin negatif nilai F . Runtuhnya metrik g ( t ) pada skala apa pun dalam waktu yang terbatas kemudian dikesampingkan dengan menggabungkan ini dengan fakta bahwa F fungsional meningkat di sepanjang aliran Ricci. Bahkan, argumen ini dilakukan sehubungan dengan fungsional invarian skala yang agak lebih rumit daripada F ; termotivasi oleh analogi tertentu dalam fisika statistik, Perelman menyebut ini fungsional entropi .
+
+Perelman, dalam kutipan berikut dari Pendahuluannya, merujuk pada hasil nonkolaps dari §4 ini. Dia juga menyebutkan penggunaan dalam § 3 Gaussian isoperimetric kesenjangannya untuk membuktikan bahwa Anda tidak mendapatkan periodisitas alih-alih perilaku pembatasan yang diinginkan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84181962-dc4b1f00-aab3-11ea-9e9b-5eb4bc9c784f.png width=500>]]
+
+Kami membuktikan bahwa aliran Ricci, yang dianggap sebagai sistem dinamis pada ruang metrik Riemannian modulo difeomorfisme dan penskalaan, tidak memiliki orbit periodik nontrivial. Kasus metrik yang mudah (dan diketahui) dengan kelengkungan skalar minimum negatif diperlakukan dalam §2; kasus lainnya dibahas dalam §3, menggunakan rumus monotonisitas utama kami (3.4) dan ketidaksetaraan Sobolev logaritmik Gaussian, karena L. Gross. Dalam §4 kami menerapkan rumus monotonisitas kami untuk membuktikan bahwa untuk solusi yang halus pada interval waktu yang terbatas , jari-jari injeksi pada setiap titik dikontrol oleh lengkungan pada titik-titik terdekat. Hasil ini menghilangkan batu sandungan utama dalam pendekatan Hamilton untuk geometriisasi.
+
+====Konsentris====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84570977-b75bf200-adba-11ea-9eca-911a8cfeca77.png width=400>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84570975-b62ac500-adba-11ea-800f-8701e72aee09.jpeg width=400>]]
+
+[[https://user-images.githubusercontent.com/36441664/84181971-e0773c80-aab3-11ea-8ceb-d02686758816.png]]
+
+[[https://user-images.githubusercontent.com/36441664/84181972-e1a86980-aab3-11ea-96bc-d519c1e36dc2.jpg]]
+
+====Duplication====
+Dalam matematika, [[dugaan Hodge|https://en.m.wikipedia.org/wiki/Hodge_conjecture]] adalah masalah besar yang belum terpecahkan dalam geometri aljabar yang menghubungkan topologi aljabar dari variasi aljabar kompleks non-singular dengan subvarietasnya. 
+
+Lebih khusus lagi, dugaan tersebut menyatakan bahwa kelas kohomologi de Rham tertentu bersifat aljabar; yaitu, mereka adalah '''''jumlah dual Poincaré''''' dari kelas - kelas homologi subvarieties.
+
+===Application===
+[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/83274805-77144580-a1f8-11ea-9813-f4bc7d82af99.jpeg>]]
+
+====Palindromik====
+* [[Philosophy of Geometry from Riemann to Poincaré|https://archive.org/details/PhilosophyOfGeometryFromRiemannToPoincare]]
+
+Dugaan Poincaré telah menjadi landasan untuk klasifikasi manifold tertutup. 
+
+<br>Sementara permukaan tertutup telah diklasifikasikan terutama oleh Bernhard Riemann, klasifikasi manifold tertutup memiliki hubungan yang dalam dengan dugaan Poincaré. 
+
+Pada tahun 1982, William Thurston, mungkin topologi terhebat abad ke-20, menduga bahwa geometri dari bermacam-macam 3-manifold dapat diklasifikasikan sebagai salah satu dari 8 kemungkinan geometri. 
+
+Bukti Perelman, bersama dengan dugaan Poincaré, menjawab dugaan Thurston secara positif.
+
+====Replications====
+
+* [[Hamilton circuit|https://www.britannica.com/science/Hamilton-circuit]]
+* [[Poincaré sections of Hamiltonian|https://www.researchgate.net/figure/Poincare-sections-of-Hamiltonian-2-for-j-7-4-left-column-and-j-9-4-right-column_fig1_235438798]]
+
+Dalam bidang matematika teori graf, ''[[Jalur Hamiltonian|https://en.m.wikipedia.org/wiki/Hamiltonian_path]]'' (atau jalur yang dapat dilacak ) adalah jalur dalam grafik tidak berarah atau terarah yang mengunjungi setiap simpul tepat sekali. 
+
+<br>[[https://user-images.githubusercontent.com/36441664/84659635-e9e42700-af41-11ea-996a-a5d6ee6e9864.png]]
+
+Sebuah siklus Hamiltonian (atau sirkuit Hamilton ) adalah jalur Hamiltonian yang merupakan siklus . [[https://user-images.githubusercontent.com/36441664/84571439-4e29ae00-adbd-11ea-9292-e80ddc85b3eb.png]]
+
+[[https://user-images.githubusercontent.com/36441664/84659967-670f9c00-af42-11ea-8c98-1998f63f3936.jpg]]
+
+[[Flowchart|<img src=https://user-images.githubusercontent.com/36441664/84571441-4f5adb00-adbd-11ea-8ce6-4e5a169e68a8.jpeg>]]
+
+[[Fkowchart|<img src=https://user-images.githubusercontent.com/36441664/84571442-4ff37180-adbd-11ea-9012-3b53fc35b84e.jpeg>]]
+
+Menentukan apakah suatu jalur dan siklus ada dalam grafik adalah masalah jalur Hamiltonian, yang merupakan ''[[NP-complete|https://en.m.wikipedia.org/wiki/NP-complete_problem]]'' sehingga masuk dalam salah satu kasus dari ''[[Application#Model|Masalah P vs NP]]''.
+
+==Method==
+
+* [[The Lambda & The Tetraktys|https://www.cosmic-core.org/free/pythagorean-mathematics-gnomons-the-lambda-and-the-tetraktys/]]
+
+Dari ke tujuh (7) kasus ''[[Millenium Prize Problems|https://en.m.wikipedia.org/wiki/Millennium_Prize_Problems]]'' yang dipublikasikan sejak tahun 2000 dalam rangka menyongsong abad milenial, satu kasus yaitu [[Poincaré conjecture|https://en.wikipedia.org/wiki/Poincar%C3%A9_conjecture]] sudah dipecahkan dan diakui pada tahun 2018.
+
+<br>[[Project-Online#definisi|<img src=https://user-images.githubusercontent.com/36441664/71641952-46c28c80-2cd6-11ea-8974-5e3028b3ee65.jpg>]]
+
+Jadi satu kasus saja makan waktu hampir 20 tahun. 
+
+Entah sisanya kapan bisa dipecahkan. 
+
+Bahkan sebagian orang berpendapat bahwa untuk beberapa kasus sisanya bisa jadi belum akan ada pemecahan pada abad ini karena terbentur belum ditemukannya referensi khususnya pada disiplin ilmu matematika yang dapat menunjang pemecahan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83953381-322c8680-a86a-11ea-8716-b48801ff169c.png>|http://www.claymath.org/millennium-problems]]
+
+Boleh percaya boleh tidak, saat saya juga skeptis dengan kasus milenial ini maka pada waktu yang bersamaan tau² tanpa sengaja ketemu sang mistis [[tetraktis|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#form]] yang justeru menjadi titik terangnya. 
+
+Detilnya bisa Anda ikuti mulai dari bahasan tentang ''[[Collections#Destinasi|penyertaan objek]]''. 
+
+Pertama² kita tetapkan repository dengan id:10 sebagai ''[[Mapping#Basis|basis]]''. Di repository ini kita ambil kasus yang sudah menjadi solusi yaitu ''[[Implementasi#Geometri|Poincare Conjecture]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/chetabahana/skema/wiki]]
+
+Sekarang simak lagi ''[[Mapping#konfigurasi|skema pemetaan]]'' yang sudah saya jelaskan sebelumnya. Anda lihat bahwa objek 5x saling berhubungan dengan titik awal di id:10.
+
+Bagaimana dengan yang 2x?
+
+Angka ''[[10#pola|sepuluh (10)]]'' ini mempunyai objek 109. Sekarang lihat objek 2x di pemetaan. Anda lihat ada dua (2) angka 109 yang berlaku sebagai vektor.
+
+Ini artinya angka 2 akan menempel ke objek yang 109 yang berada di angka 10 sehingga kedua angka ini akan membentuk gabungan angka di 102. Nah inilah calon 102 yang akan jadi tetraktis.
+
+[[https://user-images.githubusercontent.com/36441664/87845614-18fc0880-c8f3-11ea-82d1-c7351072cf18.jpg]]
+
+Ini juga tanda bahwa objek yang 2x dan yang 5x nempelnya di angka 10 ini. Angka 109 ini adalah prime ke-29, karenanya 10 dan 2 via angka 109 ini akan meregenerasi objek turunan ke seluruh objek yang 29.
+
+Sekarang perhatikan bagan tetraktis berikut ini:
+
+[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=600>]]
+
+Titik tengah nya ada pada angka 6, ini sebabnya maka hanya tetraktis yang bisa melakukan manuver di angka 6 sehingga pada gilirannya dari objek 29 tadi diteruskan sampai ujung dari 114 angka dasar semua terkoneksi dengan masing² objeknya. 
+
+; 114 = 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6)
+
+Nah jadi ini termasuk objek yang 7x semua akan terkoneksi dengan masing² objeknya. Ini yang kita simulasikan dengan bentuk program dan angka² prima seperti yang sudah saya uraikan sebelumnya.
+
+<br>[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/84699769-5419bd80-af7c-11ea-8eba-f1d78afbb20f.png width=500>]]
+
+Saat ini terjadi maka kita lakukan pendataan koneksi² itu sehingga kita dapatkan hubungan antara angka² ini dengan objelnya masing².
+
+[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/84945505-8c9ed000-b111-11ea-9a81-d0205ad0ea89.png width=500>]]
+
+Dengan demikian kita akan sampai di posisi dari setiap kasus yang kita sertakan dalam projek. 
+
+[[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/84676241-76e5ab00-af57-11ea-9b4e-d5dc45c0d825.jpg width=400>]]
+
+
+* [[Applying Ricci flow to high dimensional manifold learning|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]
+* [[Mathematics - Poincaré Conjecture Torus Mathematics Homeomorphism|https://favpng.com/png_view/mathematics-poincar%C3%A9-conjecture-torus-mathematics-homeomorphism-png/qN32vDq0]]
+
+Sekarang kita masuk ke kasus, dimulai dengan repository dari angka 10 yang kita setel untuk kasus yang sudah mendapatkan solusi yaitu ''[[Implementasi#Geometri|Poincare Conjecture]]'' dengan kasus pemetaan geometri pada bidang 3 dimensi.
+
+<br>[[#|<img src=https://user-images.githubusercontent.com/36441664/84094226-85e3cf00-aa26-11ea-8c28-516fd5e7a433.jpg width=700>]]
+
+Berikut intisari dari kasusnya:
+
+<blockquote>
+* Jika kita merentangkan karet gelang di sekitar permukaan apel, maka kita dapat mengecilkannya hingga ke suatu titik dengan menggerakkannya perlahan, tanpa merobeknya dan tanpa membiarkannya meninggalkan permukaan.
+* Di sisi lain, jika kita membayangkan bahwa pita karet yang sama entah bagaimana telah direntangkan ke arah yang tepat di sekitar donat, maka tidak ada cara untuk mengecilkannya ke suatu titik tanpa memutus karet gelang atau donat.
+* Kita mengatakan permukaan apel "hanya terhubung," tetapi permukaan donat tidak.
+* Poincaré, hampir seratus tahun yang lalu, tahu bahwa bola dua dimensi pada dasarnya ditandai oleh sifat konektivitas sederhana ini, dan mengajukan pertanyaan yang sesuai untuk bola tiga dimensi.
+</blockquote>
+
+Solusi yang sudah dilakukan adalah dengan menggunakan metoda ''[[Implementasi#Geometri|Ricci Flow]]''. 
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/84187344-1ae4d780-aabc-11ea-868d-ce5d796da337.png width=700>]]
+
+Setelah cari sana-sini ternyata benang merahnya itu gak jauh², dia ada di bentuk manifold dari [[torus|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] yang sudah saya uraikan di atas. 
+
+Dan torus itu adalah.. [[bentuk manuver|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] dari Sistem DNA itu sendiri.
+
+[[https://user-images.githubusercontent.com/36441664/88384290-54f10b00-cdd6-11ea-878d-c687cc1afbea.gif]]
+
+Alasan kedua adalah.. memang metoda ''Ricci Flow'' ini yang ''[[digunakan|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]'' menggandeng bentuk torus.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/88372848-e5bcec00-cdc0-11ea-8b8a-09b579a257f9.png width=600>|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]
+
+Nyambung jadinya kan?
+
+Bahkan sekarang ini dikembangkan bukan hanya bentuk² geometris melainkan sampai konversi bentuk² wajah dalam tiga (3) dimensi secara persis ke data komputer. 
+
+Jika sekarang ini Anda hanya bisa lihat persis bentuk wajah Anda di bidang datar seperti foto atau smartphone. Nah bagaimana bila dengan komputer virtual, Anda menjumpai Anda sendiri persis di depan Anda dalam tiga (3) dimensi? Apalagi bila pake ketawa atau lari²..
+
+Jadi dampak solusi kasus milenial ini betul² luar biasa. Dan itu baru satu (1) kasus dari tujuh (7). 
+
+Nah sekarang kembali ke laptop. Eh maksudnya ke kasus. 
+
+Selanjutnya kita terapkan metoda ini sistem tiga (3) dimensi yang kita simulasikan. 
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/84571037-16ba0200-adbb-11ea-9697-c4edf4bc237e.jpeg>]]
+
+Dengan proses yang kita lakukan sebelumnya maka pada semua repository sistem bilangan prima sudah pada posisi masing² mengikuti sifat alamiahnya pada ''Sistem-DNA''.
+
+[[https://user-images.githubusercontent.com/36441664/84181987-e53bf080-aab3-11ea-9738-184af2f8b60c.jpg]]
+
+Kemudian kita posisikan bidang tiga (3) dimensi ini pada Sistem DNA.
+
+[[https://user-images.githubusercontent.com/36441664/84187353-1e785e80-aabc-11ea-9435-ce139dee77f1.png]]
+
+Setelah itu kita ikuti bagaimana perilaku bilangan² prima ini dalam mendapatkan solusi dengan cara membandingkannya dengan solusi yang sudah didapat. 
+
+[[Implementasi#Geometri|<img src=https://user-images.githubusercontent.com/36441664/83946334-39d43700-a83a-11ea-84bb-4d7584439562.png width=286>]]
+
+Berikutnya kita ambil  '''''Input (I)''''' data dari objek via '''''[[Query (Q)|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#logics]]''''':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84574125-c187eb80-adce-11ea-9d50-34dee9e79625.png width=247>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#delivery]]
+
+Suatu ''Query (Q)'' akan memunculkan '''''Result (R)''''' maka sistem bilangan prima akan melakukan sisanya yaitu manuver alamiahnya berupa gerakannya di Sistem DNA yaitu torus tadi:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86853354-88e2e580-c0e0-11ea-92e4-24de95335054.gif width=247>]]
+
+Kita arahkan agar dapat menempelkan [[ manuver torus|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] ke objek.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png width=247>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]]
+
+Dan sentral dari manuver ini tak lain adalah.. angka [[66#pola|enampuluh enam (66)]]'' itu sendiri:
+
+; 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6)
+
+[[66#pola|<img src=https://user-images.githubusercontent.com/36441664/81050771-c82b6500-8eea-11ea-95f3-019c2c467ae8.gif width=157>]]
+
+<br>Ini kita lakukan sampai akhirnya muncul sang tetraktis 102. Dengan kemunculannya berarti terjadi siklus sistem maka kita sudah ada di ujung yaitu '''''Output (O)''''' berupa sebuah solusi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/87882663-c6723780-ca2b-11ea-9e83-41eface3d8e5.png width=102>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#shape]]
+
+Jadi ibaratnya seolah² dia itu bilang gini..<br>
+Dah beres, ada lagi gak?
+
+Pola ini yang saya maksud dengan '''''[[IQRO|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Konsep]]'''''. Dengan pola yang sama kita lanjut pada ''[[kasus² lainnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Updating]]''.
+
+Seperti telah dijelaskan [[sebelumnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Logics]] metoda ini merupakan manuver angka 66 terhadap seluruh objek pemetaan yaitu 29 angka plus 1 repository dari hasil pemetaan sehingga jumlah totalnya nya 30 + 66 yaitu 96. Anda bisa ikuti detilnya pada di angka ''[[96#Basis|sembilanpuluh enam (96)]]'' ini.
+
+Proses ini dilakukan via ''[[Programming|pemrograman]]''. Detilnya sangat panjang jika dibahas disini. Karenanya saya tempatkan pada masing² repository terkait. Anda bisa ikuti mulai dari proses ''[[mapping|pemetaan]]''.
+
+===Komputasi===
+```
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (5) -------
+  1  +-----+            |
+     |  2  | (7)        |
+-----+-----+------      |
+     |  3  | (11) ‹--3x--
+  2  +-----+            |
+     |  4  | (13)       |
+-----+-----+------      |      
+     |  5  | (17) ‹--2x--
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+
+Permutation:
+66 = 6 & 6
+6 + 6 = 12
+
+5 + 7 = 12 = d(3)
+11 + 13 = 24 = d(6)
+17 + 19 = 6 x 6 = d(9)
+
+6 + 6 » d(3,6,9) » 6 x 6
+```
+
+[[https://user-images.githubusercontent.com/36441664/81183345-40705400-8fd9-11ea-8b28-a1637454cb1d.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83337637-90e08600-a2e7-11ea-8ff8-a02753d64891.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83338365-ed46a400-a2ed-11ea-8382-f81d6e496763.jpg width=400>|https://www.omnicalculator.com/math/prime-factorization]]
+
+[[https://user-images.githubusercontent.com/36441664/83550497-21f66d80-a531-11ea-96ac-7e1cc29ab37d.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/84945588-a5a78100-b111-11ea-90af-b14c9ddcb0d4.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83814864-53b23480-a6e9-11ea-9822-2f77dce9c7ca.png]]
+
+====Realisasi====
+
+[[https://user-images.githubusercontent.com/36441664/84945601-a809db00-b111-11ea-835c-0ff511e1217a.png]]
+
+[[https://user-images.githubusercontent.com/36441664/84944645-4eed7780-b110-11ea-9a06-74d100e0b044.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/84945743-d38cc580-b111-11ea-85b4-596cf182faed.jpg]]
+
+[[Programming|<img src=https://user-images.githubusercontent.com/36441664/83189874-c5273b80-a15b-11ea-8200-1be0401e4b44.jpg>]]
+
+====Spesifikasi====
+[[https://user-images.githubusercontent.com/36441664/81182809-80830700-8fd8-11ea-9090-c134e5f02c66.png]]
+
+[[https://user-images.githubusercontent.com/36441664/81160907-e8bff180-8fb4-11ea-99d2-a32870457c11.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83655738-ee771a00-a5e8-11ea-8080-fcad157a0808.jpg]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83655561-c5568980-a5e8-11ea-9b09-c28b01d6cd25.png width=600>]]
+
+[[https://user-images.githubusercontent.com/36441664/83334950-12c6b400-a2d4-11ea-8e98-c64ede21db16.png]]
+
+===Penelusuran===
+
+[[https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg]]
+
+[[Mapping#penelusuran|<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>]]
+
+[[Implementasi#method|<img src=https://user-images.githubusercontent.com/36441664/84674358-09387f80-af55-11ea-9fe2-954f020edb21.jpg>]]
+
+[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/83151523-ddc92e80-a126-11ea-97c1-d8c00c68dac2.jpg>]]
+
+====Perhitungan====
+
+[[https://user-images.githubusercontent.com/36441664/82581031-224e4a80-9bba-11ea-8387-6b2eb838dc0c.gif]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/76535461-7c8da980-64ad-11ea-817c-450c5582e725.png width=300>]]
+
+[[https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png]]
+
+[[https://user-images.githubusercontent.com/36441664/76538970-b2815c80-64b2-11ea-80ca-32cd8ce0f861.png]]
+
+[[https://user-images.githubusercontent.com/36441664/85147789-8af01c00-b279-11ea-8792-dc60e891c093.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/83940391-10051b00-a80e-11ea-8f3d-835ee688e9db.jpg]]
+
+====Pelaksanaan====
+
+[[https://user-images.githubusercontent.com/36441664/81184258-677b5580-8fda-11ea-860a-e73a9c08ec60.png]]
+
+[[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
+
+[[https://user-images.githubusercontent.com/36441664/83814910-64fb4100-a6e9-11ea-97a0-f5d555491f5b.png]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
+
+[[https://user-images.githubusercontent.com/36441664/59960235-aeaa4600-94ef-11e9-9fc6-687d1ead7aab.png]]
+
+===Dokumentasi===
+[[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
+
+[[Attribute#node|<img src=https://user-images.githubusercontent.com/36441664/74972349-1ab0c580-5454-11ea-9470-8d73c809b165.png width=500>]]
+
+[[Tree#struktur|<img src=https://user-images.githubusercontent.com/36441664/83331567-3c2a1480-a2c1-11ea-9e12-9ed8cde9ea03.png>]]
+
+====Penyelarasan====
+[[https://user-images.githubusercontent.com/36441664/81076258-a72c3980-8f15-11ea-8fc3-bc5aebad6a4b.png]]
+
+[[Collections#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg>]]
+
+[[https://user-images.githubusercontent.com/36441664/83331879-a7281b00-a2c2-11ea-8ee0-bfe46e9475f5.png]]
+
+[[Programming#implementasi|<img src=https://user-images.githubusercontent.com/36441664/71577062-52bb1c80-2b25-11ea-83db-0e5484fbaa37.png width=800>]]
+
+====Pengembangan====
+[[Collections#geometri|<img src=https://user-images.githubusercontent.com/36441664/81076750-3c2f3280-8f16-11ea-953f-f2f03e4ac49f.png>]]
+
+[[Collections#mekanika|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png>]]
+
+[[Collections#algoritma|<img src=https://user-images.githubusercontent.com/36441664/85364724-f6720c00-b54d-11ea-82bc-1130a86bd80e.png>]]
+
+[[Program|<img src=https://user-images.githubusercontent.com/36441664/82954903-dc3d2080-9fd7-11ea-86a8-be28abf4f529.jpg>]]
+
+Sampai disini saya cukupkan bahasan tentang topik dari subject ini.<br>Jika Anda ingin lanjut sampai tuntas silahkan simak ''[[Attribute#Prinsip|kasus pertama]]''.
 
 Sekian.<br><br>
 '''SALAM Sukses!'''<br>
@@ -1185,7 +433,6 @@ Sekian.<br><br>
 [[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
 
 ==''Referensi''==
-* [[Spec Compliance: Strict input coercion for scalars|https://github.com/graphql/graphql-js/issues/1324#issuecomment-390011471]]
-* [[GraphQL error: Schema must be an instance of GraphQLSchema|https://github.com/apollographql/react-apollo/issues/742]]
-* [[Error: Cannot use GraphQLObjectType “__Directive” from another module or realm|https://stackoverflow.com/a/55026878/4058484]]
+* [[Cyclic Addition Mathematics that repairs & perfects An old invention: Number|https://id.scribd.com/document/273971563/A-New-Invention-Cyclic-Addition-Maths]]
+* [[Detecting critical node structures on graphs: A mathematical programming approach|https://onlinelibrary.wiley.com/doi/full/10.1002/net.21834]]
 
