@@ -448,7 +448,32 @@ Dengan demikian seberapa besarpun skema projek yang Anda buat, baik sedikit maup
 
 ====Pengembangan====
 
-Pola ini yang saya maksud dengan <code>class baru</code> dari '''''[[Publishing#Mekanisme|IQRO]]'''''. Dengan <code>class</code> ini kita akan gunakan untuk lanjut pada ''[[Package|kasus² lainnya]]''.
+Dari keseluruhan jika kita gabungkan semuanya maka kita akan dapatkan pola dari '''''id:10'''''. Pola ini yang saya maksud dengan <code>class baru</code> dari '''''[[Publishing#Mekanisme|IQRO]]'''''.
+
+```json
+
+id: 10
+
+---+-----+-----
+ 1 | 1   | 2
+---+-----+-----
+ 2 | 3   | 20
+---+-----+-----
+ 3 | 21  | 46
+---+-----+-----
+ 4 | 47  | 58
+---+-----+-----
+ 5 | 59  | 70
+---+-----+-----
+ 6 | 71  | 93
+---+-----+-----
+ 7 | 94  | 103
+---+-----+-----
+ 8 | 104 | 109
+---+-----+-----
+```
+
+Dengan <code>class</code> ini kita akan gunakan untuk lanjut pada ''[[Package|kasus² lainnya]]''.
 
 [[Collections#mekanika|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png>]]
 
