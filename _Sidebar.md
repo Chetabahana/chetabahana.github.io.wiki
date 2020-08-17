@@ -1,4 +1,4 @@
-# Skema Kerja
+# Pratinjau
 
 You are on the **[[wiki|Home]]** of our **repo**
 
