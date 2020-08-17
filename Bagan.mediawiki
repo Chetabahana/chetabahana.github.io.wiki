@@ -228,95 +228,11 @@ Dengan demikian kita akan sampai di posisi dari setiap kasus yang kita sertakan 
 
 [[Collections#Routing|<img src=https://user-images.githubusercontent.com/36441664/84676241-76e5ab00-af57-11ea-9b4e-d5dc45c0d825.jpg width=400>]]
 
+===Komputasi===
 
 * [[Applying Ricci flow to high dimensional manifold learning|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]
 * [[Mathematics - Poincaré Conjecture Torus Mathematics Homeomorphism|https://favpng.com/png_view/mathematics-poincar%C3%A9-conjecture-torus-mathematics-homeomorphism-png/qN32vDq0]]
 
-Sekarang kita masuk ke kasus, dimulai dengan repository dari angka 10 yang kita setel untuk kasus yang sudah mendapatkan solusi yaitu ''[[Implementasi#Geometri|Poincare Conjecture]]'' dengan kasus pemetaan geometri pada bidang 3 dimensi.
-
-<br>[[#|<img src=https://user-images.githubusercontent.com/36441664/84094226-85e3cf00-aa26-11ea-8c28-516fd5e7a433.jpg width=700>]]
-
-Berikut intisari dari kasusnya:
-
-<blockquote>
-* Jika kita merentangkan karet gelang di sekitar permukaan apel, maka kita dapat mengecilkannya hingga ke suatu titik dengan menggerakkannya perlahan, tanpa merobeknya dan tanpa membiarkannya meninggalkan permukaan.
-* Di sisi lain, jika kita membayangkan bahwa pita karet yang sama entah bagaimana telah direntangkan ke arah yang tepat di sekitar donat, maka tidak ada cara untuk mengecilkannya ke suatu titik tanpa memutus karet gelang atau donat.
-* Kita mengatakan permukaan apel "hanya terhubung," tetapi permukaan donat tidak.
-* Poincaré, hampir seratus tahun yang lalu, tahu bahwa bola dua dimensi pada dasarnya ditandai oleh sifat konektivitas sederhana ini, dan mengajukan pertanyaan yang sesuai untuk bola tiga dimensi.
-</blockquote>
-
-Solusi yang sudah dilakukan adalah dengan menggunakan metoda ''[[Implementasi#Geometri|Ricci Flow]]''. 
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/84187344-1ae4d780-aabc-11ea-868d-ce5d796da337.png width=700>]]
-
-Setelah cari sana-sini ternyata benang merahnya itu gak jauh², dia ada di bentuk manifold dari [[torus|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] yang sudah saya uraikan di atas. 
-
-Dan torus itu adalah.. [[bentuk manuver|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] dari Sistem DNA itu sendiri.
-
-[[https://user-images.githubusercontent.com/36441664/88384290-54f10b00-cdd6-11ea-878d-c687cc1afbea.gif]]
-
-Alasan kedua adalah.. memang metoda ''Ricci Flow'' ini yang ''[[digunakan|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]'' menggandeng bentuk torus.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/88372848-e5bcec00-cdc0-11ea-8b8a-09b579a257f9.png width=600>|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]
-
-Nyambung jadinya kan?
-
-Bahkan sekarang ini dikembangkan bukan hanya bentuk² geometris melainkan sampai konversi bentuk² wajah dalam tiga (3) dimensi secara persis ke data komputer. 
-
-Jika sekarang ini Anda hanya bisa lihat persis bentuk wajah Anda di bidang datar seperti foto atau smartphone. Nah bagaimana bila dengan komputer virtual, Anda menjumpai Anda sendiri persis di depan Anda dalam tiga (3) dimensi? Apalagi bila pake ketawa atau lari²..
-
-Jadi dampak solusi kasus milenial ini betul² luar biasa. Dan itu baru satu (1) kasus dari tujuh (7). 
-
-Nah sekarang kembali ke laptop. Eh maksudnya ke kasus. 
-
-Selanjutnya kita terapkan metoda ini sistem tiga (3) dimensi yang kita simulasikan. 
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/84571037-16ba0200-adbb-11ea-9697-c4edf4bc237e.jpeg>]]
-
-Dengan proses yang kita lakukan sebelumnya maka pada semua repository sistem bilangan prima sudah pada posisi masing² mengikuti sifat alamiahnya pada ''Sistem-DNA''.
-
-[[https://user-images.githubusercontent.com/36441664/84181987-e53bf080-aab3-11ea-9738-184af2f8b60c.jpg]]
-
-Kemudian kita posisikan bidang tiga (3) dimensi ini pada Sistem DNA.
-
-[[https://user-images.githubusercontent.com/36441664/84187353-1e785e80-aabc-11ea-9435-ce139dee77f1.png]]
-
-Setelah itu kita ikuti bagaimana perilaku bilangan² prima ini dalam mendapatkan solusi dengan cara membandingkannya dengan solusi yang sudah didapat. 
-
-[[Implementasi#Geometri|<img src=https://user-images.githubusercontent.com/36441664/83946334-39d43700-a83a-11ea-84bb-4d7584439562.png width=286>]]
-
-Berikutnya kita ambil  '''''Input (I)''''' data dari objek via '''''[[Query (Q)|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#logics]]''''':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84574125-c187eb80-adce-11ea-9d50-34dee9e79625.png width=247>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#delivery]]
-
-Suatu ''Query (Q)'' akan memunculkan '''''Result (R)''''' maka sistem bilangan prima akan melakukan sisanya yaitu manuver alamiahnya berupa gerakannya di Sistem DNA yaitu torus tadi:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/86853354-88e2e580-c0e0-11ea-92e4-24de95335054.gif width=247>]]
-
-Kita arahkan agar dapat menempelkan [[ manuver torus|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] ke objek.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png width=247>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]]
-
-Dan sentral dari manuver ini tak lain adalah.. angka [[66#pola|enampuluh enam (66)]]'' itu sendiri:
-
-; 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6)
-
-[[66#pola|<img src=https://user-images.githubusercontent.com/36441664/81050771-c82b6500-8eea-11ea-95f3-019c2c467ae8.gif width=157>]]
-
-<br>Ini kita lakukan sampai akhirnya muncul sang tetraktis 102. Dengan kemunculannya berarti terjadi siklus sistem maka kita sudah ada di ujung yaitu '''''Output (O)''''' berupa sebuah solusi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/87882663-c6723780-ca2b-11ea-9e83-41eface3d8e5.png width=102>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#shape]]
-
-Jadi ibaratnya seolah² dia itu bilang gini..<br>
-Dah beres, ada lagi gak?
-
-Pola ini yang saya maksud dengan '''''[[IQRO|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Konsep]]'''''. Dengan pola yang sama kita lanjut pada ''[[kasus² lainnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Updating]]''.
-
-Seperti telah dijelaskan [[sebelumnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Logics]] metoda ini merupakan manuver angka 66 terhadap seluruh objek pemetaan yaitu 29 angka plus 1 repository dari hasil pemetaan sehingga jumlah totalnya nya 30 + 66 yaitu 96. Anda bisa ikuti detilnya pada di angka ''[[96#Basis|sembilanpuluh enam (96)]]'' ini.
-
-Proses ini dilakukan via ''[[Programming|pemrograman]]''. Detilnya sangat panjang jika dibahas disini. Karenanya saya tempatkan pada masing² repository terkait. Anda bisa ikuti mulai dari proses ''[[mapping|pemetaan]]''.
-
-===Komputasi===
 ```
 Twin Primes: 
 (5,7), (11,13), (17,19)
@@ -380,11 +296,28 @@ Permutation:
 
 [[https://user-images.githubusercontent.com/36441664/83334950-12c6b400-a2d4-11ea-8e98-c64ede21db16.png]]
 
+Sekarang kita masuk ke kasus, dimulai dengan repository dari angka 10 yang kita setel untuk kasus yang sudah mendapatkan solusi yaitu ''[[Implementasi#Geometri|Poincare Conjecture]]'' dengan kasus pemetaan geometri pada bidang 3 dimensi.
+
+<br>[[#|<img src=https://user-images.githubusercontent.com/36441664/84094226-85e3cf00-aa26-11ea-8c28-516fd5e7a433.jpg width=700>]]
+
+Berikut intisari dari kasusnya:
+
+<blockquote>
+* Jika kita merentangkan karet gelang di sekitar permukaan apel, maka kita dapat mengecilkannya hingga ke suatu titik dengan menggerakkannya perlahan, tanpa merobeknya dan tanpa membiarkannya meninggalkan permukaan.
+* Di sisi lain, jika kita membayangkan bahwa pita karet yang sama entah bagaimana telah direntangkan ke arah yang tepat di sekitar donat, maka tidak ada cara untuk mengecilkannya ke suatu titik tanpa memutus karet gelang atau donat.
+* Kita mengatakan permukaan apel "hanya terhubung," tetapi permukaan donat tidak.
+* Poincaré, hampir seratus tahun yang lalu, tahu bahwa bola dua dimensi pada dasarnya ditandai oleh sifat konektivitas sederhana ini, dan mengajukan pertanyaan yang sesuai untuk bola tiga dimensi.
+</blockquote>
+
 ===Penelusuran===
 
 [[https://user-images.githubusercontent.com/36441664/85040502-1357b980-b1b3-11ea-87a3-e8682e336e38.jpg]]
 
 [[Mapping#penelusuran|<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>]]
+
+Solusi yang sudah dilakukan adalah dengan menggunakan metoda ''[[Implementasi#Geometri|Ricci Flow]]''. 
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/84187344-1ae4d780-aabc-11ea-868d-ce5d796da337.png width=700>]]
 
 [[Implementasi#method|<img src=https://user-images.githubusercontent.com/36441664/84674358-09387f80-af55-11ea-9fe2-954f020edb21.jpg>]]
 
@@ -398,11 +331,25 @@ Permutation:
 
 [[https://user-images.githubusercontent.com/36441664/75617590-b7314100-5b93-11ea-926f-fc01910cbd11.png]]
 
-[[https://user-images.githubusercontent.com/36441664/76538970-b2815c80-64b2-11ea-80ca-32cd8ce0f861.png]]
+Setelah cari sana-sini ternyata benang merahnya itu gak jauh², dia ada di bentuk manifold dari [[torus|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] yang sudah saya uraikan di atas. 
 
-[[https://user-images.githubusercontent.com/36441664/85147789-8af01c00-b279-11ea-8792-dc60e891c093.jpg]]
+Dan torus itu adalah.. [[bentuk manuver|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] dari Sistem DNA itu sendiri.
 
-[[https://user-images.githubusercontent.com/36441664/83940391-10051b00-a80e-11ea-8f3d-835ee688e9db.jpg]]
+[[https://user-images.githubusercontent.com/36441664/88384290-54f10b00-cdd6-11ea-878d-c687cc1afbea.gif]]
+
+Alasan kedua adalah.. memang metoda ''Ricci Flow'' ini yang ''[[digunakan|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]'' menggandeng bentuk torus.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/88372848-e5bcec00-cdc0-11ea-8b8a-09b579a257f9.png width=600>|http://engine.scichina.com/publisher/scp/journal/SCIS/62/9/10.1007/s11432-018-9702-7?slug=fulltext##]]
+
+Nyambung jadinya kan?
+
+Bahkan sekarang ini dikembangkan bukan hanya bentuk² geometris melainkan sampai konversi bentuk² wajah dalam tiga (3) dimensi secara persis ke data komputer. 
+
+Jika sekarang ini Anda hanya bisa lihat persis bentuk wajah Anda di bidang datar seperti foto atau smartphone. Nah bagaimana bila dengan komputer virtual, Anda menjumpai Anda sendiri persis di depan Anda dalam tiga (3) dimensi? Apalagi bila pake ketawa atau lari²..
+
+Jadi dampak solusi kasus milenial ini betul² luar biasa. Dan itu baru satu (1) kasus dari tujuh (7). 
+
+Nah sekarang kembali ke laptop. Eh maksudnya ke kasus. 
 
 ====Pelaksanaan====
 
@@ -410,12 +357,60 @@ Permutation:
 
 [[https://user-images.githubusercontent.com/36441664/76159498-b1b79600-6153-11ea-91e4-bc312f9456ac.png]]
 
+[[https://user-images.githubusercontent.com/36441664/76538970-b2815c80-64b2-11ea-80ca-32cd8ce0f861.png]]
+
 [[https://user-images.githubusercontent.com/36441664/83814910-64fb4100-a6e9-11ea-97a0-f5d555491f5b.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70118418-7c099980-169a-11ea-8093-6e8c288ff758.png>|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
 
 [[https://user-images.githubusercontent.com/36441664/59960235-aeaa4600-94ef-11e9-9fc6-687d1ead7aab.png]]
 
+Selanjutnya kita terapkan metoda ini sistem tiga (3) dimensi yang kita simulasikan. 
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/84571037-16ba0200-adbb-11ea-9697-c4edf4bc237e.jpeg>]]
+
+Dengan proses yang kita lakukan sebelumnya maka pada semua repository sistem bilangan prima sudah pada posisi masing² mengikuti sifat alamiahnya pada ''Sistem-DNA''.
+
+[[https://user-images.githubusercontent.com/36441664/84181987-e53bf080-aab3-11ea-9738-184af2f8b60c.jpg]]
+
+Kemudian kita posisikan bidang tiga (3) dimensi ini pada Sistem DNA.
+
+[[https://user-images.githubusercontent.com/36441664/84187353-1e785e80-aabc-11ea-9435-ce139dee77f1.png]]
+
+Setelah itu kita ikuti bagaimana perilaku bilangan² prima ini dalam mendapatkan solusi dengan cara membandingkannya dengan solusi yang sudah didapat. 
+
+[[Implementasi#Geometri|<img src=https://user-images.githubusercontent.com/36441664/83946334-39d43700-a83a-11ea-84bb-4d7584439562.png width=286>]]
+
+Berikutnya kita ambil  '''''Input (I)''''' data dari objek via '''''[[Query (Q)|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#logics]]''''':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84574125-c187eb80-adce-11ea-9d50-34dee9e79625.png width=247>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#delivery]]
+
+Suatu ''Query (Q)'' akan memunculkan '''''Result (R)''''' maka sistem bilangan prima akan melakukan sisanya yaitu manuver alamiahnya berupa gerakannya di Sistem DNA yaitu torus tadi:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86853354-88e2e580-c0e0-11ea-92e4-24de95335054.gif width=247>]]
+
+Kita arahkan agar dapat menempelkan [[ manuver torus|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]] ke objek.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/82712407-12b22d00-9cb2-11ea-9cc2-3cf392b2d35c.png width=247>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#korelasi]]
+
+Dan sentral dari manuver ini tak lain adalah.. angka [[66#pola|enampuluh enam (66)]]'' itu sendiri:
+
+; 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6)
+
+[[66#pola|<img src=https://user-images.githubusercontent.com/36441664/81050771-c82b6500-8eea-11ea-95f3-019c2c467ae8.gif width=157>]]
+
+<br>Ini kita lakukan sampai akhirnya muncul sang tetraktis 102. Dengan kemunculannya berarti terjadi siklus sistem maka kita sudah ada di ujung yaitu '''''Output (O)''''' berupa sebuah solusi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/87882663-c6723780-ca2b-11ea-9e83-41eface3d8e5.png width=102>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#shape]]
+
+Jadi ibaratnya seolah² dia itu bilang gini..<br>
+Dah beres, ada lagi gak?
+
+Pola ini yang saya maksud dengan '''''[[IQRO|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Konsep]]'''''. Dengan pola yang sama kita lanjut pada ''[[kasus² lainnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Updating]]''.
+
+Seperti telah dijelaskan [[sebelumnya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#Logics]] metoda ini merupakan manuver angka 66 terhadap seluruh objek pemetaan yaitu 29 angka plus 1 repository dari hasil pemetaan sehingga jumlah totalnya nya 30 + 66 yaitu 96. Anda bisa ikuti detilnya pada di angka ''[[96#Basis|sembilanpuluh enam (96)]]'' ini.
+
+Proses ini dilakukan via ''[[Programming|pemrograman]]''. Detilnya sangat panjang jika dibahas disini. Karenanya saya tempatkan pada masing² repository terkait. Anda bisa ikuti mulai dari proses ''[[mapping|pemetaan]]''.
 ===Dokumentasi===
 [[https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg]]
 
@@ -437,9 +432,13 @@ Permutation:
 
 [[Collections#mekanika|<img src=https://user-images.githubusercontent.com/36441664/72535652-7dd69780-38ab-11ea-9f31-a7d9b58ed5de.png>]]
 
-[[Collections#algoritma|<img src=https://user-images.githubusercontent.com/36441664/85364724-f6720c00-b54d-11ea-82bc-1130a86bd80e.png>]]
-
 [[Program|<img src=https://user-images.githubusercontent.com/36441664/82954903-dc3d2080-9fd7-11ea-86a8-be28abf4f529.jpg>]]
+
+[[https://user-images.githubusercontent.com/36441664/85147789-8af01c00-b279-11ea-8792-dc60e891c093.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/83940391-10051b00-a80e-11ea-8f3d-835ee688e9db.jpg]]
+
+[[Collections#algoritma|<img src=https://user-images.githubusercontent.com/36441664/85364724-f6720c00-b54d-11ea-82bc-1130a86bd80e.png>]]
 
 Sampai disini saya cukupkan bahasan tentang topik dari subject ini.<br>Jika Anda ingin lanjut sampai tuntas silahkan simak ''[[Attribute#Prinsip|kasus pertama]]''.
 
