@@ -11,7 +11,7 @@ You are on the **[[wiki|Home]]** of our **repo**
 * [Pratinjau](https://github.com/chetabahana/chetabahana.github.io/wiki)
 * [Pola Dasar](https://github.com/MarketLeader/marketleader.github.io/wiki)
 * [Bagan Kerja](https://github.com/MarketLeader/bagan/wiki)
-* [Basis Tutorial](https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki)
+* [Field Tutorial](https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki)
 * [Cloud Site API](https://github.com/MarketLeader/Cloud-Site-API/wiki)
 * [Google Ads API](https://github.com/MarketLeader/Google-Ads-API/wiki)
 * [Cloud Tasks API](https://github.com/MarketLeader/Cloud-Tasks-API/wiki)
