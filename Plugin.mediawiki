@@ -86,90 +86,13 @@ Kecuali jika akun di GitHub itupun gampang dicrack, tapi GitHub tidak akan sebes
 
 ===Eksekusi===
 
-Tahap ketiga (3) adalah tahap terakhir yaitu formasi dimana kita akan dapat memunculkan 102 pada tiap kasus. Dimana siklusnya juga berlaku palindromik.
-
-<br>[[Jekyll-Liquid#Arsitektur|<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg>]]
-
-Karenanya sesuai uraian tentang ''[[Program#Metode|angka dasar]]'' maka sistem ini akan menerapkan 114 angka. Jadi tahap berikutnya setelah kita berhasil menerapkan karakter pada semua kasus adalah juga ''[[menerapkan sisanya|https://github.com/chetabahana/chetabahana.github.io/wiki/Looping#penyambungan]]'' sampai semua angka dasar yang 114 ini habis.
-
-Pada tahap ketiga (3) ini angka enam (6) bertambah lagi menjadi tiga (3) namun formatnya bukan perkalian dari ketiganya melainkan gabungan pertambahan dan perkalian bentuk palindromik:
-
-; 6 + (6 x 6) + 6 x (6 + 6) = 42 + 72 = 114
-
 ===Aliran Git===
 
 * [[Fitur|https://github.com/features/actions]]
 
-Yang akan jadi masalah itu bukan banyak repository nya karena di GitHub kita bisa ambil free suka² nya kita dengan jumlah unlimited. 
-
-Namun memilih dari sekian juta program yang ada sehingga betul² sesuai dengan karakter angka yang diterapkan.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/88867844-d1517700-d238-11ea-8cc0-68b0480c500c.jpg width=450>|https://en.wikipedia.org/wiki/GitHub]]
-
-Waduh buanyak amir..
-
-Ya betul. Menurut saya semakin banyak justeru makin baik. Dengan itu kita bisa berharap semakin banyak repository yang sesuai untuk karakter angka yang kita akan terapkan.
-
-Alasannya adalah karena Sistem DNA itu merupakan satu kesatuan unit baik itu berupa kromosom, sel tubuh, maupun selurun badan kita ini.
-
-Coba misal semua ada kecuali jantung, gimana itu? Sama aja boong ya kan?<br>
-Jadi jika salah satu bilangan tidak ada maka sistem integrasinya mumet gak jalan².
-
-[[https://user-images.githubusercontent.com/36441664/84744640-b7880780-afdd-11ea-8e18-002695fd9256.jpg]]
-
 ==Implementasi==
 
-Secara singkat skema yang dijalankan pada project ini adalah mengkonversi setiap proses yang diuraikan di atas menjadi siklus angka² dalam gerak dan warna.
-
-Bentuk gerak dan warna ini akan mewakili proses yang terjadi pada setiap repository yang terkait. Ini dilakukan via [[Mapping#Arsitektur|Metoda OOP]]. Detilnya bisa disimak pada ''[[Bagan]]'' dan ''[[Diagram]]''.
-
-<table><tr>
-<td>[[66#Pola|<img src=https://user-images.githubusercontent.com/36441664/87292656-521b2e00-c52b-11ea-9102-e7839feda3f7.gif width=250>]]</td>
-<td>[[96#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/82119386-453ac200-97a8-11ea-8dde-3af7628c01ae.gif width=250>]]
-</td>
-</tr></table>
-
-Lah repository nya macem mana lagi itu? 
-
-Repository nya bebas, bisa bikin sendiri atau salin dari program yang ada di GitHub yang penting karakter dari programnya itu sesuai dengan angka yang diterapkan.
-
-Pemilihannya sendiri sebaiknya kita ambil program² yang banyak diminati. Sejauh ini kan repository utama kita adalah 6 + 6 yaitu repository yang disematkan di akun user dan akun organisasi, jadi sisanya yang bebas itu adalah..
-
-; 114 - 6 - 6 = 114 - 12 = 102
-
-Ini persis angka dari tetraktis yang 102. Ingat bahwa angka satu (1) dan dua (2) sudah kita pakai maka sisa nya akan persis genap 10x10 atau 10² = 100, nah itu bebas.
-
-<br>Saat tulisan ini dibuat ada sekitar ''[[100 juta program|https://en.wikipedia.org/wiki/GitHub]]'' di GitHub. Jadi jika tepat memilih maka setiap angka dasar yang 100 ini masing² akan mewakili 1000x1000 yaitu 1 juta program!
-
-Manstaap.<br>
-Terus gimana itu cara milihnya?
-
 ===Workflows===
-
-Solusinya ini muncul karena GitHub yang sortir agar tidak akan hilang bagi generasi berikutnya minimal untuk 10x10x10 atau ''[[1000 tahun kedepan|https://archiveprogram.github.com/]]'' .
-
-Jadi kita bisa memilih program ini dari situ saja karena selain program itu terpilih untuk abadi maka waktu yang diperlukan akan jauh lebih sedikit daripada memilih dari sekian banyak tadi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/88774195-53945980-d1ad-11ea-9987-72b874d1fd64.jpg width=550>|https://github.com/mirumee/saleor/pull/4127]]
-
-Namun bisa jadi walaupun programnya keren tapi tidak cocok dengan angka yang akan kita terapkan. Nah disini apa boleh buat kita cari dari jutaan program lainnya. 
-
-Kita terapkan semua angka dasar dengan karakternya masing² meskipun repository yang terpilih itu seadanya tapi yakinkan bahwa itulah yang paling sesuai dari yang ada.<br>
-
-Kita cari dan lakukan satu persatu sampai semuanya habis diperiksa.
-
-Anda mungkin berpikir saya mengada².<br>
-Tapi kita disini bicara soal Sistem DNA:
-
-Bagaimana dengan sistem reproduksi yang bekerja dengan jutaan unit setiap siklusnya? 
-Bagaimana dengan seleksi satu (1) dari milyaran sperma setiap saat terjadi pembuahan?
-
-[[96#Frame|<img src=https://user-images.githubusercontent.com/36441664/88452109-31859900-ce86-11ea-813a-7efd9aae7d26.jpg>]]
-
-Semua itu ada ''[[Skema#Desain|skemanya]]''..<br>Masalahnya kan cuma satu.
-
-Yaitu kita tidak tahu bagaimana caranya.. Ya kan?<br>
-Kenapa kita tidak cari tahu kepada para DNA itu.. 
 
 ===Otomatisasi===
 
