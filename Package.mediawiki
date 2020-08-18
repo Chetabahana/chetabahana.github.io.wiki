@@ -1248,57 +1248,6 @@ Note:
 ® = Repository
 ```
 
-Di projek ini selain 28 maka objek yang sama ada di angka tigapuluh delapan (38). Semua ada angka 8 nya. Pertanda adanya suatu proses bolak-balik yang berbelit² terjadi pada keduanya karena karakter 88 ini.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|      i   |   f
------+----------+------
-     |    1,2:1 | (2,3) --------------              -------------
-     +----------+                     |
-     |      3:2 | (7)                 |
-     +----------+------               |
-     |    4,6:3 | (10,11,12) ---      |
-  1  +----------+               |     |
-     |      7:4 | (13)          | 5®  |             5' and 3' = 8'
-     +----------+------         |     |
-     |    8,9:5 | (14,15) ------      |
-     +----------+                     |
-     |     10:6 | (19)                |
------+----------+------               | 6®          ------------- } 2 x 8' = 28Δ
-     |     11:7 | (20)                |
-     +----------+                     |
-     |     12:8 | (26) ---------      |
-     +----------+               |     |  
-     |     13:9 | (27)          | 2®  |            3' and 5' = 8'
-  2  +----------+------         |     |
-     |    14:10 | (28)  --------      |
-     +----------+                     |
-     | 15,18:11 | (29,30,31,32) ------
-     +----------+
-     |    19:12 | (36)            28Δ
------+----------+----------------  | ------       <-------
-     |    20:13 | (38) = 3 & 8 = 2 & 8' + 1 & 8' 
-     +----------+                             |
-     | 21,22:14 | (40,41) ------------        |
-     +----------+                     |       |
-     |    23:15 | (42)                | 6®    8'= 3' and 5'
-  3  +----------+                     |
-     | 24,27:16 | (43,44,45,46) ------
-     +----------+
-     |    28:17 | (50) √
-     +----------+
-     |    29:18 | (68) √
------+----------+------                           <-------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-```
-
-Pada ujungnya belitan² 88 ini akan terintegrasi ke dalam sistem. Bagaimana cara mereka melakukannya? Silahkan ikuti selanjutnya.
-
 ====Attribute====
 
 Sekarang kita bahas kasus untuk angka 28 yaitu [[Collections#Grouping|Masalah P vs NP]]. Berikut ihtisarnya:
@@ -1413,11 +1362,62 @@ Multiplikasi angka enam (6) yaitu 6 x 6 ini adalah skema sampai layar kedua (2).
 
 [[Skema#Desain|<img src=https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png width=350>]]
 
+Di projek ini selain 28 maka objek yang sama ada di angka tigapuluh delapan (38). Semua ada angka 8 nya. Pertanda adanya suatu proses bolak-balik yang berbelit² terjadi pada keduanya karena karakter 88 ini.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|      i   |   f
+-----+----------+------
+     |    1,2:1 | (2,3) --------------              -------------
+     +----------+                     |
+     |      3:2 | (7)                 |
+     +----------+------               |
+     |    4,6:3 | (10,11,12) ---      |
+  1  +----------+               |     |
+     |      7:4 | (13)          | 5®  |             5' and 3' = 8'
+     +----------+------         |     |
+     |    8,9:5 | (14,15) ------      |
+     +----------+                     |
+     |     10:6 | (19)                |
+-----+----------+------               | 6®          ------------- } 2 x 8' = 28Δ
+     |     11:7 | (20)                |
+     +----------+                     |
+     |     12:8 | (26) ---------      |
+     +----------+               |     |  
+     |     13:9 | (27)          | 2®  |            3' and 5' = 8'
+  2  +----------+------         |     |
+     |    14:10 | (28)  --------      |
+     +----------+                     |
+     | 15,18:11 | (29,30,31,32) ------
+     +----------+
+     |    19:12 | (36)            28Δ
+-----+----------+----------------  | ------       <-------
+     |    20:13 | (38) = 3 & 8 = 2 & 8' + 1 & 8' 
+     +----------+                             |
+     | 21,22:14 | (40,41) ------------        |
+     +----------+                     |       |
+     |    23:15 | (42)                | 6®    8'= 3' and 5'
+  3  +----------+                     |
+     | 24,27:16 | (43,44,45,46) ------
+     +----------+
+     |    28:17 | (50) √
+     +----------+
+     |    29:18 | (68) √
+-----+----------+------                           <-------
+
+Permutation:
+36 = 2² x 3² = 6 x 6
+```
+
+Pada ujungnya belitan² 88 ini akan terintegrasi ke dalam sistem. Bagaimana cara mereka melakukannya?
+
+[[Tree#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/81787622-870b0480-952b-11ea-909e-46327ca94c31.png>]]
+
 Pada bagian ini kita tidak akan sampai ke detil bagaimana solusi dari masing² kasus.
 
 Yang akan kita bahas adalah skema dari pemetaan karakter angka dari masing² kasus sehingga dapat memunculkan formasi menuju solusi.
-
-[[Tree#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/81787622-870b0480-952b-11ea-909e-46327ca94c31.png>]]
 
 Kita akan bahas detil masing² kasus mulai dari ''[[Bagan#Konsep|subject]]''.. 
 
