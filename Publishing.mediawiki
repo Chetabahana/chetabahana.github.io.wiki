@@ -187,7 +187,7 @@ Angka 139 ini merupakan kunci pertama dari sistem. Angka² kunci jumlahnya enam 
 
 ====Orientasi====
 
-Prosesnya dilakukan dengan mengambil titik tengah (mid zone) dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
+Prosesnya dilakukan dengan mengambil '''titik tengah (mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
 
 ```json
 True Prime Pairs:
@@ -198,7 +198,7 @@ True Prime Pairs:
    +-----+-----+-----+-----+                                                |
 17'|  5  |  3  |  2  | {7} | 17                                         Base Zone
 ---+-----+-----+-----+-----+                                                |
-13'|  6  |  6  | 12 (M dan F) ----> Δ                                       |
+13'|  6  |  6  | 12 (M dan F) <--- Δ (Input)                                |
    +-----+-----+-----+                                                -----------
 11'|  3  |  3  |  5  | 11 <----------- Mid Zone                             |
 ---+-----+-----+-----+-----+                                                |
@@ -206,7 +206,7 @@ True Prime Pairs:
 7' +-----+-----+-----+-----+                                                |
    |  5  |  5  | {8} | 18                                                   |
 5' +-----+-----+-----+-----+-----+-----+-----+-----+-----+            -----------
-   |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  | {7} | 43 (C1 dan C2) <----Δ
+   |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  | {7} | 43 (C1 dan C2) ---> Δ
 ---+-----+-----+-----+-----+-----+-----+-----+-----+-----+ ----------------------
    |  1     2     3  |  4     5     6  |  7     8     9  |
             Δ                 Δ                 Δ       
@@ -216,6 +216,8 @@ True Prime Pairs:
 Permutations:
 19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
 ```
+
+Disini kita akan sampai pada formasi input dan output (lihat simbol Δ). Detilnya bisa Anda ikuti pada ulasan tentang ''[[Skema#Desain|Skema]]'' dimana prosesnya akan dilakukan di ''layar-2''.
 
 ==Metode==
 
