@@ -75,19 +75,20 @@ Berdasarkan karaktet dari angka enam (6) yaitu 1 x 2 x 3 = 1 + 2 + 3 = 6 maka bi
 
 <br>[[Mapping#Interaksi|<img src=https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg>]]
 
-* konfigurasi layar-1 akan dipetakan di repository dari angka-1.
-* konfigurasi layar-2 akan dipetakan di repository dari angka-2.
-* konfigurasi layar-3 akan dipetakan di repository dari angka-3.
+Keterangan:
+* ''konfigurasi layar-1 akan dipetakan di repository dari angka-1'',
+* ''konfigurasi layar-2 akan dipetakan di repository dari angka-2'',
+* ''konfigurasi layar-3 akan dipetakan di repository dari angka-3''.
 
 Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi hexagonal dari angka '''''enam (6)''''' seperti yang tampak pada gambar berikut di bawah ini:
 
-[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>]]
-
 ; 114 = 6 x 19 = 6 x (1 + 6 + 6 + 6) = 6 x ((1 + 6) + (6 + 6)) = 6 + (6 x 6) + 6 x (6 + 6)
 
-Sesuai ''[[Program#assessment|assessment]]'' angka² dengan proses yabg terjadi secara alamiah maka untuk projek ini saya ambil basis ''[[Program#model|Proses Rekombinasi]]'' pada Sistem DNA:
+[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>]]
 
-<br>[[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
+<br>Sesuai ''[[Program#assessment|assessment]]'' angka² dengan proses yabg terjadi secara alamiah maka untuk projek ini saya ambil basis ''[[Program#model|Proses Rekombinasi]]'' pada Sistem DNA:
+
+[[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
 
 Dengan [[Publishing#prinsip|prinsip]] yang saya uraikan diatas maka proses ini kemudian dibagi dalam enam (6) tahap pemisahan dan penyatuan kembali dua (2) kromosom.
 
