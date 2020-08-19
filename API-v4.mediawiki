@@ -3,19 +3,7 @@ __TOC__
 https://github.blog/2016-09-14-the-github-graphql-api/<br>
 https://developer.github.com/v4/
 
-==Perubahan==
-
-Alasan tentang perpindahan ke GraphQL adalah bahwa tidak ada standar yang benar-benar cocok dengan persyaratan berikut ini:
-
-* mengidentifikasi cakupan OAuth yang diperlukan untuk setiap titik akhir
-* menjadi lebih pintar tentang bagaimana sumber daya dibuat paginasi
-* menginginkan jaminan keamanan tipe untuk parameter yang disediakan pengguna
-* ingin menghasilkan dokumentasi dari kode kami
-* menghasilkan klien alih-alih memasok tambalan secara manual ke rangkaian Octokit kami
-* mempelajari berbagai spesifikasi API yang dibuat untuk membuatnya lebih mudah
-
 ==Korelasi==
-
 
 [[Implementasi#interaksi|<img src=https://user-images.githubusercontent.com/36441664/72319879-f8988a80-36d2-11ea-9ff1-1143c2b44962.png>]]
 
@@ -50,6 +38,15 @@ Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan)
 
 
 ====Histori====
+
+Alasan tentang perpindahan ke GraphQL adalah bahwa tidak ada standar yang benar-benar cocok dengan persyaratan berikut ini:
+
+* mengidentifikasi cakupan OAuth yang diperlukan untuk setiap titik akhir
+* menjadi lebih pintar tentang bagaimana sumber daya dibuat paginasi
+* menginginkan jaminan keamanan tipe untuk parameter yang disediakan pengguna
+* ingin menghasilkan dokumentasi dari kode kami
+* menghasilkan klien alih-alih memasok tambalan secara manual ke rangkaian Octokit kami
+* mempelajari berbagai spesifikasi API yang dibuat untuk membuatnya lebih mudah
 
 [[https://user-images.githubusercontent.com/36441664/83331801-692af700-a2c2-11ea-8586-d98aab036c11.jpg]]
 
