@@ -140,9 +140,14 @@ Untuk menerapkan sifat²nya maka kita ambil angka 7, 13, dan 19 yang menjadi bat
 
 [[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
+Dengan demikian proses pertama yang akan kita lakukan adalah membagi kedalam tujuh (7) bagian dimana kita akan sampai ke pembagian 3+4 kolom yang masing² dibahas secara terpisah:
+
+* Konfigurasi tiga (3) kolom dibahas  di ''[[API v3]]'',
+* Konfigurasi empat (4) kolom dibahas di ''[[API v4]]''.
+
 ====Operasi====
 
-Angka 139 ini merupakan kunci pertama dari sistem sebagai alokasi "true prime pairs" kedalam tujuh (7) bagian terdiri dari 3+4 kolom dengan formasi (48,48,43) seperti berikut ini:
+Alokasi enam (6) angka "true prime pairs" kedalam tujuh (7) bagian ini akan bergeser dari formasi simetris (36,36) ke bentuk tiga (3) formasi yaitu (48,48,43) seperti berikut ini:
 
 ```json
 True Prime Pairs:
@@ -177,6 +182,8 @@ Permutation:
 139 = (102 + 66) - 29
 139 = 168 - 29
 ```
+
+Angka 139 ini merupakan kunci pertama dari sistem. Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk.
 
 ====Orientasi====
 
