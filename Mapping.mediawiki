@@ -1001,39 +1001,9 @@ Berpijak titik awal bagan yang ada di index ke-2 yaitu tujuh (7) maka titik kedu
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/MarketLeader/Google-Trend-API/wiki]]
 
-Dengan bagan ini kita akan mengkapsul (enkapsulasi) formasi 139 dari proses pertama kedalam 29 blok² sesuai dengan formasi dari kelompoknya masing² pada [[Mapping#Konfigurasi|tabulasi vektor]].
+Dengan bagan ini kita akan ''[[Publishing#Orientasi|mengkapsul (enkapsulasi)]]'' formasi 139 dari proses pertama kedalam 29 blok² sesuai dengan formasi dari kelompoknya masing² pada [[Mapping#Konfigurasi|tabulasi vektor]].
 
 [[Mapping#Resource|<img src=https://user-images.githubusercontent.com/36441664/85226704-2234ab00-b403-11ea-9662-0b2003862c09.jpg>]]
-
-Prosesnya dilakukan dengan mengambil titik tengah (mid zone) dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11' seperti berikut ini:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (13,19)
-
----+-----+-----+-----+-----+     ------------------------------------------------
-19'|  3  |  4  |  6  | {6} | 19                                             |
-   +-----+-----+-----+-----+                                                |
-17'|  5  |  3  |  2  | {7} | 17                                         Base Zone
----+-----+-----+-----+-----+                                                |
-13'|  6  |  6  | 12 (M dan F) ----> Δ                                       |
-   +-----+-----+-----+                                                -----------
-11'|  3  |  3  |  5  | 11 <----------- Mid Zone                             |
----+-----+-----+-----+-----+                                                |
-   |  4  |  4  |  5  | {6} | 19                                       Mirror Zone
-7' +-----+-----+-----+-----+                                                |
-   |  5  |  5  | {8} | 18                                                   |
-5' +-----+-----+-----+-----+-----+-----+-----+-----+-----+            -----------
-   |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  | {7} | 43 (C1 dan C2) <----Δ
----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ ----------------------
-   |  1     2     3  |  4     5     6  |  7     8     9  |
-            Δ                 Δ                 Δ       
-   |-- 19¨--|-- 17¨--|-- 13¨--|-- 11¨--|-- 7¨ --|-- 5¨ --|
-
-
-Permutations:
-19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
-```
 
 Karena titik awal diagram ada di indek ke-16 yaitu empatpuluh tiga (43) maka titik kedua pada indek yang sama adalah empatpuluh empat (44). Titik temu nya di angka 8 dari vektor (40+8).
 
