@@ -977,45 +977,9 @@ Secara geometris angka tetraktis seratus dua (102) adalah solusi titik singgung 
 
 <br>[[Mapping#Ground|<img src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg width=400>]]
 
-Ini dapat tercapai karena sepuluh (10) node dan tujuh (7) titik sentral hexagonal terintegrasi simetris antara angka 139 dan 248 dimana 48 adalah base pair pada formasi 139.
+Ini dapat tercapai karena sepuluh (10) node dan tujuh (7) titik sentral hexagonal ''[[Publishing#Operasi|terintegrasi simetris]]'' antara angka 139 dan 248 dimana 48 adalah base pair pada formasi 139.
 
 [[Sizing#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=500>]]
-
-Angka 139 ini merupakan kunci pertama dari sistem sebagai alokasi "true prime pairs" kedalam tujuh (7) bagian terdiri dari 4+3 kolom dengan formasi (48,48,43) seperti berikut ini:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (13,19)
-                         |--------------- 139 --------------|
-                         |--- 36---|-12-|----- 48 -----|-43-|
-                         |  1    2    3    4    5    6    7
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5'|  7'| 11'| 13'| 17'| 19 | 17 |{12}| 11 | 19 |{18}|    |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|---------36'-------|---36'---|                     └─>18+5²=11+7+5²=43
-   |                                                      ^
-   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
-
-                         |  1    2    3    4    5    6    7
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  - |  - |  - |  - |  - | 19 | 17 |{12}| 11 | 19 |{18}| 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-                         |----- 48 -----|----- 48 -----| 43 |
-                         |---- 40+8 ----|---- 40+8 ----|35+8|
-                         |--- 6x(5+3)---|--- 6x(5+3)---|6+6+6+5+5+5+5+5
-                         |-- 5' to 3' --|-- 5' to 3' --|3'5'|
-                         |-- Base Zone -|- Mirror Zone |Fork|--> System
-                         |-- Base Replication Pairs ---| ΔΔ |
-
-Permutation:
-139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
-139 = (19,17,12) + (11,19,18) + 43
-139 = (17,12) + (11,19,18) + (43+19)
-139 = (29 + 48 + 62 + 29) - 29
-139 = (77 + 29 + 62) - 29
-139 = (102 + 66) - 29
-139 = 168 - 29
-```
 
 Formasi 48 ini merupakan gabungan vektor 40 dan 8 yang berada di indek-14 dan -16. Skema ini berasal dari pemetaan angka 43 dan 46. Kita akan proses via bagan dan diagram berikut ini:
 
