@@ -45,6 +45,8 @@ Cara pembagian ini kita lakukan dengan mengadopsi ''[[Diagram#model|Metoda OOP (
 
 [[Diagram#model|<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=600>]]  
 
+====Prinsip====
+
 Kita akan bagi dengan mengambil definisi dari mapping (pemetaan) sehingga terurai dalam lingkup semua yang berkaitan dengan kata ''[[hubung|https://www.artikata.com/arti-330190-hubung.html]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85876563-1c263c00-b800-11ea-8c7c-041324ca2e0c.png width=650>|https://www.artikata.com/arti-330190-hubung.html]]
@@ -52,8 +54,6 @@ Kita akan bagi dengan mengambil definisi dari mapping (pemetaan) sehingga terura
 Entah kebetulan atau tidak penguraian ini terdiri dari satu (1) subjek sebagai sentral dengan enam (6) cabang sehingga identik dengan ''[[Bagan#index|Bagan Hexagonal Terpusat]]''.
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>]]
-
-====Prinsip====
 
 Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi sub² bagian.
 
@@ -86,13 +86,15 @@ Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi hexagonal d
 
 [[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>]]
 
-<br>Sesuai ''[[Program#assessment|assessment]]'' angka² dengan proses yabg terjadi secara alamiah maka untuk projek ini saya ambil basis ''[[Program#model|Proses Rekombinasi]]'' pada Sistem DNA:
+===Object===
+
+Sesuai ''[[Program#assessment|assessment]]'' angka² dengan proses yabg terjadi secara alamiah maka untuk projek ini saya ambil basis ''[[Program#model|Proses Rekombinasi]]'' pada Sistem DNA:
 
 [[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/87265280-9b985880-c4ec-11ea-8af1-403fe5648fc5.gif>]]
 
 Dengan [[Publishing#prinsip|prinsip]] yang saya uraikan diatas maka proses ini kemudian dibagi dalam enam (6) tahap pemisahan dan penyatuan kembali dua (2) kromosom.
 
-===Object===
+====Operasi====
 
 Tiap DNA memiliki skema yang disebut ''[[Primes DNA|https://www.bbc.com/news/health-50125843]]''. Dengan dasar itu proses Rekombinasi ini dibagi berdasarkan bilangan² prima yang mengikuti konfigurasi angka enam (6) seperti ini:
 
@@ -118,13 +120,15 @@ layer|  i  |   f
 -----+-----+-----
 ```
 
-====Operasi====
-
 Distribusi ini memiliki hubungan simetris secara bilateral dengan format (36,36) berikut kesamaan sifat. Mereka merupakan tiga (3) pasang bilangan prima dengan selisih dua (2):
 
 [[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/81159161-e65c9800-8fb2-11ea-9a12-ab10852f7ceb.png width=168>]]
 
-Mereka ini saya sebut sebagai ''[[Program#konsep|true prime pairs]]''. Untuk menerapkan sifat²nya maka kita ambil angka 7, 13, dan 19 yang menjadi batas dari tiap layar sebagai patokan:
+Mereka ini saya sebut sebagai ''[[Program#konsep|true prime pairs]]''. 
+
+Untuk menerapkan sifat²nya maka kita ambil angka 7, 13, dan 19 yang menjadi batas dari tiap layar sebagai patokan:
+
+; 7 x 13 x 19 = 1729
 
 [[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
 
