@@ -180,6 +180,36 @@ Permutation:
 
 ====Orientasi====
 
+Prosesnya dilakukan dengan mengambil titik tengah (mid zone) dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (13,19)
+
+---+-----+-----+-----+-----+     ------------------------------------------------
+19'|  3  |  4  |  6  | {6} | 19                                             |
+   +-----+-----+-----+-----+                                                |
+17'|  5  |  3  |  2  | {7} | 17                                         Base Zone
+---+-----+-----+-----+-----+                                                |
+13'|  6  |  6  | 12 (M dan F) ----> Δ                                       |
+   +-----+-----+-----+                                                -----------
+11'|  3  |  3  |  5  | 11 <----------- Mid Zone                             |
+---+-----+-----+-----+-----+                                                |
+   |  4  |  4  |  5  | {6} | 19                                       Mirror Zone
+7' +-----+-----+-----+-----+                                                |
+   |  5  |  5  | {8} | 18                                                   |
+5' +-----+-----+-----+-----+-----+-----+-----+-----+-----+            -----------
+   |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  | {7} | 43 (C1 dan C2) <----Δ
+---+-----+-----+-----+-----+-----+-----+-----+-----+-----+ ----------------------
+   |  1     2     3  |  4     5     6  |  7     8     9  |
+            Δ                 Δ                 Δ       
+   |-- 19¨--|-- 17¨--|-- 13¨--|-- 11¨--|-- 7¨ --|-- 5¨ --|
+
+
+Permutations:
+19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
+```
+
 ==Metode==
 
 Selanjutnya kita bahas bagaimana metode ini diterapkan di '''''[[layar-2|https://github.com/MarketLeader/marketleader.github.io/wiki]]''''' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek. 
