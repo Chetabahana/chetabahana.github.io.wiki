@@ -96,6 +96,8 @@ Dengan [[Publishing#prinsip|prinsip]] yang saya uraikan diatas maka proses ini k
 
 Tiap DNA memiliki skema yang disebut ''[[Primes DNA|https://www.bbc.com/news/health-50125843]]''. Dengan dasar itu proses Rekombinasi ini dibagi berdasarkan bilangan² prima yang mengikuti konfigurasi angka enam (6) seperti ini:
 
+; 5 + 7 + 11 + 13 = 17 + 19 = 36
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -105,13 +107,13 @@ layer|  i  |   f
      |  1  | 5
   1  +-----+
      |  2  | 7
------+-----+---  } 36 = 5 + 7 + 11 + 13 = 12 + 24
+-----+-----+---  } 36
      |  3  | 11
   2  +-----+
      |  4  | 13
 -----+-----+------
      |  5  | 17
-  3  +-----+     } 36 = 17 + 19
+  3  +-----+     } 36
      |  6  | 19
 -----+-----+-----
 ```
