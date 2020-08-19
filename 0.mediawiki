@@ -173,11 +173,13 @@ Jika dia lanjut sujud maka tidak muncul atau menjadi '''''nol (0)''''' pada pola
 
 [[https://user-images.githubusercontent.com/36441664/81160907-e8bff180-8fb4-11ea-99d2-a32870457c11.png]]
 
-Pada projek ini pola transformasi dari angka sembilan (9) ini diproyeksikan baik posisi ketika muncul maupun dalam keadaan tidak muncul. Anda bisa ikuti detilnya pada bahasan tentang ''[[Mapping|eksternal]]''.
+Pada projek ini pola transformasi dari angka sembilan (9) ini diproyeksikan baik posisi ketika muncul maupun dalam keadaan tidak muncul.
+
+Anda bisa ikuti detilnya pada bahasan tentang ''[[Mapping#eksternal|eksternal]]''.
 
 ====Profile====
 
-Pola ini berlaku pada formasi dasar dimana sembilan (9) melakukan transformasi maka pada ''[[Mapping#Penelusuran|ujung pemetaan]]'' dari formasi dasar akan muncul angka 594.
+Pada formasi dasar pola ini akan ada pada arah diagonal dimana saat sembilan (9) melakukan transformasi maka pada ''[[Mapping#Penelusuran|ujung pemetaan]]'' akan muncul angka 594.
 
 ```json
 +-----+-----+-----+-----+-----+-----+-----+-----+
@@ -196,7 +198,7 @@ Pola ini berlaku pada formasi dasar dimana sembilan (9) melakukan transformasi m
   168 |  31   208    90 |  31   208    50 | 943 | 1729
 ```
 
-Dimana selisihnya dengan 786 adalah 192. Angka ini merepresentasikan pemisahan kromosom dengan faktor 50 yaitu ''[[Program#Internal|seratus (100)]]'' ke angka 92 berlanjut ke 46 ke 23 via kelipatan <b><i>1/2</i></b>.
+Selisih 594 dengan 786 adalah 192. Angka ini merepresentasikan pemisahan kromosom dengan faktor 50 yaitu ''[[Program#Internal|seratus (100)]]'' ke angka 92 berlanjut ke 46 ke 23 via kelipatan <b><i>1/2</i></b>.
 
 ; XX + XY = 92 = 46 + 46 = (23,23) + (23,23)
 
