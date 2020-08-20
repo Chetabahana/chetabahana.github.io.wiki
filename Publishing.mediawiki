@@ -259,6 +259,15 @@ Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok²
 
 [[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
 
+Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9). Detilnya dibahas di ulasan tentang ''[[Optimasi]]'' secara berurut seperti ini:
+
+# Konfigurasi '''baris ke-3: dua (2) blok''' dibahas  di ''[[Form]]'',
+# Konfigurasi '''baris ke-5: empat (4) blok''' dibahas  di ''[[Plugin]]'',
+# Konfigurasi '''baris ke-2: empat (4) blok''' dibahas  di ''[[Redirect]]'',
+# Konfigurasi '''baris ke-6: tiga (3) blok''' dibahas  di ''[[Sub Modul]]'',
+# Konfigurasi '''baris ke-1: empat (4) blok''' dibahas  di ''[[Situs GitHub]]'',
+# Konfigurasi '''baris ke-7: sembilan (9) kolom''' dibahas  di ''[[Jekyll/Liquid]]'',
+
 Prosesnya dilakukan dengan mengambil '''titik tengah (mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
 
 ```json
@@ -289,14 +298,7 @@ Permutations:
 19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
 ```
 
-Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dan menyisakan kesenjangan di Mid Zone (Mass Gap). Detilnya dibahas di ulasan tentang ''[[Optimasi]]'' secara berurut seperti ini:
-
-# Konfigurasi '''baris ke-3: dua (2) blok''' dibahas  di ''[[Form]]'',
-# Konfigurasi '''baris ke-5: empat (4) blok''' dibahas  di ''[[Plugin]]'',
-# Konfigurasi '''baris ke-2: empat (4) blok''' dibahas  di ''[[Redirect]]'',
-# Konfigurasi '''baris ke-6: tiga (3) blok''' dibahas  di ''[[Sub Modul]]'',
-# Konfigurasi '''baris ke-1: empat (4) blok''' dibahas  di ''[[Situs GitHub]]'',
-# Konfigurasi '''baris ke-7: sembilan (9) kolom''' dibahas  di ''[[Jekyll/Liquid]]'',
+Pergeseran ini akan menyisakan kesenjangan di Mid Zone (Mass Gap) sehingga menyediakan ruang bagi sistem untuk memulai proses encapsulasi 
 
 ====Antarmuka====
 Jadi ada empat (4) jenis proses yang diwakili angka² tersebut (2, 3, 4, 9).
