@@ -161,6 +161,27 @@ Dengan Abstraction, suatu sistem yang kompleks dapat dipandang sebagai kumpulan 
 
 ====Komposisi====
 
+```json
+
+id: 6
+
+---+-----+-----
+ 1 | 1   | 73
+---+-----+-----
+ 2 | 74  | 94
+---+-----+-----
+ 3 | 95  | 113
+---+-----+-----
+ 4 | 114 | 121
+---+-----+-----
+ 5 | 122 | 135
+---+-----+-----
+ 6 | 136 | 156
+---+-----+-----
+ 7 | 157 | 165
+---+-----+-----
+```
+
 Encapsulation merupakan suatu mekanisme untuk menyembunyikan atau memproteksi suatu proses dari kemungkinan interferensi atau penyalahgunaan dari luar sistem dan sekaligus menyederhanakan penggunaan sistem tersebut.
 
 # Istilah enkapsulasi sebenarnya adalah kombinasi data dan fungsionalitas dalam sebuah unit tunggal sebagai bentuk untuk menyembunyikan detail informasi.
