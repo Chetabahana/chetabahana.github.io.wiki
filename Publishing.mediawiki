@@ -257,11 +257,7 @@ Kemudian kita proses sehingga kita dapat analisa sampai dimana akurasi dari solu
 
 [[https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png]]
 
-Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan loncat baris dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
-
-[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
-
-Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9) seperti ini:
+Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat baris seperti ini:
 
 # Konfigurasi '''baris ke-3: dua (2) blok''' dibahas  di ''[[Form]]'',
 # Konfigurasi '''baris ke-5: empat (4) blok''' dibahas  di ''[[Plugin]]'',
@@ -269,6 +265,10 @@ Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9) seperti ini:
 # Konfigurasi '''baris ke-6: tiga (3) blok''' dibahas  di ''[[Sub Modul]]'',
 # Konfigurasi '''baris ke-1: empat (4) blok''' dibahas  di ''[[Situs GitHub]]'',
 # Konfigurasi '''baris ke-7: sembilan (9) kolom''' dibahas  di ''[[Jekyll/Liquid]]'',
+
+Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
+
+<br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
 
 Prosesnya dilakukan dengan mengambil area sentral '''(mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
 
