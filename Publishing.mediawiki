@@ -81,8 +81,6 @@ Sistem pemetaan ini dapat diintegrasikan seluruhnya dengan mengadopsi metoda dar
 
 ''<blockquote>The definite key to identify whether you use our concept is when there '''a kind''' of development item lies a unified assignment in hexagonal form by '''six (6) corresponding''' sets while each sets pick a combination of '''six (6) routes''' with a pairing of '''six (6) to six (6) of all channels'''.</blockquote>''
 
-===Object===
-
 Berdasarkan karakter dari angka enam (6) yaitu 1 x 2 x 3 = 1 + 2 + 3 = 6 maka bilangan yang ada masing² kita bagi secara pasangan maka hasilnya akan terbentuk '''''tiga (3) layar''''':
 
 <br>[[Mapping#Interaksi|<img src=https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg>]]
@@ -92,6 +90,8 @@ Keterangan:
 * ''Konfigurasi [[Publishing#Metode|layar-2]] akan dipetakan di repository dari angka-2: [[Pola Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'',
 * ''Konfigurasi [[Publishing#Integrasi|layar-3]] akan dipetakan di repository dari angka-3: [[Bagan Kerja|https://github.com/MarketLeader/bagan/wiki]]''.
 
+===Object===
+
 Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi hexagonal dari angka '''''enam (6)''''' seperti yang tampak pada gambar berikut di bawah ini:
 
 ; 114 = 6 x 19 = 6 x (1 + 6 + 6 + 6) = 6 x ((1 + 6) + (6 + 6)) = 6 + (6 x 6) + 6 x (6 + 6)
@@ -100,17 +100,15 @@ Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi hexagonal d
 
 <br>Pada tiap layar akan dipetakan 6 x 6 atau '''36''' angka jadi akan ada 3 x 36 atau ''108 angka''.
 
-Untuk itu kita akan alokasikan sebanyak 108 objek ini pada salah satu angka yang berlaku [[Publishing#Prinsip|sebagai subjek]] plus satu (1) objek bagi dia sendiri sehingga totalnya ''109 objek''.
+Untuk itu kita akan alokasikan sebanyak 108 objek ini pada salah satu angka yang berlaku [[Publishing#Prinsip|sebagai subjek]] plus satu (1) objek bagi dia sendiri sehingga totalnya ''109 objek''. Anda bisa ikuti detilnya mulai dari penerapan ''[[Package#Track|angka subjek]]''.
 
 Angka penghubung yang berlaku sebagai subjek seperti ini akan ada enam (6) juga yaitu dengan format 1, 2 dan 3 secara berurut di tiap layar maka semuanya itu ada 108 + 6 atau '''''[[Skema#Implementasi|114 angka]]'''''.
-
-Anda bisa ikuti detilnya mulai dari penerapan ''[[Package#Track|angka subjek]]''.
-
-====Operasi====
 
 Alokasi 36 angka ini dilakukan dengan menggunakan sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai ''bilangan prima kembar'' yaitu bilangan prima dengan selisih dua (2):
 
 [[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>]]
+
+====Operasi====
 
 Distribusi bilangan² ini memiliki hubungan simetris bilateral dengan format '''(36,36)''' berikut keistimewaan sifat masing² karenanya mereka ini saya sebut sebagai ''[[Program#konsep|true prime pairs]]''.
 
