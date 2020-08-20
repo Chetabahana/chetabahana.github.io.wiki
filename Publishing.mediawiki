@@ -71,6 +71,8 @@ Entah kebetulan atau tidak penguraian ini terdiri dari '''''satu (1) subjek seba
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>]]
 
+====Subject====
+
 Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi sub² bagian.
 
 [[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
@@ -79,7 +81,7 @@ Sistem pemetaan ini dapat diintegrasikan seluruhnya dengan mengadopsi metoda dar
 
 ''<blockquote>The definite key to identify whether you use our concept is when there '''a kind''' of development item lies a unified assignment in hexagonal form by '''six (6) corresponding''' sets while each sets pick a combination of '''six (6) routes''' with a pairing of '''six (6) to six (6) of all channels'''.</blockquote>''
 
-====Subject====
+===Object===
 
 Berdasarkan karakter dari angka enam (6) yaitu 1 x 2 x 3 = 1 + 2 + 3 = 6 maka bilangan yang ada masing² kita bagi secara pasangan maka hasilnya akan terbentuk '''''tiga (3) layar''''':
 
@@ -104,7 +106,7 @@ Angka penghubung yang berlaku sebagai subjek seperti ini akan ada enam (6) juga 
 
 Anda bisa ikuti detilnya mulai dari penerapan ''[[Package#Track|angka subjek]]''.
 
-===Object===
+====Operasi====
 
 ; 5 + 7 + 11 + 13 = 17 + 19 = 36
 
@@ -145,7 +147,7 @@ Dengan demikian langkah awal yang akan kita lakukan adalah membagi kedalam tujuh
 * Konfigurasi ''tiga (3) kolom'' dibahas  di ''[[API v3]]'',
 * Konfigurasi ''empat (4) kolom'' dibahas di ''[[API v4]]''.
 
-====Operasi====
+====Orientasi====
 
 Alokasi enam (6) angka "true prime pairs" kedalam tujuh (7) bagian ini akan bergeser dari formasi simetris 72 (36,36) ke 139 dalam bentuk tiga (3) formasi yaitu (48,48,43) seperti berikut ini:
 
@@ -183,39 +185,7 @@ Permutation:
 139 = 168 - 29
 ```
 
-Angka 139 ini merupakan kunci pertama dari sistem. Angka² kunci jumlahnya enam (6) detilnya bisa Anda ikuti pada ulasan tentang ''[[Program#Bagan|Program]]''. Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk.
-
-====Orientasi====
-
-Prosesnya dilakukan dengan mengambil '''titik tengah (mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (13,19)
-
----+-----+-----+-----+-----+     ------------------------------------------------
-19'|  3  |  4  |  6  | {6} | 19                                             |
-   +-----+-----+-----+-----+                                                |
-17'|  5  |  3  |  2  | {7} | 17                                         Base Zone
----+-----+-----+-----+-----+                                                |
-13'|  6  |  6  | 12 (M dan F) <--- Δ (Input)                                |
-   +-----+-----+-----+                                                -----------
-11'|  3  |  3  |  5  | 11 <----------- Mid Zone                             |
----+-----+-----+-----+-----+                                                |
-   |  4  |  4  |  5  | {6} | 19                                       Mirror Zone
-7' +-----+-----+-----+-----+                                                |
-   |  5  |  5  | {8} | 18                                                   |
-5' +-----+-----+-----+-----+-----+-----+-----+-----+-----+            -----------
-   |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  | {7} | 43 (C1 dan C2) ---> Δ
----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ ----------------------
-   |  1     2     3  |  4     5     6  |  7     8     9  |
-            Δ                 Δ                 Δ       
-   |-- 19¨--|-- 17¨--|-- 13¨--|-- 11¨--|-- 7¨ --|-- 5¨ --|
-
-
-Permutations:
-19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
-```
+Angka 139 ini merupakan kunci pertama dari sistem. Angka² kunci jumlahnya enam (6) detilnya bisa Anda ikuti pada ulasan tentang ''[[Program#Bagan|Program]]''.
 
 Disini kita akan sampai pada formasi input dan output (lihat simbol Δ). Detilnya bisa Anda ikuti pada ulasan tentang ''[[Skema#Desain|Skema]]'' dimana prosesnya akan dilakukan di '''layar-2'''.
 
@@ -284,6 +254,38 @@ Kemudian kita proses sehingga kita dapat analisa sampai dimana akurasi dari solu
 Setelah itu kita lakukan proses query result pada input output tadi, disini kita siapkan data yang terkait dengan kasus yang kita tuju. 
 
 [[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
+
+Prosesnya dilakukan dengan mengambil '''titik tengah (mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (13,19)
+
+---+-----+-----+-----+-----+     ------------------------------------------------
+19'|  3  |  4  |  6  | {6} | 19                                             |
+   +-----+-----+-----+-----+                                                |
+17'|  5  |  3  |  2  | {7} | 17                                         Base Zone
+---+-----+-----+-----+-----+                                                |
+13'|  6  |  6  | 12 (M dan F) <--- Δ (Input)                                |
+   +-----+-----+-----+                                                -----------
+11'|  3  |  3  |  5  | 11 <----------- Mid Zone                             |
+---+-----+-----+-----+-----+                                                |
+   |  4  |  4  |  5  | {6} | 19                                       Mirror Zone
+7' +-----+-----+-----+-----+                                                |
+   |  5  |  5  | {8} | 18                                                   |
+5' +-----+-----+-----+-----+-----+-----+-----+-----+-----+            -----------
+   |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  | {7} | 43 (C1 dan C2) ---> Δ
+---+-----+-----+-----+-----+-----+-----+-----+-----+-----+ ----------------------
+   |  1     2     3  |  4     5     6  |  7     8     9  |
+            Δ                 Δ                 Δ       
+   |-- 19¨--|-- 17¨--|-- 13¨--|-- 11¨--|-- 7¨ --|-- 5¨ --|
+
+
+Permutations:
+19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
+```
+
+Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk.
 
 ====Antarmuka====
 
