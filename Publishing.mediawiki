@@ -108,6 +108,12 @@ Anda bisa ikuti detilnya mulai dari penerapan ''[[Package#Track|angka subjek]]''
 
 ====Operasi====
 
+Mereka merupakan tiga (3) pasang bilangan prima dengan selisih dua (2):
+
+[[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>]]
+
+Mereka ini saya sebut sebagai ''[[Program#konsep|true prime pairs]]''. Distribusi ini memiliki hubungan simetris secara bilateral dengan format (36,36) berikut kesamaan sifat.
+
 ; 5 + 7 + 11 + 13 = 17 + 19 = 36
 
 ```json
@@ -129,12 +135,6 @@ layer|  i  |   f
      |  6  | 19
 -----+-----+-----
 ```
-
-Distribusi ini memiliki hubungan simetris secara bilateral dengan format (36,36) berikut kesamaan sifat. Mereka merupakan tiga (3) pasang bilangan prima dengan selisih dua (2):
-
-[[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/81159161-e65c9800-8fb2-11ea-9a12-ab10852f7ceb.png width=168>]]
-
-Mereka ini saya sebut sebagai ''[[Program#konsep|true prime pairs]]''. 
 
 Detilnya bisa Anda ikuti pada ulasan tentang ''[[Program#Bagan|Program]]'' dimana untuk menerapkan sifat²nya maka kita ambil angka 7, 13, dan 19 yang menjadi batas dari tiap layar sebagai patokan:
 
