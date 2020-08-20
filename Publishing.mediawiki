@@ -191,7 +191,7 @@ Permutation:
 139 = 168 - 29
 ```
 
-Angka ''139'' ini merupakan ''[[Program#Skema|kunci pertama]]'' dari sistem. Padanya ada formasi input dan output (lihat simbol Δ). Prosesnya akan dilakukan di '''layar-2'''. Detilnya dibahas di ''[[Optimasi]]''. 
+Angka ''139'' ini merupakan ''[[Program#Skema|kunci pertama]]'' dari sistem. Padanya ada formasi input dan output (lihat simbol Δ). Prosesnya akan dilakukan di '''layar-2'''.
 
 ==Metode==
 
@@ -289,7 +289,9 @@ Permutations:
 19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
 ```
 
-Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk.
+Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan Mass Gap yaitu loncat baris 3 (13'), 5 (19'), 2 (17'), 4 (11'), 1 (19'), dan 9 (43'). 
+
+Urutan ini akan mengisi blok pada baris² tersebut dengan jumlah blok (2, 4, 4, 3, 4, 9). Detilnya dibahas di ulasan tentang ''[[Optimasi]]''.
 
 ====Antarmuka====
 
