@@ -221,7 +221,7 @@ Disini kita akan sampai pada formasi input dan output (lihat simbol Δ). Detilny
 
 ==Metode==
 
-Selanjutnya kita bahas bagaimana metode ini diterapkan di ''[[layar-2|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek. 
+Selanjutnya kita bahas bagaimana metode ini diterapkan di ''[[layar-2|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' yang diorientasikan untuk mendapatkan optimasi output terhadap input yang kita alokasikan. 
 
 [[https://user-images.githubusercontent.com/36441664/88272826-83ea7c80-cd03-11ea-8bd1-82eee6b5ac98.png]]
 
@@ -335,10 +335,6 @@ Dengan mengambil topik ''[[Home|e-Commerce]]'' selanjutnya setiap objek dari pro
 
 <br>[[Home|<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg>]]
 
-Hasilnya akan berupa ''[[Bagan#Pengembangan|<code>class</code>]]'' baru berdasarkan query. Untuk memudahkan dalam identifikasi semua proses maka kita gabung dalam sebuah diagram. Diagram ini saya sebut Digran Tree. 
-
-[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>]]
-
 Untuk menyederhanakan dalam penamaan pola urutan proses ini maka kita ambil huruf depan dari setiap proses sehingga semuanya ada empat (4) huruf yaitu: 
 
 # huruf <b>I</b> mewakili <i>INPUT</i>, 
@@ -350,15 +346,17 @@ Kita urut sesuai urutannya mulai dari ''I'', kemudian ''Q'', lalu ''R'', dan ber
 
 <br>Entah kebetulan entah tidak, kata ''IQRO'' ini tidak pernah muncul di Dunia Barat. 
 
+Munculnya justeru di Belahan Timur berupa kata yang umum digunakan sebagai istilah dalam proses mengajar anak membaca ''[[0#Form|Huruf Arab]]''. Sehingga arti populernya adalah: ''bacalah''.
+
 [[0#Form|<img src=https://user-images.githubusercontent.com/36441664/90027614-ef13e700-dce2-11ea-90de-a515f4a92868.png>]]
 
-Munculnya justeru di Belahan Timur berupa kata yang umum digunakan sebagai istilah dalam proses mengajar anak membaca ''[[0#Form|Huruf Arab]]''. Sehingga arti populernya adalah: ''bacalah''.
+Langkah berikutnya adalah integrasi dengan objek yang kita sertakan. Anda bisa ikuti detilnya di ulasan tentang ''[[Collections]]'' dimana prosesnya akan dilakukan di '''layar-3'''.
 
 ==Integrasi==
 
 * [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
 
-Langkah berikutnya adalah integrasi dengan objek yang kita sertakan. Anda bisa ikuti detilnya di ulasan tentang ''[[Collections]]'' dimana prosesnya akan dilakukan di '''layar-3'''.
+Selanjutnya kita bahas bagaimana metode ini diterapkan di ''[[layar-3|https://github.com/MarketLeader/skema/wiki]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek. 
 
 <br>[[Skema#Operasi|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
 
@@ -374,9 +372,9 @@ Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seper
 # Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk formasi input (M dan F).
 # [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk formasi output (C1 dan C2).
 
-<br>[[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
+[[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
 
-Formasi ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
+<br>Formasi ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
 
 ===Modulasi===
 
@@ -486,6 +484,10 @@ Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[rea
 </td><td>-</td><td>2</td><td>3</td><td>4</td><td>3</td><td>-</td><td>7,37</td><td>-</td><td rowspan="3">140</td></tr>
 <tr align="center"><td align="left">[[channel|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>20,20,28,28</td><td>-</td><td>4</td><td>4</td><td>7</td><td>9</td><td>-</td><td>7,13,20,28,28</td><td>-</td></tr>
 </table>
+
+Hasilnya akan berupa ''[[Bagan#Pengembangan|<code>class</code>]]'' baru berdasarkan query. Untuk memudahkan dalam identifikasi semua proses maka kita gabung dalam sebuah diagram. Diagram ini saya sebut Digran Tree. 
+
+[[Mapping|<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>]]
 
 ====Implementasi====
 
