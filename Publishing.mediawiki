@@ -85,24 +85,23 @@ Berdasarkan karakter dari angka enam (6) yaitu 1 x 2 x 3 = 1 + 2 + 3 = 6 maka bi
 
 <br>[[Mapping#Interaksi|<img src=https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg>]]
 
-Keterangan:
+Pada tiap layar akan dipetakan 6 x 6 atau '''36''' angka jadi akan ada 3 x 36 atau ''108 angka'':
+
 * ''Konfigurasi [[Publishing#Operasi|layar-1]] akan dipetakan di repository dari angka-1: [[Home|Pratinjau]]'',
 * ''Konfigurasi [[Publishing#Metode|layar-2]] akan dipetakan di repository dari angka-2: [[Pola Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'',
 * ''Konfigurasi [[Publishing#Integrasi|layar-3]] akan dipetakan di repository dari angka-3: [[Bagan Kerja|https://github.com/MarketLeader/bagan/wiki]]''.
 
+Untuk itu kita akan alokasikan sebanyak 108 objek ini pada salah satu angka yang berlaku [[Publishing#Prinsip|sebagai subjek]] plus satu (1) objek bagi dia sendiri sehingga totalnya ''109 objek''. Anda bisa ikuti detilnya mulai dari penerapan ''[[Package#Track|angka subjek]]''.
+
 ===Object===
 
-Karena itu pada proses pemetaannya kita akan berpijak ke konfigurasi hexagonal dari angka '''''enam (6)''''' seperti yang tampak pada gambar berikut di bawah ini:
+Angka penghubung yang berlaku sebagai subjek seperti ini akan ada enam (6) juga yaitu dengan format 1, 2 dan 3 secara berurut di tiap layar maka semuanya itu ada 108 + 6 atau '''''[[Skema#Implementasi|114 angka]]'''''.
 
 ; 114 = 6 x 19 = 6 x (1 + 6 + 6 + 6) = 6 x ((1 + 6) + (6 + 6)) = 6 + (6 x 6) + 6 x (6 + 6)
 
-[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>]]
+Karena itu pada proses pemetaan 36 angka ini kita akan berpijak ke konfigurasi hexagonal dari angka '''''enam (6)''''' seperti yang tampak pada gambar berikut di bawah ini:
 
-<br>Pada tiap layar akan dipetakan 6 x 6 atau '''36''' angka jadi akan ada 3 x 36 atau ''108 angka''.
-
-Untuk itu kita akan alokasikan sebanyak 108 objek ini pada salah satu angka yang berlaku [[Publishing#Prinsip|sebagai subjek]] plus satu (1) objek bagi dia sendiri sehingga totalnya ''109 objek''. Anda bisa ikuti detilnya mulai dari penerapan ''[[Package#Track|angka subjek]]''.
-
-Angka penghubung yang berlaku sebagai subjek seperti ini akan ada enam (6) juga yaitu dengan format 1, 2 dan 3 secara berurut di tiap layar maka semuanya itu ada 108 + 6 atau '''''[[Skema#Implementasi|114 angka]]'''''.
+<br>[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>]]
 
 Alokasi 36 angka ini dilakukan dengan menggunakan sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai ''bilangan prima kembar'' yaitu bilangan prima dengan selisih dua (2):
 
