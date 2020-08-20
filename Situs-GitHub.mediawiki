@@ -1,15 +1,43 @@
-==Arsitektur==
+__TOC__
+
+==Desain==
+===Kelas===
+====Prinsip====
+====Flexible====
+
+===Object===
+====Operasi====
+====Orientasi====
+
+===Metode===
+====Delegasi====
+====Pewarisan====
+
+==Komposisi==
+===Property===
+
+====Antarmuka====
+====Mekanisme====
+
+===Modulasi===
+====Operasional====
+====Pengelolaan====
+
+===Identifikasi===
+
 [[<img src=https://chetabahana.files.wordpress.com/2018/05/situ_github_project_chetabahana.png>|https://chetabahana.github.io/]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69991764-e4f9f000-157a-11ea-8062-36419bc7479f.png width=800>|https://github.com/MarketLeader/Cloud-Site-API/wiki]]
 
-==Skema==
+
 * [[Default Configuration|https://jekyllrb.com/docs/configuration/default/]]
 
 [[<img src=https://chetabahana.files.wordpress.com/2018/06/skema.png>|https://chetabahana.github.io/#chetabahana-skema]]
 
 ```
-===Site===
+
+====Penampilan====
+
 {% for item in site %}
 {{ item }}: {{ site[item]}}
 {% endfor %}
@@ -82,7 +110,9 @@ github: {...}
 description: Halaman Presentasi dari 'Chetabahana Project' berikut Tutorial Situs GitHub dengan Jeckyll
 theme: jekyll-theme-primer
 ```
-===Repos===
+
+====Implementasi====
+
 ```
 {% for item in site.github %}
 {{ item | jsonify }}: {{ site.github[item] | jsonify }}
