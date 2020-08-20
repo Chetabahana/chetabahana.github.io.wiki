@@ -289,18 +289,24 @@ Permutations:
 19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
 ```
 
-Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan Mass Gap yaitu loncat baris 3 (13'), 5 (19), 2 (17'), 4 (11'), 1 (19'), dan 9 (43). 
+Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan loncat baris dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
 
-Detilnya dibahas di ulasan tentang ''[[Optimasi]]''.
+Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dan menyisakan kesenjangan di Mid Zone (Mass Gap). Detilnya dibahas di ulasan tentang ''[[Optimasi]]'' secara berurut seperti ini:
+
+# Konfigurasi '''baris ke-3: dua (2) blok''' dibahas  di ''[[Form]]'',
+# Konfigurasi '''baris ke-5: empat (4) blok''' dibahas  di ''[[Plugin]]'',
+# Konfigurasi '''baris ke-2: empat (4) blok''' dibahas  di ''[[Redirect]]'',
+# Konfigurasi '''baris ke-6: tiga (3) blok''' dibahas  di ''[[Sub Modul]]'',
+# Konfigurasi '''baris ke-1: empat (4) blok''' dibahas  di ''[[Situs GitHub]]'',
+# Konfigurasi '''baris ke-7: sembilan (9) kolom''' dibahas  di ''[[Jekyll/Liquid]]'',
 
 ====Antarmuka====
+Jadi ada empat (4) jenis proses yang diwakili angka² tersebut (2, 3, 4, 9).
 
-Urutan ini akan mengisi blok pada baris² tersebut sejumlah (2, 4, 4, 3, 4, 9). Jadi ada empat (4) jenis proses yang diwakili angka² tersebut (2, 3, 4, 9).
-
-# <b>2: [[Interface#Operasional|input]]</b>: proses menetapkan objek untuk disertakan dalam projek
-# <b>3: [[Interface#Pengelolaan|query]]</b>: proses mengambil data dari konfigurasi sistem bilangan prima
-# <b>4: [[Interface#Penampilan|result]]</b>: proses mengambil grafik hasil pengolahan data dari proses query
-# <b>9: [[Interface#Implementasi|output]]</b>: proses menetapkan solusi atau realisasi kedalam bentuk paket modul
+# <b>Angka 2 ([[Interface#Operasional|input]])</b>: proses menetapkan objek untuk disertakan dalam projek
+# <b>Angka 3 ([[Interface#Pengelolaan|query]])</b>: proses mengambil data dari konfigurasi sistem bilangan prima
+# <b>Angka 4 ([[Interface#Penampilan|result]])</b>: proses mengambil grafik hasil pengolahan data dari proses query
+# <b>Angka 9 ([[Interface#Implementasi|output]])</b>: proses menetapkan solusi atau realisasi kedalam bentuk paket modul
 
 Berikut saya sajikan rangkuman dari keempat proses ini sesuai dengan urutannya. 
 
