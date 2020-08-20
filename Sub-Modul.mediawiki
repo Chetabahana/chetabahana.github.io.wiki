@@ -41,6 +41,26 @@ Dengan hanya melakukan rutin <code>git pull --rebase</code> di tingkat atas akan
 ====Penampilan====
 ====Implementasi====
 
+```json
+
+id: 20
+
+---+-----+-----
+ 1 | 1   | 8
+---+-----+-----
+ 2 | 9   | 47
+---+-----+-----
+ 3 | 48  | 79
+---+-----+-----
+ 4 | 80  | 98
+---+-----+-----
+ 5 | 99  | 114
+---+-----+-----
+ 6 | 115 | 129
+---+-----+-----
+ 7 | 130  | 135
+---+-----+-----
+```
 
 ==''Referensi''==
 * [[Working with submodules|https://github.blog/2016-02-01-working-with-submodules/]]
