@@ -178,6 +178,27 @@ Disinilah benang merah yang saya maksud.
 ''<blockquote>If it is easy to check that a solution to a problem is correct, is it also easy to solve the problem? This is the essence of '''[[Collections#kelompok|the P vs NP question]]'''. Typical of the NP problems is that of the Hamiltonian Path Problem: given N cities to visit, how can one do this without visiting a city twice? If you give me a solution, I can easily check that it is correct. But I cannot so easily find a solution.</blockquote>''
 
 ===Penelusuran===
+```json
+id: 7
+
+---+-----+-----
+ 1 | 1   | 56
+---+-----+-----
+ 2 | 57  | 71
+---+-----+-----
+ 3 | 72  | 85
+---+-----+-----
+ 4 | 86  | 89
+---+-----+-----
+ 5 | 90  | 94
+---+-----+-----
+ 6 | 95  | 102
+---+-----+-----
+ 7 | 103 | 171
+---+-----+-----
+ 8 | 172 | 206
+---+-----+-----
+```
 
 Sekarang pasti Anda bertanya bagaimana menempatkan objeknya ya kan. 
 
