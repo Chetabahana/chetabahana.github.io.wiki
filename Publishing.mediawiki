@@ -47,9 +47,11 @@ Jadi mereka tidak payah menterjemahkan tinggal lihat skema langsung paham.
 
 ===Kelas===
 
+* [[How a simple mix of OOP can sharpen your deep learning prototype|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
+
 Cara pembagian ini kita lakukan dengan mengadopsi ''[[Diagram#model|Metoda OOP (Object Oriented Programming)]]'' yaitu suatu metode pemrograman yang berorientasi kepada objek.
 
-[[Optimasi#Konsep|<img src=https://user-images.githubusercontent.com/36441664/70870922-f5bf5280-1fcb-11ea-88cf-44f7b02a7232.png width=800>]]
+<br>[[Optimasi#Konsep|<img src=https://user-images.githubusercontent.com/36441664/70870922-f5bf5280-1fcb-11ea-88cf-44f7b02a7232.png width=800>]]
 
 Hasil pengamatan saya pembagian object dengan menggunakan metoda ini ternyata dilakukan orang dengan cara yang berbeda² biasanya tergantung program yang sedang mereka bahas. 
 
@@ -481,6 +483,16 @@ Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua 
 
 ====Mekanisme====
 
+Tahap berikutnya adalah mengisi blok dengan urutan dari 114 [[Mapping#Piramida|angka dasar]]. Caranya yaitu kita urutkan dengan mengikuti skema dari 6 unit angka 6 yang melakukan manuver di setiap layar.
+
+; 114 = 42 + 72 = 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6) = 72 + 42 = 114
+
+Dengan begitu data dari posisi 36 terkonversi dalam bentuk siklus tiga (3) layar dengan titik terminasi di angka 3 x 3 atau 9 sehingga secara system akan membentuk formasi ''{3,6,9}''.
+
+'''''3'''29 » 1'''6'''8 » 28'''9''' = '''{3,6,9}'''''
+
+[[Mapping#Piramida|<img src=https://user-images.githubusercontent.com/36441664/81991337-38fd1a80-966b-11ea-9d5b-46b979740134.png>]]
+
 Permutasi ini diperoleh dengan cara menelusuri polarisasi angka pada hexagon modulus 6 berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
 
 <br>[[https://user-images.githubusercontent.com/36441664/83331599-55cb5c00-a2c1-11ea-833e-b14dd79b5f2d.jpg]]
@@ -491,9 +503,46 @@ Secara umum skema ini dapat dijelaskan sebagai berikut:
 * Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
 * Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
 
-Tahap berikutnya adalah mengisi blok dengan urutan dari 114 [[Mapping#Piramida|angka dasar]]. Caranya yaitu kita urutkan dengan mengikuti skema dari 6 unit angka 6 yang melakukan manuver di setiap layar.
+Detilnya sangat panjang jika dibahas sekarang. Kita langsung saja ke formasi akhir berikut ini:
 
-; 114 = 42 + 72 = 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6) = 72 + 42 = 114
+; π(1000) = π(Φ x 618) = 168 = 100 + 68 = (50x2) + (66+2) = 102 + 66
+
+```php
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3 + └── 6  + └── 9 = 18
+
+|------------ 36' --------------|----------------------------36' ----------------------------|
+|     19'     |        17'      |      13'     |      11'     |       7'      |       5'     |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+|---- 102 ----|------ 66 -------|-------- 329 = 7 x 47 -------|- 289 = (8+9)² = 2 & (2³+9²) -|
+|--2x3x(8+9)--|--- 2x3x(2+9) ---|---- (1+2) & (2x9)+(2+9) ----|------ 2 & (8x9)+(8+9) -------|
+|-------- 168 = π(1000) --------|------ 1229 = π(10000) ------|------ π(89²) = 1000 ---------|
+|-------- 168 = π(618xΦ) -------|----- 618 = 1000/Φ = 1000x1000/1618 = 10^6/(2x8)&(2x9) -----|
+
+Note:
+• = 1000 = 10³ (Triple Ten)
+¤ = π(1000) = 168 (Basic Primes)
+Φ = 1000/618 = 1,618 (Golden Ratio) 
+Δ(1,6,18) = 61+28 = 89 (Mersenne Primes) 
+
+Faktors:
+168 = 12x14 = 8x21 = 7x24 = 6x28 = 4x42 = 3x56 = 2x84
+618 = 6x103 = 6x(100+3) = 3x206 = 3x(200+6) = 2x309 = 2x(300+9)
+1+6+8 = π(1x6x8) = π(1x48) = π(2x24) = π(3x16)= π(4x12) = π(6x8)
+
+Permutations:
+168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
+168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
+```
 
 Pada tiga (3) dimensi skema ini membentuk simpul torus pada Sistem DNA. Proyeksi secara dua (2) dimensi akan berupa ikatan hexagon dari satu (1) sentral ke tiga (3) formasi angka enam (6):
 
@@ -508,8 +557,6 @@ Dengan demikian setiap angka berada pada '''Kelompok Polaritas''' dimana pola ''
 ; 19,43,71 = d(19),d(43),d(71) = d(1,7,8)
 
 [[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
-
-* [[How a simple mix of OOP can sharpen your deep learning prototype|https://towardsdatascience.com/how-a-simple-mix-of-object-oriented-programming-can-sharpen-your-deep-learning-prototype-19893bd969bd]]
 
 Berikut ini ''[[Sizing#Dimensi|sebaran polaritas]]'' angka tujuhpuluh satu (71) dari "true prime pairs" untuk keseluruhan layar berupa tabulasi vektor dengan <b><i>[[Skema#Implementasi|duapuluh sembilan (29)]]</i></b> angka² kunci:
 
@@ -664,6 +711,9 @@ Sesuai skema <b><i>[[Program#Skema|7:Primes(142857)]]</i></b> maka 28® ini terb
 ; 77 = 7 & 7 = 14®
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
 ----+-----+-----+-----+-----+     -----------------------------------------------
  786| 1,2 |  2  | 2,3 | 3,4 | {19}                                          |
 ----+-----+-----+-----+-----+                                               |
