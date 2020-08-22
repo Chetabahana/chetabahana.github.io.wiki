@@ -1,37 +1,347 @@
-Selamat datang di [[Home|Wiki]] dari <a href="https://chetabahana.github.io/" target="_blank>Situs Chetabahana</a>.
+<table>
+  <thead>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[wiki|https://github.com/chetabahana/chetabahana.github.io/wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[:arrow_backward:|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]] [[Prev|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]]</th>
+      <th>[[:repeat:|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]] [[Repo|https://github.com/chetabahana/chetabahana.github.io]]</th>
+      <th>[[Next|https://github.com/MarketLeader/Google-Sites-API/wiki]] [[:arrow_forward:|https://github.com/MarketLeader/Google-Sites-API/wiki]]</th>
+      <th>[[Last|https://github.com/MarketLeader/Google-Content-API/wiki]] [[:fast_forward:|https://github.com/MarketLeader/Google-Content-API/wiki]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/Google-AdWords-API/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/MarketLeader/Toko-Chetabahana/wiki]]</th>
+    </tr>
+  </tbody>
+</table>
 
-__TOC__
+Selamat datang di [[Home|Wiki]] dari <a href="https://chetabahana.github.io/" target="_blank>Situs Chetabahana</a>.
 
 =Pratinjau=
 
-Dalam sesi ini Anda akan dibawa untuk mengenal lebih jauh tentang [[Project Chetabahana|https://github.com/MarketLeader]]..
-
-[[Interface|<img src=https://user-images.githubusercontent.com/36441664/72468147-0d7a3880-380f-11ea-80bf-7f0b8d196dc3.png width=700>]]
-
-==Dokumentasi==
-
-Tujuan utama dari dokumentasi ini tidak difokuskan untuk Anda mengenal [[Project Chetabahana|https://github.com/MarketLeader]]. Melainkan untuk pengantar bagi Anda yang berminat untuk masuk ke Dunia Online.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/39117383-03b2a9a4-4711-11e8-9f72-1d1cb7d61634.png width=700>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
-
-[[Project Chetabahana|https://github.com/MarketLeader]] disini hanya sebagai sarana saja sehingga setiap topik bahasan punya bagian di dalam project untuk disimak sebagai bahan studi kasus.
-
-==Topik Bahasan==
+Project ini diperuntukkan utamanya untuk Anda pengguna internet di Indonesia.
 
 Topik yang dibahas akan melingkupi dasar-dasar pengetahuan yang umum dipakai dalam dunia online. Secara umum topik yang dibahas akan meliputi dunia [[e-Commerce|https://id.wikipedia.org/wiki/Perdagangan_elektronik]] atau [[Toko Online|https://id.wikipedia.org/wiki/Belanja_daring]].
 
-[[<img src="https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg">|https://youtu.be/dd__L8Jh2c4]]
-
-Diharapkan dari topik yang dibahas maka bagi Anda yang belum mengetahui seluk beluk yang ada dalam dunia online sedikit banyak akan paham.
-
-==Dunia Internet==
-Project ini diperuntukkan utamanya untuk Anda pengguna internet di Indonesia.
-
-Berbeda dengan kebanyakan project lainnya maka project ini akan ''[[tersaji|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#umum]]'' buat Anda semua tanpa kecuali, baik yang mulai mengenal internet maupun yang sudah pakar sekalipun.
-
-[[Skema|<img src=https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png width=400>]]]
+Berbeda dengan kebanyakan project lainnya maka project ini akan tersaji buat Anda semua tanpa kecuali, baik yang mulai mengenal internet maupun yang sudah pakar sekalipun.
 
 Tidak tertutup kemungkinan bahwa Anda juga punya tujuan yang ingin dicapai namun belum bisa mulai karena terbentur pengetahuan yg belum didapat.
 
+__TOC__
+
+==Desain==
+
+Sebelum kita masuk ke detil ''[[Skema#Desain|pemrograman]]'' berikut ini akan saya uraikan secara umum tentang apa dan bagaimana metoda yang akan dilakukan pada projek ini.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86282634-cf7c9f80-bc09-11ea-9ce3-fa247524b00a.png width=700>|https://chetabahana.github.io/]]
+
+Setelah itu kita akan masuk kedalam bahasan berupa uraian tentang fungsinya kedalam skema, simbol², bentuk² geometri dan ''[[Collections#Destinasi|objek implementasi]]''. 
+
+[[Collections#kelompok|<img src=https://user-images.githubusercontent.com/36441664/84744560-a5a66480-afdd-11ea-87ed-4cdedd1b08fe.jpg width=700>]]
+
+Untuk mempermudah pengembangan program mengikuti model ini maka objek kita bagi dengan cara menempatkannya kedalam objek² yang lebih kecil.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png width=700>|https://github.com/MarketLeader/pusblishing/wiki]]
+
+Berikutnya saya uraikan bagaimana metoda ini diterapkan. Mohon maklum bila dalam uraian terutama bagan dan skema saya gunakan istilah² dalam bahasa Inggris.
+
+[[Publishing#Mekanisme|<img src=https://user-images.githubusercontent.com/36441664/88679880-1b900680-d11a-11ea-9b21-e92f3c667008.png width=400>]]
+
+Alasannya ada kemungkinan orang asing juga menyimak tulisan ini. Orang kita senangnya diuraikan panjang lebar, kalau mereka itu sifatnya "to the point" gak mau bertele².
+
+[[Publishing#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/88682228-a40fa680-d11c-11ea-9698-fc676551a4d6.png width=200>]]
+
+Jadi mereka tidak payah menterjemahkan tinggal lihat skema langsung paham.
+
+===Kelas===
+
+* [[OOPs: Objects & Classes|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/objects-and-classes.html]]
+
+Cara pembagian ini kita lakukan dengan mengadopsi ''[[Diagram#model|Metoda OOP (Object Oriented Programming)]]'' yaitu suatu metode pemrograman yang berorientasi kepada objek.
+
+<br>[[Optimasi#Konsep|<img src=https://user-images.githubusercontent.com/36441664/70870922-f5bf5280-1fcb-11ea-88cf-44f7b02a7232.png width=800>]]
+
+Hasil pengamatan saya pembagian object dengan menggunakan metoda ini ternyata dilakukan orang dengan cara yang berbeda² biasanya tergantung program yang sedang mereka bahas. 
+
+Maka hasilnya pun suka² mereka. Prinsipnya gak nyambung satu sama lain. Karenanya dalam projek ini saya ambil metoda pembagian yang berlanjut yaitu terdiri dari '''enam (6)''' tahap:
+
+[[Diagram#model|<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>]]  
+
+Hasilnya setiap bagian akan berlaku sebagai turunan dari suatu objek yang kita telusuri dimana dia sendiri juga merupakan gabungan beberapa objek yang lebih kecil lagi.
+
+Dengan demikian object terakhir yang membentuk objek itu dapat kita pakai dalam bentuk '''Class''' (Kelas) sehingga prosesnya bisa nyambung secara keseluruhan sistem.
+
+====Prinsip====
+* [[An Introduction to Hexagonal Geometry|https://hexnet.org/content/hexagonal-geometry]]
+
+Kita akan bagi dengan mengambil definisi dari mapping (pemetaan) sehingga terurai dalam lingkup semua yang berkaitan dengan kata ''[[hubung|https://www.artikata.com/arti-330190-hubung.html]]'':
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/85876563-1c263c00-b800-11ea-8c7c-041324ca2e0c.png width=650>|https://www.artikata.com/arti-330190-hubung.html]]
+
+Entah kebetulan atau tidak penguraian ini terdiri dari '''''satu (1) subjek sebagai sentral''''' dengan enam (6) cabang sehingga identik dengan ''[[Bagan#index|Bagan Hexagonal Terpusat]]''.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/83051681-8b313900-a078-11ea-868c-1fbf2ad26406.jpg width=500>]]
+
+====Subject====
+
+Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind mapping|https://thesweetsetup.com/apps/best-mind-mapping-app/]]'' dimana subjek terbagi enam (6) bagian, setiap bagian terbagi lagi menjadi sub² bagian.
+
+[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
+
+Sistem pemetaan ini dapat diintegrasikan seluruhnya dengan mengadopsi metoda dari ''[[eQ19-Maps|https://github.com/eq19/info/wiki/maps#the-license]]'' yang menerapkan ''Lisensi'' untuk mencantumkan kalimat ini:
+
+''<blockquote>The definite key to identify whether you use our concept is when there '''a kind''' of development item lies a unified assignment in hexagonal form by '''six (6) corresponding''' sets while each sets pick a combination of '''six (6) routes''' with a pairing of '''six (6) to six (6) of all channels'''.</blockquote>''
+
+Berdasarkan karakter dari angka enam (6) yaitu 1 x 2 x 3 = 1 + 2 + 3 = 6 maka bilangan yang ada masing² kita bagi secara pasangan maka hasilnya akan terbentuk '''''tiga (3) layar''''':
+
+<br>[[Mapping#Interaksi|<img src=https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg>]]
+
+Pada tiap layar akan dipetakan 6 x 6 atau '''36''' angka jadi akan ada 3 x 36 atau ''108 angka'':
+
+* ''Konfigurasi [[Publishing#Operasi|layar-1]] akan dipetakan di repository dari angka-1: [[Home|Pratinjau]]'',
+* ''Konfigurasi [[Publishing#Metode|layar-2]] akan dipetakan di repository dari angka-2: [[Pola Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'',
+* ''Konfigurasi [[Publishing#Integrasi|layar-3]] akan dipetakan di repository dari angka-3: [[Bagan Kerja|https://github.com/MarketLeader/bagan/wiki]]''.
+
+Secara geometris konfigurasi ini akan berbentuk empat (4) segitiga simetris seperi ini:
+
+<br>[[Program#Proses|<img src=https://user-images.githubusercontent.com/36441664/81161516-df835480-8fb5-11ea-937a-d868e8b4de5a.jpg>]]
+
+Untuk itu kita akan alokasikan sebanyak 108 objek ini pada salah satu angka yang berlaku [[Publishing#Prinsip|sebagai subjek]] plus satu (1) objek bagi dia sendiri sehingga totalnya ''109 objek''. 
+
+Anda bisa ikuti detilnya mulai dari penerapan ''[[Package#Track|angka subjek]]''.
+
+===Object===
+
+Angka penghubung yang berlaku sebagai subjek seperti ini akan ada enam (6) juga yaitu dengan format 1, 2 dan 3 secara berurut di tiap layar maka semuanya itu ada 108 + 6 atau '''''[[Skema#Implementasi|114 angka]]'''''.
+
+; 114 = 6 x 19 = 6 x (1 + 6 + 6 + 6) = 6 x ((1 + 6) + (6 + 6)) = 6 + (6 x 6) + 6 x (6 + 6)
+
+Karena itu pada proses pemetaan 36 angka ini kita akan berpijak ke konfigurasi hexagonal dari angka '''''enam (6)''''' seperti yang tampak pada gambar berikut di bawah ini:
+
+<br>[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>]]
+
+Alokasi 36 angka ini dilakukan dengan menggunakan sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai ''bilangan prima kembar'' yaitu bilangan prima dengan selisih dua (2):
+
+[[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>]]
+
+Distribusi bilangan² ini memiliki hubungan simetris bilateral dengan format '''(36,36)''' berikut keistimewaan sifat masing² sehingga dapat mewakili karakter bilangan² prima secara sistem.
+
+Karenanya mereka ini saya sebut sebagai '''''[[Program#konsep|True Prime Pairs]]'''''.
+
+====Operasi====
+
+Berikut ini saya petakan konfigurasi (36,36) dari ''True Prime Pairs'' ini dalam tiga (3) layar sesuai ulasan tentang [[Publishing#Subject|subjek]] yang sudah dijelaskan sebelumnya.
+
+; 5 + 7 + 11 + 13 = 17 + 19 = 36
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+----- 
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------
+     |  5  | 17
+  3  +-----+     } 36
+     |  6  | 19
+-----+-----+-----
+```
+
+Penerapan kedalam bahasa ''[[Programming#Orientasi|pemrograman]]'' bisa Anda ikuti pada ulasan tentang ''[[Program#Bagan|Program]]''. Dimana kita ambil angka² kunci dari '''1729''' yaitu perkalian dari angka batas per layar (7, 13, 19)
+
+; 7 x 13 x 19 = 1729
+
+[[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
+Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tujuh (7) bagian''' dimana kita akan sampai ke pembagian 3+4 kolom yang masing² dibahas secara terpisah:
+
+* Konfigurasi '''tiga (3) kolom''' dibahas  di ''[[API v3]]'',
+* Konfigurasi '''empat (4) kolom''' dibahas di ''[[API v4]]'',
+* Konfigurasi '''3 versus 4 kolom''' dibahas di ''[[Skema#Implementasi|Skema]]''.
+
+====Orientasi====
+
+==Metode==
+
+Selanjutnya kita bahas bagaimana metode ini diterapkan di ''[[layar-2|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' yang diorientasikan untuk mendapatkan korelasi pada hasil (output) terhadap data (input) yang kita alokasikan. 
+
+[[https://user-images.githubusercontent.com/36441664/88272826-83ea7c80-cd03-11ea-8bd1-82eee6b5ac98.png]]
+
+Solusi yang umum dilakukan pada saat ini adalah dengan memanfaatkan fasilitas komputasi melalui konsep pemrograman. 
+
+Dunia pemrograman yang saat ini dikembangkan hampir semuanya berasal dari dunia Barat. Kita bahas lebih dahulu bagaimana proses pemrograman yang umum dilakukan disitu.
+
+===Property===
+
+Dalam dunia pemrograman Anda bisa cek bahwa istilah² yang digunakan dalam penulisan tidak lepas dari penggunaan dua (2) kata yang berasal dari bahasa Inggris berikut ini:
+
+```java
+input -> output
+```
+
+Sehingga apapun bentuk prosesnya maka yang dilakukan terbagi menjadi ''[[2#pola|dua (2)]]'' kelompok input dan output yaitu proses utama dan proses data. 
+
+[[Programming|<img src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png width=300>]]
+
+====Realisasi====
+
+Namun jika dikembangkan dengan sejumlah objek maka proses dari input ke output ini akan ada proses data baik itu berupa pengambilan maupun pengumpulannya.
+
+[[https://user-images.githubusercontent.com/36441664/88237699-faf32700-cca9-11ea-8b2f-7ef35f758264.jpg]]
+
+Saat pengembangan lebih lanjut maka kedua proses ini perlu dibedakan agar memudahkan dalam pengelolaannya maka kemudian muncul penggunaan dua (2) kata lainnya: 
+
+```java
+query -> result
+```
+
+====Pewarisan====
+
+Untuk itu kita analogikan prosesnya dalam dua (2) arah yang berbeda. Kita gambarkan mengikuti arah target dari masing² proses dimana untuk proses utama secara horizontal sedangkan proses datanya secara vertikal:
+
+```java
+                query
+                  Δ
+                  |
+input <---------- | ----------> output
+                  |
+                  |
+                result
+```
+
+Dengan demikian prosesnya dilakukan tidak dalam satu waktu sehingga saat menggabungkan keduanya dilakukan bukan dalam arah yang sama melainkan dalam dua (2) arah.
+
+[[https://user-images.githubusercontent.com/36441664/88237132-c468dc80-cca8-11ea-9e27-3f4b41ba0cac.png]]
+
+===Delegasi===
+
+Dengan bantuan komputer kita lakukan koneksi ke titik² input dan ouputnya.
+
+[[https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png]]
+
+Kemudian kita proses sehingga kita dapat analisa sampai dimana akurasi dari solusi yang kita siapkan.
+
+[[https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png]]
+
+====Komposisi====
+
+Jadi ada empat (4) jenis proses yang diwakili angka² tersebut (2, 3, 4, 9).
+
+# <b>Angka 2 ([[Publishing#Mekanisme|input]])</b>: proses menetapkan objek untuk disertakan dalam projek
+# <b>Angka 3 ([[Publishing#Pengelolaan|query]])</b>: proses mengambil data dari konfigurasi sistem bilangan prima
+# <b>Angka 4 ([[Publishing#Penampilan|result]])</b>: proses mengambil grafik hasil pengolahan data dari proses query
+# <b>Angka 9 ([[Publishing#Implementasi|output]])</b>: proses menetapkan solusi atau realisasi kedalam bentuk paket modul
+
+Berikut saya sajikan rangkuman dari keempat proses ini sesuai dengan urutannya. 
+
+; Input
+
+Sistem yang kita setel disini adalah ''[[Skema#Orientasi|Sistem DNA]]''.
+
+<br>[[https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png]]
+
+Maka kuncinya disini adalah cara untuk mengatur formasi objek yang kita ambil sedemikian sehingga [[Publishing#Mekanisme|konfigurasinya]] mengikuti sifat dari sistem bilangan² prima
+
+[[Interface#Operasional|<img src=https://user-images.githubusercontent.com/36441664/71581711-14c7f380-2b39-11ea-9f61-8cf3df12a100.png>]]
+
+; Query
+
+Dengan demikian kita akan banyak berurusan dengan property dan data. Utamanya adalah agar objek mengikuti proses alamiah bilangan² prima dari ''Sistem DNA''.
+
+<br>[[Interface#Pengelolaan|<img src=https://user-images.githubusercontent.com/36441664/70564806-6c6ee100-1bc3-11ea-8beb-3843de6ef1c7.jpg>]]
+
+Disini Anda akan saya perkenalkan dengan '''[[Publishing#Pengelolaan|Tabulasi Vektor]]''', yaitu peta kekuatan angka² yang diprentasikan atau diwakili oleh ''duapuluh sembila (29)'' angka. 
+
+[[<img src=https://user-images.githubusercontent.com/5421321/47798207-30aeea00-dd28-11e8-9398-3d8426836a83.png>|https://github.com/MarketLeader/marketleader.github.io/wiki]]
+
+; Result
+
+Karena sistem yang kita setel adalah ''Sistem DNA'' maka sifat bilangan² prima akan berlaku ke semua objek
+yang kita sertakan.
+
+<br>[[Home|<img src=https://user-images.githubusercontent.com/36441664/72468147-0d7a3880-380f-11ea-80bf-7f0b8d196dc3.png>]]
+
+Dengan sifat dan krakter dari angka yang kita terpakan maka turunan² mereka akan mengikuti [[Publishing#Penampilan|pola pengelompokan]] yang kita lakukan sebelumnya.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/83331878-a55e5780-a2c2-11ea-87de-1af329720069.png>]]
+
+; Output
+
+Oleh karenanya maka pola output disetel mengikuti pola query untuk <code>class</code> turunan (bukan pola input untuk <code>class</code> induk). 
+
+[[Interface#Penampilan|<img src=https://user-images.githubusercontent.com/36441664/70690599-915d7400-1ce9-11ea-8f87-f09a9154d4e8.png>]]
+
+Diaini Anda akan saya bawa ke '''[[Publishing#Implementasi|Diagram Pohon]]''' yaitu diagram yang merepresentasikan seluruh status dari semua angka dasar yang kita sudah terapkan.
+
+[[Interface#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>]]
+
+====Antarmuka====
+
+* [[Top 10 tools & extensions to pimp your GraphQL APIs|https://divante.com/blog/top-10-tools-extensions-pimp-graphql-apis/]]
+
+Dengan mengambil topik ''[[Home|e-Commerce]]'' selanjutnya setiap objek dari proses ini kita ''[[Collections#destinasi|terjemahkan]]'' kedalam bentuk program sehingga seluruhnya terkoneksi online dalam format ''[[json|https://chetabahana.github.io/feed.json]]'' atau  ''[[xml|https://chetabahana.github.io/feed.xml]]''.
+
+<br>[[Home|<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg>]]
+
+Untuk menyederhanakan dalam penamaan pola urutan proses ini maka kita ambil huruf depan dari setiap proses sehingga semuanya ada empat (4) huruf yaitu: 
+
+# huruf <b>I</b> mewakili <i>INPUT</i>, 
+# huruf <b>Q</b> mewakili <i>QUERY</i>, 
+# huruf <b>R</b> mewakili <i>RESULT</i>, dan 
+# huruf <b>O</b> mewakili <i>OUTPUT</i>. 
+
+Kita urut sesuai urutannya mulai dari ''I'', kemudian ''Q'', lalu ''R'', dan berujung di huruf ''O'' maka muncul sebuah kata dari empat (4) huruf ini yaitu '''''IQRO'''''. 
+
+<br>Entah kebetulan entah tidak, kata ''IQRO'' ini tidak pernah muncul di Dunia Barat. 
+
+Munculnya justeru di Belahan Timur berupa kata yang umum digunakan sebagai istilah dalam proses mengajar anak membaca ''[[0#Form|Huruf Arab]]''. Sehingga arti populernya adalah: ''bacalah''.
+
+[[0#Form|<img src=https://user-images.githubusercontent.com/36441664/90027614-ef13e700-dce2-11ea-90de-a515f4a92868.png>]]
+
+Berikutnya kita bahas integrasi ''IQRO'' ini dengan objek yang kita sertakan. Anda bisa ikuti detil penyertaannya di ulasan tentang ''[[Collections]]'' dimana prosesnya akan dilakukan di '''layar-3'''.
+
 Untuk itu kita akan mulai dari hal yang paling prinsip terlebih dahulu, yaitu tentang ''[[Dunia Internet]]'' setelah itu kita bahas tentang dunia pemrograman dengan mengenal ''[[Apa itu GitHub]]''. 
 
+Sekian.
+
+
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+
+==''Referensi''==
+
+* [[A practical approach to machine learning|https://github.com/practicalAI/practicalAI]]
+* [[Determination of moment, shear and ductility capacities of spiral columns|https://www.researchgate.net/publication/334472177_Determination_of_moment_shear_and_ductility_capacities_of_spiral_columns_by_intelligent_system]]  
+
+<table>
+  <thead>
+    <tr>
+      <th>[[:arrow_double_up:|https://github.com/chetabahana/chetabahana.github.io/wiki]]</th>
+      <th>[[:arrow_up_small:|https://github.com/MarketLeader/marketleader.github.io/wiki]]</th>
+      <th>[[Home|:rewind:]] [[Home|Intro]]</th>
+      <th>[[:arrow_backward:|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]] [[Prev|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]]</th>
+      <th>[[:repeat:|https://github.com/MarketLeader/Tutorial-HelloWorld/wiki]] [[Repo|https://github.com/chetabahana/chetabahana.github.io]]</th>
+      <th>[[Next|https://github.com/MarketLeader/Google-Sites-API/wiki]] [[:arrow_forward:|https://github.com/MarketLeader/Google-Sites-API/wiki]]</th>
+      <th>[[Last|https://github.com/MarketLeader/Google-Content-API/wiki]] [[:fast_forward:|https://github.com/MarketLeader/Google-Content-API/wiki]]</th>
+      <th>[[:arrow_down_small:|https://github.com/MarketLeader/Google-AdWords-API/wiki]]</th>
+      <th>[[:arrow_double_down:|https://github.com/MarketLeader/Toko-Chetabahana/wiki]]</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>[[<img src="https://avatars1.githubusercontent.com/u/36441664?v=3&s=20" class="avatar">|https://github.com/chetabahana]]</td><td colspan="7">This [[Interface#table-of-contents|wiki]] is courtesy of '''[[Chetabahana Project|https://github.com/MarketLeader]]'''. Find all of them on '''[[Project Map|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'''.</td><td>[[<img src="https://avatars2.githubusercontent.com/u/36441943?v=3&s=20">|https://github.com/MarketLeader]]</td>   
+    </tr>
+  </tbody>
+</table>
