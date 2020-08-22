@@ -160,47 +160,6 @@ Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tu
 
 ====Orientasi====
 
-Alokasi enam (6) angka "true prime pairs" kedalam tujuh (7) bagian ini akan bergeser dari formasi simetris 72 (36,36) ke '''139''' dalam bentuk tiga (3) formasi yaitu ''(48,48,43)'' seperti berikut ini:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (13,19)
-                         |--------------- 139 --------------|
-                         |--- 36---|6+6-|----- 48 -----|-43-|
-                         |  1    2    3    4    5    6    7
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5'|  7'| 11'| 13'| 17'| 19 | 17 |{12}| 11 | 19 |{18}|    |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|---------36'-------|---36'---|      ΔΔ             └─>18+5²=11+7+5²=43
-   |                                                      ^
-   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
-
-                         |  1    2    3    4    5    6    7
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  - |  - |  - |  - |  - | 19 | 17 |{12}| 11 | 19 |{18}| 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-                         |----- 48 -----|----- 48 -----| 43 |
-                         |---- 40+8 ----|---- 40+8 ----|35+8|
-                         |--- 6x(5+3)---|--- 6x(5+3)---|6+6+6+5+5+5+5+5
-                         |-- 5' to 3' --|-- 5' to 3' --|3'5'|
-                         |-- Base Zone -|- Mirror Zone |Fork|--> System
-                         |-- Base Replication Pairs ---| ΔΔ |
-
-Permutation:
-139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
-139 = (19,17,12) + (11,19,18) + 43
-139 = (17,12) + (11,19,18) + (43+19)
-139 = (29 + 48 + 62 + 29) - 29
-139 = (77 + 29 + 62) - 29
-139 = (102 + 66) - 29
-139 = 168 - 29
-```
-
-Angka ''139'' ini merupakan angka ''[[Program#Skema|kunci pertama]]'' dari ''Formasi-1729''. Padanya melekat formasi 6+6=12 dari input dan formasi 18+28=43 dari output (lihat simbol ΔΔ).
-
-''<blockquote>[[139|https://primes.utm.edu/curios/page.php/139.html]] is the smallest prime whose product of digits is a '''prime cube'''. The smallest prime number that is the sum of a perfect number of '''squares'''.</blockquote>
-
-Detilnya dibahas di ulasan tentang ''[[Optimasi]]'' dimana prosesnya akan dilakukan di '''layar-2'''.
 ==Metode==
 
 Selanjutnya kita bahas bagaimana metode ini diterapkan di ''[[layar-2|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' yang diorientasikan untuk mendapatkan korelasi pada hasil (output) terhadap data (input) yang kita alokasikan. 
@@ -262,51 +221,6 @@ Dengan bantuan komputer kita lakukan koneksi ke titik² input dan ouputnya.
 Kemudian kita proses sehingga kita dapat analisa sampai dimana akurasi dari solusi yang kita siapkan.
 
 [[https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png]]
-
-Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat baris seperti ini:
-
-# Konfigurasi '''baris ke-3: dua (2) blok''' dibahas  di ''[[Form]]'',
-# Konfigurasi '''baris ke-5: empat (4) blok''' dibahas  di ''[[Plugin]]'',
-# Konfigurasi '''baris ke-2: empat (4) blok''' dibahas  di ''[[Redirect]]'',
-# Konfigurasi '''baris ke-6: tiga (3) blok''' dibahas  di ''[[Sub Modul]]'',
-# Konfigurasi '''baris ke-1: empat (4) blok''' dibahas  di ''[[Situs GitHub]]'',
-# Konfigurasi '''baris ke-7: sembilan (9) kolom''' dibahas  di ''[[Jekyll/Liquid]]'',
-
-Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
-
-<br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
-
-Prosesnya dilakukan dengan mengambil area sentral '''(mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (13,19)
-
----+-----+-----+-----+-----+     ------------------------------------------------
-19'|  3  |  4  |  6  | {6} | 19                                             |
-   +-----+-----+-----+-----+                                                |
-17'|  5  |  3  |  2  | {7} | 17                                         Base Zone
----+-----+-----+-----+-----+                                                |
-13'|  6  |  6  | 12 (M dan F) <--- Δ (Input)                                |
-   +-----+-----+-----+                                                -----------
-11'|  3  |  3  |  5  | 11 <----------- Mid Zone                             |
----+-----+-----+-----+-----+                                                |
-   |  4  |  4  |  5  | {6} | 19                                       Mirror Zone
-7' +-----+-----+-----+-----+                                                |
-   |  5  |  5  | {8} | 18                                                   |
-5' +-----+-----+-----+-----+-----+-----+-----+-----+-----+            -----------
-   |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  | {7} | 43 (C1 dan C2) ---> Δ
----+-----+-----+-----+-----+-----+-----+-----+-----+-----+ ----------------------
-   |  1     2     3  |  4     5     6  |  7     8     9  |
-            Δ                 Δ                 Δ       
-   |-- 19¨--|-- 17¨--|-- 13¨--|-- 11¨--|-- 7¨ --|-- 5¨ --|
-
-
-Permutations:
-19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
-```
-
-Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di Mid Zone sehingga menyediakan ruang bagi sistem untuk memulai '''proses berulang''' via karakter bilateral dari angka sembilan (9).
 
 ====Komposisi====
 
@@ -409,6 +323,47 @@ Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seper
 
 <br>Formasi ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
 
+Alokasi enam (6) angka "true prime pairs" kedalam tujuh (7) bagian ini akan bergeser dari formasi simetris 72 (36,36) ke '''139''' dalam bentuk tiga (3) formasi yaitu ''(48,48,43)'' seperti berikut ini:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (13,19)
+                         |--------------- 139 --------------|
+                         |--- 36---|6+6-|----- 48 -----|-43-|
+                         |  1    2    3    4    5    6    7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5'|  7'| 11'| 13'| 17'| 19 | 17 |{12}| 11 | 19 |{18}|    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------36'-------|---36'---|      ΔΔ             └─>18+5²=11+7+5²=43
+   |                                                      ^
+   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
+
+                         |  1    2    3    4    5    6    7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  - |  - |  - |  - |  - | 19 | 17 |{12}| 11 | 19 |{18}| 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |----- 48 -----|----- 48 -----| 43 |
+                         |---- 40+8 ----|---- 40+8 ----|35+8|
+                         |--- 6x(5+3)---|--- 6x(5+3)---|6+6+6+5+5+5+5+5
+                         |-- 5' to 3' --|-- 5' to 3' --|3'5'|
+                         |-- Base Zone -|- Mirror Zone |Fork|--> System
+                         |-- Base Replication Pairs ---| ΔΔ |
+
+Permutation:
+139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
+139 = (19,17,12) + (11,19,18) + 43
+139 = (17,12) + (11,19,18) + (43+19)
+139 = (29 + 48 + 62 + 29) - 29
+139 = (77 + 29 + 62) - 29
+139 = (102 + 66) - 29
+139 = 168 - 29
+```
+
+Angka ''139'' ini merupakan angka ''[[Program#Skema|kunci pertama]]'' dari ''Formasi-1729''. Padanya melekat formasi 6+6=12 dari input dan formasi 18+28=43 dari output (lihat simbol ΔΔ).
+
+''<blockquote>[[139|https://primes.utm.edu/curios/page.php/139.html]] is the smallest prime whose product of digits is a '''prime cube'''. The smallest prime number that is the sum of a perfect number of '''squares'''.</blockquote>
+
+Detilnya dibahas di ulasan tentang ''[[Optimasi]]'' dimana prosesnya akan dilakukan di '''layar-2'''.
 ===Modulasi===
 
 Pola pada angka 96 ini adalah berupa pemetaan dalam '''[[19#pola|19]]''' tahapan terdiri dari gabungan hasil skema '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' berikutnya untuk menuju sistem '''''[[Looping|114]]''''' berikut ini:
@@ -501,6 +456,51 @@ Secara umum skema ini dapat dijelaskan sebagai berikut:
 * Angka ''[[1|satu (1)]]'' dan ''[[2|dua (2)]]'' merepresentasikan formasi angka ''[[66#skema|enampuluh enam (66)]]'' dan ''[[Track|formasi-786]]'' yang memiliki angka dasar ''[[12|duabelas (12)]]'' dan ''[[21|duapuluh satu (21)]]''
 * Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
 * Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
+
+Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat baris seperti ini:
+
+# Konfigurasi '''baris ke-3: dua (2) blok''' dibahas  di ''[[Form]]'',
+# Konfigurasi '''baris ke-5: empat (4) blok''' dibahas  di ''[[Plugin]]'',
+# Konfigurasi '''baris ke-2: empat (4) blok''' dibahas  di ''[[Redirect]]'',
+# Konfigurasi '''baris ke-6: tiga (3) blok''' dibahas  di ''[[Sub Modul]]'',
+# Konfigurasi '''baris ke-1: empat (4) blok''' dibahas  di ''[[Situs GitHub]]'',
+# Konfigurasi '''baris ke-7: sembilan (9) kolom''' dibahas  di ''[[Jekyll/Liquid]]'',
+
+Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
+
+<br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
+
+Prosesnya dilakukan dengan mengambil area sentral '''(mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (13,19)
+
+---+-----+-----+-----+-----+     ------------------------------------------------
+19'|  3  |  4  |  6  | {6} | 19                                             |
+   +-----+-----+-----+-----+                                                |
+17'|  5  |  3  |  2  | {7} | 17                                         Base Zone
+---+-----+-----+-----+-----+                                                |
+13'|  6  |  6  | 12 (M dan F) <--- Δ (Input)                                |
+   +-----+-----+-----+                                                -----------
+11'|  3  |  3  |  5  | 11 <----------- Mid Zone                             |
+---+-----+-----+-----+-----+                                                |
+   |  4  |  4  |  5  | {6} | 19                                       Mirror Zone
+7' +-----+-----+-----+-----+                                                |
+   |  5  |  5  | {8} | 18                                                   |
+5' +-----+-----+-----+-----+-----+-----+-----+-----+-----+            -----------
+   |  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  | {7} | 43 (C1 dan C2) ---> Δ
+---+-----+-----+-----+-----+-----+-----+-----+-----+-----+ ----------------------
+   |  1     2     3  |  4     5     6  |  7     8     9  |
+            Δ                 Δ                 Δ       
+   |-- 19¨--|-- 17¨--|-- 13¨--|-- 11¨--|-- 7¨ --|-- 5¨ --|
+
+
+Permutations:
+19 + 17 + 12 + 11 + 19 + 18 + 43 = 139
+```
+
+Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di Mid Zone sehingga menyediakan ruang bagi sistem untuk memulai '''proses berulang''' via karakter bilateral dari angka sembilan (9).
 
 ====Pengelolaan====
 
