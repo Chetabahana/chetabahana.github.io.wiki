@@ -480,17 +480,11 @@ Permutation:
 
 Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua cabang yang ada. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari hasil query.  
 
-[[https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg]]
+[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg width=500>]]
 
 ====Mekanisme====
 
-Dengan begitu data dari posisi 36 terkonversi dalam bentuk siklus tiga (3) layar dengan titik terminasi di angka 3 x 3 atau 9 sehingga secara system akan membentuk ''[[Mapping#Scheme|Formasi {3,6,9}]]''.
-
-[[Mapping#Scheme|<img src=https://user-images.githubusercontent.com/36441664/81991337-38fd1a80-966b-11ea-9d5b-46b979740134.png>]]
-
 Permutasi ini diperoleh dengan cara menelusuri polarisasi angka pada hexagon modulus 6 berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
-
-'''''3'''29 » 1'''6'''8 » 28'''9''' = '''{3,6,9}'''''
 
 [[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/83331599-55cb5c00-a2c1-11ea-833e-b14dd79b5f2d.jpg>]]
 
@@ -499,49 +493,6 @@ Secara umum skema ini dapat dijelaskan sebagai berikut:
 * Angka ''[[1|satu (1)]]'' dan ''[[2|dua (2)]]'' merepresentasikan formasi angka ''[[66#skema|enampuluh enam (66)]]'' dan ''[[Track|formasi-786]]'' yang memiliki angka dasar ''[[12|duabelas (12)]]'' dan ''[[21|duapuluh satu (21)]]''
 * Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
 * Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
-
-Detilnya sangat panjang jika dibahas sekarang. Kita langsung saja ke formasi akhir berikut ini:
-
-; π(1000) = π(Φ x 618) = 168 = 100 + 68 = (50x2) + (66+2) = 102 + 66
-
-```php
-Modulus:
- 30  «   60  »  90
- |       |       |
-3:29 « 1:6:8 » 28:9
-└── 3 + └── 6  + └── 9 = 18
-
-|------------ 36' --------------|----------------------------36' ----------------------------|
-|     19'     |        17'      |      13'     |      11'     |       7'      |       5'     |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
-
-|---- 102 ----|------ 66 -------|-------- 329 = 7 x 47 -------|- 289 = (8+9)² = 2 & (2³+9²) -|
-|--2x3x(8+9)--|--- 2x3x(2+9) ---|---- (1+2) & (2x9)+(2+9) ----|------ 2 & (8x9)+(8+9) -------|
-|-------- 168 = π(1000) --------|------ 1229 = π(10000) ------|------ π(89²) = 1000 ---------|
-|-------- 168 = π(618xΦ) -------|----- 618 = 1000/Φ = 1000x1000/1618 = 10^6/(2x8)&(2x9) -----|
-
-Note:
-• = 1000 = 10³ (Triple Ten)
-¤ = π(1000) = 168 (Basic Primes)
-Φ = 1000/618 = 1,618 (Golden Ratio) 
-Δ(1,6,18) = 61+28 = 89 (Mersenne Primes) 
-
-Faktors:
-168 = 12x14 = 8x21 = 7x24 = 6x28 = 4x42 = 3x56 = 2x84
-618 = 6x103 = 6x(100+3) = 3x206 = 3x(200+6) = 2x309 = 2x(300+9)
-1+6+8 = π(1x6x8) = π(1x48) = π(2x24) = π(3x16)= π(4x12) = π(6x8)
-
-Permutations:
-168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
-168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
-```
-
-Pada tiga (3) dimensi skema ini membentuk simpul torus pada Sistem DNA. Proyeksi secara dua (2) dimensi akan berupa ikatan hexagon dari satu (1) sentral ke tiga (3) formasi angka enam (6):
 
 ====Pengelolaan====
 
@@ -843,6 +794,12 @@ Untuk mencapai akurasi Anda akan lihat jika susunan halaman² mengalami banyak r
 
 ====Implementasi====
 
+Dengan begitu data dari posisi 36 terkonversi dalam bentuk siklus tiga (3) layar dengan titik terminasi di angka 3 x 3 atau 9 sehingga secara system akan membentuk ''[[Mapping#Scheme|Formasi {3,6,9}]]''.
+
+'''''3'''29 » 1'''6'''8 » 28'''9''' = '''{3,6,9}'''''
+
+[[Mapping#Scheme|<img src=https://user-images.githubusercontent.com/36441664/81991337-38fd1a80-966b-11ea-9d5b-46b979740134.png>]]
+
 Hasilnya akan berupa ''[[Bagan#Pengembangan|<code>class</code>]]'' baru berdasarkan query dengan perspektif berorientasi objek dari berbagai jenis aplikasi sebesar apa pun yang Anda kembangkan. 
 
 [[https://user-images.githubusercontent.com/36441664/83331567-3c2a1480-a2c1-11ea-9e12-9ed8cde9ea03.png]]
@@ -850,6 +807,47 @@ Hasilnya akan berupa ''[[Bagan#Pengembangan|<code>class</code>]]'' baru berdasar
 Setiap jenis objek berbeda berasal dari kelas tertentu dari berbagai kata kunci. Anda akan melihat bahwa kata kunci ini digunakan untuk referensi contoh itu sendiri.
 
 [[https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png]]
+
+Detilnya sangat panjang jika dibahas sekarang. Kita langsung saja ke formasi akhir berikut ini:
+
+; π(1000) = π(Φ x 618) = 168 = 100 + 68 = (50x2) + (66+2) = 102 + 66
+
+```php
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3 + └── 6  + └── 9 = 18
+
+|------------ 36' --------------|----------------------------36' ----------------------------|
+|     19'     |        17'      |      13'     |      11'     |       7'      |       5'     |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+|---- 102 ----|------ 66 -------|-------- 329 = 7 x 47 -------|- 289 = (8+9)² = 2 & (2³+9²) -|
+|--2x3x(8+9)--|--- 2x3x(2+9) ---|---- (1+2) & (2x9)+(2+9) ----|------ 2 & (8x9)+(8+9) -------|
+|-------- 168 = π(1000) --------|------ 1229 = π(10000) ------|------ π(89²) = 1000 ---------|
+|-------- 168 = π(618xΦ) -------|----- 618 = 1000/Φ = 1000x1000/1618 = 10^6/(2x8)&(2x9) -----|
+
+Note:
+• = 1000 = 10³ (Triple Ten)
+¤ = π(1000) = 168 (Basic Primes)
+Φ = 1000/618 = 1,618 (Golden Ratio) 
+Δ(1,6,18) = 61+28 = 89 (Mersenne Primes) 
+
+Faktors:
+168 = 12x14 = 8x21 = 7x24 = 6x28 = 4x42 = 3x56 = 2x84
+618 = 6x103 = 6x(100+3) = 3x206 = 3x(200+6) = 2x309 = 2x(300+9)
+1+6+8 = π(1x6x8) = π(1x48) = π(2x24) = π(3x16)= π(4x12) = π(6x8)
+
+Permutations:
+168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
+168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
+```
 
 Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[realisasi|https://github.com/chetabahana/tree/actions]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] dalam [[Trace|implementasi]] pada ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/tree.json]]'' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]]:
 
@@ -862,11 +860,11 @@ Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[rea
 <tr align="center"><td align="left">[[channel|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>20,20,28,28</td><td>-</td><td>4</td><td>4</td><td>7</td><td>9</td><td>-</td><td>7,13,20,28,28</td><td>-</td></tr>
 </table>
 
-Untuk memudahkan dalam identifikasi semua proses maka kita gabung dalam sebuah diagram. Diagram ini saya sebut ''[[Tree|Diagram Tree (Diagram Pohon)]]''.
+Pada tiga (3) dimensi skema ini membentuk simpul torus pada Sistem DNA. Proyeksi secara dua (2) dimensi akan berupa ikatan hexagon dari satu (1) sentral ke tiga (3) formasi angka enam (6):
 
 [[Mapping|<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>]]
 
-Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga adalah [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] namun [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini bukan antar Class melainkan ''[[Diagram#class|Class yang ditentukan]]''.  
+Diagram ini saya sebut ''[[Tree|Diagram Tree (Diagram Pohon)]]''. Seperti halnya ''[[Route#arsitektur|Diagram Route]]'' maka Diagram Tree juga adalah [[diagram situasi|https://en.wikipedia.org/wiki/State_diagram]] namun [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini bukan antar Class melainkan ''[[Diagram#class|Class yang ditentukan]]''.  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71287350-bf525080-239a-11ea-9e6c-e3d535a48278.png>|https://www.viralpatel.net/graphql-spring-boot-tutorial/]]
 
