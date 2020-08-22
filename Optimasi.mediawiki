@@ -296,6 +296,29 @@ Dengan Abstraction, suatu sistem yang kompleks dapat dipandang sebagai kumpulan 
 ====Komposisi====
 Sampai tahap ini kita sudah bahas tentang angka² kunci yang akan digunakan dalam proses. Bisa Anda lihat bahwa semua angka ini berhubungan dengan objek dari angka delapan (8):
 
+```json
+
+id: 8
+
+---+-----+-----
+ 1 | 1   | 4
+---+-----+-----
+ 2 | 5   | 14
+---+-----+-----
+ 3 | 15  | 26
+---+-----+-----
+ 4 | 27  | 40
+---+-----+-----
+ 5 | 41  | 47
+---+-----+-----
+ 6 | 48  | 54
+---+-----+-----
+ 7 | 55  | 71
+---+-----+-----
+ 8 | 72  | 75
+---+-----+----
+```
+
 Silahkan ikuti ''[[Form#Arsitektur|bagian selanjutnya]]''.. 
 
 
