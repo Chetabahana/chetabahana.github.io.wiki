@@ -354,13 +354,6 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+
                          |  1    2    3   {4}  {5}    6    7  
 
-
-|---------------- 101 ------------------|----- 48 -----| 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-                         |----- 48 -----| x3 |--- x4 + 61 --|
-                         |--------------- 139 --------------|
 ```
 
 ===Property===
@@ -494,6 +487,22 @@ Berikut ini dari ''[[Prime Curious|https://primes.utm.edu/curios/page.php/139.ht
 Jikapun ada yang bahas keistimewaan khusus dari angka ini maka hampir semua itu mengarah ke ''[[Program#Pola|Ramanujan Magic Square]]'', tidak banyak membantu kasus yang kita bahas.
 
 ===Rotation===
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|---------------- 101 ------------------|----- 48 -----| 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |----- 48 -----| x3 |--- x4 + 61 --|
+                         |--------------- 139 --------------|
+```
+
+[[https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg]]
+
 ====Lambda====
 
 ```json
@@ -644,8 +653,6 @@ Karena formasi ini diawali dengan angka dasar ''[[2|dua (2)]]'' dan pembagian di
 -------+----+----
 *3:4:9 | 30 | -  
 ```
-
-[[https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg]]
 
 ====Capture====
 * [[Structural and Dynamical Parameters of Superstrings|http://www.smphillips.mysite.com/the-polygonal-godhead-15.html]]
