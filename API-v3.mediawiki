@@ -608,7 +608,21 @@ True Prime Pairs:
 |------------- 6' ------------| 1' |-------------------- 9' --------------------|
 ```
 
-Maka tidak heran jika cari referensi kemanapun sulit jika boleh dikatakan tidak ada. Apa boleh buat jika tidak ada orang berpikiran sampai kesini maka satu²nya jalan adalah: ''pikir sendiri''.
+Jika kita kembalikan ke struktur 12 angka pemekaran dari ''True Prime Pairs'' maka hanya ada dua (2) angka yang memungkinkan ini terjadi yaitu 11 dan 19.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+   1    2    3    4    5    6 |  7    8    9   10   11   12
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 |{11}| 13 | 17 |{19}| 17 | 12 | x3 | x4 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+            ΔΔ             ΔΔ             ΔΔ             ΔΔ
+          d(3)=3         d(6)=6         d(9)=9         d(12)=3
+
+```
+Dengan demikian nilai x3 dan x4 adalah kedua angka ini. Jumlahnya tepat 30:
 
 ```json
 
@@ -620,6 +634,8 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |---------36'-------|---36'---|      ΔΔ           
 ```
+
+Maka tidak heran jika cari referensi kemanapun sulit jika boleh dikatakan tidak ada. Apa boleh buat jika tidak ada orang berpikiran sampai kesini maka satu²nya jalan adalah: ''pikir sendiri''.
 
 ===Hexagon===
 
