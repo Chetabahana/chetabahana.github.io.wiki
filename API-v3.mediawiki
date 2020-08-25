@@ -356,6 +356,30 @@ True Prime Pairs:
 
 ```
 
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+   1    2    3    4    5    6 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |  1    2    3    4    5    6    7  
+                         |  Δ |                           
+                     19 = 8th prime
+                     7 & 8 & 6 = 786
+
+|----------- 6 ---------------|------------- 6  ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--- 12 --|-------- 60 -------|------------ 120 ------------|
+|-- 6x2 --|------- 6x10 ------|------------ 6x20 -----------|
+|----------- 6x32 = 6x2^5 = {192} = 786 - 594 --------------|
+```
+
+Angka 192 ini merupakan angka composite yang sangat istimewa terhadap proses yang terjadi dalam sistem di projek ini, kita akan bahas lebih lanjut pada bagian terpisah.
+
 ===Property===
 
 ```json
@@ -420,34 +444,6 @@ True Prime Pairs:
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 
-   1    2    3    4    5    6 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-                         |  1    2    3    4    5    6    7  
-                         |  Δ |                           
-                     19 = 8th prime
-                     7 & 8 & 6 = 786
-
-|----------- 6 ---------------|------------- 6  ------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|--- 12 --|-------- 60 -------|------------ 120 ------------|
-|-- 6x2 --|------- 6x10 ------|------------ 6x20 -----------|
-|----------- 6x32 = 6x2^5 = {192} = 786 - 594 --------------|
-```
-
-Angka 192 ini merupakan angka composite yang sangat istimewa terhadap proses yang terjadi dalam sistem di projek ini, kita akan bahas lebih lanjut pada bagian terpisah.
-
-====Curious====
-
-Dari semua konfigurasi ini jelas terlihat bahwa kuncinya ada di angka 139. Dia merupakan ''[[Program#konsep|kunci pertama]]'' dari sistem projek ini. Kita akan fokuskan selanjutnya ke angka ini.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
 |----------- 72 --------------|
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |  5 |  7 | 11 | 13 |{17}| 19 |{17}| 12 | x3 | x4 | 18 |{43}|
@@ -456,6 +452,10 @@ True Prime Pairs:
                                       34th prime
                                 34 = 17+17 = mirror 43
 ```
+
+Dari semua konfigurasi ini jelas terlihat bahwa kuncinya ada di angka 139. Dia merupakan ''[[Program#konsep|kunci pertama]]'' dari sistem projek ini. Kita akan fokuskan selanjutnya ke angka ini.
+
+====Curious====
 
 Sayangnya dari topik mengenai hubungan ''[[angka 139|https://www.google.com/search?q=139+prime+pair+number]]'' ini dengan ''True Prime Pairs'' sangat minim di internet. Kebanyakan hal² yang umum saja. 
 
