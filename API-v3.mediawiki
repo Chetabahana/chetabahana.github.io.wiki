@@ -615,10 +615,11 @@ Jika kita kembalikan ke struktur '''12''' angka pemekaran dari ''True Prime Pair
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 
-   1    2    3    4    5    6 |  7    8    9   10   11  {12}
+|----------- 5 ----------|---------------- 7 ---------------|~11~|~13~|~17~|~19~|
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12} | x3 | x4 | 18 | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
+   1    2    3    4    5    6 |  7    8    9   10   11  {12}
 ```
 
 Karena akar digital dari 12 ini ada tiga (3) maka hanya ada dua (2) angka yang memungkinkan ini bisa terjadi. Mereka ada pada urutan ketiga dan keenam yaitu '''11 dan 19'''.
