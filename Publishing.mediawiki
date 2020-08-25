@@ -45,47 +45,20 @@ Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seper
 
 <br>Formasi ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
 
-Alokasi enam (6) angka "true prime pairs" kedalam tujuh (7) bagian ini akan bergeser dari formasi simetris 72 (36,36) ke '''139''' dalam bentuk tiga (3) formasi yaitu ''(48,48,43)'' seperti berikut ini:
+; d(5 + 7) = d(12)
 
 ```json
 True Prime Pairs:
-(5,7), (11,13), (13,19)
-                         |--------------- 139 --------------|
-                         |--- 36---|6+6-|----- 48 -----|-43-|
-                         |  1    2    3    4    5    6    7
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5'|  7'| 11'| 13'| 17'| 19 | 17 |{12}| 11 | 19 |{18}|    |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|---------36'-------|---36'---|      ΔΔ             └─>18+5²=11+7+5²=43
-   |                                                      ^
-   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
+(5,7), (11,13), (17,19)
 
-                         |  1    2    3    4    5    6    7
+   1    2    3    4    5    6 |  7    8    9   10   11  {12}
 +----+----+----+----+----+----+----+----+----+----+----+----+
-|  - |  - |  - |  - |  - | 19 | 17 |{12}| 11 | 19 |{18}| 43 |
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12}| x3 | x4 | 18 | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
-                         |----- 48 -----|----- 48 -----| 43 |
-                         |---- 40+8 ----|---- 40+8 ----|35+8|
-                         |--- 6x(5+3)---|--- 6x(5+3)---|6+6+6+5+5+5+5+5
-                         |-- 5' to 3' --|-- 5' to 3' --|3'5'|
-                         |-- Base Zone -|- Mirror Zone |Fork|--> System
-                         |-- Base Replication Pairs ---| ΔΔ |
-
-Permutation:
-139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
-139 = (19,17,12) + (11,19,18) + 43
-139 = (17,12) + (11,19,18) + (43+19)
-139 = (29 + 48 + 62 + 29) - 29
-139 = (77 + 29 + 62) - 29
-139 = (102 + 66) - 29
-139 = 168 - 29
+|----------- 5 ----------|---------------- 7 ---------------|~11~|~13~|~17~|~19~|
 ```
 
-Angka ''139'' ini merupakan angka ''[[Program#Skema|kunci pertama]]'' dari ''Formasi-1729''. Padanya melekat formasi 6+6=12 dari input dan formasi 18+28=43 dari output (lihat simbol ΔΔ).
-
-''<blockquote>[[139|https://primes.utm.edu/curios/page.php/139.html]] is the smallest prime whose product of digits is a '''prime cube'''. The smallest prime number that is the sum of a perfect number of '''squares'''.</blockquote>
-
-Detilnya dibahas di ulasan tentang ''[[Optimasi]]'' dimana prosesnya akan dilakukan di '''layar-2'''.
+Detilnya dibahas di ulasan tentang ''[[API-v3]]'' dimana prosesnya akan dilakukan di '''layar-2'''.
 
 ===Modulasi===
 
