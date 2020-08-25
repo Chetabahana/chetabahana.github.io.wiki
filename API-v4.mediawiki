@@ -18,10 +18,16 @@ __TOC__
 
 ===Arsitektur===
 
-; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
 
-[[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
-
+                              |--- 29 --|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5'|  7'| 11'| 13'| 17'| 19 | 17 | 12 | 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------36'-------|---36'---|
+```
 
 ```json
 
@@ -102,6 +108,9 @@ Daftar Isi Chetabahana Project
 
 Dpat Anda lihat bahwa ujung angka dari layar-1 adalah '''tujuhbelas (17)''', layar-2 adalah '''duapuluh sembilan (29)''' sesuai dengan angka dari formasi dasar yaitu ''[[Program#Bagan|Formasi-1729]]''.
 
+; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
+
+[[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
 
 ====Histori====
 
