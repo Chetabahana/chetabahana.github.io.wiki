@@ -607,7 +607,22 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+          
 |------------- 6' ------------| 1' |-------------------- 9' --------------------|
 ```
-Jika kita kembalikan ke struktur '''12''' angka pemekaran dari ''True Prime Pairs'' maka alokasinya berada sebelum angka x3 dan x4 yang sedang kita bahas:
+
+Seperti kita telah bahas sebelumnya maka hal sama akan juga berlaku pada arah kebalikan. Disini tampak bahwa skema 5' dan 7' itu sebenarnya ada pada angka 5 + 7 atau 12.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|-- 36'---|------------------------------- 36' ---------------------------------|
+|-- 36'---|-- 24'---|---------------------------------- {12'} ------------------|
+|~19'|~17'|~13'|~11'|---------------- 7' --------------|----------- 5' ---------|
+                    +----+----+----+----+----+----+----+----+----+----+----+----+
+                    | 5' | 7' | 11'| 13'| 17'| 19'| 17'| 12 | x3 | x4 | 18 | 43 |
+                    +----+----+----+----+----+----+----+----+----+----+----+----+
+```
+
+Sehingga jika kita kembalikan ke struktur '''12''' angka pemekaran dari ''True Prime Pairs'' maka alokasinya berada sebelum angka x3 dan x4 yang sedang kita bahas:
 
 ; d(5 + 7) = d(12)
 
