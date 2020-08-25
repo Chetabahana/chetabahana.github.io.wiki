@@ -4,24 +4,16 @@ __TOC__
 
 ==Desain==
 ===Kelas===
+====Skema====
 ====Prinsip====
-====Flexible====
-===Object===
-====Operasi====
-====Orientasi====
-===Method===
-====Delegasi====
 
-==Pewarisan==
-===Komposisi===
-====Property====
-====Modulasi====
-===Mekanisme===
-====Antarmuka====
-====Operasional====
-===Pengelolaan===
-====Identifikasi====
-====Implementasi====
+===Object===
+====Histori====
+====Alokasi====
+
+===Method===
+====Flexible====
+====Struktur====
 
 ==Realisasi==
 
@@ -34,7 +26,8 @@ __TOC__
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>]]
 
-====Histori====
+====Operasi====
+====Property====
 
 [[https://user-images.githubusercontent.com/36441664/71418867-6686fe80-269f-11ea-81b2-2442291cebc0.png]]
 
@@ -47,7 +40,6 @@ Alasan tentang perpindahan ke ''[[GraphQL|https://github.blog/2016-09-14-the-git
 * menghasilkan klien alih-alih memasok tambalan secara manual ke rangkaian Octokit kami
 * mempelajari berbagai spesifikasi API yang dibuat untuk membuatnya lebih mudah
 
-====Struktur====
 
 [[API-v3#Program|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>]]
 
@@ -100,13 +92,12 @@ True Prime Pairs:
 [[https://user-images.githubusercontent.com/36441664/81161516-df835480-8fb5-11ea-937a-d868e8b4de5a.jpg]]
 
 
-====Hubungan====
+====Orientasi====
+====Modulasi====
 
 ; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
 
 [[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
-
-====Komponen====
 
 ```json
 True Prime Pairs:
@@ -206,8 +197,9 @@ Dpat Anda lihat bahwa ujung angka dari layar-1 adalah '''tujuhbelas (17)''', lay
 
 [[https://user-images.githubusercontent.com/36441664/72424845-3374ee00-37b9-11ea-8348-aba31f2c6a12.png]]
 
-====Penelusuran====
+====Hubungan====
 
+====Pewarisan====
 * [[Comprehensive review of antimicrobial activities of plant flavonoids|https://link.springer.com/article/10.1007/s11101-018-9591-z]]
 
 
@@ -222,43 +214,19 @@ Dpat Anda lihat bahwa ujung angka dari layar-1 adalah '''tujuhbelas (17)''', lay
 [[https://user-images.githubusercontent.com/36441664/81967619-659e3b80-9645-11ea-9759-7d240669c3f5.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/81966486-d0e70e00-9643-11ea-82d1-7a1250ced744.jpg]]
+
+
+==Delegasi==
+===Komposisi===
+====Identifikasi====
+====Komponen====
+
+===Mekanisme===
+====Antarmuka====
+====Operasional====
+===Pengelolaan===
+====Penelusuran====
 ====Implementasi====
-
-* [[JSON Blob: create, edit, view, format, and share JSON|https://jsonblob.com/]]
-
-```
-{
-    "version": "https://jsonfeed.org/version/1",
-    "title": "{{ site.title | xml_escape }}",
-    "description": {{ site.description | jsonify }},
-    "home_page_url": "{{ "/" | absolute_url }}",
-    "feed_url": "{{ page.url | absolute_url }}",{% if page.redirect.from %}
-    "redirect_from": "{{ page.redirect.from | absolute_url }}",{% endif %}
-    "user_comment": "This feed allows you to read the skema from this site..",
-    "items": []
-}
-```
-output
-```
-{
-    "version": "https://jsonfeed.org/version/1",
-    "title": "Chetabahana Project - A Way To Win The Market | GitHub Page",
-    "description": "Halaman Presentasi dari 'Chetabahana Project' berikut Tutorial Situs GitHub dengan Jeckyll",
-    "home_page_url": "https://chetabahana.github.io/",
-    "feed_url": "https://chetabahana.github.io/01/feed.json",
-    "redirect_from": "https://chetabahana.github.io/01/feed.json",
-    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
-    "items": []
-}
-```
-
-```json
-Kelompok  | Sifat Objek: Statis                 | Sifat Objek: Dinamis
-----------+-------------------------------------+------------------------
-Geometri  | BSD Conjecture (Kurva Elips)        | Hodge Conjecture (Topologi) 
-Mekanika  | Yang–Mills and Mass Gap (Partikel)  | Navier–Stokes (Turbulensi) 
-Algoritma | {Riemann Hypothesis (Bilangan)}     | {P vs NP Problem (Kerumitan)}
-```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70845627-8dfdf000-1e83-11ea-84ff-3c371d50cf04.png>]]
 
