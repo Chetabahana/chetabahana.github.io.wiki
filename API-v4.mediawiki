@@ -3,31 +3,17 @@ Berikut ini uraian tentang ''[[GitHub API-v4|https://developer.github.com/v4/]]'
 __TOC__
 
 ==Desain==
-===Kelas===
-====Skema====
-====Prinsip====
-
-===Object===
-====Histori====
-====Alokasi====
-
-===Method===
-====Flexible====
-====Struktur====
-
-==Realisasi==
-
 [[https://user-images.githubusercontent.com/36441664/91022133-ee524d80-e61e-11ea-88ae-36010a822641.png]]
 
 [[https://user-images.githubusercontent.com/36441664/91022129-edb9b700-e61e-11ea-81c3-76b5f0105058.png]]
 
-===Arsitektur===
+===Kelas===
+
 [[#|<img src=https://user-images.githubusercontent.com/36441664/73434998-5dfaa580-437a-11ea-9a00-7ce5884a2bad.png>]]
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>]]
 
-====Operasi====
-====Property====
+====Skema====
 
 [[https://user-images.githubusercontent.com/36441664/71418867-6686fe80-269f-11ea-81b2-2442291cebc0.png]]
 
@@ -40,8 +26,9 @@ Alasan tentang perpindahan ke ''[[GraphQL|https://github.blog/2016-09-14-the-git
 * menghasilkan klien alih-alih memasok tambalan secara manual ke rangkaian Octokit kami
 * mempelajari berbagai spesifikasi API yang dibuat untuk membuatnya lebih mudah
 
-
 [[API-v3#Program|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>]]
+
+====Prinsip====
 
 ```json
 True Prime Pairs:
@@ -88,12 +75,11 @@ True Prime Pairs:
 |----------------- 6x12 ------|-------------6x20 -----------|
 ```
 
-===Konfigurasi===
+===Object===
 [[https://user-images.githubusercontent.com/36441664/81161516-df835480-8fb5-11ea-937a-d868e8b4de5a.jpg]]
 
 
-====Orientasi====
-====Modulasi====
+====Histori====
 
 ; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
 
@@ -109,6 +95,7 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |---------36'-------|---36'---|
 ```
+====Alokasi====
 
 ```json
 
@@ -189,19 +176,40 @@ Daftar Isi Chetabahana Project
 
 Dpat Anda lihat bahwa ujung angka dari layar-1 adalah '''tujuhbelas (17)''', layar-2 adalah '''duapuluh sembilan (29)''' sesuai dengan angka dari formasi dasar yaitu ''[[Program#Bagan|Formasi-1729]]''.
 
+===Method===
+====Flexible====
+====Struktur====
+
+==Realisasi==
+
+===Arsitektur===
+====Operasi====
+====Property====
+===Konfigurasi===
+====Orientasi====
+====Modulasi====
 ===Development===
 
+====Hubungan====
+
+====Pewarisan====
+==Delegasi==
+===Komposisi===
+====Identifikasi====
+====Komponen====
+
+===Mekanisme===
+====Antarmuka====
+====Operasional====
 [[https://user-images.githubusercontent.com/36441664/83331801-692af700-a2c2-11ea-8586-d98aab036c11.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/83331802-6a5c2400-a2c2-11ea-9109-56d85d351a75.png]]
 
 [[https://user-images.githubusercontent.com/36441664/72424845-3374ee00-37b9-11ea-8348-aba31f2c6a12.png]]
 
-====Hubungan====
+===Pengelolaan===
 
-====Pewarisan====
 * [[Comprehensive review of antimicrobial activities of plant flavonoids|https://link.springer.com/article/10.1007/s11101-018-9591-z]]
-
 
 [[https://user-images.githubusercontent.com/36441664/72317354-925c3980-36cb-11ea-8381-35d4786882bc.jpg]]
 
@@ -216,17 +224,7 @@ Dpat Anda lihat bahwa ujung angka dari layar-1 adalah '''tujuhbelas (17)''', lay
 [[https://user-images.githubusercontent.com/36441664/81966486-d0e70e00-9643-11ea-82d1-7a1250ced744.jpg]]
 
 
-==Delegasi==
-===Komposisi===
-====Identifikasi====
-====Komponen====
-
-===Mekanisme===
-====Antarmuka====
-====Operasional====
-===Pengelolaan===
 ====Penelusuran====
-====Implementasi====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/70845627-8dfdf000-1e83-11ea-84ff-3c371d50cf04.png>]]
 
@@ -237,6 +235,8 @@ Dpat Anda lihat bahwa ujung angka dari layar-1 adalah '''tujuhbelas (17)''', lay
 [[https://user-images.githubusercontent.com/36441664/82582678-9b4ea180-9bbc-11ea-923c-f2899003a9c0.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/83051871-c6cc0300-a078-11ea-9026-6c377ddbe241.jpg]]
+
+====Implementasi====
 
 ```json
 
