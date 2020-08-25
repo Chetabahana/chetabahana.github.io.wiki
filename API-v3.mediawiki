@@ -368,6 +368,7 @@ True Prime Pairs:
                          |  Δ |                           
                      19 = 8th prime
                      7 & 8 & 6 = 786
+                  d(786)=d(21),6x6x6=216
 
 |----------- 6 ---------------|------------- 6  ------------|
 +----+----+----+----+----+----+----+----+----+----+----+----+
@@ -391,7 +392,8 @@ True Prime Pairs:
 |  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
                             Δ                             Δ
-                         8th prime                 {14}th prime
+                        8th prime                 {14}th prime
+
 
    1    2    3    4    5    6 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
@@ -421,6 +423,7 @@ True Prime Pairs:
 
                             Δ
                      19th prime = 67
+                     d(19)=1,1+67=68
 ```
 
 ====Insight====
@@ -438,6 +441,8 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+
                          |----- 48 -----| x3 |--- x4 + 61 --|
                          |--------------- 139 --------------|
+                                     101+67-(17+12)
+                                       {168}-{29}
 ```
 
 ```json
@@ -451,7 +456,7 @@ True Prime Pairs:
                          |--------------- 139 --------------|
                                       34th prime
                                 34 = 17+17 = mirror 43
-                                17x17 = {289} 
+                                17x17 = {289} = (8+9)²
 ```
 
 Dari semua konfigurasi ini jelas terlihat bahwa kuncinya ada di angka 139. Dia merupakan ''[[Program#konsep|kunci pertama]]'' dari sistem projek ini. Kita akan fokuskan selanjutnya ke angka ini.
