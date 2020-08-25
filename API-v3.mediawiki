@@ -677,6 +677,46 @@ Karena topiknya sangat luas jika dikaitkan dengan ''[[Programming|pemrograman]]'
 
 [[API-v3#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>]]
 
+Alokasi enam (6) angka "true prime pairs" kedalam tujuh (7) bagian ini akan bergeser dari formasi simetris 72 (36,36) ke '''139''' dalam bentuk tiga (3) formasi yaitu ''(48,48,43)'' seperti berikut ini:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (13,19)
+                         |--------------- 139 --------------|
+                         |--- 36---|6+6-|----- 48 -----|-43-|
+                         |  1    2    3    4    5    6    7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5'|  7'| 11'| 13'| 17'| 19 | 17 |{12}| 11 | 19 |{18}|    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------36'-------|---36'---|      ΔΔ             └─>18+5²=11+7+5²=43
+   |                                                      ^
+   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
+
+                         |  1    2    3    4    5    6    7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  - |  - |  - |  - |  - | 19 | 17 |{12}| 11 | 19 |{18}| 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |----- 48 -----|----- 48 -----| 43 |
+                         |---- 40+8 ----|---- 40+8 ----|35+8|
+                         |--- 6x(5+3)---|--- 6x(5+3)---|6+6+6+5+5+5+5+5
+                         |-- 5' to 3' --|-- 5' to 3' --|3'5'|
+                         |-- Base Zone -|- Mirror Zone |Fork|--> System
+                         |-- Base Replication Pairs ---| ΔΔ |
+
+Permutation:
+139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
+139 = (19,17,12) + (11,19,18) + 43
+139 = (17,12) + (11,19,18) + (43+19)
+139 = (29 + 48 + 62 + 29) - 29
+139 = (77 + 29 + 62) - 29
+139 = (102 + 66) - 29
+139 = 168 - 29
+```
+
+Angka ''139'' ini merupakan angka ''[[Program#Skema|kunci pertama]]'' dari ''Formasi-1729''. Padanya melekat formasi 6+6=12 dari input dan formasi 18+28=43 dari output (lihat simbol ΔΔ).
+
+''<blockquote>[[139|https://primes.utm.edu/curios/page.php/139.html]] is the smallest prime whose product of digits is a '''prime cube'''. The smallest prime number that is the sum of a perfect number of '''squares'''.</blockquote>
+
 ===Hexagon===
 
 Seperti halnya ''[[19|formasi-19]]'' maka pada formasi yang terbentuk dari angka ini juga terjadi '''''rotasi''''' kedalam '''''[[3|tiga (3)]]''''' grup dimana angka ''[[19|sembilan belas (19)]]'' berfungsi sebagai ''[[Programming#pattern|angka batas]]'':
