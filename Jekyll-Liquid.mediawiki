@@ -1,10 +1,69 @@
 __TOC__
 
-==Arsitektur==
-[[Programming|<img src=https://user-images.githubusercontent.com/36441664/84057290-a76e9780-a9e1-11ea-87c5-d4a9de0b72c2.png width=400>]]
+==Desain==
+===Kelas===
+[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg width=800>|https://github.com/MarketLeader/Cloud-Tasks-API/wiki]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png width=800>|https://github.com/MarketLeader/Google-Trend-API/wiki]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69991542-787ef100-157a-11ea-85d5-20907c99b5d7.png>|https://github.com/MarketLeader/Google-Trend-API/wiki]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69991227-e4ad2500-1579-11ea-8b4a-ff5a5c8aa61f.png width=800>|https://github.com/MarketLeader/Google-Ads-API/wiki]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69991764-e4f9f000-157a-11ea-8062-36419bc7479f.png width=800>|https://github.com/MarketLeader/Cloud-Site-API/wiki]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69990325-04434e00-1578-11ea-9e5a-c86bd88fe706.png width=800|https://github.com/MarketLeader/Toko-Chetabahana/wiki]]
 
+====Prinsip====
+====Flexible====
+
+===Object===
+====Operasi====
+====Orientasi====
+
+===Metode===
+====Delegasi====
+====Pewarisan====
+
+==Komposisi==
+===Property===
+
+====Antarmuka====
+====Mekanisme====
+
+===Modulasi===
+====Operasional====
+====Pengelolaan====
+
+===Identifikasi===
+====Penampilan====
+====Implementasi====
+```json
+
+id: 36
+
+---+-----+-----
+ 1 | 1   | 12
+---+-----+-----
+ 2 | 13  | 32
+---+-----+-----
+ 3 | 33  | 50
+---+-----+-----
+ 4 | 51  | 68
+---+-----+-----
+ 5 | 69  | 70
+---+-----+-----
+ 6 | 71  | 83
+---+-----+-----
+
+Permutation:
+36 = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8
+8th lonely prime = 83
+83 = 71 + 12
+71 = d(8)
+12 = d(3)
+```
+==Konfigurasi==
 ===Coding===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=500>|http://aosd.net/importance-of-modularity-in-programming/]]  
@@ -36,7 +95,6 @@ Bikin ''[[pertanyaan online|https://stackoverflow.com/questions/50820724/how-to-
 Jadi saya apa boleh buat, solusi nya ya mesti mikir aja sendiri..
 
 
-==Konfigurasi==
 [[<img src=https://www.jekyll.com.cn/img/jekylllayoutconcept.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
 
 ```
@@ -103,7 +161,7 @@ output
     ]
 }
 ```
-==Implementasi==
+
 [[http://fabian-kostadinov.github.io/public/img/2014-11-13-installation-of-jekyll-auth.png]]
 
 [[https://user-images.githubusercontent.com/36441664/70721601-75c58e00-1d28-11ea-8329-d780c27ee7bd.png]]
@@ -199,57 +257,6 @@ output
 }
 ```
 
-==Desain==
-===Kelas===
-====Prinsip====
-====Flexible====
-
-===Object===
-====Operasi====
-====Orientasi====
-
-===Metode===
-====Delegasi====
-====Pewarisan====
-
-==Komposisi==
-===Property===
-
-====Antarmuka====
-====Mekanisme====
-
-===Modulasi===
-====Operasional====
-====Pengelolaan====
-
-===Identifikasi===
-====Penampilan====
-====Implementasi====
-```json
-
-id: 36
-
----+-----+-----
- 1 | 1   | 12
----+-----+-----
- 2 | 13  | 32
----+-----+-----
- 3 | 33  | 50
----+-----+-----
- 4 | 51  | 68
----+-----+-----
- 5 | 69  | 70
----+-----+-----
- 6 | 71  | 83
----+-----+-----
-
-Permutation:
-36 = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8
-8th lonely prime = 83
-83 = 71 + 12
-71 = d(8)
-12 = d(3)
-```
 
 items.json
 ```
