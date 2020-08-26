@@ -157,6 +157,10 @@ Secara umum skema ini dapat dijelaskan sebagai berikut:
 * Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
 * Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
 
+Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
+
+<br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
+
 Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat baris seperti ini:
 
 # Konfigurasi '''baris ke-3: dua (2) blok''' dibahas  di ''[[Form]]'',
@@ -166,11 +170,9 @@ Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat ba
 # Konfigurasi '''baris ke-1: empat (4) blok''' dibahas  di ''[[Situs GitHub]]'',
 # Konfigurasi '''baris ke-7: sembilan (9) kolom''' dibahas  di ''[[Jekyll/Liquid]]'',
 
-Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
-
-<br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
-
 Prosesnya dilakukan dengan mengambil area sentral '''(mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
+
+; 6 + 3 + 3 + 4 + 3 = 19
 
 ```json
 +-----+-----+-----+-----+
@@ -191,6 +193,9 @@ Prosesnya dilakukan dengan mengambil area sentral '''(mid zone)''' dari skema "t
    1     2     3     4     5     6     7     8     9
 ```
 Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di Mid Zone sehingga menyediakan ruang bagi sistem untuk memulai '''proses berulang''' via karakter bilateral dari angka sembilan (9).
+
+
+[[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
 
 ====Pengelolaan====
 
