@@ -161,7 +161,23 @@ Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok²
 
 <br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
 
-Urutan ini akan mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat baris seperti ini:
+Urutan ini akan diawali konfigurasi '''baris ke-4: tiga (3) blok''', kemudian
+mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat baris seperti ini:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+           12/6 = 2
+              Δ
+|------------ 6 --------------|                          ┌─ 12/4 = 3
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 |{11}| 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+            3'           |----- 3 ------|----- 3 ------| 4|3|
+            Δ                   Δ              Δ         Δ Δ
+                             12/3 = 4       12/3 = 4       └── 12/3 = 4
+```
 
 # Konfigurasi '''baris ke-3: dua (2) blok''' dibahas  di ''[[Form]]'',
 # Konfigurasi '''baris ke-5: empat (4) blok''' dibahas  di ''[[Plugin]]'',
