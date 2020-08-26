@@ -7,8 +7,6 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/91022129-edb9b700-e61e-11ea-81c3-76b5f0105058.png]]
 
-===Kelas===
-
 [[#|<img src=https://user-images.githubusercontent.com/36441664/73434998-5dfaa580-437a-11ea-9a00-7ce5884a2bad.png>]]
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/71578341-53a27d00-2b2a-11ea-9da5-8c2b456b5c06.png>]]
@@ -24,7 +22,7 @@ Alasan tentang perpindahan ke ''[[GraphQL|https://github.blog/2016-09-14-the-git
 * menghasilkan klien alih-alih memasok tambalan secara manual ke rangkaian Octokit kami
 * mempelajari berbagai spesifikasi API yang dibuat untuk membuatnya lebih mudah
 
-====Skema====
+===Kelas===
 
 [[API-v3#Program|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>]]
 
@@ -73,7 +71,7 @@ True Prime Pairs:
 |----------------- 6x12 ------|-------------6x20 -----------|
 ```
 
-====Prinsip====
+====Skema====
 
 [[API-v3#Konsep|<img src=https://user-images.githubusercontent.com/36441664/81161516-df835480-8fb5-11ea-937a-d868e8b4de5a.jpg>]]
 
@@ -99,6 +97,8 @@ True Prime Pairs:
                      19th prime = 67
                      d(19)=1,1+67=68
 ```
+====Prinsip====
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
