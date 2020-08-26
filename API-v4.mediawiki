@@ -803,20 +803,18 @@ Permutations:
 ```
 
 ==Delegasi==
-===Komposisi===
-====Identifikasi====
-====Komponen====
 
-===Mekanisme===
-====Antarmuka====
-====Operasional====
+===Komposisi===
 [[https://user-images.githubusercontent.com/36441664/83331801-692af700-a2c2-11ea-8586-d98aab036c11.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/83331802-6a5c2400-a2c2-11ea-9109-56d85d351a75.png]]
 
 [[https://user-images.githubusercontent.com/36441664/72424845-3374ee00-37b9-11ea-8348-aba31f2c6a12.png]]
 
-===Pengelolaan===
+====Identifikasi====
+====Komponen====
+
+===Mekanisme===
 
 * [[Comprehensive review of antimicrobial activities of plant flavonoids|https://link.springer.com/article/10.1007/s11101-018-9591-z]]
 
@@ -826,55 +824,26 @@ Permutations:
 
 [[https://user-images.githubusercontent.com/36441664/72318181-27f8c880-36ce-11ea-9251-f01ee574de9a.png]]
 
+====Antarmuka====
 [[https://user-images.githubusercontent.com/36441664/72318952-524b8580-36d0-11ea-83cf-7626818bc269.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/81967619-659e3b80-9645-11ea-9759-7d240669c3f5.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/81966486-d0e70e00-9643-11ea-82d1-7a1250ced744.jpg]]
 
-
-====Penelusuran====
-
+====Operasional====
 [[<img src=https://user-images.githubusercontent.com/36441664/70845627-8dfdf000-1e83-11ea-84ff-3c371d50cf04.png>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/68163833-f6f16e80-ff8d-11e9-9ac5-7ab4415920b0.png width=800>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71186381-b33d9480-22af-11ea-898a-11f0b3de129f.png>|https://heartbeat.fritz.ai/automl-the-next-wave-of-machine-learning-5494baac615f]]
 
+===Pengelolaan===
 [[https://user-images.githubusercontent.com/36441664/82582678-9b4ea180-9bbc-11ea-923c-f2899003a9c0.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/83051871-c6cc0300-a078-11ea-9026-6c377ddbe241.jpg]]
 
-====Implementasi====
-
-```json
-
-id: 4
-
----+-----+-----
- 1 | 1   | 43
----+-----+-----
- 2 | 44  | 57
----+-----+-----
- 3 | 58  | 59
----+-----+-----
- 4 | 60  | 104
----+-----+-----
- 5 | 105 | 115
----+-----+-----
- 6 | 116 | 134
----+-----+-----
- 7 | 135 | 162
----+-----+-----
- 8 | 163 | 175
----+-----+-----
- 9 | 176 | 176
----+-----+-----
-```
-
-; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
-
-[[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
+====Penelusuran====
 
 ```json
 True Prime Pairs:
@@ -964,6 +933,37 @@ Daftar Isi Chetabahana Project
 ```
 
 Dpat Anda lihat bahwa ujung angka dari layar-1 adalah '''tujuhbelas (17)''', layar-2 adalah '''duapuluh sembilan (29)''' sesuai dengan angka dari formasi dasar yaitu ''[[Program#Bagan|Formasi-1729]]''.
+
+====Implementasi====
+
+```json
+
+id: 4
+
+---+-----+-----
+ 1 | 1   | 43
+---+-----+-----
+ 2 | 44  | 57
+---+-----+-----
+ 3 | 58  | 59
+---+-----+-----
+ 4 | 60  | 104
+---+-----+-----
+ 5 | 105 | 115
+---+-----+-----
+ 6 | 116 | 134
+---+-----+-----
+ 7 | 135 | 162
+---+-----+-----
+ 8 | 163 | 175
+---+-----+-----
+ 9 | 176 | 176
+---+-----+-----
+```
+
+; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
+
+[[Program#Bagan|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
 
 Lalu apa korelasinya dengan ''[[API-v3#Implementasi|API-v3]]''?<br>Kita bahas di ''[[Skema#Desain|Skema (3,4,5)]]''.
 
