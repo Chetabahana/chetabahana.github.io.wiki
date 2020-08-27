@@ -245,26 +245,6 @@ Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk
 21 = 7 + 8 + 6 = d(786)
 216 = 180 + 36 = (36 x 5) + 36 = d(9)
 ```
-Dengan formasi ini akan diterapkan konfigurasi secara berurut yaitu angka ''[[3|tiga (3)]]'' ke ''[[Sizing|formasi-139]]'', angka ''[[4|empat (4)]]'' ke ''[[Sorting|formasi-248]]'', angka ''[[5|lima (5)]]'' ke ''[[Optimasi|formasi-285]]'', angka
-''[[6|enam (6)]]'' ke ''[[Looping|formasi-114]]'' dan berujung di angka ''[[7|tujuh (7)]]'' ke ''[[Directions|formasi-157]]''.
-
-[[https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif]]
-
-```json
-id: 9
-
----+-----+-----
- 1 | 1   | 28
----+-----+-----
- 2 | 29  | 37
----+-----+-----
- 3 | 38  | 48
----+-----+-----
- 4 | 49  | 127
----+-----+-----
- ? | 128 | 129
----+-----+-----
-```
 
 ===Destinasi===
 
@@ -748,6 +728,38 @@ Dapat Anda lihat bahwa bagan pengelompokkan terbagi masing² dalam ''tiga (3)'' 
 Pada sesi berikutnya kita akan bahas dimana kasus yang sudah terpecahkan saya tempatkan sebagai subjek dengan ''enam (6)'' kasus lainnya yang belum dapat dipecahkan. 
 
 [[Bagan#index|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png>]]
+
+Dengan formasi ini akan diterapkan konfigurasi secara berurut yaitu angka ''[[3|tiga (3)]]'' ke ''[[Sizing|formasi-139]]'', angka ''[[4|empat (4)]]'' ke ''[[Sorting|formasi-248]]'', angka ''[[5|lima (5)]]'' ke ''[[Optimasi|formasi-285]]'', angka
+''[[6|enam (6)]]'' ke ''[[Looping|formasi-114]]'' dan berujung di angka ''[[7|tujuh (7)]]'' ke ''[[Directions|formasi-157]]''.
+
+[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=500>]]
+
+```json
+
+id: 26
+
+---+-----+-----
+ 1 | 1   | 6
+---+-----+-----
+ 2 | 7   | 9
+---+-----+-----
+ 3 | 10  | 68
+---+-----+-----
+ 4 | 69  | 104
+---+-----+-----
+ 5 | 105 | 122
+---+-----+-----
+ 6 | 123 | 140
+---+-----+-----
+ 7 | 141 | 159
+---+-----+-----
+ 8 | 160 | 175
+---+-----+-----
+ 9 | 175 | 191
+---+-----+-----
+10 | 192 | 227
+---+-----+-----
+```
 
 Sampai tahap ini metoda pengelompokan pada project ini saya cukupkan sampai disini. 
 
