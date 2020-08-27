@@ -446,7 +446,24 @@ Dengan pengelompokan ini kita akan masuk ke detil dari masing² kasus di atas se
 
 <br>[[Implementasi#model|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg width=800>]]
 
-Sampai tahap ini kita sudah bahas tentang angka² kunci yang akan digunakan dalam proses. Bisa Anda lihat bahwa semua angka ini berhubungan dengan objek dari angka delapan (8):
+Sampai tahap ini kita sudah bahas tentang angka² kunci yang akan digunakan dalam proses. 
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+           12/6 = 2
+              Δ
+|----------- {6} -------------|                          ┌─ 12/4 = 3
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 |{11}| 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+            3'           |---- {3} -----|----- 3 ------| 4|3|
+            Δ                   Δ              Δ         Δ Δ
+                             12/3 = 4       12/3 = 4       └── 12/3 = 4
+```
+
+Bisa Anda lihat bahwa semua angka ini berhubungan dengan objek dari angka tujuh (7):
 
 ```json
 
