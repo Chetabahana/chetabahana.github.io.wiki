@@ -424,8 +424,6 @@ Dilain pihak karena ini soal kaitan antara angka² maka tema cerita sama sekali 
 
 Nah cerita versi saya tadi baru beberapa angka saja yang tersentuh yaitu 0, 1, 2, 4, 5, 6, 7, 8, 29, 30, 66, 68, 100, dan 102. Baru 14 angka, relatif sedikit dari ''[[Program#Metode|114 angka dasar]]'' yang akan kita terapkan.
 
-[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/91359284-75214900-e81e-11ea-995f-fab5f3aa5180.png width=200>]]
-
 Supaya ceritanya mengarah ke angka ini maka kedua angka yang saya bahas di atas yaitu '''tujuhbelas (17)''' dan '''duapuluh sembilan (29)''' ini saya susun berupa halaman² berikut:
 
 ```json
@@ -507,18 +505,20 @@ Daftar Isi
 
 Dapat Anda lihat bahwa ujung angka dari layar-1 adalah '''tujuhbelas (17)''', layar-2 adalah '''duapuluh sembilan (29)''':
 
+[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/91359284-75214900-e81e-11ea-995f-fab5f3aa5180.png width=300>]]
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 
-                              |--- 29 --|
+                              |-- {29}--|
 +----+----+----+----+----+----+----+----+----+----+----+----+
-|  5'|  7'| 11'| 13'| 17'| 19 |{17}|{12}| 11 | 19 | 18 | 43 |
+|  5'|  7'| 11'| 13'| 17'| 19 |{17}| 12 | 11 | 19 | 18 | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |---------36'-------|---36'---|
 ```
 
-Jika kita gabungkan kedua angka ini maka ketemu angka yang sesuai dengan angka dari formasi dasar yaitu ''[[Program#Bagan|Formasi-1729]]''.
+Jika kita gabungkan kedua angka ini maka ketemu angka 1729, persis sesuai dengan angka acuan dari formasi dasar sistem dari projek ini yaitu ''[[Program#Bagan|Formasi-1729]]''.
 
 ====Implementasi====
 
