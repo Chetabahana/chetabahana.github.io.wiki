@@ -507,7 +507,7 @@ Ujung angka dari layar-1 adalah '''tujuhbelas (17)''', layar-2 adalah '''duapulu
 
 [[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/91359284-75214900-e81e-11ea-995f-fab5f3aa5180.png width=300>]]
 
-Susunan ini saya petakan dari konfigurasi ''True Prime Pairs''. Mulai integrasi pasangan kembar '''5 dan 7''' ke '''12''', kemudian yang 5 nya saya pakai untuk 12 ke 17 dan yang 12 untuk 17 ke 29.
+Susunan ini saya petakan dari konfigurasi ''True Prime Pairs''. Mulai integrasi pasangan kembar 5' dan 7' ke 12*, kemudian yang 5' nya saya pakai untuk 12 ke 17 dan yang 12* untuk 17 ke 29.
 
 ```json
 True Prime Pairs:
@@ -515,7 +515,7 @@ True Prime Pairs:
 
                               |-- {29}--|
 +----+----+----+----+----+----+----+----+----+----+----+----+
-|  5'|  7'| 11'| 13'| 17'| 19 |{17}| 12 | 11 | 19 | 18 | 43 |
+|  5'|  7'| 11'| 13'| 17'| 19 |{17}| 12*| 11 | 19 | 18 | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |---------36'-------|---36'---|
 ```
