@@ -37,15 +37,11 @@ __TOC__
 
 Sebelum kita masuk ke detil ''[[Skema#Desain|pemrograman]]'' berikut ini akan saya uraikan secara umum tentang apa dan bagaimana metoda yang akan dilakukan pada projek ini.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/86282634-cf7c9f80-bc09-11ea-9ce3-fa247524b00a.png width=700>|https://chetabahana.github.io/]]
+[[<img src=https://user-images.githubusercontent.com/36441664/86282634-cf7c9f80-bc09-11ea-9ce3-fa247524b00a.png>|https://chetabahana.github.io/]]
 
 Setelah itu kita akan masuk kedalam bahasan berupa uraian tentang fungsinya kedalam skema, simbol², bentuk² geometri dan ''[[Collections#Destinasi|objek implementasi]]''. 
 
 [[Collections#kelompok|<img src=https://user-images.githubusercontent.com/36441664/84744560-a5a66480-afdd-11ea-87ed-4cdedd1b08fe.jpg width=700>]]
-
-Untuk mempermudah pengembangan program mengikuti model ini maka objek kita bagi dengan cara menempatkannya kedalam objek² yang lebih kecil. Cara pembagian ini kita lakukan dengan mengadopsi ''[[Diagram#model|Metoda OOP (Object Oriented Programming)]]'' yaitu suatu metode pemrograman yang berorientasi kepada objek.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png width=700>|https://github.com/MarketLeader/pusblishing/wiki]]
 
 Berikutnya saya uraikan bagaimana metoda ini diterapkan. Mohon maklum bila dalam uraian terutama bagan dan skema saya gunakan istilah² dalam bahasa Inggris.
 
@@ -61,13 +57,21 @@ Jadi mereka tidak payah menterjemahkan tinggal lihat skema langsung paham.
 
 * [[OOPs: Objects & Classes|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/objects-and-classes.html]]
 
+Untuk mempermudah pengembangan program mengikuti suatu model maka objek kita bagi dengan cara menempatkannya kedalam objek² yang lebih kecil. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png width=400>|https://github.com/MarketLeader/pusblishing/wiki]]
+
+Cara pembagian ini kita lakukan dengan mengadopsi ''[[Diagram#model|Metoda OOP (Object Oriented Programming)]]'' yaitu suatu metode pemrograman yang berorientasi kepada objek.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/70870905-c872a480-1fcb-11ea-9787-f4b655eab46b.png width=600>|https://en.wikipedia.org/wiki/Object-oriented_programming]]
+
 Hasil pengamatan saya pembagian object dengan menggunakan metoda ini ternyata dilakukan orang dengan cara yang berbeda² biasanya tergantung program yang sedang mereka bahas. 
 
-<br>[[Optimasi#Konsep|<img src=https://user-images.githubusercontent.com/36441664/70870922-f5bf5280-1fcb-11ea-88cf-44f7b02a7232.png width=800>]]
+<br>[[Optimasi#Konsep|<img src=https://user-images.githubusercontent.com/36441664/70870922-f5bf5280-1fcb-11ea-88cf-44f7b02a7232.png width=700>]]
 
 Maka hasilnya pun suka² mereka. Prinsipnya gak nyambung satu sama lain. Karenanya dalam projek ini saya ambil metoda pembagian yang berlanjut yaitu terdiri dari '''enam (6)''' tahap:
 
-[[Diagram#model|<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>]]  
+[[Diagram#model|<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=800>]]  
 
 Hasilnya setiap bagian akan berlaku sebagai turunan dari suatu objek yang kita telusuri dimana dia sendiri juga merupakan gabungan beberapa objek yang lebih kecil lagi.
 
