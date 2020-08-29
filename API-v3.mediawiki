@@ -528,7 +528,7 @@ Pengelompokan 114 ini dapat Anda lihat pada ''[[Skema#Implementasi|Project Map]]
 
 ===Rotation===
 
-; x1 = 8 + (36 - 6) = 8 + 30 = 38 th prime
+; x1 = 8 + (36 - 1) = 8 + 35 = 43 th prime
 
 ```json
 True Prime Pairs:
@@ -543,7 +543,7 @@ layer|  i  |   f
      |  3  | 11          |        -----+-----+----- 
   2  +-----+             ∑------>   1  |  6  |  19  <--- 8th prime
      |  4  | 13          |        -----+-----+-----
------+-----+------       |          2  | 36  | 163  <--- 38th prime
+-----+-----+------       |          2  | 36  |   <--- 43th prime
      |  5  | 17          |        -----+-----+-----
   3  +-----+     } 36    |          3  | 72  |  x2  
      |  6  | 19          |        -----+-----+----- 
@@ -553,7 +553,7 @@ Permutations:
 163 = mirror of 361 = 19 x 19
 ```
 
-; x2 = 38 + (72 - 36 - 6) = 38 + 30 = 68 th prime
+; x2 = 43 + (72 - 1) = 43 + 71 = 114 th prime
 
 ```json
 True Prime Pairs:
@@ -568,14 +568,11 @@ layer|  i  |   f
      |  3  | 11          |        -----+-----+----- 
   2  +-----+             ∑------>   1  |  6  |  19  <--- 8th prime
      |  4  | 13          |        -----+-----+-----
------+-----+------       |          2  | 36  | 163  <--- 38th prime
+-----+-----+------       |          2  | 36  | 191  <--- 43th prime
      |  5  | 17          |        -----+-----+-----
-  3  +-----+     } 36    |          3  | 72  | 337  <--- 68th prime
+  3  +-----+     } 36    |          3  | 72  | 619  <--- 114th prime
      |  6  | 19          |        -----+-----+----- 
------+-----+-----        ┘          ∑  | 114 | 519
-
-Permutations:
-114th prime - 519 = 619 - 519 = 100
+-----+-----+-----        ┘          ∑  | 114 | 619
 ```
 
 Ketiga angka yaitu: 19, 38 dan 68 ini dapat Anda jumpai pada ''[[Publishing#Pengelolaaan|Tabulasi Vektor]]'' yang merupakan angka² batas pada peralihan di tiap  masing² layar. 
