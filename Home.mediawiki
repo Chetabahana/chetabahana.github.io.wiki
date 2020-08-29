@@ -87,8 +87,6 @@ Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind ma
 
 [[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
 
-Untuk itu kita akan alokasikan sebanyak 108 objek ini pada salah satu angka yang berlaku [[Publishing#Prinsip|sebagai subjek]] plus satu (1) objek bagi dia sendiri sehingga totalnya ''109 objek''. 
-
 Anda bisa ikuti detilnya mulai dari penerapan ''[[Package#Track|angka subjek]]''.
 
 ====Prinsip====
@@ -111,7 +109,13 @@ Angka penghubung yang berlaku sebagai subjek seperti ini akan ada enam (6) juga 
 
 [[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg>]]
 
-<br>Jika tiap blok dipetakan 6 angka maka akan ada 6 + 36 + 72 = 6 + (3 x 36) = 6 + 108 = 114 angka maka hasilnya akan terbentuk '''''[[Skema#Implementasi|skema tiga (3) layar]]''''':
+<br>Konfigurasi ini akan punya keistimewaan angka prima keluar kedalam '''(in out)''' dimana jika dikali lagi enam (6) dikurang bilangan prima yang rangkap maka skemanya kembali lagi ke 114.
+
+; 114 x 6 - (19th prime - 2) = 684 - (67 - 2) = 684 - 65 = 619 = 114th prime
+
+[[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
+
+Jika tiap blok dipetakan 6 angka maka akan ada 6 + 36 + 72 = 6 + (3 x 36) = 6 + 108 = 114 angka maka hasilnya akan terbentuk '''''[[Skema#Implementasi|skema tiga (3) layar]]''''':
 
 ; 6 + 36 + 72 = 6 + (6 x 6) + 6 x (6 + 6) = (6 + 6) x 6 + (6 x 6) + 6 = 72 + 36 + 6 = 114
 
@@ -119,14 +123,10 @@ Angka penghubung yang berlaku sebagai subjek seperti ini akan ada enam (6) juga 
 * ''Konfigurasi '''36''' pada [[2#Manuscript|layar-2]] akan dipetakan di repository dari angka-2: [[Pola Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'',
 * ''Konfigurasi '''72''' pada [[3#Manuscript|layar-3]] akan dipetakan di repository dari angka-3: [[Bagan Kerja|https://github.com/MarketLeader/bagan/wiki]]''.
 
-Konfigurasi ini akan punya keistimewaan angka prima keluar kedalam '''(in out)''' dimana jika dikali lagi enam (6) dikurang bilangan prima yang rangkap maka skemanya kembali lagi ke 114.
-
-; 114 x 6 - (19th prime - 2) = 684 - (67 - 2) = 684 - 65 = 619 = 114th prime
-
-[[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
-
+Untuk itu kita akan alokasikan sebanyak 108 objek ini pada salah satu angka yang berlaku [[Publishing#Prinsip|sebagai subjek]] plus satu (1) objek bagi dia sendiri sehingga totalnya ''109 objek''. 
 
 ===Object===
+
 Karena itu proses pemetaan angka² ini hanya bisa dilakukan dengan suatu konfigurasi yang terdiri dari '''enam (6) angka''' dan berada dalam patokan sebagai berikut:
 
 ''<blockquote>
