@@ -98,19 +98,22 @@ Sistem pemetaan ini dapat diintegrasikan seluruhnya dengan mengadopsi metoda dar
 
 ; 6 x ((1 + 6) + (6 + 6)) = 6 + (6 x 6) + 6 x (6 + 6) = 6 + 36 + 72 = 114
 
-Metoda ini diterapkan dengan mengatur objek via karakter angka enam (6) yaitu 1 x 2 x 3 = 1 + 2 + 3 = 6 dimana jika kita bagi secara pasangan maka hasilnya akan terbentuk '''''[[Skema#Implementasi|skema tiga (3) layar]]''''':
+Metoda ini diterapkan via karakter angka enam (6) dengan mengatur jumlah objek '''''6, 36, dan 72''''' secara berurut dalam '''tiga (3) layar''' seperti yang tampak pada gambar berikut di bawah ini:
 
-<br>[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg>]]
+; 1 x 2 x 3 = 1 + 2 + 3 = 6 
 
-Pada tiap layar akan dipetakan 6 x 6 atau '''36''' angka jadi akan ada 3 x 36 atau ''108 angka'':
+[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg>]]
 
-* ''Konfigurasi [[1#Manuscript|layar-1]] akan dipetakan di repository dari angka-1: [[Home|Pratinjau]]'',
-* ''Konfigurasi [[2#Manuscript|layar-2]] akan dipetakan di repository dari angka-2: [[Pola Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'',
-* ''Konfigurasi [[3#Manuscript|layar-3]] akan dipetakan di repository dari angka-3: [[Bagan Kerja|https://github.com/MarketLeader/bagan/wiki]]''.
+<br>maka hasilnya akan terbentuk '''''[[Skema#Implementasi|skema tiga (3) layar]]''''':
 
-Secara geometris konfigurasi ini akan berbentuk empat (4) segitiga simetris seperi ini:
+[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>]]
 
-<br>[[Program#Proses|<img src=https://user-images.githubusercontent.com/36441664/81161516-df835480-8fb5-11ea-937a-d868e8b4de5a.jpg>]]
+* ''Konfigurasi '''6''' pada [[1#Manuscript|layar-1]] akan dipetakan di repository dari angka-1: [[Home|Pratinjau]]'',
+* ''Konfigurasi '''36''' pada [[2#Manuscript|layar-2]] akan dipetakan di repository dari angka-2: [[Pola Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'',
+* ''Konfigurasi '''72''' pada [[3#Manuscript|layar-3]] akan dipetakan di repository dari angka-3: [[Bagan Kerja|https://github.com/MarketLeader/bagan/wiki]]''.
+
+
+<br>dimana jika kita bagi Pada tiap layar akan dipetakan 6 x 6 atau '''36''' angka jadi akan ada 3 x 36 atau ''108 angka'':
 
 Untuk itu kita akan alokasikan sebanyak 108 objek ini pada salah satu angka yang berlaku [[Publishing#Prinsip|sebagai subjek]] plus satu (1) objek bagi dia sendiri sehingga totalnya ''109 objek''. 
 
@@ -120,9 +123,7 @@ Anda bisa ikuti detilnya mulai dari penerapan ''[[Package#Track|angka subjek]]''
 
 ===Object===
 
-Karena itu pada proses pemetaan 36 angka ini kita akan berpijak ke konfigurasi hexagonal dari angka '''''enam (6)''''' seperti yang tampak pada gambar berikut di bawah ini:
-
-<br>[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png>]]
+Karena itu pada proses pemetaan 36 angka ini kita akan berpijak ke konfigurasi hexagonal dari angka '''''enam (6)''''' 
 
 Alokasi 36 angka ini dilakukan dengan menggunakan sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai ''bilangan prima kembar'' yaitu bilangan prima dengan selisih dua (2):
 
@@ -192,7 +193,9 @@ Selanjutnya setiap objek dari proses dari konfigurasi [[(18,29,43)|https://githu
 # Angka sembilan (9) dipetakan via angka 18 sampai dengan 29
 # Angka empatpuluh tiga (43) dipetakan via angka 30 sampai dengan 68.
 
-Hubungan angka 68 dengan 43 adalah via mirrornya yaitu angka 34 dikalikan dua (2). 
+Hubungan angka 68 dengan 43 adalah via mirrornya yaitu angka 34 dikalikan dua (2). Secara geometris konfigurasi ini akan berbentuk empat (4) segitiga simetris seperi ini:
+
+<br>[[Program#Proses|<img src=https://user-images.githubusercontent.com/36441664/81161516-df835480-8fb5-11ea-937a-d868e8b4de5a.jpg>]]
 
 <br>Maka disini prosesnya sudah mulai sulit dilakukan jika hanya pakai alat hitung. Solusi yang umum dilakukan adalah dengan memanfaatkan fasilitas komputasi melalui konsep pemrograman. 
 
