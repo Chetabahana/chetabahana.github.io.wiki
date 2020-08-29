@@ -87,6 +87,8 @@ Penguraian subjek ini kita akan lakukan secara identik dengan metoda ''[[mind ma
 
 [[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
 
+Untuk itu kita akan alokasikan sebanyak 108 objek ini pada salah satu angka yang berlaku [[Publishing#Prinsip|sebagai subjek]] plus satu (1) objek bagi dia sendiri sehingga totalnya ''109 objek''. 
+
 Anda bisa ikuti detilnya mulai dari penerapan ''[[Package#Track|angka subjek]]''.
 
 ====Prinsip====
@@ -131,7 +133,7 @@ Jika tiap blok dipetakan 6 angka maka akan ada 6 + 36 + 72 = 6 + (3 x 36) = 6 + 
 * ''Konfigurasi '''36''' pada [[2#Manuscript|layar-2]] akan dipetakan di repository dari angka-2: [[Pola Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'',
 * ''Konfigurasi '''72''' pada [[3#Manuscript|layar-3]] akan dipetakan di repository dari angka-3: [[Bagan Kerja|https://github.com/MarketLeader/bagan/wiki]]''.
 
-Untuk itu kita akan alokasikan sebanyak 108 objek ini pada salah satu angka yang berlaku [[Publishing#Prinsip|sebagai subjek]] plus satu (1) objek bagi dia sendiri sehingga totalnya ''109 objek''. 
+Hal ini tentu bisa dilakukan secara manual via rumus atau semacamnya. Namun apakah tidak cara yang lebih sederhana supaya bisa otomatis? Nah silahkan ikuti solusinya.
 
 ===Object===
 
@@ -167,13 +169,13 @@ layer|  i  |   f
 -----+-----+-----
 ```
 
+Alokasi 6,36,73 angka ini dilakukan dengan menggunakan sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai ''bilangan prima kembar'' yaitu bilangan prima dengan selisih dua (2):
+
+<br>[[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>]]
+
 Distribusi dari bilangan² ini memiliki hubungan simetris bilateral dengan format '''(36,36)''' berikut keistimewaan sifat masing² sehingga dapat mewakili karakter bilangan² prima secara sistem.
 
 ; 7 + 11 + 13 + 17 + 19 = 36 + 36 = 72
-
-Alokasi 36 angka ini dilakukan dengan menggunakan sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai ''bilangan prima kembar'' yaitu bilangan prima dengan selisih dua (2):
-
-<br>[[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>]]
 
 Saya cek di internet belum nemu yang bahas sampai kesini. Cuma muncul di urusan ''[[matematik|https://www.google.com/search?q=5,7,11,13,17,19+6,36,72,108,114]]''. Saking senangnya dapat solusi sendiri maka saya sebut mereka '''''[[Program#konsep|True Prime Pairs]]'''''.
 
