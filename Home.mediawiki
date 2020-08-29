@@ -73,8 +73,6 @@ Maka hasilnya pun suka² mereka. Prinsipnya gak nyambung satu sama lain. Karenan
 
 Hasilnya setiap bagian akan berlaku sebagai turunan dari suatu objek yang kita telusuri dimana dia sendiri juga merupakan gabungan beberapa objek yang lebih kecil lagi.
 
-Dengan demikian object terakhir yang membentuk objek itu dapat kita pakai dalam bentuk '''Class''' (Kelas) sehingga prosesnya bisa nyambung secara keseluruhan sistem.
-
 ====Subjek====
 
 * [[An Introduction to Hexagonal Geometry|https://hexnet.org/content/hexagonal-geometry]]
@@ -317,6 +315,8 @@ Oleh karenanya maka pola output disetel mengikuti pola query untuk <code>class</
 Diaini Anda akan saya bawa ke '''[[Publishing#Implementasi|Diagram Pohon]]''' yaitu diagram yang merepresentasikan seluruh status dari semua angka dasar yang kita sudah terapkan.
 
 [[Interface#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>]]
+
+Dengan demikian object terakhir yang membentuk objek itu dapat kita pakai dalam bentuk '''Class''' (Kelas) sehingga prosesnya bisa nyambung secara keseluruhan sistem.
 
 ===Delegasi===
 
