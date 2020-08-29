@@ -70,9 +70,71 @@ Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tu
 ===Object===
 ====Formasi====
 ====Orientasi====
+Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua cabang yang ada. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari hasil query.  
+
+[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg>]]
+
+Permutasi ini diperoleh dengan cara menelusuri polarisasi angka pada hexagon modulus 6 berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
+
+[[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/83331599-55cb5c00-a2c1-11ea-833e-b14dd79b5f2d.jpg>]]
+
+Secara umum skema ini dapat dijelaskan sebagai berikut:
+
+* Angka ''[[1|satu (1)]]'' dan ''[[2|dua (2)]]'' merepresentasikan formasi angka ''[[66#skema|enampuluh enam (66)]]'' dan ''[[Track|formasi-786]]'' yang memiliki angka dasar ''[[12|duabelas (12)]]'' dan ''[[21|duapuluh satu (21)]]''
+* Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
+* Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
+
+Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
+
+<br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
+
+Urutan ini akan diawali konfigurasi '''baris ke-4: tiga (3) blok''', kemudian
+mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat baris seperti ini:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+           12/6 = 2
+              Δ
+|------------ 6 --------------|                          ┌─ 12/4 = 3
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 |{11}| 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+            3'           |----- 3 ------|----- 3 ------| 4|3|
+            Δ                   Δ              Δ         Δ Δ
+                             12/3 = 4       12/3 = 4       └── 12/3 = 4
+```
+
+Prosesnya dilakukan dengan mengambil area sentral '''(mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
+
+; 6 + 3 + 3 + 4 + 3 = 19
+
+```json
++-----+-----+-----+-----+
+|  3  |  4  |  6  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  3  |  2  |  7  | 17
++-----+-----+-----+-----+
+|  6  |  6  | 12 (M dan F)
++-----+-----+-----+
+|  3  |  3  |  5  | 11
++-----+-----+-----+-----+
+|  4  |  4  |  5  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  5  |  8  | 18
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+   1     2     3     4     5     6     7     8     9
+```
+
+Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di Mid Zone sehingga menyediakan ruang bagi sistem untuk memulai '''proses berulang''' via karakter bilateral dari angka sembilan (9).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
+
 
 ==Metode==
-
 
 Pola pada angka 96 ini adalah berupa pemetaan dalam '''[[19#pola|19]]''' tahapan:
 
@@ -163,69 +225,6 @@ Permutation:
 ==Integrasi==
 ===Modulasi===
 ====Operasional====
-
-Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua cabang yang ada. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari hasil query.  
-
-[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg>]]
-
-Permutasi ini diperoleh dengan cara menelusuri polarisasi angka pada hexagon modulus 6 berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
-
-[[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/83331599-55cb5c00-a2c1-11ea-833e-b14dd79b5f2d.jpg>]]
-
-Secara umum skema ini dapat dijelaskan sebagai berikut:
-
-* Angka ''[[1|satu (1)]]'' dan ''[[2|dua (2)]]'' merepresentasikan formasi angka ''[[66#skema|enampuluh enam (66)]]'' dan ''[[Track|formasi-786]]'' yang memiliki angka dasar ''[[12|duabelas (12)]]'' dan ''[[21|duapuluh satu (21)]]''
-* Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
-* Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
-
-Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
-
-<br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
-
-Urutan ini akan diawali konfigurasi '''baris ke-4: tiga (3) blok''', kemudian
-mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat baris seperti ini:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-           12/6 = 2
-              Δ
-|------------ 6 --------------|                          ┌─ 12/4 = 3
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 |{11}| 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-            3'           |----- 3 ------|----- 3 ------| 4|3|
-            Δ                   Δ              Δ         Δ Δ
-                             12/3 = 4       12/3 = 4       └── 12/3 = 4
-```
-
-Prosesnya dilakukan dengan mengambil area sentral '''(mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
-
-; 6 + 3 + 3 + 4 + 3 = 19
-
-```json
-+-----+-----+-----+-----+
-|  3  |  4  |  6  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  3  |  2  |  7  | 17
-+-----+-----+-----+-----+
-|  6  |  6  | 12 (M dan F)
-+-----+-----+-----+
-|  3  |  3  |  5  | 11
-+-----+-----+-----+-----+
-|  4  |  4  |  5  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  5  |  8  | 18
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-   1     2     3     4     5     6     7     8     9
-```
-
-Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di Mid Zone sehingga menyediakan ruang bagi sistem untuk memulai '''proses berulang''' via karakter bilateral dari angka sembilan (9).
-
-[[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
 
 ====Pengelolaan====
 
