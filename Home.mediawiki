@@ -125,15 +125,11 @@ Metoda ini diterapkan via karakter angka enam (6) dengan mengatur jumlah objek '
 
 ===Object===
 
-Karena itu pada proses pemetaan 36 angka ini kita akan berpijak ke konfigurasi hexagonal dari angka '''''enam (6)''''' 
+Karena itu proses pemetaan angka² ini hanya bisa dilakukan dengan suatu konfigurasi '''''enam (6) angka''''' dimana hasil '''penjumlahan di urutan pertama''' dan '''perkalian di urutan akhir''' adalah '''6 dan 114'''.
 
-Alokasi 36 angka ini dilakukan dengan menggunakan sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai ''bilangan prima kembar'' yaitu bilangan prima dengan selisih dua (2):
+Berikut ini saya petakan konfigurasi ini dalam tiga (3) layar sesuai ulasan tentang [[Home#Subjek|subjek]] yang sudah dijelaskan sebelumnya.
 
-[[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>]]
-
-Berikut ini saya petakan konfigurasi (36,36) dari ''True Prime Pairs'' ini dalam tiga (3) layar sesuai ulasan tentang [[Home#Subjek|subjek]] yang sudah dijelaskan sebelumnya.
-
-; 5 + 7 + 11 + 13 = 17 + 19 = 36
+; (1 + 5) x 19 = 114
 
 ```json
 True Prime Pairs:
@@ -141,21 +137,27 @@ True Prime Pairs:
 
 layer|  i  |   f
 -----+-----+----- 
-     |  1  | 5
+     | {1} | {5}
   1  +-----+
      |  2  | 7
------+-----+---  } 36
+-----+-----+---     } 36
      |  3  | 11
   2  +-----+
      |  4  | 13
 -----+-----+------
      |  5  | 17
- {3} +-----+     } 36
-     | {6} | 19
+  3  +-----+        } 36
+     | {6} | {19}
 -----+-----+-----
 ```
 
 Distribusi bilangan² ini memiliki hubungan simetris bilateral dengan format '''(36,36)''' berikut keistimewaan sifat masing² sehingga dapat mewakili karakter bilangan² prima secara sistem.
+
+; 7 + 11 + 13 = 17 + 19 = 36
+
+Alokasi 36 angka ini dilakukan dengan menggunakan sifat dari tiga (3) pasang bilangan prima yang dikenal sebagai ''bilangan prima kembar'' yaitu bilangan prima dengan selisih dua (2):
+
+[[Flowchart#interaksi|<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg>]]
 
 Karenanya mereka ini saya sebut sebagai '''''[[Program#konsep|True Prime Pairs]]'''''.
 
