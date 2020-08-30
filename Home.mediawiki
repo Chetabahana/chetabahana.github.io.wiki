@@ -217,13 +217,26 @@ Hubungan dengan angka 77 adalah via selisih 18 dan 43 yaitu ''[[Optimasi#Komposi
 
 <br>[[Program#Proses|<img src=https://user-images.githubusercontent.com/36441664/81161516-df835480-8fb5-11ea-937a-d868e8b4de5a.jpg>]]
 
+Proses ini akan berurut sesuai dengan skema [[empat segitiga (43)|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]] yang saya jelaskan sebelumnya dimana angka² yang mewakili prosesnya kita dapatkan seperti ini:
+
+```json
+6 ke 6, 6 ke 9, 9 ke 3, 3 ke 3, 3 ke 9, 9 ke 6
+60/60, 60/108, 108/48, 48/48, 48/108, 108/60
+6, 3, 3, 4, 3, 4/3
+2, 4, 4, 3, 4, 9
+```
+
+Sirkulasi ini adalah dari tiga (3) angka yaitu 3, 6, dan 9. Jika kita deretkan: 33, 36*, 39, 66, 63*, 69, 93, 96, 99* maka dari 9 deret ini 3 sirkulasi yang tidak muncul yaitu: 36, 63, 99.
+
+Mengapa seperti itu?
+
+==Metode==
+
 Dari skema ini Anda bisa lihat bahwa prosesnya itu sulit dilakukan jika hanya pakai alat hitung. Solusinya adalah dengan memanfaatkan fasilitas komputasi melalui konsep pemrograman. 
 
 [[https://user-images.githubusercontent.com/36441664/88272826-83ea7c80-cd03-11ea-8bd1-82eee6b5ac98.png]]
 
 Dunia pemrograman yang saat ini dikembangkan hampir semuanya berasal dari dunia Barat. Kita bahas lebih dahulu bagaimana proses pemrograman yang umum dilakukan disitu.
-
-==Metode==
 
 Dalam dunia pemrograman Anda bisa cek bahwa istilah² yang digunakan dalam penulisan tidak lepas dari penggunaan dua (2) kata yang berasal dari bahasa Inggris berikut ini:
 
@@ -267,26 +280,27 @@ Dengan demikian prosesnya dilakukan tidak dalam satu waktu sehingga saat menggab
 
 ====Realisasi====
 
+[[#|<img src=https://user-images.githubusercontent.com/36441664/91654826-61a00780-ead6-11ea-9a1a-ccd43700099a.png width=150>]]
+
+[[https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png]]
+
 Dengan bantuan komputer kita lakukan koneksi ke titik² input dan ouputnya.
 
+[[https://user-images.githubusercontent.com/36441664/91654836-6664bb80-ead6-11ea-94f9-d056099bd936.png]]
+
 [[https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png]]
+
+[[https://user-images.githubusercontent.com/36441664/91654834-65338e80-ead6-11ea-8364-3843353b9172.png]]
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/91654835-65cc2500-ead6-11ea-9d82-649c199d749b.jpeg width=400>]]
+
+[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
 
 Kemudian kita proses sehingga kita dapat analisa sampai dimana akurasi dari solusi yang kita siapkan.
 
 [[https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png]]
 
-Proses ini akan berurut sesuai dengan skema [[empat segitiga (43)|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]] yang saya jelaskan sebelumnya dimana angka² yang mewakili prosesnya kita dapatkan seperti ini:
-
-```json
-6 ke 6, 6 ke 9, 9 ke 3, 3 ke 3, 3 ke 9, 9 ke 6
-60/60, 60/108, 108/48, 48/48, 48/108, 108/60
-6, 3, 3, 4, 3, 4/3
-2, 4, 4, 3, 4, 9
-```
-
-Sirkulasi ini adalah dari tiga (3) angka yaitu 3, 6, dan 9. Jika kita deretkan: 33, 36*, 39, 66, 63*, 69, 93, 96, 99* maka dari 9 deret ini 3 sirkulasi yang tidak muncul yaitu: 36, 63, 99.
-
-Mengapa seperti itu?
+[[#|<img src=https://user-images.githubusercontent.com/36441664/91654838-6795e880-ead6-11ea-9b6a-87c6ef9443db.jpeg width=800>]]
 
 ====Pewarisan====
 
