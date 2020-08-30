@@ -394,13 +394,15 @@ Dengan sifat dan krakter dari angka yang kita terpakan maka turunan² mereka aka
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/83331878-a55e5780-a2c2-11ea-87de-1af329720069.png>]]
 
+Hasilnya setiap bagian akan berlaku sebagai turunan dari suatu objek yang kita telusuri dimana dia sendiri juga merupakan gabungan beberapa objek yang lebih kecil lagi.
+
 ; Output
 
 Oleh karenanya maka pola output disetel mengikuti pola query untuk <code>class</code> turunan (bukan pola input untuk <code>class</code> induk). 
 
 [[Interface#Penampilan|<img src=https://user-images.githubusercontent.com/36441664/70690599-915d7400-1ce9-11ea-8f87-f09a9154d4e8.png>]]
 
-Diaini Anda akan saya bawa ke '''[[Publishing#Implementasi|Diagram Pohon]]''' yaitu diagram yang merepresentasikan seluruh status dari semua angka dasar yang kita sudah terapkan.
+Disini Anda akan saya bawa ke '''[[Publishing#Implementasi|Diagram Pohon]]''' yaitu diagram yang merepresentasikan seluruh status dari semua angka dasar yang kita sudah terapkan.
 
 [[Interface#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>]]
 
@@ -410,11 +412,9 @@ Dengan demikian object terakhir yang membentuk objek itu dapat kita pakai dalam 
 
 * [[Top 10 tools & extensions to pimp your GraphQL APIs|https://divante.com/blog/top-10-tools-extensions-pimp-graphql-apis/]]
 
-Hasilnya setiap bagian akan berlaku sebagai turunan dari suatu objek yang kita telusuri dimana dia sendiri juga merupakan gabungan beberapa objek yang lebih kecil lagi.
+Skema ini dilakukan mulai dari ''[[Skema#Penampilan|struktur dokumentasi]]'' ke sumber kode. Susunannya juga disesuaikan dengan skema yang sudah saya ulas diatas:
 
-<br>Ini dilakukan mulai dari ''[[Skema#Penampilan|struktur dokumentasi]]'' ke sumber kode. Susunannya juga disesuaikan dengan skema yang sudah saya ulas diatas:
-
-[[Publishing#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
+<br>[[Publishing#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
 
 Namun sedetil apapun bahasannya projek ini tidak akan banyak mengulas yang sudah orang lain buat, saya hanya tunjukkan saja berupa tautan² disitu Anda bisa pelajari lebih lanjut.
 
