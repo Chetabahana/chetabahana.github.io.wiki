@@ -81,27 +81,6 @@ Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seper
 
 [[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
 
-<br>Formasi ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
-
-; d(5 + 7) = d(12)
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-   1    2    3    4    5    6 |  7    8    9   10   11  {12}
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12}| x3 | x4 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|----------- 5 ----------|---------------- 7 ---------------|~11~|~13~|~17~|~19~|
-```
-
-Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tujuh (7) bagian''' dimana kita akan sampai ke pembagian 3+4 kolom yang masing² dibahas secara terpisah:
-
-* Konfigurasi '''tiga (3) kolom''' dibahas  di ''[[API v3]]'',
-* Konfigurasi '''empat (4) kolom''' dibahas di ''[[API v4]]'',
-* Konfigurasi '''3 versus 4 kolom''' dibahas di ''[[Skema#Implementasi|Skema]]''.
-
 
 ====Flexible====
 * [[The Simpson-Hawking Donut Universe|https://klotza.blogspot.com/2016/01/the-simpson-hawking-donut-universe.html?m=1]]
@@ -635,6 +614,27 @@ Detilnya sangat panjang jika dibahas sekarang. Kita langsung saja ke ''[[3#Manus
 ; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
 
 [[Skema#Penampilan|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
+
+<br>Formasi ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
+
+; d(5 + 7) = d(12)
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+   1    2    3    4    5    6 |  7    8    9   10   11  {12}
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12}| x3 | x4 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----------- 5 ----------|---------------- 7 ---------------|~11~|~13~|~17~|~19~|
+```
+
+Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tujuh (7) bagian''' dimana kita akan sampai ke pembagian 3+4 kolom yang masing² dibahas secara terpisah:
+
+* Konfigurasi '''tiga (3) kolom''' dibahas  di ''[[API v3]]'',
+* Konfigurasi '''empat (4) kolom''' dibahas di ''[[API v4]]'',
+* Konfigurasi '''3 versus 4 kolom''' dibahas di ''[[Skema#Implementasi|Skema]]''.
 
 ```json
 
