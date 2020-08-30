@@ -452,11 +452,6 @@ Untuk mencapai akurasi Anda akan lihat jika susunan halaman² mengalami banyak r
 [[1#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/84376116-c4d27a00-ac0a-11ea-8c3d-fbe3a08eab02.jpg>]]
 
 ====Pewarisan====
-====Komposisi====
-
-===Property===
-====Antarmuka====
-====Mekanisme====
 
 Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
 
@@ -465,6 +460,8 @@ Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[
 Konsekuensinya akan terjadi secara berulang terhadap angka ''[[27|duapuluh tujuh (27)]]'' via karakter dari pasangan  ''[[1#konsep|{11:9,13:7}]]'' atau index ''[[1#pola|{11:7,13:9}]]'' pada pola dari ''[[29#manuscript|formasi-29]]''.
 
 ; 1+2+4+8+7+5 = 27 = 3³ = 6:6:6 = 18
+
+====Komposisi====
 
 Semua ini berlaku modulus '''''[[30|tigapuluh (30)]]''''' dengan batas akhir angka ''[[29|duapuluh sembilan (29)]]'' sebagai bilangan prima terakhir dimana sistem akan kembali via akar digital ''[[11|sebelas (11)]]'' ke angka dasarnya yaitu ''[[2|dua (2)]]'' yang merepresentasikan pasangan bilangan prima awal. 
 
@@ -476,6 +473,7 @@ Dengan demikian angka kunci dari formasi ini ada pada ''[[2|dua (2)]]'' angka ya
 
 [[Program#mapping|<img src=https://user-images.githubusercontent.com/36441664/83333051-d93c7b80-a2c8-11ea-9495-e2f91df2c106.jpg width=500>]]
 
+===Property===
 
 Hasilnya akan berupa ''[[Bagan#Pengembangan|<code>class</code>]]'' baru berdasarkan query dengan perspektif berorientasi objek dari berbagai jenis aplikasi sebesar apa pun yang Anda kembangkan. 
 
@@ -484,6 +482,8 @@ Hasilnya akan berupa ''[[Bagan#Pengembangan|<code>class</code>]]'' baru berdasar
 Setiap jenis objek berbeda berasal dari kelas tertentu dari berbagai kata kunci. Anda akan melihat bahwa kata kunci ini digunakan untuk referensi contoh itu sendiri.
 
 [[https://user-images.githubusercontent.com/36441664/83331572-40563200-a2c1-11ea-951a-a626cdbb7443.png]]
+
+====Antarmuka====
 
 Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[realisasi|https://github.com/chetabahana/tree/actions]] dari [[Tree#metode|instance]] yang [[Tree#model|dimodelkan]] dalam [[Trace|implementasi]] pada ''[[data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/_skema/tree.json]]'' untuk [[skema|https://chetabahana.github.io/#chetabahana-skema?pad=6]] dari [[diagram|https://chetabahana.github.io/tree]] ini [[disetel|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section/skema/tree]] di [[Tree#collections|collections]] dan [[disusun|https://chetabahana.github.io/skema/js/draw/Tree.js]] dengan [[konfigurasi|https://github.com/chetabahana/tree/blob/gh-pages/package.json]]:
 
@@ -495,6 +495,8 @@ Sesuai ''[[Tree#pola|pola]]'' maka [[Route#identifikasi|identifikasi]] via [[rea
 </td><td>-</td><td>2</td><td>3</td><td>4</td><td>3</td><td>-</td><td>7,37</td><td>-</td><td rowspan="3">140</td></tr>
 <tr align="center"><td align="left">[[channel|https://github.com/chetabahana/chetabahana.github.io/blob/master/_feeds/section/skema/sequence/method/method1.md]]</td><td title="Start">-</td><td>20,20,28,28</td><td>-</td><td>4</td><td>4</td><td>7</td><td>9</td><td>-</td><td>7,13,20,28,28</td><td>-</td></tr>
 </table>
+
+====Mekanisme====
 
 Pada tiga (3) dimensi skema ini membentuk simpul torus pada Sistem DNA. Proyeksi secara dua (2) dimensi akan berupa ikatan hexagon dari satu (1) sentral ke tiga (3) formasi angka enam (6):
 
