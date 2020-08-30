@@ -23,11 +23,13 @@ __TOC__
 
 ==Desain==
 
+===Kelas===
+
 * [[The Best Mind Mapping App|https://thesweetsetup.com/apps/best-mind-mapping-app/]]
 
 Kita sudah membahas tentang cara ''[[cara daftar|daftar akun]]'' di GitHub berupa [[personal|akun personal]] dan [[organisasi|akun organisasi]] dimana kita dapat mengembangkan suatu project.
 
-<br>[[Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png width=600>]]
+<br>[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
 
 Setiap project merupakan pengembangan program yang dikelola dalam ''[[repository|https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories]]''. Untuk setiap [[profile|https://help.github.com/en/enterprise/2.13/user/articles/about-your-profile]] kita dapat ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' sampai '''''[[6|enam (6)]]''''' project:
 
@@ -54,11 +56,11 @@ Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan te
 
 Cara mengatur ''[[Diagram#hirarki|tata letak project]]'' sesuai dengan suatu ''[[konfigurasi angka²|https://en.wikipedia.org/wiki/List_of_numbers]]'' bentuk dalam apapun termasuk model ''hexagonal'' ini sudah kita bahas di bagian tersendiri.
 
-[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+[[Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png width=600>]]
 
 [[Implementasi#realisasi|<img src=https://user-images.githubusercontent.com/36441664/67744501-41399380-fa54-11e9-90d2-c9368962dfde.png>]]
 
-===Kelas===
+====Prinsip====
 * [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
 
 Selanjutnya kita bahas bagaimana metode ini diterapkan di ''[[layar-3|https://github.com/MarketLeader/skema/wiki]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek. 
@@ -100,7 +102,8 @@ Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tu
 * Konfigurasi '''empat (4) kolom''' dibahas di ''[[API v4]]'',
 * Konfigurasi '''3 versus 4 kolom''' dibahas di ''[[Skema#Implementasi|Skema]]''.
 
-====Prinsip====
+
+====Flexible====
 * [[The Simpson-Hawking Donut Universe|https://klotza.blogspot.com/2016/01/the-simpson-hawking-donut-universe.html?m=1]]
 * [[Plato's treatise on Pythagorean cosmology|https://www.smphillips.mysite.com/article11.htm]]
 
@@ -192,8 +195,6 @@ Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk
 216 = 180 + 36 = (36 x 5) + 36 = d(9)
 ```
 
-
-====Flexible====
 ===Object===
 916: 1, 2, 4, 229, 458, 916
 
@@ -354,15 +355,6 @@ Permutation:
 
 ===Delegasi===
 
-====Pewarisan====
-====Komposisi====
-
-===Property===
-====Antarmuka====
-====Mekanisme====
-
-==Integrasi==
-
 Tahap berikutnya adalah mengisi blok dengan urutan dari 114 [[Mapping#Piramida|angka dasar]]. Caranya yaitu kita urutkan dengan mengikuti skema dari 6 unit angka 6 yang melakukan manuver di setiap layar.
 
 ; 114 = 42 + 72 = 6 + (6 x 6) + 6 x (6 + 6) = 6 x (6 + 6) + 6 + (6 x 6) = 72 + 42 = 114
@@ -459,10 +451,12 @@ Untuk mencapai akurasi Anda akan lihat jika susunan halaman² mengalami banyak r
 
 [[1#Manuscript|<img src=https://user-images.githubusercontent.com/36441664/84376116-c4d27a00-ac0a-11ea-8c3d-fbe3a08eab02.jpg>]]
 
-===Modulasi===
-====Operasional====
+====Pewarisan====
+====Komposisi====
 
-====Pengelolaan====
+===Property===
+====Antarmuka====
+====Mekanisme====
 
 Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
 
@@ -514,7 +508,8 @@ Jadi [[representasi|https://en.wikipedia.org/wiki/UML_state_machine]] disini buk
 
 [[https://user-images.githubusercontent.com/36441664/71371174-e3a06e00-25e2-11ea-9b81-adb19397a687.png]]
 
-===Identifikasi===
+==Integrasi==
+
 Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua cabang yang ada. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari hasil query.  
 
 ; Sistem-5
@@ -539,8 +534,7 @@ Secara umum skema ini dapat dijelaskan sebagai berikut:
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74975519-c27cc200-5459-11ea-882e-bf2fcb2ea10b.png>]]
 
-====Penampilan====
-
+===Modulasi===
 ; Sistem-18
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>]]
@@ -548,6 +542,8 @@ Secara umum skema ini dapat dijelaskan sebagai berikut:
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png>]]
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png>]]
+
+====Operasional====
 
 ; Sistem-29
 
@@ -557,12 +553,15 @@ Secara umum skema ini dapat dijelaskan sebagai berikut:
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
 
+====Pengelolaan====
+
 ; Sistem 43
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=800>]]
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/85205814-e4268100-b347-11ea-96d3-630f169429f7.gif>]]
 
+===Identifikasi===
 ; Sistem-71
 
 Manuver angka enam (6) ini menimbulkan vektor antara kedua formasi berupa pengaruh vektor 71 pada angka dua (2) dan tiga (3).
@@ -575,7 +574,7 @@ Dengan demikian setiap angka berada pada '''[[2#Manuscript|Kelompok Polaritas]]'
 
 [[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
 
-
+====Penampilan====
 
 ; Sistem 89
 
