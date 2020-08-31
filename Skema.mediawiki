@@ -436,6 +436,19 @@ Nah cerita versi saya tadi baru beberapa angka saja yang tersentuh yaitu 0, 1, 2
 
 [[Home#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
 
+Susunan ini saya petakan dari konfigurasi ''[[Home#Object|True Prime Pairs]]''. Mulai integrasi pasangan kembar 5' dan 7' ke 12*, kemudian yang 5' nya saya pakai untuk '''12 ke 17''' dan yang 12* untuk '''17 ke 29'''.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+                              |-- {29}--|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5'|  7'| 11'| 13'| 17'| 19 |{17}| 12*| 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------36'-------|---36'---|
+```
+
 Supaya ceritanya mengarah ke angka 114 ini maka kedua angka yang saya bahas di atas yaitu '''[[Skema#Operasional|tujuhbelas (17)]]''' dan '''[[Skema#Pengelolaan|duapuluh sembilan (29)]]''' ini saya susun berupa halaman² berikut:
 
 ```json
@@ -518,19 +531,6 @@ Daftar Isi
 Ujung angka dari layar-1 adalah '''tujuhbelas (17)''', layar-2 adalah '''duapuluh sembilan (29)''' dan layar-3 adalah '''enampuluh delapan (68)''', jika dijumlahkan jadi '''114''':
 
 [[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/91359284-75214900-e81e-11ea-995f-fab5f3aa5180.png width=300>]]
-
-Susunan ini saya petakan dari konfigurasi ''[[Home#Object|True Prime Pairs]]''. Mulai integrasi pasangan kembar 5' dan 7' ke 12*, kemudian yang 5' nya saya pakai untuk 12 ke 17 dan yang 12* untuk 17 ke 29.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-                              |-- {29}--|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5'|  7'| 11'| 13'| 17'| 19 |{17}| 12*| 11 | 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|---------36'-------|---36'---|
-```
 
 Jika kita gabungkan kedua angka '''17 dan 29''' ini maka ketemu angka '''1729''', persis sesuai dengan angka acuan dari formasi dasar sistem dari projek ini yaitu '''[[Skema#Formasi|Formasi-1729]]'''.
 
