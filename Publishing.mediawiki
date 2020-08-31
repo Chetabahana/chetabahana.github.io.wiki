@@ -521,7 +521,27 @@ Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patok
 * Per 2 baris harus ada dalam bidang segitiga yang sama dari angka layar,
 * Per 4 baris harus ada dalam batas layar oleh angka 29, 43, dan 89.
 
+```json
+
+id: 16
+
+---+-----+-----
+ 1 | 1   | 21
+---+-----+-----
+ 2 | 22  | 34
+---+-----+-----
+ 3 | 35  | 89
+---+-----+-----
+ 4 | 90  | 119
+---+-----+-----
+ 5 | 120 | 124
+---+-----+-----
+ 6 | 125 | 128
+---+-----+-----
+```
+
 ====Implementasi====
+
 Detilnya sangat panjang jika dibahas sekarang. Kita langs
 ung saja ke ''[[3#Manuscript|formasi akhir]]'' berikut ini:
 
@@ -549,25 +569,6 @@ Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tu
 * Konfigurasi '''tiga (3) kolom''' dibahas  di ''[[API v3]]'',
 * Konfigurasi '''empat (4) kolom''' dibahas di ''[[API v4]]'',
 * Konfigurasi '''sembilan (9) kolom''' dibahas di ''[[Skema#Implementasi|Skema]]''.
-
-```json
-
-id: 16
-
----+-----+-----
- 1 | 1   | 21
----+-----+-----
- 2 | 22  | 34
----+-----+-----
- 3 | 35  | 89
----+-----+-----
- 4 | 90  | 119
----+-----+-----
- 5 | 120 | 124
----+-----+-----
- 6 | 125 | 128
----+-----+-----
-```
 
 Bagaimana skema ini diterapkan?<br>Silahkan ikuti ''[[Program#Bagan|selanjutnya]]''..
 
