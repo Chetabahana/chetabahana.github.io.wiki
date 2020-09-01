@@ -508,11 +508,11 @@ Permutations:
 
 ```
 
-Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patokan sebagai berikut:
+Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patokan sebaran vektor dari angka ''[[Home#Object|13 ke 77]]'' dari objek 25 yang mengisi layar-3 sebagai berikut:
 
-* Per 1 baris harus ada dalam 1 garis atau sejajar dengan angka sebelumnya,
-* Per 2 baris harus ada dalam bidang segitiga yang sama dari angka layar,
-* Per 4 baris harus ada dalam batas layar oleh angka 29, 43, dan 89.
+* Layar-1 diisi oleh angka 1 sd 6, jumlah 1-2+3+4+5+6 = 21.
+* Layar-2 diisi oleh 36 angka mulai 7 sd 42, selisihnya 42 - 7 = 35.
+* Layar-3 diisi oleh 36+36 = 72 angka berkelompok mulai 43 sd 78 dan 79 sd 114
 
 Kemudian kita ambil patokan ini dengan bagan dasar dari chart di atas:
 
