@@ -382,18 +382,15 @@ Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk
 
 ====Mekanisme====
 
-==Integrasi==
-
 Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua cabang yang ada. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari hasil query.  
 
 ; Sistem-5
 
 [[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg>]]
 
-; Sistem-6
-
-===Modulasi===
 Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² kita akan fokus ke hexagon yang mendukung tentang ''[[Package#Artifacts|distribusi bilangan]]'' prima saja seperti ini:
+
+==Integrasi==
 
 ; Sistem-18
 
@@ -403,8 +400,7 @@ Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² k
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png>]]
 
-====Operasional====
-
+===Modulasi===
 ; Sistem-29
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>]]
@@ -413,7 +409,7 @@ Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² k
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
 
-====Pengelolaan====
+====Operasional====
 
 ; Sistem 43
 
@@ -421,7 +417,8 @@ Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² k
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/85205814-e4268100-b347-11ea-96d3-630f169429f7.gif>]]
 
-===Identifikasi===
+====Pengelolaan====
+
 ; Sistem-71
 
 Manuver angka enam (6) ini menimbulkan vektor antara kedua formasi berupa pengaruh vektor 71 pada angka dua (2) dan tiga (3).
@@ -444,7 +441,10 @@ Secara umum skema ini dapat dijelaskan sebagai berikut:
 * Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
 * Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
 
-; Sistem-77
+===Identifikasi===
+
+; 6 + 10 + 15 = 16 + 15 = 6 + 25 = 31
+
 ```json
 13, 16, 18, 21, 23, 25, 
 28, 30, 32, 34, 36, 38, 40, 42, 45, 47, 
