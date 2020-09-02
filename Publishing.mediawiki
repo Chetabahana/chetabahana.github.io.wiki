@@ -443,6 +443,72 @@ Secara umum skema ini dapat dijelaskan sebagai berikut:
 
 ===Identifikasi===
 
+Skema ini adalah yang paling mendekati skema angka² pada projek ini. Anda bisa dapatkan dia dengan menelusuri pencaharian dengan kata kunci: ''[[hexagon chart|https://www.google.com/search?q=hexagon+chart&tbm=isch]]'':
+
+<br>[[Skema#Object|<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>]]
+
+Sebenarnya dia bahas ''[[soal market|https://commons.wikimedia.org/wiki/File:The_Hexagon_Chart_and_the_Corn_Market_Top_in_March_1925.jpg]]'' namun skema dari angka² yang tercantum mengarah ke apa yang sudah kita bahas di atas utamanya yang berhubungan dengan '''139, 192, dan 619'''.
+
+# Angka terkumpul hexagon '''lebah''', berbaris '''semut''' dan berputar bak sarang '''laba²''',
+# Angka proses '''96''' ada di ujung angka 1 dan urut '''''96,68,73,74,1''''' dalam sebidang,
+# Angka '''''[[0#Profile|(1,9,2)]]''''' berada dalam satu segitiga yang tidak terpisah oleh angka lain,
+# Angka 6, 18, 36, 60, 90 atau 91 - 1, 126, '''168''' atau 100 + 68, dan 6³ atau '''216''',
+# Angka '''''[[1#Skema|(6,1,9)]]''''' ada pada satu garis dengan 43, 101, '''139''' dan 17² atau '''289'''.
+
+Angka² dipetakan berdasarkan  ''[[astrologi|https://en.m.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' jadi dia merupakan representasi alamiah (nature). Karena itu saya pakai sebagai ''[[Home#Prinsip|basis]]'' penerapan ''[[Program#Metoda|114 angka dasar]]'' pada ''[[Skema#Implementasi|Skema (3) Tiga Layar]]'':
+
+; 114th prime = 619 = 6 & 19 » 6 x 19 = 6 x (1+6+(6+6)) = 6 + 36 + 72 = 114
+
+```json
+
+True Prime Pairs:
+(1,2), (4,13), (17,19)
+
+layer| 1st |       2nd       |                3rd                |∑(2,3)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     |  7  | 37  | 38  | 61  | 62  | 91  | 92  | 93  | 94  |
+  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     |  8  | 39  | 40  | 63  | 64  | 95  | 96  | 97  | 98  |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     |  9  | 41  | 42  | 65  | 66  | 67  | 68  | 99  | 100 |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 10  | 19  | 20  | 43  | 44  | 69  | 70  | 101 | 102 |
+  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 11  |{21} | 22  | 45  | 46  | 71  | 103 | 104 | 105 |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 12  | 23  | 24  | 47  | 48  | 72  | 106 | 107 | 108 | 
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 13  |{25} | 26  | 49  | 50  | 73  | 74  | 109 | 110 |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 14  | 27  | 28  | 51  | 52  | 75  | 76  | 111 | 112 |
+  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 15  | 29  | 30  | 53  | 54  | 77  | 78  | 113 | 114 | 
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 16  | 31  | 32  | 55  | 56  | 79  | 80  | 81  | 82  |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 17  | 33  |{34} | 57  | 58  | 83  | 84  | 85  | 86  |
+  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 18  |{35} | 36  | 59  | 60  | 87  | 88  |{89} |{90} |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+  ∑  |{21} |     |     |     |     |     |     |     |     |     |
+
+Permutations:
+
+```
+
+Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patokan sebaran vektor dari angka ''[[Home#Orientasi|77 objek]]'' dari angka 25 di layar-3 dengan format distribusi angka '''''[[Skema#Penampilan|17 dan 29]]''''' yaitu ''18 ke 43'' dan ''43 ke 68'':
+
+* Layar-1 diisi oleh angka '''1 sd 6''', jumlah 1-2+3+4+5+6 = 21,
+* Layar-2 diisi oleh 36 angka mulai '''7 sd 42''', selisihnya 42-7 = 35,
+* Layar-3 diisi oleh dua (2) kelompok 36+36: '''43 sd 78''' dan '''79 sd 114'''.
+
+Kemudian kita ambil patokan ini dengan bagan dasar dari chart di atas:
+
+<br>[[https://user-images.githubusercontent.com/36441664/91842222-dd888400-ec7d-11ea-95ce-91e5edb2008c.png]]
+
+
+====Penampilan====
+
 ; 6 + 10 + 15 = 16 + 15 = 6 + 25 = 31
 
 ```json
@@ -523,73 +589,6 @@ layer|  i  | f1 | f2 | f3
 -----+-----+----+----+----
 ```
 
-[[https://user-images.githubusercontent.com/36441664/91682311-4dfaac80-eb7b-11ea-932b-dd8b671f9a23.gif]]
-
-====Penampilan====
-
-Skema ini adalah yang paling mendekati skema angka² pada projek ini. Anda bisa dapatkan dia dengan menelusuri pencaharian dengan kata kunci: ''[[hexagon chart|https://www.google.com/search?q=hexagon+chart&tbm=isch]]'':
-
-<br>[[Skema#Object|<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>]]
-
-Sebenarnya dia bahas ''[[soal market|https://commons.wikimedia.org/wiki/File:The_Hexagon_Chart_and_the_Corn_Market_Top_in_March_1925.jpg]]'' namun skema dari angka² yang tercantum mengarah ke apa yang sudah kita bahas di atas utamanya yang berhubungan dengan '''139, 192, dan 619'''.
-
-# Angka terkumpul hexagon '''lebah''', berbaris '''semut''' dan berputar bak sarang '''laba²''',
-# Angka proses '''96''' ada di ujung angka 1 dan urut '''''96,68,73,74,1''''' dalam sebidang,
-# Angka '''''[[0#Profile|(1,9,2)]]''''' berada dalam satu segitiga yang tidak terpisah oleh angka lain,
-# Angka 6, 18, 36, 60, 90 atau 91 - 1, 126, '''168''' atau 100 + 68, dan 6³ atau '''216''',
-# Angka '''''[[1#Skema|(6,1,9)]]''''' ada pada satu garis dengan 43, 101, '''139''' dan 17² atau '''289'''.
-
-Angka² dipetakan berdasarkan  ''[[astrologi|https://en.m.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' jadi dia merupakan representasi alamiah (nature). Karena itu saya pakai sebagai ''[[Home#Prinsip|basis]]'' penerapan ''[[Program#Metoda|114 angka dasar]]'' pada ''[[Skema#Implementasi|Skema (3) Tiga Layar]]'':
-
-; 114th prime = 619 = 6 & 19 » 6 x 19 = 6 x (1+6+(6+6)) = 6 + 36 + 72 = 114
-
-```json
-
-True Prime Pairs:
-(1,2), (4,13), (17,19)
-
-layer| 1st |       2nd       |                3rd                |∑(2,3)
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     |  7  | 37  | 38  | 61  | 62  | 91  | 92  | 93  | 94  |
-  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     |  8  | 39  | 40  | 63  | 64  | 95  | 96  | 97  | 98  |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     |  9  | 41  | 42  | 65  | 66  | 67  | 68  | 99  | 100 |
-     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 10  | 19  | 20  | 43  | 44  | 69  | 70  | 101 | 102 |
-  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 11  |{21} | 22  | 45  | 46  | 71  | 103 | 104 | 105 |
-     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 12  | 23  | 24  | 47  | 48  | 72  | 106 | 107 | 108 | 
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 13  |{25} | 26  | 49  | 50  | 73  | 74  | 109 | 110 |
-     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 14  | 27  | 28  | 51  | 52  | 75  | 76  | 111 | 112 |
-  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 15  | 29  | 30  | 53  | 54  | 77  | 78  | 113 | 114 | 
-     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 16  | 31  | 32  | 55  | 56  | 79  | 80  | 81  | 82  |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 17  | 33  |{34} | 57  | 58  | 83  | 84  | 85  | 86  |
-  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 18  |{35} | 36  | 59  | 60  | 87  | 88  |{89} |{90} |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-  ∑  |{21} |     |     |     |     |     |     |     |     |     |
-
-Permutations:
-
-```
-
-Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patokan sebaran vektor dari angka ''[[Home#Orientasi|77 objek]]'' dari angka 25 di layar-3 dengan format distribusi angka '''''[[Skema#Penampilan|17 dan 29]]''''' yaitu ''18 ke 43'' dan ''43 ke 68'':
-
-* Layar-1 diisi oleh angka '''1 sd 6''', jumlah 1-2+3+4+5+6 = 21,
-* Layar-2 diisi oleh 36 angka mulai '''7 sd 42''', selisihnya 42-7 = 35,
-* Layar-3 diisi oleh dua (2) kelompok 36+36: '''43 sd 78''' dan '''79 sd 114'''.
-
-Kemudian kita ambil patokan ini dengan bagan dasar dari chart di atas:
-
-<br>[[https://user-images.githubusercontent.com/36441664/91842222-dd888400-ec7d-11ea-95ce-91e5edb2008c.png]]
-
 Hasil akhirnya adalah berupa skema hexagon dari komposisi ''[[16#Pola|objek 16]]'' berikut:
 
 ; 1 & 6 = 16
@@ -612,6 +611,8 @@ id: 16
  6 | 125 | 128
 ---+-----+-----
 ```
+
+[[https://user-images.githubusercontent.com/36441664/91682311-4dfaac80-eb7b-11ea-932b-dd8b671f9a23.gif]]
 
 ====Implementasi====
 
