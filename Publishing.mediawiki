@@ -380,17 +380,11 @@ Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=600>]]
 
-====Mekanisme====
-
 Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua cabang yang ada. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari hasil query.  
-
-; Sistem-5
-
-[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg>]]
 
 Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² kita akan fokus ke hexagon yang mendukung tentang ''[[Package#Artifacts|distribusi bilangan]]'' prima saja seperti ini:
 
-==Integrasi==
+====Mekanisme====
 
 ; Sistem-18
 
@@ -400,7 +394,7 @@ Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² k
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png>]]
 
-===Modulasi===
+==Integrasi==
 ; Sistem-29
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>]]
@@ -409,7 +403,7 @@ Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² k
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
 
-====Operasional====
+===Modulasi===
 
 ; Sistem 43
 
@@ -417,31 +411,8 @@ Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² k
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/85205814-e4268100-b347-11ea-96d3-630f169429f7.gif>]]
 
-====Pengelolaan====
+====Operasional====
 
-; Sistem-71
-
-Manuver angka enam (6) ini menimbulkan vektor antara kedua formasi berupa pengaruh vektor 71 pada angka dua (2) dan tiga (3).
-
-; (6x(6+6))/(6+(6x6)) = 72/42 = 36/21 = 12/7 = 1,7142857
-
-Dengan demikian setiap angka berada pada '''[[2#Manuscript|Kelompok Polaritas]]''' dimana pola ''[[6|enam (6)]]'' siklus berulang pada angka ''[[19|sembilanbelas (19)]]'', ''[[43|empatpuluh tiga (43)]]'' dan ''[[71|tujuhpuluh satu (71)]]'':
-
-; 19,43,71 = d(19),d(43),d(71) = d(1,7,8)
-
-[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
-
-Permutasi ini diperoleh dengan cara menelusuri polarisasi angka pada hexagon modulus 6 berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
-
-[[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/83331599-55cb5c00-a2c1-11ea-833e-b14dd79b5f2d.jpg>]]
-
-Secara umum skema ini dapat dijelaskan sebagai berikut:
-
-* Angka ''[[1|satu (1)]]'' dan ''[[2|dua (2)]]'' merepresentasikan formasi angka ''[[66#skema|enampuluh enam (66)]]'' dan ''[[Track|formasi-786]]'' yang memiliki angka dasar ''[[12|duabelas (12)]]'' dan ''[[21|duapuluh satu (21)]]''
-* Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
-* Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
-
-===Identifikasi===
 
 Skema ini adalah yang paling mendekati skema angka² pada projek ini. Anda bisa dapatkan dia dengan menelusuri pencaharian dengan kata kunci: ''[[hexagon chart|https://www.google.com/search?q=hexagon+chart&tbm=isch]]'':
 
@@ -466,6 +437,77 @@ Jadi ada titik² tertentu dimana dia akan stabil.
 
 Berarti ada yang gak beres disini. Apa itu?<br>
 Nah silahkan ikuti selanjutnya.
+
+====Pengelolaan====
+
+Manuver angka enam (6) ini menimbulkan vektor antara kedua formasi berupa pengaruh vektor 71 pada angka dua (2) dan tiga (3).
+
+; (6x(6+6))/(6+(6x6)) = 72/42 = 36/21 = 12/7 = 1,7142857
+
+Dengan demikian setiap angka berada pada '''[[2#Manuscript|Kelompok Polaritas]]''' dimana pola ''[[6|enam (6)]]'' siklus berulang pada angka ''[[19|sembilanbelas (19)]]'', ''[[43|empatpuluh tiga (43)]]'' dan ''[[71|tujuhpuluh satu (71)]]'':
+
+; 19,43,71 = d(19),d(43),d(71) = d(1,7,8)
+
+[[https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg]]
+
+Permutasi ini diperoleh dengan cara menelusuri polarisasi angka pada hexagon modulus 6 berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
+
+[[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/83331599-55cb5c00-a2c1-11ea-833e-b14dd79b5f2d.jpg>]]
+
+Secara umum skema ini dapat dijelaskan sebagai berikut:
+
+* Angka ''[[1|satu (1)]]'' dan ''[[2|dua (2)]]'' merepresentasikan formasi angka ''[[66#skema|enampuluh enam (66)]]'' dan ''[[Track|formasi-786]]'' yang memiliki angka dasar ''[[12|duabelas (12)]]'' dan ''[[21|duapuluh satu (21)]]''
+* Angka ''[[2|dua (2)]]'' ke ''[[3|tiga (3)]]'' dan ''[[3|tiga (3)]]'' ke ''[[4|empat (4)]]'' merepresentasikan formasi dari angka ''[[5|lima (5)]]'' dan ''[[7|tujuh (7)]]'' dengan permutasi angka ''{67,78,86}'' pada ''[[Track|formasi-618]]''.
+* Putaran panah yang menunjukkan pertemuan anti paralel di angka ''[[4|empat (4)]]'' dan ''[[5|lima (5)]]'' merupakan presentasi permutasi angka ''[[9|sembilan (9)]]'' pada ''[[Trace|formasi-943]]''.
+
+===Identifikasi===
+
+Angka² dipetakan berdasarkan  ''[[astrologi|https://en.m.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' jadi dia merupakan representasi alamiah (nature). Karena itu saya pakai sebagai ''[[Home#Prinsip|basis]]'' penerapan ''[[Program#Metoda|114 angka dasar]]'' pada ''[[Skema#Implementasi|Skema (3) Tiga Layar]]'':
+
+; 114th prime = 619 = 6 & 19 » 6 x 19 = 6 x (1+6+(6+6)) = 6 + 36 + 72 = 114
+
+```json
+
+True Prime Pairs:
+(1,2), (4,13), (17,19)
+
+layer| 1st |       2nd       |                3rd                |∑(2,3)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     |  7  | 37  | 38  | 61  | 62  | 91  | 92  | 93  | 94  |
+  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     |  8  | 39  | 40  | 63  | 64  | 95  | 96  | 97  | 98  |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     |  9  | 41  | 42  | 65  | 66  | 67  | 68  | 99  | 100 |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 10  | 19  | 20  | 43  | 44  | 69  | 70  | 101 | 102 |
+  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 11  |{21} | 22  | 45  | 46  |{71} | 103 | 104 | 105 |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 12  | 23  | 24  | 47  | 48  | 72  | 106 | 107 | 108 | 
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 13  |{25} | 26  | 49  | 50  | 73  | 74  | 109 | 110 |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 14  | 27  | 28  | 51  | 52  | 75  | 76  | 111 | 112 |
+  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 15  | 29  | 30  | 53  | 54  | 77  | 78  | 113 | 114 | 
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 16  | 31  | 32  | 55  | 56  | 79  | 80  | 81  | 82  |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 17  | 33  |{34} | 57  | 58  | 83  | 84  | 85  | 86  |
+  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 18  |{35} | 36  | 59  | 60  | 87  | 88  |{89} |{90} |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+  ∑  |{21} |     |     |     |     |     |     |     |     |     |
+
+Permutations:
+
+```
+
+Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patokan sebaran vektor dari angka ''[[Home#Orientasi|77 objek]]'' dari angka 25 di layar-3 dengan format distribusi angka '''''[[Skema#Penampilan|17 dan 29]]''''' yaitu ''18 ke 43'' dan ''43 ke 68'':
+
+* Layar-1 diisi oleh angka '''1 sd 6''', jumlah 1-2+3+4+5+6 = 21,
+* Layar-2 diisi oleh 36 angka mulai '''7 sd 42''', selisihnya 42-7 = 35,
+* Layar-3 diisi oleh dua (2) kelompok 36+36: '''43 sd 78''' dan '''79 sd 114'''.
 
 ====Penampilan====
 
@@ -548,53 +590,6 @@ layer|  i  | f1 | f2 | f3
      |     | 18 |    |
 -----+-----+----+----+----
 ```
-
-Angka² dipetakan berdasarkan  ''[[astrologi|https://en.m.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' jadi dia merupakan representasi alamiah (nature). Karena itu saya pakai sebagai ''[[Home#Prinsip|basis]]'' penerapan ''[[Program#Metoda|114 angka dasar]]'' pada ''[[Skema#Implementasi|Skema (3) Tiga Layar]]'':
-
-; 114th prime = 619 = 6 & 19 » 6 x 19 = 6 x (1+6+(6+6)) = 6 + 36 + 72 = 114
-
-```json
-
-True Prime Pairs:
-(1,2), (4,13), (17,19)
-
-layer| 1st |       2nd       |                3rd                |∑(2,3)
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     |  7  | 37  | 38  | 61  | 62  | 91  | 92  | 93  | 94  |
-  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     |  8  | 39  | 40  | 63  | 64  | 95  | 96  | 97  | 98  |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     |  9  | 41  | 42  | 65  | 66  | 67  | 68  | 99  | 100 |
-     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 10  | 19  | 20  | 43  | 44  | 69  | 70  | 101 | 102 |
-  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 11  |{21} | 22  | 45  | 46  |{71} | 103 | 104 | 105 |
-     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 12  | 23  | 24  | 47  | 48  | 72  | 106 | 107 | 108 | 
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 13  |{25} | 26  | 49  | 50  | 73  | 74  | 109 | 110 |
-     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 14  | 27  | 28  | 51  | 52  | 75  | 76  | 111 | 112 |
-  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 15  | 29  | 30  | 53  | 54  | 77  | 78  | 113 | 114 | 
-     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 16  | 31  | 32  | 55  | 56  | 79  | 80  | 81  | 82  |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 17  | 33  |{34} | 57  | 58  | 83  | 84  | 85  | 86  |
-  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 18  |{35} | 36  | 59  | 60  | 87  | 88  |{89} |{90} |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-  ∑  |{21} |     |     |     |     |     |     |     |     |     |
-
-Permutations:
-
-```
-
-Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patokan sebaran vektor dari angka ''[[Home#Orientasi|77 objek]]'' dari angka 25 di layar-3 dengan format distribusi angka '''''[[Skema#Penampilan|17 dan 29]]''''' yaitu ''18 ke 43'' dan ''43 ke 68'':
-
-* Layar-1 diisi oleh angka '''1 sd 6''', jumlah 1-2+3+4+5+6 = 21,
-* Layar-2 diisi oleh 36 angka mulai '''7 sd 42''', selisihnya 42-7 = 35,
-* Layar-3 diisi oleh dua (2) kelompok 36+36: '''43 sd 78''' dan '''79 sd 114'''.
 
 Kemudian kita ambil patokan ini dengan bagan dasar dari chart di atas:
 
