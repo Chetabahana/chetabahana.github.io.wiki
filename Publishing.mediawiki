@@ -25,6 +25,24 @@ __TOC__
 
 [[https://user-images.githubusercontent.com/36441664/92107050-5c60f680-ee0f-11ea-96bc-204c4fb57ad8.jpg]]
 
+Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
+
+[[Program#pattern|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
+
+Konsekuensinya akan terjadi secara berulang terhadap angka ''[[27|duapuluh tujuh (27)]]'' via karakter dari pasangan  ''[[1#konsep|{11:9,13:7}]]'' atau index ''[[1#pola|{11:7,13:9}]]'' pada pola dari ''[[29#manuscript|formasi-29]]''.
+
+; 1+2+4+8+7+5 = 27 = 3³ = 6:6:6 = 18
+
+Semua ini berlaku modulus '''''[[30|tigapuluh (30)]]''''' dengan batas akhir angka ''[[29|duapuluh sembilan (29)]]'' sebagai bilangan prima terakhir dimana sistem akan kembali via akar digital ''[[11|sebelas (11)]]'' ke angka dasarnya yaitu ''[[2|dua (2)]]'' yang merepresentasikan pasangan bilangan prima awal. 
+
+<br>[[Program#realisasi|<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=550>]]
+
+Dengan demikian angka kunci dari formasi ini ada pada ''[[2|dua (2)]]'' angka yaitu ''[[1|satu (1)]]'' dan ''[[7|tujuh (7)]]'' yang berujung di angka ''[[29|duapuluh sembilan (29)]]'' dengan angka dasar sama dengan dua. Jika digabung akan muncul angka ''1729'' sebagai formasi sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]''.
+
+<blockquote><b>''[[Program#bagan|If you knew the magnificence of 1729 you would have a key to the universe.]]''</b></blockquote>
+
+[[Program#mapping|<img src=https://user-images.githubusercontent.com/36441664/83333051-d93c7b80-a2c8-11ea-9495-e2f91df2c106.jpg width=500>]]
+
 ===Kelas===
 
 * [[The Best Mind Mapping App|https://thesweetsetup.com/apps/best-mind-mapping-app/]]
@@ -324,23 +342,48 @@ Permutation:
 
 ====Komposisi====
 
-Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
+```json
+True Prime Pairs:
+(1,2), (4,13), (17,19)
 
-[[Program#pattern|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
+layer| 1st |       2nd       |                3rd                |∑(2,3)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     |  7  | 37  | 38  | 62  | 63  | 64  | 93  | 94  | 95  |
+  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     |  8  | 39  | 40  | 65  | 66  | 67  | 96  | 97  | 98  |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     |  9  | 41  | 42  |{43} | 68  | 69  | 99  | 100 | 101 |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 10  | 20  | 21  | 44  | 45  | 70  | 102 | 103 | 104 |
+  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 11  | 22  | 23  | 46  | 47  |{71} | 105 | 106 | 107 |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 12  | 24  | 25  | 48  | 49  | 72  | 108 | 109 | 110 | 
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 13  | 26  | 27  | 50  | 51  | 73  | 74  | 111 | 112 |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 14  | 28  | 29  | 52  | 53  | 75  | 76  | 113 | 114 |
+  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 15  | 30  | 31  | 54  | 55  | 77  | 78  | 79  | 80  | 
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 16  | 32  | 33  | 56  | 57  | 81  | 82  | 83  | 84  |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 17  | 34  | 35  | 58  | 59  | 85  | 86  | 87  | 88  |
+  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+     |     | 18  |{19} | 36  | 60  | 61  | 89  | 90  | 91  | 92  |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
+  ∑  | 21  |     |     |     |     |     |     |     |     |     |
 
-Konsekuensinya akan terjadi secara berulang terhadap angka ''[[27|duapuluh tujuh (27)]]'' via karakter dari pasangan  ''[[1#konsep|{11:9,13:7}]]'' atau index ''[[1#pola|{11:7,13:9}]]'' pada pola dari ''[[29#manuscript|formasi-29]]''.
+Permutations:
+```
 
-; 1+2+4+8+7+5 = 27 = 3³ = 6:6:6 = 18
+Angka² dipetakan berdasarkan  ''[[astrologi|https://en.m.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' jadi dia merupakan representasi alamiah (nature). Karena itu saya pakai sebagai ''[[Home#Prinsip|basis]]'' penerapan ''[[Program#Metoda|114 angka dasar]]'' pada ''[[Skema#Implementasi|Skema (3) Tiga Layar]]'':
 
-Semua ini berlaku modulus '''''[[30|tigapuluh (30)]]''''' dengan batas akhir angka ''[[29|duapuluh sembilan (29)]]'' sebagai bilangan prima terakhir dimana sistem akan kembali via akar digital ''[[11|sebelas (11)]]'' ke angka dasarnya yaitu ''[[2|dua (2)]]'' yang merepresentasikan pasangan bilangan prima awal. 
+; 114th prime = 619 = 6 & 19 » 6 x 19 = 6 x (1+6+(6+6)) = 6 + 36 + 72 = 114
 
-<br>[[Program#realisasi|<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=550>]]
+[[https://user-images.githubusercontent.com/36441664/91682311-4dfaac80-eb7b-11ea-932b-dd8b671f9a23.gif]]
 
-Dengan demikian angka kunci dari formasi ini ada pada ''[[2|dua (2)]]'' angka yaitu ''[[1|satu (1)]]'' dan ''[[7|tujuh (7)]]'' yang berujung di angka ''[[29|duapuluh sembilan (29)]]'' dengan angka dasar sama dengan dua. Jika digabung akan muncul angka ''1729'' sebagai formasi sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]''.
-
-<blockquote><b>''[[Program#bagan|If you knew the magnificence of 1729 you would have a key to the universe.]]''</b></blockquote>
-
-[[Program#mapping|<img src=https://user-images.githubusercontent.com/36441664/83333051-d93c7b80-a2c8-11ea-9495-e2f91df2c106.jpg width=500>]]
+<br>Pada dasarnya metoda projek dilakukan seperti ini, jika suatu tema tidak cocok maka dia akan terasa ganjil atau gak nyambung, jadi solusinya sundul aja tempat lain sampai nyambung. 
 
 ===Property===
 
@@ -499,49 +542,6 @@ Jelas disini tidak semua angka akan dapat posisi bangku sesuai maunya, karena re
 Nah silahkan Anda simulasi bagaimana akhirnya posisi mereka. Tidak perlu pakai rumus, patokannya adalah berpijak pada kondisi yang senatural dan selogis mungkin.
 
 ====Pengelolaan====
-
-```json
-True Prime Pairs:
-(1,2), (4,13), (17,19)
-
-layer| 1st |       2nd       |                3rd                |∑(2,3)
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     |  7  | 37  | 38  | 62  | 63  | 64  | 93  | 94  | 95  |
-  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     |  8  | 39  | 40  | 65  | 66  | 67  | 96  | 97  | 98  |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     |  9  | 41  | 42  |{43} | 68  | 69  | 99  | 100 | 101 |
-     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 10  | 20  | 21  | 44  | 45  | 70  | 102 | 103 | 104 |
-  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 11  | 22  | 23  | 46  | 47  |{71} | 105 | 106 | 107 |
-     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 12  | 24  | 25  | 48  | 49  | 72  | 108 | 109 | 110 | 
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 13  | 26  | 27  | 50  | 51  | 73  | 74  | 111 | 112 |
-     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 14  | 28  | 29  | 52  | 53  | 75  | 76  | 113 | 114 |
-  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 15  | 30  | 31  | 54  | 55  | 77  | 78  | 79  | 80  | 
-     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 16  | 32  | 33  | 56  | 57  | 81  | 82  | 83  | 84  |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 17  | 34  | 35  | 58  | 59  | 85  | 86  | 87  | 88  |
-  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-     |     | 18  |{19} | 36  | 60  | 61  | 89  | 90  | 91  | 92  |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------
-  ∑  | 21  |     |     |     |     |     |     |     |     |     |
-
-Permutations:
-```
-
-Angka² dipetakan berdasarkan  ''[[astrologi|https://en.m.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' jadi dia merupakan representasi alamiah (nature). Karena itu saya pakai sebagai ''[[Home#Prinsip|basis]]'' penerapan ''[[Program#Metoda|114 angka dasar]]'' pada ''[[Skema#Implementasi|Skema (3) Tiga Layar]]'':
-
-; 114th prime = 619 = 6 & 19 » 6 x 19 = 6 x (1+6+(6+6)) = 6 + 36 + 72 = 114
-
-[[https://user-images.githubusercontent.com/36441664/91682311-4dfaac80-eb7b-11ea-932b-dd8b671f9a23.gif]]
-
-<br>Pada dasarnya metoda projek dilakukan seperti ini, jika suatu tema tidak cocok maka dia akan terasa ganjil atau gak nyambung, jadi solusinya sundul aja tempat lain sampai nyambung. 
 
 ===Identifikasi===
 
