@@ -342,57 +342,6 @@ Permutation:
 
 ====Komposisi====
 
-Jika Anda sama dengan saya maka hasilnya akan seperti tabulasi dibawah ini. Dia merupakan basis yang saya gunakan pada ''[[Home#Pewarisan|pengelompokan]]'' dari foasi objek '''13 ke 17'''.
-
-```json
-True Prime Pairs:
-(1,2), (4,13), (17,19)
-
-layer| 1st |       2nd       |                3rd                |∑(2,3)
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
-     |     |  7  | 37  | 38  | 62  | 63  | 64  | 93  | 94  | 95  |             |
-  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------       5¨
-     |     |  8  | 39  | 40  | 65  | 66  | 67  | 96  | 97  | 98  |             |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
-     |     |  9  | 41  | 42  |{43} | 68  | 69  | 99  | 100 | 101 |             |
-     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------       7¨
-     |     | 10  | 20  | 21  | 44  | 45  | 70  | 102 | 103 | 104 |             |
-  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
-     |     | 11  | 22  | 23  | 46  | 47  |{71} | 105 | 106 | 107 |             |
-     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      11¨
-     |     | 12  | 24  | 25  | 48  | 49  | 72  | 108 | 109 | 110 |             |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
-     |     | 13  | 26  | 27  | 50  | 51  | 73  | 74  | 111 | 112 |             |
-     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      13¨
-     |     | 14  | 28  | 29  | 52  | 53  | 75  | 76  | 113 | 114 |             |
-  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
-     |     | 15  | 30  | 31  | 54  | 55  | 77  | 78  | 79  | 80  |             |
-     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      17¨
-     |     | 16  | 32  | 33  | 56  | 57  | 81  | 82  | 83  | 84  |             |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
-     |     | 17  | 34  | 35  | 58  | 59  | 85  | 86  | 87  | 88  |             |
-  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      19¨
-     |     | 18  |{19} | 36  | 60  | 61  | 89  | 90  | 91  | 92  |             |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
-  ∑  | 21  |     |     |     |     |     |     |     |     |     |
-
-Permutations:
-12 (objects)  = 111 (1 & 11)
-13 (objects)  = 1 to 43 (18+25)
-14 (objects)  = 43 to 68 (Δ25Φ52)
-15 (objects)  = 69 to 99 (Δ31=77)
-16 (objects)  = 100 to 114 (14+114=128)
-17 (objects)  = 12 (objects) = 111 (21Φ786)
-```
-
-Angka² dipetakan berdasarkan  ''[[astrologi|https://en.m.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' jadi dia merupakan representasi alamiah (nature). Karena itu saya pakai sebagai ''[[Home#Prinsip|basis]]'' penerapan ''[[Program#Metoda|114 angka dasar]]'' pada ''[[Skema#Implementasi|Skema (3) Tiga Layar]]'':
-
-; 114th prime = 619 = 6 & 19 » 6 x 19 = 6 x (1+6+(6+6)) = 6 + 36 + 72 = 114
-
-[[https://user-images.githubusercontent.com/36441664/91682311-4dfaac80-eb7b-11ea-932b-dd8b671f9a23.gif]]
-
-<br>Pada dasarnya metoda projek dilakukan seperti ini, jika suatu tema tidak cocok maka dia akan terasa ganjil atau gak nyambung, jadi solusinya sundul aja tempat lain sampai nyambung. 
-
 ===Property===
 
 Hasilnya akan berupa ''[[Bagan#Pengembangan|<code>class</code>]]'' baru berdasarkan query dengan perspektif berorientasi objek dari berbagai jenis aplikasi sebesar apa pun yang Anda kembangkan. 
@@ -551,8 +500,6 @@ Nah silahkan Anda simulasi bagaimana akhirnya posisi mereka. Tidak perlu pakai r
 
 ====Pengelolaan====
 
-===Identifikasi===
-
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74548400-5d6c2c80-4f80-11ea-99fa-0ec6877e0ff4.png width=400>]]
 
 Permutasi ini diperoleh dengan cara menelusuri polarisasi angka pada hexagon modulus 6 berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
@@ -581,7 +528,7 @@ Walaupun sudah cukup membantu namun polaritas angka² ini masih sangat kasar kar
 
 Nah kita akan sampai kesana.
 
-====Penampilan====
+===Identifikasi===
 
 ; 6 + 10 + 15 = 16 + 15 = 6 + 25 = 31
 
@@ -663,30 +610,7 @@ layer|  i  | f1 | f2 | f3
 -----+-----+----+----+----
 ```
 
-Hasil akhirnya adalah berupa skema hexagon dari komposisi ''[[16#Pola|objek 16]]'' berikut:
-
-; 1 & 6 = 16
-
-```json
-
-id: 16
-
----+-----+-----
- 1 | 1   | 21
----+-----+-----
- 2 | 22  | 34
----+-----+-----
- 3 | 35  | 89
----+-----+-----
- 4 | 90  | 119
----+-----+-----
- 5 | 120 | 124
----+-----+-----
- 6 | 125 | 128
----+-----+-----
-```
-
-====Implementasi====
+====Penampilan====
 
 Mungkin Anda bertanya bagaimana skema ini bekerja. Detilnya sangat panjang jika dibahas sekarang. Kita langsung saja ke ''[[3#Manuscript|formasi akhir]]'' berikut ini:
 
@@ -716,6 +640,82 @@ Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tu
 * Konfigurasi '''sembilan (9) kolom''' dibahas di ''[[Skema#Implementasi|Skema]]''.
 * Konfigurasi '''duapuluh lima (25)''' dibahas di ''[[Publishing#Implementasi|Publishing]]''.
 * Konfigurasi '''duapuluh delapan (28)''' dibahas di ''[[Collections#Kelompok|Collections]]''.
+
+====Implementasi====
+
+Jika Anda sama dengan saya maka hasilnya akan seperti tabulasi dibawah ini. Dia merupakan basis yang saya gunakan pada ''[[Home#Pewarisan|pengelompokan]]'' dari foasi objek '''13 ke 17'''.
+
+```json
+True Prime Pairs:
+(1,2), (4,13), (17,19)
+
+layer| 1st |       2nd       |                3rd                |∑(2,3)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
+     |     |  7  | 37  | 38  | 62  | 63  | 64  | 93  | 94  | 95  |             |
+  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------       5¨
+     |     |  8  | 39  | 40  | 65  | 66  | 67  | 96  | 97  | 98  |             |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
+     |     |  9  | 41  | 42  |{43} | 68  | 69  | 99  | 100 | 101 |             |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------       7¨
+     |     | 10  | 20  | 21  | 44  | 45  | 70  | 102 | 103 | 104 |             |
+  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
+     |     | 11  | 22  | 23  | 46  | 47  |{71} | 105 | 106 | 107 |             |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      11¨
+     |     | 12  | 24  | 25  | 48  | 49  | 72  | 108 | 109 | 110 |             |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
+     |     | 13  | 26  | 27  | 50  | 51  | 73  | 74  | 111 | 112 |             |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      13¨
+     |     | 14  | 28  | 29  | 52  | 53  | 75  | 76  | 113 | 114 |             |
+  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
+     |     | 15  | 30  | 31  | 54  | 55  | 77  | 78  | 79  | 80  |             |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      17¨
+     |     | 16  | 32  | 33  | 56  | 57  | 81  | 82  | 83  | 84  |             |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
+     |     | 17  | 34  | 35  | 58  | 59  | 85  | 86  | 87  | 88  |             |
+  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      19¨
+     |     | 18  |{19} | 36  | 60  | 61  | 89  | 90  | 91  | 92  |             |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------      ---
+  ∑  | 21  |     |     |     |     |     |     |     |     |     |
+
+Permutations:
+12 (objects)  = 111 (1 & 11)
+13 (objects)  = 1 to 43 (18+25)
+14 (objects)  = 43 to 68 (Δ25Φ52)
+15 (objects)  = 69 to 99 (Δ31=77)
+16 (objects)  = 100 to 114 (14+114=128)
+17 (objects)  = 12 (objects) = 111 (21Φ786)
+```
+
+Angka² dipetakan berdasarkan  ''[[astrologi|https://en.m.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' jadi dia merupakan representasi alamiah (nature). Karena itu saya pakai sebagai ''[[Home#Prinsip|basis]]'' penerapan ''[[Program#Metoda|114 angka dasar]]'' pada ''[[Skema#Implementasi|Skema (3) Tiga Layar]]'':
+
+; 114th prime = 619 = 6 & 19 » 6 x 19 = 6 x (1+6+(6+6)) = 6 + 36 + 72 = 114
+
+[[https://user-images.githubusercontent.com/36441664/91682311-4dfaac80-eb7b-11ea-932b-dd8b671f9a23.gif]]
+
+<br>Pada dasarnya metoda projek dilakukan seperti ini, jika suatu tema tidak cocok maka dia akan terasa ganjil atau gak nyambung, jadi solusinya sundul aja tempat lain sampai nyambung. 
+
+Hasil akhirnya adalah berupa skema hexagon dari komposisi ''[[16#Pola|objek 16]]'' berikut:
+
+; 1 & 6 = 16
+
+```json
+
+id: 16
+
+---+-----+-----
+ 1 | 1   | 21
+---+-----+-----
+ 2 | 22  | 34
+---+-----+-----
+ 3 | 35  | 89
+---+-----+-----
+ 4 | 90  | 119
+---+-----+-----
+ 5 | 120 | 124
+---+-----+-----
+ 6 | 125 | 128
+---+-----+-----
+```
 
 Prinsipnya [[Publishing#Penampilan|Skema 16]] ini menuju ''[[Skema#Operasional|Objek 17]]''. Kita bahas di ''[[Package#Implementasi|Package]]''.
 
