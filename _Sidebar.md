@@ -20,9 +20,9 @@ You are on the **[[wiki|Home]]** of our **repo**
 
 ### [[Daftar Isi|1#Manuscript]] ![Chetabahana Project](https://avatars1.githubusercontent.com/u/36441664?f=1&v=3&s=20)
 * [[Beranda|Home]]
-* [[Dunia Internet]]
+* [[Project Online]]
     * [[Situs Online]]
-    * [[Project Online]]
+    * [[Dunia Internet]]
     * [[Apa itu GitHub]]
 * [[Programming]]
    * [[Cara Daftar]]
