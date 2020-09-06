@@ -73,6 +73,229 @@ Kalo dah jadi nanti man teman bisa lihat konsep dasarnya ''[[Program|disini]]'':
 
 Kalo man teman lihat dari cara penyusunannya maka bisa dilihat jika  pengembagan di GitHub ini sangat menbantu. terutama kita tidak akan kehilagan jejak tentang apapun yang sudah dilakukan (histori nya) di project yg kita kembangkan.
 
+===Property===
+
+Skemanya memang rumit padahal ada di karakter ''True Prime Pairs'' tapi sulit diikuti jika hanya pakai alat hitung. Solusinya adalah memanfaatkan fasilitas komputasi via ''[[Programming|pemrograman]]''. 
+
+[[Programming|<img src=https://user-images.githubusercontent.com/36441664/71555716-db708480-2a61-11ea-9196-dcce62a0a43f.png width=250>]]
+
+Dunia pemrograman yang saat ini dikembangkan hampir semuanya berasal dari dunia Barat. Kita bahas lebih dahulu bagaimana proses pemrograman yang umum dilakukan disitu.
+
+[[Situs-Online#Tata-Gambar|<img src=https://user-images.githubusercontent.com/36441664/88236810-13fad880-cca8-11ea-90cd-7a4c459b5656.png width=300>]]
+
+Dalam dunia pemrograman Anda bisa cek bahwa istilah² yang digunakan dalam penulisan tidak lepas dari penggunaan dua (2) kata yang berasal dari bahasa Inggris berikut ini:
+
+```java
+input -> output
+```
+
+Sehingga apapun bentuk prosesnya maka yang dilakukan terbagi menjadi ''[[2#pola|dua (2)]]'' kelompok input dan output yaitu proses utama dan proses data. 
+
+[[https://user-images.githubusercontent.com/36441664/72900720-f9788e80-3d5a-11ea-9dbc-8bce3876fb42.jpg]]
+
+Selanjutnya kita bahas bagaimana metode ini diterapkan yang diorientasikan untuk mendapatkan korelasi pada hasil (output) terhadap data (input) yang kita alokasikan. 
+
+====Realisasi====
+
+Jika dikembangkan dengan sejumlah objek maka proses dari input ke output ini akan ada proses data baik itu berupa pengambilan maupun pengumpulannya.
+
+[[https://user-images.githubusercontent.com/36441664/88237699-faf32700-cca9-11ea-8b2f-7ef35f758264.jpg]]
+
+Saat pengembangan lebih lanjut maka kedua proses ini perlu dibedakan agar memudahkan dalam pengelolaannya maka kemudian muncul penggunaan dua (2) kata lainnya: 
+
+```java
+query -> result
+```
+
+Untuk itu kita analogikan prosesnya dalam dua (2) arah yang berbeda. Kita gambarkan mengikuti arah target dari masing² proses dimana untuk proses utama secara horizontal sedangkan proses datanya secara vertikal:
+
+```java
+                query
+                  Δ
+                  |
+input <---------- | ----------> output
+                  |
+                  |
+                result
+```
+
+Dengan demikian prosesnya dilakukan tidak dalam satu waktu sehingga saat menggabungkan keduanya dilakukan bukan dalam arah yang sama melainkan dalam dua (2) arah.
+
+[[https://user-images.githubusercontent.com/36441664/88237132-c468dc80-cca8-11ea-9e27-3f4b41ba0cac.png]]
+
+Berikutnya saya akan jelaskan korelasinya dengan skema '''in out''' pada ''True Prime Pairs''.
+
+====Pewarisan====
+
+* [[Top 10 tools & extensions to pimp your GraphQL APIs|https://divante.com/blog/top-10-tools-extensions-pimp-graphql-apis/]]
+
+Sekarang kita inventarisir proses yang terjadi. Kemudian kita proses sehingga kita dapat analisa sampai dimana akurasi dari solusi yang kita siapkan.
+
+[[https://user-images.githubusercontent.com/36441664/71260691-0e35c100-236e-11ea-83a3-441f2f55b91e.png]]
+
+Proses selanjutnya dari angka 77 masuk ke titik 19 via ''[[Publishing#Implementasi|pemecahan]]'' di angka '''sembilan (9)'''. Maka pada titik '''5 dan 7''' ini ada empat (4) jenis proses dari formasi-12 dengan angka: 2, 3, 4, dan 5.
+
+<i>
+# Formasi 12+2='''14''' ([[Publishing#Mekanisme|input]]): proses menetapkan formasi objek,
+# Formasi 12+3='''15''' ([[Publishing#Pengelolaan|query]]): proses konfigurasi sistem bilangan,
+# Formasi 12+4='''16''' ([[Publishing#Penampilan|result]]): proses hasil pengolahan data dari query,
+# Formasi 12+5='''17''' ([[Publishing#Implementasi|output]]): proses menetapkan solusi atau realisasi.
+</i>
+
+
+Karena sentralnya di angka ''[[25#Pola|duapuluh lima (25)]]'' maka kita alokasikan objek yang 77. 
+
+```json
+(6) 19=18+1
+(4) 17=12+5
+(2) 12=11+1
+(1) 11 <--
+(3) 19 =12+7
+(5) 18=17+1
+(7) 43=18+25
+```
+
+[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
+
+Karena topiknya sangat luas jika dikaitkan dengan ''[[Programming|pemrograman]]'' saya bagi kedalam dua (2) skema yaitu ''[[API-v3]]'' untuk proses '''input-output''' dan ''[[API-v4]]'' untuk proses '''query-result'''.
+
+[[https://user-images.githubusercontent.com/36441664/71261563-450cd680-2370-11ea-808f-22fdc9c8ef64.png]]
+
+Nah dengan bantuan komputer via program ini kita akan terus ikuti itu angka² larinya kemana, ibarat kita mau pergi ke suatu tempat gak tau jalan, gak ada gps.
+
+Tapi kita tau ada angkot jurusan kesana, tiap saat ada yang jalan kesana.<br>
+Ya paling gampang ikuti supir angkotnya aja.
+
+[[https://user-images.githubusercontent.com/36441664/91654840-682e7f00-ead6-11ea-9f87-1dbb65b4a842.jpg]]
+
+Jadi seperti itu caranya. Mau belok kemana angka² itu gak peduli.<br>
+Poknya ikutin habis. Yang penting sampai. Ya gak.. 
+
+===Delegasi===
+
+* [[The Nomenclature of Steroids Recommendations 1989 3S-1|https://www.qmul.ac.uk/sbcs/iupac/steroid/3S01.html]]
+
+Untuk menjelaskannya maka kita ambil skema yang sudah ada atau terjadi secara alamiah mulai dari '''kondisi stabil''' yaitu empat hexagon seperti ini:
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/91654826-61a00780-ead6-11ea-9a1a-ccd43700099a.png width=150>]]
+
+Posisi imbang ini pada sistem akan memunculkan angka '''dua (2)'''. Karena di ''True Prime Pairs'' angka ini tidak ada maka dia masuk ke angka '''sebelas (11)''' dimana 1 + 1 = 2.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+----- 
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---     } 36
+     |  3  |{11}
+  2  +-----+
+     |  4  | 13
+-----+-----+------
+     |  5  | 17
+  3  +-----+        } 36
+     |  6  | 19
+-----+-----+-----
+```
+
+Saat titik 11 ini memecah maka unitnya terbagi menjadi '''tiga (3)''' bagian. Proses angka dua (2) dan tiga (3) dilakukan via angka '''lima (5)'''. Disini akan muncul titik² input dan output nya
+
+[[https://user-images.githubusercontent.com/36441664/91654836-6664bb80-ead6-11ea-94f9-d056099bd936.png]]
+
+Saat titik 17 ini memecah maka unitnya terbagi menjadi '''empat (4)''' bagian. Seperti telah dijelaskan sebelumnya proses angka tiga (3) dan empat (4) dilakukan via angka '''tujuh (7)'''.
+
+[[https://user-images.githubusercontent.com/36441664/91654834-65338e80-ead6-11ea-8364-3843353b9172.png]]
+
+Di ujung kanan Anda perhatikan ada angka '''25''' di tengah diapit oleh angka '''26 dan 27'''. Jika kita jumlahkan ketiganya 25 + 26 + 27 maka muncul angka 78.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/91654835-65cc2500-ead6-11ea-9d82-649c199d749b.jpeg width=400>]]
+
+Pada proses penggandaan kita kurangi satu (1) yang rangkap. Maka yang '''tujuhpuluh tujuh (77)''' akan melakukan proses selanjutnya. Ini yang saya maksud dengan hubungan ke [[angka 77|https://github.com/chetabahana/chetabahana.github.io/wiki#orientasi]].
+
+Sebagai penerapannya dalam pemrograman berikut saya sajikan rangkuman cara yang dilakukan berdasarkan [[empat (4) proses|https://github.com/chetabahana/chetabahana.github.io/wiki#pewarisan]] yang sudah saya uraikan sebelumnya. 
+
+; Input
+
+Proses input dilakukan mensimulasi skema '''13 ke 17''' sedemikian hingga formasi di angka 17 adalah cerminan formasi 12 dari angka '''5 dan 7'''. Ini dilakukan dengan metoda ''[[Enkapsulasi|https://en.wikipedia.org/wiki/Encapsulation_(computer_programming)]]''.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/70703416-b4485200-1d02-11ea-9db1-41ba6e9fe2a9.png>|https://github.com/MarketLeader/Google-Trend-API/wiki]]
+
+''Enkapsulasi'' ini adalah salah satu dari '''enam (6)''' bagian dari [[Metoda OOP|https://github.com/chetabahana/chetabahana.github.io/wiki#Kelas]] yang digunakan untuk mengkapsul proses pada ''[[1#Manuscript|layar-1]]''. Dimana objek yang kita jadikan model adalah ''[[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#metode]]''.
+
+[[https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png]]
+
+Dengan demikian kita akan banyak berurusan dengan property dan data. Utamanya adalah agar objek mengikuti proses alamiah bilangan² prima dari ''Sistem DNA''.
+
+; Query
+
+Proses query berlaku sebagai interface data dari proses input ke output yang diawali dengan transformasi '''17 ke 18'''. Detilnya bisa Anda ikuti pada ulasan tentang ''[[Situs Online]]''.
+
+<br>[[Interface#Operasional|<img src=https://user-images.githubusercontent.com/36441664/71581711-14c7f380-2b39-11ea-9f61-8cf3df12a100.png width=600>]]
+
+Seperti telah diuraikan formasi objek yang dilakukan di query ini berupa proses penguraian input di ''[[2#Manuscript|layar-2]]'' via karakter angka 18 ke '''1 + 8''' atau sembilan (9) via formasi angka '''[[18 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]'''.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/91654838-6795e880-ead6-11ea-9b6a-87c6ef9443db.jpeg width=800>]]
+
+Disini Anda akan saya perkenalkan dengan '''[[2#Manuscript|Tabulasi Vektor]]''', yaitu peta kekuatan angka² yang diprentasikan atau diwakili oleh ''duapuluh sembilan (29)'' angka. 
+
+; Result
+
+Hasilnya adalah ''[[Publishing#Implementasi|komposisi]]'' gabungan proses '''18 ke 43''' dan '''43 ke 68''' dari angka ''[[25+25|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]'' ke angka '''''50''''' yang akan berlaku sebagai input di posisi ke-13 dari formasi ''True Prime Pairs'' di ''[[3#Manuscript|layar-3]]''.
+
+<br>[[Interface#Pengelolaan|<img src=https://user-images.githubusercontent.com/36441664/70564806-6c6ee100-1bc3-11ea-8beb-3843de6ef1c7.jpg>]]
+
+Karena yang disetel adalah Sistem DNA maka sifat²nya berlaku ke semua objek yang diuraikan sehingga komposisinya akan tersusun kembali mengikuti skema yang seharusnya.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/70690599-915d7400-1ce9-11ea-8f87-f09a9154d4e8.png width=800>]]
+
+Dengan sifat dan karakter dari angka yang kita terapkan maka turunan² mereka akan mengikuti [[Publishing#Penampilan|pola pengelompokan]] yang kita lakukan sebelumnya.
+
+; Output
+
+Karena output disetel mengikuti pola query untuk <code>class</code> turunan (bukan pola input untuk <code>class</code> induk) maka proses di angka 50 ini berlanjut menjadi objek 100+100 ke '''200''' vs 43+43 ke '''286'''''.
+
+[[Interface#Penampilan|<img src=https://user-images.githubusercontent.com/36441664/83331874-a2636700-a2c2-11ea-9760-542f96f4e225.jpg width=1080>]]
+
+Disini Anda akan saya bawa ke '''[[Publishing#Implementasi|Diagram Pohon]]''' yaitu diagram yang merepresentasikan status dari semua angka dasar berikut dengan objek yang disertakan sebagai input.
+
+[[Interface#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/69913022-0cf72f80-1465-11ea-9229-16d1f0f5475c.png>]]
+
+Dengan demikian object terakhir yang membentuk objek itu dapat kita pakai dalam bentuk '''Class''' (Kelas) sehingga prosesnya bisa nyambung secara keseluruhan sistem.
+
+====Komposisi====
+
+Skema ini dilakukan mulai dari ''[[Skema#Penampilan|struktur dokumentasi]]'' sampai ke ''[[sumber kode|https://github.com/chetabahana/chetabahana.github.io]]'' dengan susunan sesuai [[Skema-1729|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]] yang sudah saya ulas diatas:
+
+; d(1729) = d(17 + 29) = d((12+5) + (10+7+12)) = d(12+15+19)
+
+[[Package#Directions|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
+
+Untuk menyederhanakan dalam penamaan pola urutan proses ini maka kita ambil huruf depan dari setiap proses sehingga semuanya ada empat (4) huruf yaitu: 
+
+# huruf <b>I</b> mewakili <i>INPUT</i>, 
+# huruf <b>Q</b> mewakili <i>QUERY</i>, 
+# huruf <b>R</b> mewakili <i>RESULT</i>, dan 
+# huruf <b>O</b> mewakili <i>OUTPUT</i>. 
+
+Kita urut sesuai urutannya mulai dari ''I'', kemudian ''Q'', lalu ''R'', dan berujung di huruf ''O'' maka muncul sebuah kata dari empat (4) huruf ini yaitu '''''IQRO'''''. 
+
+<br>Entah kebetulan entah tidak, kata ''IQRO'' ini tidak pernah muncul di Dunia Barat. 
+
+[[0#Form|<img src=https://user-images.githubusercontent.com/36441664/90027614-ef13e700-dce2-11ea-90de-a515f4a92868.png>]]
+
+Munculnya justeru di Belahan Timur berupa kata yang umum digunakan sebagai istilah proses mengajar anak membaca ''[[0#Form|Huruf Arab]]''. Sehingga arti populernya adalah: ''bacalah''.
+
+Berikutnya akan kita bahas integrasi ''IQRO'' ini dengan objek yang kita sertakan. Anda bisa ikuti detil penyertaannya di ulasan tentang ''[[Collections]]'' dimana prosesnya akan dilakukan di '''layar-3'''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png>|https://github.com/MarketLeader/pusblishing/wiki]]
+
+Ini akan kita ''[[Collections#destinasi|terjemahkan]]'' kedalam bentuk program dengan mengambil topik ''[[e-Commerce|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki]]''. Jadi tahap berikutnya adalah menerapkan karakter pada semua kasus.
+
+[[Home|<img src=https://user-images.githubusercontent.com/36441664/87769966-8e5ecf00-c848-11ea-88f5-51ab16d3e61e.jpeg width=500>]]
+
 ===Tujuan Ahir===
 Seperti yg saya uraikan sebelumnya, nanti orang² kaya dunia akan dipenuhi oleh yg menang online. Karena nanti duit dunia sebagian besarnya muter di dunia online.
 
