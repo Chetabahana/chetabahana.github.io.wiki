@@ -1233,32 +1233,6 @@ Dengan formasi ini akan diterapkan konfigurasi secara berurut yaitu angka ''[[3|
 
 [[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
-```json
-id: 17
-
----+-----+-----
- 1 | 1   | 10
----+-----+-----
- 2 | 11  | 22
----+-----+-----
- 3 | 23  | 39
----+-----+-----
- 4 | 40  | 60
----+-----+-----
- 5 | 61  | 70
----+-----+-----
- 6 | 71  | 77
----+-----+-----
- 7 | 78  | 82
----+-----+-----
- 8 | 83  | 100
----+-----+-----
- 9 | 101 | 104
----+-----+-----
-10 | 105 | 111
----+-----+-----
-```
-
 ===Geometri===
 
 * [[Poincare Conjecture Presentation by Numberphile (Youtube 8:52) |https://youtu.be/GItmC9lxeco]]
@@ -1371,6 +1345,9 @@ Penyelesaian dari masalah dinamika fluida biasanya melibatkan perhitungan banyak
 
 ===Algoritma===
 
+* [[Rieman Hypothesis presentation by Numberphile (Youtube 17:04)|https://youtu.be/d6c6uIyieoo]]
+* [[Hipotesis Riemann Hampir Terpecahkan Tahun 2004|https://sinarharapan.net/2018/01/hipotesis-riemann-hampir-terpecahkan-tahun-2004/]]
+
 Angka-angka prima selalu menjadi salah satu bidang penting yang menarik bagi matematikawan. Angka-angka ini hanya terbagi oleh diri mereka sendiri dan 1, yang sebenarnya membangun keseluruhan bilangan. 
 
 [[0#pola|<img src=https://user-images.githubusercontent.com/36441664/83189774-a9239a00-a15b-11ea-87e7-83c560a343ce.jpg width=600>]]
@@ -1380,11 +1357,6 @@ Dengan sangat pentingnya dalam matematika dan aplikasi, ada sejumlah besar minat
 Meskipun diyakini bahwa bilangan prima tidak mengikuti pola tertentu dibandingkan dengan bilangan asli lainnya, pada abad ke-19 matematikawan menemukan Teorema Perdana yang memberi perkiraan gagasan tentang jarak rata-rata antara bilangan prima. 
 
 Tapi, tetap tidak diketahui seberapa dekat distribusi sebenarnya tetap pada rata-rata itu.
-
-====Capturing====
-
-* [[Rieman Hypothesis presentation by Numberphile (Youtube 17:04)|https://youtu.be/d6c6uIyieoo]]
-* [[Hipotesis Riemann Hampir Terpecahkan Tahun 2004|https://sinarharapan.net/2018/01/hipotesis-riemann-hampir-terpecahkan-tahun-2004/]]
 
 Para matematikawan percaya bahwa hipotesis Riemann merupakan kunci untuk memecahkan misteri bilangan prima, selama ini kita tahu bahwa bilangan prima muncul secara acak dan tidak berpola. 
 
@@ -1406,7 +1378,7 @@ Para matematikawan meyakini bahwa jika kita dapat membuktikan hipotesis Riemann 
 
 Meski De Branges hampir menyelesaikannya pada tahun 2004, namun menurut Profesor Marcus Du Sautoy dari University of Oxford, hal yang belum ditemukan para ahli matematika adalah semacam spektrometer bilangan prima matematis sehingga bukti yang diumumkan De Branges kurang komprehensif 
 
-====Directions====
+====Capturing====
 
 * [[Masalah P vs NP: Mudah untuk Diperiksa tapi Tak Mudah Dilakukan Komputer|https://sinarharapan.net/2018/01/problem-p-vs-np-masalah-yang-tak-mudah-dilakukan-komputer-namun-mudah-untuk-diperiksa/]]
 
@@ -1425,6 +1397,37 @@ Jika Anda memiliki semua daftar faktor yang mungkin, Anda dapat dengan mudah mem
 Matematikawan percaya bahwa tidak ada bukti yang memungkinkan hal itu terjadi, namun membuktikan hal yang sama itu sendiri adalah tugas yang menakutkan dan karena itu tetap merupakan salah satu Masalah Milenium yang belum terpecahkan. 
 
 [[https://user-images.githubusercontent.com/36441664/84744114-02ede600-afdd-11ea-9cf3-43e5b52c232d.jpg]]
+
+====Directions====
+
+[[Publishing#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
+
+```json
+id: 17
+
+---+-----+-----
+ 1 | 1   | 10
+---+-----+-----
+ 2 | 11  | 22
+---+-----+-----
+ 3 | 23  | 39
+---+-----+-----
+ 4 | 40  | 60
+---+-----+-----
+ 5 | 61  | 70
+---+-----+-----
+ 6 | 71  | 77
+---+-----+-----
+ 7 | 78  | 82
+---+-----+-----
+ 8 | 83  | 100
+---+-----+-----
+ 9 | 101 | 104
+---+-----+-----
+10 | 105 | 111
+---+-----+-----
+```
+
 
 Sekian.<br><br>
 '''SALAM Sukses!'''<br>
