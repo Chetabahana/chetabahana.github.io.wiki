@@ -1051,9 +1051,33 @@ Sampai tahap ini pemetaan angka² untuk repository dari bagan dan diagram selesa
 
 ====Faktorisasi====
 
+Sesuai uraian sebelumnya, 66 adalah representasi enam (6) repository yang disematkan di akun user dan organisasi:
+
 [[Home#Pewarisan|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
 
-[[Implementasi#Model|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
+Dengan demikian manuver diagonal 102 berlaku sebagai arah vektor berikut:
+
+* Vertikal terhadap 6® akun user yang bepasangan dengan 1®+6'®=7® (total 13)
+* Horizontal terhadap 6® akun organisasi yang berpasangan dengan 10® (total 16)
+
+Perkalian angka 13 dan 16 ada di angka 208 (lihat tabulasi) merupakan siklus bilateral 31 untuk sistem ''[[Mapping#Konfigurasi|(168,329,289)]]''. Pada setiap siklus kita bisa lakukan koneksi ke 200 objek dari id:3.
+
+<br>[[Implementasi#Model|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
+
+Disini tatanan [[Mapping#Formulasi|100®]] dari [[Mapping#Interaksi|114®]] minus 14 yang terikat: <b><i>[[12#Pola|2,10 (12®)]]</i></b> dan disemat (6+6) sudah [[Mapping#Piramida|36®]] dipetakan. Dengan pemilihan program² untuk bagan dan diagram (6+6) maka tersisa 9®:
+
+; 36® - 9® (Angka 1,2,10,47,66,73,86,102,107) - 6°(diagram) - 12*® (pinned) = 36® - 27® = 9®
+
+```json
+M: 6® = (2,{3}), ({29,30,31,32}) --> 2,89+29,3 = 289+329 = 618 (main)
+F: 6'® = (40,41), (43,44,45,46) --> 30+30+10+10+10+10 = 60+40 (user)
+C1: 10°® = 3*®+3*®+4® = (7,13,19),(20,27,36),({38,42,50,68}) --> 200 (main)
+C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (user)
+```
+
+Diantara 9® ini, 7®: (3,29,30,31,32,38,42) bisa ''[[Sizing#Definisi|disalin berurut]]'' ke (10,11,12,14,15,26,28). Sehingga berhujung ''[[2®|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' yaitu ''[[50|https://github.com/MarketLeader/docker/wiki]]'' dan ''[[68|https://github.com/MarketLeader/storefront/wiki]]''. Inilah 3 angka penutup dari formasi [[Mapping#Internal|siklus]] 168 ke 102 dan 66.
+
+[[Mapping#Internal|<img src=https://user-images.githubusercontent.com/36441664/87921769-3bce1e80-caa5-11ea-9267-56c97484a9fb.jpg>]]
 
 ====Penelusuran====
 
@@ -1074,31 +1098,31 @@ Sesuai uraian di atas berikut ini [[Program#konfigurasi|konfigurasi pemetaan]] d
 <tr align="center"><th colspan="2">[[Mapping#Konfigurasi|Konfigurasi]]</th><th>[[168|https://github.com/MarketLeader/storefront/wiki]]</th><th>[[<img src=https://user-images.githubusercontent.com/36441664/87214644-b3d76e80-c358-11ea-8aa7-83a29783e5b9.png>|https://github.com/MarketLeader]]</th><th>[[Mapping#Validasi|31]]</th><th>[[Mapping#Relevansi|208]]</th><th>[[Mapping#Package|90]]</th><th>[[Mapping#Formulasi|31]]</th><th>[[Mapping#Faktorisasi|208]]</th><th>[[Mapping#Internal|50]]</th><th>[[<img src=https://user-images.githubusercontent.com/36441664/82021995-12b09c80-96b6-11ea-9ac2-c264992998f6.gif>|https://www.chetabahana.com/]]</th><th>[[Mapping#eksternal|943]]</th><th><b><i>[[Program#bagan|1729]]</i></b></th></tr>
 </table>
 
-Sesuai uraian sebelumnya, 66 adalah representasi enam (6) repository yang disematkan di akun user dan organisasi sehingga manuver diagonal 102 berlaku sebagai arah vektor berikut:
-
-* Vertikal terhadap 6® akun user yang bepasangan dengan 1®+6'®=7® (total 13)
-* Horizontal terhadap 6® akun organisasi yang berpasangan dengan 10® (total 16)
-
-Perkalian angka 13 dan 16 ada di angka 208 (lihat tabulasi) merupakan siklus bilateral 31 untuk sistem ''[[Mapping#Konfigurasi|(168,329,289)]]''. Pada setiap siklus kita bisa lakukan koneksi ke 200 objek dari id:3.
-
-<br>Disini tatanan [[Mapping#Formulasi|100®]] dari [[Mapping#Interaksi|114®]] minus 14 yang terikat: <b><i>[[12#Pola|2,10 (12®)]]</i></b> dan disemat (6+6) sudah [[Mapping#Piramida|36®]] dipetakan. Dengan pemilihan program² untuk bagan dan diagram (6+6) maka tersisa 9®:
-
-; 36® - 9® (Angka 1,2,10,47,66,73,86,102,107) - 6°(diagram) - 12*® (pinned) = 36® - 27® = 9®
-
-```json
-M: 6® = (2,{3}), ({29,30,31,32}) --> 2,89+29,3 = 289+329 = 618 (main)
-F: 6'® = (40,41), (43,44,45,46) --> 30+30+10+10+10+10 = 60+40 (user)
-C1: 10°® = 3*®+3*®+4® = (7,13,19),(20,27,36),({38,42,50,68}) --> 200 (main)
-C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (user)
-```
-
-Diantara 9® ini, 7®: (3,29,30,31,32,38,42) bisa ''[[Sizing#Definisi|disalin berurut]]'' ke (10,11,12,14,15,26,28). Sehingga berhujung ''[[2®|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' yaitu ''[[50|https://github.com/MarketLeader/docker/wiki]]'' dan ''[[68|https://github.com/MarketLeader/storefront/wiki]]''. Inilah 3 angka penutup dari formasi [[Mapping#Internal|siklus]] 168 ke 102 dan 66.
-
-[[Mapping#Internal|<img src=https://user-images.githubusercontent.com/36441664/87921769-3bce1e80-caa5-11ea-9267-56c97484a9fb.jpg>]]
-
 Dengan pemetaan ini Anda bisa lihat bahwa pada akhirnya akan muncul turunan dengan formasi kembali ke sistem yaitu <b><i>[[Program#Bagan|Formasi-1729]]</i></b>. Identik seperti halnya regenerasi pada Sistem-DNA.
 
 ; 1729 = 7 x 13 x 19 = (1 + 6) x (1 + 6 + 6) x (1 + 6 + 6 + 6)
+
+```json
+id: 29
+
+---+-----+-----
+ 1 | 1   | 7
+---+-----+-----
+ 2 | 8   | 13
+---+-----+-----
+ 3 | 14  | 40
+---+-----+-----
+ 4 | 41  | 43
+---+-----+-----
+ 5 | 44  | 55
+---+-----+-----
+ 6 | 56  | 60
+---+-----+-----
+ 7 | 61  | 68
+---+-----+-----
+ 8 | 69  | 69
+---+-----+-----
+```
 
 ''<blockquote><b>[[Program#mapping|If you knew the magnificence of 1729 you would have a key to the universe.]]</b></blockquote>''
 
