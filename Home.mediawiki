@@ -264,7 +264,60 @@ Jadi ada titik² tertentu dimana dia akan stabil.
 
 Berarti ada yang gak beres disini. Apa itu?<br>
 Nah silahkan ikuti selanjutnya.
+
 ====Orientasi====
+
+Untuk menjelaskannya maka saya pikir tidak ada contoh yang lebih bagus dari pada fenomena mudik yang menjadi ciri khas bangsa kita.
+
+[[https://user-images.githubusercontent.com/36441664/92025348-9ab3d280-ed89-11ea-9fea-17ec8dcd0d3f.jpg]]
+
+Apa Anda pernah alamin berjuang dengan keluarga rebutan tempat di angkutan mudik? 
+
+[[https://user-images.githubusercontent.com/36441664/92025780-3ba28d80-ed8a-11ea-98ec-5dbd648c9939.jpg]]
+
+Yang jelas fenomena mudik ini bukan hanya ada di negara kita. Seperti contoh ini. Itu mereka juga mudik untuk merayakan tahun baru Imlek.
+
+Sekarang Anda bayangkan sekelompok orang yang sudah siap mental rebutan tempat untuk mudik, sebagian besar bawa keluarga jadi angka nya urut dari 1 sd 114 sesuai chart:
+
+```
+1,2,3,4,5,6
+7,8,9,10,11,12,13,14,15,16,17,18
+19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36
+37,38,39,40,41,42,43,44,45,46,47,48,50,51,52,53,54,55,56,57,58,59,60
+61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90
+91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114
+```
+
+Tapi mereka itu tidak sama kekuatannya, ada yang muda, ada ibu² bawa bayi, juga yang nenek², dan ada yang punya kemauan kuat untuk sejajar bangkunya sesuai chart:
+
+```
+7,38,93
+8,21,40,65,96
+9,42,99
+10,24,44,70,102
+11,46,105
+12,27,45,70,108
+13,50,111
+14,30,52,80,114
+15,54
+16,33,56,85
+17,58
+18,36,60,90
+```
+
+Sekarang kita susun bangku untuk mudik sesuai prinsip True Prime Pairs:
+
+Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patokan sebaran vektor dari angka ''[[Home#Orientasi|77 objek]]'' dari angka 25 di layar-3 dengan format distribusi angka '''''[[Skema#Penampilan|17 dan 29]]''''' yaitu ''18 ke 43'' dan ''43 ke 68'':
+
+* Layar-1 diisi oleh angka '''1 sd 6''', jumlah 1-2+3+4+5+6 = 21,
+* Layar-2 diisi oleh 36 angka mulai '''7 sd 42''', selisihnya 42-7 = 35,
+* Layar-3 diisi oleh dua (2) kelompok 36+36: '''43 sd 78''' dan '''79 sd 114'''.
+
+Jelas disini tidak semua angka akan dapat posisi bangku sesuai maunya, karena rebutan antara posisi yang diinginkan dengan yang bawa keluarga, mereka ingin tetap berkumpul bangkunya..
+
+<br>[[https://user-images.githubusercontent.com/36441664/92107023-566b1580-ee0f-11ea-8def-a60b7fb3d443.jpg]]
+
+Nah silahkan Anda simulasi bagaimana akhirnya posisi mereka. Tidak perlu pakai rumus, patokannya adalah berpijak pada kondisi yang senatural dan selogis mungkin.
 
 ====Realisasi====
 ```json
