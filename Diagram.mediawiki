@@ -300,24 +300,28 @@ Pemodelan ini menjadi dasar untuk [[Grammar#instantiation|diterapkan]] secara ''
 
 ```json
 
-id: 11
+id: 28
 
 ---+-----+-----
- 1 | 1   | 28
+ 1 | 1   | 6
 ---+-----+-----
- 2 | 29  | 46
+ 2 | 7   | 13
 ---+-----+-----
- 3 | 47  | 56
+ 3 | 14  | 21
 ---+-----+-----
- 4 | 57  | 61
+ 4 | 22  | 28
 ---+-----+-----
- 5 | 62  | 82
+ 5 | 29  | 42
 ---+-----+-----
- 6 | 83  | 94
+ 6 | 43  | 60
 ---+-----+-----
- 7 | 95  | 99
+ 7 | 61  | 75
 ---+-----+-----
- 8 | 100 | 123
+ 8 | 76  | 82
+---+-----+-----
+ 9 | 83  | 88
+---+-----+-----
+
 ```
 
 Untuk project ini tujuan akhir dari penelusuran adalah menentukan metoda ''[[Diagram#cicd|CI/CD]]'' yang paling efisien dalam melaksanakan [[Diagram#optimasi|Optimasi]]. 
