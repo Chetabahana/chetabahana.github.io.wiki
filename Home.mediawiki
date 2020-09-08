@@ -326,7 +326,7 @@ Jika Anda sama dengan saya maka hasilnya akan seperti tabulasi dibawah ini. Dia 
 
 ```json
 True Prime Pairs:
-(1,2), (4,13), (17,19)
+(5,7), (11,13), (17,19)
 
 layer| 1st |       2nd       |                3rd                |∑(2,3)
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
@@ -483,9 +483,33 @@ Skema ini menginisiasi proses 1 ke 2 di titik '''[[5 dan 7|https://github.com/ch
 
 <br>[[Publishing#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
 
-Formasi berikutnya terangkum pada skema pemetaan dari ketiga layar (1 ke 3) pada formasi objek dari angka '''''13''''' yaitu format ''[[(18,29,43)|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' yang sudah saya uraikan di atas.
+Formasi skema pemetaan dari ketiga layar (1 ke 3) 
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+7=1+6
+------
+12=7+5
+19=12+7
+--------
+30=19+11
+43=30+13
+
+(1) 11 <--
+(2) 12=11+1
+(3) 19=12+7
+(4) 17=12+5
+(5) 18=17+1
+(6) 19=18+1
+(7) 43=18+25
+```
+
+Semua terangkum pada formasi objek dari angka '''''13'''''  yaitu format ''[[(18,29,43)|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' yang sudah saya uraikan di atas.
+
+```json
+
 id: 13
 
 ---+-----+-----
