@@ -534,6 +534,7 @@ Angka² dipetakan berdasarkan  ''[[astrologi|https://en.wikipedia.org/wiki/Willi
 <br>Pada dasarnya metoda projek dilakukan seperti ini, jika suatu tema tidak cocok maka dia akan terasa ganjil atau gak nyambung, jadi solusinya sundul aja tempat lain sampai nyambung. 
 
 ===Skema===
+
 Permutasi ini diperoleh dengan cara menelusuri polarisasi angka pada hexagon modulus 6 berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
 
 [[Skema#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/83331599-55cb5c00-a2c1-11ea-833e-b14dd79b5f2d.jpg>]]
@@ -568,27 +569,9 @@ Skema ini kita ''[[1#Manuscript|terapkan]]'' pada angka '''13'''. Simpelnya adal
 
 [[Project-Online#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
 
-Berdasarkan pola 111 di atas maka kita akan dapatkan formasi '''18 ke 43''' dan '''43 ke 68''' atau skema ''25+25'' yang berujung ke pemetaan angka '''50''' pada formasi '''13'''.
+Berdasarkan pola 111 ini kita dapatkan formasi '''18 ke 43''' dan '''43 ke 68''' atau skema ''25+25'' yang berujung ke ''[[Mapping#Faktorisasi|pemetaan]]'' angka '''50''' pada ''Formasi-13'' ke ''Skema 139'' dari ''[[1#Manuscript|Layar-1]]''.
 
-[[https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png]]
-
-Proses di atas ini ''[[Looping#penyambungan|diatur seluruhnya]]'' via karakter dari ''[[Program#Metode|angka dasar]]'' secara unik ke 114 repository sedemikian sehingga [[semua layar|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]] terkoneksi online dalam format ''[[json|https://chetabahana.github.io/feed.json]]'' atau  ''[[xml|https://chetabahana.github.io/feed.xml]]''.
-
-* ''Konfigurasi '''6''' repository pada [[1#Manuscript|layar-1]] dipetakan dari karakter angka-1 di: [[Pratinjau|https://github.com/chetabahana/chetabahana.github.io/wiki#pratinjau]]'',
-* ''Konfigurasi '''36''' repository pada [[2#Manuscript|layar-2]] dipetakan dari karakter angka-2 di: [[Pola Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'',
-* ''Konfigurasi '''72''' repository pada [[3#Manuscript|layar-3]] dipetakan dari karakter angka-3 di: [[Bagan Kerja|https://github.com/MarketLeader/bagan/wiki]]''.
-
-Maka realisasinya bisa bermacam, mulai dari membuat sendiri berupa ''[[package|paket]]'', menyusun sejumlah repository sebagai ''[[sub-modul]]'', sampai menutupi sisanya dengan salin dari ''[[0#Grounds|sumber² lain]]''.  
-
-<br>[[Mapping#Faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/88272826-83ea7c80-cd03-11ea-8bd1-82eee6b5ac98.png width=400>]]
-
-Penerapan kedalam bahasa ''[[Programming#Orientasi|pemrograman]]'' bisa Anda ikuti pada ulasan tentang ''[[Program#Bagan|Program]]''. 
-
-====Komposisi====
-
-Untuk ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini maka dengan bantuan komputer kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² repository. 
-
-[[API-v3#Program|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>]]
+[[Mapping#Faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png>]]
 
 Skema ini menginisiasi proses 1 ke 2 di titik '''[[5 dan 7|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]''' pada konfigurasi [[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#Operasi]].
 
@@ -622,6 +605,24 @@ Position:
 (5) 18=17+1
 (7) 43=18+5²
 ```
+
+Penerapan kedalam bahasa ''[[Programming#Orientasi|pemrograman]]'' bisa Anda ikuti pada ulasan tentang ''[[Program#Bagan|Program]]''. 
+
+====Komposisi====
+
+Proses ini ''[[Looping#penyambungan|diatur seluruhnya]]'' via karakter dari ''[[Program#Metode|angka dasar]]'' secara unik ke 114 repository sedemikian sehingga [[semua layar|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]] terkoneksi online dalam format ''[[json|https://chetabahana.github.io/feed.json]]'' atau  ''[[xml|https://chetabahana.github.io/feed.xml]]''.
+
+* ''Konfigurasi '''6''' repository pada [[1#Manuscript|layar-1]] dipetakan dari karakter angka-1 di: [[Pratinjau|https://github.com/chetabahana/chetabahana.github.io/wiki#pratinjau]]'',
+* ''Konfigurasi '''36''' repository pada [[2#Manuscript|layar-2]] dipetakan dari karakter angka-2 di: [[Pola Dasar|https://github.com/MarketLeader/marketleader.github.io/wiki]]'',
+* ''Konfigurasi '''72''' repository pada [[3#Manuscript|layar-3]] dipetakan dari karakter angka-3 di: [[Bagan Kerja|https://github.com/MarketLeader/bagan/wiki]]''.
+
+Maka realisasinya bisa bermacam, mulai dari membuat sendiri berupa ''[[package|paket]]'', menyusun sejumlah repository sebagai ''[[sub-modul]]'', sampai menutupi sisanya dengan salin dari ''[[0#Grounds|sumber² lain]]''.  
+
+<br>[[0#Grounds|<img src=https://user-images.githubusercontent.com/36441664/88272826-83ea7c80-cd03-11ea-8bd1-82eee6b5ac98.png width=400>]]
+
+Untuk ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini maka dengan bantuan komputer kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² repository. 
+
+[[API-v3#Program|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png>]]
 
 Kemudian kita [[alokasikan|https://github.com/chetabahana/chetabahana.github.io/wiki#Pewarisan]] kasus yang ditelusuri via angka 10 ke formasi 114 mulai [[proses awal|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]] di angka '''sebelas (11)''' ke gabungan proses dari '''empat (4)''' hal yang paling prinsip berikut ini:
 
