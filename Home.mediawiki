@@ -425,6 +425,10 @@ layer|  i  |     f
      |------ 30¤ ------|
 ```
 
+Jelas disini tidak semua angka akan dapat posisi bangku sesuai maunya, karena rebutan antara posisi yang diinginkan dengan yang bawa keluarga, mereka ingin tetap berkumpul bangkunya..
+
+====Realisasi====
+
 Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patokan sebaran vektor dari angka ''[[Home#Orientasi|77 objek]]'' dari angka 25 di layar-3 dengan format distribusi angka '''''[[Skema#Penampilan|17 dan 29]]''''' yaitu ''18 ke 43'' dan ''43 ke 68'':
 
 * Layar-1 diisi oleh angka '''1 sd 6''', jumlah 1-2+3+4+5+6 = 21,
@@ -467,16 +471,11 @@ layer|  i  | f1 | f2 | f3
 -----+-----+----+----+----
 ```
 
-Jelas disini tidak semua angka akan dapat posisi bangku sesuai maunya, karena rebutan antara posisi yang diinginkan dengan yang bawa keluarga, mereka ingin tetap berkumpul bangkunya..
-
-<br>[[https://user-images.githubusercontent.com/36441664/92107023-566b1580-ee0f-11ea-8def-a60b7fb3d443.jpg]]
-
 Nah silahkan Anda simulasi bagaimana akhirnya posisi mereka. Tidak perlu pakai rumus, patokannya adalah berpijak pada kondisi yang senatural dan selogis mungkin.
 
-====Realisasi====
+[[https://user-images.githubusercontent.com/36441664/92107023-566b1580-ee0f-11ea-8def-a60b7fb3d443.jpg]]
 
 Jika Anda sama dengan saya maka hasilnya akan seperti tabulasi dibawah ini. Dia merupakan basis dari skema '''''[[Home#Antarmuka|13 ke 17]]''''' berupa proses transformasi '''''12 ke 21 via 71 ke 17'''''.
-
 
 ```json
 True Prime Pairs:
