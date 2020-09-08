@@ -427,7 +427,9 @@ Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patok
 * Layar-2 diisi oleh 36 angka mulai '''7 sd 42''', selisihnya 42-7 = 35,
 * Layar-3 diisi oleh dua (2) kelompok 36+36: '''43 sd 78''' dan '''79 sd 114'''
 
-Dengan demikian susunannya akan berjejer 12 baris ke sebelah kanan:
+Dengan demikian susunannya akan melebar dengan cara berjejer 12 baris ke sebelah kanan sebanyak sembilan (9) kolom sehingga keseluruhannya muat 114:
+
+; 114 =  6 + 9 x 12 = 6 + 108
 
 ```json
 True Prime Pairs:
