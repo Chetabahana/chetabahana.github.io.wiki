@@ -250,7 +250,7 @@ Skema 12 ini pada [[True Prime Pairs|https://github.com/chetabahana/chetabahana.
 Three Pairs:
 (1,2), (4,13), (17,19)
 
-layer|  i  |   f
+layer|  i  | f
 -----+-----+----- 
      | {1} | 5
   1  +-----+
@@ -266,7 +266,7 @@ layer|  i  |   f
 -----+-----+-----
 ```
 
-Kita mulai langkahnya dengan menempatkan angka² dari chart seperti ini:
+Secara posisi 12 ada di tengah urutan ''3 ke 4'' yaitu '''11 dan 13'''. Untuk menunjukkan keberadaannya maka kita transformasikan kedalam 6x2 atau 12 urutan bilangan setelah 6 yaitu 6+12 atau 18.
 
 ```json
 True Prime Pairs:
@@ -278,11 +278,11 @@ layer|  i  |  f  |
   1  +-----+-----+
      |  2  |  9  |       7¨
 -----+-----+-----+      ---  } 36¨
-     |  3  | 11  |      11¨
+     | {3} | 11  |      11¨
   2  +-----+-----+
-     |  4  |{13} |      13¨
+     | {4} | 13  |      13¨
 -----+-----+-----+      ---
-     |  5  |{16} |      17¨
+     |  5  | 16  |      17¨
   3  +-----+-----+           } 36¨
      |  6  |{18} |      19¨
 -----+-----+-----+      ---
