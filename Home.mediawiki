@@ -366,42 +366,6 @@ Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patok
 * Layar-2 diisi oleh 36 angka mulai '''7 sd 42''', selisihnya 42-7 = 35,
 * Layar-3 diisi oleh dua (2) kelompok 36+36: '''43 sd 78''' dan '''79 sd 114'''
 
-Dengan demikian susunannya akan melebar dengan cara berjejer 12 baris ke sebelah kanan sebanyak '''sembilan (9)''' kolom sehingga keseluruhannya muat 114:
-
-; 114 =  6 + 9 x 12 = 6 + 108
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  | f1 | f2 | f3
------+-----+----+----+----
-     |     | 7  |{19}|
-     +  1  +----+----+----
-     |     | 8  |    |
-  1  +-----+----+----+----
-     |     | 9  |    |
-     +  2  +----+----+----
-     |     | 10 |    |
------+-----+----+----+----
-     |     | 11 |    |
-     +  3  +----+----+----
-     |     | 12 |    |
-  2  +-----+----+----+----
-     |     | 13 |    |
-     +  4  +----+----+----
-     |     | 14 |    |
------+-----+----+----+----
-     |     | 15 |    | 
-     +  5  +----+----+----
-     |     | 16 |    |
-  3  +-----+----+----+----
-     |     | 17 |    |
-     +  6  +----+----+----
-     |     | 18 | 36 |
------+-----+----+----+----
-```
-
 Sejauh yang saya dapat, skema dibawah ini adalah yang paling mendekati. 
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/91842222-dd888400-ec7d-11ea-95ce-91e5edb2008c.png width=700>]]
@@ -473,6 +437,42 @@ Yang pasti satu²nya cara agar mudik ini bisa stabil adalah angkut semua. Sepert
 Jelas disini tidak semua orang akan dapat posisi bangku sesuai maunya, karena rebutan antara posisi yang diinginkan dengan yang bawa keluarga, mereka ingin tetap berkumpul bangkunya..
 
 ====Realisasi====
+
+Dengan demikian susunannya akan melebar dengan cara berjejer 12 baris ke sebelah kanan sebanyak '''sembilan (9)''' kolom sehingga keseluruhannya muat 114:
+
+; 114 =  6 + 9 x 12 = 6 + 108
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  | f1 | f2 | f3
+-----+-----+----+----+----
+     |     | 7  |{19}|
+     +  1  +----+----+----
+     |     | 8  |    |
+  1  +-----+----+----+----
+     |     | 9  |    |
+     +  2  +----+----+----
+     |     | 10 |    |
+-----+-----+----+----+----
+     |     | 11 |    |
+     +  3  +----+----+----
+     |     | 12 |    |
+  2  +-----+----+----+----
+     |     | 13 |    |
+     +  4  +----+----+----
+     |     | 14 |    |
+-----+-----+----+----+----
+     |     | 15 |    | 
+     +  5  +----+----+----
+     |     | 16 |    |
+  3  +-----+----+----+----
+     |     | 17 |    |
+     +  6  +----+----+----
+     |     | 18 | 36 |
+-----+-----+----+----+----
+```
 
 Nah silahkan Anda simulasi bagaimana akhirnya posisi mereka. Tidak perlu pakai rumus, patokannya adalah berpijak pada kondisi yang senatural dan selogis mungkin.
 
