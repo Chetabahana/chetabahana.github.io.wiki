@@ -276,7 +276,7 @@ layer|  i  |  f  |
 
 Disini bisa kita simpulkan bahwa sistem ini menggunakan pemetaan dengan angka '''12'''. Sehingga otomatis jumlah kotaknya adalah 6+12 ke '''18''' dan 18+12 ke '''30'''.
 
-Karena angka tengah dati layar adalah '''6, 12 dan 18''' maka kotak terakhir dari kolom ketiga ini akan diisi dengan angka 6+12+18 atau '''36'''.
+Angka akhir di kolom kedua adalah 18 merupakan penjumlahan angka tengah dari layar-1 dan -2 yaitu 6 dan 12 maka kotak terakhir dari kolom ketiga ini akan diisi dengan angka 6+12+18 atau '''36'''.
 
 ```json
 True Prime Pairs:
@@ -287,7 +287,7 @@ layer|  i  |     f
      |     |  7  | 19        |  
      +  1  +-----+-----      5¨
      |     |  8  |           |
-  1  +-----+-----+-----     ---  6¨
+  1  +-----+-----+-----     --- 6¨
      |     |  9  |           |
      +  2  +-----+-----      7¨
      |     | 10  |           |
