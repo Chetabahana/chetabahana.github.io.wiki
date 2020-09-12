@@ -276,6 +276,8 @@ layer|  i  |  f  |
 
 Angka 6 dan 12 ini sekaligus merupakan angka tengah dari layar-1 dan -2, maka kotak akhir kolom ketiga akan diisi dengan angka tengah dari semua layar yaitu 6+12+18 atau '''36'''.
 
+Karena 36 adalah 12x3 kesimpulannya sistem ini menggunakan pemetaan '''12''' baris sampai akhir jadi otomatis jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -310,8 +312,6 @@ layer|  i  |     f
      |-- {18¤} --|
      |----- {30¤} -----|
 ```
-
-Karena 36 adalah 12x3 kesimpulannya sistem ini menggunakan pemetaan '''12''' baris sampai akhir jadi otomatis jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
 
 Dari angka '''18 dan 30''' ini maka kita dapatkan hubungan sistem tata surya ini dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb.
 
