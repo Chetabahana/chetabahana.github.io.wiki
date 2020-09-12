@@ -51,7 +51,7 @@ Alasannya ada kemungkinan orang asing juga menyimak tulisan ini. Orang kita sena
 
 Jadi mereka tidak payah menterjemahkan tinggal lihat skema langsung paham.
 
-===Kelas===
+===Objek===
 
 * [[OOPs: Objects & Classes|https://www.adobe.com/devnet/actionscript/learning/oop-concepts/objects-and-classes.html]]
 
@@ -63,7 +63,7 @@ Cara pembagian ini kita lakukan dengan mengadopsi ''[[Diagram#model|Metoda OOP (
 
 [[Optimasi#Konsep|<img src=https://user-images.githubusercontent.com/36441664/70870922-f5bf5280-1fcb-11ea-88cf-44f7b02a7232.png width=600>]]
 
-Hasil pengamatan saya pembagian object dengan menggunakan metoda ini ternyata dilakukan orang dengan cara yang berbeda² biasanya tergantung program yang sedang mereka bahas. 
+Hasil pengamatan saya pembagian objek dengan menggunakan metoda ini ternyata dilakukan orang dengan cara yang berbeda² biasanya tergantung program yang sedang mereka bahas. 
 
 [[Diagram#model|<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=800>]]  
 
@@ -125,7 +125,7 @@ Dengan demikian dengan penggandaan ini dikurang bilangan yang rangkap maka hanya
 
 Anda bisa cek sampai tulisan ini dibuat maka keistimewaan ini tidak ada tercantum di ''[[Wikipedia|https://en.wikipedia.org/wiki/114_(number)]]'' maupun ''[[Prime Curious|https://primes.utm.edu/curios/page.php/114.html]]'', padahal ada secara natural tanpa rumus rumit atau semacamnya. 
 
-===Object===
+===Kelas===
 
 Setahu saya tidak ada cara atur objek yang jika digandakan maka formatnya balik keasal kecuali formasi ini. Apa Anda pernah dengar pabrik yang bikin pabrik seperti pabrik itu lagi?
 
@@ -212,7 +212,7 @@ Alokasi 6,36,72 angka ini dilakukan dengan memakai sifat dari tiga (3) pasang bi
 
 Saya cek di internet mereka ini cuma dipakai sebagai ''[[soal² matematik|https://www.google.com/search?q=5,7,11,13,17,19+6,36,72,108,114]]''. Belum nemu yang bahas sampai kesini. Saking senang dapat solusi sendiri maka saya sebut mereka '''''[[Program#konsep|True Prime Pairs]]'''''.
 
-====Delegasi====
+====Properti====
 
 Supaya sampai ke ''Sistem DNA'' ini maka kita kumpulkan dulu sistem angka². Dimana kita ambil angka² kunci dari '''1729''' yaitu perkalian dari angka batas per layar (7, 13, 19)
 
@@ -224,6 +224,8 @@ Dari perkalian ini kita dapatkan dua (2) angka kunci sebagai representasi dari [
 
 Untuk menjawabnya kita coba kaitkan keduanya dengan yang ada di alam (nature). Kita pilih yang mudah didapat referensinya. Nah enaknya darimana kita mulainya? 
 
+===Model===
+
 Karena kita bicara tentang alam maka konfigurasi yang paling logis tentunya adalah ''[[sistem tata surya|http://www.obengplus.com/articles/5342/1/Urutan-planet-di-tata-surya-ada-9-atau-13-satu-planet-VG18-ditemukan.html]]''. Berikut kita ulas apa saja sistem angka yang ada disitu.
 
 Sistem tata surya ini juga nyatanya dilakukan orang dengan cara berbeda² antara lain sistem solar dan lunar sehingga perhitungan jumlah hari perbulan juga beda², prinsipnya sukanya masing².
@@ -231,6 +233,8 @@ Sistem tata surya ini juga nyatanya dilakukan orang dengan cara berbeda² antara
 [[#|<img src=https://user-images.githubusercontent.com/36441664/93004485-9cdc1500-f571-11ea-86a8-4cfa44206d8c.jpg width=300>]]
 
 Namun dari semua itu ternyata ada skema yang sama yaitu bahwasanya jumlah bulan pertahun adalah '''12'''. Karenanya sistem yang kita ambil dari tata surya ''hanya'' skema dari angka 12 ini.
+
+====Korelasi====
 
 Skema-12 ini pada [[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]] ada pada urutan ke-1 dan -2 yang diwakili oleh angka '''5 dan 7''' dimana 12 yang merupakan gabungan angka '''1 dan 2''' adalah tepat sebagai jumlah 5 dan 7.
 
@@ -318,6 +322,8 @@ layer|  i  |     f
 Dari angka '''18 dan 30''' ini maka kita dapatkan hubungan sistem tata surya ini dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb.
 
 Nah sekarang bagaimana hubungan skema ini dengan angka 114 pada skema [[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]?
+
+====Delegasi====
 
 Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan patokan sebaran vektor dari angka ''[[Home#Orientasi|77 objek]]'' dari angka 25 di layar-3 dengan format distribusi angka ''[[Skema#Penampilan|17 dan 29]]'' yaitu ''18 ke 43'' dan ''43 ke 68'':
 
@@ -632,7 +638,7 @@ Berikut ini saya inventarisir kaitannya:
 
 Silahkan simak selanjutnya
 
-===Skema===
+===Bagan===
 
 Permutasi ini diperoleh dengan cara menelusuri polarisasi angka pada hexagon '''modulus 6''' berikut arah polarisasinya didalam segitiga tetahedron seperti berikut ini:
 
@@ -660,7 +666,7 @@ Dari tabulasi yang sudah kita petakan tampak bahwa skemanya adalah mengumpulkan 
 
 Walaupun sudah cukup membantu namun polaritas angka² ini masih samar karena disitu kekuatan polaritas setiap angka dibuat sama, tidak ada berapa besar kekuatan masing².
 
-<br>Nah kita akan sampai ''[[2#Manuscript|kesana]]''. Singkatnya polaritas ini saya petakan dengan cara menguraikan ''enam (6) siklus'' berulang tadi pada konfigurasi ''[[Home#Object|True Prime Pairs]]'' via ''[[Metoda OOP|https://github.com/chetabahana/chetabahana.github.io/wiki#Kelas]]'' .
+<br>Nah kita akan sampai ''[[2#Manuscript|kesana]]''. Singkatnya polaritas ini saya petakan dengan cara menguraikan ''enam (6) siklus'' berulang tadi pada konfigurasi ''[[Home#Objek|True Prime Pairs]]'' via ''[[Metoda OOP|https://github.com/chetabahana/chetabahana.github.io/wiki#Kelas]]'' .
 
 Prosesnya dimulai dari integrasi pasangan kembar 5' dan 7' ke 12*, kemudian yang 5' nya saya pakai untuk '''12 ke 17''' dan yang 12* untuk '''[[17 ke 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'''.
 
@@ -693,7 +699,7 @@ Skema pemetaan [[tiga (3) layar|https://github.com/chetabahana/chetabahana.githu
 
 # polaritas 18,25,43: diwakili oleh selisihnya yaitu '''25''',
 # polaritas 43 ke 68 selisihnya juga 25 diwakili oleh 25 + 25 atau '''50''',
-# polaritas 25,26,27: 25 dan 50 ini diwakili oleh 55 dengan 78 object gabungan dari 50 + 50 atau '''100'''
+# polaritas 25,26,27: 25 dan 50 ini diwakili oleh 55 dengan 78 objek gabungan dari 50 + 50 atau '''100'''
 # polaritas diwakili oleh angka 3 dengan objek 100+43 + 100+43 atau '''286'''
 # polaritas 55,56,57: 71 ke 17, 86 ke 68, dan 92 ke 29 atau '''157'''.
 # polaritas 17,29,68: 2 dan 3 ke 200+200 + 50+50 = 500, digabung dengan 286 menjadi total '''786''' dalam 1+18 atau 19 formasi ke 1+9 atau 10 kembali ke 20+5 sistem 18,25,43.
@@ -714,6 +720,7 @@ Maka realisasinya bisa bermacam, mulai dari membuat sendiri berupa ''[[package|p
 
 <br>[[0#Grounds|<img src=https://user-images.githubusercontent.com/36441664/88272826-83ea7c80-cd03-11ea-8bd1-82eee6b5ac98.png width=400>]]
 
+===Skema===
 Dengan demikian untuk angka 114 ini maka angka yang akan kita bahas adalah Skema ''[[Skema#Operasional|tujuhbelas (17)]]'' sampai ''[[68#Pola|enampuluh delapan (68)]]'' via '''[[Skema#Pengelolaan|duapuluh sembilan (29)]]''' berupa halaman² berikut:
 
 ```json
