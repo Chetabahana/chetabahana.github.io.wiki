@@ -224,17 +224,17 @@ Dari perkalian ini kita dapatkan dua (2) angka kunci sebagai representasi dari [
 
 Untuk menjawabnya kita coba kaitkan keduanya dengan yang ada di alam (nature). Kita pilih yang mudah didapat referensinya. Nah enaknya darimana kita mulainya? 
 
-===Model===
-
 Karena kita bicara tentang alam maka konfigurasi yang paling logis tentunya adalah ''[[sistem tata surya|http://www.obengplus.com/articles/5342/1/Urutan-planet-di-tata-surya-ada-9-atau-13-satu-planet-VG18-ditemukan.html]]''. Berikut kita ulas apa saja sistem angka yang ada disitu.
 
 Sistem tata surya ini juga nyatanya dilakukan orang dengan cara berbeda² antara lain sistem solar dan lunar sehingga perhitungan jumlah hari perbulan juga beda², prinsipnya sukanya masing².
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/93004485-9cdc1500-f571-11ea-86a8-4cfa44206d8c.jpg width=300>]]
 
-Namun dari semua itu ternyata ada skema yang sama yaitu bahwasanya jumlah bulan pertahun adalah '''12'''. Karenanya sistem yang kita ambil dari tata surya ''hanya'' skema dari angka 12 ini.
+Namun dari semua itu ternyata ada skema yang sama yaitu bahwasanya jumlah bulan pertahun adalah '''12''', dimana entah kebetulan atau tidak 12 adalah selisih dari 17 dan 29.
 
-====Korelasi====
+Karenanya sistem yang kita ambil dari tata surya ''hanya'' skema dari angka 12 ini.
+
+===Model===
 
 Skema-12 ini pada [[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]] ada pada urutan ke-1 dan -2 yang diwakili oleh angka '''5 dan 7''' dimana 12 yang merupakan gabungan angka '''1 dan 2''' adalah tepat sebagai jumlah 5 dan 7.
 
@@ -281,6 +281,40 @@ layer|  i  |  f  |
 ```
 
 Angka 6 dan 12 ini sekaligus merupakan angka tengah dari layar-1 dan -2, maka kotak akhir kolom ketiga akan diisi dengan angka tengah dari semua layar yaitu 6+12+18 atau '''36'''.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |     f    
+-----+-----+-----+-----     ---
+     |     |  7  | 19        |  
+     +  1  +-----+-----      5¨
+     |     |  8  |           |
+  1  +-----+-----+-----     --- 6¨
+     |     |  9  |           |
+     +  2  +-----+-----      7¨
+     |     | 10  |           |
+-----+-----+-----+-----     ---
+     |     | 11  |           |
+     +  3  +-----+-----     11¨
+     |     | 12  |           |
+  2  +-----+-----+-----     --- 12¨
+     |     | 13  |           |
+     +  4  +-----+-----     13¨
+     |     | 14  |           |
+-----+-----+-----+-----     ---
+     |     | 15  |           |
+     +  5  +-----+-----     17¨
+     |     | 16  |           |
+  3  +-----+-----+-----     --- 18¨
+     |     | 17  |           |
+     +  6  +-----+-----     19¨
+     |     | 18  | {36}      |
+-----+-----+-----+-----     ---
+```
+
+====Korelasi====
 
 Karena 36 adalah 12x3 kesimpulannya sistem ini menggunakan pemetaan '''12''' baris sampai akhir jadi otomatis jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
 
