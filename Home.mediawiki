@@ -280,6 +280,8 @@ layer|  i  |  f  |
 -----+-----+-----+      ---
 ```
 
+====Korelasi====
+
 Angka 6 dan 12 ini sekaligus merupakan angka tengah dari layar-1 dan -2, maka kotak akhir kolom ketiga akan diisi dengan angka tengah dari semua layar yaitu 6+12+18 atau '''36'''.
 
 ```json
@@ -313,8 +315,6 @@ layer|  i  |     f
      |     | 18  | {36}      |
 -----+-----+-----+-----     ---
 ```
-
-====Korelasi====
 
 Karena 36 adalah 12x3 kesimpulannya sistem ini menggunakan pemetaan '''12''' baris sampai akhir jadi otomatis jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
 
