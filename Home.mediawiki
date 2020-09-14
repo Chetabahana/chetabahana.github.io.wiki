@@ -630,45 +630,6 @@ Untuk ketahui akurasi dari skema angka² ini kita perlu membandingkan dengan ref
 
 [[https://user-images.githubusercontent.com/36441664/92107023-566b1580-ee0f-11ea-8def-a60b7fb3d443.jpg]]
 
-Skema dibawah ini memperlihatkan siklus pertahun berupa penanggalan. Anda bisa pelajari lebih detil dengan menelusuri pencaharian dengan kata kunci: ''[[Gann Wheel|https://www.google.com/search?q=gann+wheel&tbm=isch]]'':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/91842222-dd888400-ec7d-11ea-95ce-91e5edb2008c.png width=800>|https://www.google.com/search?q=gann+wheel&tbm=isch]]
-
-Dengan merujuk pada batas penanggalan pada chart ini maka saya simpulkan bahwa angka '''21/6''' terwakili oleh perjalanan angka '''1 ke 6''' dan '''22/9''' oleh '''20 ke 22''' dan '''90 ke 92'''.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer| 1st |      2nd        |                3rd                |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
-     |     |  7  | 19  | 38  |     |     |     |     |     |     |    |  
-     +  1 ™+-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
-     |     |  8  | 20  |     |     |     |     |     |     |     |    |
-  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } 12¨
-     |     | {9} | 21  |     |     |     |     |     |     | 101 |    |
-     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
-     |     | 10  |{22} |     |     |     |     | 102 | 103 | 104 |    |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
-     |     | 11  |     |     |     |     |     | 105 | 106 | 107 |    |
-     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
-     |     | 12  |     |     |     |     |     | 108 | 109 | 110 |    |
-  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } 24¨
-     |     | 13  |     |     |     |     |     |     | 111 | 112 |    |
-     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
-     |     | 14  |     |     |     |     |     |     | 113 | 114 |    |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
-     |     | 15  |     |     |     |     |     |     |     |     |    |
-     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
-     |     | 16  |     |     |     |     |     |     |     |     |    |
-  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } 36¨
-     |     | 17  |     |     |     |     |     |     |     |     |    |
-     + {6} +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
-     |     | 18  | 36  |     |  60 |     |     | 90  | 91  |{92} |    |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
-  ∑  |{21} |     |     |     |     |     |     |     |     |     | 1729
-```
-
 Selain chart di atas saya dapatkan juga skema seperti dibawah ini. Anda bisa dapatkan dengan menelusuri pencaharian dengan kata kunci: ''[[Square of Nine|https://www.google.com/search?q=square+of+nine&tbm=isch]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93027409-c6ab3f80-f636-11ea-928b-2048ccccd8c7.png width=800>|https://www.google.com/search?q=square+of+nine&tbm=isch]]
@@ -712,7 +673,46 @@ Jika kita perhatikan walaupun kedua chart ini ambil batas pada angka tertentu ya
 
 Jadi seolah jika diteruskan akan tetap begitu seterusnya tanpa akan ada hentinya. Berdasarkan prinsip formasi simetris (36,36) dari [[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]] maka hal ini merupakan suatu kontradiksi. 
 
-Sampai tahap ini kita dapatkan bahwasanya angka 114 tidak berada di ujung kotak melainkan 92, ini adalah salah satu yang menunjukkan dimana angka² itu membesar dengan skema yang tidak sama.
+Skema dibawah ini memperlihatkan siklus pertahun berupa penanggalan. Anda bisa pelajari lebih detil dengan menelusuri pencaharian dengan kata kunci: ''[[Gann Wheel|https://www.google.com/search?q=gann+wheel&tbm=isch]]'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/91842222-dd888400-ec7d-11ea-95ce-91e5edb2008c.png width=800>|https://www.google.com/search?q=gann+wheel&tbm=isch]]
+
+Dengan merujuk pada batas penanggalan pada chart ini maka saya simpulkan bahwa angka '''21/6''' terwakili oleh perjalanan angka '''1 ke 6''' dan '''22/9''' oleh '''20 ke 22''' dan '''90 ke 92'''.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer| 1st |      2nd        |                3rd                |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     |  7  | 19  | 38  |     |     |     |     |     |     |    |  
+     +  1 ™+-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
+     |     |  8  | 20  |     |     |     |     |     |     |     |    |
+  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } 12¨
+     |     | {9} | 21  |     |     |     |     |     |     | 101 |    |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
+     |     | 10  |{22} |     |     |     |     | 102 | 103 | 104 |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 11  |     |     |     |     |     | 105 | 106 | 107 |    |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
+     |     | 12  |     |     |     |     |     | 108 | 109 | 110 |    |
+  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } 24¨
+     |     | 13  |     |     |     |     |     |     | 111 | 112 |    |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
+     |     | 14  |     |     |     |     |     |     | 113 | 114 |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 15  |     |     |     |     |     |     |     |     |    |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
+     |     | 16  |     |     |     |     |     |     |     |     |    |
+  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } 36¨
+     |     | 17  |     |     |     |     |     |     |     |     |    |
+     + {6} +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
+     |     | 18  | 36  |     |  60 |     |     | 90  | 91  |{92} |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
+  ∑  |{21} |     |     |     |     |     |     |     |     |     | 1729
+```
+
+Sampai tahap ini kita dapatkan bahwasanya angka 114 tidak berada di ujung melainkan '''92''', ini adalah salah satu yang menunjukkan dimana angka² itu membesar dengan skema yang tidak sama.
 
 Sebagai contoh kita ambil dari alam bentuk yang melingkar seperti chart ini misalnya rumah laba², kan seluas apapun dia keliling buat itu rumahnya toh akan berhenti. Semua laba² bikin rumah seperti itu. Mana ada laba² yang buat rumahnya itu sampai keliling hutan ya gak.. 
 
