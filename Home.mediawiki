@@ -296,9 +296,35 @@ layer|  i  |  f  |
 -----+-----+-----+      ---
 ```
 
+Dengan konfigurasi ini nampak skema '''in-out''' dimana layar-1 jika indek '''1 dan 2''' digabung muncul angka '''17 dan 29''' yang kita bahas sebelumnya dimana pada indek ke-6 muncul angka '''618'''.
+
+; d(17,29) + 618 = 1 + 618 = 619 = 114th prime
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |  f  |
+-----+-----+-----+      ---
+     | {1} | {7} |       5¨
+  1  +-----+-----+
+     | {2} | {9} |       7¨
+-----+-----+-----+      ---  } 36¨
+     |  3  | 11  |      11¨
+  2  +-----+-----+
+     |  4  | 13  |      13¨
+-----+-----+-----+      ---
+     |  5  | 16  |      17¨
+  3  +-----+-----+           } 36¨
+     | {6} |{18} |      19¨
+-----+-----+-----+      ---
+```
+
+Dengan demikian angka '''6, 12 dan 18''' merupakan titik² sentral. Hal ini sesuai nilai titik sentral pada bentuk segitiga berikut. Anda bisa telusuri dengan kata kunci ''[[Lambda Tetractys|https://www.google.com/search?q=lambda+tetractys&tbm=isch]]''.
+
 [[#|<img src=https://user-images.githubusercontent.com/36441664/85205823-ea1c6200-b347-11ea-8d6f-1ab3f9ec95c8.gif width=500>]]
 
-Angka 6 dan 12 ini sekaligus merupakan angka tengah dari layar-1 dan -2, maka kotak akhir kolom ketiga akan diisi dengan angka tengah dari semua layar yaitu '''6+12+18''' atau '''36'''.
+Angka 6, 12 dan 18 ini sekaligus merupakan angka tengah dari layar-1, -2 dan -3, maka kotak akhir kolom ketiga akan diisi dengan angka tengah dari semua layar yaitu '''6+12+18''' atau '''36'''.
 
 ```json
 True Prime Pairs:
