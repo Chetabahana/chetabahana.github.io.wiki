@@ -330,6 +330,45 @@ Selain itu berdasarkan angka '''12 dengan 6 dan 18''' saya dapatkan bentuk segit
 
 Nah apa hubungannya dari kedua bentuk ini dengan skema '''in-out'''?
 
+Hal pertama yang harus kita lakukan tentunya membuka kolom ketiga sehingga bisa dimuati seluruh angka. Berdasarkan hubungan '''6 dan 7''' kita oastikan angka pertama di kolo ini adalah '''19''':
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |     f    
+-----+-----+-----+-----     ---
+     |     |  7  | 19        |  
+     +  1  +-----+-----      5¨
+     |     |  8  |           |
+  1  +-----+-----+-----     ---
+     |     |  9  |           |
+     +  2  +-----+-----      7¨
+     |     | 10  |           |
+-----+-----+-----+-----     ---
+     |     | 11  |           |
+     +  3  +-----+-----     11¨
+     |     | 12  |           |
+  2  +-----+-----+-----     ---
+     |     | 13  |           |
+     +  4  +-----+-----     13¨
+     |     | 14  |           |
+-----+-----+-----+-----     ---
+     |     | 15  |           |
+     +  5  +-----+-----     17¨
+     |     | 16  |           |
+  3  +-----+-----+-----     ---
+     |     | 17  |           |
+     +  6  +-----+-----     19¨
+     |     | 18  |           |
+-----+-----+-----+-----     ---  
+     |  6¤ | 12¤ | 12¤ |
+     |-- {18¤} --|
+     |----- {30¤} -----|
+```
+
+Karena jumlah kolom adlah '''18+12''' maka logikanya angka di ujung kolom ketiga ini adalah 30. Tapi tunggu dulu apakah betul seperti itu? 
+
 Angka 6, 12 dan 18 ini sekaligus merupakan angka tengah dari layar-1, -2 dan -3, maka kotak akhir kolom ketiga akan diisi dengan angka tengah dari semua layar yaitu '''6+12+18''' atau '''36'''.
 
 ```json
@@ -362,6 +401,9 @@ layer|  i  |     f
      +  6  +-----+-----     19¨
      |     | 18  | {36}      |
 -----+-----+-----+-----     ---
+     |  6¤ | 12¤ | 12¤ |
+     |-- {18¤} --|
+     |----- {30¤} -----|
 ```
 
 Lalu apa hubungannya 36 ini dengan angka sembilan (9) pada skema '''in-out'''?
@@ -415,41 +457,6 @@ Dengan demikian formasi 36 ini mewakili Skema-12 dari ''True Prime Pairs'' sampa
 Karena 36 adalah 12x3 kesimpulannya sistem ini menggunakan pemetaan '''12''' baris sampai akhir jadi otomatis jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
 
 Dari angka '''18 dan 30''' ini maka kita dapatkan hubungan dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |     f    
------+-----+-----+-----     ---
-     |     |  7  | 19        |  
-     +  1  +-----+-----      5¨
-     |     |  8  |           |
-  1  +-----+-----+-----     --- 6¨
-     |     |  9  |           |
-     +  2  +-----+-----      7¨
-     |     | 10  |           |
------+-----+-----+-----     ---
-     |     | 11  |           |
-     +  3  +-----+-----     11¨
-     |     | 12  |           |
-  2  +-----+-----+-----     --- 12¨
-     |     | 13  |           |
-     +  4  +-----+-----     13¨
-     |     | 14  |           |
------+-----+-----+-----     ---
-     |     | 15  |           |
-     +  5  +-----+-----     17¨
-     |     | 16  |           |
-  3  +-----+-----+-----     --- 18¨
-     |     | 17  |           |
-     +  6  +-----+-----     19¨
-     |     | 18  | {36}      |
------+-----+-----+-----     ---  
-     |  6¤ | 12¤ | 12¤ |
-     |-- {18¤} --|
-     |----- {30¤} -----|
-```
 
 Angka '''30 dan 36''' ini akan nampak korelasinya dengan angka '''18''' pada gambar dibawah ini. Anda bisa telusuri dengan kata kunci ''[[Prime Hexagon|https://www.google.com/search?q=prime+hexagon&tbm=isch]]''.
 
