@@ -369,11 +369,11 @@ layer|  i  |     f
 
 Karena jumlah kotak sampai kolom ketiga adalah '''18+12''' maka logikanya angka di ujung kolom ketiga ini adalah 30. Tapi tunggu dulu apakah betul seperti itu? 
 
-Ingat bahwa kita sedang bahas ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#Operasi]]'' jadi tidak sembarang isi angka. Inilah fungsi gambar segitiga diatas. 
+Ingat bahwa kita sedang bahas ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#Operasi]]'' jadi tidak sembarang isi angka. Inilah fungsi gambar segitiga diatas diman angka 6, 12 dan 18 adalah angka sentral. 
 
-Angka 6, 12 dan 18 ini sekaligus merupakan angka tengah dari layar-1, -2 dan -3, jadi kolom kedua adalah jumlah angka tengah layar-1 dan -2 atau 6+12, jadi benar di ujung kolom kedua angkanya adalah 18.
+Ini sekaligus merupakan angka tengah dari layar-1, -2 dan -3, jadi kolom kedua adalah jumlah angka tengah layar-1 dan -2 atau 6+12, jadi benar di ujung kolom kedua angkanya adalah 18.
 
-Maka kotak akhir kolom ketiga bukan 30 melainkan jumlah angka tengah ketiga layar. Maka dia akan diisi oleh jumlah dari '''6+12+18''' atau '''36'''.
+Namun kotak akhir kolom ketiga bukan 30 melainkan jumlah angka tengah ketiga layar. Maka dia akan diisi oleh jumlah dari '''6+12+18''' atau '''36'''.
 
 ```json
 True Prime Pairs:
