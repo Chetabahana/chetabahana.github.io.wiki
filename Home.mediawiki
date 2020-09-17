@@ -364,6 +364,45 @@ layer|  i  |     f
 -----+-----+-----+-----     ---
 ```
 
+Lalu apa hubungannya dengan angka sembilan (9)?
+
+Karena skema '''in-out''' merupakan kumpulan dari 114 angka maka dengan demikian susunannya akan melebar dengan cara berjejer 12 baris ke sebelah kanan sebanyak '''sembilan (9)''' kolom.
+
+; (114 - 6) / 12 = 108 / 12 = 9
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer| 1st |      2nd        |                3rd                |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     |  7  | 19  |{38} |     |     |     |     |     |     |    |  
+     +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
+     |     |  8  |     |     |     |     |     |     |     |     |    |
+  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {12¨}
+     |     |  9  |     |     |     |     |     |     |     |     |    |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
+     |     | 10  |     |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 11  |     |     |     |     |     |     |     |     |    |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
+     |     | 12  |     |     |     |     |     |     |     |     |    |
+  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- 
+     |     | 13  |     |     |     |     |     |     |     |     |    |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
+     |     | 14  |     |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 15  |     |     |     |     |     |     |     |     |    |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
+     |     | 16  |     |     |     |     |     |     |     |     |    |
+  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {36¨}
+     |     | 17  |     |     |     |     |     |     |     |     |    |
+     +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
+     |     | 18  | {36}|     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
+     |  6¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤
+           |------ {3} ------|--------------- {6} ---------------|
+
 Dengan demikian formasi 36 ini mewakili Skema-12 dari ''True Prime Pairs'' sampai angka tengah di layar-1 yaitu 6. Berikutnya kita akan bahas korelasi dengan jumlah kotaknya yaitu 18+12 atau '''30'''.
 
 ====Korelasi====
@@ -419,9 +458,7 @@ Nah sekarang bagaimana hubungan skema ini dengan angka 114 pada skema [[in-out|h
 
 ====Delegasi====
 
-Formasi yang diambil adalah ''[[Home#Antarmuka|format (6,36,72)]]'' dengan demikian susunannya akan melebar dengan cara berjejer 12 baris ke sebelah kanan sebanyak '''sembilan (9)''' kolom.
-
-; 114 =  6 + 9 x 12 = 6 + 108
+Karena formasi '''in out''' ini adalah ''[[Home#Antarmuka|format (6,36,72)]]'' 
 
 * Layar-1 diisi oleh 6 angka: '''1 sd 6''',
 * Layar-2 diisi oleh 36 angka: '''7 sd 42''',
