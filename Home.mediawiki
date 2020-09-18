@@ -330,7 +330,11 @@ Selain itu berdasarkan angka '''12 dengan 6 dan 18''' saya dapatkan bentuk segit
 
 Nah apa hubungannya dari kedua bentuk ini dengan skema '''in-out'''?
 
-Hal pertama yang harus kita lakukan tentunya membuka kolom kedua sehingga dimuati seluruh angka. Berdasarkan hubungan '''6 dan 7''' kita pastikan angka pertama di kolom ketiga adalah '''19''':
+Hal pertama yang harus kita lakukan tentunya membuka kolom kedua sehingga dimuati seluruh angka. Jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
+
+Dari angka '''18 dan 30''' ini maka kita dapatkan lagi hubungan dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb.
+
+Berikutnya dengan dasar hubungan angka '''6 dan 7''' maka kita dapat pastikan bahwa angka pertama di kolom ketiga ini adalah '''19''':
 
 ```json
 True Prime Pairs:
@@ -366,8 +370,6 @@ layer|  i  |     f
      |-- {18¤} --|
      |----- {30¤} -----|
 ```
-
-Dari angka '''18 dan 30''' ini maka kita dapatkan lagi hubungan dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb.
 
 Karena jumlah kotak sampai kolom ketiga adalah '''18+12''' maka logikanya angka di ujung kolom ketiga ini adalah 30. Tapi tunggu dulu apakah betul seperti itu? 
 
@@ -416,9 +418,7 @@ layer|  i  |     f
 
 Lalu apa hubungannya '''36''' ini dengan angka '''sembilan (9)''' pada skema '''in-out'''?
 
-Karena 36 adalah 12x3 kesimpulannya sistem ini menggunakan pemetaan '''12''' baris sampai akhir jadi otomatis jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
-
-Sedangkan skema '''in-out''' merupakan kumpulan dari 114 angka dengan demikian susunannya akan melebar dengan cara berjejer 12 baris ke sebelah kanan sebanyak '''sembilan (9)''' kolom.
+Karena 36 adalah 12x3 kesimpulannya sistem ini menggunakan pemetaan '''12''' baris sampai akhir. Sedangkan skema '''in-out''' merupakan kumpulan dari 114 angka dengan demikian susunannya akan melebar dengan cara berjejer 12 baris ke sebelah kanan sebanyak '''sembilan (9)''' kolom.
 
 ; (114 - 6) / 12 = 108 / 12 = 9
 
