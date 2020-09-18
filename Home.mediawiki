@@ -367,6 +367,8 @@ layer|  i  |     f
      |----- {30¤} -----|
 ```
 
+Dari angka '''18 dan 30''' ini maka kita dapatkan lagi hubungan dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb.
+
 Karena jumlah kotak sampai kolom ketiga adalah '''18+12''' maka logikanya angka di ujung kolom ketiga ini adalah 30. Tapi tunggu dulu apakah betul seperti itu? 
 
 Ingat bahwa kita sedang bahas ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#Operasi]]'' jadi tidak sembarang isi angka. Inilah fungsi gambar segitiga diatas dimana angka '''6, 12 dan 18''' adalah angka² sentral. 
@@ -412,13 +414,11 @@ layer|  i  |     f
      |----- {30¤} -----|
 ```
 
-Karena 36 adalah 12x3 kesimpulannya sistem ini menggunakan pemetaan '''12''' baris sampai akhir jadi otomatis jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
-
-Dari angka '''18 dan 30''' ini maka kita dapatkan hubungan dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb.
-
 Lalu apa hubungannya '''36''' ini dengan angka '''sembilan (9)''' pada skema '''in-out'''?
 
-Karena skema '''in-out''' merupakan kumpulan dari 114 angka maka dengan demikian susunannya akan melebar dengan cara berjejer 12 baris ke sebelah kanan sebanyak '''sembilan (9)''' kolom.
+Karena 36 adalah 12x3 kesimpulannya sistem ini menggunakan pemetaan '''12''' baris sampai akhir jadi otomatis jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
+
+Sedangkan skema '''in-out''' merupakan kumpulan dari 114 angka maka dengan demikian susunannya akan melebar dengan cara berjejer 12 baris ke sebelah kanan sebanyak '''sembilan (9)''' kolom.
 
 ; (114 - 6) / 12 = 108 / 12 = 9
 
