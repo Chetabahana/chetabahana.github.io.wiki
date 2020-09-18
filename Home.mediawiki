@@ -491,6 +491,10 @@ Polarisasi ini terjadi secara dengan siklus '''18''' seperti pada gambar dibawah
 
 [[<img src=https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png width=400>|https://www.google.com/search?q=number+hexagon+chart&tbm=isch]]
 
+Berikut ini adalah hasil polarisasi yang diakukan sampai batas angka 64. Perhatikan ada enam (6) angka dala tiga (3) pasang yang berdiri sendiri yaitu (26,27), (32,33) dan (50,51).
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>|https://www.google.com/search?q=number+hexagon+chart&tbm=isch]]
+
 Dengan siklus 18 ini kita bisa tentukan angka '''26 dan 27''' ada sejajar dengan angka ketujuh dari kolom dua yaitu '''13''', sedangkan '''32 dan 33''' sejajar dengan '''16'''.
 
 ```json
@@ -529,9 +533,45 @@ layer| 1st |      2nd        |                3rd                |
      |--------- 42¤ ---------|
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>|https://www.google.com/search?q=number+hexagon+chart&tbm=isch]]
+Dengan penempatan ini kita dapat menemtukan angka lainnya seperti berikut ini:
 
-Angka '''30 dan 36''' ini akan nampak korelasinya dengan angka '''18'''. Kita sudah tahu bahwa titik sentral adalah '''6, 12 dan 18'''. Perhatikan pada angka 12 angkanya adalah '''48 dan 60'''.
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer| 1st |      2nd        |                3rd                |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     |  7  | 19  |     |     |     |     |     |     |     |    |  
+     +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
+     |     |  8  |{20} |     |     |     |     |     |     |     |    |
+  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {12¨}
+     |     |  9  | 21  |     |     |     |     |     |     |     |    |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
+     |     | 10  | 22  |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 11  | 23  |     |     |     |     |     |     |     |    |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
+     |     | 12  | 24  |{25} |     |     |     |     |     |     |    |
+  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- 
+     |     | 13  | 26  | 27  |     |     |     |     |     |     |    |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
+     |     | 14  | 28  | 29  |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 15  | 30  | 31  |     |     |     |     |     |     |    |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
+     |     | 16  | 32  | 33  |     |     |     |     |     |     |    |
+  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {36¨}
+     |     | 17  | 34  | 35  |     |     |     |     |     |     |    |
+     +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
+     |     | 18  | 36  |{37} |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
+     |  6¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤
+     |--- 18¤ ---|
+     |------ 30¤ ------|
+     |--------- 42¤ ---------|
+```
+
+Angka '''30 dan 36''' akan nampak korelasinya dengan angka '''18'''. Kita sudah tahu bahwa titik sentral adalah '''6, 12 dan 18'''. Perhatikan pada angka 12 angkanya adalah '''48 dan 60'''.
 
 Dengan demikian 30 disini adalah jumlah kotak sedangkan 36 adalah angkanya. Dimana angka '''60 dan 90''' berpasangan dengan '''48 dan 96''' secara berurut mengisi kotak dari angka '''6 dan 12'''.
 
