@@ -491,6 +491,10 @@ Angka '''30 dan 36''' ini akan nampak korelasinya dengan angka '''18''' pada gam
 
 Dengan demikian 30 disini adalah jumlah kotak sedangkan 36 adalah angkanya. Kita sudah tahu bahwa titik sentral adalah 6, 12 dan 18. Perhatikan pada angka 12 angkanya adalah '''48 dan 60'''.
 
+[[#|<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>]]
+
+Maka dengan menarik batas ke 48 kotak atau 4 kolom kita taruh angka 60 ini. Hal sama dilakukan juga pada titik sentral angka 6 yang angkanya '''72 dan 90'''
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -519,18 +523,19 @@ layer| 1st |      2nd        |                3rd                |
   3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {36¨}
      |     | 17  |     |     |     |     |     |     |     |     |    |
      +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
-     |     | 18  |  36 |     |{60} |     |     |     |     |     |    |
+     |     | 18  |  36 |     |{60} |     |     |{90} |     |     |    |
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
      |  6¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤
      |------ 30¤ ------|
            |--------- 48¤ ---------|
+                 |---------------- 72¤ --------------|
 ```
 
-Karena posisi angka 36 merupakan penjumlahan ujung² segitiga maka otomatis jumlah seluruh noktah berikut dengan hexagon yaitu '''48''' akan mengisi kotak sampai layar-3.
+Pemnetuan angka inj juga dapat dilakukan dengan basis tetraktis dimana maka jumlah seluruh noktah berikut dengan hexagon yaitu '''48''' akan mengisi kotak sampai layar-3.
 
 ; 2 + 3 + 4 + 9 + 12 + 18 = 48
 
-[[#|<img src=https://user-images.githubusercontent.com/36441664/93509585-201eb180-f94a-11ea-9247-174ca1130d6c.gif width=600>]]
+[[#|<img src=https://user-images.githubusercontent.com/36441664/93509585-201eb180-f94a-11ea-9247-174ca1130d6c.gif width=700>]]
 
 Karena posisi angka 36 ini ada di ujung kolom 2 maka maka noktah yang 48 ini akan mengisi 48/12 atau '''4 kolom''' setelah angka 36 dimana ujung angkanya bisa dipastikan adalah '''90'''.
 
@@ -1163,8 +1168,6 @@ Dengan Metoda OOP ini kita dapatkan formasi '''18 ke 43''' dan '''43 ke 68''' at
 [[https://user-images.githubusercontent.com/36441664/71555062-efb08380-2a59-11ea-8f47-ae29ff315103.png]]
 
 Mereka membentuk formasi '''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]''' dengan vektor ke '''13''' berupa ''Skema-68(50)'' ke ''Skema-139''.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>]]
 
 Berdasarkan konfigurasi hexagon ini kita akan sampai pada pemetaan dari formasi angka 66 berupa matriks 6x6 seperti yang tampak pada gambar berikut di bawah ini:
 
