@@ -418,6 +418,8 @@ layer|  i  |     f
 
 Lalu apa hubungannya '''36''' ini dengan angka '''sembilan (9)''' pada skema '''in-out'''?
 
+====Korelasi====
+
 Karena 36 adalah 12x3 kesimpulannya sistem ini menggunakan pemetaan '''12''' baris sampai akhir. 
 
 Sedangkan skema '''in-out''' merupakan kumpulan dari 114 angka dengan demikian susunannya akan melebar dengan cara berjejer 12 baris ke sebelah kanan sebanyak '''sembilan (9)''' kolom.
@@ -511,11 +513,117 @@ layer| 1st |      2nd        |                3rd                |
            |------ {3} ------|--------------- {6} ---------------|
 ```
 
+Skema (6,12,18) dan (30,60,90) ini sebenarnya juga merupakan representasi dari [[(3,6,9)|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]. Nah sekarang bagaimana hubungan skema ini dengan angka 114 pada skema [[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]?
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
+
+Sekarang kita akan korelasikan dengan jumlah angka² per layar dimana seperti telah dijelaskan sebelumnya jumlahnya pada formasi '''in out''' ini adalah ''[[Home#Antarmuka|format (6,36,72)]]'' 
+
+* Layar-1 diisi oleh 6 angka: '''1 sd 6''',
+* Layar-2 diisi oleh 36 angka: '''7 sd 42''',
+* Layar-3 diisi oleh 72 angka: '''43 sd 114'''.
+
+Disini akan nampak bahwa kotak yang berjumlah '''30 dan 42''' merupakan representasi dari angka '''5 dan 7''' pada ''True Prime Pairs'' yang berjumlah 12 sehingga angka 38 mengisi batas layar-2 ke -3.
+
+; 114 x 12/36 = 38
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer| 1st |      2nd        |                3rd                |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     |  7  | 19  |{38} |     |     |     |     |     |     |    |  
+     +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
+     |     |  8  |     |     |     |     |     |     |     |     |    |
+  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {12¨}
+     |     |  9  |     |     |     |     |     |     |     |     |    |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
+     |     | 10  |     |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     |{11} | 23  |     |     |     |     |     |     |     |    |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
+     |     | 12  |     |     |     |     |     |     |     |     |    |
+  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- 
+     |     | 13  |     |     |     |     |     |     |     |     |    |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
+     |     | 14  |     |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 15  |     |     |     |     |     |     |     |     |    |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
+     |     | 16  |     |     |     |     |     |     |     |     |    |
+  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {36¨}
+     |     | 17  |     |     |     |     |     |     |     |     |    |
+     +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
+     |     | 18  | 36  |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
+     |  6¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤
+     |  6¤ |--- 24¤ ---| 12¤ |--- 24¤ ---| 12¤ |--- 24¤ ---| 12¤ |
+ 5x6 |----- {30¤} -----|
+ 7x6 |-------- {42¤} --------|
+11x6 |--------------- 66¤ ---------------|
+13x6 |------------------ 78¤ ------------------|
+17x6 |------------------------- 102¤ ----------------------|
+19x6 |---------------------------- 114¤ -------------------------|
+```
+
+Sifat pada konfigurasi dari sistem 30 ini adalah adanya hubungan '''in-out''' antara bilangan² prima dimana angka 15 berlalu sebagai sentral. Ini merupakan basis mereka sejajar.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>]]
+
+Sedangkan angka tengah '''12 dan 18''' karena berada di layar-3 maka keberadaannya diwakili dengan hasil perkalian ke angka 5 yaitu ke angka '''60 dan 90'''.
+
+; (12,18) x 30/6 = (60,90)
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer| 1st |      2nd        |                3rd                |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     |  7  | 19  | 38  |     |     |     |     |     |     |    |  
+     +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
+     |     |  8  |     |     |     |     |     |     |     |     |    |
+  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {12¨}
+     |     |  9  |     |     |     |     |     |     |     |     |    |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
+     |     | 10  |     |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     |{11} | 23  |     |     |     |     |     |     |     |    |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
+     |     | 12  |     |     |     |     |     |     |     |     |    |
+  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- 
+     |     | 13  |     |     |     |     |     |     |     |     |    |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
+     |     | 14  |     |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
+     |     | 15  |     |     |     |     |     |     |     |     |    |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
+     |     | 16  |     |     |     |     |     |     |     |     |    |
+  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {36¨}
+     |     | 17  |     |     |     |     |     |     |     |     |    |
+     +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
+     |     | 18  | 36  |     |     |     |     |     |     |     |    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
+     |  6¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤
+     |  6¤ |--  24¤  --| 12¤ |--- 24¤ ---| 12¤ |--- 24¤ ---| 12¤ |
+ 5x6 |----- {30¤} -----|
+ 7x6 |--------- 42¤ ---------|
+11x6 |--------------- 66¤ ---------------|
+13x6 |------------------ 78¤ ------------------|
+17x6 |------------------------- 102¤ ----------------------|
+19x6 |---------------------------- 114¤ -------------------------|
+```
+
+Untuk sampai ke angka ''17 dan 29'' maka kita akan bahas Skema-12 ini lebih detil yaitu tentang bagaimana sebenarnya peta komposisi dari 114 angka ini.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
+
 Dengan demikian Anda bisa lihat bahwa semua penempatan angka² ini adalah presisi sehingga konfigurasi dari bilangan² prima anggotanya tetap dipertahankan.
 
 Selanjutnya saya akan uraikan bagaimana hal ini berlaku seterusnya. Untuk itu kita akan bahas korelasi angka² ini dengan bentuk hexagon pada segitiga tetraktis di atas.
 
-====Korelasi====
+====Delegasi====
 
 [[Interface#Integrasi|Algoritma]] pemetaan ''[[7|tujuh (7)]]'' vs ''[[5|lima (5)]]'' di atas dapat diilustrasikan sesuai ''Prime Hexagon'' dengan ''[[3|tiga (3)]]'' pasang putaran anti paralel pada ''[[6|enam (6)]]'' bilangan dimulai angka ''[[0|nol (0)]]'':
 
@@ -745,114 +853,6 @@ Sebenarnya dengan teori prime hexagon ini kita bisa tentukan komposisi angka² l
 Hal yang menjadi prinsip pada projek ini adalah bahwasanya sistem alam itu tidak bekerja berdasarkan rumus, melainkan skema. Karena skema inilah maka rumus² itu muncul.
 
 Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
-
-====Delegasi====
-
-Skema (6,12,18) dan (30,60,90) ini sebenarnya juga merupakan representasi dari [[(3,6,9)|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]. Nah sekarang bagaimana hubungan skema ini dengan angka 114 pada skema [[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]?
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
-
-Sekarang kita akan korelasikan dengan jumlah angka² per layar dimana seperti telah dijelaskan sebelumnya jumlahnya pada formasi '''in out''' ini adalah ''[[Home#Antarmuka|format (6,36,72)]]'' 
-
-* Layar-1 diisi oleh 6 angka: '''1 sd 6''',
-* Layar-2 diisi oleh 36 angka: '''7 sd 42''',
-* Layar-3 diisi oleh 72 angka: '''43 sd 114'''.
-
-Disini akan nampak bahwa kotak yang berjumlah '''30 dan 42''' merupakan representasi dari angka '''5 dan 7''' pada ''True Prime Pairs'' yang berjumlah 12 sehingga angka 38 mengisi batas layar-2 ke -3.
-
-; 114 x 12/36 = 38
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer| 1st |      2nd        |                3rd                |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
-     |     |  7  | 19  |{38} |     |     |     |     |     |     |    |  
-     +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
-     |     |  8  | 20  | 39  |     |     |     |     |     |     |    |
-  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {12¨}
-     |     |  9  | 21  | 40  |     |     |     |     |     |     |    |
-     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
-     |     | 10  | 22  | 41  |     |     |     |     |     |     |    |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
-     |     | 11  | 23  |{42} |     |     |     |     |     |     |    |
-     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
-     |     | 12  | 24  | 25  |     |     |     |     |     |     |    |
-  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- 
-     |     | 13  | 26  | 27  | 50  | 51  |     |     |     |     |    |
-     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
-     |     | 14  | 28  | 29  | 52  | 53  |     |     |     |     |    |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
-     |     | 15  | 30  | 31  | 54  | 55  |     |     |     |     |    |
-     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
-     |     | 16  | 32  | 33  | 56  | 57  |     |     |     |     |    |
-  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- } {36¨}
-     |     | 17  | 34  | 35  | 58  | 59  |     |     |     |     |    |
-     +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
-     |     | 18  | 36  | 37  | 60  | 61  |     | 90  |     |     |    |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
-     |  6¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤
-     |  6¤ |--- 24¤ ---| 12¤ |--- 24¤ ---| 12¤ |--- 24¤ ---| 12¤ |
- 5x6 |----- {30¤} -----|
- 7x6 |-------- {42¤} --------|
-11x6 |--------------- 66¤ ---------------|
-13x6 |------------------ 78¤ ------------------|
-17x6 |------------------------- 102¤ ----------------------|
-19x6 |---------------------------- 114¤ -------------------------|
-```
-
-Sifat pada konfigurasi dari sistem 30 ini adalah adanya hubungan '''in-out''' antara bilangan² prima dimana angka 15 berlalu sebagai sentral. Ini merupakan basis mereka sejajar.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>]]
-
-Sedangkan angka tengah '''12 dan 18''' karena berada di layar-3 maka keberadaannya diwakili dengan hasil perkalian ke angka 5 yaitu ke angka '''60 dan 90'''.
-
-; (12,18) x 30/6 = (60,90)
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer| 1st |      2nd        |                3rd                |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
-     |     |  7  | 19  | 38  |     |     |     |     |     |     |    |  
-     +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    5¨
-     |     |  8  | 20  | 39  |     |     |     |     |     |     |    |
-  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- {6¨}
-     |     |  9  | 21  | 40  |     |     |     |     |     |     |    |
-     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+    7¨
-     |     | 10  | 22  | 41  |     |     |     |     |     |     |    |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
-     |     | 11  | 23  | 42  |     |     |     |     |     |     |    |
-     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   11¨
-     |     | 12  | 24  | 25  |     |     |     |     |     |     |    |
-  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- {12¨}
-     |     | 13  | 26  | 27  | 50  | 51  |     |     |     |     |    |
-     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   13¨
-     |     | 14  | 28  | 29  | 52  | 53  |     |     |     |     |    |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---
-     |     |{15} |{30} | 31  | 54  | 55  |     |     |     |     |    |
-     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   17¨
-     |     | 16  | 32  | 33  | 56  | 57  |     |     |     |     |    |
-  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   --- {18¨}
-     |     | 17  | 34  | 35  | 58  | 59  |     |     |     |     |    |
-     +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+   19¨
-     |     | 18  | 36  | 37  |{60} | 61  |     |{90} |     |     |    |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+   ---  
-     |  6¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤ | 12¤
-     |  6¤ |--  24¤  --| 12¤ |--- 24¤ ---| 12¤ |--- 24¤ ---| 12¤ |
- 5x6 |----- {30¤} -----|
- 7x6 |--------- 42¤ ---------|
-11x6 |--------------- 66¤ ---------------|
-13x6 |------------------ 78¤ ------------------|
-17x6 |------------------------- 102¤ ----------------------|
-19x6 |---------------------------- 114¤ -------------------------|
-```
-
-Untuk sampai ke angka ''17 dan 29'' maka kita akan bahas Skema-12 ini lebih detil yaitu tentang bagaimana sebenarnya peta komposisi dari 114 angka ini.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
 
 ==Metode==
 
