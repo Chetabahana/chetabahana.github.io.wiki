@@ -332,8 +332,6 @@ Nah apa hubungannya dari kedua bentuk ini dengan skema '''in-out'''?
 
 Hal pertama yang harus kita lakukan tentunya membuka kolom kedua sehingga dimuati seluruh angka. Jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
 
-Dari angka '''18 dan 30''' ini maka kita dapatkan lagi hubungan dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb.
-
 Berikutnya dengan dasar perpindahan dari angka '''6 ke 7''' maka kita dapat pastikan bahwa angka pertama di kolom ketiga ini adalah '''19''':
 
 ```json
@@ -370,6 +368,8 @@ layer|  i  |     f
      |-- {18¤} --|
      |----- {30¤} -----|
 ```
+
+Dari angka '''18 dan 30''' ini kita dapatkan lagi hubungan dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb. Ini menandakan adanya skema '''in-out''' disini.
 
 Karena jumlah kotak sampai kolom ketiga adalah '''18+12''' maka logikanya angka di ujung kolom ketiga ini adalah 30. Tapi tunggu dulu apakah betul seperti itu? 
 
