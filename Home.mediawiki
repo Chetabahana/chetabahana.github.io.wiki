@@ -343,7 +343,9 @@ Nah apa hubungannya dari semua bentuk² ini dengan skema '''in-out'''?
 
 Hal pertama yang harus kita lakukan tentunya membuka kolom kedua sehingga dimuati seluruh angka. Jumlah kotak sampai kolom kedua adalah 6+12 atau '''18''' dan ketiga 18+12 atau '''30'''.
 
-Berikutnya dengan dasar perpindahan dari angka '''6 ke 7''' maka kita dapat pastikan bahwa angka pertama di kolom ketiga ini adalah '''19''':
+Dari angka '''18 dan 30''' ini kita dapatkan lagi hubungan dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb. Secara implisit mengkonfirmasi adanya skema '''in-out''' disini.
+
+Berikutnya dengan dasar perpindahan dari angka '''6 ke 7''' maka kita dapat pastikan bahwa angka pertama di kolom ketiga ini adalah '''19'''. Nah angka ujungnya berapa? 
 
 ```json
 True Prime Pairs:
@@ -380,8 +382,6 @@ layer|  i  |     f
      |----- {30¤} -----|
 ```
 
-Dari angka '''18 dan 30''' ini kita dapatkan lagi hubungan dengan angka '''17 dan 29''' yaitu persis satu angka sebelum kedua angka tsb. Secara implisit mengkonfirmasi adanya skema '''in-out''' disini.
-
 Karena jumlah kotak sampai kolom ketiga adalah '''18+12''' maka logikanya angka di ujung kolom ketiga ini adalah 30. Tapi tunggu dulu apakah betul seperti itu? 
 
 Ingat bahwa kita sedang bahas ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#Operasi]]'' jadi tidak sembarang isi angka. Inilah fungsi gambar segitiga diatas dimana angka '''6, 12 dan 18''' adalah angka² sentral. 
@@ -398,7 +398,7 @@ True Prime Pairs:
 
 layer|  i  |     f    
 -----+-----+-----+-----     ---
-     |     |  7  | 19        |  
+     |     |  7  |  19       |  
      +  1  +-----+-----      5¨
      |     |  8  |           |
   1  +-----+-----+-----     --- 6¨
@@ -420,11 +420,50 @@ layer|  i  |     f
   3  +-----+-----+-----     --- 18¨
      |     | 17  |           |
      +  6  +-----+-----     19¨
-     |     | 18  | {36}      |
------+-----+-----+-----     ---
+     |     | 18  | {36}       |
+-----+-----+-----+-----    ---  
      |  6¤ | 12¤ | 12¤ |
+     |--- 18¤ ---|
+     |-----  30¤  -----|
+```
+
+Kesimpulan akhirnya bisa Anda lihat bahwa semua ini adalah tentang '''6 dan 18'''.
+
+; 618 + 1 = 619 = 114th prime
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |     f    
+-----+-----+-----+-----     ---
+     |     |  7  | 19        |  
+     + {1} +-----+-----      5¨
+     |     | {8} |           |
+  1  +-----+-----+-----     --- {6¨}
+     |     |  9  |           |
+     +  2  +-----+-----      7¨
+     |     | 10  |           |
+-----+-----+-----+-----     ---
+     |     | 11  |           |
+     +  3  +-----+-----     11¨
+     |     | 12  |           |
+  2  +-----+-----+-----     --- 12¨
+     |     | 13  |           |
+     +  4  +-----+-----     13¨
+     |     | 14  |           |
+-----+-----+-----+-----     ---
+     |     | 15  |           |
+     +  5  +-----+-----     17¨
+     |     | 16  |           |
+  3  +-----+-----+-----     ---{18¨}
+     |     | 17  |           |
+     + {6} +-----+-----     19¨
+     |     |{18} |  36       |
+-----+-----+-----+-----     ---
+     |{6¤} | 12¤ | 12¤ |
      |-- {18¤} --|
-     |----- {30¤} -----|
+     |------ 30¤ ------|
 ```
 
 Dengan demikian angka '''6 dan 18''' ini merupakan titik² sentral utama. Jadi kesimpulannya untuk menguraikan Skema-12 maka kita harus berpijak kepada angka '''''[[18#Pola|delapanbelas (18)]]'''''.
