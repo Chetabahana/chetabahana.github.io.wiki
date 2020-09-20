@@ -281,26 +281,26 @@ Untuk sampai ke angka ''17 dan 29'' maka kita akan bahas Skema-12 ini lebih deti
 Skema-12 ini pada [[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]] ada pada urutan ke-1 dan -2 yang diwakili oleh angka '''5 dan 7''' dimana 12 yang merupakan gabungan angka '''1 dan 2''' adalah tepat sebagai jumlah 5 dan 7.
 
 ```json
-Three Pairs:
-(1,2), (4,13), (17,19)
+True Prime Pairs:
+(5,7), (11,13), (17,19)
 
-layer|  i  | f
+layer|  i  |   f
 -----+-----+----- 
-     | {1} | 5
-  1  +-----+---- 6
-     | {2} | 7
+     | {1} |  5
+  1  +-----+        }{12}
+     | {2} |  7
 -----+-----+--- 
-     |  3  | 11
-  2  +-----+---- 12
+     | {3} | 11
+  2  +-----+        } 24
      |  4  | 13
------+-----+---   
+-----+-----+------
      |  5  | 17
-  3  +-----+---- 18
-     |  6  | 19
+  3  +-----+        }{36}
+     | {6} | 19
 -----+-----+-----
 ```
 
-Secara posisi '''6, 12, dan 18''' ada di tengah layar berjumlah '''36'''. Karena semuanya adalah kelipatan tiga (3) berarti prosesnya akan berhungan dengan karakter ''[[angka 3, 6, dan 9|https://www.google.com/search?q=yin+yang+369&tbm=isch]]'':
+Secara posisi '''12, 24, dan 36''' adalah jumlah perlayar dimana jumlah di layar-3 yaitu '''36''' adalah gabungan angka '''3 dan 6'''. Berarti prosesnya akan berhubungan dengan karakter ''[[angka 3, 6, dan 9|https://www.google.com/search?q=yin+yang+369&tbm=isch]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/82456613-aaf7b880-9ade-11ea-8fe4-d1fd643d71c1.gif width=200>|https://www.google.com/search?q=yin+yang+369&tbm=isch]]
 
