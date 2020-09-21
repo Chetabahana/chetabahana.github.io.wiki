@@ -1282,18 +1282,13 @@ Jika Anda jeli maka pemetaan [[Angka Chart|https://github.com/chetabahana/chetab
 
 Jadi Anda bisa lihat bahwa semua penempatan angka² ini adalah presisi dimana skema '''in-out''' dari bilangan² berlangsung pada setiap angka dari awal sampai akhir.
 
-Untuk menguji akurasinya maka kita harus bahas satu demi satu. Berikut ini saya inventarisir apa saja kaitan yang penting untuk menjasi topik bahasan:
+Pada dasarnya metoda projek dilakukan seperti ini, jika suatu tema tidak cocok maka dia akan terasa ganjil atau gak nyambung. Jadi solusinya sundul aja tempat lain sampai nyambung. 
 
-# Dibanding posisi sebenarnya pada chart maka ada tiga angka yang sangat kuat merebut dan mempertahankan tempat yaitu '''19, 43 dan 71'''. Mengapa ketiga (3) angka ini bisa ''strong''?
-# Jumlah 43 dan 71 tepat '''114'''. Skemanya mulai dari 1 ke 19, 19 ke 43, 43 ke 71, dan 71 ke 114. Antara 71 dan 114 ada '''111'''. Bagaimana algoritmanya sehingga itu terjadi?
-# Seperti sudah selintas dibahas, bidang persegi di ujung ini adalah kumpupan terbanyak. Pilotnya ternyata angka '''''77'''''. Nah bagaimana pula ini algoritmanya?
-# Ada tiga (3) skema utama yaitu: 12 ke 19, 19 ke 17, 17 ke 12 semuanya mengarah ke satu angka yaitu angka '''''tujuhbelas (17)'''''. Ada apa dengan 17 ini?
+[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/91682311-4dfaac80-eb7b-11ea-932b-dd8b671f9a23.gif>]]
 
-Untuk menjawabnya maka disini kita perlu uji atau bandingkan dengan berbagai referensi yang berkaitan dengan struktur bilangan utamanya tentu saja distribusi dari bilangan² prima.
+Bagaimana supaya tahu bahwa metoda ini nyambung atau belum? 
 
-<br>[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
-
-Karenanya kita akan bahas terlebih dahulu bagaimana struktur pembahasan yang akan dilakukan sehingga ujungnya kita dapat integrasikan sebagai implementasi yang bisa diterapkan.
+Untuk menjawabnya maka kita harus bahas satu demi satu. Karenanya kita akan petakan terlebih dahulu bagaimana struktur pembahasan yang akan dilakukan.
 
 ===Bagan===
 
@@ -1323,15 +1318,21 @@ Dari Skema-12 yang kita sudah petakan tampak bahwa skema besarnya adalah '''19 k
 
 ; d(19+43) = d(1+7) = d(71) = d(17)
 
-Pada dasarnya metoda projek dilakukan seperti ini, jika suatu tema tidak cocok maka dia akan terasa ganjil atau gak nyambung. Jadi solusinya sundul aja tempat lain sampai nyambung. 
+Untuk menguji akurasinya maka disini kita perlu bandingkan dengan berbagai referensi yang berkaitan dengan struktur bilangan utamanya tentu saja distribusi dari bilangan² prima.
 
-[[Skema#Implementasi|<img src=https://user-images.githubusercontent.com/36441664/91682311-4dfaac80-eb7b-11ea-932b-dd8b671f9a23.gif>]]
+<br>[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
 
-Walaupun sudah cukup membantu namun polaritas angka² ini masih samar karena disitu kekuatan polaritas setiap angka dibuat sama, tidak ada berapa besar kekuatan masing².
+Berikut ini saya inventarisir apa saja kaitan yang penting untuk menjasi topik bahasan:
+
+# Walaupun sudah cukup membantu namun polaritas angka² ini masih samar karena disitu kekuatan polaritas setiap angka dibuat sama, tidak ada berapa besar kekuatan masing².
+# Dibanding posisi sebenarnya pada chart maka ada tiga angka yang sangat kuat merebut dan mempertahankan tempat yaitu '''19, 43 dan 71'''. Mengapa ketiga (3) angka ini bisa ''strong''?
+# Jumlah 43 dan 71 tepat '''114'''. Skemanya mulai dari 1 ke 19, 19 ke 43, 43 ke 71, dan 71 ke 114. Antara 71 dan 114 ada '''111'''. Bagaimana algoritmanya sehingga itu terjadi?
+# Seperti sudah selintas dibahas, bidang persegi di ujung ini adalah kumpulan terbanyak. Pilotnya ternyata angka '''''77'''''. Nah bagaimana pula ini algoritmanya?
+# Ada tiga (3) skema utama yaitu: 12 ke 19, 19 ke 17, 17 ke 12 semuanya mengarah ke satu angka yaitu angka '''''tujuhbelas (17)'''''. Ada apa dengan 17 ini?
 
 ====Finalisasi====
 
-Nah kita akan sampai ''[[2#Manuscript|kesana]]''. Singkatnya polaritas ini saya petakan dengan cara menguraikan ''enam (6) siklus'' berulang tadi pada konfigurasi ''[[Home#Objek|True Prime Pairs]]'' via ''[[Metoda OOP|https://github.com/chetabahana/chetabahana.github.io/wiki#Kelas]]'' .
+Nah kita akan sampai ''[[2#Manuscript|detilnya]]''. Singkatnya polaritas ini saya petakan dengan cara menguraikan ''enam (6) siklus'' berulang tadi pada konfigurasi ''[[Home#Objek|True Prime Pairs]]'' via ''[[Metoda OOP|https://github.com/chetabahana/chetabahana.github.io/wiki#Kelas]]'' .
 
 [[https://user-images.githubusercontent.com/36441664/93124055-3ed73b00-f6f3-11ea-94c9-5966f0bf89ca.jpg]]
 
