@@ -1451,6 +1451,34 @@ Konsep ini akan saya kembangkan lebih lanjut dimana dia akan mengantarkan kita k
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/91682318-5357f700-eb7b-11ea-80cc-79a7a112cc88.gif width=550>|https://github.com/chetabahana/chetabahana.github.io/wiki#bagan]]
 
+Singkatnya skema 5‘ dan 3‘ pada ''True Prime Pairs'' diwakili oleh dua angka yang merupakan jumlah dari lima (5) angka pertama yaitu 53:
+
+; 5 + 7 + 11 + 13 + 17 = 12 + 24 + 17 = 36 + 17 = 53 = 5‘ & 3‘
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+-------
+     | {1} |  5
+  1  +-----+      } 12
+     | {2} |  7
+-----+-----+-------
+     | {3} | 11
+  2  +-----+      } 24
+     | {4} | 13
+-----+-----+-------
+     | {5} | 17
+  3  +-----+      } 36
+     |  6  | 19
+-----+-----+-------
+```
+
+Nah bagaumana dengan pasangannya yaitu 3‘ dan 5‘ ?
+
+Silahkan ikuti selanjutnya. 
+
 ====Polarisasi====
 
 Untuk ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini maka dengan bantuan komputer kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² repository. 
