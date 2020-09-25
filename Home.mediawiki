@@ -1362,15 +1362,17 @@ maka enam (6) siklus ini kita susun via [[Metoda OOP|https://github.com/chetabah
 
 Konfigurasi ini kita petakan dengan komposisi [[114 angka|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] di atas dimana sudah dibahas tentang korelasi antara [[11 ke 23|https://github.com/chetabahana/chetabahana.github.io/wiki#Korelasi]],  polarisasi [[19 ke 43|https://github.com/chetabahana/chetabahana.github.io/wiki#Bagan]] dan skema '''in-out''' [[17 ke 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Properti]] dan [[18 ke 30|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]].
 
+; 29 + 48 + 43 = 120 = (5 + 7) x 10
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 
                          |------ 48 ----|-- 30 ---|-- 61 ---|
 +----+----+----+----+----+----+----+----+----+----+----+----+
-|  5'|  7'| 11'| 13'| 17'| 19 |{17}| 12*| 11 | 19 | 18*| 43 |
+|  5'|  7'| 11'| 13'| 17'| 19'|{17}| 12*| 11 | 19 | 18*| 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
-|---------36'-------|---36'---|-- {29}--|----- 48 -----|
+|---------36'-------|---36'---|-- {29}--|----- 48 -----| 43 |
 ```
 
 Berdasarkan konfigurasi hexagon ini kita akan sampai pada pemetaan berupa matriks '''6x6''' dari formasi angka 66 seperti yang tampak pada gambar berikut di bawah ini:
@@ -1387,9 +1389,9 @@ Dengan kesimpulan ini maka skema angka² pada kedua chart saya pakai sebagai ''[
 
 Filosofi ini akan kita gunakan pada Sistem DNA guna mendapatkan konfigurasi terukur (111) dari Skema-12 yaitu melalui format susunan ulang (rekombinasi) '''1+1+1=1+2=3'''.
 
-[[Mapping#Faktorisasi|<img src=https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png>]]
+[[13#Pola|<img src=https://user-images.githubusercontent.com/36441664/71259908-1ee53780-236c-11ea-80e7-6fdf8be07f7a.png>]]
 
-Hal ini kita integrasikan sedemikian sehingga [[semua layar|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]] terkoneksi online dalam format ''[[json|https://chetabahana.github.io/feed.json]]'' atau  ''[[xml|https://chetabahana.github.io/feed.xml]]''.
+Detilnya saya bahas ''[[13#Pola|terpisah]]'' dimana kita akan integrasikan sedemikian sehingga [[semua layar|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]] terkoneksi online. Pada project ini kita lakukan dalam format ''[[json|https://chetabahana.github.io/feed.json]]'' atau  ''[[xml|https://chetabahana.github.io/feed.xml]]''.
 
 [[https://user-images.githubusercontent.com/36441664/71555062-efb08380-2a59-11ea-8f47-ae29ff315103.png]]]
 
