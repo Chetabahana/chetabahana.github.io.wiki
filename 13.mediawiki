@@ -167,6 +167,44 @@ Disini kita dapatkan dua angka yaitu 174 dan 192 yang akar digitalnya sama² 12,
 (72 + 120) / 12 = 192 / 12 = 16    √
 ```
 
+Maka kita bisa tempatkan angka² dari Skema '''in-out''' sehingga kita dapatkan jumlah dari enam (6) kotak yang kita bahas adalah 2x60 atau '''120''':
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|-------------------------- {96¨} --------------------------|
+|-- {6¨} -|---------------- {90¨} --------------------------|
+|----------- {36¨} -----------|----------- {60¨} -----------|
+|-- {6¨} -|------ {30¨} ------|----------- {60¨}  ----------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 |  ? |  ? |  ? |  ? |  ? |  ? |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--- 12 --|------- 60 --------|----------- 60 x 2 ----------|
+```
+
+Disini Anda bisa lihat bahwa sebenarnya konfigurasi ini adalah mewakili ''Skema-12'' dimana angka 12 direpresentasikan ke '''1x60''' dan '''2x60''':
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|----------- 6 ---------------|------------- 6  ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | ?  | ?  | ?  | ?  | ?  | ?  |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|-- {12} -|------ {1x60} -----|----------- {2x60} ----------|
+|--------------------------- 192 ---------------------------|     
+```
+
+Angka '''192''' bisa Anda lihat posisinya pada skema chart berikut dimana angka '''''[[0#Profile|(1,9,2)]]''''' berada dalam satu segitiga yang tidak terpisah oleh angka lain,
+
+[[Home#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>]]
+
+===Form===
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -256,43 +294,7 @@ layer| 1st |      2nd        |                3rd                |
      |--- 18¤ ---|--------------------- {96¤} -------------------|
 ```
 
-===Form===
 
-Maka kita bisa tempatkan angka² dari Skema '''in-out''' sehingga kita dapatkan jumlah dari enam (6) kotak yang kita bahas adalah 2x60 atau '''120''':
-
-```json
-
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|-------------------------- {96¨} --------------------------|
-|-- {6¨} -|---------------- {90¨} --------------------------|
-|----------- {36¨} -----------|----------- {60¨} -----------|
-|-- {6¨} -|------ {30¨} ------|----------- {60¨}  ----------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 |  ? |  ? |  ? |  ? |  ? |  ? |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|--- 12 --|------- 60 --------|----------- 60 x 2 ----------|
-```
-
-Disini Anda bisa lihat bahwa sebenarnya konfigurasi ini adalah mewakili ''Skema-12'' dimana angka 12 direpresentasikan ke '''1x60''' dan '''2x60''':
-
-```json
-
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|----------- 6 ---------------|------------- 6  ------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | ?  | ?  | ?  | ?  | ?  | ?  |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|-- {12} -|------ {1x60} -----|----------- {2x60} ----------|
-|--------------------------- 192 ---------------------------|     
-```
-
-Angka '''192''' bisa Anda lihat posisinya pada skema chart berikut dimana angka '''''[[0#Profile|(1,9,2)]]''''' berada dalam satu segitiga yang tidak terpisah oleh angka lain,
-
-[[Home#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>]]
 
 ====Shape====
 
