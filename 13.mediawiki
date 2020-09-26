@@ -90,18 +90,21 @@ layer|  i  |   f
 -----+-----+------
 ```
 
+Dengan konfigurasi ini maka mereka akan membentuk hubungan simetris (36,36). Guna menyederhanakan dalam pembahasan berikutnya kita susun secara horizontal:
+
 ```json
 
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 
-|----------- 6 ---------------|
+|------------  6 -------------|
 +----+----+----+----+----+----+
 |  5 |  7 | 11 | 13 | 17 | 19 |
 +----+----+----+----+----+----+
 |---------36 -------|---36 ---|
 ```
 
+Dengan demikan kita akan tentukan hubungan angka berdasarkan skema berikut ini:
 
 ```json
 
