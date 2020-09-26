@@ -145,6 +145,10 @@ True Prime Pairs:
 |------------------------- 12¤ -----------------------------|
 ```
 
+Karena skema '''in-out''' adalah berdasarkan angka enam (6) maka angka² yang bisa kita pakai adalah perkalian dari angka ini yaitu: 96, 102, 108, 114, 120 dan 198.
+
+[[https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png]]
+
 Nah dengan batas² ini kita bisa dapatkan jumlah seluruh kotak dengan menambahkan ke '''12 dan 60''' atau '''72'''. Kemudian kita pilih yang akar digital nya mewakili Skema-12 yaitu angka '''12''':
 
 ```json
@@ -162,8 +166,6 @@ Disini kita dapatkan dua angka yaitu 174 dan 192 yang akar digitalnya sama² 12,
 (72 + 102) / 12 = 174 / 12 = 14.5
 (72 + 120) / 12 = 192 / 12 = 16    √
 ```
-
-[[https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png]]
 
 ```json
 True Prime Pairs:
