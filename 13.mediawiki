@@ -148,12 +148,12 @@ True Prime Pairs:
 Nah dengan batas² ini kita bisa dapatkan jumlah seluruh kotak dengan menambahkan ke '''12 dan 60''' atau '''72'''. Kemudian kita pilih yang akar digital nya mewakili Skema-12 yaitu angka '''12''':
 
 ```json
-72 + 96 = 168 ≠ d(12)
-72 + 102 = 174 = d(12) √
-72 + 108 = 180 ≠ d(12)
-72 + 114 = 186 ≠ d(12)
-72 + 120 = 192 = d(12) √
-72 + 126 = 198 ≠ d(12)
+72 + 96 = 168 = d(1+6+8) ≠ d(12)
+72 + 102 = 174 = d(1+7+4) = d(12) √
+72 + 108 = 180 = d(1+8+0) ≠ d(12)
+72 + 114 = 186 = d(1+8+6) ≠ d(12)
+72 + 120 = 192 = d(1+9+2) = d(12) √
+72 + 126 = 198 = d(1+9+8) ≠ d(12)
 ```
 
 Disini kita dapatkan dua angka yaitu 174 dan 192 yang akar digitalnya sama² 12, kita cek lebih lanjut yang mana dari keduanya yang bisa habis dibagi dengan 12:
