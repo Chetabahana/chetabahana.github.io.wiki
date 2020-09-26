@@ -232,19 +232,33 @@ True Prime Pairs:
 
 |----------- 6 ---------------|------------- 6  ------------|
 +----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | x1 | X2 | x3 | x4 | x5 | x6 |
+|  5 |  7 | 11 | 13 | 17 | 19 | ?  | ?  | ?  | ?  | ?  | ?  |
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |-- {12} -|------ {1x60} -----|----------- {2x60} ----------|
 |--------------------------- 192 ---------------------------|     
 ```
 
-Angka '''192''' bisa Anda lihat pada skema chart berikut dimana angka '''''[[0#Profile|(1,9,2)]]''''' berada dalam satu segitiga yang tidak terpisah oleh angka lain,
+Angka '''192''' bisa Anda lihat posisinya pada skema chart berikut dimana angka '''''[[0#Profile|(1,9,2)]]''''' berada dalam satu segitiga yang tidak terpisah oleh angka lain,
 
 [[Home#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>]]
 
-Berikutnya kita akan hitung berapa nilai masing² dari kotak yang enam (6) ini.
-
 ====Shape====
+
+Berikutnya kita akan hitung berapa nilai masing² dari kotak yang enam (6) ini. Untuk memudahkan dalam idemtifikasinya kita tempatkan sebagai variabel dari x1 sd x6:
+
+; x1 + x2 + x3 + x4 + x5 + x6 = 120
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|----------- 6 ---------------|------------- 6  ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | x1 | X2 | x3 | x4 | x5 | x6 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--  12 --|------- 60 --------|------------ 120 ------------|
+```
 
 ====Profile====
 
