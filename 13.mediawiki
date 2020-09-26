@@ -141,6 +141,8 @@ True Prime Pairs:
 |------------------------- 12¤ -----------------------------|
 ```
 
+Nah dengan batas² ini kita bisa dapatkan jumlah seluruh kotak dengan ditamabahkan ke '''12 dan 60''' atau 72 dimana akar digital dari jumlah ini harus bisa dibagi dengan '''5 dan 7''' atau '''12''':
+
 ```json
 72 + 96 = 168 ≠ d(12)
 72 + 102 = 174 = d(12) √
@@ -149,6 +151,8 @@ True Prime Pairs:
 72 + 120 = 192 = d(12) √
 72 + 126 = 198 ≠ d(12)
 ```
+
+Disini kita dapatkan dua angka yaitu 174 dan 192 yang akar digitalnya sama² 12, kita cek lebih lanjut yang mana dari keduanya yang bisa habis dibagi dengan 12:
 
 ```json
 (72 + 102) / 12 = 174 / 12 = 14.5
