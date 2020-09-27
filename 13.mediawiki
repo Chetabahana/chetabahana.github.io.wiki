@@ -266,7 +266,7 @@ True Prime Pairs:
 |--------- {53} ---------|----------- {96} ------------| 43 |
 ```
 
-Karena ''Skema-12'' maka berdasarkan angka 96 ke 192 disini akan berlaku skema replikasi terhadap angka '''36 dan 60''' seperti berikut ini:
+Karena ''Skema-12'' adalah '''in-out''' maka berdasarkan angka '''96 ke 192''' disini akan berlaku skema replikasi terhadap angka '''36 dan 60''' seperti berikut ini:
 
 ```json
 
@@ -278,7 +278,7 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |  5 |  7 | 11 | 13 | 17 | 19 | x1 | x2 | x3 | x4 | x5 | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
-|---------- 53 ----------|-- {36} --|------ {60} ------| 43 |
+|---------- 53 ----------|-- {36} -|------ {60} -------| 43 |
 ```
 
 ====Profile====
