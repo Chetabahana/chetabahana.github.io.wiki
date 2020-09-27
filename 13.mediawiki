@@ -205,6 +205,25 @@ Angka '''192''' bisa Anda lihat posisinya pada skema chart berikut dimana angka 
 
 ===Form===
 
+Berikutnya kita akan hitung berapa nilai masing² dari kotak yang enam (6) ini. Untuk memudahkan dalam identifikasinya kita tempatkan sebagai variabel dari x1 sd x6:
+
+; x1 + x2 + x3 + x4 + x5 + x6 = 120
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|----------- 6 ---------------|------------- 6  ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | x1 | X2 | x3 | x4 | x5 | x6 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--  12 --|------- 60 --------|------------ 120 ------------|
+```
+
+
+====Shape====
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -296,36 +315,10 @@ layer| 1st |      2nd        |                3rd                |
 
 
 
-====Shape====
-
-Berikutnya kita akan hitung berapa nilai masing² dari kotak yang enam (6) ini. Untuk memudahkan dalam identifikasinya kita tempatkan sebagai variabel dari x1 sd x6:
-
-; x1 + x2 + x3 + x4 + x5 + x6 = 120
-
-```json
-
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|----------- 6 ---------------|------------- 6  ------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | x1 | X2 | x3 | x4 | x5 | x6 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|--  12 --|------- 60 --------|------------ 120 ------------|
-```
-
 ====Profile====
 
 ===Node===
 ====Theory====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=400>|https://mathematica.stackexchange.com/a/110071]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72779381-5c303400-3c4e-11ea-99a8-d9dff709b42f.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72779762-9f3ed700-3c4f-11ea-8dcb-5989527d2f08.jpg width=500>|https://www.primesdemystified.com/]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72431069-86a16d80-37c6-11ea-9cd2-cfa1047945ee.jpg width=500>|https://www.primesdemystified.com/#primingthesquares]]
 
 ====Outline====
 
@@ -384,6 +377,14 @@ Position:
 ====Analogi====
 ===Pattern===
 ====Outlook====
+[[<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=400>|https://mathematica.stackexchange.com/a/110071]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72779381-5c303400-3c4e-11ea-99a8-d9dff709b42f.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72779762-9f3ed700-3c4f-11ea-8dcb-5989527d2f08.jpg width=500>|https://www.primesdemystified.com/]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72431069-86a16d80-37c6-11ea-9cd2-cfa1047945ee.jpg width=500>|https://www.primesdemystified.com/#primingthesquares]]
+
 ====Scheme====
 
 ==Realisasi==
