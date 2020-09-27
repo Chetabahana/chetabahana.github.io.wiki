@@ -308,6 +308,26 @@ Sampai tahap ini sudah dua (2) angka kita tentukan nilainya. Tersisa empat (4) a
 
 ====Profile====
 
+Fungsi angka 60 dapat dilihat pada ''True Prime Pairs'' dimana dalam area angka 60 ini hal yang spesifik adalah bahwasanya jumlah angka ujung adalah sama dengan junlah angka tengah:
+
+; 11 + 19 = 13 + 17 = 30
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|----------- 6 ---------------|------------- 6  ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | x2 | x3 | x4 | x5 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--  12 --|------- 60 --------| 17 |-------- 60 -------| 43 |
+```
+
+Perhatikan bahwa pada kelompok kedua jumlah dari angka ujung yaitu '''17 dan 43''' adalah sama dengan jumlah semua angka tengah yaitu 60. Maka hal ini akan berlaku juga di keempat angka x2 sd x5. 
+
+; x2 + x5 = x3 + x4 = 60/2 = 30
+
 ===Node===
 ====Theory====
 
