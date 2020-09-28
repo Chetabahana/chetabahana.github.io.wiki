@@ -138,7 +138,7 @@ Dengan demikian jika kita teruskan dengan kelompok ketiga maka angkanya akan ber
 
 ===Form===
 
-Berikutnya kita akan hitung berapa nilai angka pada masing² kotak. Karena totalnya ada 12 maka batas akhirnya dapat kita tentukan dia tidak akan lebih besar dari 12/5:
+Berikutnya kita akan hitung berapa nilai angka pada masing² kotak. Karena totalnya ada 12 maka batas akhirnya dapat kita tentukan dari jumlah 5 kotak pertama:
 
 ; ∑(n) < 53 x 12/5 = 127.2
 
@@ -147,7 +147,7 @@ Berikutnya kita akan hitung berapa nilai angka pada masing² kotak. Karena total
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 
-|---------- 53 ----------|
+|---------- 53 ----------| 19 |----------- ∑(n) ------------|
 +----+----+----+----+----+----+----+----+----+----+----+----+
 | 5  | 7  | 11 | 13 | 17 | 19 |  ? |  ? |  ? |  ? |  ? | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
