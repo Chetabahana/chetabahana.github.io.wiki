@@ -383,14 +383,16 @@ Position:
 
 Karenanya angka 6 berlaku sebagai titik pusat sedangkan angka 12 dan 18 merupakan '''in-out''' dengan urutan secara hexagon yaitu '''12, 4, 2, 3, 9, dan 18'''.
 
-Jika kita gabungkan 18+43 atau 61 merupakan bilangan prima ke-18. Sekaligus mirror dari angka '''16'''. Prosesnya dilakukan via selisih 18 dengan 114 yaitu '''96''' dari pasangan hexagon [[2x48|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]].
-
 # polaritas '''[[12 ke 13|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]''': diwakili objek silang (sub) angka 12 yaitu ''[[13#Pola|(4,3)]]'' atau 43 objek,
 # polaritas '''[[13 ke 14|https://github.com/chetabahana/chetabahana.github.io/wiki#Korelasi]]''': sub 18 terhadap 12 via sub 6 yaitu ''[[14#Pola|23 dengan 29]]'' atau 52 objek,
 # polaritas '''[[14 ke 15|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''': sub 9 terhadap 18 via sub 6 ke 3 yaitu ''[[15#Pola|15 dengan 84]]'' atau 99 objek,
 # polaritas '''[[15 ke 16|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]''': sub 3 terhadap 9 via sub 12 ke 18 yaitu ''[[16#Pola|34 dengan 94]]'' atau 128 objek,
 # polaritas '''[[16 ke 17|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]]''': sub 2 terhadap 3 via sub 6 ke 9 yaitu ''[[17#Pola|82 dengan 29]]'' atau 111 objek,
 # polaritas '''[[17 ke 18|https://github.com/chetabahana/chetabahana.github.io/wiki#Bagan]]''': sub 4 terhadap 2 kembali 180° ke polaritas ''[[18#Pola|17 dengan 29]]'' yaitu 6,12,18.
+
+Jika kita gabungkan 18+43 atau 61 merupakan bilangan prima ke-18. Sekaligus mirror dari angka '''16'''. Prosesnya dilakukan via selisih 18 dengan 114 yaitu '''96''' dari pasangan hexagon [[2x48|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]].
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
 ====Theory====
 
@@ -460,9 +462,21 @@ True Prime Pairs:
 |                            12¤                            |
 ```
 
-Disini Anda busa lihat bahwa konfigurasi berujung di angka '''192''' dimana dia adalah jumlah '''53 dan 139''' yang berada tepat di kotak '''5 dan 7''' dari total 12 maka dia kembali ke ''Skema-12''.
+Disini Anda bisa lihat bahwa konfigurasi berujung di angka '''192''' dimana dia adalah jumlah '''53 dan 139''' yang berada tepat di kotak '''5 dan 7''' dari total 12 maka dia kembali ke ''Skema-12''.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|   12    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | x2 | x3 | x4 | x5 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------- 5¤ ----------|--------------- 7¤ ---------------|
+|---------- 53 ----------|-------------- 139 ---------------|
+|--------------------------- 192 ---------------------------|
+|--------------------------- 12¤ ---------------------------|
+```
 
 Jadi dia bekerja bukan pakai rumus tapi '''skema silang''' ini. Orang bisa saja berkutat dengan rumus namun jika belum juga ditemukan maka bisa dipastikan orang belum sampai ke skema alam ini.
 
