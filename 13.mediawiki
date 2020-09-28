@@ -136,9 +136,9 @@ Kelompok pertama berujung pada angka '''19''' maka bisa kita pastikan bahwa kelo
 
 Dengan demikian jika kita teruskan dengan kelompok ketiga maka angkanya akan berujung di angka '''71'''. Namun kita akan fokus terhadap kelompok kedua ini terlebih dahulu.
 
+===Form===
 
-
-dimana batas akhirnya adalah:
+Berikutnya kita akan hitung berapa nilai angka pada masing² kotak. Karena totalnya ada 12 maka batas akhirnya dapat kita tentukan dia tidak akan lebih besar dari 12/5:
 
 ; ∑(n) < 53 x 12/5 = 127.2
 
@@ -149,7 +149,7 @@ True Prime Pairs:
 
 |---------- 53 ----------|
 +----+----+----+----+----+----+----+----+----+----+----+----+
-| 5  | 7  | 11 | 13 | 17 | 19 |  ? |  ? |  ? |  ? |  ? |  ? |
+| 5  | 7  | 11 | 13 | 17 | 19 |  ? |  ? |  ? |  ? |  ? | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |--------- {5¤} ---------|-------------- {7¤} --------------|
 |------------------------- 12¤ -----------------------------|
@@ -166,16 +166,13 @@ True Prime Pairs:
 
 |---12 ---|------- 60 --------|----------- ∑(n) ------------|
 +----+----+----+----+----+----+----+----+----+----+----+----+
-| 5  | 7  | 11 | 13 | 17 | 19 |  ? |  ? |  ? |  ? |  ? |  ? |
+| 5  | 7  | 11 | 13 | 17 | 19 |  ? |  ? |  ? |  ? |  ? | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |-- 2¤ ---|------ {4¤} -------|------------ {6¤} -----------|
 |------------------------- 12¤ -----------------------------|
 ```
 
-Cara termudah tentunya kita hitung dahulu jumlah keenam kotak ini. Disini akar digitalnya harus mewakili jumlah dari angka '''5 dan 7''' atau 12. Selanjutnya kita akan hitung nilai angka²nya.
-
-
-
+Cara termudah tentunya kita hitung dahulu jumlah keeenam kotak ini. Disini akar digitalnya harus mewakili jumlah dari angka '''5 dan 7''' atau 12. Selanjutnya kita akan hitung nilai angka²nya.
 
 Karena jumlah pada skema '''in-out''' adalah perkalian angka '''enam (6)''' maka seperti halnya '''12 dan 60''' jumlah yang cocok pada batas 90 ke 127,2 adalah: 96, 102, 108, 114, 120 dan 126.
 
@@ -210,7 +207,7 @@ True Prime Pairs:
 
 |----------- 6 ---------------|------------- 6  ------------|
 +----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | ?  | ?  | ?  | ?  | ?  | ?  |
+|  5 |  7 | 11 | 13 | 17 | 19 | ?  | ?  | ?  | ?  | ?  | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |-- {12} -|------ {1x60} -----|----------- {2x60} ----------|
 |--------------------------- 192 ---------------------------|     
@@ -220,13 +217,13 @@ Angka '''192''' ini bisa Anda lihat posisinya di '''Hexagon Chart''' yang sudah 
 
 [[Home#Orientasi|<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg>]]
 
-Hal ini sekaligus merupakan konfirmasi ''Skema-12'' terwakili dengan angka 120 sebagai jumlah enam (6) kotak. Berikutnya kita akan hitung berapa nilai masing². 
+Hal ini sekaligus merupakan konfirmasi ''Skema-12'' terwakili dengan angka 120 sebagai jumlah enam (6) kotak. 
 
-===Form===
+====Shape====
 
 Skema-12 ini membentuk dua(2) kelompok enam (6). Untuk memudahkan dalam identifikasinya selanjutnya kita tempatkan nilai dari kelompok ke-2 sebagai variabel dari x1 sd x6:
 
-; x1 + x2 + x3 + x4 + x5 + x6 = 120
+; x1 + x2 + x3 + x4 + x5 + 43 = 120
 
 ```json
 
@@ -235,12 +232,10 @@ True Prime Pairs:
 
 |----------- 6 ---------------|------------- 6  ------------|
 +----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | x1 | X2 | x3 | x4 | x5 | x6 |
+|  5 |  7 | 11 | 13 | 17 | 19 | x1 | X2 | x3 | x4 | x5 | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |--  12 --|------- 60 --------|------------ 120 ------------|
 ```
-
-====Shape====
 
 Dengan jumlah 120 ini maka pembahasan kita mengerucut ke '''x1 sd x5''' dimana jumlahnya adalah '''77''' yang mempunyai mempunyai dua (2) angka 7 dengan akar digital '''''empatbelas (14)'''''.
 
