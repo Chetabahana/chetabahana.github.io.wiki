@@ -92,6 +92,14 @@ True Prime Pairs:
 |---------36 -------|---36 ---|
 ```
 
+Disini mereka akan terkait dengan '''''[[Home#Bagan|Kelompok Polaritas]]''''' pola enam (6) siklus berulang pada angka ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)''.
+
+[[Program#Pattern|<img src=https://user-images.githubusercontent.com/36441664/81168158-a8667080-8fc0-11ea-9206-fb290b21726e.png>]]
+
+Hal ini sekaligus merupakan konfirmasi terhadap angka keenam atau terakhir dari ''True Prime Pairs'' yaitu ''[[19#Pola|sembilan belas (19)]]'' dalam peranannya sebagai ''[[Program#Pattern|angka batas]]''.
+
+====Frame====
+
 Pada halaman ''[[Home#Korelasi|pembukaan]]'' sudah dijelaskan bahwa setiap formasi yang mengacu ke konfigurasi ''True Prime Pairs'' akan berlaku prinsip '''[[13#Skema|in-out]]'''. Ini termasuk skema replikasi seperti berikut ini:
 
 ```json
@@ -107,7 +115,30 @@ True Prime Pairs:
 |------------------------- 12¤ -----------------------------|
 ```
 
-Ini adalah replikasi dari ''[[Home#Model|Skema-12]]'' dimana angka ke-1 dan -2 yaitu '''5 dan 7''' disini berlaku sebagai jumlah objek (lihat simbol <code>¤</code>) dimana batas akhirnya adalah:
+Ini adalah replikasi dari ''[[Home#Model|Skema-12]]'' dimana angka ke-1 dan -2 yaitu '''5 dan 7''' disini berlaku sebagai jumlah objek (lihat simbol <code>¤</code>).
+
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|----------- 6¤ --------------|------------- 6¤ ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 |{19}| x1 | X2 | x3 | x4 | x5 |{43}|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|------------------------- 12¤ -----------------------------|
+```
+
+Kelompok pertama berujung pada angka '''19''' maka bisa kita pastikan bahwa kelompok kedua akan berujung pada angka '''43'''. Detil dan chart nya bisa Anda ikuti pada halaman ''[[Home#Bagan|pembukaan]]''
+
+[[Home#Bagan|<img src=https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg>]]
+
+Dengan demikian jika kita teruskan dengan kelompok ketiga maka angkanya akan berujung di angka '''71'''. Namun kita akan fokus terhadap kelompok kedua ini terlebih dahulu.
+
+
+
+dimana batas akhirnya adalah:
 
 ; ∑(n) < 53 x 12/5 = 127.2
 
@@ -143,7 +174,8 @@ True Prime Pairs:
 
 Cara termudah tentunya kita hitung dahulu jumlah keenam kotak ini. Disini akar digitalnya harus mewakili jumlah dari angka '''5 dan 7''' atau 12. Selanjutnya kita akan hitung nilai angka²nya.
 
-====Frame====
+
+
 
 Karena jumlah pada skema '''in-out''' adalah perkalian angka '''enam (6)''' maka seperti halnya '''12 dan 60''' jumlah yang cocok pada batas 90 ke 127,2 adalah: 96, 102, 108, 114, 120 dan 126.
 
@@ -207,30 +239,6 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |--  12 --|------- 60 --------|------------ 120 ------------|
 ```
-
-Disini mereka akan terkait dengan '''''[[Home#Bagan|Kelompok Polaritas]]''''' pola enam (6) siklus berulang pada angka ''sembilanbelas (19)'', ''empatpuluh tiga (43)'' dan ''tujuhpuluh satu (71)''.
-
-```json
-
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|----------- 6 ---------------|------------- 6  ------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 |{19}| x1 | X2 | x3 | x4 | x5 |{43}|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|--  12 --|------- 60 --------|------------ 120 ------------|
-```
-
-Hal ini sekaligus merupakan konfirmasi terhadap angka keenam atau terakhir dari ''True Prime Pairs'' yaitu ''[[19#Pola|sembilan belas (19)]]'' dalam peranannya sebagai ''[[Program#Pattern|angka batas]]''.
-
-[[Program#Pattern|<img src=https://user-images.githubusercontent.com/36441664/81168158-a8667080-8fc0-11ea-9206-fb290b21726e.png width=600>]]
-
-Kelompok pertama berujung pada angka '''19''' maka bisa kita pastikan bahwa kelompok kedua akan berujung pada angka '''43'''. Detil dan chart nya bisa Anda ikuti pada halaman ''[[Home#Bagan|pembukaan]]''
-
-[[Home#Bagan|<img src=https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg>]]
-
-Dengan demikian jika kita teruskan dengan kelompok ketiga maka angkanya akan berujung di angka '''71'''. Namun kita akan fokus terhadap kelompok kedua ini terlebih dahulu.
 
 ====Shape====
 
