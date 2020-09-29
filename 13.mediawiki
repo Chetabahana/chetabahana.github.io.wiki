@@ -358,6 +358,58 @@ True Prime Pairs:
 |--  12 --|------ {60} -------| 17 |------- {60} ------| 43 |
 ```
 
+Karenanya berdasarkan skema replikasi maka angka ujung dari 60 pada kelompok kedua yaitu '''x2 dab x5''' harus sama dengan angka tengah layar dari 60 pada kelompok pertama. 
+
+; x2 + x5 = 12 + 18 = 30
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--  6¨ --|-- {12¨} --|-- {18¨} --|---------- 60¨ ----------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12}| x3 | x4 |{18}| 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--  12 --|------- 60 --------| 17 |-------  60 -------| 43 |
+```
+
+Konsekuensinya hal ini juga harus berlaku pada '''x3 dan x4''' dimana angka tengah dari 60 pada kelompok kedua adalah angka ujung pada 60 di kempok pertama yaitu '''11 dan 19'''. 
+
+; x3 + x4 = 11 + 19 = 30
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--  6¨ --|-- 12¨ --|-- 18¨ --|------------ 60¨ ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 |{11}| 13 | 17 |{19}| 17 | 12 |{11}|{19}| 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--  12 --|------- 60 --------| 17 |-------  60 -------| 43 |
+```
+
+Maka jika korelasikan lagi dengan ''Skema-12'' dan angka 192 disini kita dapakan angka 19 berada di dua tempat dari kelompok '''5 dan 7''' seperti halnya angka 17.
+
+Selain itu pada formasi ini kita dapatkan juga angka silang dari ''2 dengan 3'' ke '''23''', ''4 dengan 3'' ke 43, berikut ''2 dengan 9'' ke '''29''' secara keseluruhan. 
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--  6¨ --|-- 12¨ --|-- 18¨ --|-- {29} -|----- 48 -----| 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 |{43}|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--  12 --|------- 60 --------| 17 |-- {23} -| 19 |-- 61 ---|
+```
+
+Sampai tahap ini kita sudah dapatkan semua nilai yang kita bahas seperti yang dituangkan di halaman ''[[Home#Orientasi|pembukaan]]''. Namun sejauh ini belum nampak hubungan '''13 dan 50'''.
+
+Nah kita akan bahas di sesi selanjutnya
+
 ===Node===
 
 Anda bisa lihat bahwa [[111 Objek|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]] angka '''1 sd 12''' komposisinya juga didominasi oleh angka 13.
