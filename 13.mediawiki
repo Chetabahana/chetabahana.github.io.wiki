@@ -432,6 +432,18 @@ Dari semua angka ''True Prime Pairs'' maka 13 ini juga satu²nya angka yang belu
            └── 2 + 4 + 7 = 6 + 7 = 13
 ```
 
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--  6¨ --|-- 12¨ --|- {18¨} -|-- {29} -|-------- 91 -------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--  12 --|------- 60 --------|{17}|--- 23 --| 19 |-- 61 ---|
+```
+
 ====Theory====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93719596-c9b1ad00-fbad-11ea-8d06-1e6b61ac8c6e.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]
