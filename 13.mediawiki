@@ -1156,7 +1156,7 @@ Pada ''Sistem-DNA'' penggandaan secara bergantian ini ini bisa ditunjukan dengan
 ===Korelasi===
 
 ```json
-{5'}: 1 2 - 4 - 6 7 8 » 5' and 3'(init start)
+{5'}: 1 2 - 4 - 6 7 8 » 5' and 3' (init start)
 
 +-----+-----+-----+-----+
 |     |     |     |     | 19
@@ -1263,7 +1263,7 @@ Pada ''Sistem-DNA'' penggandaan secara bergantian ini ini bisa ditunjukan dengan
 ```
 
 ```json
-{3'}: 1 2 - 4 - - 7 8 » 19 - 5 - 3 - 4 = 4 (no choose)
+{3'}: 1 2 - - - - 7 8 » 19 - 5 - 3 - 4 = 4 (no choose)
 
 +-----+-----+-----+-----+
 |     |     |     |     | 19
@@ -1286,7 +1286,7 @@ Pada ''Sistem-DNA'' penggandaan secara bergantian ini ini bisa ditunjukan dengan
 ====Diagram====
 
 ```json
-{5'}: 1 2 - 4 - - 7 8 » 5' and 3'(init start)
+{5'}: 1 2 - - - - 7 8 » 5' and 3'(init start)
 
 +-----+-----+-----+-----+
 |     |     |     |     | 19
@@ -1312,7 +1312,7 @@ Pada ''Sistem-DNA'' penggandaan secara bergantian ini ini bisa ditunjukan dengan
 +-----+-----+-----+-----+
 |     |     |     |     | 19
 +-----+-----+-----+-----+
-|  5  |  3  |  2  |     | 17
+|  5  |  3  |  2  |  ?  | 17
 +-----+-----+-----+-----+
 |  6  |  6  | 12 (M dan F)
 +-----+-----+-----+
@@ -1328,7 +1328,7 @@ Pada ''Sistem-DNA'' penggandaan secara bergantian ini ini bisa ditunjukan dengan
 ```
 
 ```json
-{3'}: 1 2 - 4 - - 7 8 » 17 - 5 - 3 - 2 = 7 (no choose)
+{3'}: {1 - - - - - - 8} » 17 - 5 - 3 - 2 =  7 (suit)
 
 +-----+-----+-----+-----+
 |     |     |     |     | 19
@@ -1341,7 +1341,7 @@ Pada ''Sistem-DNA'' penggandaan secara bergantian ini ini bisa ditunjukan dengan
 +-----+-----+-----+-----+
 |  4  |  4  |  3  |  5  | 19
 +-----+-----+-----+-----+
-|     |     |     | 18
+|     |     |     | {18}
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
 |     |     |     |     |     |     |     |     |     | 43 (C1 dan C2)
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
@@ -1349,6 +1349,28 @@ Pada ''Sistem-DNA'' penggandaan secara bergantian ini ini bisa ditunjukan dengan
 ```
 
 ===Template===
+
+```json
+{5'}: 1 - - - - - - 8 » ?
+
++-----+-----+-----+-----+
+|     |     |     |     | 19
++-----+-----+-----+-----+
+|  5  |  3  |  2  |  7  | 17
++-----+-----+-----+-----+
+|  6  |  6  | 12 (M dan F)
++-----+-----+-----+
+|  3  |  3  |  5  | 11
++-----+-----+-----+-----+
+|  4  |  4  |  3  |  5  | 19
++-----+-----+-----+-----+
+|  ?  |  ?  |  ?   | 18
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|     |     |     |     |     |     |     |     |     | 43 (C1 dan C2)
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+   1     2     3     4     5     6     7     8     9
+```
+
 ====Package====
 ====Updating====
 
