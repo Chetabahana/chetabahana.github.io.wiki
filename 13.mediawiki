@@ -486,32 +486,6 @@ Bentuknya 12 bola di sekitar 13, yang mencerminkan 12 jam dari sebuah jam
 * 6 lingkaran ditempatkan dalam pola [[Programming#skema|hexagonal]] di sekitar lingkaran pusat 
 * 6 lingkaran yang lebih memanjang sepanjang garis radial yang sama. 
 
-Seperti halnya skema 6,12,18 mereka juga membentuk formasi ''[[Home#Model|3,6,9]]'':
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
-
-Hal ini terjadi sebagai korelasi antara angka '''12 dan 13''' via '''139''' dimana posisi angka ini berada segaris pada keduanya yaitu secara diagonal pada formasi 12 vs horizontal pada formasi 13: 
-
-<blockquote>139 = The smallest prime that is the sum of a perfect number of squares.</blockquote>
-
-[[<img src=https://user-images.githubusercontent.com/36441664/93826718-0f47a600-fc92-11ea-8e69-599360b5f473.gif width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Subjek]]
-
-Disini Anda bisa lihat bahwa konfigurasi berujung di angka '''192''' dimana dia adalah jumlah '''53 dan 139''' yang berada tepat di kotak '''5 dan 7''' dari total 12 maka dia kembali ke ''Skema-12''.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|   12    |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|---------- 5¤ ----------|--------------- 7¤ ---------------|
-|---------- 53 ----------|-------------- 139 ---------------|
-|--------------------------- 192 ---------------------------|
-|--------------------------- 12¤ ---------------------------|
-```
-
 Berdasarkan hubungan titik² sentral '''6, 12, 18''' maka sifat sentral 13 ini akan berlaku ke bilangan prima ke-12 dan 18 yaitu '''37 dan 61''' sehingga terjadi transformasi titik pusat '''13 ke 49''':
 
 ; 37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)
@@ -1469,6 +1443,32 @@ Prosesnya dimulai dari integrasi pasangan kembar 5' dan 7' ke 12*, kemudian yang
 [[Home#Delegasi|<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png>]]
 
 ===Delivery===
+
+Seperti halnya skema 6,12,18 mereka juga membentuk formasi ''[[Home#Model|3,6,9]]'':
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
+
+Hal ini terjadi sebagai korelasi antara angka '''12 dan 13''' via '''139''' dimana posisi angka ini berada segaris pada keduanya yaitu secara diagonal pada formasi 12 vs horizontal pada formasi 13: 
+
+<blockquote>139 = The smallest prime that is the sum of a perfect number of squares.</blockquote>
+
+[[<img src=https://user-images.githubusercontent.com/36441664/93826718-0f47a600-fc92-11ea-8e69-599360b5f473.gif width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Subjek]]
+
+Disini Anda bisa lihat bahwa konfigurasi berujung di angka '''192''' dimana dia adalah jumlah '''53 dan 139''' yang berada tepat di kotak '''5 dan 7''' dari total 12 maka dia kembali ke ''Skema-12''.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|   12    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------- 5¤ ----------|--------------- 7¤ ---------------|
+|---------- 53 ----------|-------------- 139 ---------------|
+|--------------------------- 192 ---------------------------|
+|--------------------------- 12¤ ---------------------------|
+```
 
 ```json
 ----+-----+-----+-----+-----+                                                ---
