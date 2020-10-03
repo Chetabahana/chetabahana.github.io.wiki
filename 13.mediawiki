@@ -1045,19 +1045,6 @@ layer| 1st |      2nd        |                3rd                |
 
 ==Realisasi==
 
-```json
-
-id: 13
-
----+-----+-----
- 1 | 1   | 18
----+-----+-----
- 2 | 19  | 29
----+-----+-----
- 3 | 30  | 43
----+-----+-----
-```
-
 [[Home#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
 
 [[Home#Kelas|<img src=https://user-images.githubusercontent.com/8466209/91680780-92d01480-eb76-11ea-9425-8878eeade23d.gif width=250>]]
@@ -1346,9 +1333,22 @@ Pada ''Sistem-DNA'' penggandaan secara bergantian ini ini bisa ditunjukan dengan
    1     2     3     4     5     6     7     8     9
 ```
 
-Disini Anda bisa lihat jika kita akan pindah dari Skema-12 ke -18 dimana angka tersisa adalah persis '''1 dan 8'''. Bagaimana pula skemanya? 
-
 ====Package====
+
+```json
+
+id: 13
+
+---+-----+-----
+ 1 | 1   | 18
+---+-----+-----
+ 2 | 19  | 29
+---+-----+-----
+ 3 | 30  | 43
+---+-----+-----
+```
+
+Disini Anda bisa lihat jika kita akan pindah dari Skema-12 ke -18 dimana angka tersisa adalah persis '''1 dan 8'''. Bagaimana pula skemanya? 
 
 Nah ini lain lagi ceritanya. Skema silangnya bukan pakai perkalian melainkan pangkat, yang digabung angka dari bilangan pangkatnya. Jadi dia disini punya konfigurasi sendiri.
 
@@ -1380,20 +1380,20 @@ Karenanya supaya tidak bercampur dengan uraian tentang skema silang maka saya ba
 
 ```json
 ----+-----+-----+-----+-----+                                                ---
-19¨ | 1,2 |  2  | 2,3 | 3,4 | 4                                               |
+ 19¨ | 1,2 |  2  | 2,3 | 3,4 | 4                                               |
 ----+-----+-----+-----+-----+                                                 |
-17¨ |  4  | 4,5 | 5,6 | 6,7 | 8=4+4                                           |
-    +-----+-----+-----+-----+                                                 |
-12¨ | 7,8 | 8,9 | 10=2+8 (M dan F)                                            |
-    +-----+-----+-----+                                                     {17¨}
-11¨ | 9,11|11,12|12,14| 13=10+3                                               |
-----+-----+-----+-----+-----+                                                 |
-19¨ |15,16|17,18|18,20|21,22| 17=13+4                                         |
-    +-----+-----+-----+-----+                                                ---
-18¨ |23,25|25,27|27,29| 20=17+3                                               |
-    +-----+-----+-----+-----+-----+-----+-----+-----+-------+                12¨
-43¨ |29,33|33,36|36,39|39,41|41,45|46,51|51,57|58,66|67,{77}| 43 (C1 dan C2)  |
-----+-----+-----+-----+-----+-----+-----+-----+-----+-------+                ---
+ 17¨ |  4  | 4,5 | 5,6 | 6,7 | 8=4+4                                           |
+     +-----+-----+-----+-----+                                                 |
+ 12¨ | 7,8 | 8,9 | 10=2+8 (M dan F)                                            |
+     +-----+-----+-----+                                                     {17¨}
+ 11¨ | 9,11|11,12|12,14| 13=10+3                                               |
+-----+-----+-----+-----+-----+                                                 |
+ 19¨ |15,16|17,18|18,20|21,22| 17=13+4                                         |
+     +-----+-----+-----+-----+                                                ---
+ 18¨ |23,25|25,27|27,29| 20=17+3                                               |
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                  12¨
+{43¨}|29,33|33,36|36,39|39,41|41,45|46,51|51,57|58,66|67,77| 43 (C1 dan C2)    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                  ---
        21    22    23    24    25    26    27    28    {29}
 ```
 
