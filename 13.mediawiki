@@ -595,24 +595,6 @@ Sayangnya tidak saya temukan penjelasan logis darimana formasi ini berasal, namu
 
 ====Khusus====
 
-[[13#Outline|<img src=https://user-images.githubusercontent.com/36441664/94854538-3f900100-0457-11eb-8452-2a89a42a3da8.gif width=400>]]
-
-Angka 23 dari '''11 dan 12''' disini membentuk formasi angka silang '''2 dan 3''':
-
-```json
------+-----+-----+                                                            ---
- 12¨ |  9  | 10  | 2¤                                                          |
-     +-----+-----+-----+                                                     {23¨}
- 11¨ | 11  | 12  |{13} | 3¤                                                    |
------+-----+-----+-----+                                                      ---
-```
-
-Disini kita gunakan angka sentral 6 versus polaritas 12 ke 18 terhadap gabungan angka dari perkalian silangnya yaitu (2,3), (4,3) dan (2,9) sebagai bilangan prima '''23, 43 dan 29'''. 
-
-[[Home#Korelasi|<img src=https://user-images.githubusercontent.com/36441664/93651539-fcd42f00-fa3b-11ea-9a03-7d59dd1403fe.jpeg width=700>]]
-
-Skema ini terjadi berdasarkan angka prima 23 dimana korelasinya adalah pada angka kelima dari kolom kedua yaitu 11. Dengan demikian kedua angka ini kita tempatkan sejajar.
-
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -648,22 +630,29 @@ layer|  i  |     f
      |----- {30¤} -----|
 ```
 
-===System===
+[[https://user-images.githubusercontent.com/36441664/95019708-2d010c00-0691-11eb-8655-d7bc6fb9b264.jpg]]
 
-Dilanjut '''11 dan 19'''
+Disini kita gunakan angka sentral 6 versus polaritas 12 ke 18 terhadap gabungan angka dari perkalian silangnya yaitu (2,3), (4,3) dan (2,9) sebagai bilangan prima '''23, 43 dan 29'''. 
+
+[[Home#Korelasi|<img src=https://user-images.githubusercontent.com/36441664/93651539-fcd42f00-fa3b-11ea-9a03-7d59dd1403fe.jpeg width=700>]]
+
+Skema ini terjadi berdasarkan angka prima 23 dimana korelasinya adalah pada angka kelima dari kolom kedua yaitu 11. Dengan demikian kedua angka ini kita tempatkan sejajar.
+
+Angka 23 dari '''11 dan 12''' disini membentuk formasi angka silang '''2 dan 3''':
 
 ```json
-
 -----+-----+-----+                                                            ---
-{12¨}|  9  | 10  | 2¤                                                         12¨
-     +-----+-----+-----+                                                      ---
- 11¨ | 11  | 12  | 13  | {3¤}                                                  |
------+-----+-----+-----+-----+                                                30¨
- 19¨ | 14  | 15  | 16  | 17  | {4¤}                                            |
------+-----+-----+-----+-----+                                                ---
+ 12¨ |  9  | 10  | 2¤                                                          |
+     +-----+-----+-----+                                                     {23¨}
+ 11¨ | 11  | 12  |{13} | 3¤                                                    |
+-----+-----+-----+-----+                                                      ---
 ```
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72779381-5c303400-3c4e-11ea-99a8-d9dff709b42f.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
+===System===
+
+[[13#Outline|<img src=https://user-images.githubusercontent.com/36441664/94854538-3f900100-0457-11eb-8452-2a89a42a3da8.gif width=400>]]
+
+Dilanjut '''11 dan 19'''
 
 ```json
 True Prime Pairs:
@@ -700,25 +689,21 @@ layer|  i  |     f
      |----- {30¤} -----|
 ```
 
-====Analogi====
-
-Angka 12 berlaku sebagai sentral
+[[<img src=https://user-images.githubusercontent.com/36441664/72779381-5c303400-3c4e-11ea-99a8-d9dff709b42f.jpg width=600>|https://www.primesdemystified.com/#primingthesquares]]
 
 ```json
 
------+-----+-----+-----+-----+                                                ---
- 17¨ |  5  |  6  |  7  |  8  | {4¤}                                            |
------+-----+-----+-----+-----+                                                29¨
-{12¨}|  9  | 10  | 2¤                                                          |
+-----+-----+-----+                                                            ---
+{12¨}|  9  | 10  | 2¤                                                         12¨
      +-----+-----+-----+                                                      ---
  11¨ | 11  | 12  | 13  | {3¤}                                                  |
 -----+-----+-----+-----+-----+                                                30¨
- 19¨ | 14  | 15  | 16  | 17  | 4¤                                              |
+ 19¨ | 14  | 15  | 16  | 17  | {4¤}                                            |
 -----+-----+-----+-----+-----+                                                ---
 ```
-Pada konfigurasi dari formasi 30 ini ada hubungan '''in-out''' antara bilangan² prima dimana angka 15 berlalu sebagai sentral. Ini merupakan basis bahwa '''15 dan 30''' mereka ini sejajar.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+====Analogi====
 
 Sedangkan angka tengah '''12 dan 18''' karena berada di layar-3 maka keberadaannya diwakili dengan hasil perkalian ke angka 5 yaitu ke angka '''60 dan 90'''.
 
@@ -756,6 +741,24 @@ layer|  i  |     f
      |--  18¤  --|
      |----- {30¤} -----|
 ```
+
+Angka 12 berlaku sebagai sentral
+
+```json
+
+-----+-----+-----+-----+-----+                                                ---
+ 17¨ |  5  |  6  |  7  |  8  | {4¤}                                            |
+-----+-----+-----+-----+-----+                                                29¨
+{12¨}|  9  | 10  | 2¤                                                          |
+     +-----+-----+-----+                                                      ---
+ 11¨ | 11  | 12  | 13  | {3¤}                                                  |
+-----+-----+-----+-----+-----+                                                30¨
+ 19¨ | 14  | 15  | 16  | 17  | 4¤                                              |
+-----+-----+-----+-----+-----+                                                ---
+```
+Pada konfigurasi dari formasi 30 ini ada hubungan '''in-out''' antara bilangan² prima dimana angka 15 berlalu sebagai sentral. Ini merupakan basis bahwa '''15 dan 30''' mereka ini sejajar.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
 ====Filosofi====
 
