@@ -1077,6 +1077,8 @@ Dari uraian di atas kita akan korelasikan dengan formasi 5' dan 3' pada ''Sistem
 
 [[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
 
+Berdasarkan formasi 5' dan 3' ini kita akan coba terapkan untuk mengisi blok yang sudah kita buat. Sebelumnya kita kosongkan semua kotak terlebih dahulu. 
+
 ```json
 {5'}: 1 2 3 4 5 6 7 8 » 5' and 3'(init start)
 
@@ -1098,6 +1100,8 @@ Dari uraian di atas kita akan korelasikan dengan formasi 5' dan 3' pada ''Sistem
    1     2     3     4     5     6     7     8     9
 ```
 
+Langkah perrama tentu kita isi blok yang 11 dengan angka 5 dan 3 dari arah masuk sebelah kanan jadi pengisiannya kita lakukan ke kiri seperti berikut ini.
+
 ```json
 {5'}: 1 2 - 4 - 6 7 8 » 5' and 3' ({counter clock}) 
 
@@ -1108,7 +1112,7 @@ Dari uraian di atas kita akan korelasikan dengan formasi 5' dan 3' pada ''Sistem
 +-----+-----+-----+-----+
 |     |     | 12 (M dan F)
 +-----+-----+-----+
-|  ?  |  3  |  5  | 11
+|  ?  |  3  |  5  | 11 <-------
 +-----+-----+-----+-----+
 |     |     |     |     | 19
 +-----+-----+-----+-----+
@@ -1118,6 +1122,8 @@ Dari uraian di atas kita akan korelasikan dengan formasi 5' dan 3' pada ''Sistem
 +-----+-----+-----+-----+-----+-----+-----+-----+-----+
    1     2     3     4     5     6     7     8     9
 ```
+
+Karena jumlah dalam blok adalah 11 maka sisa kotak adalah 8. Pengisian ini kita akan anggap sebagai anti paralel dengan 5' dan 3' yaitu 3' dan 5'.
 
 ```json
 {3'}: 1 2 - 4 - 6 7 8 » 11 - 5 - 3 = 3 (no choose) 
@@ -1140,7 +1146,11 @@ Dari uraian di atas kita akan korelasikan dengan formasi 5' dan 3' pada ''Sistem
    1     2     3     4     5     6     7     8     9
 ```
 
+Sampai disini kita selesai mengisi blok 11 dimana dari 8 angka akan tersisa 6 angka karena angka 3 dan 5 sudah kita masukan kedalam blok. 
+
 ====Grounds====
+
+Selanjutnya pengisian kedua  kita lakukan berdasarkan angka 23. Karenanya blok yang kita isi adalah blok 12 yaitu selisih antara angka 23 dan 11.
 
 ```json
 {5'}: 1 2 - 4 - 6 7 8 » 5' and 3' (init start)
