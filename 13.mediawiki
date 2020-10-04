@@ -1319,7 +1319,7 @@ Sekarang giliran kembali ke formasi 5' dan 3'. Sesuai konfigurasi 29 ke 30 maka 
    1     2     3     4     5     6     7     8     9
 ```
 
-Berikutnya giliran formasi 5' dan 3' jadi yang berperan adalah angka 5. Maka dia akan ambil angka yang terdekatnya yaitu 7.
+Berikutnya giliran formasi 3' dan 5' jadi yang berperan adalah angka 3. Maka dia akan ambil angka yang terdekatnya yaitu 2.
 
 ```json
 {3'}: 1 2 - 4 - - 7 8 » 2 (missing 3' and 5')
@@ -1342,7 +1342,7 @@ Berikutnya giliran formasi 5' dan 3' jadi yang berperan adalah angka 5. Maka dia
    1     2     3     4     5     6     7     8     9
 ```
 
-Sekarang giliran formasi 3' dan 5'. Namun karena jumlah blok adalah 19 maka maka sisa kotak harus diisi oleh selisihnya dengan angka yanga sudah masuk yaitu 4:
+Sekarang giliran formasi 5' dan 3'. Namun karena jumlah blok adalah 17 maka maka sisa kotak harus diisi oleh selisihnya dengan angka yang sudah masuk yaitu 7:
 
 ```json
 {3'}: {1}- - - - - - {8} » 17 - 5 - 3 - 2 =  7 (suit)
@@ -1365,7 +1365,7 @@ Sekarang giliran formasi 3' dan 5'. Namun karena jumlah blok adalah 19 maka maka
    1     2     3     4     5     6     7     8     9
 ```
 
-Disini Anda bisa lihat jika angka tersisa adalah '''1 dan 8''' jadi kita akan pindah dari Skema-12 ke -18. Bagaimana pula skemanya? 
+Disini Anda bisa lihat jika dari 8 angka tersisa adalah tepat '''1 dan 8''' jadi kita akan pindah dari Skema-12 ke -18. Bagaimana pula skemanya? 
 
 ====Package====
 
