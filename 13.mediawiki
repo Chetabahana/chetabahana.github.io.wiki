@@ -734,7 +734,6 @@ Setelah urutan 3 dan 4 maka berikutnya kita masuk ke urutan 5, disini dia berlak
 
 Pada urutan ke-5 sistem masuk skema in-out di angka 17 dan 29. 
 
-
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -770,9 +769,13 @@ layer|  i  |        f        |
      |-------- {42¤} --------|
 ```
 
-Hasilnya akan berupa proses dari angka 5 ke 17 sehingga formasinya merupakan formasi angka 12 yang dilanjut oleh 29 dan 30 ke angka 17:
-
 [[<img src=https://user-images.githubusercontent.com/36441664/72779762-9f3ed700-3c4f-11ea-8dcb-5989527d2f08.jpg width=500>|https://www.primesdemystified.com/]]
+
+Pada konfigurasi dari formasi 30 ini ada hubungan '''in-out''' antara bilangan² prima dimana angka 15 berlalu sebagai sentral. Ini merupakan basis bahwa '''15 dan 30''' mereka ini sejajar.
+
+[[Hime#Korelasi|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png width=600>]]
+
+Hasilnya akan berupa proses dari angka 5 ke 17 sehingga formasinya merupakan formasi angka 12 yang dilanjut oleh 29 dan 30 ke angka 17:
 
 ```json
 
@@ -786,10 +789,6 @@ Hasilnya akan berupa proses dari angka 5 ke 17 sehingga formasinya merupakan for
  19¨ | 14  | 15  | 16  | 17  | 4¤                                              |
 -----+-----+-----+-----+-----+                                                ---
 ```
-
-Pada konfigurasi dari formasi 30 ini ada hubungan '''in-out''' antara bilangan² prima dimana angka 15 berlalu sebagai sentral. Ini merupakan basis bahwa '''15 dan 30''' mereka ini sejajar.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
 Berikutnya kita akan bahas urutan 6 & 7.
 
