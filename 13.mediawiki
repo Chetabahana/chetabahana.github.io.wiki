@@ -848,24 +848,6 @@ layer| 1st |      2nd        |                3rd                |
 
 ===Pattern===
 
-Siklus '''12 ke 18''' urutan 2,4,4,3,4:
-
-```json
------+-----+-----+-----+-----+                                        ---
- 19¨ |  1  |  2  |  3  |  4  | {4¤}                                    |
------+-----+-----+-----+-----+                                         |
- 17¨ |  5  |  6  |  7  |  8  | 4¤                                     48¨
-     +-----+-----+-----+-----+                                         |
-{12¨}|  9  | 10  | 2¤ (M dan F)                                        |
-     +-----+-----+-----+                                              --- } {96¨}
- 11¨ | 11  | 12  | 13  | 3¤                                            |
------+-----+-----+-----+-----+                                         |
- 19¨ | 14  | 15  | 16  | 17  | 4¤                                     48¨
-     +-----+-----+-----+-----+                                         |
-{18¨}| 18  | 19  | 20  | {3¤}                                          |
-     +-----+-----+-----+                                              ---
-```
-
 Skema 96 berlangsung dalam empat (4) tahap angka (13,14,15,16) dalam 4x18 atau 72 bagian. Diikuti oleh (16,17) dan (17,29) dalam dua (2) tahap sehingga totalnya enam (6) tahap. 
 
 [[Home#Delegasi|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
@@ -914,6 +896,24 @@ Penentuan angka 90 ini juga dapat dilakukan dengan basis noktah dari tetraktis d
 [[<img src=https://user-images.githubusercontent.com/36441664/93509585-201eb180-f94a-11ea-9247-174ca1130d6c.gif width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
 Skema (6,12,18) dan (30,60,90) ini sebenarnya juga merupakan representasi dari [[(3,6,9)|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]. Nah sekarang Anda bisa lihat bagaimana konfigurasinya itu berlangsung pada setiap proses.
+
+```json
+-----+-----+-----+-----+-----+                                        ---
+ 19¨ |  1  |  2  |  3  |  4  | {4¤}                                    |
+-----+-----+-----+-----+-----+                                         |
+ 17¨ |  5  |  6  |  7  |  8  | 4¤                                     48¨
+     +-----+-----+-----+-----+                                         |
+{12¨}|  9  | 10  | 2¤ (M dan F)                                        |
+     +-----+-----+-----+                                              --- } {96¨}
+ 11¨ | 11  | 12  | 13  | 3¤                                            |
+-----+-----+-----+-----+-----+                                         |
+ 19¨ | 14  | 15  | 16  | 17  | 4¤                                     48¨
+     +-----+-----+-----+-----+                                         |
+{18¨}| 18  | 19  | 20  | {3¤}                                          |
+     +-----+-----+-----+                                              ---
+```
+
+Siklus '''12 ke 18''' urutan 2,4,4,3,4:
 
 ====Outlook====
 
