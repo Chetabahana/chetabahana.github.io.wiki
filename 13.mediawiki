@@ -828,6 +828,32 @@ Maka dengan formasi pasangan mirror 48 dan 84 ini kita tempatkan dalam dua (2) b
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72780128-9995c100-3c50-11ea-9111-6f7dfea39183.png width=400>|https://mathematica.stackexchange.com/a/110071]]
 
+Seperti halnya skema 6,12,18 mereka juga membentuk formasi ''[[Home#Model|3,6,9]]'':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
+
+Hal ini terjadi sebagai korelasi antara angka '''12 dan 13''' via '''139''' dimana posisi angka ini berada segaris pada keduanya yaitu secara diagonal pada formasi 12 vs horizontal pada formasi 13: 
+
+<blockquote>139 = The smallest prime that is the sum of a perfect number of squares.</blockquote>
+
+[[<img src=https://user-images.githubusercontent.com/36441664/93826718-0f47a600-fc92-11ea-8e69-599360b5f473.gif width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Subjek]]
+
+Disini Anda bisa lihat bahwa konfigurasi berujung di angka '''192''' dimana dia adalah jumlah '''53 dan 139''' yang berada tepat di kotak '''5 dan 7''' dari total 12 maka dia kembali ke ''Skema-12''.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|   12    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------- 5¤ ----------|--------------- 7¤ ---------------|
+|---------- 53 ----------|-------------- 139 ---------------|
+|--------------------------- 192 ---------------------------|
+|--------------------------- 12¤ ---------------------------|
+```
+
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -1610,32 +1636,6 @@ Ini adalah bagan kromosom dari presentasi Genetik yang ditemukan tahun 1955 oleh
 Dia berhasil membuktikan bahwa kromosom manusia terdiri dari '''''23 pasang''''', bukan 24 pasang seperti yang diyakini para ahli genetika sejak lama.
 
 ====Branching====
-
-Seperti halnya skema 6,12,18 mereka juga membentuk formasi ''[[Home#Model|3,6,9]]'':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
-
-Hal ini terjadi sebagai korelasi antara angka '''12 dan 13''' via '''139''' dimana posisi angka ini berada segaris pada keduanya yaitu secara diagonal pada formasi 12 vs horizontal pada formasi 13: 
-
-<blockquote>139 = The smallest prime that is the sum of a perfect number of squares.</blockquote>
-
-[[<img src=https://user-images.githubusercontent.com/36441664/93826718-0f47a600-fc92-11ea-8e69-599360b5f473.gif width=500>|https://github.com/chetabahana/chetabahana.github.io/wiki#Subjek]]
-
-Disini Anda bisa lihat bahwa konfigurasi berujung di angka '''192''' dimana dia adalah jumlah '''53 dan 139''' yang berada tepat di kotak '''5 dan 7''' dari total 12 maka dia kembali ke ''Skema-12''.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|   12    |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|---------- 5¤ ----------|--------------- 7¤ ---------------|
-|---------- 53 ----------|-------------- 139 ---------------|
-|--------------------------- 192 ---------------------------|
-|--------------------------- 12¤ ---------------------------|
-```
 
 Berikut ini '''Skema 139''' dari [[1#Skema|angka satu (1)]] di Layar-1 sebagai transformasi angka '''50''' baris '''13''' dari ''[[3#Manuscript|Layar-3]]'' berupa formasi ''[[9#Pola|sembilan (9)]]'' dari angka ''[[Home#Finalisasi|tigabelas (13)]]'' yang merupakan basis ''[[2#Manuscript|Layar-2]]'':
 
