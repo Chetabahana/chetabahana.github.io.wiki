@@ -775,10 +775,23 @@ Pada konfigurasi dari formasi 30 ini ada hubungan '''in-out''' antara bilangan²
 
 [[Hime#Korelasi|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png width=600>]]
 
+Jika kita kembalikan ke formasi ''True Prime Pairs'' proses dari angka '''5 ke 17''' dengan angka 30 ini dapat ditunjukkan dengan formasi berikut ini:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|------------ 6¤ -------------|------------- 6¤ ------------|
+|----- 23 -----|--- 30 --| 19 |-- 29 ---|-- 30 ---|--- 61 --|
++----+----+----+----+----+----+----+----+----+----+----+----+
+| {5}|  7 |11  | 13 |{17}| 19 |{17}| 12 | 11 |{19}| 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------- 5¤ ----------|--------------- 7¤ ---------------|
+```
+
 Hasilnya akan berupa proses dari angka 5 ke 17 sehingga formasinya merupakan formasi angka 12 yang dilanjut oleh 29 dan 30 ke angka 17:
 
 ```json
-
 -----+-----+-----+-----+-----+                                                ---
  17¨ |  5  |  6  |  7  |  8  | {4¤}                                            |
 -----+-----+-----+-----+-----+                                                29¨
@@ -849,7 +862,7 @@ Angka 11 kembali berlaku sebagai sentral
 -----+-----+-----+-----+-----+                                                 |
  19¨ | 14  | 15  | 16  | 17  | 4¤                                              3*
      +-----+-----+-----+-----+                                                 |
- 18¨| 18  | 19  | 20  | {3¤}                                                   |
+ 18¨ | 18  | 19  | 20  | {3¤}                                                  |
      +-----+-----+-----+                                                      ---
 ```
 
