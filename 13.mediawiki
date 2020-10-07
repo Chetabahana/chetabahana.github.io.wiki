@@ -1239,7 +1239,7 @@ Selanjutnya pengisian kedua  kita lakukan berdasarkan angka 23. Karenanya blok y
    1     2     3     4     5     6     7     8     9
 ```
 
-Karena sebelumnya yang mengisi adalah formasi 3' dan 5' maka sekarang giliran kembalu ke formasi 5' dan 3'. Jadi yang 5' yang punya peran, dia akan ambil angka terdekatnya yaitu 6.
+Karena sebelumnya yang mengisi adalah formasi 3' dan 5' maka sekarang giliran kembali ke formasi 5' dan 3'. Jadi yang 5' yang punya peran, dia akan ambil angka terdekatnya yaitu 6.
 
 ```json
 {5'}: 1 2 - 4 - - 7 8 » 6 (missing 3' and 5')
@@ -1312,7 +1312,7 @@ Sekarang giliran kembali ke formasi 5' dan 3'. Sesuai konfigurasi 12 ke 30 maka 
    1     2     3     4     5     6     7     8     9
 ```
 
-Berikutnya giliran formasi 3' dan 5' jadi yang berpetan adlah angka 3. Maka dia akan ambil angka yang terdekatnya yaitu 4.
+Berikutnya giliran formasi 3' dan 5' jadi yang berperan adalah angka 3. Maka dia akan ambil angka yang terdekatnya yaitu 4.
 
 ```json
 {3'}: 1 2 - 4 - - 7 8 » 4 (missing 3' and 5')
