@@ -400,20 +400,6 @@ Maka jika kita korelasikan lagi dengan ''Skema-12'' dan angka 192 maka disini ki
 
 [[Hime#Korelasi|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png width=700>]]
 
-Nah pada formasi ini kita dapatkan angka silang perkalian ke ''6, 12, dan 18'' yang kita bahas tadi yaitu bilangan prima ''23, 43, dan 29''. Semuanya terpenuhi.
-
-```json
-
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|--  6¨ --|-- 12¨ --|-- 18¨ --|-- {29} -|-------- 91 -------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 |{43}|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|--  12 --|------- 60 --------| 17 |-- {23} -| 19 |-- 61 ---|
-```
-
 Sampai tahap ini kita sudah dapatkan semua nilai yang kita bahas seperti yang dituangkan di halaman ''[[Home#Finalisasi|pembukaan]]''. Namun sejauh ini belum nampak hubungan '''13 dan 50'''.
 
 Dari semua angka ''True Prime Pairs'' maka 13 ini juga satu²nya angka yang belum bisa tersentuh. Mengapa bisa demikian? Nah kita akan bahas di sesi selanjutnya
@@ -457,6 +443,20 @@ Namun dikelompok kedua yang muncul adalah '''17 dan 12''' jadi kemana dominasi a
 Berikutnya kita akan bahas tentang sifat hexagon fungsi angka² dalam bentuk di atas dimana angka '''6, 12 dan 18''' adalah angka² sentral dimana angka '''enam (6)''' sebagai titik pusat. 
 
 [[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/93509593-21e87500-f94a-11ea-8a30-4dc8cc4ad2f8.gif width=250>]]
+
+Pada formasi ini kita dapatkan angka silang perkalian ke ''6, 12, dan 18'' yang sudah kita bahas sebelumnya yaitu bilangan prima ''23, 43, dan 29''. Semuanya terpenuhi.
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--  6¨ --|-- 12¨ --|-- 18¨ --|-- {29} -|-------- 91 -------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 |{43}|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--  12 --|------- 60 --------| 17 |-- {23} -| 19 |-- 61 ---|
+```
 
 Sekarang kita gabung angka² tunggal yaitu '''2 dan 3''' dan '''4 dan 9''' ke angka '''23 dan 49'''. Nah coba perhatikan mengapa kedua angka ini ada bersanding persis dengan '''12 dan 18''' berikut ini:
 
