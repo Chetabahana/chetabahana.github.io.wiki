@@ -950,6 +950,19 @@ Skema 96 berlangsung dalam empat (4) tahap angka (13,14,15,16) dalam 4x18 atau 7
 
 [[Home#Delegasi|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
 
+Skema angka 96 ini membagi dalam 2x48 hexagon sehingga berupa '''12 ke 18''' formasi 17,18,19 kedalam urutan 2,4,4,3,4:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|---------- 5¤ ----------|--------------- 7¤ ---------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12}| 11 | 19 |{18}| 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--- 12 --|--- 24 --| 17 |----- 48 -----|------ 48 ----| 43 |
+|---------- 53 ----------|------------ 96 -------------| 43 |```
+
 Sedangkan angka tengah '''12 dan 18''' karena berada di layar-3 maka keberadaannya diwakili dengan hasil perkalian ke angka 5 yaitu ke angka '''60 dan 90'''.
 
 ```json
@@ -1010,8 +1023,6 @@ Skema (6,12,18) dan (30,60,90) ini sebenarnya juga merupakan representasi dari [
 {18¨}| 18  | 19  | 20  | {3¤}                                          |
      +-----+-----+-----+                                              ---
 ```
-
-Siklus '''12 ke 18''' urutan 2,4,4,3,4:
 
 ====Outlook====
 
