@@ -1681,6 +1681,26 @@ Skemanya berlangsung dalam empat (4) tahap angka (13,14,15,16) dalam 4x18 atau 7
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72431069-86a16d80-37c6-11ea-9cd2-cfa1047945ee.jpg width=500>|https://www.primesdemystified.com/#primingthesquares]]
 
+Itu sebabnya maka pada projek ini kita mulai pembahasannya pada angka tigabelas (13) dimana tahap pertama kita bahas langkah² sampai ke formasi angka tujuhbelas (17).
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|---------- 5¤ ----------|--------------- 7¤ ---------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--- 12 --|--- 24 --| 17 |----- 48 -----|------ 48 ----| 43 |
+|---------- 53 ----------|------------ 96 -------------| 43 |
+|---------- 53 ----------|-------------- {139} -------------|
+```
+
+Konfigurasi ini yang kemudian mengantarkan angka 13 ke '''Skema-139'''.<br>
+Lalu seperti apa Skema-139 ini? 
+
+====Branching====
+
 Skema ini kita akan telusuri berdasarkan angka dari tiap² blok pada Skema 12 yaitu dari blok 19 sampai ke blok 43 via formasi [[13#Pattern|2x48]] dari angka 96 seperti yang sudah kita bahas sebelumnya. 
 
 ; 19 + 17 + 12 + 11 + 19 + 18 + 43 = 96 + 43 = 139
@@ -1705,26 +1725,6 @@ Skema ini kita akan telusuri berdasarkan angka dari tiap² blok pada Skema 12 ya
      |  1     2     3  |  4     5     6  |  7     8     9  |
                     Δ                 Δ                 Δ       
 ```
-
-Itu sebabnya maka pada projek ini kita mulai pembahasannya pada angka tigabelas (13) dimana tahap pertama kita bahas langkah² sampai ke formasi angka tujuhbelas (17).
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|---------- 5¤ ----------|--------------- 7¤ ---------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|--- 12 --|--- 24 --| 17 |----- 48 -----|------ 48 ----| 43 |
-|---------- 53 ----------|------------ 96 -------------| 43 |
-|---------- 53 ----------|-------------- {139} -------------|
-```
-
-Konfigurasi ini yang kemudian mengantarkan angka 13 ke '''Skema-139'''.<br>
-Lalu seperti apa Skema-139 ini? 
-
-====Branching====
 
 Berikutnya kita akan sampai ke '''Skema-139''' sebagai transformasi angka '''50''' baris '''13''' dari ''[[3#Manuscript|Layar-3]]'' berupa formasi ''[[9#Pola|sembilan (9)]]'' dari angka tigabelas (13) yang merupakan basis ''[[2#Manuscript|Layar-2]]'':
 
