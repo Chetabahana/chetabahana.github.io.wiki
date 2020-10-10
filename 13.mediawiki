@@ -1785,11 +1785,15 @@ Gak akan nyambung juga dengan urutan terakhir yang belum kita bahas yaitu urutan
 
 Nah di 64 ini lain lagi ceritanya. Skema silangnya bukan pakai perkalian melainkan pangkat, yang digabung angka dari bilangan pangkatnya. Jadi dia disini punya konfigurasi sendiri.
 
+Skema dari 13 ke 139 ini adalah basis angka 43 terhadap angka 64 via empat (4) pangkat tiga (3):
+
+; 4³ = 4 x 4 x 4 = 64
+
 [[<img src=https://user-images.githubusercontent.com/36441664/93509564-1d23c100-f94a-11ea-992b-78472d112f75.jpg>|http://www.smphillips.mysite.com/article12.htm]]
 
-Skema dari 13 ke 139 ini adalah basis angka 43 terhadap angka 64 via empat (4) pangkat tiga (3) yang akhirnya membawa skema replikasi ini ke konfigurasi '''49 ke 77''':
+Pada akhirnya skema ini akan membawa sistem replikasi ke konfigurasi '''49 ke 77''':
 
-; 4³ = 4 x 4 x 4 = 49 + 15 = 29 + 35 = 64
+; 64 + 13 = 77
 
 ```json
 
