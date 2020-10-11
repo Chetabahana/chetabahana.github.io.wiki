@@ -1464,9 +1464,29 @@ Sekarang giliran formasi 5' dan 3'. Namun karena jumlah blok adalah 17 maka maka
    1     2     3     4     5     6     7     8     9
 ```
 
-Disini Anda bisa lihat jika dari 8 angka tersisa adalah tepat '''1 dan 8''' jadi kita akan pindah dari Skema-12 ke -18. Bagaimana pula skemanya? 
+Disini Anda bisa lihat jika dari 8 angka tersisa adalah tepat '''1 dan 8''' jadi kita akan pindah dari Skema-12 ke Skema-18. Bagaimana pula skemanya? 
 
 ===Template===
+
+Jika kita kembalikan ke urutannya maka Skema-18 ini tepat berada di urutan ke-18 namun dia memiliki konfigurasi tersendiri yang jauh lebih rumit dari Skema-12.
+
+```json
+-----+-----+-----+-----+-----+
+ 19¨ |  1  |  2  |  3  |  4  | 4¤
+-----+-----+-----+-----+-----+
+ 17¨ |  5  |  6  |  7  |  8  | 4¤
+     +-----+-----+-----+-----+
+ 12¨ |  9  | 10  | {2¤} (M dan F)
+     +-----+-----+-----+      
+ 11¨ | 11  | 12  | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
+-----+-----+-----+-----+-----+                                        
+ 19¨ | 14  | 15  | 16  | 17  | 4¤    
+     +-----+-----+-----+-----+
+{18¨}|{18} | 19  | 20  | 3¤
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  | 29  | {9¤}
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+```
 
 Karenanya supaya tidak bercampur dengan uraian tentang skema silang maka saya bahas ''[[43#pola|terpisah]]'' 
 dimana kita akan bahas anti paralel dari 5' dan 3' yaitu 3' dan 5'.
