@@ -694,7 +694,7 @@ True Prime Pairs:
 |--  12 --|------- 60 --------| 17 |-------  60 -------| 43 |
 ```
 
-Dari formasi 60 kanan, blok 11 dan 19 merupakan angka tengah, jadi dia akan ambil angka ujung formasi 60 dari ''True Prime Pairs'' yaitu 12 dan 18 dimana disini blok 11 ambil yang 12:
+Dari formasi 60 kanan, blok 11 dan 19 merupakan angka tengah, dia akan ambil angka ujung formasi 60 dari ''True Prime Pairs'' yaitu 11 ke 13 dan 17 ke 19, dimana blok 11 ambil yang 11 ke 13:
 
 ```json
 -----+-----+-----+-----+                                                      ---
@@ -709,7 +709,7 @@ Dari skema ini Anda lihat bahwa jumlah kotaknya ada lima (5). Jika kita tarik da
 
 ```json
 -----+-----+-----+                                                            ---
- 12¨ |  9  | 10  | 2¤                                                          |
+ 12¨ | {9} | 10  | 2¤                                                          |
      +-----+-----+-----+                                                     {23¨}
  11¨ | 11  | 12  |{13} | 3¤                                                    |
 -----+-----+-----+-----+                                                      ---
