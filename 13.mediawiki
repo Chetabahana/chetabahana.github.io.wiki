@@ -150,7 +150,7 @@ Langkah pertama tentunya kita berpijak pada angka yang menjadi dasar dari kelomp
 
 [[https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png]]
 
-Katena pengelompokkan ini adalah dalam dua (2) grup sedangkan batas kotaknya adalah 12 maka batas akhirnya dapat kita tentukan dari jumlah 5 kotak pertama:
+Karena pengelompokkan ini adalah dalam dua (2) grup sedangkan batas kotaknya adalah 12 maka batas akhirnya dapat kita tentukan dari jumlah 5 kotak pertama:
 
 ; ∑(n) < 53 x 12/5 = 127.2
 
@@ -236,11 +236,13 @@ True Prime Pairs:
 
 Berdasarkan pasangan angka 7 ini maka dapat kita simpulkan bahwa '''5 kotak''' x1 sd x5 ini berlaku sebagai input ke '''angka 7''' yang pertama sedangkan 43 output dari angka 7 yang kedua.
 
+====Shape====
+
 Perhatikan bahwa angka 43 adalah gabungan '''4 dan 3''' yang jumlahnya adalah tujuh (7). Karenanya di kotak x1 sd x5 ini harusnya juga ada formasi dari dua (2) angka 5 yaitu 55.
 
 Maka format rangkap dari angka prima seperti '''55 dan 77''' ini akan berlaku sistemik jadi kita bahas ''[[14#Pola|terpisah]]''. Disini kita akan bahas tentang bagaimana skema '''in-out''' nya.
 
-====Shape====
+[[Home#Finalisasi|<img src=https://user-images.githubusercontent.com/36441664/91959224-8c869780-ed32-11ea-9d97-f28b9c3b2565.jpg width=400>]] 
 
 Berarti di x1 sd x5 ini kita kembali mendapatkan ke formasi '''5 dan 7''' dari ''Skema 12''. Karena itu kita lihat lagi susunannya dimana akan kita dapatkan pasangan '''53 dan 96''' seperti berikut ini:
 
@@ -445,8 +447,6 @@ Berikutnya kita akan bahas tentang sifat hexagon fungsi angka² dalam bentuk di 
 [[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/93509593-21e87500-f94a-11ea-8a30-4dc8cc4ad2f8.gif width=250>]]
 
 Pada bentuk ini angka 6 secara tepat adalah merupakan hasil perkalian '''2 dengan 3'''. Sedangkan angka '''12 dan 18''' merupakan perkalian silang '''4 dengan 3''' dan '''2 dengan 9'''.
-
-[[Home#Finalisasi|<img src=https://user-images.githubusercontent.com/36441664/91959224-8c869780-ed32-11ea-9d97-f28b9c3b2565.jpg width=400>]] 
 
 Pada formasi ini kita dapatkan gabungan angka dari perkalian silangnya yaitu (2,3), (4,3) dan (2,9) sebagai bilangan prima '''23, 43 dan 29'''. Semuanya terpenuhi.
 
