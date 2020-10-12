@@ -559,6 +559,19 @@ True Prime Pairs:
 |-- 12 ---|------- 60 --------|---------  77  ---------| 43 |
 ```
 
+Dengan demikian kesimpulan dari skema '''[[13#Skema|in-out]]''' dari angka 13 adalah melakukan formasi replikasi dari '''enam (6)''' angka ''True Prime Pairs'' ke '''tujuh (7)''' dari ''Skema-12'' yaitu via angka '''sebelas (11)''':
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|------------ 6¤ -------------|------------- 6¤ ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 |{11}| 13 | 17 | 19 | 17 | 12 |{11}| 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------- 5¤ ----------|--------------- 7¤ ---------------|
+```
+
 Dari uraian² di atas bisa kita ambil kesimpulan bahwa skema besar dari angka 13 ini merupakan kelanjutan dari formasi angka ''[[12#Pola|duabelas (12)]]'' yang berpijak dari angka 1 dan 2 via 10 ke 11.
 
 Berikutnya kita akan fokuskan pembahasan kita pada keterkaitan ini. 
@@ -1133,40 +1146,6 @@ True Prime Pairs:
 ```
 
 Disini Anda lihat bagaimana kedua skema ini bisa ''[[Home#Prinsip|saling silang]]'' berinteraksi satu sama lain dimana semuanya berawal dan berakhir di angka 11.
-
-Dengan demikian kesimpulan dari skema '''[[13#Skema|in-out]]''' dari angka 13 adalah melakukan formasi replikasi dari '''enam (6)''' angka ''True Prime Pairs'' ke '''tujuh (7)''' dari ''Skema-12'' yaitu via angka '''sebelas (11)''':
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|------------ 6¤ -------------|------------- 6¤ ------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 |{11}| 13 | 17 | 19 | 17 | 12 |{11}| 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|---------- 5¤ ----------|--------------- 7¤ ---------------|
-```
-
-Polarisasi '''enam (6)''' angka dari ''True Prime Pairs'' via angka '''11''' sudah kita bahas berdasarkan skema '''114 angka''' dari ''[[Home#Model|Sistem Tata Surya]]'' dengan konfigurasi yang berakhir di angka 
-'''17''':
-
-```json
------+-----+-----+-----+-----+
- 19¨ |  1  |  2  |  3  |  4  | 4¤
------+-----+-----+-----+-----+
- 17¨ |  5  |  6  |  7  |  8  | 4¤
-     +-----+-----+-----+-----+
- 12¨ |  9  | 10  | {2¤} (M dan F)
-     +-----+-----+-----+      
-{11¨}| 11  | 12  | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
------+-----+-----+-----+-----+                                        
- 19¨ | 14  | 15  | 16  | 17  | 4¤    
-     +-----+-----+-----+-----+
- 18¨ | 18  | 19  | 20  | 3¤
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  | 29  | {9¤}
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-```
 
 Angka 11 merupakan bilangan prima ke-5 dimana prosesnya dengan 12 ke 23 membentuk silang 2 dan 3 ke angka 5 atau bilangan prima ke-3 maka mereka membentuk formasi '''5‘ dan 3‘'''.
 
