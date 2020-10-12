@@ -1517,40 +1517,6 @@ Pada uraian sebelumnya pada modulus 30 ada titik tengah di angka 15. Maka secara
 
 Skema ini berlangsung dalam empat (4) tahap angka (13,14,15,16) dalam 4x18 atau 72 bagian. Diikuti oleh (16,17) dan (17,29) dalam dua (2) tahap sehingga totalnya 6 x 16 atau 96. 
 
-Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya ''[[duapuluh sembilan (29)|https://user-images.githubusercontent.com/36441664/83912197-a1857600-a797-11ea-87dd-b2eb5a4467e6.png]]''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
-
-[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/80992555-e306c680-8e63-11ea-9316-6902880eccac.jpg>]]
-
-Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'', salah satu dari angka ''[[Program#model|1771]]'' berada di ujung kiri bawah dengan faktor replikasi ''[[11|sebelas (11)]]'' sedangkan faktor ''[[41|empatpuluh satu (41)]]'' ada di ujung kanan atas dengan angka tunggal ''2009''
-
-```json
-+------+------+------+------+------+------+------+------+
-| 1771 | .... | 1463 | .... | 1309 | 1001 |  847 |  539 | 6¤ ---+
-+------+------+------+------+------+------+------+------+       | 86
-| 2093 | 1859 | 1729 | 1578 | 1547 | 1183 | 1001 |  637 | 8¤ ---+ 
-+------+------+------+------+------+------+------+------+ 
-                     | 2057 | 2023 | 1547 | 1309 |  833 | 5¤ ---+  
-                     +------+------+------+------+------+       | 35
-                                   | 1729 | 1463 |  931 | 3¤ ---+  
-                                   +------+------+------+
-                                   | 2093 | 1771 | 1127 | 3¤ ---+    
-                                   +------+------+------+       |
-                                                 | 1421 | 1¤ ---+
-                                                 +------+       |    
-                                                 | 1519 | 1¤    | 43 
-                                                 +------+       |    
-                                                 | 1813 | 1¤    |
-                                                 +------+       |
-                                                 | 2009 | 1¤ ---+
-                                                 +------+
-Replicants:
-7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
-```
-
-Skema ini kita akan telusuri berdasarkan angka dari tiap² blok pada Skema 12 yaitu dari blok 19 sampai ke blok 43 via formasi dari angka 96 seperti yang sudah kita bahas sebelumnya. 
-
-====Package====
-
 Skemanya adalah berdasarkan angka 53 yang merupakan penjumlahan dari 5 kotak angka yaitu 5 sd 17 dan korelasinya dengan skema hexagon [[13#Pattern|2x48]] dari formasi angka 96.
 
 ```json
@@ -1618,6 +1584,40 @@ Disini kita akan bahas tuntas mengenai skema (3,6,9) via (6,12,18) dimana hasiln
 ```
 
 Pada konfigurasi 43 ini formasi (3,6,9) terbagi kedalam (13,15,15) dan mengantarkan formasi 3' dan 5' ke dua (2) formasi dari 5' dan 3'. Inilah yang saya maksud dengan skema replikasi. 
+
+Hal ini bisa dijelaskan dengan tabel dari Faktor Replikasi dengan jumlah seluruhnya ''[[duapuluh sembilan (29)|https://user-images.githubusercontent.com/36441664/83912197-a1857600-a797-11ea-87dd-b2eb5a4467e6.png]]''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
+
+[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/80992555-e306c680-8e63-11ea-9316-6902880eccac.jpg>]]
+
+Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'', salah satu dari angka ''[[Program#model|1771]]'' berada di ujung kiri bawah dengan faktor replikasi ''[[11|sebelas (11)]]'' sedangkan faktor ''[[41|empatpuluh satu (41)]]'' ada di ujung kanan atas dengan angka tunggal ''2009''
+
+```json
++------+------+------+------+------+------+------+------+
+| 1771 | .... | 1463 | .... | 1309 | 1001 |  847 |  539 | 6¤ ---+
++------+------+------+------+------+------+------+------+       | 86
+| 2093 | 1859 | 1729 | 1578 | 1547 | 1183 | 1001 |  637 | 8¤ ---+ 
++------+------+------+------+------+------+------+------+ 
+                     | 2057 | 2023 | 1547 | 1309 |  833 | 5¤ ---+  
+                     +------+------+------+------+------+       | 35
+                                   | 1729 | 1463 |  931 | 3¤ ---+  
+                                   +------+------+------+
+                                   | 2093 | 1771 | 1127 | 3¤ ---+    
+                                   +------+------+------+       |
+                                                 | 1421 | 1¤ ---+
+                                                 +------+       |    
+                                                 | 1519 | 1¤    | 43 
+                                                 +------+       |    
+                                                 | 1813 | 1¤    |
+                                                 +------+       |
+                                                 | 2009 | 1¤ ---+
+                                                 +------+
+Replicants:
+7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
+```
+
+Skema ini kita akan telusuri berdasarkan angka dari tiap² blok pada Skema 12 yaitu dari blok 19 sampai ke blok 43 via formasi dari angka 96 seperti yang sudah kita bahas sebelumnya. 
+
+====Package====
 
 Berikut ini Tabulasi Vektor dari Layar-2. Skema '''139''' dari ''[[1#Manuscript|Layar-1]]'' dipetakan di indek '''13:9'''. Output ada di indek 29 yaitu dari angka '''100 ke 50''' yang merupakan input dari ''[[3#Manuscript|Layar-3]]'':
 
