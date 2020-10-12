@@ -146,7 +146,11 @@ Berikutnya kita akan hitung berapa nilai angka pada masing² kotak lainnya.
 
 ===Form===
 
-Langkah pertama tentunya kita hitung dahulu jumlah keenam kotak dimana batas akhirnya dapat kita tentukan dari jumlah 5 kotak pertama:
+Langkah pertama tentunya kita berpijak pada angka yang menjadi dasar dari kelompok bilangan katenannya kita hitung dahulu jumlah keenam kotak secara totalnya.
+
+[[https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png]]
+
+Katena pengelompokkan ini adalah dalam dua (2) grup sedangkan batas kotaknya adalah 12 maka batas akhirnya dapat kita tentukan dari jumlah 5 kotak pertama:
 
 ; ∑(n) < 53 x 12/5 = 127.2
 
@@ -181,8 +185,6 @@ True Prime Pairs:
 ```
 
 Karena jumlah pada skema '''in-out''' adalah perkalian angka '''enam (6)''' maka seperti halnya '''12 dan 60''' jumlah yang cocok pada batas 90 ke 127,2 adalah: 96, 102, 108, 114, 120 dan 126.
-
-[[https://user-images.githubusercontent.com/36441664/89107164-49968300-d459-11ea-8816-7f13d5a1c2ea.png]]
 
 Nah dengan angka² ini kita bisa dapatkan jumlah seluruh kotak dengan menambahkan ke 12 dan 60 atau '''72'''. Kemudian kita pilih yang akar digital nya mewakili Skema-12 yaitu angka '''12''':
 
