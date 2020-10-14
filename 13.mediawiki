@@ -1976,6 +1976,33 @@ Anda bisa lihat bagaimana jenjang pembahasan dilakukan dimana pada halaman pembu
 
 Nah jawabannya ada pada skema 13 angka dari 29 dan 30 yaitu '''30 ke 43'''. Sebelumnya sudah saya sebut bahwa skema 29 dan 43 ini sebagai skema sapu jagat. Bagaimana ceritanya?
 
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer| 1st |       2nd       |             3rd   
+-----+-----+-----+-----+-----+-----+-----+-----+    ---
+     |     |  7  |{19} | 38  | 62  | 63  |{64} |     |
+  i  +  1  +-----+-----+-----+-----+-----+-----+     5¨
+     |     |  8  | 20  | 39  | 65  |{66} | 68  |     |
+-----+-----+-----+-----+-----+-----+-----+-----+    ---
+     |     |  9  | 21  | 40  |{43} | 67  | 69  |     |
+     +  2  +-----+-----+-----+-----+-----+-----+     7¨
+     |     |{10} | 22  |{41} | 44  | 45  | 70  |     |
+  q  +-----+-----+-----+-----+-----+-----+-----+    ---
+     |     | 11  |{23} | 42  | 46  | 47  |{71} |     |
+     +  3  +-----+-----+-----+-----+-----+-----+    11¨
+     |     |{12} | 24  |{25} | 48  | 49  | 72  |     |
+-----+-----+-----+-----+-----+-----+-----+-----+     ---
+     |     | 13  | 26  | 27  |{50} | 51  | 73  |     |
+     +  4  +-----+-----+-----+-----+-----+-----+    13¨
+     |     | 14  | 28  | 29  | 52  |{53} | 75  |     |
+  r  +-----+-----+-----+-----+-----+-----+-----+    ---
+     |     | 15  | 30  | 31  | 54  | 55  |{77} |     |
+     +  5  +-----+-----+-----+-----+-----+-----+   {17¨}
+```
+
 Pada prinsipnya polaritas angka² mereka ini ada tujuannya ini terjawab dengan susunan bilangan prima yang akan membawa kita ke [[13#Shape|hexagon chart]] yang kita bahas sebelumnya. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93342414-87106d80-f859-11ea-95bf-7c60432cf5ee.png>|https://upload.wikimedia.org/wikipedia/commons/8/8e/Hexgrid_prime_number_sprial.svg]]
