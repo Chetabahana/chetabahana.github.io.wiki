@@ -1182,6 +1182,19 @@ Disini kita akan korelasikan dengan formasi 5‘ dan 3‘ pada ''Sistem-DNA'' di
 
 [[https://user-images.githubusercontent.com/36441664/86317848-aafce380-bc5a-11ea-8d14-dda6ea27daea.png]]
 
+Level-9 dan -10 adalah transformasi pasangan kembar (5,7) pada Skema-12 ke pasangan kembar (11,13) yang berjumlah 24 dan pasangan kembar (17,19) yang berjumlah 36.
+
+```
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|-- {12} -|-- {24} -|-- {36} -|------------ 60¨ ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12}| x3 | x4 |{18}| 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--  12 --|------- 60 --------| 17 |-------  60 -------| 43 |
+```
+
 Sebelumnya kita kosongkan semua kotak terlebih dahulu. Kemudian kita siapkan sebanyak 5 plus 3 atau 8 angka dari '''1 sd 8''' secara berurut untuk mengisi blok berdasarkan formasi 5' dan 3'.
 
 ```json
