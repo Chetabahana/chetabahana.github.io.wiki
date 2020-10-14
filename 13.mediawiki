@@ -1722,6 +1722,31 @@ Kesimpulannya pengisian angka 17 atau '''18 ke 43''' ini merupakan kondisi bagi 
 
 Anda bisa lihat bagaimana jenjang pembahasan dilakukan dimana pada halaman pembukaan kita bahas 13 ke batas '''17 dan 18''', dilanjut di halaman ini sampai batas '''29 dan 30'''.
 
+Pada halaman pembukaan kita sudah bahas bahwasanya skema alam ini harus ada titik hentinya sehingga sistem stabil untuk bisa mengambil posisi kembali ke awal.
+
+[[Home#Chart|<img src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg>]]
+
+```json
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
+-----+-----+-----+-----+-----+                                                |
+ 17¨ |  5¨ |  3¨ |  2¨ |  7¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                                |
+ 12¨ |  6¨ |  6¨ |  2¤ (M dan F)                                              |
+     +-----+-----+-----+                                                     17¤
+ 11¨ |  3¨ |  3¨ |  5¨ | 3¤                                                   |
+-----+-----+-----+-----+-----+                                                |
+ 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                               ---
+{18¨}|  5¨ |  5¨ |  8¨ | 3¤                                                   |
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 12¤
+ 43¨ |  3¨ |  5¨ |  5¨ |  5¨ |  3¨ |  7¨ |  5¨ |  3¨ |  7¨ | 9¤ (C1 dan C2)   |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
+     |----- {13¨} -----|------ 15¨ ------|------ 15¨ ------|
+     |  1     2     3  |  4     5     6  |  7     8     9  |
+                    Δ                 Δ                 Δ       
+```
+
 Pada prinsipnya polaritas angka² mereka ini ada tujuannya ini terjawab dengan susunan bilangan prima yang akan membawa kita ke [[13#Shape|hexagon chart]] yang kita bahas sebelumnya. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/93342414-87106d80-f859-11ea-95bf-7c60432cf5ee.png>|https://upload.wikimedia.org/wikipedia/commons/8/8e/Hexgrid_prime_number_sprial.svg]]
@@ -1910,31 +1935,6 @@ True Prime Pairs:
 |---------- 53 ----------|------------ 96 -------------| 43 |
 |---------- 53 ----------|--------------- 139 --------------|
 |-------------------------- {192} --------------------------|
-```
-
-Pada halaman pembukaan kita sudah bahas bahwasanya skema alam ini harus ada titik hentinya sehingga sistem stabil untuk bisa mengambil posisi kembali ke awal.
-
-[[Home#Chart|<img src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg>]]
-
-```json
------+-----+-----+-----+-----+                                               ---
- 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
------+-----+-----+-----+-----+                                                |
- 17¨ |  5¨ |  3¨ |  2¨ |  7¨ | 4¤                                             |
-     +-----+-----+-----+-----+                                                |
- 12¨ |  6¨ |  6¨ |  2¤ (M dan F)                                              |
-     +-----+-----+-----+                                                     17¤
- 11¨ |  3¨ |  3¨ |  5¨ | 3¤                                                   |
------+-----+-----+-----+-----+                                                |
- 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤                                             |
-     +-----+-----+-----+-----+                                               ---
-{18¨}|  5¨ |  5¨ |  8¨ | 3¤                                                   |
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 12¤
- 43¨ |  3¨ |  5¨ |  5¨ |  5¨ |  3¨ |  7¨ |  5¨ |  3¨ |  7¨ | 9¤ (C1 dan C2)   |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
-     |----- {13¨} -----|------ 15¨ ------|------ 15¨ ------|
-     |  1     2     3  |  4     5     6  |  7     8     9  |
-                    Δ                 Δ                 Δ       
 ```
 
 Sedangkan mirroe dari 76 yaitu 67 akan seperti ini
