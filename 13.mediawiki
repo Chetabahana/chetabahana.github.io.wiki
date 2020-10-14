@@ -2027,7 +2027,47 @@ Pada halaman pembukaan kita sudah bahas bahwasanya skema alam ini harus ada titi
 
 Pada prinsipnya polaritas angka² mereka ini ada tujuannya ini terjawab dengan susunan bilangan prima yang akan membawa kita ke [[13#Shape|hexagon chart]] yang kita bahas sebelumnya. 
 
+```json
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
+-----+-----+-----+-----+-----+                                                |
+ 17¨ |  5¨ |  3¨ |  2¨ |  7¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                                |
+ 12¨ |  6¨ |  6¨ |  2¤ (M dan F)                                              |
+     +-----+-----+-----+                                                     17¤
+ 11¨ |  3¨ |  3¨ |  5¨ | 3¤                                                   |
+-----+-----+-----+-----+-----+                                                |
+ 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                               ---
+{18¨}|  5¨ |  5¨ |  8¨ | 3¤                                                   |
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 12¤
+ 43¨ |  3¨ |  5¨ |  5¨ |  5¨ |  3¨ |  7¨ |  5¨ |  3¨ |  7¨ | 9¤ (C1 dan C2)   |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
+     |----- {13¨} -----|------ 15¨ ------|------ 15¨ ------|
+     |  1     2     3  |  4     5     6  |  7     8     9  |
+                    Δ                 Δ                 Δ       
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/93342414-87106d80-f859-11ea-95bf-7c60432cf5ee.png>|https://upload.wikimedia.org/wikipedia/commons/8/8e/Hexgrid_prime_number_sprial.svg]]
+
+```json
+--+-----+-----+-----+-----+
+786| 1,2 |  2  | 2,3 | 3,4 | 19
+---+-----+-----+-----+-----+
+ 86|  4  | 4,5 | 5,6 |{6,7}| 17
+   +-----+-----+-----+-----+
+ 78| 7,8 | 8,9 | 12 (M dan F)
+   +-----+-----+-----+
+ 67| 9,11|11,12|12,14| 11
+---+-----+-----+-----+-----+
+  6|15,16|17,18|18,20|21,22| 19
+   +-----+-----+-----+-----+
+  8|23,25|25,27|27,29| 18
+   +-----+-----+-----+-----+-----+-----+-----+-----+-------+
+  7|29,33|33,36|36,39|39,41|41,45|46,51|51,57|58,66|{67,77}| 43 (C1 dan C2)
+---+-----+-----+-----+-----+-----+-----+-----+-----+-------+
+      1     2     3     4     5     6     7     8      9
+```
 
 Untuk sampai ke detilnya maka bahasan tiap angka perlu dituangkan secara berjenjang. Sesuai yang sudah dijelaskan pada halaman ''[[13#formulasi|pembukaan]]'' berikut langkah² yang akan diterapkan:
 
