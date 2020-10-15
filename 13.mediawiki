@@ -1690,10 +1690,6 @@ Angka 139 ke 192 ini sekaligus merepresentasikan pemisahan kromosom dengan fakto
 
 <br>Anda bisa lihat bagaimana jenjang pembahasan dilakukan dimana pada halaman pembukaan kita bahas 13 ke batas '''17 dan 18''', dilanjut di halaman ini sampai batas '''29 dan 30'''.
 
-Pada halaman pembukaan kita sudah bahas bahwasanya skema alam ini harus ada titik hentinya sehingga sistem stabil untuk bisa mengambil posisi kembali ke awal.
-
-[[Home#Chart|<img src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg>]]
-
 Berikut ini adalah diagram dengan pola dari ''[[Implementasi#bilangan|Hipotesa Riemann]]'' tentang sebaran bilangan² yang sudah di publikasikan sejak lama yaitu tahun 1859. Jadi ini bukan suatu hal yang baru.
 
 Pada diagram terlihat formasi (6,12,18) bersanding dengan formasi dari ''True Prime Pairs'' dimana terdapat korelasi dari angka ½ ke titik nol: ζ(½) = 0 yang dikenal dengan istilah ''[[non trivial zero|https://www.google.com/search?q=non+trivial+zero&tbm=isch]]''.
@@ -1951,6 +1947,34 @@ Bayangkan bila jumlah kromosom ini bukan 23, maka tidak ada hubungan dengan skem
 
 ====Branching====
 
+Anda bisa temukan bahasan selanjutnya sampai seluruh dari 43 objek yang akan dibahas tuntas pada repository yang dipilih. Hal ini akan berlaku pada setiap dari 114 angka dasar.
+
+```json
+-----+-----+-----+                                                            ---
+ 12¨ | 9   | 10  | ∑(2¤)=19                                                    |
+     +-----+-----+-----+                                                     {23¨}
+ 11¨ | 11  | 12  | 13  | ∑(3¤)=36                                              |
+-----+-----+-----+-----+----                                                  ---
+ 23¨ | 20  | 22  | 13  | ∑(5¤)=55
+  Δ          Δ
+```
+
+Korelasi 29 dengan sembilan (9) jatuh pada angka 69 dimana selisihnya dengan 13 adalah 56 yang memiliki ''[[56#pola|96 objek]]'' sehingga gabungan dengan 43 objek maka totalnya 139.
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--- 6' --|-- 12' --|--{18'}--|--{29}---|--{30}---|-- 61 ---|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 |{13}| 17 |{19}| 17 | 12 | 11 | 19 | 18 |{43}|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----- 23 -----|--- 30 --|--------------- 139 --------------|
+```
+
+Jadi skema ''True Prime Pairs'' sudah muncul pada bagian terkecil ini dimana 19 dan 36 membawa unit ini angka 55 yaitu pasangan rangkap dari angka 77 yang sudah kita bahas.
+
 Kesimpulannya pengisian angka 17 atau '''18 ke 43''' ini merupakan kondisi bagi 23 untuk mencapai formasi 139 yang diawali '''29 ke 30''' via selisih 6 dan 7 jadi disinilah peran angka '''[[13#Pola|tigabelas (13)]]'''.
 
 Jadi peran angka 64 ini prinsipnya adalah skema pembalikan dari proses replikasi ke titik awal dimana pada akhirnya skema ini akan membawa sistem replikasi ke konfigurasi '''49 ke 77''':
@@ -2056,34 +2080,6 @@ Jadi proses pengisian objek di angka 17 ini akan berlangsung dari 1 sd 77 yang t
 
 ====Manuscript====
 
-Anda bisa temukan bahasan selanjutnya sampai seluruh dari 43 objek yang akan dibahas tuntas pada repository yang dipilih. Hal ini akan berlaku pada setiap dari 114 angka dasar.
-
-```json
------+-----+-----+                                                            ---
- 12¨ | 9   | 10  | ∑(2¤)=19                                                    |
-     +-----+-----+-----+                                                     {23¨}
- 11¨ | 11  | 12  | 13  | ∑(3¤)=36                                              |
------+-----+-----+-----+----                                                  ---
- 23¨ | 20  | 22  | 13  | ∑(5¤)=55
-  Δ          Δ
-```
-
-Korelasi 29 dengan sembilan (9) jatuh pada angka 69 dimana selisihnya dengan 13 adalah 56 yang memiliki ''[[56#pola|96 objek]]'' sehingga gabungan dengan 43 objek maka totalnya 139.
-
-```json
-
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|--- 6' --|-- 12' --|--{18'}--|--{29}---|--{30}---|-- 61 ---|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 |{13}| 17 |{19}| 17 | 12 | 11 | 19 | 18 |{43}|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|----- 23 -----|--- 30 --|--------------- 139 --------------|
-```
-
-Jadi skema ''True Prime Pairs'' sudah muncul pada bagian terkecil ini dimana 19 dan 36 membawa unit ini angka 55 yaitu pasangan rangkap dari angka 77 yang sudah kita bahas.
-
 Untuk sampai ke detilnya maka bahasan tiap angka perlu dituangkan secara berjenjang. Sesuai yang sudah dijelaskan pada halaman ''[[13#formulasi|pembukaan]]'' berikut langkah² yang akan diterapkan:
 
 * Formasi objek untuk setiap dari 114 angka akan mempunyai halaman pembukaan, 
@@ -2113,6 +2109,10 @@ Posisi 13:9 ini mewakiki korelasi antara angka '''12 dan 13''' dengan '''139''' 
 Maka halaman ini adalah yang dimaksud dengan halaman terpisah yang mengantarkan detil dari objek yang akan diterapkan pada repository untuk angka tigabelas (13).
 
 Sampai disini kita baru bahas pola angka '''13 ke 139''' sedangkan ujungnya ada di pola '''114 ke 619'''. Jadi perjalanan masih sangat panjang. Kita akan bahas detil prihal kekosongan tadi.
+
+Pada halaman pembukaan kita sudah bahas bahwasanya skema alam ini harus ada titik hentinya sehingga sistem stabil untuk bisa mengambil posisi kembali ke awal.
+
+[[Home#Chart|<img src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg>]]
 
 Singkatnya kekosongan ini akan terjadi pada ketiga layar dengan jumlah 30 di layar-3, 30 di layar-2, dan 5 di layar-1 sehingga secara keseluruhan merupakan bagian dari formasi angka '''65''':
 
