@@ -1798,6 +1798,8 @@ Proses pemisahan yang dilakukan pada angka 46 ke 23 ini akan memecah menjadi for
 
 Perhatikan bahwa angka 74 dan 76 berada pada tempat yang semestinya diisi oleh pasangan replikasi maka pengisian ini akan diinisiasi via mirrornya yaitu 47 dan 67:
 
+Skema 74 ke 47 berujung dengan selisih 786 dan 594 yaitu 192. Skema silang angka inilah yang membawa ke pemecahan di angka 92 ke 46 dan berujung di angka 23.
+
 ```json
 +-----+-----+-----+-----+-----+-----+-----+-----+
 | 102 |   1 |   - |   - |   - |   - |   - |  36 |  139
@@ -1815,9 +1817,9 @@ Perhatikan bahwa angka 74 dan 76 berada pada tempat yang semestinya diisi oleh p
   168 |  31   208    90 |  31   208    50 | 943 | 1729
 ```
 
-Skema 74 ke 47 berujung dengan selisih 786 dan 594 yaitu 192. Angka ini yang membawa ke pemecahan di angka 92 ke 46 dan berujung di angka 23.
+Disini Anda bisa lihat bahwa konfigurasi berujung di angka '''192''' dimana dia adalah jumlah '''53 dan 139''' yang berada tepat di kotak '''5 dan 7''' sehingga membawa angka 23 kembali ke ''Skema-12''.
 
-Sedangkan mirror dari 76 yaitu 67 akan berlaku sebagai basis pengisian objek ke angka 77 seperti yang tampak pada skema berikut ini:
+Sedangkan mirror dari 76 yaitu 67 akan berlaku sebagai basis pengisian objek dari skema 68 ke 86 tepat sebelum angka 78 yaitu ke angka 77 seperti berikut ini:
 
 ```json
 --+-----+-----+-----+-----+
@@ -1837,8 +1839,6 @@ Sedangkan mirror dari 76 yaitu 67 akan berlaku sebagai basis pengisian objek ke 
 ---+-----+-----+-----+-----+-----+-----+-----+-----+-------+
       1     2     3     4     5     6     7     8      9
 ```
-
-Disini Anda bisa lihat bahwa konfigurasi berujung di angka '''192''' dimana dia adalah jumlah '''53 dan 139''' yang berada tepat di kotak '''5 dan 7''' sehingga membawa angka 23 kembali ke ''Skema-12''.
 
 Dengan demikian operasi mirror ini membuat pengisian objek di kedua unit adalah cermin proses yang lainnya sehingga secara kasat mata seolah seperti sama padahal tidak demikian halnya.
 
