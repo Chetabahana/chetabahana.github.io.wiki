@@ -1753,11 +1753,13 @@ Pertanyaan besarnya adalah apakah dia akan terus berlaku seperti itu?
 
 ===Delivery===
 
-Hal ini identik seperti halnya pada ''Sistem Replikasi DNA'' yaitu berupa kekosongan massa pada bagian tengah atau pusatnya saat akan melakukan pemisahan. 
+Hal ini akan kita bahas dengan mengambil acuan ''Sistem Replikasi DNA'' dimana terjadi kekosongan massa pada bagian tengah atau pusatnya saat akan melakukan pemisahan. 
 
 [[https://user-images.githubusercontent.com/36441664/94884473-c795fb00-0497-11eb-91e1-ed24819d90a2.gif]]
 
-Pengisian terhadap bagian yang kosong ini hanya akan dilakukan setelah terjadi pemisahan dan berlaku sama untuk kedua unit.
+Seperti terlihat pada gambar animasi, pengisian terhadap bagian yang kosong ini hanya akan dilakukan setelah terjadi pemisahan dan berlaku sama untuk kedua unit.
+
+Singkatnya pemisahan ini identik dengan proses angka kelipatan ½ dari 46 ke 23. Prosesnya diawali dari Level-13 yaitu dari angka 64 yang berlaku sebagai mirror dari 46.
 
 ```json
 
@@ -1774,7 +1776,7 @@ layer| 1st |       2nd       |             3rd
      +  2  +-----+-----+-----+-----+-----+-----+-----      7¨
      |     |{10} | 22  |{41} | 44  | 45  | 70  |  -        |
   q  +-----+-----+-----+-----+-----+-----+-----+-----     ---
-     |     | 11  |{23} | 42  | 46  | 47  |{71} |  -        |
+     |     | 11  |{23} | 42  |{46} | 47  |{71} |  -        |
      +  3  +-----+-----+-----+-----+-----+-----+-----     11¨
      |     |{12} | 24  |{25} | 48  | 49  | 72  |  -        |
 -----+-----+-----+-----+-----+-----+-----+-----+-----    ---
@@ -1791,6 +1793,8 @@ layer| 1st |       2nd       |             3rd
      |     | 18  | 36  | 37  | 60  | 61  |  -  |  -        |
 -----+-----+-----+-----+-----+-----+-----+-----+-----     ---
 ```
+
+Proses pemisahan yang dilakukan pada angka 46 ke 23 ini akan memecahnya menjadi angka dua (2) dan (3) dimana keduanya mengambil kekuatan vektor di angka 71 (lihat Tabulasi Vektor) .
 
 Perhatikan bahwa angka 74 dan 76 berada pada tempat yang semestinya diisi oleh pasangan replikasi maka pengisian ini akan diinisiasi via mirrornya yaitu 47 dan 67:
 
