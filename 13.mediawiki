@@ -1679,21 +1679,7 @@ Angka 139 ke 192 ini sekaligus merepresentasikan pemisahan kromosom dengan fakto
 
 [[Mapping#Instance|<img src=https://user-images.githubusercontent.com/36441664/84945728-cff93e80-b111-11ea-81f7-9cea70c8e6c7.jpg width=500>]]
 
-<br>Korelasi 92 jatuh pada angka mirrornya yaitu 29 yang memiliki ''[[69#Pola|69 objek]]'' dimana selisihnya dengan 13 adalah 56 yang memiliki ''[[56#pola|96 objek]]'' sehingga gabungan dengan 43 objek maka totalnya 139.
-
-```json
-
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|--- 6' --|-- 12' --|--{18'}--|--{29}---|--{30}---|-- 61 ---|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 |{13}| 17 |{19}| 17 | 12 | 11 | 19 | 18 |{43}|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|----- 23 -----|--- 30 --|--------------- 139 --------------|
-```
-
-Berikut ini adalah diagram dengan pola dari ''[[Implementasi#bilangan|Hipotesa Riemann]]'' tentang sebaran bilangan² yang sudah di publikasikan sejak lama yaitu tahun 1859. Jadi ini bukan suatu hal yang baru.
+<br>Berikut ini adalah diagram dengan pola dari ''[[Implementasi#bilangan|Hipotesa Riemann]]'' tentang sebaran bilangan² yang sudah di publikasikan sejak lama yaitu tahun 1859. Jadi ini bukan suatu hal yang baru.
 
 Pada diagram terlihat formasi (6,12,18) bersanding dengan formasi dari ''True Prime Pairs'' dimana terdapat korelasi dari angka ½ ke titik nol: ζ(½) = 0 yang dikenal dengan istilah ''[[non trivial zero|https://www.google.com/search?q=non+trivial+zero&tbm=isch]]''.
 
@@ -1906,6 +1892,20 @@ Seperti yang sudah dijelaskan sebelumnya disini Anda bisa lihat bahwa selisih 22
 Dengan demikian operasi mirror ini membuat pengisian objek di kedua unit adalah cermin proses yang lainnya sehingga secara kasat mata seolah seperti sama padahal tidak demikian halnya.
 
 ====Branching====
+
+Korelasi 92 jatuh pada angka mirrornya yaitu 29 yang memiliki ''[[69#Pola|69 objek]]'' dimana selisihnya dengan 13 adalah 56 yang memiliki ''[[56#pola|96 objek]]'' sehingga gabungan dengan 43 objek maka totalnya 139.
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--- 6' --|-- 12' --|--{18'}--|--{29}---|--{30}---|-- 61 ---|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 |{13}| 17 |{19}| 17 | 12 | 11 | 19 | 18 |{43}|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----- 23 -----|--- 30 --|--------------- 139 --------------|
+```
 
 Berikutnya kita akan sampai ke formasi gabungan dari 96 objek dari angka 56 dengan 43 objek dari angka 13 secara bilateral ke semua blok yang angka²nya sudah kita dapatkan. 
 
