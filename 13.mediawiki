@@ -1895,18 +1895,6 @@ Dengan demikian operasi mirror ini membuat pengisian objek di kedua unit adalah 
 
 Korelasi 92 jatuh pada angka mirrornya yaitu 29 yang memiliki ''[[69#Pola|69 objek]]'' dimana selisihnya dengan 13 adalah 56 yang memiliki ''[[56#pola|96 objek]]'' sehingga gabungan dengan 43 objek maka totalnya 139.
 
-```json
-
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|--- 6' --|-- 12' --|--{18'}--|--{29}---|--{30}---|-- 61 ---|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 |{13}| 17 |{19}| 17 | 12 | 11 | 19 | 18 |{43}|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|----- 23 -----|--- 30 --|--------------- 139 --------------|
-```
-
 Berikutnya kita akan sampai ke formasi gabungan dari 96 objek dari angka 56 dengan 43 objek dari angka 13 secara bilateral ke semua blok yang angka²nya sudah kita dapatkan. 
 
 ```json
@@ -2095,6 +2083,18 @@ Proses pengisian objek di angka 17 ini akan berlangsung dari 1 sd 77 yang berakh
 Pada uraian sebelumnya sudah saya jelaskan bahwa skema replikasi yang bertumpu di angka 17 menyebabkan bagian tengah antara '''78 ke 114''' kosong. Namun mengapa harus seperti itu?
 
 Anda bisa lihat bagaimana jenjang pembahasan dilakukan dimana pada halaman pembukaan kita bahas 13 ke batas '''17 dan 18''', dilanjut di halaman ini sampai batas '''29 dan 30'''.
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--- 6' --|-- 12' --|--{18'}--|--{29}---|--{30}---|-- 61 ---|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 |{13}| 17 |{19}| 17 | 12 | 11 | 19 | 18 |{43}|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----- 23 -----|--- 30 --|--------------- 139 --------------|
+```
 
 Pada halaman pembukaan ini saya sudah singgung bahwasanya skema alam ini harus ada titik hentinya sehingga sistem stabil untuk bisa mengambil posisi kembali ke awal.
 
