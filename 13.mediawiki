@@ -1673,7 +1673,21 @@ Angka 139 ke 192 ini sekaligus merepresentasikan pemisahan kromosom dengan fakto
 
 [[Mapping#Instance|<img src=https://user-images.githubusercontent.com/36441664/84945728-cff93e80-b111-11ea-81f7-9cea70c8e6c7.jpg width=500>]]
 
-<br>Berikut ini adalah diagram dengan pola dari ''[[Implementasi#bilangan|Hipotesa Riemann]]'' tentang sebaran bilangan² yang sudah di publikasikan sejak lama yaitu tahun 1859. Jadi ini bukan suatu hal yang baru.
+<br>Korelasi 29 dengan sembilan (9) jatuh pada angka 69 dimana selisihnya dengan 13 adalah 56 yang memiliki ''[[56#pola|96 objek]]'' sehingga gabungan dengan 43 objek maka totalnya 139.
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--- 6' --|-- 12' --|--{18'}--|--{29}---|--{30}---|-- 61 ---|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 |{13}| 17 |{19}| 17 | 12 | 11 | 19 | 18 |{43}|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----- 23 -----|--- 30 --|--------------- 139 --------------|
+```
+
+Berikut ini adalah diagram dengan pola dari ''[[Implementasi#bilangan|Hipotesa Riemann]]'' tentang sebaran bilangan² yang sudah di publikasikan sejak lama yaitu tahun 1859. Jadi ini bukan suatu hal yang baru.
 
 Pada diagram terlihat formasi (6,12,18) bersanding dengan formasi dari ''True Prime Pairs'' dimana terdapat korelasi dari angka ½ ke titik nol: ζ(½) = 0 yang dikenal dengan istilah ''[[non trivial zero|https://www.google.com/search?q=non+trivial+zero&tbm=isch]]''.
 
@@ -1744,7 +1758,42 @@ Hal ini akan kita bahas secara detil dengan mengambil acuan ''Sistem Replikasi D
 
 Seperti terlihat pada gambar animasi, pengisian terhadap bagian yang kosong ini hanya akan dilakukan setelah terjadi pemisahan dan berlaku sama untuk kedua unit.
 
-Singkatnya pemisahan ini identik dengan proses angka kelipatan ½ dari 46 ke 23. Prosesnya diawali dari Level-13 yaitu dari angka 64 yang berlaku sebagai mirror dari 46.
+Singkatnya pemisahan ini identik dengan proses angka kelipatan ½ dari 46 ke 23.
+
+Pada angka 23 ini ada angka 2 dan 3 yang merupakan bilangan prima ke-1 dan -2 sehingga pada prosesnya dia akan berkorelasi angka 12 yang juga merupakan perkalian dari angka 3 dan 4:
+
+[[13#Outline|<img src=https://user-images.githubusercontent.com/36441664/94854538-3f900100-0457-11eb-8452-2a89a42a3da8.gif width=400>]]
+
+Sebuah penelitian mengungkap struktur dari 23 kromosom berdasarkan type anatomi tubuh seperti mata, hidung, mulut, gigi, rambut dan lainnya seperti berikut ini:
+
+* 2 kromosom tunggal: 22 dan 23
+* 3 kromosom berkelompok: 19, 20, 21
+* 3 kromosom tunggal: 16, 17, dan 18
+* 4 kromosom berkelompok: 12, 13, 14, 15
+
+Susunan ini dilihat secara terbalik dari angka 23 dimana susunan dari awal ke angka 12 nya maka susunannya akan berupa formasi dari angka 11 seperti berikut ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/95122195-55b10080-077a-11eb-86eb-4ae62c752ca3.jpg>|https://docplayer.net/18174836-Dna-determines-your-appearance.html]]
+
+Prosesnya diawali dari Level-13 yaitu dari angka 64 yang berlaku sebagai mirror dari 46.
+
+Jadi peran angka 64 ini prinsipnya adalah skema pembalikan dari proses replikasi ke titik awal dimana pada akhirnya skema ini akan membawa sistem replikasi ke konfigurasi '''49 ke 77''':
+
+; 66 + 11 = 77
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|----------- 6 ---------------|------------- 6  ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 |{11}| 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----- 23 -----|---- {49} ----|--------- {77} ---------| 43 |
+```
+
+Proses pemisahan yang dilakukan pada angka 46 ke 23 ini akan memecah menjadi formasi (2,3) dimana keduanya mengambil kekuatan vektor di angka 71 (lihat Tabulasi Vektor) .
 
 ```json
 
@@ -1778,8 +1827,6 @@ layer| 1st |       2nd       |             3rd
      |     | 18  | 36  | 37  | 60  | 61  |  -  |  -        |
 -----+-----+-----+-----+-----+-----+-----+-----+-----     ---
 ```
-
-Proses pemisahan yang dilakukan pada angka 46 ke 23 ini akan memecah menjadi formasi (2,3) dimana keduanya mengambil kekuatan vektor di angka 71 (lihat Tabulasi Vektor) .
 
 Perhatikan bahwa angka '''74 dan 76''' berada pada ruang yang semestinya diisi angka² lain maka pemecahan dan pengisian akan diinisiasi via mirrornya yaitu '''47 dan 67''':
 
@@ -1847,6 +1894,8 @@ Seperti yang sudah dijelaskan sebelumnya disini Anda bisa lihat bahwa selisih 22
 ```
 
 Dengan demikian operasi mirror ini membuat pengisian objek di kedua unit adalah cermin proses yang lainnya sehingga secara kasat mata seolah seperti sama padahal tidak demikian halnya.
+
+====Branching====
 
 Berikutnya kita akan sampai ke formasi gabungan dari 96 objek dari angka 56 dengan 43 objek dari angka 13 secara bilateral ke semua blok yang angka²nya sudah kita dapatkan. 
 
@@ -1958,66 +2007,29 @@ Karena 23 adalah bilangan prima maka penemuan ini sekaligus membuktikan bahwa sk
 
 Bayangkan bila jumlah kromosom ini bukan 23, maka tidak ada hubungan dengan skema silang 2 dan 3 ke angka 6, tidak ada hubungannya dengan formasi (6,12,18). Otomatis tidak ada hubungan dengan bilangan prima silang 29 dan 43 ke 139. Buyar habis, gak nyambung semuanya. 
 
-====Branching====
-
-Pada angka 23 ini ada angka 2 dan 3 yang merupakan bilangan prima ke-1 dan -2 sehingga pada prosesnya dia akan berkorelasi angka 12 yang juga merupakan perkalian dari angka 3 dan 4:
-
-[[13#Outline|<img src=https://user-images.githubusercontent.com/36441664/94854538-3f900100-0457-11eb-8452-2a89a42a3da8.gif width=400>]]
-
-Sebuah penelitian mengungkap struktur dari 23 kromosom berdasarkan type anatomi tubuh seperti mata, hidung, mulut, gigi, rambut dan lainnya seperti berikut ini:
-
-* 2 kromosom tunggal: 22 dan 23
-* 3 kromosom berkelompok: 19, 20, 21
-* 3 kromosom tunggal: 16, 17, dan 18
-* 4 kromosom berkelompok: 12, 13, 14, 15
-
-Susunan ini dilihat secara terbalik dari angka 23 dimana susunan dari awal ke angka 12 nya maka susunannya akan berupa formasi dari angka 11 seperti berikut ini:
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/95122195-55b10080-077a-11eb-86eb-4ae62c752ca3.jpg>|https://docplayer.net/18174836-Dna-determines-your-appearance.html]]
-
-Korelasi 29 dengan sembilan (9) jatuh pada angka 69 dimana selisihnya dengan 13 adalah 56 yang memiliki ''[[56#pola|96 objek]]'' sehingga gabungan dengan 43 objek maka totalnya 139.
+Nah pada konfigurasi dari '''29 ke 77''' maka formasi awal yaitu 17 ke 29 yang menjadi Skema-139 ini merupakan objek dari angka '''satu (1)''' dari '''tujuhpuluh tujuh (77)'''.
 
 ```json
-
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|--- 6' --|-- 12' --|--{18'}--|--{29}---|--{30}---|-- 61 ---|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 |{13}| 17 |{19}| 17 | 12 | 11 | 19 | 18 |{43}|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|----- 23 -----|--- 30 --|--------------- 139 --------------|
+139¨
+-----+-----+-----+-----+-----+                                                ---
+ 19¨ |{1},2|  2  | 2,3 | 3,4 | 4                                               |
+-----+-----+-----+-----+-----+             ---                                 |
+ 17¨ |  4  | 4,5 | 5,6 | 6,7 | 8=4+4       17¨                                 |
+     +-----+-----+-----+-----+             --- } 29                            |
+ 12¨ | 7,8 | 8,9 | 10=2+8 (M dan F)        12¨       }Δ6                       |
+     +-----+-----+-----+                   --- } 23      } {13}               17¨
+ 11¨ | 9,11|11,12|12,14| 13=10+3           11¨       }Δ7                       |
+-----+-----+-----+-----+-----+             --- } 30                            |
+ 19¨ |15,16|17,18|18,20|21,22| 17=13+4     19¨                                 |
+     +-----+-----+-----+-----+             ---                                ---
+ 18¨ |23,25|25,27|27,29| 20=17+3                                               |
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                  12¨
+ 43¨ |29,33|33,36|36,39|39,41|41,45|46,51|51,57|58,66|67,77| 43 (C1 dan C2)    |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                  ---
+       21    22    23    24    25    26    27    28    29
 ```
 
-Jadi peran angka 64 ini prinsipnya adalah skema pembalikan dari proses replikasi ke titik awal dimana pada akhirnya skema ini akan membawa sistem replikasi ke konfigurasi '''49 ke 77''':
-
-; 66 + 11 = 77
-
-```json
-
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|----------- 6 ---------------|------------- 6  ------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 |{11}| 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|----- 23 -----|---- {49} ----|--------- {77} ---------| 43 |
-```
-
-Anda bisa temukan bahasan selanjutnya sampai seluruh dari 43 objek yang akan dibahas tuntas pada repository yang dipilih. Hal ini akan berlaku pada setiap dari 114 angka dasar.
-
-```json
------+-----+-----+                                                            ---
- 12¨ | 9   | 10  | ∑(2¤)=19                                                    |
-     +-----+-----+-----+                                                     {23¨}
- 11¨ | 11  | 12  | 13  | ∑(3¤)=36                                              |
------+-----+-----+-----+----                                                  ---
- 23¨ | 20  | 22  | 13  | ∑(5¤)=55
-  Δ          Δ
-```
-
-Jadi skema ''True Prime Pairs'' sudah muncul pada bagian terkecil ini dimana 19 dan 36 membawa unit ini angka 55 yaitu pasangan rangkap dari angka 77 yang sudah kita bahas.
+Kesimpulannya pengisian angka 17 atau '''18 ke 43''' ini merupakan kondisi bagi 23 untuk mencapai formasi 139 yang diawali '''29 ke 30''' via selisih 6 dan 7 jadi disinilah peran angka '''[[13#Pola|tigabelas (13)]]'''.
 
 Polarisasi '''enam (6)''' angka dari ''True Prime Pairs'' via angka '''11''' sudah kita bahas berdasarkan skema '''114 angka''' dari ''[[Home#Model|Sistem Tata Surya]]'' dengan konfigurasi yang berakhir di angka 
 '''17''':
@@ -2064,30 +2076,6 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 
 Sedangkan polarisasi '''tujuh (7)''' angka dari ''Skema-12'' via angka '''11''' sudah kita bahas berdasarkan skema '''77 angka''' dari ''[[Home#Kelas|Sistem Replikasi DNA]]'' dengan konfigurasi yang berakhir di angka '''29'''.
 
-Nah pada konfigurasi dari '''29 ke 77''' maka formasi awal yaitu 17 ke 29 yang menjadi Skema-139 ini merupakan objek dari angka '''satu (1)''' dari '''tujuhpuluh tujuh (77)'''.
-
-```json
-139¨
------+-----+-----+-----+-----+                                                ---
- 19¨ |{1},2|  2  | 2,3 | 3,4 | 4                                               |
------+-----+-----+-----+-----+             ---                                 |
- 17¨ |  4  | 4,5 | 5,6 | 6,7 | 8=4+4       17¨                                 |
-     +-----+-----+-----+-----+             --- } 29                            |
- 12¨ | 7,8 | 8,9 | 10=2+8 (M dan F)        12¨       }Δ6                       |
-     +-----+-----+-----+                   --- } 23      } {13}               17¨
- 11¨ | 9,11|11,12|12,14| 13=10+3           11¨       }Δ7                       |
------+-----+-----+-----+-----+             --- } 30                            |
- 19¨ |15,16|17,18|18,20|21,22| 17=13+4     19¨                                 |
-     +-----+-----+-----+-----+             ---                                ---
- 18¨ |23,25|25,27|27,29| 20=17+3                                               |
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                  12¨
- 43¨ |29,33|33,36|36,39|39,41|41,45|46,51|51,57|58,66|67,77| 43 (C1 dan C2)    |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+                  ---
-       21    22    23    24    25    26    27    28    29
-```
-
-Kesimpulannya pengisian angka 17 atau '''18 ke 43''' ini merupakan kondisi bagi 23 untuk mencapai formasi 139 yang diawali '''29 ke 30''' via selisih 6 dan 7 jadi disinilah peran angka '''[[13#Pola|tigabelas (13)]]'''.
-
 Itu sebabnya maka pada projek ini pembahasan setiap repository dimulai di angka tigabelas (13) dimana tahapan awal merupakan formasi '''[[13#Pola|in-out]]''' yang berujung di angka ''[[Home#Komposisi|tujuhbelas (17)]]''.
 
 Proses pengisian objek di angka 17 ini akan berlangsung dari 1 sd 77 yang berakhir tepat di kotak yang ke 29. Padahal seharusnya semua ada 114 lalu kemana sisanya? 
@@ -2103,6 +2091,20 @@ Pada halaman pembukaan ini saya sudah singgung bahwasanya skema alam ini harus a
 [[Home#Chart|<img src=https://user-images.githubusercontent.com/36441664/93024501-41696000-f621-11ea-882b-59eb57d48d71.jpg>]]
 
 Nah jawabannya ada pada skema 13 angka dari 29 dan 30 yaitu 30 ke 43. Sebelumnya sudah saya sebut bahwa skema '''29 dan 43''' ini sebagai skema sapu jagat. Bagaimana ceritanya?
+
+Anda bisa temukan bahasan selanjutnya sampai seluruh dari 43 objek yang akan dibahas tuntas pada repository yang dipilih. Hal ini akan berlaku pada setiap dari 114 angka dasar.
+
+```json
+-----+-----+-----+                                                            ---
+ 12¨ | 9   | 10  | ∑(2¤)=19                                                    |
+     +-----+-----+-----+                                                     {23¨}
+ 11¨ | 11  | 12  | 13  | ∑(3¤)=36                                              |
+-----+-----+-----+-----+----                                                  ---
+ 23¨ | 20  | 22  | 13  | ∑(5¤)=55
+  Δ          Δ
+```
+
+Jadi skema ''True Prime Pairs'' sudah muncul pada bagian terkecil ini dimana 19 dan 36 membawa unit ini angka 55 yaitu pasangan rangkap dari angka 77 yang sudah kita bahas.
 
 Untuk sampai ke detilnya maka bahasan tiap angka perlu dituangkan secara berjenjang. Sesuai yang sudah dijelaskan pada halaman ''[[13#formulasi|pembukaan]]'' berikut langkah² yang akan diterapkan:
 
