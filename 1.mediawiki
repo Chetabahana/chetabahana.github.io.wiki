@@ -134,6 +134,25 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 1|https://en.
 </blockquote>
 
 ===Pola===
+```json
+ ---------------------+-----+-----+-----+-----+-----+                  |     ---
+     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
+     |                +-----+-----+-----+                              |      |
+     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
+     |  |             +-----+-----+-----+                       |      |      |
+     |  |  86 ‹-- 13:9|  60 |   9 |  69 (27) «--- Δ (Rep Fork)  | 2®   |      |
+     |  |  |          +-----+-----+-----+                       |      |     ---
+     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
+     |  |             +-----+-----+-----+                              |      |
+     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ----------        13¨
+     |                +-----+-----+-----+                                     |
+      ‹--------- 19:12|  60 |  10 | 70 (36) ‹--------------------- Φ          |
+ ---------------------+-----+-----+
+```
+
+; ∑(1,30,30,5) = 66
+
+====Basis====
 
 Dari ''[[Program#bagan|formasi-1729]]'' di atas dapat dilihat peran angka ''[[1|satu (1)]]'' pada angka ''[[19|sembilan belas (19)]]'' sebagai batas sistem dan juga pada angka ''[[13|tigabelas (13)]]'' sebagai formasi interface.
 
@@ -182,8 +201,6 @@ Formasi ini akan kita jabarkan kedalam formasi angka ''[[2|dua (2)]]'' ke ''[[28
 [[30#skema|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
 Secara keseluruhan formasi ini adalah merupakan permutasi dari angka ''[[1|satu (1)]]'' terhadap angka ''[[66|enampuluh enam (66)]]'':
 
-; ∑(1,30,30,5) = 66
-
 ; 1+2+4+8+7+5 = 27 = 3³ = 6:6:6 = 18
 
 [[Program#struktur|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
@@ -194,8 +211,6 @@ Secara keseluruhan formasi ini adalah merupakan permutasi dari angka ''[[1|satu 
 '''''67 = 1 + 66'''''
 
 [[67#skema|<img src=https://user-images.githubusercontent.com/36441664/83607021-b51cbb00-a5a4-11ea-9803-67ef23e8bc65.png width=700>]]
-
-====Basis====
 
 
 ; ∑(1,30,200,8,40,50) = 329
