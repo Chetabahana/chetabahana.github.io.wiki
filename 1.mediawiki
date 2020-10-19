@@ -276,9 +276,9 @@ Secara bentuk memang mirip tapi fungsinya sedikit berbeda, karenanya saya tulis 
 
 ; 1,2,3,4 = 3¤,4¤,6¤,6¤ = (2,60,40),(1,30,30,5),(a,b,c,d,x,Y),(a,b,c,d,X,x)
 
-Perbedaan fungsi ini adalah salah satu hanya akan aktof di sel telur.
+Perbedaan fungsi ini adalah salah satu hanya akan aktif di sel telur saat mula pengembangam embrio setelah terjadi pembuahan. Selainsel ini maka dia tidak aktif. Jadi prinsipnya ini berhubungan dengan kode genetik. 
 
-''<blockquote>Each person normally has one pair of sex chromosomes in each cell. Females have two X chromosomes, while males have one X and one Y chromosome. Early in embryonic development in females, '''one of the two X chromosomes is randomly and permanently inactivated in cells other than egg cells'''. This phenomenon is called X-inactivation or lyonization. X-inactivation ensures that females, like males, have one functional copy of the X chromosome in each body cell. Because X-inactivation is random, in normal females the X chromosome inherited from the mother is active in some cells, and the X chromosome inherited from the father is active in other cells. ([[MedlinePlus|https://medlineplus.gov/genetics/chromosome/x/]])</blockquote>''.
+''<blockquote>Each person normally has one pair of sex chromosomes in each cell. Females have two X chromosomes, while males have one X and one Y chromosome. Early in embryonic development in females, '''one of the two X chromosomes is randomly and permanently inactivated in cells other than egg cells'''. This phenomenon is called X-inactivation or lyonization. X-inactivation ensures that females, like males, have one functional copy of the X chromosome in each body cell. Because X-inactivation is random, in normal females the X chromosome inherited from the mother is active in some cells, and the X chromosome inherited from the father is active in other cells. ([[MedlinePlus|https://medlineplus.gov/genetics/chromosome/x/]])</blockquote>.''
 
 Selanjutnya kita isikan variabel ini berdasarkan tabulasi polaritas dari ''True Prime Pairs'' berikut ini. Detilnya bisa Anda ikuti pada bahasan silang angka '''2 dan 9''' yaitu  ''[[29#Pola|duapuluh sembilan (29)]]''
 
@@ -327,8 +327,6 @@ True Prime Vektors ζ(s):
 
 ; 1,2,3,4 = 3¤,4¤,6¤,6¤ = (2,60,40),(1,30,30,5),(1,30,200,d,x,Y),(1,30,200,d,X,x)
 
-; 1,2,3,4 = 3¤,4¤,6¤,6¤ = (2,60,40),(1,30,30,5),(1,30,200,8,40,Y),(1,30,200,8,X,40)
-
 ```json
 True Prime Vektors ζ(s):
 (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
@@ -371,6 +369,8 @@ True Prime Vektors ζ(s):
 |         102 -› 29:18| 50  | 50 (68) --------> Δ                             |
 ----------------------+-----+
 ```
+
+; 1,2,3,4 = 3¤,4¤,6¤,6¤ = (2,60,40),(1,30,30,5),(1,30,200,8,40,Y),(1,30,200,8,X,40)
 
 Pada kelompok ke-3 proses ini akan terjadi secara bilateral di ''indek 13:9'' via angka '''2 dan 7''' pada formasi (1,3,9) ke ''[[27#Pola|duapuluh tujuh (27)]]'' dengan angka ''[[50#Pola|limapuluh (50)]]'' di ''indek 29:18''.
 
