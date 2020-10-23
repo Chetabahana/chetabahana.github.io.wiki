@@ -76,47 +76,6 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 2|https://en.
 
 ===Pola===
 
-Pada formasi sistem angka dua (2) bermula dari angka ''[[102#pola|seratus dua (102)]]'' dan ''[[37#pola|tigapuluh tujuh (37)]]'' berujung di angka ''[[43#pola|empatpuluh tiga (43)]]'' yang berada di span bilateral angka ''[[9#pola|sembilan (9)]]''.
-
-Hubungan bilateral angka ''[[2|dua (2)]]'' dan ''[[9|sembilan (9)]]'' ini akan kita uraikan dengan permutasi ganda dari angka ''[[43|empatpuluh tiga (43)]]'' ke ''[[86|delapanpuluh enam (86)]]'' sesuai tabel berikut:
-
-```json
-329
-|
-2,3 (6,7)
- └── 4,5 (8,9)
-            └── ∑{19,18,63,37,10,24,75,30,1}
-
----+-----+-----+-----+-----+
- 1 | 19  | 1   | 20  | 21  |-----------------------
----+-----+-----+-----+-----+                       |
- 2 | 18  | 21  | 39  | 60  |-----------------      |
----+-----+-----+-----+-----+                 |     |
- 3 | 63  | 40  | 103 | 143 |-----------      |     |
----+-----+-----+-----+-----+           |     |     |
- 4 | 37  | 104 | 141 | 245 |-----      |     |     |
----+-----+-----+-----+-----+     |     |     |     |
- 5 | 10  | 142 | 152 | 294 |--10 |13   |12   |12   |18
----+-----+-----+-----+-----+     |     |     |     |
- 6 | 24  | 153 |{177}| 332 |-----      |     |     |
----+-----+-----+-----+-----+           |     |     |
- 7 | 75  | 178 | 253 | 431 |-----------      |     |
----+-----+-----+-----+-----+                 |     |
- 8 | 30  | 254 | 284 | 538 |-----------------      |
----+-----+-----+-----+-----+                       |
- 9 | 1   | 285 | 286 |{571}|-----------------------
-===+=====+=====+=====+=====+
-45 |{277}|
----+-----+
-
-Permutation:
-143 x 2 = 286
-143 = d(8), 286 = d(7)
-10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
-```
-
-Berikutnya akan diuraikan pengaruh dari angka lainnya ke angka dua (2) yaitu tiga (3).
-
 ====Basis====
 
 Dari tabel di atas dapat dilihat bahwa angka yang akan muncul dari proses angka ''dua (2)'' ini adalah '''''571''''' yang merupakan angka ''[[5#pola|lima (5)]]'' dengan '''''[[71#pola|tujuhpuluh satu (71)]]''''' yang menempel kepadanya. 
