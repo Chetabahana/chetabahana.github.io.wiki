@@ -6,37 +6,6 @@ __TOC__
 
 Skema dari formasi angka ''[[18|delapan belas (18)]]'' dibangun dari akar digitalnya yaitu angka '''''[[9|sembilan (9)]]''''' dengan mengambil siklus ''[[30|tigapuluh (30)]]'' bilangan sesuai ''[[Programming#struktur|prime hexagon]]''.
 
-Hasil akhirnya adalah berupa tiga (3) struktur dengan formasi hexagonal yang terletak baik di bidang datar, vertikal maupun diagonal. Ini adalah struktur dasar dari projek ini.
-
-; 786 - 594 = 192 = 1 & 92 = 1 & (46 + 46)
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|{102}|   1 |   - |   - |   - |   - |   - |  36 | 139
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  47 | 247
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |  40 |   1 |   - |   - |  73 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  86 | 286
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786
-+-----+-----+-----+-----+-----+-----+-----+-----+
- {168}|  31   208    90 |  31   208    50 |{943}| 1729
-
-Permutations:
-594 = 5' & 94 » 94 & 3' = 943
-943 - 594 = 349, 786 - 594 = 192
-31 + 208 + 90 + 31 + 208 + 50 = 618
-102 + 1 + 200 + 40 + 1 + 200 + 50 = 594
-66 + (31,8,50,31,8) = 78 + (50+66) » 786
-168+618=786, 786+157=943, 786+786+157=1729
-```
-
-Pada ujung pemetaan muncul angka 594 dimana selisihnya dengan 786 adalah 192. Angka ini merepresentasikan pemisahan kromosom dari 192 - 100 atau 92 ke 46 ke 23 via kelipatan 1/2.
-
 Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 18|https://en.wikipedia.org/wiki/18_(number)]]'' menurut wikipedia:
 <blockquote>
 * Adalah angka gabungan, pembaginya adalah 1 , 2 , 3 , 6 dan 9. Tiga dari pembagi ini '''''(3, 6 dan 9)''''' berjumlah 18, karenanya 18 adalah angka semiperfect
@@ -82,6 +51,39 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 18|https://en
 15 | 103 | 110  ---- 7th
 ---+-----+-----
 ```
+Hasil akhirnya adalah berupa tiga (3) struktur dengan formasi hexagonal yang terletak baik di bidang datar, vertikal maupun diagonal. Ini adalah struktur dasar dari projek ini.
+
+; 786 - 594 = 192 = 1 & 92 = 1 & (46 + 46)
+
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+|{102}|   1 |   - |   - |   - |   - |   - |  36 | 139
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - |  47 | 247
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |  40 |   1 |   - |   - |  73 | 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - |  86 | 286
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - | {50}| 107 | 157
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786
++-----+-----+-----+-----+-----+-----+-----+-----+
+ {168}|  31   208    90 |  31   208    50 | 943 | 1729
+
+Permutations:
+594 = 5' & 94 » 94 & 3' = 943
+943 - 594 = 349, 786 - 594 = 192
+31 + 208 + 90 + 31 + 208 + 50 = 618
+102 + 1 + 200 + 40 + 1 + 200 + 50 = 594
+66 + (31,8,50,31,8) = 78 + (50+66) » 786
+168+618=786, 786+157=943, 786+786+157=1729
+```
+
+Pada ujung pemetaan muncul angka 594 dimana selisihnya dengan 786 adalah 192. Angka ini merepresentasikan pemisahan kromosom dari 192 - 100 atau 92 ke 46 ke 23 via kelipatan 1/2.
+
+; XX + XY = 92 = 46 + 46 = (23,23) + (23,23)
+
 ====Umum====
 
 ; 139 - 29 = 110
@@ -249,7 +251,6 @@ Penerapan siklus ''[[30|tigapuluh (30)]]'' terhadap konfigurasi ''[[9|sembilan (
 [[30#skema|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png width=800>]]
 
 ====Shape====
-; XX + XY = 92 = 46 + 46 = (23,23) + (23,23)
 
 ====Profile====
 
