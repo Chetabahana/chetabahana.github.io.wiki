@@ -4,19 +4,6 @@ __TOC__
 
 ==Skema==
 
-Skema dari formasi angka ''[[18|delapan belas (18)]]'' dibangun dari akar digitalnya yaitu angka '''''[[9|sembilan (9)]]''''' dengan mengambil siklus ''[[30|tigapuluh (30)]]'' bilangan sesuai ''[[Programming#struktur|prime hexagon]]''.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|--- 6' --|-- 12' --|--{18'}--|--{29}---|--{30}---|-- 61 ---|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 |{13}| 17 |{19}| 17 | 12 | 11 | 19 | 18 |{43}|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|----- 23 -----|--- 30 --|--------------- 139 --------------|
-```
-
 Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 18|https://en.wikipedia.org/wiki/18_(number)]]'' menurut wikipedia:
 <blockquote>
 * Adalah angka gabungan, pembaginya adalah 1 , 2 , 3 , 6 dan 9. Tiga dari pembagi ini '''''(3, 6 dan 9)''''' berjumlah 18, karenanya 18 adalah angka semiperfect
@@ -94,6 +81,21 @@ Permutations:
 Pada ujung pemetaan muncul angka 594 dimana selisihnya dengan 786 adalah 192. Angka ini merepresentasikan pemisahan kromosom dari 192 - 100 atau 92 ke 46 ke 23 via kelipatan 1/2.
 
 ; XX + XY = 92 = 46 + 46 = (23,23) + (23,23)
+
+Skema dari formasi angka ''[[18|delapan belas (18)]]'' dibangun dari akar digitalnya yaitu angka '''''[[9|sembilan (9)]]''''' dengan mengambil siklus ''[[30|tigapuluh (30)]]'' bilangan sesuai ''[[Programming#struktur|prime hexagon]]''.
+
+; 18 + 43 = 61 = 18th prime
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--- 6' --|-- 12' --|--{18'}--|--{29}---|--{30}---|-- 61 ---|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 |{13}| 17 |{19}| 17 | 12 | 11 | 19 | 18 |{43}|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----- 23 -----|--- 30 --|--------------- 139 --------------|
+```
 
 ====Umum====
 
