@@ -887,6 +887,60 @@ Berikut daftar dari bilangan² prima.
 * ''[[(Download 500kb)|https://github.com/chetabahana/skema/files/4956914/100000_primes.zip]]''.
 
 ====Theory====
+* [[Finding All Primes Below a Given Number in Javascript|https://levelup.gitconnected.com/finding-all-primes-below-a-given-number-in-javascript-4eb9feaf9a3b]]
+
+Selanjutnya akan diuraikan secara detil dimana pada siklusnya akan meregenerasi [[Tree#identifikasi|tunas pohon]] dengan formasi yang sama dengan formasi sistem tanpa batas seperti halnya Sistem-DNA. 
+
+```
+Program
+7:142857
+8:157248
+6:124875
+--
+Bagan
+78: d(15)
+86: d(14)
+67: d(13)
+--
+Diagram
+168: d(15)
+329: d(14)
+289: d(19)
+-----
+Mapping
+618: d(15)
+943: d(16)
+1729: d(19)
+```
+
+[[0#khusus|<img src=https://user-images.githubusercontent.com/36441664/83189806-b2146b80-a15b-11ea-869a-49a568775566.jpg>]]
+
+[[Sorting#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/89246309-13155f80-d635-11ea-9bdb-1ef1ea0456fd.gif width=300>]]
+
+Berikutnya saya akan uraikan referensi dalam bentuk geometri yang digunakan dalam projek ini dimana kita akan realisasikan pola dari sistem seperti telah diuraikan sebelumnya:
+
+[[#|<img width=400 src=https://user-images.githubusercontent.com/36441664/83051919-d5b2b580-a078-11ea-8a60-309815114f00.png>]]
+
+[[#|<img width=400 src=https://user-images.githubusercontent.com/36441664/83336052-e1051b80-a2da-11ea-9bf7-5b7fa85d69cf.png>]]
+
+[[#|<img width=500 src=https://user-images.githubusercontent.com/36441664/83336055-e3677580-a2da-11ea-91d8-40a8ed9042b3.gif>]]
+
+[[https://user-images.githubusercontent.com/36441664/89243299-d2661800-d62d-11ea-9a8a-4b8506573c92.gif]]
+
+[[https://user-images.githubusercontent.com/36441664/89243781-00982780-d62f-11ea-9289-569c30e921b8.gif]]
+
+Pada Juli 2020, 51 bilangan prima Mersenne telah diketahui. Bilangan prima terbesar adalah 2<sup>82.589.933</sup> - 1 merupakan ''[[Perdana Mersenne|https://en.wikipedia.org/wiki/Mersenne_prime]]''.
+
+[[Sizing#Dimensi|<img width=600 src=https://user-images.githubusercontent.com/36441664/89714204-47877380-d9c7-11ea-93a7-e4ef0019d28b.png>]]
+
+[[#|<img width=600 src=https://user-images.githubusercontent.com/36441664/83336080-fb3ef980-a2da-11ea-848e-3953d29e64e4.png>]]
+
+Dengan demikian posisi bilangan² itu membentuk suatu putaran melengkung zigzag seperti helix pada Sistem DNA, bentuk ini dikenal disebut Trefoil (dari trifolium Latin, "tanaman berdaun tiga") adalah bentuk grafik yang terdiri dari garis besar tiga cincin yang tumpang tindih.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/82712410-147bf080-9cb2-11ea-8700-3519343f4404.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
+
+[[https://user-images.githubusercontent.com/36441664/75626773-de702880-5bfc-11ea-8853-dceb0b35edd9.png]]
+
 ====Outline====
 
 [[https://user-images.githubusercontent.com/36441664/83331807-6d571480-a2c2-11ea-9209-aa16ad4679e5.gif]]
@@ -986,60 +1040,6 @@ Di halaman ini sebenarnya sudah diindikasikan, simak kalimatnya:<br><br>
 [[<img src=https://user-images.githubusercontent.com/36441664/88350268-ce5c0f80-cd7c-11ea-9dc6-2e278bb36777.png>|https://user-images.githubusercontent.com/36441664/88350268-ce5c0f80-cd7c-11ea-9dc6-2e278bb36777.png]]
 
 ====Outlook====
-
-* [[Finding All Primes Below a Given Number in Javascript|https://levelup.gitconnected.com/finding-all-primes-below-a-given-number-in-javascript-4eb9feaf9a3b]]
-
-Selanjutnya akan diuraikan secara detil dimana pada siklusnya akan meregenerasi [[Tree#identifikasi|tunas pohon]] dengan formasi yang sama dengan formasi sistem tanpa batas seperti halnya Sistem-DNA. 
-
-```
-Program
-7:142857
-8:157248
-6:124875
---
-Bagan
-78: d(15)
-86: d(14)
-67: d(13)
---
-Diagram
-168: d(15)
-329: d(14)
-289: d(19)
------
-Mapping
-618: d(15)
-943: d(16)
-1729: d(19)
-```
-
-[[0#khusus|<img src=https://user-images.githubusercontent.com/36441664/83189806-b2146b80-a15b-11ea-869a-49a568775566.jpg>]]
-
-[[Sorting#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/89246309-13155f80-d635-11ea-9bdb-1ef1ea0456fd.gif width=300>]]
-
-Berikutnya saya akan uraikan referensi dalam bentuk geometri yang digunakan dalam projek ini dimana kita akan realisasikan pola dari sistem seperti telah diuraikan sebelumnya:
-
-[[#|<img width=400 src=https://user-images.githubusercontent.com/36441664/83051919-d5b2b580-a078-11ea-8a60-309815114f00.png>]]
-
-[[#|<img width=400 src=https://user-images.githubusercontent.com/36441664/83336052-e1051b80-a2da-11ea-9bf7-5b7fa85d69cf.png>]]
-
-[[#|<img width=500 src=https://user-images.githubusercontent.com/36441664/83336055-e3677580-a2da-11ea-91d8-40a8ed9042b3.gif>]]
-
-[[https://user-images.githubusercontent.com/36441664/89243299-d2661800-d62d-11ea-9a8a-4b8506573c92.gif]]
-
-[[https://user-images.githubusercontent.com/36441664/89243781-00982780-d62f-11ea-9289-569c30e921b8.gif]]
-
-Pada Juli 2020, 51 bilangan prima Mersenne telah diketahui. Bilangan prima terbesar adalah 2<sup>82.589.933</sup> - 1 merupakan ''[[Perdana Mersenne|https://en.wikipedia.org/wiki/Mersenne_prime]]''.
-
-[[Sizing#Dimensi|<img width=600 src=https://user-images.githubusercontent.com/36441664/89714204-47877380-d9c7-11ea-93a7-e4ef0019d28b.png>]]
-
-[[#|<img width=600 src=https://user-images.githubusercontent.com/36441664/83336080-fb3ef980-a2da-11ea-848e-3953d29e64e4.png>]]
-
-Dengan demikian posisi bilangan² itu membentuk suatu putaran melengkung zigzag seperti helix pada Sistem DNA, bentuk ini dikenal disebut Trefoil (dari trifolium Latin, "tanaman berdaun tiga") adalah bentuk grafik yang terdiri dari garis besar tiga cincin yang tumpang tindih.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/82712410-147bf080-9cb2-11ea-8700-3519343f4404.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
-
-[[https://user-images.githubusercontent.com/36441664/75626773-de702880-5bfc-11ea-8853-dceb0b35edd9.png]]
 
 ====Scheme====
 
