@@ -125,49 +125,11 @@ Selanjutnya kita akan bahas bagaimana membuktikannya.
 
 ===Form===
 
-* [[Python program to check prime number using object oriented approach|https://www.includehelp.com/python/program-to-check-prime-number-using-object-oriented-approach.aspx]]
+[[https://user-images.githubusercontent.com/36441664/83331807-6d571480-a2c2-11ea-9209-aa16ad4679e5.gif]]
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/72174734-fb625980-340c-11ea-94f1-b77d75267b19.gif width=400>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72667103-cd06fe80-3a4a-11ea-85fe-c75d551fa049.jpg width=600>|https://freemason90xy.wixsite.com/quantume8/single-post/2017/05/10/Untitled]]
 
-```python
-# Define a class for Checking prime number
-class Check :
-    
-    # Constructor
-    def __init__(self,number) :
-        self.num = number
-       
-    # define a method for checking number is prime or not 
-    def isPrime(self) :
-        
-        for i in range(2, int(num ** (1/2)) + 1) :
-            
-            # if any number is divisible by i 
-            # then number is not prime
-            # so return False
-            if num % i == 0 :
-                return False
-        
-        # if number is prime then return True
-        return True
-
-
-# Main code 
-if __name__ == "__main__" :
-    
-    # input number
-    num = 11
-    
-    # make an object of Check class
-    check_prime = Check(num)
-    
-    # method calling
-    print(check_prime.isPrime())
-    
-    num = 14
-    check_prime = Check(num)
-    print(check_prime.isPrime())        
-```
+[[https://user-images.githubusercontent.com/36441664/83331805-6c25e780-a2c2-11ea-9473-cf9e7dcd9c5d.jpg]]
 
 ====Shape====
 
@@ -878,11 +840,49 @@ Berikut daftar dari bilangan² prima.
 
 ====Theory====
 
-[[https://user-images.githubusercontent.com/36441664/83331807-6d571480-a2c2-11ea-9209-aa16ad4679e5.gif]]
+* [[Python program to check prime number using object oriented approach|https://www.includehelp.com/python/program-to-check-prime-number-using-object-oriented-approach.aspx]]
 
-[[https://user-images.githubusercontent.com/36441664/83331805-6c25e780-a2c2-11ea-9473-cf9e7dcd9c5d.jpg]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/72174734-fb625980-340c-11ea-94f1-b77d75267b19.gif width=400>]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72667103-cd06fe80-3a4a-11ea-85fe-c75d551fa049.jpg width=600>|https://freemason90xy.wixsite.com/quantume8/single-post/2017/05/10/Untitled]]
+```python
+# Define a class for Checking prime number
+class Check :
+    
+    # Constructor
+    def __init__(self,number) :
+        self.num = number
+       
+    # define a method for checking number is prime or not 
+    def isPrime(self) :
+        
+        for i in range(2, int(num ** (1/2)) + 1) :
+            
+            # if any number is divisible by i 
+            # then number is not prime
+            # so return False
+            if num % i == 0 :
+                return False
+        
+        # if number is prime then return True
+        return True
+
+
+# Main code 
+if __name__ == "__main__" :
+    
+    # input number
+    num = 11
+    
+    # make an object of Check class
+    check_prime = Check(num)
+    
+    # method calling
+    print(check_prime.isPrime())
+    
+    num = 14
+    check_prime = Check(num)
+    print(check_prime.isPrime())        
+```
 
 
 ====Outline====
