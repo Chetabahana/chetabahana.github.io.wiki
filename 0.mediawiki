@@ -459,7 +459,7 @@ Permutation:
 each index of 7,13,19 has only one faktor
 ```
 
-```
+```json
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3)
@@ -488,13 +488,13 @@ layer|  i    |   f
 -----+-------+------
 ```
 
+; ∑<sub>11</sub>(5,9) = 14
+
 ===Logics===
 
 '''''[[12#Pola|duabelas (12)]]'''''
 
-; ∑<sub>12</sub>(9,60,40) = 109
-
-```
+```json
 layer|  i  |   f
 -----+-----+------
      |  1  | 2x3 -------
@@ -514,7 +514,7 @@ Permutation:
 
 ```
 
-```
+```json
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3)
@@ -543,7 +543,7 @@ layer|  i    |   f
 -----+-------+------
 ```
 
-```
+```json
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) --------› 6x √
@@ -572,7 +572,7 @@ layer|  i    |   f
 -----+-------+------
 ```
 
-```
+```json
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) --------› 6x
@@ -605,7 +605,14 @@ Permutation:
 5^2 + 2^5 = 57
 ```
 
-```
+; ∑<sub>12</sub>(9,60,40) = 109
+
+
+====Umum====
+
+'''''[[13#Pola|tigabelas (13)]]'''''
+
+```json
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) ----------2x--
@@ -637,7 +644,13 @@ Permutation:
 2x + 4x = 6x
 ```
 
-```
+; ∑<sub>13</sub>(60,9) = 69
+
+====Khusus====
+
+'''''[[14#Pola|empatbelas (14)]]'''''
+
+```json
 layer|  i    |   f
 -----+-------+------
      | 1,2:1 | (2,3) --------------
@@ -669,7 +682,12 @@ Permutation:
 28 » d(10) = terminating digits
 ```
 
-```
+; ∑<sub>14</sub> = ∑<sub>12</sub>(9,60,40) = 109
+
+===System===
+
+'''''[[15#Pola|limabelas (15)]]'''''
+
 ```
 layer|  i    |   f
 -----+-------+------
@@ -699,8 +717,32 @@ layer|  i    |   f
 -----+-------+------
 ```
 
-
 [[Method|<img src=https://user-images.githubusercontent.com/36441664/82737443-3bdac800-9d5b-11ea-8e55-ab3322c1abd8.png width=300>]]
+
+
+; ∑<sub>15</sub> = ∑<sub>2</sub>(1,30,40) = 71
+
+====Filosofi====
+
+'''''[[16#Pola|enambelas (16)]]'''''
+
+; ∑<sub>16</sub> = ∑<sub>15</sub>(1,30,40) = 71
+
+====Analogi====
+
+'''''[[17#Pola|tujuhbelas (17)]]'''''
+
+; ∑<sub>17</sub> = ∑<sub>16</sub> = ∑<sub>15</sub>(1,30,40) = 71
+
+===Pattern===
+
+'''''[[18#Pola|delapanbelas (18)]]'''''
+
+; ∑<sub>18</sub> = ∑<sub>17</sub> = ∑<sub>16</sub> = ∑<sub>15</sub>(1,30,40) = 71
+
+====Outlook====
+
+'''''[[19#Pola|sembilanbelas (19)]]'''''
 
 ```
 layer|  i    |   f
@@ -736,49 +778,7 @@ Permutation:
 
 [[Program#struktur|<img src=https://user-images.githubusercontent.com/36441664/74550123-6dd1d680-4f83-11ea-8810-3b8f4f50a9c0.png width=500>]]
 
-; ∑<sub>11</sub>(5,9) = 14
-
-====Umum====
-
-'''''[[13#Pola|tigabelas (13)]]'''''
-
-; ∑<sub>13</sub>(60,9) = 69
-
-====Khusus====
-
-'''''[[14#Pola|empatbelas (14)]]'''''
-
-; ∑<sub>14</sub> = ∑<sub>12</sub>(9,60,40) = 109
-
-===System===
-
-'''''[[15#Pola|limabelas (15)]]'''''
-
 [[https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png]]
-
-; ∑<sub>15</sub> = ∑<sub>2</sub>(1,30,40) = 71
-
-====Filosofi====
-
-'''''[[16#Pola|enambelas (16)]]'''''
-
-; ∑<sub>16</sub> = ∑<sub>15</sub>(1,30,40) = 71
-
-====Analogi====
-
-'''''[[17#Pola|tujuhbelas (17)]]'''''
-
-; ∑<sub>17</sub> = ∑<sub>16</sub> = ∑<sub>15</sub>(1,30,40) = 71
-
-===Pattern===
-
-'''''[[18#Pola|delapanbelas (18)]]'''''
-
-; ∑<sub>18</sub> = ∑<sub>17</sub> = ∑<sub>16</sub> = ∑<sub>15</sub>(1,30,40) = 71
-
-====Outlook====
-
-'''''[[19#Pola|sembilanbelas (19)]]'''''
 
 ; ∑<sub>19</sub>(60,10) = 70
 
