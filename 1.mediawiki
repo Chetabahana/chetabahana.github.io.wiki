@@ -1576,9 +1576,24 @@ Pada halaman ini kita hanya bahas filosofi tiap baris terhadap angka '''''[[2#Po
 
 Disini saya sudah pilih program² untuk diagram dengan titik awal ke akhir di angka 43 dan 46. Titik temu keduanya (2) & (43+46) atau 289. Jadi id diagram pertama adalah id:43.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+|{102}|   1 |   - |   - |   - |   - |   - |  36 | 139
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - |  86 | 286
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |  40 |   1 |   - |   - |  73 | 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - |  47 | 247
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208    90 |  31   208    50 | 943 | {1729}
+```
 
-[[Mapping#relevansi|<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>]]
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
 
 ```json
 layer| 1st |       2nd       |                3rd                |∑(2,3)
@@ -1616,24 +1631,9 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
-Dengan susunan ini kita akan sampai ke formasi objek dari angka 1 sd 114 yang akan berujung di formasi '''''[[Publishing#Implementasi|619]]''''' sebagai representasi '''''[[Skema#Implementasi|Skema Tiga (3) Layar]]''''' dari 6 (enam) angka ''True Prime Pairs''.
+[[Mapping#relevansi|<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>]]
 
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|{102}|   1 |   - |   - |   - |   - |   - |  36 | 139
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  86 | 286
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |  40 |   1 |   - |   - |  73 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  47 | 247
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208    90 |  31   208    50 | 943 | {1729}
-```
+Dengan susunan ini kita akan sampai ke formasi objek dari angka 1 sd 114 yang akan berujung di formasi '''''[[Publishing#Implementasi|619]]''''' sebagai representasi '''''[[Skema#Implementasi|Skema Tiga (3) Layar]]''''' dari 6 (enam) angka ''True Prime Pairs''.
 
 Sekian.<br><br>
 '''SALAM Sukses!'''<br>
