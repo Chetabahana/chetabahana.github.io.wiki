@@ -1222,53 +1222,6 @@ Permutation:
 36 = 2² x 3² = 6 x 6
 ```
 
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|      i   |   f
------+----------+------
-     |    1,2:1 | ({2},3) ------------              -------------
-     +----------+                     |
-     |      3:2 | (7)                 |
-     +----------+------               |
-     |    4,6:3 | (10,11,12) ---      |
-  1  +----------+               |     |
-     |      7:4 | (13)          | 5®  |             5' and 3' = 8'
-     +----------+------         |     |
-     |  8,{9}:5 | (14,15) ------      |
-     +----------+                     |
-     |     10:6 | (19)                |
------+----------+------               | 6®          ------------- } 2 x 8' = 28Δ
-     |     11:7 | (20)                |
-     +----------+                     |
-     |     12:8 | (26) ---------      |
-     +----------+               |     |  
-     |     13:9 | ({27})        | 2®  |            3' and 5' = 8'
-  2  +----------+------         |     |
-     |    14:10 | (28)  --------      |
-     +----------+                     |
-     | 15,18:11 | (29,30,31,32) ------
-     +----------+
-     |    19:12 | (36)            28Δ
------+----------+----------------  | ------       <-------
-     |    20:13 | (38) = 3 & 8 = 2 & 8' + 1 & 8' 
-     +----------+                             |
-     | 21,22:14 | (40,41) ------------        |
-     +----------+                     |       |
-     |    23:15 | (42)                | 6®    8'= 3' and 5'
-  3  +----------+                     |
-     | 24,27:16 | (43,44,45,46) ------
-     +----------+
-     |   28:1{7}| 100 (50) √
-     +----------+
-     |   {2}9:18 | 50 (68) √
------+----------+------                           <-------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
-```
-
 ; ∑<sub>29</sub>(50) = 50
 
 ```json
@@ -1475,6 +1428,55 @@ Permutation:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86853354-88e2e580-c0e0-11ea-92e4-24de95335054.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
 
+Skema ''2 dan 3'' ini akan berlanjut ke repository dari angka '''2 sd 114''' kecuali di angka ''[[9#pola|sembilan (9)]]'' jadi semua ada 112 repository dimana yang 12 adalah repository dari Skema 12.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|      i   |   f
+-----+----------+------
+     |    1,2:1 | ({2},3) ------------              -------------
+     +----------+                     |
+     |      3:2 | (7)                 |
+     +----------+------               |
+     |    4,6:3 | (10,11,12) ---      |
+  1  +----------+               |     |
+     |      7:4 | (13)          | 5®  |             5' and 3' = 8'
+     +----------+------         |     |
+     |  8,{9}:5 | (14,15) ------      |
+     +----------+                     |
+     |     10:6 | (19)                |
+-----+----------+------               | 6®          ------------- } 2 x 8' = 28Δ
+     |     11:7 | (20)                |
+     +----------+                     |
+     |     12:8 | (26) ---------      |
+     +----------+               |     |  
+     |     13:9 | ({27})        | 2®  |            3' and 5' = 8'
+  2  +----------+------         |     |
+     |    14:10 | (28)  --------      |
+     +----------+                     |
+     | 15,18:11 | (29,30,31,32) ------
+     +----------+
+     |    19:12 | (36)            28Δ
+-----+----------+----------------  | ------       <-------
+     |    20:13 | (38) = 3 & 8 = 2 & 8' + 1 & 8' 
+     +----------+                             |
+     | 21,22:14 | (40,41) ------------        |
+     +----------+                     |       |
+     |    23:15 | (42)                | 6®    8'= 3' and 5'
+  3  +----------+                     |
+     | 24,27:16 | (43,44,45,46) ------
+     +----------+
+     |   28:1{7}| 100 (50) √
+     +----------+
+     |   {2}9:18 | 50 (68) √
+-----+----------+------                           <-------
+
+Permutation:
+36 = 2² x 3² = 6 x 6
+```
+
 Berikut ini Tabulasi Vektor dari Layar-2. Skema 139 dari Layar-1 dipetakan di indek 13:9. Output ada di indek 29 yaitu dari angka 100 ke 50 yang merupakan input dari Layar-3:
 
 ; 71 = 1 + (2,3) = 1 + (1+29) + (2+28+(2+8)) = 1 + 30 + 40
@@ -1560,8 +1562,6 @@ Setelah itu kita akan gunakan dalam hubungan antara transformasi angka lima (5) 
 [[Attribute#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/84574574-7fac7480-add1-11ea-9687-2e04b58d3f0a.png>]]
 
 Konsep ini akan saya kembangkan lebih lanjut dimana dia akan mengantarkan kita ke prinsip anti paralel pada Sistem DNA yaitu: '''5‘ dan 3‘''' dengan pasangannya '''3‘ dan 5‘'''.
-
-Skema ''2 dan 3'' ini akan berlanjut ke repository dari angka '''2 sd 114''' kecuali di angka ''[[9#pola|sembilan (9)]]'' jadi semua ada 112 repository dimana yang 12 adalah repository dari Skema 12.
 
 Pada halaman angka ''[[0|nol (0)]]'' dari repository angka satu (1) ini kita sudah bahas skema ''2 dan 3'' dan selanjutnya kita akan bahas skema ''3 dan 4'' di halaman ''[[1#Skema|satu (1)]]''.
 
