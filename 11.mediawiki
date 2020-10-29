@@ -226,29 +226,7 @@ Berikutnya kita akan bahas secara detil bagaimana hal ini bisa terjadi.
 
 * [[The Cell: A Molecular Approach|https://www.ncbi.nlm.nih.gov/books/NBK9940/]]
 
-Sesuai uraian sebelumnya tentang subjek maka untuk maju ke pemrograman disini kita akan alokasikan angka 11.
-
 ```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  | (2,3)
-  1  +-----+
-     |  2  | (7)
------+-----+------
-     |  3  | (10,11,12)  <---- {11'} = 1st case
-  2  +-----+
-     |  4  | (13)
------+-----+------
-     |  5  | (14,15)
-  3  +-----+
-     |  6  | (19)
------+-----+------
-```
-
-```
 id: 12
 
 ---+-----+-----
