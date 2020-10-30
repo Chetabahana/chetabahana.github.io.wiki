@@ -563,18 +563,6 @@ Scheme-139:
 
 '''100 ke 123'''
 
-```json
-id: 12
-
----+-----+-----
- 1 | 1   | 2
----+-----+-----
- 2 | 3   | 101
----+-----+-----
- 3 | 102 | 111
----+-----+----
-```
-
 Sekarang kita amati secara seksama gambar dari animasi Rekombinasi dari Sistem DNA. Dengan cara memilah gambar maka tahap pertama kedua kromosom mengambil posisi seperti ini:
 
 [[https://user-images.githubusercontent.com/36441664/87246384-479f5c80-c477-11ea-9044-a6602bf27a4f.gif]]
@@ -605,11 +593,27 @@ Karena nya masih merupakan ''[[Implementasi#kurva|unsolved case]]''. Maka disini
 
 [[Flowchart#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/85223595-40dc7700-b3ee-11ea-9b7d-a63b5149a06c.png>]]
 
-Ini memperkuat dugaan saya jika posisi Sistem DNA ini adalah posisi bilang² prima namun bukan dalam bentuk linier melainkan seperti fungsi zeta sehingga bentuknya eliptik.
-
-[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png>]]
-
 ====Branching====
+
+```json
+id: 12
+
+---+-----+-----
+ 1 | 1   | 2
+---+-----+-----
+ 2 | 3   | 101
+---+-----+-----
+ 3 | 102 | 111
+---+-----+----
+```
+
+Secara geometris angka tetraktis seratus dua (102) adalah solusi titik singgung antara formasi 139 dari angka tujuh (7) di layar-1 dengan formasi 36 dari angka sembilanbelas (19) di layar-3.
+
+; 102 + 66 - 29 = 168 - 29 = 139
+
+<br>[[Mapping#Ground|<img src=https://user-images.githubusercontent.com/36441664/85226210-96ba1a80-b400-11ea-973f-e4e3fa27e271.jpg width=400>]]
+
+Ini dapat tercapai karena sepuluh (10) node dan tujuh (7) titik sentral hexagonal ''[[Publishing#Operasi|terintegrasi simetris]]'' antara angka 139 dan 248 dimana 48 adalah base pair pada formasi 139.
 
 [[https://user-images.githubusercontent.com/36441664/84945728-cff93e80-b111-11ea-81f7-9cea70c8e6c7.jpg]]
 
@@ -688,6 +692,10 @@ Scheme-139:
 ====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+======
  30 | 139 |*3:4:9 | (40,50) & (50,40) = 7 pairs | 40 + 50 = 90 = d(9) » | 10143
 ```
+
+Ini memperkuat dugaan saya jika posisi Sistem DNA ini adalah posisi bilang² prima namun bukan dalam bentuk linier melainkan seperti fungsi zeta sehingga bentuknya eliptik.
+
+[[Mapping#Layout|<img src=https://user-images.githubusercontent.com/36441664/84094224-841a0b80-aa26-11ea-9013-e5607cb22cc4.png>]]
 
 Untuk itu kita alokasikan repository dengan <b><i>id: 11</i></b> pada akun user dimana kita akan lakukan pembahasan secara detil untuk kasus yang berhubungan dengan kurva eliptik. 
 
