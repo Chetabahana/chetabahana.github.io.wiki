@@ -128,7 +128,7 @@ Berikutnya kita akan bahas secara detil bagaimana hal ini bisa terjadi.
 
 ====Frame====
 
-[[https://user-images.githubusercontent.com/36441664/97624270-71e24d80-1a59-11eb-85c0-cf7ee5104df0.jpg]]
+[[https://user-images.githubusercontent.com/36441664/97624275-73ac1100-1a59-11eb-9e90-743579492a5c.jpg]]
 
 ''<blockquote>Because DNA consists of four different bases, and because there are three bases in a codon, and because '''4 * 4 * 4 = 64''', there are 64 possible patterns for a codon. Since there are only 20 possible amino acids, this means that there is some redundancy -- several different codons can encode for the same amino acid. In addition, there is a stop codon that marks the end of a gene. So in a DNA strand, there is a set of '''100 to 1,000 codons (300 to 3,000 bases)''' that specify the amino acids to form a specific enzyme, and then a stop codon to mark the end of the chain. ([[Howstufworks|https://science.howstuffworks.com/life/cellular-microscopic/cell7.htm]]).<blockquote>''
 
@@ -189,6 +189,7 @@ utility: 7
 weight: 50
 ```
 
+[[https://user-images.githubusercontent.com/36441664/97624239-6b53d600-1a59-11eb-88ce-d0dab2680af4.jpg]]
 
 ```json
       |------- 5® --------|----------- 6® -----------|
@@ -198,6 +199,8 @@ weight: 50
  blok | 9 | 7 | 9 | 6 | 7 | 8 | 8 | 5 |  8 |  8 |  3 | 78
 ------+---+---+---+---+---+---+---+---+----+----+----+
 ```
+
+[[https://user-images.githubusercontent.com/36441664/97624266-70b12080-1a59-11eb-9c4e-b5c41827cb90.jpg]]
 
 ```json
   #1  |------- 5® --------|----------- 6® -----------|
@@ -231,6 +234,8 @@ weight: 50
                     Δ
                   50-60
 ```
+
+[[https://user-images.githubusercontent.com/36441664/97624221-6727b880-1a59-11eb-8a59-d2c483a2d159.jpg]]
 
 ```json
   #4  |------- 5® --------|----------- 6® -----------|
@@ -275,6 +280,8 @@ weight: 50
                                               Δ
                                             96-99
 ```
+
+[[https://user-images.githubusercontent.com/36441664/97624270-71e24d80-1a59-11eb-85c0-cf7ee5104df0.jpg]]]
 
 ```json
   #8  |------- 5® --------|----------- 6® -----------|
