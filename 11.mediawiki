@@ -506,6 +506,8 @@ True Prime Vektors ζ(s):
 
 '''''[[4#Pola|empat (4)]]'''''
 
+; 5 + 6 = 11
+
 [[https://user-images.githubusercontent.com/36441664/97624237-6abb3f80-1a59-11eb-9f77-0e2b9e74e2b3.jpg]]
 
 ''<blockquote>'''Origin of replication in E. coli''': Replication initiates at a unique site on the E. coli chromosome, designated the origin (ori). The first event is the binding of an initiator protein to ori DNA, which leads to partial unwinding of the template. The DNA continues to unwind by the actions of helicase and single-stranded DNA-binding proteins, and RNA primers are synthesized by primase. The two replication forks formed at the origin then move in opposite directions along the circular DNA molecule.</blockquote>''
@@ -525,7 +527,11 @@ True Prime Vektors ζ(s):
 ```
 
 ====Umum====
+
+; ∑<sub>11</sub>(40,30,20) = 90
+
 ====Khusus====
+
 ```json
 True Prime Vektors ζ(s):
 (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
@@ -537,11 +543,11 @@ True Prime Vektors ζ(s):
      |  |             +-----+-----+-----+-----+             |          |      |
      |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12)‹---|---       |      |
      |  |  |          +-----+-----+-----+-----+             |   |      |     ---
-      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
+      --|--|---» 7:{4}|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
         |  |          +-----+-----+-----+-----+                 |      |      |
          --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
 289        |          +-----+-----+-----+-----+-----+                  |      |
- |          --› {10}:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | {6®} |
+ |          -›{10}:{6}| {20}|   5 |  10 |  70 | {90}| 195 (19) --› Φ   | {6®} |
   --------------------+-----+-----+-----+-----+-----+                  |     ---
      67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
      |                +-----+-----+-----+                              |      |
