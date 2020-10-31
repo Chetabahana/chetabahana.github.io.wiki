@@ -219,10 +219,6 @@ weight: 50
 
 ''<blockquote>'''Identification of origins of replication in yeast''': Both plasmids I and II contain a selectable marker gene (LEU 2) that allows transformed cells to grow on medium lacking leucine. Only plasmid II, however, contains an origin of replication (ARS). The transformation of yeasts with plasmid I yields only rare transformants in which the plasmid has integrated into chromosomal DNA. Plasmid II, however, is able to replicate without integration into a yeast chromosome (autonomous replication), so many more transformants result from its introduction into yeast cells.</blockquote>''
 
-[[https://user-images.githubusercontent.com/36441664/97624237-6abb3f80-1a59-11eb-9f77-0e2b9e74e2b3.jpg]]
-
-''<blockquote>'''Origin of replication in E. coli''': Replication initiates at a unique site on the E. coli chromosome, designated the origin (ori). The first event is the binding of an initiator protein to ori DNA, which leads to partial unwinding of the template. The DNA continues to unwind by the actions of helicase and single-stranded DNA-binding proteins, and RNA primers are synthesized by primase. The two replication forks formed at the origin then move in opposite directions along the circular DNA molecule.</blockquote>''
-
 ```json
   #1  |------- 5® --------|----------- 6® -----------|
 ------+---+---+---+---+---+---+---+---+----+----+----+
@@ -363,6 +359,12 @@ empatbelas (14)
 
 '''1 ke 24'''
 
+[[https://user-images.githubusercontent.com/36441664/97624237-6abb3f80-1a59-11eb-9f77-0e2b9e74e2b3.jpg]]
+
+''<blockquote>'''Origin of replication in E. coli''': Replication initiates at a unique site on the E. coli chromosome, designated the origin (ori). The first event is the binding of an initiator protein to ori DNA, which leads to partial unwinding of the template. The DNA continues to unwind by the actions of helicase and single-stranded DNA-binding proteins, and RNA primers are synthesized by primase. The two replication forks formed at the origin then move in opposite directions along the circular DNA molecule.</blockquote>''
+
+====Shape====
+
 ```json
   #1  |   |------- 5® --------|----------- 6® -----------|
 ------+---+---+---+---+---+---+---+---+---+----+----+----+
@@ -373,8 +375,6 @@ empatbelas (14)
             Δ       Δ
             1       24
 ```
-
-====Shape====
 
 ```json
       |--------- 6® ----------|---------- 6® ------------|
