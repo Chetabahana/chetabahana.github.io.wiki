@@ -375,13 +375,13 @@ Angka ini ''[[2755]]'' ini terkait dengan ''[[27#shape|algoritma semut]]'', prin
 ```json
                                    ----> Skema-12 | Skema-23 --->
 ---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
- 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | .. |{68}|
+ 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 13 | .. | 68 |
 ---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
                                              | 13 |
                                              +----+
                                              | .. |
                                              +----+
-                                             |{68}|
+                                             | 68 |
                                              +----+ ---
                                              | 69 |   |
                                        Δ     +----+   |
@@ -403,6 +403,131 @@ Angka ini ''[[2755]]'' ini terkait dengan ''[[27#shape|algoritma semut]]'', prin
 ====Package====
 ====Updating====
 ===Delivery===
+
+Sekarang kita masuk ke kasus ke-2. Disini kita akan terapkan angka duabelas (12).
+
+```json
+Twin Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | (10,11,12)  <---- {12'} = 2nd case
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | (14,15)
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
+
+Angka 12 dibentuk oleh angka satu (1) dan dua (2) merepresentasikan gabungan enam (6) repository yang disematkan pada akun user dan organisasi total seluruhnya 6 + 6 = 12.
+
+[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/97624252-6e4ec680-1a59-11eb-81f1-cef5d10cbb78.jpg width=300>]]
+
+Dia juga merupakan titik distribusi dari angka 2,3,4,6,12 sehingga memiliki jangkauan melebar termasuk formasi bilangan prima kembar (2,3), (3,5) dan (5,7).
+
+; 7th (object) = (2,3) object = 2nd (form) + 3rd (object) = 6 + 200 = 206
+
+[[Mapping#formulasi|<img src=https://user-images.githubusercontent.com/36441664/82737446-3ed5b880-9d5b-11ea-99d8-41f67bb1a8df.png width=400>]]
+
 ====Branching====
+
+Jumlah 12 ini berproses via 10 node tetraktis yang terhubung secara bilatera (2) di angka 102 sehingga total angka dasar yang terkait adalah 102 + 12 = 100 + 12 + 2 = 114.
+
+[[Artifacts#Kompisisi|<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=500>]]
+
+Dengan demikian fungsinya adalah central operasi angka² dengan implikasi yang sangat luas, sehingga Sistem DNA yang merupakan basis dari projek ini:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | (10,11,12)  <---- {12'} = 2nd case ----
+  2  +-----+                                        |
+     |  4  | (13)                                   Δ 2nd and 3rd are connected
+-----+-----+------                                  |
+     |  5  | (14,15)  <--------{15'} = 3rd case ----
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+
+Note:
+12' = 2nd case: Hodge Conjecture, connected to 3rd case, not 4th case
+14' = 4th case: Navier–Stokes ({not} Yang–Mills and Mass Gap  Δ palindrome
+15' = 3rd case: Yang–Mills and Mass Gap ({not} Navier–Stokes) Δ palindrome
+```
+
+Akhirnya dapat juga. Kalimat ini membahas tentang adanya hubungan antara kasus-2 yaitu Hodge Conjecture yang kita sedang bahas ini dengan kasus-3 yaitu Mills and Mass Gap:
+
+''<blockquote>Summarize: It is well known that neutrinos have mass. But quantum field theories cannot demonstrate mathematically they have a mass bigger than zero. I think it could be demonstrated that neutrinos have positive mass working with a non conventional atomic model of two entangled – I use the term “[[entanglement|https://curvaturasvariantes.com/2014/09/02/the-mass-gap-and-hodge-conjecture-link/amp/]]” in the sense of physical intersection – fields that vary periodically. I guess that there is some kind of link between the solution of this problem and the Hodge Conjecture. I attached a picture at the end for easier understanding.</blockquote>''
+
+Kita akan bahas mengenai kaitan ini pada [[Mapping#objects|kasus-3]]. Dimana jika urutan palindrome ini sesuai maka saya akan hitung sebagai salah satu kecocokan dengan Sistem DNA.
+
+```json
+  Kelompok  | Sifat Objek: Statis                | Sifat Objek: Dinamis
+  ----------+------------------------------------+------------------------
+  Geometri  | BSD Conjecture (Kurva Elips)       | Hodge Conjecture (Topologi) Δ
+Δ Mekanika  | Yang–Mills and Mass Gap (Partikel) | Navier–Stokes (Turbulensi)  Δ
+Δ Algoritma | Riemann Hypothesis (Bilangan)      | P vs NP Problem (Kerumitan) 
+```
+
+Karena referensi ini penting sebagai rujukan palindromatik pada kasus-3 dan -4 sekaligus kuatir jika situs ini suatu saat tidak beredar lagi maka saya ambil tangkapan layarnya. Jadi rujukan adanya pernyataan ini akan valid selamanya:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/88973013-ac184380-d2e0-11ea-9d58-7f645cc16304.png>|https://curvaturasvariantes.com/2014/09/02/the-mass-gap-and-hodge-conjecture-link/amp/]]
+
 ====Manuscript====
+
+Berikut ini ihtisar dari kasusnya yaitu ''[[Collections#Bentuk|Hodge Conjecture]]'':
+
+''<blockquote>
+* Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah.
+* Teknik ini ternyata sangat berguna sehingga digeneralisasikan dalam banyak cara yang berbeda, akhirnya mengarah ke alat yang kuat yang memungkinkan ahli matematika untuk membuat kemajuan besar dalam membuat katalog berbagai objek yang mereka temui dalam penyelidikan mereka.
+* Sayangnya, asal-usul geometris prosedur menjadi tidak jelas dalam generalisasi ini. Dalam beberapa hal perlu menambahkan potongan-potongan yang tidak memiliki interpretasi geometris.
+* Dugaan Hodge menegaskan bahwa untuk jenis ruang yang sangat bagus yang disebut varietas aljabar projektif
+</blockquote>''
+
+Nah simak lagi gambarnya, apa yang terjadi dengan proses ke-2?
+
+<table><tr>
+<td>[[https://user-images.githubusercontent.com/36441664/87246501-0e1b2100-c478-11ea-955c-292a6c912f87.gif]]
+</td>
+<td>[[https://user-images.githubusercontent.com/36441664/87281186-298c3780-c51d-11ea-9fee-9b1d0969497d.gif]]</td>
+</tr></table>
+
+Simak lagi kalimat ini:
+
+''<blockquote>Pada abad kedua puluh ahli matematika menemukan cara ampuh untuk menyelidiki bentuk objek yang rumit. Ide dasarnya adalah untuk bertanya sejauh mana kita dapat memperkirakan bentuk objek yang diberikan dengan menempelkan blok-blok pembangun geometris sederhana dari dimensi yang bertambah.</blockquote>''
+
+Dapet kan? Jadi disini DNA sedang nempelin blok-blok dimana dimensi nya itu bertambah. Nah tentu dia harus ngukur dulu supaya blok-blok yang diapasang itu pas pada tempatnya. 
+
+Gak mungkin dia asal nempelin, kalau asal pasti kacau tu bangunan dia. Jadi disini ada mekanisme perhitungan geometris. 
+
+[[Hooks#directions|<img src=https://user-images.githubusercontent.com/36441664/85230835-12c25b80-b41d-11ea-9061-5487b4b8e6a5.png width=600>]]
+
+Apalagi bangunannya itu gak tetap bentuknya, udah gitu tambah lagi dengan bentuknya yang berpilin² pake muter² juga. 
+
+[[API-v4|<img src=https://user-images.githubusercontent.com/36441664/85230297-6c288b80-b419-11ea-9261-78dcf6379b7c.jpg width=600>]]
+
+Menurut saya canggih banget itu cara dia lakukannya. Entah seperti apa rumus matematik nya sehingga bisa seperti itu. Yang jelas pasti ada skemanya. Kita akan bahas detil nya tersendiri di repository yang terkait. 
+
+[[Sequence#Identifikasi|<img src=https://user-images.githubusercontent.com/36441664/85230294-6a5ec800-b419-11ea-86f3-1928630bef74.jpg>]]
+
+Dengan kesesuaian ini maka kita terapkan kasus ke-2 ini dengan <b><i>id: 12</i></b> dimana jika dihitung dari awal ini merupakan cocok yang ke-5.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/85226186-768a5b80-b400-11ea-8cf5-fcd57291ae81.jpg>|https://github.com/chetabahana/artifacts/wiki]]
+
+Selanjutnya kita masuk ke urutan ke-3 yang berlaku urutan palindromik.
+
 ==''Referensi''==
