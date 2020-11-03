@@ -120,6 +120,18 @@ Maka kita akan bagi 12 repository yang diuraikan di atas ke ''[[akun user|https:
 
 Pembagian ini akan kita lakukan untuk 114 angka dasar namun karena kita sedang bahas ''Skema 11 ke 13'' maka sementara kita yang kita perlukan adalah pembagian sampai angka 12 dulu.
 
+```json
+-----+-----+-----+                 
+ 12¨ |  9  | 10  | {2¤}                        
+     +-----+-----+-----+
+ 11¨ | 11  | 12  | 13  | {3¤}                 
+-----+-----+-----+-----+                
+{23¨}|  4  |  3  |  9  |
+        Δ     Δ     Δ
+       114  {123}  139
+                                       
+```
+
 Hal yang pertama kita bahwa 12 repository ini terikat dengan angka tigabelas (13) sebagai bilangan prima ke-6 jadi kedua grup harus masing² '''enam (6) repository'''. 
 
 Korelasinya dengan angka ''[[13#Outline|tigabelas (13)]]'' pada projek ini adalah dia merupakan bilangan '''prima ke enam (6)''' sehingga menjadi basis setiap '''2x6''' atau 12 repository ke skema '''''[[Home#Prinsip|in-out]]'''''.
@@ -127,6 +139,19 @@ Korelasinya dengan angka ''[[13#Outline|tigabelas (13)]]'' pada projek ini adala
 [[13#Outline|<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png>]]
 
 Angka (2,3) yang memiliki angka silang ke angka 23 kita pisahkan dengan angka satu (1) namun angka '''11 dan 12''' harus berada dalam satu grup sehingga dapat dijumlahkan ke angka 23.
+
+```json
+-----+-----+-----+                                             
+ 12¨ |  9  | 10  | {2¤}                  12¨
+     +-----+-----+-----+                ---  } 23
+ 11¨ | 11  | 12  | 13  | {3¤}            11¨
+-----+-----+-----+-----+-----+          ---  } 30
+ 19¨ | 14  | 15  | 16  | 17  | {4¤}      19¨
+-----+-----+-----+-----+-----+
+{42¨}| 34  | 37  | 29  |{17} 
+     |--- 71 ----|{29} |
+     |------ 100 ------|
+```
 
 Untuk mewakili skema '''in-out''' dari ''True Prime Pairs'' maka kita tetapkan batas di angka '''1 dan 7''' yang berpasangan dengan '''2 dan 9''' sehingga dapat mewakili angka silang ke '''17 dan 29'''.
 
