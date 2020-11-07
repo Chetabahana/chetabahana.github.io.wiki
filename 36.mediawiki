@@ -144,6 +144,24 @@ Berikut ini Tabulasi Vektor dari Layar-2. Skema 139 dari Layar-1 dipetakan di in
 [[29#Pola|<img src=https://user-images.githubusercontent.com/36441664/74592489-91188680-5054-11ea-9ca2-20de2d3c14ad.png>]]
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36 » 6®
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36 » 6'®
+     |  6  | 19
+-----+-----+---------
+
 True Prime Vektors ζ(s):
 (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
