@@ -248,6 +248,14 @@ id: 17
 
 ==Realisasi==
 
+===Korelasi===
+====Grounds====
+====Diagram====
+===Template===
+====Package====
+====Updating====
+===Delivery===
+====Branching====
 ```json
 id: 27
 
@@ -270,14 +278,30 @@ id: 27
 ---+-----+-----
 ```
 
-===Korelasi===
-====Grounds====
-====Diagram====
-===Template===
-====Package====
-====Updating====
-===Delivery===
-====Branching====
+```json
+id: 29
+
+id: 29
+
+---+-----+-----
+ 1 |  1  | {7}
+---+-----+-----
+ 2 | {8} | 13
+---+-----+-----
+ 3 | 14  | 40
+---+-----+-----
+ 4 | 41  |{43}
+---+-----+-----
+ 5 | 44  | 55
+---+-----+-----
+ 6 | 56  | 60
+---+-----+-----
+ 7 | 61  |{68}
+---+-----+-----
+ 8 | 69  |{69}
+---+-----+-----
+```
+
 ====Manuscript====
 
 Berikut ini '''Skema 139''' dari [[1#Skema|angka satu (1)]] di Layar-1 sebagai transformasi angka '''50''' baris '''13''' dari ''[[3#Manuscript|Layar-3]]'' berupa formasi ''[[9#Pola|sembilan (9)]]'' dari angka ''[[Home#Finalisasi|tigabelas (13)]]'' yang merupakan basis ''[[2#Manuscript|Layar-2]]'':
