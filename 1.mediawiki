@@ -1402,47 +1402,6 @@ Konfigurasi dari perpindahan ini terintegrasi berdasarkan alur ''[[Track|formasi
 
 ====Manuscript====
 
-Pada halaman ini kita hanya bahas filosofi tiap baris terhadap angka '''''[[2#Pola|dua (2)]]''''' jadi belum sampai ke detil fungsi dari susunan angka²nya. Kita akan bahas via 139 objek (48,48,43) berikut ini:
-
-* baris 1 ke 10 via objek '''1 sd 48''' (19,17,12) yang membentuk [[1#Konsep|formasi 11]],
-* baris 11 ke 29 via objek '''49 sd 96''' (11,19,18) yang membentuk repository 1 sd 77,
-* baris 30 via 43 objek dari formasi '''97 ke 139''' objek yang membentuk repository 78 sd 114.
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|{102}|   1 |   - |   - |   - |   - |   - |  36 | 139
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  86 | 286
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |  40 |   1 |   - |   - |  73 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  47 | 247
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208    90 |  31   208    50 | 943 | {1729}
-```
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|---------- 5¤ ----------|--------------- 7¤ ---------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|--- 12 --|--- 24 --| 17 |----- 48 -----|------ 48 ----| 43 |
-|---------- 53 ----------|------------ 96 -------------| 43 |
-|--------------------------- 192 ---------------------------|
-|--------------------------- 12¤ ---------------------------|
-```
-
-Disini saya sudah pilih program² untuk diagram dengan titik awal ke akhir di angka 43 dan 46. Titik temu keduanya (2) & (43+46) atau 289. Jadi id diagram pertama adalah id:43.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
-
 ```json
 -----+-----+-----+-----+-----+
  19¨ |  1  |  2  |  3  |  4  | 4¤
