@@ -45,8 +45,6 @@ layer|  i  |   f
 -----+-----+---------
 ```
 
-===Pola===
-
 ```json
 True Prime Pairs:
 (5,7), (11,13), (17,19)
@@ -128,7 +126,15 @@ Permutation:
 10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
 ```
 
-====Basis====
+Kelompok pertama berujung pada angka '''19''' maka bisa kita pastikan bahwa kelompok kedua akan berujung pada angka '''43'''. Detil dan chart nya bisa Anda ikuti pada halaman ''[[Home#Bagan|pembukaan]]''
+
+[[Home#Bagan|<img src=https://user-images.githubusercontent.com/36441664/84390440-cbb8b700-ac21-11ea-8af2-17e339c06779.jpg>]]
+
+Dengan demikian jika kita teruskan dengan kelompok ketiga maka angkanya akan berujung di angka '''71'''. Namun kita akan fokus terhadap kelompok kedua ini terlebih dahulu.
+
+Berikutnya kita akan hitung berapa nilai angka pada masing² kotak lainnya.
+
+===Pola===
 
 ; 100 - 43 + 100 - 43 = 114
 
@@ -211,7 +217,7 @@ id: 5
       |-------- 5® -------|-------------- 7® ------------|
 ```
 
-====Frame====
+====Basis====
 
 ```json
 id: 6
@@ -257,7 +263,6 @@ Pada halaman ini kita hanya bahas filosofi tiap baris terhadap angka '''''[[2#Po
 ```
 
 ; 12/2=6 12/4=3 12/4=3 12/3=4 12/4=3
-
 
 ```json
 True Prime Pairs:
@@ -317,7 +322,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |-- {12¨} --|
 ```
 
-===Form===
+====Frame====
 
 ```json
 id: 7
@@ -410,7 +415,7 @@ True Prime Vektors ζ(s):
 ----------------------+-----+                                                ---
 ```
 
-====Shape====
+===Form===
 
 ```json
 id: 9
@@ -570,7 +575,7 @@ True Prime Vektors ζ(s):
 ----------------------+-----+                                                ---
 ```
 
-====Profile====
+====Shape====
 
 ```json
 id: 13
@@ -726,7 +731,7 @@ True Prime Vektors ζ(s):
 ----------------------+-----+                                                ---
 ```
 
-===Node===
+====Profile====
 
 ```json
 id: 17
@@ -831,6 +836,48 @@ True Prime Vektors ζ(s):
 168        |          +-----+                                                 |
 |         102 -› 29:18|  50 | {50}(68) ---------> Δ                           |
 ----------------------+-----+                                                ---
+```
+
+===Node===
+
+```json
+id: 19
+
+```
+
+```json
+id: 20
+
+```
+
+```json
+id: 21
+
+```
+
+```json
+id: 22
+
+```
+
+```json
+id: 23
+
+```
+
+```json
+id: 24
+
+```
+
+```json
+id: 25
+
+```
+
+```json
+id: 26
+
 ```
 
 ====Theory====
