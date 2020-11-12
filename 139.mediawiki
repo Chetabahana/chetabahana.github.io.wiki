@@ -1215,19 +1215,6 @@ Dengan membandingkan gambar di atas dengan gambar berikut Anda bisa lihat korela
 
 ''<blockquote>'''Model of the E. coli replication fork''': Helicase, primase, and two molecules of DNA polymerase III carry out coordinated synthesis of both the leading and lagging strands of DNA. The lagging strand template is folded so that the polymerase responsible for lagging strand synthesis moves in the same direction as overall movement of the fork. Topoisomerase acts as a swivel ahead of the fork, and DNA polymerase I and ligase remove RNA primers and join Okazaki fragments behind the fork.</blockquote>''
 
-Dengan demikian skema besar yang ingin dia capai adalah skema ke bentuk semula dari ''True Prime Pairs'' via transformasi dari angka enam (6) ke satu (1) dan sembilan (9).
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|----------- 5 ----------|---------------- 7 ---------------|~11~|~13~|~17~|~19~|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+          
-|------------- 6' ------------| 1' |-------------------- 9' --------------------|
-```
-
 ===Logics===
 
 ```json
@@ -1244,19 +1231,6 @@ id: 31
 ---+-----+-----
 
 34th prime = 139
-```
-
-Dengan kumpulan algoritma² yang saya kemukakan di atas saya sampai pada kesimpulan bahwa skema dari angka 139 ini terdistribusi via tiga (3) angka² yang membentuknya yaitu: 1, 3, dan 9:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|------------- 6 -------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-                         |----------- 1' ---------| 3' | 9' |    
 ```
 
 ```json
@@ -1278,6 +1252,34 @@ id: 32
 ; 2+3+5 + 8+12 + 17+23 + 30 = 10 + 20 + 40 + 30 = 100
 
 [[100#khusus|<img src=https://user-images.githubusercontent.com/36441664/74990717-97549b80-5476-11ea-82d1-2d03f37fa695.png width=400>]]
+
+Dengan kumpulan algoritma² yang saya kemukakan di atas saya sampai pada kesimpulan bahwa skema dari angka 139 ini terdistribusi via tiga (3) angka² yang membentuknya yaitu: 1, 3, dan 9:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|------------- 6 -------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |----------- 1' ---------| 3' | 9' |    
+```
+
+Dengan demikian skema besar yang ingin dia capai adalah skema ke bentuk semula dari ''True Prime Pairs'' via transformasi dari angka enam (6) ke satu (1) dan sembilan (9).
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|----------- 5 ----------|---------------- 7 ---------------|~11~|~13~|~17~|~19~|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | x3 | x4 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+          
+|------------- 6' ------------| 1' |-------------------- 9' --------------------|
+```
+
+[[1#Prinsip|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
 
 ====Umum====
 
