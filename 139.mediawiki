@@ -911,24 +911,26 @@ id: 27
 ; 78 = 39 x 2
 
 ```json
-id: 29
+id: 28
 
 ---+-----+-----
- 1 |  1  | {7}
+ 1 | 1   | 6
 ---+-----+-----
- 2 | {8} | 13
+ 2 | 7   | 13
 ---+-----+-----
- 3 | 14  | 40
+ 3 | 14  | 21
 ---+-----+-----
- 4 | 41  |{43}
+ 4 | 22  | 28
 ---+-----+-----
- 5 | 44  | 55
+ 5 | 29  | 42
 ---+-----+-----
- 6 | 56  | 60
+ 6 | 43  | 60
 ---+-----+-----
- 7 | 61  |{68}
+ 7 | 61  | 75
 ---+-----+-----
- 8 | 69  |{69}
+ 8 | 76  | 82
+---+-----+-----
+ 9 | 83  | 88
 ---+-----+-----
 ```
 
@@ -961,6 +963,30 @@ Dengan membandingkan gambar di atas dengan gambar berikut Anda bisa lihat korela
 ''<blockquote>'''Model of the E. coli replication fork''': Helicase, primase, and two molecules of DNA polymerase III carry out coordinated synthesis of both the leading and lagging strands of DNA. The lagging strand template is folded so that the polymerase responsible for lagging strand synthesis moves in the same direction as overall movement of the fork. Topoisomerase acts as a swivel ahead of the fork, and DNA polymerase I and ligase remove RNA primers and join Okazaki fragments behind the fork.</blockquote>''
 
 ==Konsep==
+
+; 78 = 39 x 2
+
+```json
+id: 29
+
+---+-----+-----
+ 1 |  1  | {7}
+---+-----+-----
+ 2 | {8} | 13
+---+-----+-----
+ 3 | 14  | 40
+---+-----+-----
+ 4 | 41  |{43}
+---+-----+-----
+ 5 | 44  | 55
+---+-----+-----
+ 6 | 56  | 60
+---+-----+-----
+ 7 | 61  |{68}
+---+-----+-----
+ 8 | 69  |{69}
+---+-----+-----
+```
 
 ; 40 + 60 = 100
 
