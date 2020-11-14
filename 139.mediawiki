@@ -1168,6 +1168,22 @@ id: 31
 34th prime = 139
 ```
 
+```json
+id: 32
+
+---+-----+-----
+ 1 |  1  | 6
+---+-----+-----
+ 2 |  7  | 14
+---+-----+-----
+ 3 | 15  |{22}
+---+-----+-----
+ 4 |{23} | 27
+---+-----+-----
+ 5 | 28  |{30}
+---+-----+-----
+```
+
 [[https://user-images.githubusercontent.com/36441664/97624252-6e4ec680-1a59-11eb-81f1-cef5d10cbb78.jpg]]
 
 ''<blockquote>'''Action of helicases and single-stranded DNA-binding proteins''': Helicases unwind the two strands of parental DNA ahead of the replication fork. The unwound DNA strands are then stabilized by single-stranded DNA-binding proteins so that they can serve as templates for new DNA synthesis</blockquote>''
@@ -1253,22 +1269,6 @@ Nah dari susunan (30,30,5) ini ketemu korelasi angka '''65''' dengan formasi '''
 [[13#Manuscript|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
 
 ====Umum====
-
-```json
-id: 32
-
----+-----+-----
- 1 |  1  | 6
----+-----+-----
- 2 |  7  | 14
----+-----+-----
- 3 | 15  |{22}
----+-----+-----
- 4 |{23} | 27
----+-----+-----
- 5 | 28  |{30}
----+-----+-----
-```
 
 ```json
 id: 33
@@ -3087,7 +3087,7 @@ Pada halaman ini kita hanya bahas filosofi tiap baris terhadap Skema-139. Detil 
 
 ; (9+11) x 10 objek + (18+25) x 2 objek = 20x10 + 43x2 = 200 + 86 = 286 objek
 
-* Baris 9 sd 17 (total '''9 baris''') yaitu sel 37 sd 78 (total 42 sel) via 9 id: [[139#Pattern|33 sd 41]],
+* Baris 9 sd 17 (total '''9 baris''') yaitu sel 37 sd 78 (total 42 sel) via 9 id: [[139#Umum|33 sd 41]],
 * Baris 1 sd 20 (delta '''11 baris''') yaitu sel 1 sd 96 (delta 54 sel) via 11 id: [[139#Realisasi|42 sd 52]],
 * Baris 21 sd 24 (total 4 baris) yaitu sel 97 sd 114 (total '''18 sel''') via 18 id: [[139#Grounds|97 sd 114]],
 * Baris 21 sd 29 (delta 5 baris) yaitu sel 97 sd 139 (delta '''25 sel''') via 25 id: [[139#Korelasi|Φ77 sd Φ53]].
