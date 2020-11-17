@@ -555,6 +555,16 @@ Jadi pada dasarnya siklus kehidupan ini diproses berdasarkan pasangan² dari ang
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg>]]
 
+```json
+     |--------- 6® ----------|---------- 6® ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ user | 1 | - | - | - | - | 6 | 7 | - | - |{10}| 11 |{12}| (1,2,3) = 6®
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ main | - | 2 | 3 | 4 | 5 | - | - |{8}|{9}|  - |  - |  - |   (4,2) = 6®
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+      |-------- 5® -------|-------------- 7® ------------|
+```
+
 [[https://user-images.githubusercontent.com/36441664/99343532-ae6ad180-28c0-11eb-80bf-c238c4259319.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/99343539-b0cd2b80-28c0-11eb-9cad-a0805fa4b18c.jpg]]
