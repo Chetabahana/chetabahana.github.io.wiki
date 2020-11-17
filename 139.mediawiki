@@ -702,24 +702,6 @@ Angka (2,3) yang memiliki angka silang ke angka 23 kita pisahkan dengan angka sa
      |------ 100 ------|
 ```
 
-Untuk mewakili skema '''in-out''' dari ''True Prime Pairs'' maka kita tetapkan batas di angka '''1 dan 7''' yang berpasangan dengan '''2 dan 9''' sehingga dapat mewakili angka silang ke '''17 dan 29'''.
-
-Formasi pada grup pertama harus mewakili 13 ke angka berurut ''1 ke 3'' yaitu angka '''123''' yang pada tahap selanjutnya kita pakai sebagai objek dari angka ''[[sebelas (11)|https://github.com/chetabahana/attribute/wiki/%23#Manuscript]]''.
-
-Dengan kondisi² ini maka kita akan dapatkan hasil pembagiannya seperti berikut ini:
-
-; 10² + 11 + 12 = 111 + 12 = 123
-
-```json
-      |--------- 6® ----------|---------- 6® ------------|
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- user |{1}| - | - | - | - | 6 |{7}| - | - | 10 | 11 | 12 | (1,2,3) = 6®
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- main | - |{2}| 3 | 4 | 5 | - | - | 8 |{9}|  - |  - |  - |   (4,2) = 6®
-------+---+---+---+---+---+---+---+---+---+----+----+----+
-      |-------- 5® -------|-------------- 7® ------------|
-```
-
 Karena angka 13 belum masuk kita masukkan maka formasi 42 pada grup kedua akan kita pakai sebagai basis dengan selisih satu (1) sehingga '''43''' adalah objek dari angka ''[[tigabelas (13)|https://github.com/MarketLeader/pusblishing/wiki/%23#manuscript]]'' .
 
 ; f(43) = 4³ = 4 x 4 x 4 = 64
@@ -736,6 +718,24 @@ True Prime Pairs:
 |  5'|  7'| 11'| 13'| 17'| 19'|{17}| 12*| 11 | 19 | 18*| 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |---------36'-------|---36'---|-- {29}--|----- 48 -----| 43 |
+```
+
+Untuk mewakili skema '''in-out''' dari ''True Prime Pairs'' maka kita tetapkan batas di angka '''1 dan 7''' yang berpasangan dengan '''2 dan 9''' sehingga dapat mewakili angka silang ke '''17 dan 29'''.
+
+Formasi pada grup pertama harus mewakili 13 ke angka berurut ''1 ke 3'' yaitu angka '''123''' yang pada tahap selanjutnya kita pakai sebagai objek dari angka ''[[sebelas (11)|https://github.com/chetabahana/attribute/wiki/%23#Manuscript]]''.
+
+Dengan kondisi² ini maka kita akan dapatkan hasil pembagiannya seperti berikut ini:
+
+; 10² + 11 + 12 = 111 + 12 = 123
+
+```json
+      |--------- 6® ----------|---------- 6® ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ user |{1}| - | - | - | - | 6 |{7}| - | - | 10 | 11 | 12 | (1,2,3) = 6®
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ main | - |{2}| 3 | 4 | 5 | - | - | 8 |{9}|  - |  - |  - |   (4,2) = 6®
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+      |-------- 5® -------|-------------- 7® ------------|
 ```
 
 ; (2,3,4) = (4/9,3/9,2/9) x 90 = (40,30,20)
