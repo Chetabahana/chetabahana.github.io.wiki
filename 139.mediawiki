@@ -501,32 +501,6 @@ id: 10
 ---+-----+-----
 ```
 
-[[https://user-images.githubusercontent.com/36441664/99343532-ae6ad180-28c0-11eb-80bf-c238c4259319.jpg]]
-
-[[https://user-images.githubusercontent.com/36441664/99343539-b0cd2b80-28c0-11eb-9cad-a0805fa4b18c.jpg]]
-
-[[https://user-images.githubusercontent.com/36441664/99343541-b165c200-28c0-11eb-89e0-13274c4a4dbb.jpg]]
-
-; 43 + 47 = 90
-
-```json
-     |--------- 6® ----------|---------- 6® ------------|
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- user | 1 | - | - | - | - | 6 |{7}| - | - |{10}| 11 |{12}| (1,2,3) = 6®
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- main | - | 2 | 3 |{4}| 5 | - | - |{8}|{9}|  - |  - |  - |   (4,2) = 6®
-------+---+---+---+---+---+---+---+---+---+----+----+----+
-      |-------- 5® -------|-------------- 7® ------------|
-```
-
-; 167 - 71 = 96
-
-[[https://user-images.githubusercontent.com/36441664/83151272-904cc180-a126-11ea-8324-18078219b651.jpg]]
-
-[[https://user-images.githubusercontent.com/36441664/99338468-d9e8be80-28b6-11eb-91d3-feab591b50d1.jpg]]
-
-===Form===
-
 ; 123 + 111 = 12
 
 ```json
@@ -551,43 +525,29 @@ id: 11
 ---+-----+-----
 ```
 
-; β(11) = 10 + 10 = 20
+[[https://user-images.githubusercontent.com/36441664/99343532-ae6ad180-28c0-11eb-80bf-c238c4259319.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/99343539-b0cd2b80-28c0-11eb-9cad-a0805fa4b18c.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/99343541-b165c200-28c0-11eb-89e0-13274c4a4dbb.jpg]]
+
+; 43 + 47 = 90
 
 ```json
-id: 12
-
----+-----+-----
- 1 | {1} | {2}
----+-----+-----
- 2 |  3  | 101
----+-----+-----
- 3 |{102}| 111
----+-----+-----
+     |--------- 6® ----------|---------- 6® ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ user | 1 | - | - | - | - | 6 |{7}| - | - |{10}| 11 |{12}| (1,2,3) = 6®
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ main | - | 2 | 3 |{4}| 5 | - | - |{8}|{9}|  - |  - |  - |   (4,2) = 6®
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+      |-------- 5® -------|-------------- 7® ------------|
 ```
 
-; 30 + 13 = 43
+; 167 - 71 = 96
 
-```json
-id: 13
+[[https://user-images.githubusercontent.com/36441664/83151272-904cc180-a126-11ea-8324-18078219b651.jpg]]
 
----+-----+-----
- 1 | 1   | 18
----+-----+-----
- 2 | 19  | 29
----+-----+-----
- 3 | {30}|{43}
----+-----+-----
-```
-
-[[11#Pola|<img src=https://user-images.githubusercontent.com/36441664/77167537-ce0ae980-6ae8-11ea-869d-b4164b511755.jpg width=200>]]
-
-Jadi pada dasarnya siklus kehidupan ini diproses berdasarkan pasangan² dari angka 0 ke 9 yang pada siklusnya diteruskan secara simetris dari ''5 dan 7'' ke '''12 ''' dengan munculnya angka enam (6). 
-
-; 6 x 12 = 48 x 2 = 96
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg>]]
-
-[[https://user-images.githubusercontent.com/36441664/99338463-d8b79180-28b6-11eb-90c4-bd0db2cdf19a.jpg]]
+[[https://user-images.githubusercontent.com/36441664/99338468-d9e8be80-28b6-11eb-91d3-feab591b50d1.jpg]]
 
 Disini sebelas (11) berada persis pada dirinya sendiri sehingga dia tidak melakukan perpindahan layar melainkan memindah angka 12 ke formasi yang kita tuju yaitu ''[[139#Pola|dobel helix: 1 dan 2]]''.
 
@@ -632,7 +592,47 @@ Nah dari polar ''13 ke 12'' dan ''12 ke 18'' maka ketemu korelasi β(30,30,5) de
 
 [[13#Manuscript|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
 
-<br>Sampai disini kita sudah bahas tentang polar ''13 ke 12'' berikutnya kita akan masuk polar ''12 ke 18'' dimana kita akan terapkan pembagian vektor ini dalam skema ''[[139#Skema|True Prime Pairs]]''.
+===Form===
+
+; β(11) = 10 + 10 = 20
+
+```json
+id: 12
+
+---+-----+-----
+ 1 | {1} | {2}
+---+-----+-----
+ 2 |  3  | 101
+---+-----+-----
+ 3 |{102}| 111
+---+-----+-----
+```
+
+; 30 + 13 = 43
+
+```json
+id: 13
+
+---+-----+-----
+ 1 | 1   | 18
+---+-----+-----
+ 2 | 19  | 29
+---+-----+-----
+ 3 | {30}|{43}
+---+-----+-----
+```
+
+[[11#Pola|<img src=https://user-images.githubusercontent.com/36441664/77167537-ce0ae980-6ae8-11ea-869d-b4164b511755.jpg width=200>]]
+
+Jadi pada dasarnya siklus kehidupan ini diproses berdasarkan pasangan² dari angka 0 ke 9 yang pada siklusnya diteruskan secara simetris dari ''5 dan 7'' ke '''12 ''' dengan munculnya angka enam (6). 
+
+; 6 x 12 = 48 x 2 = 96
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/83518525-bd251e00-a504-11ea-8cad-6428cb69bf28.jpg>]]
+
+[[https://user-images.githubusercontent.com/36441664/99338463-d8b79180-28b6-11eb-90c4-bd0db2cdf19a.jpg]]
+
+Sampai disini kita sudah bahas tentang polar ''13 ke 12'' berikutnya kita akan masuk polar ''12 ke 18'' dimana kita akan terapkan pembagian vektor ini dalam skema ''[[139#Skema|True Prime Pairs]]''.
 
 ====Shape====
 
