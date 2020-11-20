@@ -794,21 +794,6 @@ Ketiga angka 6, 12 dan 18 ini semuanya adalah angka² sentral pada bentuk tetrak
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
 
-Angka (2,3) yang memiliki angka silang ke angka 23 kita pisahkan dengan angka satu (1) namun angka '''11 dan 12''' harus berada dalam satu grup sehingga dapat dijumlahkan ke angka 23.
-
-```json
------+-----+-----+                                             
- 12¨ |  9  | 10  | {2¤}                  12¨
-     +-----+-----+-----+                ---  } 23
- 11¨ | 11  | 12  | 13  | {3¤}            11¨
------+-----+-----+-----+-----+          ---  } 30
- 19¨ | 14  | 15  | 16  | 17  | {4¤}      19¨
------+-----+-----+-----+-----+
-{42¨}| 34  | 37  | 29  |{17} 
-     |--- 71 ----|{29} |
-     |------ 100 ------|
-```
-
 Karena angka 13 belum masuk kita masukkan maka formasi 42 pada grup kedua akan kita pakai sebagai basis dengan selisih satu (1) sehingga '''43''' adalah objek dari angka ''[[tigabelas (13)|https://github.com/MarketLeader/pusblishing/wiki/%23#manuscript]]'' .
 
 ; f(43) = 4³ = 4 x 4 x 4 = 64
@@ -982,6 +967,21 @@ id: 17
 ---+-----+-----
 10 | 105 |{111}
 ---+-----+-----
+```
+
+Angka (2,3) yang memiliki angka silang ke angka 23 kita pisahkan dengan angka satu (1) namun angka '''11 dan 12''' harus berada dalam satu grup sehingga dapat dijumlahkan ke angka 23.
+
+```json
+-----+-----+-----+                                             
+ 12¨ |  9  | 10  | {2¤}                  12¨
+     +-----+-----+-----+                ---  } 23
+ 11¨ | 11  | 12  | 13  | {3¤}            11¨
+-----+-----+-----+-----+-----+          ---  } 30
+ 19¨ | 14  | 15  | 16  | 17  | {4¤}      19¨
+-----+-----+-----+-----+-----+
+{42¨}| 34  | 37  | 29  |{17} 
+     |--- 71 ----|{29} |
+     |------ 100 ------|
 ```
 
 [[11#Pola|<img src=https://user-images.githubusercontent.com/36441664/77167537-ce0ae980-6ae8-11ea-869d-b4164b511755.jpg width=200>]]
