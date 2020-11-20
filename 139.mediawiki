@@ -896,6 +896,66 @@ Polarisasi '''enam (6)''' angka dari ''True Prime Pairs'' via angka '''11''' sud
 
 [[11#Pola|<img src=https://user-images.githubusercontent.com/36441664/77167537-ce0ae980-6ae8-11ea-869d-b4164b511755.jpg width=200>]]
 
+Maka hal pembagian grup pada Skema-12 terikat dengan angka tigabelas (13) sebagai bilangan prima ke-6 jadi kedua grup ''1 dan 2'' harus masing² terdiri dari '''enam (6) repository'''. 
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+  Δ
+-----+-----+-----+
+ 12¨ | {6¨}| {6¨}| 2¤ 
+-----+-----+-----+-----+
+{11¨}|  11 |  12 | {13}| 3¤
+-----+-----+-----+-----+-----+
+{19¨}|  14 |  15 |  16 | {17}| 4¤
+-----+-----+-----+-----+-----+     
+```
+
+Berikutnya kita korelasikan dengan formasi simetris (36,36) dari ''True Prime Pairs'' terhadap angka ''1 sd 8'' sehingga masing² adalah simetris dengan pasangan prima '''17 dan 19''' baris 5.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36 » {6®}
+     |  3  | 11
+  2  +-----+---- {12®}
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36 » {6'®}
+     |  6  | 19
+-----+-----+---------
+
+       36¨   36¨
+        Δ     Δ
+-----+-----+-----+         
+ 12¨ | {6¨}| {6¨}| 2¤
+-----+-----+-----+-----+
+{11¨}| {3¨}| {3¨}| {5¨}| 3¤      
+-----+-----+-----+-----+-----+             
+ 19¨ |  14 |  15 |  16 |  17 | 4¤
+-----+-----+-----+-----+-----+
+
+
+-----+-----+-----+-----+-----+
+{19¨}|  1  |  2  |  3  |  4  | {4¤}
+-----+-----+-----+-----+-----+
+{17¨}|  5  |  6  |  7  |  8  | {4¤}
+     +-----+-----+-----+-----+
+ 12¨ |  9  |  10 |  2¤
+     +-----+-----+-----+      
+ 11¨ |  11 |  12 |  13 | 3¤  <----------- d(11) = d(17+12)= d(29)
+-----+-----+-----+-----+-----+                                        
+{19¨}|  14 |  15 |  16 | {17}| 4¤    
+     +-----+-----+-----+-----+
+```
+
 Pembagian ini akan kita lakukan untuk 114 angka dasar namun karena kita sedang bahas ''Skema 11 ke 13'' maka sementara kita yang kita perlukan adalah pembagian sampai angka 12 dulu.
 
 ```json
