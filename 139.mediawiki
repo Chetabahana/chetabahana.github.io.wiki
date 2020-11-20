@@ -981,25 +981,6 @@ Angka (2,3) yang memiliki angka silang ke angka 23 kita pisahkan dengan angka sa
      |------ 100 ------|
 ```
 
-```json
-id | object | primes | pola
-----+--------+--------------
- 93 | 11(40) |  166   | 66
-----+--------+-------+------ } 168 + 329 + 289 = {786}
- 94 |  8(27) |  102   |{102}
-----+--------+-------+------
- 95 |  8(34) |  157   | 157
-----+--------+-------+------
-{96}| 19(72) |  285   |{286}
-----+--------+-------+------
- 97 |  5(30) |  112   | 114
-----+--------+--------+-----
- 98 |  8(94) |  397   | 247
-----+--------+--------+-----
- 99 |  8(35) |  156   | 139
-----+--------+--------+-----
-```
-
 Untuk mewakili skema '''in-out''' dari ''True Prime Pairs'' maka kita tetapkan batas di angka '''1 dan 7''' yang berpasangan dengan '''2 dan 9''' sehingga dapat mewakili angka silang ke '''17 dan 29'''.
 
 Formasi pada grup pertama harus mewakili 13 ke angka berurut ''1 ke 3'' yaitu angka '''123''' yang pada tahap selanjutnya kita pakai sebagai objek dari angka ''[[sebelas (11)|https://github.com/chetabahana/attribute/wiki/%23#Manuscript]]''.
@@ -3476,6 +3457,25 @@ Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3)
 Disini kita akan telusuri formasi yang terkait dengan angka². Karena prinsipnya dibalik kesaktian dari Angka² ada satu titik lemahnya yaitu mereka tidak bisa bohong. 
 
 ====Manuscript====
+
+```json
+ id | object | primes | pola
+----+--------+--------------
+ 93 | 11(40) |  166   | 66
+----+--------+-------+------ } 168 + 329 + 289 = {786}
+ 94 |  8(27) |  102   |{102}
+----+--------+-------+------
+ 95 |  8(34) |  157   | 157
+----+--------+-------+------
+{96}| 19(72) |  285   |{286}
+----+--------+-------+------
+ 97 |  5(30) |  112   | 114
+----+--------+--------+-----
+ 98 |  8(94) |  397   | 247
+----+--------+--------+-----
+ 99 |  8(35) |  156   | 139
+----+--------+--------+-----
+```
 
 Dengan menyertakan basis angka [[139#Basis|enam (6)]] ke [[139#Khusus|tigapuluh enam (36)]] dari formasi [[139#Skema|True Prime Pairs]] maka kita akan sampai ke konfigurasi sistem secara keseluruhan:
 
