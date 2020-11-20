@@ -772,24 +772,6 @@ layer|  i  |   f
      +-----+-----+-----+-----+
 ```
 
-Pembagian ini akan kita lakukan untuk 114 angka dasar namun karena kita sedang bahas ''Skema 11 ke 13'' maka sementara kita yang kita perlukan adalah pembagian sampai angka 12 dulu.
-
-```json
------+-----+-----+-----+-----+
-{19¨}|  1  |  2  |  3  |  4  | {4¤}
------+-----+-----+-----+-----+
-{17¨}|  5  |  6  |  7  |  8  | {4¤}
-     +-----+-----+-----+-----+              
- 12¨ |  9  | 10  | {2¤}                        
-     +-----+-----+-----+
- 11¨ | 11  | 12  | 13  | {3¤}                 
------+-----+-----+-----+-----+             
-{23¨}|  1  |  3  |  9¤ | 139 | {4¤}
-        Δ     Δ     Δ
-       111  {123}  139
-                                       
-```
-
 Ketiga angka 6, 12 dan 18 ini semuanya adalah angka² sentral pada bentuk tetraktis. Seperti halnya skema 6,12,18 mereka juga membentuk formasi ''[[Home#Model|3,6,9]]'':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
@@ -970,6 +952,19 @@ id: 17
 ```
 
 [[11#Pola|<img src=https://user-images.githubusercontent.com/36441664/77167537-ce0ae980-6ae8-11ea-869d-b4164b511755.jpg width=200>]]
+
+Pembagian ini akan kita lakukan untuk 114 angka dasar namun karena kita sedang bahas ''Skema 11 ke 13'' maka sementara kita yang kita perlukan adalah pembagian sampai angka 12 dulu.
+
+```json
+-----+-----+-----+          
+ 12¨ |  9  | 10  | {2¤}                        
+     +-----+-----+-----+
+ 11¨ | 11  | 12  | 13  | {3¤}                 
+-----+-----+-----+-----+-----+             
+{23¨}|  1  |  3  |  9¤ | 139 | {4¤}
+        Δ     Δ     Δ
+       111  {123}  139                             
+```
 
 Angka (2,3) yang memiliki angka silang ke angka 23 kita pisahkan dengan angka satu (1) namun angka '''11 dan 12''' harus berada dalam satu grup sehingga dapat dijumlahkan ke angka 23.
 
