@@ -923,19 +923,6 @@ layer|  i  |   f
 -----+-----+-----+-----+-----+             
  19¨ |  14 |  15 |  16 |  17 | 4¤
 -----+-----+-----+-----+-----+
-
-
------+-----+-----+-----+-----+
-{19¨}|  1  |  2  |  3  |  4  | {4¤}
------+-----+-----+-----+-----+
-{17¨}|  5  |  6  |  7  |  8  | {4¤}
-     +-----+-----+-----+-----+
- 12¨ |  9  |  10 |  2¤
-     +-----+-----+-----+      
- 11¨ |  11 |  12 |  13 | 3¤  <----------- d(11) = d(17+12)= d(29)
------+-----+-----+-----+-----+                                        
-{19¨}|  14 |  15 |  16 | {17}| 4¤    
-     +-----+-----+-----+-----+
 ```
 
 Pembagian ini akan kita lakukan untuk 114 angka dasar namun karena kita sedang bahas ''Skema 11 ke 13'' maka sementara kita yang kita perlukan adalah pembagian sampai angka 12 dulu.
@@ -967,6 +954,23 @@ Angka (2,3) yang memiliki angka silang ke angka 23 kita pisahkan dengan angka sa
 ```
 
 Formasi pada grup pertama harus mewakili 13 ke angka berurut ''1 ke 3'' yaitu angka '''123''' yang pada tahap selanjutnya kita pakai sebagai objek dari angka ''[[sebelas (11)|https://github.com/chetabahana/attribute/wiki/%23#Manuscript]]''.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+-----+-----+-----+-----+-----+
+ 19¨ |  1  |  2  |  3  |  4  | {4¤}  <--- 14 (1,2,3,4)
+-----+-----+-----+-----+-----+             |
+ 17¨ |  5  |  6  |  7  |  8  | {4¤}  <--- 15 (5,6,7,8)
+     +-----+-----+-----+-----+             |
+{12¨}|  9  |  10 |  2¤  <---------------- 16 (9,10)
+     +-----+-----+-----+                   |
+{11¨}|  11 |  12 | {13}| 3¤  <----------- 17 (11,12,13)
+-----+-----+-----+-----+-----+             |                                
+{19¨}|  14 |  15 |  16 | {17}| 4¤  -------->
+     +-----+-----+-----+-----+
+```
 
 Dengan kondisi² ini maka kita akan dapatkan hasil pembagiannya seperti berikut ini:
 
