@@ -2673,7 +2673,7 @@ True Prime Pairs:
 |  5'|  7'| 11'| 13'| 17'| 19'| 17 | 12*| 11*| 19 |{18}|{43}|
 +----+----+----+----+----+----+----+----+----+----+----+----+
                          |----- 48 -----| 11 |- {37} --| 43 |
-                         Δ             Δ    Δ    Δ    Δ    Δ
+                         Δ              Δ    Δ    Δ    Δ    Δ
                          |              48   59 77|78  96  139
                          |                             |
                          |                             71  {89}  96  114
@@ -2684,10 +2684,10 @@ True Prime Pairs:
                                                     -- Δ    Δ    Δ    Δ
                                                        96  114  121  139
                                                        Δ    Δ    Δ    Δ
-                                                            2    9   {27}
+                                              96/6 = {-16}  2    9   {27}
 ```
 
-Kesimpulannya posisi '''115 ke 139''' akan berhubungan dengan '''id: 2 sd 27''' dimana pada id ke-27 sistem akan menuju ke indek 13:9.
+Kesimpulannya posisi '''115 ke 139''' akan berhubungan dengan '''id: 2 sd 27''' dimana pada id ke-27 sistem akan menuju ke indek '''13:9''' sedangkan titik pusat dari 13 berpindah ke 49.
 
 ```json
   --------------------+-----+-----+-----+-----+-----+                  |     ---
@@ -2705,7 +2705,7 @@ Kesimpulannya posisi '''115 ke 139''' akan berhubungan dengan '''id: 2 sd 27''' 
    -------------------+-----+-----+                                          ---
 ```
 
-Semuanya terjadi dengan adanya transformasi titik sentral '''13 ke 49''' yang berada dalam pusaran '''37 dan 61''' sehingga kedua angka prima berada satu basis baik terhadap angka 12 maupun 18:
+Jadi semuanya terjadi dengan adanya transformasi titik sentral '''13 ke 49''' yang berada dalam pusaran '''37 dan 61''' sehingga kedua angka prima berada satu basis baik terhadap angka 12 maupun 18:
 
 ; 37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)
 
