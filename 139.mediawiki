@@ -2693,14 +2693,6 @@ id: 49
 ---+-----+-----
 ```
 
-Jadi semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada pusaran '''37 dan 61''' sehingga kedua angka prima berada satu basis baik terhadap angka 96 baik 12 maupun 18:
-
-; 37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)
-
-[[Home#Finalisasi|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
-
-Berikutnya kita bahas secara detil bagaimana angka '''49 dan 96''' bekerja. Kita bagi menjadi dua (2) bagian yaitu dari id: '''50 ke 52''' untuk angka 49 dan id: '''53 ke 56''' untuk angka 96.
-
 ====Scheme====
 
 ```json
@@ -2758,6 +2750,14 @@ id: 52
  3 | 44  |{49}
 ---+-----+-----
 ```
+
+Jadi semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada pusaran '''37 dan 61''' sehingga kedua angka prima berada satu basis baik terhadap angka 96 baik 12 maupun 18:
+
+; 37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)
+
+[[Home#Finalisasi|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
+
+Berikutnya kita bahas secara detil bagaimana angka '''49 ke 96''' bekerja. Kita bagi menjadi dua (2) bagian yaitu dari id: '''53 ke 77''' untuk angka 49 dan id: '''78 ke 139''' untuk angka 96.
 
 ==Realisasi==
 
@@ -3086,7 +3086,7 @@ id: 69
 ---+-----+-----
  6 | 38  | 51
 ---+-----+-----
- 7 | 52  | 52
+ 7 | 52  |{52}
 ---+-----+-----
 ```
 
@@ -3220,9 +3220,9 @@ id: 77
 ---+-----+-----
  3 | 16  | 28
 ---+-----+-----
- 4 | 29  | 40
+ 4 | 29  |{40}
 ---+-----+-----
- 5 | 41  | 50
+ 5 | 41  |{50}
 ---+-----+-----
 ```
 
@@ -3242,7 +3242,7 @@ id:78
 ---+-----+-----
  5 | 31  | 37
 ---+-----+-----
- 6 | 38  | 40
+ 6 | 38  |{40}
 ---+-----+-----
 ```
 
