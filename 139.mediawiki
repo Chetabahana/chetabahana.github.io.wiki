@@ -3547,6 +3547,25 @@ layer|  i  |   f
 -----+-----+-----
 ```
 
+```json
+ id | object | primes | pola
+----+--------+---------------
+ 93 | 11(40) |  166   | 66
+----+--------+--------+------ } 168 + 618 = {786}
+ 94 |  8(27) |  102   |{102}
+----+--------+--------+------
+ 95 |  8(34) |  157   | 157
+----+--------+--------+------
+{96}| 19(72) |  285   |{286}
+----+--------+--------+------
+ 97 |  5(30) |  112   | 114
+----+--------+--------+------
+ 98 |  8(94) |  397   | 247
+----+--------+--------+------
+ 99 |  8(35) |  156   | 139
+----+--------+--------+------
+```
+
 Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
 
 <br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
@@ -3737,25 +3756,6 @@ Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3)
 Disini kita akan telusuri formasi yang terkait dengan angka². Karena prinsipnya dibalik kesaktian dari Angka² ada satu titik lemahnya yaitu mereka tidak bisa bohong. 
 
 ====Manuscript====
-
-```json
- id | object | primes | pola
-----+--------+---------------
- 93 | 11(40) |  166   | 66
-----+--------+--------+------ } 168 + 618 = {786}
- 94 |  8(27) |  102   |{102}
-----+--------+--------+------
- 95 |  8(34) |  157   | 157
-----+--------+--------+------
-{96}| 19(72) |  285   |{286}
-----+--------+--------+------
- 97 |  5(30) |  112   | 114
-----+--------+--------+------
- 98 |  8(94) |  397   | 247
-----+--------+--------+------
- 99 |  8(35) |  156   | 139
-----+--------+--------+------
-```
 
 Dengan menyertakan basis angka [[139#Basis|enam (6)]] ke [[139#Khusus|tigapuluh enam (36)]] dari formasi [[139#Skema|True Prime Pairs]] maka kita akan sampai ke konfigurasi sistem secara keseluruhan:
 
