@@ -1349,6 +1349,12 @@ id: 23
 ---+-----+-----
 ```
 
+Berikutnya kita akan bahas tentang sifat hexagon fungsi angka² dalam bentuk di atas dimana angka '''6, 12 dan 18''' adalah angka² sentral dimana angka '''enam (6)''' sebagai titik pusat. 
+
+[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/93509593-21e87500-f94a-11ea-8a30-4dc8cc4ad2f8.gif width=250>]]
+
+Pada bentuk ini angka 6 secara tepat adalah merupakan hasil perkalian '''2 dengan 3'''. Sedangkan angka '''12 dan 18''' merupakan perkalian silang '''4 dengan 3''' dan '''2 dengan 9'''.
+
 ```json
 -----+-----+-----+-----+-----+
  17¨ |  5  |  6  | {7} | {8} | 4¤
@@ -1362,6 +1368,47 @@ id: 23
  18¨ | 18  | 19  |{20} | 3¤
 -----+-----+-----+-----+
 ```
+
+Pada formasi ini kita dapatkan gabungan angka dari perkalian silangnya yaitu (2,3), (4,3) dan (2,9) sebagai bilangan prima '''23, 43 dan 29'''. Semuanya terpenuhi.
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|--  6¨ --|-- 12¨ --|-- 18¨ --|-- {29} -|-------- 91 -------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 |{43}|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--  12 --|------- 60 --------| 17 |-- {23} -| 19 |-- 61 ---|
+```
+
+Sekarang kita gabung angka² tunggal yaitu '''2 dan 3''' dan '''4 dan 9''' ke angka '''23 dan 49'''. Nah coba perhatikan mengapa kedua angka ini ada bersanding persis dengan '''12 dan 18''' berikut ini?
+
+```json
+
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|----------- 6 ---------------|------------- 6  ------------|
+|--  6¨ --|- {12¨} -|- {18¨} -|--- 29 --|----- 48 -----| 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12}| 11 | 19 |{18}| 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---- {23} ----|---- {49} ----|---------- 77 ----------| 43 |
+```
+
+Jawabannya adalah karena bangun ini dibentuk dengan angka dua (2) dan tiga (3).
+
+Ada apa dengan angka 2 dan 3?
+
+Jangan lupa bahwa ''True Prime Pairs'' itu dibentuk oleh tiga (3) pasangan prima kembar dengan selisih di angka dua (2). Maka jelas skema tetraktis ini identik dengannya.
+
+Angka 2 dan 3 adalah bilangan '''prima ke-1 dan -2'''.
+
+Mereka merupakan bilangan prima yang paling tinggi keistimewaannya dibanding angka² prima lainnya. Itulah sebabnya maka bentuk ini mempunyai karakter dari skema angka silang.
+
+Perhatikan bahwa pada [[13#Pola|Hexagon Chart]] angka ''[[23#Pola|duapuluh tiga (23)]]'' berada dalam satu garis sejajar dengan angka '''''[[Home#prinsip|(6,1,9)]]''''', juga dengan batas siklus enam (6) kedua yaitu ''[[43#Pola|empatpuluh tiga (43)]]''.
 
 ; 2+3+5 + 8+12 + 17+23 + 30 = 10 + 20 + 40 + 30 = 100
 
