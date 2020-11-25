@@ -330,9 +330,59 @@ id: 115 - 139
 
 ===Delivery===
 
+Dengan menyertakan basis angka [[139#Basis|enam (6)]] ke [[139#Khusus|tigapuluh enam (36)]] dari formasi [[139#Skema|True Prime Pairs]] maka kita akan sampai ke konfigurasi sistem secara keseluruhan:
+
+; 786 - 594 = 192
+
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+| 102 |   1 |   - |   - |   - |   - |   - | {36}| 139
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - | {86}| 286
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - | {40}|   1 |   - |   - | {73}| 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - | {47}| 247
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 | {50}|  30 |   8 |   - | 594 |{786}
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208   {90}|  31   208    50 | 943 |{1729}
+                     Δ
+                   77|78
+```
+
+Dengan demikian bisa kita tarik kesimpulan bahwa skema ''True Prime Pairs'' dari formasi (7,13,19) dikemas
+kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampuluh enam (66)]]''.
+
+; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
+
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+Pada halaman ini kita hanya bahas filosofi tiap baris terhadap Skema-139 dimana outputnya kita setel sebagai sentral utama sehingga berfungsi sebagai formasi [[139#pola|dobel helix]] dari angka satu (1).
+
+''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? '''[[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]]'''.</blockquote>''
+
+```json
+1729 = 7 x 13 x 19
+1729 / 7 = 13 x 19 = 247
+
+1729 = 7 x 13 x 19
+       7 + 13 = 20 = d(2)
+                     └──  2 x 19 = 38
+
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {1}|  2 |  3 |  4 |  5 | {6}| {7}|  8 |  9 | 10 | 11 | 12 | 13 | 14 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {3}| {4}|  3 |  4 |  5 |  2 |  3 |  2 |  2 |  1 |  2 |  5 |  1 |  1 | {38}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+|  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}| {247}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+|-- 38 ---|              |-- 33 ---|                        |-- 27 ---|
+```
+
 ====Grounds====
-
-
 ====Diagram====
 
 ===Template===
@@ -413,65 +463,10 @@ Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3)
 
 Disini kita akan telusuri formasi yang terkait dengan angka². Karena prinsipnya dibalik kesaktian dari Angka² ada satu titik lemahnya yaitu mereka tidak bisa bohong. 
 
-
 ====Package====
-
-
 ====Updating====
 
 ===Korelasi===
-
-Dengan menyertakan basis angka [[139#Basis|enam (6)]] ke [[139#Khusus|tigapuluh enam (36)]] dari formasi [[139#Skema|True Prime Pairs]] maka kita akan sampai ke konfigurasi sistem secara keseluruhan:
-
-; 786 - 594 = 192
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-| 102 |   1 |   - |   - |   - |   - |   - | {36}| 139
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - | {86}| 286
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - | {40}|   1 |   - |   - | {73}| 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - | {47}| 247
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 | {50}|  30 |   8 |   - | 594 |{786}
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208   {90}|  31   208    50 | 943 |{1729}
-                     Δ
-                   77|78
-```
-
-Dengan demikian bisa kita tarik kesimpulan bahwa skema ''True Prime Pairs'' dari formasi (7,13,19) dikemas
-kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampuluh enam (66)]]''.
-
-; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
-
-[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
-
-Pada halaman ini kita hanya bahas filosofi tiap baris terhadap Skema-139 dimana outputnya kita setel sebagai sentral utama sehingga berfungsi sebagai formasi [[139#pola|dobel helix]] dari angka satu (1).
-
-''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? '''[[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]]'''.</blockquote>''
-
-```json
-1729 = 7 x 13 x 19
-1729 / 7 = 13 x 19 = 247
-
-1729 = 7 x 13 x 19
-       7 + 13 = 20 = d(2)
-                     └──  2 x 19 = 38
-
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| {1}|  2 |  3 |  4 |  5 | {6}| {7}|  8 |  9 | 10 | 11 | 12 | 13 | 14 |
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| {3}| {4}|  3 |  4 |  5 |  2 |  3 |  2 |  2 |  1 |  2 |  5 |  1 |  1 | {38}
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-|  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}| {247}
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-|-- 38 ---|              |-- 33 ---|                        |-- 27 ---|
-```
 
 Karena '''78 ke 96''' dan '''77 ke 139''' merupakan ujung dari pemetaan maka angka untuk '''id: 96''' akan sama dengan jumlah objek dari angka ''[[78#Pola|tujuhpuluh tujuh (78)]]'' yaitu '''empat puluh (40)''':
 
