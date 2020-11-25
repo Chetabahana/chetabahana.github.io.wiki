@@ -438,6 +438,34 @@ Nah cerita versi saya tadi baru beberapa angka saja yang tersentuh yaitu 0, 1, 2
 
 [[Package#Directions|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
 
+Darimana asal muasalnya tabulasi tentang 114 ini?<br>Skema ini juga berasal dari ''[[Home#Object|True Prime Pairs]]'':
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+----- 
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------
+     |  5  | 17
+  3  +-----+     } 36
+     |  6  | 19
+-----+-----+-----
+```
+
+Awal sejarahnya itu darimana?<br>Dari angka ''[[Skema#Penampilan|17 dan 29]]'':
+
+Bagaimana ceritanya bisa sampai kesitu?<br>Itulah yang akan kita bahas.
+
+Silahkan ikuti ''[[Optimasi#Konsep|bagian selanjutnya]]''.. 
+
 ====Implementasi====
 
 Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[Mapping#Penelusuran|seluruhnya]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
@@ -665,34 +693,6 @@ Setiap baris mewakili '''''3+6'''''=9. Berpasangan per dua (2) baris jadi '''18'
 Jika Anda perhatikan masing² angka mengambil posisi :twisted_rightwards_arrows: yang berkaitan di ujung²nya. 
 
 Ini terjadi karena ada terminasi di tiga (3) angka yang membawa sembilan (9) yaitu '''''sembilan (9)''' sendiri, '''sembilanbelas (19)''' dan '''duapuluh sembilan (29)'''.
-
-Darimana asal muasalnya tabulasi tentang 114 ini?<br>Skema ini juga berasal dari ''[[Home#Object|True Prime Pairs]]'':
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+----- 
-     |  1  | 5
-  1  +-----+
-     |  2  | 7
------+-----+---  } 36
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+------
-     |  5  | 17
-  3  +-----+     } 36
-     |  6  | 19
------+-----+-----
-```
-
-Awal sejarahnya itu darimana?<br>Dari angka ''[[Skema#Penampilan|17 dan 29]]'':
-
-Bagaimana ceritanya bisa sampai kesitu?<br>Itulah yang akan kita bahas.
-
-Silahkan ikuti ''[[Optimasi#Konsep|bagian selanjutnya]]''.. 
 
 Sekian.<br>
 17/8/(1945+75)M
