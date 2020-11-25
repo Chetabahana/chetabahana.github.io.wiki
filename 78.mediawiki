@@ -57,13 +57,366 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 78|https://en
 ====Scheme====
 
 ==Realisasi==
-===Korelasi===
-====Grounds====
-====Diagram====
-===Template===
-====Package====
-====Updating====
 ===Delivery===
+
+
+Peran angka ''[[60#Pola|enampuluh (60)]]'' adalah 
+
+```json
+id: 60
+
+---+-----+-----
+ 1 | 1   | 3
+---+-----+-----
+ 2 | 4   | 8
+---+-----+-----
+ 3 | 9   |{11}
+---+-----+-----
+```
+
+====Grounds====
+
+Peran angka ''[[61#Pola|enampuluh satu (61)]]'' adalah 
+
+```json
+id: 61
+
+---+-----+-----
+ 1 | 1   | 1
+---+-----+-----
+ 2 | 2   | 4
+---+-----+-----
+ 3 | 5   | 6
+---+-----+-----
+ 4 | 7   | 9
+---+-----+-----
+ 5 | 10  | 13
+---+-----+-----
+ 6 | 14  | 14
+---+-----+-----
+```
+
+Peran angka ''[[62#Pola|enampuluh dua (62)]]'' adalah 
+
+```json
+id: 62
+
+---+-----+-----
+ 1 | 1   | 9
+---+-----+-----
+ 2 | 10  | 13
+---+-----+-----
+ 3 | 14  | 19
+---+-----+-----
+ 4 | 20  | 34
+---+-----+-----
+```
+
+Peran angka ''[[63#Pola|enampuluh tiga (63)]]'' adalah 
+
+```json
+id: 63
+
+---+-----+-----
+ 1 | 1   | 8
+---+-----+-----
+ 2 | 9   | 11
+---+-----+-----
+```
+
+Peran angka ''[[64#Pola|enampuluh empat (64)]]'' adalah 
+
+```json
+id: 64
+
+---+-----+-----
+ 1 | 1   | 13
+---+-----+-----
+ 2 | 14  | 18
+---+-----+-----
+```
+
+====Diagram====
+
+Peran angka ''[[65#Pola|enampuluh lima (65)]]'' adalah 
+
+```json
+id: 65
+
+---+-----+-----
+ 1 | 1   | 7
+---+-----+-----
+ 2 | 8   | 12
+---+-----+-----
+```
+
+Peran angka ''[[66#Pola|enampuluh enam (66)]]'' adalah 
+
+```json
+id: 66
+
+---+-----+-----
+ 1 | 1   | 5
+---+-----+-----
+ 2 | 6   | 8
+---+-----+-----
+ 3 | 9   | 9
+---+-----+-----
+ 4 | 10  | 12
+---+-----+-----
+```
+
+Peran angka ''[[67#Pola|enampuluh tujuh (67)]]'' adalah 
+
+```json
+id: 67
+
+---+-----+-----
+ 1 | 1   | 4
+---+-----+-----
+ 2 | 5   | 11
+---+-----+-----
+ 3 | 12  | 12
+---+-----+-----
+ 4 | 13  | 14
+---+-----+-----
+ 5 | 15  | 23
+---+-----+-----
+ 6 | 24  | 28
+---+-----+-----
+ 7 | 29  | 30
+---+-----+-----
+```
+
+Peran angka ''[[68#Pola|enampuluh delapan (68)]]'' adalah 
+
+```json
+id: {68}
+---+-----+-----
+ 1 | 1   | 7
+---+-----+-----
+ 2 | 8   | 16
+---+-----+-----
+ 3 | 17  | 32
+---+-----+-----
+ 4 | 33  | 33
+---+-----+-----
+ 5 | 34  | 36
+---+-----+-----
+ 6 | 37  | 50
+---+-----+-----
+ 7 | 51  |{52}
+---+-----+-----
+```
+
+===Template===
+
+Peran angka ''[[69#Pola|enampuluh sembilan (69)]]'' adalah 
+
+```json
+id: 69
+
+---+-----+-----
+ 1 | 1   | 3
+---+-----+-----
+ 2 | 4   | 12
+---+-----+-----
+ 3 | 13  | 18
+---+-----+-----
+ 4 | 19  | 24
+---+-----+-----
+ 5 | 25  | 37
+---+-----+-----
+ 6 | 38  | 51
+---+-----+-----
+ 7 | 52  |{52}
+---+-----+-----
+```
+
+Peran angka ''[[70#Pola|tujuhpuluh (70)]]'' adalah 
+
+```json
+id:70
+
+---+-----+-----
+ 1 | 1   | 7
+---+-----+-----
+ 2 | 8   | 14
+---+-----+-----
+ 3 | 15  | 18
+---+-----+-----
+ 4 | 19  | 35
+---+-----+-----
+ 5 | 36  | 44
+---+-----+-----
+```
+
+Peran angka ''[[71#Pola|tujuhpuluh satu (71)]]'' adalah 
+
+; 71 - 28 = 43
+
+```json
+id: 71
+
+---+-----+-----
+ 1 | 1   | 4
+---+-----+-----
+ 2 | 5   | 20
+---+-----+-----
+ 3 | 21  | 23
+---+-----+-----
+ 4 | 24  |{25}
+---+-----+-----
+ 5 | 26  |{28}
+---+-----+-----
+```
+
+====Package====
+
+Peran angka ''[[72#Pola|tujuhpuluh dua (72)]]'' adalah 
+
+```json
+id: 72
+
+---+-----+-----
+ 1 | {1} |{15}
+---+-----+-----
+ 2 | 16  | 19
+---+-----+-----
+ 3 | 20  |{28}
+---+-----+-----
+```
+
+Peran angka ''[[73#Pola|tujuhpuluh tiga (73)]]'' adalah 
+
+```json
+id: 73
+
+---+-----+-----
+ 1 | 1   | 8
+---+-----+-----
+ 2 | 9   | 13
+---+-----+-----
+ 3 | 14  | 19
+---+-----+-----
+ 4 | 20  | 20
+---+-----+-----
+```
+
+Peran angka ''[[74#Pola|tujuhpuluh empat (74)]]'' adalah 
+
+```json
+id: 74
+
+---+-----+-----
+ 1 | 1   | 7
+---+-----+-----
+ 2 | 6   | 10
+---+-----+-----
+ 3 | 11  | 25
+---+-----+-----
+ 4 | 26  | 29
+---+-----+-----
+ 5 | 30  | 31
+---+-----+-----
+ 6 | 32  | 48
+---+-----+-----
+ 7 | 49  | 56
+---+-----+-----
+```
+
+Peran angka ''[[75#Pola|tujuhpuluh lima (75)]]'' adalah 
+
+```json
+id: 75
+
+---+-----+-----
+ 1 | 1   | 5
+---+-----+-----
+ 2 | 6   | 15
+---+-----+-----
+ 3 | 16  | 19
+---+-----+-----
+ 4 | 20  | 25
+---+-----+-----
+ 5 | 26  | 30
+---+-----+-----
+ 6 | 31  | 35
+---+-----+-----
+ 7 | 36  | 40
+---+-----+-----
+```
+
+====Updating====
+
+Peran angka ''[[76#Pola|tujuhpuluh enam (76)]]'' adalah 
+
+```json
+id: 76
+
+---+-----+-----
+ 1 | 1   | 4
+---+-----+-----
+ 2 | 5   | 22
+---+-----+-----
+ 3 | 21  | 26
+---+-----+-----
+ 4 | 27  | 28
+---+-----+-----
+ 5 | 29  | 31
+---+-----+-----
+```
+
+Peran angka ''[[77#Pola|tujuhpuluh tujuh (77)]]'' adalah 
+
+; 77 - 50 = 27
+
+```json
+id: 77
+
+---+-----+-----
+ 1 | 1   | 7
+---+-----+-----
+ 2 | 8   | 15
+---+-----+-----
+ 3 | 16  | 28
+---+-----+-----
+ 4 | 29  |{40}
+---+-----+-----
+ 5 | 41  |{50}
+---+-----+-----
+```
+
+Pada skema alamiah korelasi antara angka '''50 ke 27''' ini adalah bahwasanya ragam genetika pada kromosom Y berkisar di angka 50 namun hanya 27 yang betul² merupakan bagian yang spesifik:
+
+''<blockquote>The X bears about 1,600 genes with varied functions. But the Y has hardly any genes; '''maybe 50, and only 27 of these are in the male-specific part of the Y'''. Many are present in multiple copies, most of them inactive, lying in giant loops of DNA. Most of the Y is made of repetitive “junk DNA”. Thus the human Y shows all the signs of a degraded chromosome near the end of its life.([[The Conversation|https://theconversation.com/sex-genes-the-y-chromosome-and-the-future-of-men-32893]])</blockquote>''
+
+[[1#Basis|<img src=https://user-images.githubusercontent.com/36441664/96356174-26ed3f80-1115-11eb-8351-4c77b74653ea.png>]]
+
+===Korelasi===
+
+Peran angka ''[[78#Pola|tujuhpuluh delapan (78)]]'' adalah 
+
+; 20 + 30 + 40 = 90
+
+```json
+id:78
+
+---+-----+-----
+ 1 | 1   | 5
+---+-----+-----
+ 2 | 6   | 16
+---+-----+-----
+ 3 | 17  |{20}
+---+-----+-----
+ 4 | 21  |{30}
+---+-----+-----
+ 5 | 31  |{37}
+---+-----+-----
+ 6 | 38  |{40}
+---+-----+-----
+```
+
 ====Branching====
 ====Manuscript====
 ==''Referensi''==
