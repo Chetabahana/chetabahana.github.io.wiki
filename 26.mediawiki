@@ -1752,7 +1752,40 @@ Pada [[26#basis|hexagon chart]] angka '''22 dan 40''' ada bersama di angka empat
 
 Angka 20 ini jatuh di pasangan prima dari angka 11 yaitu 13 yang akan menginisiasi interaksi di angka '''12 dan 30''' di angka ''5 dan 6'' terhadap bloknya yaitu '''6 dan 7''' ke angka prima 67.
 
-Angka 67 merupakan bilangan prima ke-19 yang merupakan jumlah dari angka '''9 dan 10'''. Pada gilirannya komposis ini akan membawa proses berikutnya yaitu via '''68 ke 69'''.
+Angka 67 merupakan bilangan prima ke-19 yang merupakan jumlah dari angka '''9 dan 10''' yang berada di blok 12 sehingga proses ini akan melibatkan angka [[26#Profile|empatbelas (14)]] yang berada di blok 19.
+
+```json
+
+-----+-----+-----+-----+-----+
+ 19¨ |  1  |  2  |  3  |  4  | {4¤}
+-----+-----+-----+-----+-----+
+ 17¨ |  5  |  6  |  7  |  8  | 4¤
+     +-----+-----+-----+-----+
+{12¨}|  9  |{10} |  2¤ (M dan F)
+     +-----+-----+-----+      
+ 11¨ | 11  | 12  | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
+-----+-----+-----+-----+-----+                                        
+{19¨}|{14} | 15  | 16  | 17  | 4¤    
+     +-----+-----+-----+-----+
+ 18¨ | 18  | 19  |{20} | 3¤
+-----+-----+-----+-----+
+
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ |  3¨ |  4¨ |  6¨ | {6¨}| 4¤                                             |
+-----+-----+-----+-----+-----+                                                |
+ 17¨ |  5¨ |  3¨ | {2¨}| {7¨}| 4¤                                             |
+     +-----+-----+-----+-----+                                                |
+ 12¨ |  6¨ |  6¨ | {2¤}                                                       |
+     +-----+-----+-----+                                                     20¤
+ 11¨ |  3¨ |  3¨ |  5¨ | 3¤                                                   |
+-----+-----+-----+-----+-----+                                                |
+ 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                                |
+ 18¨ |  5¨ |  5¨ |  8¨ | 3¤                                                   |
+-----+-----+-----+-----+                                                     ---
+```
+
+Pada gilirannya komposis ini akan membawa proses berikutnya yaitu via '''68 ke 69'''.
 
 ====Umum====
 
@@ -1785,37 +1818,6 @@ Proses dari 12 dan 24 ke 192 ini akan kembali membentuk [[13#Profile|formasi-60]
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
                           Δ
                          Φ67
-```
-
-```json
-
------+-----+-----+-----+-----+
- 19¨ |  1  |  2  |  3  |  4  | {4¤}
------+-----+-----+-----+-----+
- 17¨ |  5  |  6  |  7  |  8  | 4¤
-     +-----+-----+-----+-----+
-{12¨}|  9  |{10} |  2¤ (M dan F)
-     +-----+-----+-----+      
- 11¨ | 11  | 12  | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
------+-----+-----+-----+-----+                                        
-{19¨}|{14} | 15  | 16  | 17  | 4¤    
-     +-----+-----+-----+-----+
- 18¨ | 18  | 19  |{20} | 3¤
------+-----+-----+-----+
-
------+-----+-----+-----+-----+                                               ---
- 19¨ |  3¨ |  4¨ |  6¨ | {6¨}| 4¤                                             |
------+-----+-----+-----+-----+                                                |
- 17¨ |  5¨ |  3¨ | {2¨}| {7¨}| 4¤                                             |
-     +-----+-----+-----+-----+                                                |
- 12¨ |  6¨ |  6¨ | {2¤}                                                       |
-     +-----+-----+-----+                                                     20¤
- 11¨ |  3¨ |  3¨ |  5¨ | 3¤                                                   |
------+-----+-----+-----+-----+                                                |
- 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤                                             |
-     +-----+-----+-----+-----+                                                |
- 18¨ |  5¨ |  5¨ |  8¨ | 3¤                                                   |
------+-----+-----+-----+                                                     ---
 ```
 
 Pada konfigurasi berikut ini bisa Anda ikuti bagaimana peran angka '''25 dan 26''' membawa sistem ke angka '''27''' via angka '''13 dan 19''' pada transformasi ''33 ke 34'' dan ''77 ke 78''.
