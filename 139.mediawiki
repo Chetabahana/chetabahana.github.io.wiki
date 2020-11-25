@@ -822,7 +822,28 @@ Karena titik awal diagram ada di indek ke-16 yaitu empatpuluh tiga (43) maka tit
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
-Dengan demikian id diagram ke-2 adalah <b><i>id: 44</i></b> sesuai dengan skema mid zone di 11' yang membagi tujuh (7) formasi dalam empat (4) grup: (19+17), (M+F), (19+18) dan (C1+C2).
+Dengan demikian id diagram ke-2 adalah <b><i>id: 44</i></b>
+
+Sesuai dengan skema mid zone di 11' yang membagi tujuh (7) formasi dalam empat (4) grup: (19+17), (M+F), (19+18) dan (C1+C2).
+
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+| 102 |   1 |   - |   - |   - |   - |   - | {36}| 139
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - | {86}| 286
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - | {40}|   1 |   - |   - | {73}| 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - | {47}| 247
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 | {50}|  30 |   8 |   - | 594 |{786}
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208   {90}|  31   208    50 | 943 |{1729}
+                     Δ
+                   77|78
+```
 
 Kedua diagram ini adalah merupakan perangkat yang digunakan dalam projek ini. Secara lengkapnya dapat Anda simak uraian di halaman ''[[Mapping]]''.
 
