@@ -734,7 +734,7 @@ True Prime Vektors ζ(s):
 ----------------------+-----+           
 ```
 
-''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? '''[[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]]'''.</blockquote>''
+Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok seperti tabulasi berikut:
 
 ```json
 1729 = 7 x 13 x 19
@@ -751,8 +751,11 @@ True Prime Vektors ζ(s):
 +----+----+----+----+----+----+----+----+----+----+----+----+----+----+---- } 285
 |  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}|{247}
 +----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-|-- 38 ---|              |-- 33 ---|                        |-- 27 ---|
+|-- 38 ---|              |-- 33 ---|                        |-- {27}--|
 ```
+
+
+''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? '''[[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]]'''.</blockquote>''
 
 ====Package====
 ====Updating====
