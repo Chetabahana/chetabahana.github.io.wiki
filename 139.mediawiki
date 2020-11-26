@@ -570,23 +570,9 @@ Pada halaman ini kita hanya bahas filosofi tiap baris terhadap Skema-139 dimana 
 
 ===Delivery===
 
-Hal yang pertama kita lakukan tentunya bermula dari susunan 114 repository dimana konfigurasi harus dikonfirmasi terhadap homogenitas sehingga besesuaian dengan ''True Prime Pairs''. 
+Berikutnya saya akan uraikan bagaimana penerapan dari skema ''True Prime Pairs'' yang terdiri dari tiga (3) prima kembar dengan selisih dua (2) berawal dari pasangan  '''5 dan 7''':
 
 ```json
---------+
-        | ⅓
-        +---   } ⅔
- Case A | ⅓
-        +---------
-        | ⅓      |
------------------+  Φ = ⅔
-        | ⅓      |
-        +---------
- Case B | ⅓
-        +---   } ⅔
-        | ⅓
----------
-
 True Prime Pairs:
 (5,7), (11,13), (17,19)
 
@@ -604,6 +590,24 @@ layer|  i  |   f
   3  +-----+     } 36
      |  6  | 19
 -----+-----+---------
+```
+
+Hal yang pertama kita lakukan tentunya bermula dari susunan 114 repository dimana konfigurasi harus dikonfirmasi terhadap homogenitas sehingga besesuaian dengan ''True Prime Pairs''. 
+
+```json
+--------+
+        | ⅓
+        +---   } ⅔
+ Case A | ⅓
+        +---------
+        | ⅓      |
+-----------------+  Φ = ⅔
+        | ⅓      |
+        +---------
+ Case B | ⅓
+        +---   } ⅔
+        | ⅓
+---------
 ```
 
 ; 28 + 29 = 57
