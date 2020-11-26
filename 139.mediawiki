@@ -534,19 +534,6 @@ Perhatikan bahwa (24,'''25''',26) adalah formasi sentral '''114 ke 139''' dimana
 
 ====Scheme====
 
-[[<img src=https://user-images.githubusercontent.com/36441664/100279614-74bd5900-2f99-11eb-827e-7cc9382a94ce.jpg width=300>|https://en.wikipedia.org/wiki/157_(number)]]
-
-''<blockquote>
-* the 37th prime number. The next prime is 163 and the previous prime is 151, with which 157 forms a prime triplet.
-* a balanced prime, because the arithmetic mean of those primes yields 157.
-* an emirp. a Chen prime.
-* the largest known prime p which {p^p+1}{p+1} is also prime. (see OEIS: A056826).
-* the least irregular prime with index 2.
-* a palindromic number in bases 7 (3137) and 12 (11112).
-* a repunit in base 12, so it is a unique prime in the same base.
-* In base 10, 1572 is 24649, and 1582 is 24964, which uses the same digits. Numbers having this property are listed in OEIS: A072841. The previous entry is 13, and the next entry after 157 is 913.
-</blockquote>''
-
 ==Realisasi==
 
 Dengan menyertakan basis angka [[139#Basis|enam (6)]] ke [[139#Khusus|tigapuluh enam (36)]] dari formasi [[139#Skema|True Prime Pairs]] maka kita akan sampai ke konfigurasi sistem secara keseluruhan:
@@ -581,6 +568,8 @@ kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampul
 
 Pada halaman ini kita hanya bahas filosofi tiap baris terhadap Skema-139 dimana outputnya kita setel sebagai sentral utama sehingga berfungsi sebagai formasi [[139#pola|dobel helix]] dari angka satu (1).
 
+===Delivery===
+
 ''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? '''[[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]]'''.</blockquote>''
 
 ```json
@@ -601,11 +590,26 @@ Pada halaman ini kita hanya bahas filosofi tiap baris terhadap Skema-139 dimana 
 |-- 38 ---|              |-- 33 ---|                        |-- 27 ---|
 ```
 
-===Delivery===
-
 ====Grounds====
-====Diagram====
 
+[[<img src=https://user-images.githubusercontent.com/36441664/100279614-74bd5900-2f99-11eb-827e-7cc9382a94ce.jpg width=300>|https://en.wikipedia.org/wiki/157_(number)]]
+
+''<blockquote>
+* the 37th prime number. The next prime is 163 and the previous prime is 151, with which 157 forms a prime triplet.
+* a balanced prime, because the arithmetic mean of those primes yields 157.
+* an emirp. a Chen prime.
+* the largest known prime p which {p^p+1}{p+1} is also prime. (see OEIS: A056826).
+* the least irregular prime with index 2.
+* a palindromic number in bases 7 (3137) and 12 (11112).
+* a repunit in base 12, so it is a unique prime in the same base.
+* In base 10, 1572 is 24649, and 1582 is 24964, which uses the same digits. Numbers having this property are listed in OEIS: A072841. The previous entry is 13, and the next entry after 157 is 913.
+</blockquote>''
+
+Karaker simetris ini pada prosesnya dilakukan bukan pada angka 57 melainkan 157 yang memiliki bangun polaritas simetris yang identik dengan pasangan bilangan prima pada ''True Prime Pairs''
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100333516-42494580-3005-11eb-95a2-e7360e60b60f.jpg width=500>]]
+
+====Diagram====
 ===Template===
 
 ====Package====
