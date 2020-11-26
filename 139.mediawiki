@@ -536,6 +536,28 @@ Perhatikan bahwa (24,'''25''',26) adalah formasi sentral '''114 ke 139''' dimana
 
 ==Realisasi==
 
+Berikutnya saya akan uraikan bagaimana penerapan dari skema ''True Prime Pairs'' yang terdiri dari tiga (3) prima kembar dengan selisih dua (2) berawal dari pasangan  '''5 dan 7''':
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  |{5}
+ {1}  +-----+
+     |  2  |{7}
+-----+-----+---  } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36
+     |  6  | 19
+-----+-----+---------
+```
+
 Dengan menyertakan basis angka [[139#Basis|enam (6)]] ke [[139#Khusus|tigapuluh enam (36)]] dari formasi [[139#Skema|True Prime Pairs]] maka kita akan sampai ke konfigurasi sistem secara keseluruhan:
 
 ; 786 - 594 = 192
@@ -569,28 +591,6 @@ kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampul
 Pada halaman ini kita hanya bahas filosofi tiap baris terhadap Skema-139 dimana outputnya kita setel sebagai sentral utama sehingga berfungsi sebagai formasi [[139#pola|dobel helix]] dari angka satu (1).
 
 ===Delivery===
-
-Berikutnya saya akan uraikan bagaimana penerapan dari skema ''True Prime Pairs'' yang terdiri dari tiga (3) prima kembar dengan selisih dua (2) berawal dari pasangan  '''5 dan 7''':
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+---------
-     |  1  |{5}
- {1}  +-----+
-     |  2  |{7}
------+-----+---  } 36
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+---------
-     |  5  | 17
-  3  +-----+     } 36
-     |  6  | 19
------+-----+---------
-```
 
 Hal yang pertama kita lakukan tentunya bermula dari susunan 114 repository dimana konfigurasi harus dikonfirmasi terhadap homogenitas sehingga besesuaian dengan ''True Prime Pairs''. 
 
