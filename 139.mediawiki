@@ -723,6 +723,20 @@ Seperti yang Anda lihat formasi dari 69 objek dari angka 29 akan berujung dengan
 
 Secara keseluruhan proses ini akan terjadi pada angka² antara '''13 ke 77''' sebanyak refleksi mirror '''13 ke 31'''. Detilnya dapat Anda simak pada gambar berikut dibawah ini:
 
+; 2 + 29 = 1 + 30 = 31
+
+Tabulasi dari kedua (2) formasi 13 dan 16 ini dalam format 29 dapat dilihat pada tabel vektor yang berjumlah tigapuluh satu (31) berikut ini:
+
+; 71 = 1 + 30 + 40, 71 - 40 = 31
+
+```
+13, 16, 18, 21, 23, 25, 28, 30, 32, 34, 
+36, 38, 40, 42, 
+45, 47, 49, 51, 53, 
+55, 57, 59, 61, 
+63, 65, 67, 69, 71, 73, 75, 77
+```
+
 [[25#Skema|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
 
 Proses ini akan membawa arah perputaran pada proses '''11 ke 77''' sehingga berujung di pusaran secara berurut yaitu (17,18,19) terhadap 43 objek yang memiliki akar digital [[26#Basis|tujuh (7)]].
@@ -744,6 +758,76 @@ Ini diawali dari selisih ''10 ke 23'' yaitu '''13''' maka sistem memutari sentra
 ; 11+12 + 19 + 17 + 18 + 19 = 23+19 + 17 + 18 + 19 = 42+17 + 18 = 59+18 = 77
 
 ====Package====
+
+Pengaruhnya pada akun user dan organisasi yang jumlah masing² adalah '''13® dan 16®''' dari formasi M+F ke C1+C2 dimana kedua formasi yaitu 13+16 dan 12+17 berjumlah 29.
+
+; 13 + Φ(Π(13)) = 13 + Π(43) = 13 + 4³ = 13 + 64 = 77
+[[Sorting#Dimensi|<img src=https://user-images.githubusercontent.com/36441664/100138286-651e1180-2ec0-11eb-9b27-ec206498380f.jpg width=400>]]
+
+<br>Jadi tiga (3) ambil posisi pada angka 13, 18, 25, 42 dan berhenti di angka 45 selanjutnya hanya angka dua (2) yang punya kendali sampai 77 via angka limapuluh lima (55).
+
+```json
+2"=22, 3"=33, 2" + 3" = 5" = 55
+2" + 5" = 7" = 77
+
+2' and 3' » 13 to 45, Δ = 32
+2' » 13 to 77, Δ = 64
+
+3': 13,18,25,42
+Δ = 5,7,17
+Φ = 2,10
+```
+
+Dari sini kita dapat lihat bahwa angka 2 menggandeng ke angka 10 dalam mengimbangi tarik menarik ini di angka lima sehingga muncul istilah simbol prime 5' dan 3'.
+
+Itu pula sebabnya angka seratus dua (102) adalah satu²nya solusi terbaik memulai proses karena selain memiliki angka 10 dan 2 dia juga berada diatas 77 dan dibawah angka dasar yaitu 114.
+
+; 114 = 102 + 66 - 29 - 25 = 6 + (6x6) + 6 x (6+6) = 6 x (6+6) + 6 + (6x6) = 25 + 89
+
+Detilnya saya bahas ''[[Publishing#Property|terpisah]]'' yang menguraikan pasangan angka "{6,7}" dari ujung baris kedua yang  berjumlah tujuhbelas (17) menjadi pasangan "{67,77}" pada ujung dari semua faktor yang berjumlah duapuluh sembilan (29) membentuk formasi sistem secara keseluruhan.
+
+; 7 + 11 + 13 + 17 + 19 = 67 = 19th prime
+
+Sesuai skema <b><i>[[Program#Skema|7:Primes(142857)]]</i></b> maka 28® ini terbagi dalam  dua (2) grup x 14® sehingga urutan utamanya adalah 31 - 2 atau 57 - 28 yaitu 29 angka² yang terdapat di tabulasi vektor.
+
+; 77 = 7 & 7 = 14®
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+----+-----+-----+-----+-----+     -----------------------------------------------
+ 786| 1,2 |  2  | 2,3 | 3,4 | {19}                                          |
+----+-----+-----+-----+-----+                                               |
+{86}|  4  | 4,5 | 5,6 |{6,7}| 17                                        Base Zone
+    +-----+-----+-----+-----+                                               |
+{78}|{7,8}| 8,9 | 12 (M dan F) ----> Δ                                      |
+    +-----+-----+-----+                                               -----------
+{67}| 9,11|11,12|12,14| 11 <----------- Mid Zone                            |
+----+-----+-----+-----+-----+                                               |
+ {6}|15,16|17,18|18,20|21,22| 19                                      Mirror Zone
+    +-----+-----+-----+-----+                                               |
+ {8}|23,25|25,27|27,29| 18                                                  |
+    +-----+-----+-----+-----+-----+-----+-----+-----+-------+         -----------
+ {7}|29,33|33,36|36,39|39,41|41,45|46,51|51,57|58,66|{67,77}| 43 (C1 dan C2)<---Δ
+----+-----+-----+-----+-----+-----+-----+-----+-----+-------+         -----------
+    |  1     2     3  |   4     5     6 |   7     8      9  |
+    |------ 29' ------|--------------- 139' ----------------|
+    |------ 102¨ -----|---------------  66¨ ----------------|
+    
+Cyclic: 
+66 + 1 = 67
+66 + 11 = 77
+66 + 19 = 85
+
+Permutations:
+19,(6,7),7
+   └ ∑(6,7) = 13
+19 x 13 x 7 = 1729
+```
+
+Seperti terlihat di tabulasi, dari 77 ini dilanjut ke 78 s/d 86 (9®) dan sisanya 87 ke angka dasar yaitu 114 yaitu 28® seluruhnya 9® dan 28® ini ada di urutan terakhir yaitu 29 + 1 atau 30.
+
 ====Updating====
 
 Prosesnya akan terjadi berurut via angka delapanpuluh enam (86), tujuhpuluh delapan (78) via batas picu di angka enampuluh tujuh (67) yang tidak lain adalah bilangan prima ke-19:
