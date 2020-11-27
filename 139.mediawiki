@@ -686,7 +686,7 @@ Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 ad
 |-- 38 ---|              |-- 33 ---|                        |-- {27}--|
 ```
 
-Dark susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 247 dimana via angka satu (1) menjadikan 10 terkoneksi dengan '''13 dan 14''' ke angka ''[[27#Pola|duapuluh tujuh (27)]]''.
+Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 247 dimana via angka satu (1) menjadikan 10 terkoneksi dengan '''13 dan 14''' ke angka ''[[27#Pola|duapuluh tujuh (27)]]''.
 
 ''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? '''[[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]]'''.</blockquote>''
 
@@ -748,12 +748,9 @@ Berdasarkan urutan bilangan '''basis 10''' maka formasi berurut 1,2,3 ini tergir
 -----+-----+-----+-----+-----+
   6'                                       
 ```
+Berikutnya angka (2,3,4) ini akan memainkan peranan membagi susunan angka (9,10) menjadi blok (1,4) dan (5,8), (18,20) dan (21,29) yang seluruhnya juga tepat akan berjumlah 29.
 
-Maka berdasarkan hubungan titik² sentral ini sifat sentral prima ke-6 atau angka 13 akan berlaku ke bilangan prima ke-12 dan -18 yaitu '''37 dan 61'''.
-
-Ini diawali dari selisih ''10 ke 23'' yaitu '''13''' maka sistem memutari sentral dengan polar '''12 ke 18''' atau (3,2,4,4,3) ke (11,12,19,17,18) sehingga jumlah gerak urutan noktahnya (13,23,42,59,77):
-
-; 11+12 + 19 + 17 + 18 + 19 = 23+19 + 17 + 18 + 19 = 42+17 + 18 = 59+18 = 77
+; 4 + 4 + 2 + 3 + 4 + 3 + 9 = 29
 
 ```json
 -----+-----+-----+-----+-----+
@@ -803,6 +800,12 @@ Tabulasi dari kedua (2) formasi 13 dan 16 ini dalam format 29 dapat dilihat pada
 ```
 
 [[25#Skema|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
+
+Maka berdasarkan hubungan titik² sentral ini sifat sentral prima ke-6 atau angka 13 akan berlaku ke bilangan prima ke-12 dan -18 yaitu '''37 dan 61'''.
+
+Ini diawali dari selisih ''10 ke 23'' yaitu '''13''' maka sistem memutari sentral dengan polar '''12 ke 18''' atau (3,2,4,4,3) ke (11,12,19,17,18) sehingga jumlah gerak urutan noktahnya (13,23,42,59,77):
+
+; 11+12 + 19 + 17 + 18 + 19 = 23+19 + 17 + 18 + 19 = 42+17 + 18 = 59+18 = 77
 
 Proses ini akan membawa arah perputaran pada proses '''11 ke 77''' sehingga berujung di pusaran secara berurut yaitu (17,18,19) terhadap 43 objek yang memiliki akar digital [[26#Basis|tujuh (7)]].
 
