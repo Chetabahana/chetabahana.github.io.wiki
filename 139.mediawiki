@@ -951,6 +951,25 @@ Seperti terlihat di tabulasi, dari 77 ini dilanjut ke 78 s/d 86 (9®) dan sisany
 
 ====Updating====
 
+Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[60#Pola|enampuluh (60)]]'' dimana sistem akan masuk ke faktor 11 ke angka ''[[10#Pola|sepuluh (10)]]'' seperti berikut ini:
+
+```json
+---+---
+ 0.  -   10.  10   20.  200   29.  2000   38.  20000   55. 1000000
+ 1.  1  {11}.{20}  21.  300   30.  3000   39.  30000   64. 10000000
+ 2.  2   12.  30   22.  400   31.  4000   40.  40000   73. 100000000
+ 3.  3   13.  40   23.  500   32.  5000   41.  50000   82. 1000000000
+ 4.  4   14.  50   24.  600   33.  6000   42.  60000   91. 10000000000
+ 5.  5   15.  60   25.  700   34.  7000   43.  70000   ..
+ 6.  6   16.  70   26.  800   35.  8000   44.  80000   ..
+ 7.  7   17.  80   27.  900   36.  9000   45.  90000   ..
+ 8.  8   18.  90  {28}.{1000} 37. 10000   46. 100000   99. 90000000000
+ 9.  9   19. 100
+---+
+```
+
+Detilnya dibahas ''[[26#Form|terpisah]]'' dimana angka 10 ini berkorelasi dengan ''[[9#Pola|sembilan (9)]]'' sehingga angka yang berperan disini adalah ''[[19#Pola|sembilan belas (19)]]'' karenanya angka 29 akan ''[[Skema#Implementasi|berkorelasi]]'' dengan 19 x id: '''''[[78#Pola|60 ke 78]]'''''.
+
 Prosesnya akan terjadi berurut via angka delapanpuluh enam (86), tujuhpuluh delapan (78) via batas picu di angka enampuluh tujuh (67) yang tidak lain adalah bilangan prima ke-19:
 
 ; 67 » 66, 78, 86 ([[OEIS A059756|https://oeis.org/A059756]])
