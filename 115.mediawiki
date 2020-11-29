@@ -36,72 +36,9 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 115|https://e
 
 ===Pola===
 
-```json
---------
- Case A
---------
- Case B
---------
-```
-
-```json
---------+
-        | ⅓
-        +---   } ⅔
- Case A | ⅓
-        +---------
-        | ⅓      |
------------------+  Φ = ⅔
-        | ⅓      |
-        +---------
- Case B | ⅓
-        +---   } ⅔
-        | ⅓
----------
-```
-
-Berikut ini akan diuraikan teknik yang dipakai untuk mendapatkan korelasi dari dua buah kasus yaitu dengan metoda segitiga dalam lingkaran
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/85113776-06ce7200-b242-11ea-80b9-c46b0009038c.gif width=250>]]
-
 ====Basis====
 
-[[Tree#proses|<img src=https://user-images.githubusercontent.com/36441664/83331573-40eec880-a2c1-11ea-8144-63e2e1239404.png width=350>]]
-
-[[Programming|<img src=https://user-images.githubusercontent.com/36441664/84676241-76e5ab00-af57-11ea-9b4e-d5dc45c0d825.jpg width=350>]]
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/84945505-8c9ed000-b111-11ea-9a81-d0205ad0ea89.png width=350>]]
-
 ====Frame====
-
-Deskripsi dan bentuknya terlihat pada artikel berjudul [[Computational Geometric Topology in Arrangement Theory|https://icerm.brown.edu/topical_workshops/tw15-4-cgtat/]] seperti berikut ini:
-
-''<blockquote>The Simpson lines of a triangle trace out a deltoid. If you divide the circle into 3n number of intervals, draw the corresponding Simpson lines, and alternate three colors then the result is a 3-net (or web). The existence of nets are a crux in understanding various topological properties in arrangement theory.</blockquote>''
-
-[[<img src=https://user-images.githubusercontent.com/36441664/84699769-5419bd80-af7c-11ea-8eba-f1d78afbb20f.png width=400>]]
-
-[[Deltoid|https://www.daviddarling.info/encyclopedia/D/deltoid.html]] adalah hypocycloid dengan tiga cusps, juga dikenal sebagai tricuspoid atau Steiner hypocycloid setelah ahli matematika Swiss Jakob Steiner yang menyelidiki kurva pada 1856. 
-
-Di antara yang pertama mempelajari sifat-sifatnya adalah Leonhard Euler saat mengerjakan masalah dalam optik pada 1745.
-
-Deltoid, dinamakan demikian karena terlihat seperti delta Yunani huruf besar (Δ), dibentuk oleh titik pada keliling lingkaran yang berputar di dalam lingkaran lain dengan radius tiga kali lebih besar. 
-
-[[https://user-images.githubusercontent.com/36441664/85113869-2f566c00-b242-11ea-884b-335abe5cf968.gif]]
-
-Persamaan parametrik cycloid dengan lingkaran dalam jari-jari r adalah:
-
-```
-    x ( t ) = 2 r cos t + r cos 2 t
-    y ( t ) = 2 r sin t - r sin 2 t
-```
-
-[[https://user-images.githubusercontent.com/36441664/85113773-0504ae80-b242-11ea-9b44-2dabf0e4f8d8.gif]]
-
-Panjang jalur deltoid adalah 16 r / 3, dan area di dalam deltoid adalah 2π r 2 . 
-
-Jika garis singgung ditarik ke deltoid di beberapa titik, P , dan titik-titik di mana garis singgung melintasi deltoid dua cabang lainnya disebut titik A dan B , maka panjang AB sama dengan 4 r. 
-
-Jika garis singgung deltoid ditarik pada titik A dan B , mereka akan tegak lurus, dan mereka akan berpotongan pada titik di dalam deltoid yaitu rotasi 180 ° dari titik P tentang pusat lingkaran tetap
 
 ===Form===
 
@@ -511,13 +448,78 @@ Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok²
 
 
 ===Korelasi===
+
+```json
+--------
+ Case A
+--------
+ Case B
+--------
+```
+
+```json
+--------+
+        | ⅓
+        +---   } ⅔
+ Case A | ⅓
+        +---------
+        | ⅓      |
+-----------------+  Φ = ⅔
+        | ⅓      |
+        +---------
+ Case B | ⅓
+        +---   } ⅔
+        | ⅓
+---------
+```
+
+Berikut ini akan diuraikan teknik yang dipakai untuk mendapatkan korelasi dari dua buah kasus yaitu dengan metoda segitiga dalam lingkaran
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/85113776-06ce7200-b242-11ea-80b9-c46b0009038c.gif width=250>]]
+
 ====Grounds====
 ====Diagram====
 ===Template===
 ====Package====
+
+[[Tree#proses|<img src=https://user-images.githubusercontent.com/36441664/83331573-40eec880-a2c1-11ea-8144-63e2e1239404.png width=350>]]
+
+[[Programming|<img src=https://user-images.githubusercontent.com/36441664/84676241-76e5ab00-af57-11ea-9b4e-d5dc45c0d825.jpg width=350>]]
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/84945505-8c9ed000-b111-11ea-9a81-d0205ad0ea89.png width=350>]]
+
 ====Updating====
 ===Delivery===
 ====Branching====
+Deskripsi dan bentuknya terlihat pada artikel berjudul [[Computational Geometric Topology in Arrangement Theory|https://icerm.brown.edu/topical_workshops/tw15-4-cgtat/]] seperti berikut ini:
+
+''<blockquote>The Simpson lines of a triangle trace out a deltoid. If you divide the circle into 3n number of intervals, draw the corresponding Simpson lines, and alternate three colors then the result is a 3-net (or web). The existence of nets are a crux in understanding various topological properties in arrangement theory.</blockquote>''
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84699769-5419bd80-af7c-11ea-8eba-f1d78afbb20f.png width=400>]]
+
+[[Deltoid|https://www.daviddarling.info/encyclopedia/D/deltoid.html]] adalah hypocycloid dengan tiga cusps, juga dikenal sebagai tricuspoid atau Steiner hypocycloid setelah ahli matematika Swiss Jakob Steiner yang menyelidiki kurva pada 1856. 
+
+Di antara yang pertama mempelajari sifat-sifatnya adalah Leonhard Euler saat mengerjakan masalah dalam optik pada 1745.
+
+Deltoid, dinamakan demikian karena terlihat seperti delta Yunani huruf besar (Δ), dibentuk oleh titik pada keliling lingkaran yang berputar di dalam lingkaran lain dengan radius tiga kali lebih besar. 
+
+[[https://user-images.githubusercontent.com/36441664/85113869-2f566c00-b242-11ea-884b-335abe5cf968.gif]]
+
+Persamaan parametrik cycloid dengan lingkaran dalam jari-jari r adalah:
+
+```
+    x ( t ) = 2 r cos t + r cos 2 t
+    y ( t ) = 2 r sin t - r sin 2 t
+```
+
+[[https://user-images.githubusercontent.com/36441664/85113773-0504ae80-b242-11ea-9b44-2dabf0e4f8d8.gif]]
+
+Panjang jalur deltoid adalah 16 r / 3, dan area di dalam deltoid adalah 2π r 2 . 
+
+Jika garis singgung ditarik ke deltoid di beberapa titik, P , dan titik-titik di mana garis singgung melintasi deltoid dua cabang lainnya disebut titik A dan B , maka panjang AB sama dengan 4 r. 
+
+Jika garis singgung deltoid ditarik pada titik A dan B , mereka akan tegak lurus, dan mereka akan berpotongan pada titik di dalam deltoid yaitu rotasi 180 ° dari titik P tentang pusat lingkaran tetap
+
 
 ====Manuscript====
 ==''Referensi''==
