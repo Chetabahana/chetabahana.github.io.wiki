@@ -671,16 +671,38 @@ True Prime Vektors ζ(s):
 
 ====Manuscript====
 
+```json
+ x 19 = 114
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  | {5}
+ {1}  +-----+
+     |  2  | {7}
+-----+-----+---  } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36
+     |  6  | 19
+-----+-----+---------
+```
+
 ''<blockquote>114 is the biggest difference of two consecutive six-digit primes (492113 and 492227).</blockquote>''
 
 ```json
-114 x 1 - 15 = 99
-114 x 2 - 27 = 87
-114 x 3 - 311 = 31
-114 x 4 - 413 = 43
-114 x 5 - 517 = 53
-114 x 6 - 619 = 65
+114 x 1 - 15 = 114 - 15 = 99
+114 x 2 - 27 = 228 - 27 = 201
+114 x 3 - 311 = 342 - 311 = 31
+114 x 4 - 413 = 456 - 413 = 43
+114 x 5 - 517 = 570 - 517 = 53
+114 x 6 - 619 = 684 - 619 = 65
 ```
+
 ==''Referensi''==
 
 * [[Molecular and Cellular Biology-1986-Bouton-2354.full.pdf|https://github.com/chetabahana/chetabahana.github.io/files/5612913/Molecular.and.Cellular.Biology-1986-Bouton-2354.full.pdf]]
