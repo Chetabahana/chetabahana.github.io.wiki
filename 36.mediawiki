@@ -675,6 +675,91 @@ Berikut kita ulas bagaimana dia bekerja.
 ====Grounds====
 ====Diagram====
 ===Template===
+
+Prosesnya kita susun berdasarkan kaidah bilangan prima yang dimulai dari angka '''dua (2)'''. Disini kita ambil pasangan kedua dari ''True Prime Pairs'' yaitu '''11 dan 13''' secara rangkap:
+
+; 2 x 11 x 13 = 286
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100395726-8d4e7180-3074-11eb-8c18-31b9dc943401.jpg width=300>]]
+
+<br>Untuk mendapatkan hubungan antara kedua bilangan prima ini dengan angka 25 yang menjadi basis sebaran maka kita susun keduanya dengan urutan '''(11,12,13)''' seperti berikut ini:
+
+; 13² = 169 = 25 + 144 = 5² + 12²
+
+```json
+     |-- {36} = 6x6 ---|
+     | 11  |--- 25 ----|
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤ » {11¨|13¨}
+-----+-----+-----+-----+         ---
+```
+
+Konfigurasi ini akan menyebabkan ketiga angka terhubung secara ''[[kubus metatron|https://www.google.com/search?q=metatron&tbm=isch]]'' yang berlaku dominan pada angka 13 karena dia adalah bilangan prima ke enam (6) dimana 6x6 adalah '''36'''.
+
+; (12/2) th prime = 13
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=350>|https://www.google.com/search?q=metatron&tbm=isch]]
+
+<br>Bentuk ini terdiri dari satu lingkaran terpusat dikelilingi oleh 12 lingkaran terbagi rata menjadi 6 lingkaran dalam dan 6 lingkaran luar sehingga akhirnya membentuk formasi '''(6,12,18)'''.
+
+; 6 + 12 + 18 = 36 = 6 x 6
+
+```json
+            2 x 6
+              Δ
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤     {11¨}
+-----+-----+-----+-----+         ---
+                    Δ
+                6th prime
+```
+
+Ketiga angka 6, 12 dan 18 ini semuanya adalah angka² sentral secara berurut 1,2,3. Disini angka 29 ''[[Skema#Implementasi|berkorelasi]]'' dengan '''''[[36#Manuscript|30 ke 36]]''''' membentuk proses 69 objek ke formasi ''[[Home#Model|3,6,9]]'':
+
+; Φ(1,2,3) = Φ(3,6,9) = Φ(6,12,18)
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
+
+Berdasarkan urutan bilangan '''basis 10''' maka formasi berurut 1,2,3 ini tergiring ke formasi bidang persegi dari angka '''(2,3,4)''' yang berjumlah tepat 29 sebagai bilangan prima ke-10.
+
+; 2² + 3² + 4² = 4 + 9 + 16 = 29
+
+```json
+-----+-----+-----+
+  1' |  9  | 10  |{2¤}              » 2²         
+-----+-----+-----+-----+             ---  } 13            
+  2' | 11  | 12  | 13  | {3¤}       » 3²        } Δ12           
+-----+-----+-----+-----+-----+       ---  } 25
+  3' | 14  | 15  | 16  | 17  | {4¤} » 4²            
+-----+-----+-----+-----+-----+
+  6' = 1 + 2 + 3 = 1 x 2 x 3                                  
+```
+
+Berikutnya polar (6,12,18) akan memainkan peranan membagi susunan angka (9,10) menjadi 2 grup yaitu blok '''(1,4), (5,8)''' dan '''(18,20), (21,29)''' yang seluruhnya juga tepat akan berjumlah 29.
+
+; 2x10 + 9 = 20 + 9 = 29
+
+```json
+-----+-----+-----+-----+-----+
+  1' |  1  | {2} |  3  |  4  | 4¤
+     +-----+-----+-----+-----+
+  2' |  5  |  6  |  7  |  8  | 4¤
+     +-----+-----+-----+-----+
+  3' |  9  |{10} |  2¤ (M dan F)
+     +-----+-----+-----+      
+  4' | 11  | 12  | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
+     +-----+-----+-----+-----+                                        
+  5' | 14  | 15  | 16  | 17  | 4¤    
+     +-----+-----+-----+-----+
+  6' | 18  | 19  |{20} | 3¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  ∑  | 21  | 22  | 23  | 24  |{25} | 26  | 27  | 28  | 29  | 9¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     |----------------------- {9'} ------------------------|
+```
+
+Seperti yang Anda lihat formasi dari '''69''' objek dari angka 29 berujung matriks '''6 x 9''' secara sentral di angka '''25''' sehingga alokasi vektor seluruhnya dalam kondisi siap pada posisinya. 
+
 ====Package====
 
 ====Updating====
