@@ -28,7 +28,89 @@ __TOC__
 
 Angka '''139''' merupakan objek terakhir repository dari angka '''''[[satu (1)|https://github.com/chetabahana/chetabahana.github.io]]''''' yang sedang Anda simak ini. Karenanya saya khususkan halaman ini untuk merangkum semua yang sudah kita bahas. 
 
+Dari uraian² yang sudah dibahas kita sampai pada kesimpulan bahwa skema angka ini dapat terealisasi dari tiga (3) angka prima yaitu (7,13,19) dari Skema ''[[Home#Properti|True Prime Pairs]]''. 
+
+; 7 x 13 x 19 = 1729
+
+[[Home#Properti|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
+<br>Berikutnya saya akan uraikan bagaimana penerapan dari skema ''True Prime Pairs'' yang terdiri dari '''tiga (3) layar''' masing² ditempati ''pasangan prima kembar'' selisih dua (2) berawal dari '''5 dan 7''':
+
+; 6 x 19 = 114
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  | {5}
+ {1}  +-----+
+     |  2  | {7}
+-----+-----+---  } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36
+     |  6  | 19
+-----+-----+---------
+```
+
+Dengan menyertakan basis angka [[139#Basis|enam (6)]] ke [[139#Khusus|tigapuluh enam (36)]] dari formasi [[139#Skema|True Prime Pairs]] maka kita akan sampai ke konfigurasi sistem secara keseluruhan:
+
+; 786 - 594 = 192 = 139 + 53
+
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+| 102 |   1 |   - |   - |   - |   - |   - | {36}| 139
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - | {86}| 286
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - | {40}|   1 |   - |   - | {73}| 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - | {47}| 247
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 | {50}|  30 |   8 |   - | 594 |{786}
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208   {90}|  31   208    50 | 943 |{1729}
+                     Δ
+                   77|78
+```
+
+Dengan demikian bisa kita tarik kesimpulan bahwa skema ''True Prime Pairs'' dari formasi (7,13,19) dikemas
+kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampuluh enam (66)]]''.
+
+; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
+
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+<br>Pada ulasan² kita sudah bahas filosofi tiap baris terhadap Skema-139 dimana outputnya kita setel sebagai sentral utama sehingga berfungsi sebagai formasi [[139#pola|dobel helix]] dari angka satu (1).
+
+; 2 x 11 x 13 = 286
+
+[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg>]]
+
+<br>Fenomena angka ini sejatinya terjadi secara alamiah berdasarkan karakter angka². Seperti yang sudah dibahas di ''[[Home#Orientasi|Pratinjau]]'', menurut saya skema dibawah ini adalah yang paling mendekati.
+
+; 6 x 114 - 30 - 30 - 5 = 619 = 114th prime
+
+[[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg width=700>|https://www.google.com/search?q=the+hexagon+chart&tbm=isch]]
+
+<br>Sebenarnya dia bahas ''[[soal market|https://en.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' namun skema dari angka² yang tercantum mengarah ke apa yang sudah kita bahas di atas utamanya yang berhubungan dengan '''101, 192, dan 619'''.
+
+# Angka proses '''96''' ada di ujung angka 1 dan urut '''''96,68,73,74,1''''' dalam sebidang,
+# Angka '''''[[0#Profile|(1,9,2)]]''''' berada dalam satu segitiga yang tidak terpisah oleh angka lain,
+# Angka 6, 18, 36, 60, 90 atau 91 - 1, 126, '''168''' atau 100 + 68, dan 6³ atau '''216''',
+# Angka '''''[[1#Skema|(6,1,9)]]''''' ada pada satu garis dengan 23, 43, '''101''', 139, '''289''' atau 17².
+
+Berikutnya kita bahas terapannya. Disini akan saya uraikan berupa kisi².
+
 Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 139|https://en.wikipedia.org/wiki/139_(number)]]'' menurut wikipedia:
+
 <blockquote>
 * 139 adalah bilangan prima ke-34 . Ini adalah bilangan prima kembar dengan 137.
 * Karena 141 adalah semi prima, 139 adalah bilangan prima Chen.
@@ -160,87 +242,6 @@ Pada skema alamiah korelasi antara angka '''50 ke 27''' ini adalah bahwasanya ra
 [[1#Basis|<img src=https://user-images.githubusercontent.com/36441664/96356174-26ed3f80-1115-11eb-8351-4c77b74653ea.png>]]
 
 ==Realisasi==
-
-Dari uraian di atas kita sampai pada kesimpulan bahwa skema angka ini dapat terealisasi dari tiga (3) angka prima yaitu (7,13,19) yang dikembangkan ke Skema ''[[Home#Properti|True Prime Pairs]]''. 
-
-; 7 x 13 x 19 = 1729
-
-[[Home#Properti|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
-
-<br>Berikutnya saya akan uraikan bagaimana penerapan dari skema ''True Prime Pairs'' yang terdiri dari '''tiga (3) layar''' masing² ditempati ''pasangan prima kembar'' selisih dua (2) berawal dari '''5 dan 7''':
-
-; 6 x 19 = 114
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+---------
-     |  1  | {5}
- {1}  +-----+
-     |  2  | {7}
------+-----+---  } 36
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+---------
-     |  5  | 17
-  3  +-----+     } 36
-     |  6  | 19
------+-----+---------
-```
-
-Dengan menyertakan basis angka [[139#Basis|enam (6)]] ke [[139#Khusus|tigapuluh enam (36)]] dari formasi [[139#Skema|True Prime Pairs]] maka kita akan sampai ke konfigurasi sistem secara keseluruhan:
-
-; 786 - 594 = 192 = 139 + 53
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-| 102 |   1 |   - |   - |   - |   - |   - | {36}| 139
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - | {86}| 286
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - | {40}|   1 |   - |   - | {73}| 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - | {47}| 247
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 | {50}|  30 |   8 |   - | 594 |{786}
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208   {90}|  31   208    50 | 943 |{1729}
-                     Δ
-                   77|78
-```
-
-Dengan demikian bisa kita tarik kesimpulan bahwa skema ''True Prime Pairs'' dari formasi (7,13,19) dikemas
-kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampuluh enam (66)]]''.
-
-; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
-
-[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
-
-<br>Pada ulasan² kita sudah bahas filosofi tiap baris terhadap Skema-139 dimana outputnya kita setel sebagai sentral utama sehingga berfungsi sebagai formasi [[139#pola|dobel helix]] dari angka satu (1).
-
-; 2 x 11 x 13 = 286
-
-[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg>]]
-
-<br>Fenomena angka ini sejatinya terjadi secara alamiah berdasarkan karakter angka². Seperti yang sudah dibahas di ''[[Home#Orientasi|Pratinjau]]'', menurut saya skema dibawah ini adalah yang paling mendekati.
-
-; 6 x 114 - 30 - 30 - 5 = 619 = 114th prime
-
-[[<img src=https://user-images.githubusercontent.com/36441664/90983338-96bccf00-e597-11ea-9f81-9a3847c0be27.jpg width=700>|https://www.google.com/search?q=the+hexagon+chart&tbm=isch]]
-
-<br>Sebenarnya dia bahas ''[[soal market|https://en.wikipedia.org/wiki/William_Delbert_Gann#Practical_examples]]'' namun skema dari angka² yang tercantum mengarah ke apa yang sudah kita bahas di atas utamanya yang berhubungan dengan '''101, 192, dan 619'''.
-
-# Angka proses '''96''' ada di ujung angka 1 dan urut '''''96,68,73,74,1''''' dalam sebidang,
-# Angka '''''[[0#Profile|(1,9,2)]]''''' berada dalam satu segitiga yang tidak terpisah oleh angka lain,
-# Angka 6, 18, 36, 60, 90 atau 91 - 1, 126, '''168''' atau 100 + 68, dan 6³ atau '''216''',
-# Angka '''''[[1#Skema|(6,1,9)]]''''' ada pada satu garis dengan 23, 43, '''101''', 139, '''289''' atau 17².
-
-Berikutnya kita bahas terapannya. Disini akan saya uraikan berupa kisi².
 
 ===Delivery===
 
