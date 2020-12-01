@@ -602,6 +602,27 @@ True Prime Pairs:
 
 ```
 
+Dari skema ini kita dapatkan transformasi dari Skema-12 ke Skema-34 yaitu angka '''12 ke 139''' seperti yang angkanya ditunjukan pada sisi kiri ke kanan dari bangun ''tetraktis''.
+
+```
+-----+-----+-----+-----+-----+
+ 19¨ |  1  |  2  |  3  |  4  | 4¤
+     +-----+-----+-----+-----+
+ 17¨ |  5  |  6  |  7  |  8  | 4¤
+     +-----+-----+-----+-----+
+ 12¨ |  9  | 10  |  2¤ (M dan F)
+     +-----+-----+-----+      
+ 11¨ | 11  |{12} | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
+     +-----+-----+-----+-----+                                        
+ 19¨ | 14  | 15  | 16  | 17  | 4¤    
+     +-----+-----+-----+-----+
+ 18¨ | 18  | 19  | 20  | 3¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  | 29  | 9¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+{139}|------------------------ 9' -------------------------|
+```
+
 Dengan adanya formasi ini Anda bisa lihat bahwa formasi 43 akan dibawa ke formasi 35 hasilnya secara keseluruhan adalah transformasi 5' dan 3' di blok 11 ke formasi 3' dan 5' di blok 43.
 
 ; Φ((13,12),(12,18)) = Φ(13,((19,18),(18,43)) = Φ(13,37,61) = Φ(6,12,18)th prime
