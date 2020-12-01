@@ -419,15 +419,29 @@ Formasi-1729 adalah ''dobel helix'' via '''''123''''' objek repository ''[[11#Ma
        Φ17 Φ29                                    {123}={11®}
 ```
 
-Proses (6,12,18) ini dapat dikorelasikan dengan proses pada skema dobel helix dari '''DNA''', skema transkrip '''RNA''', dan translasi ke '''Protein'''. Anda bisa simak video nya dengan klik gambar berikut:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png>|https://youtu.be/6rv5Z8EBXwY]]
-
-Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor '''(6,12,18)''' dari ''True Prime Pairs''. 
+Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor '''(6,12,18)''' dari ''True Prime Pairs'':
 
 ; Φ(13:9) = Φ(29th prime) = Φ(109) = (2+69) + 68 = 71 + 68 = 139
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  | {5}
+ {1}  +-----+
+     |  2  | {7}
+-----+-----+---  } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36
+     |  6  | 19
+-----+-----+---------
+
 True Prime Vektors ζ(s):
 (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
@@ -438,7 +452,7 @@ True Prime Vektors ζ(s):
      |  |             +-----+-----+-----+-----+             |          |      |
      |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
      |  |  |          +-----+-----+-----+-----+             |   |      |     ---
-      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | 5®   |      |
+      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    |{5®}  |      |
         |  |          +-----+-----+-----+-----+                 |      |      |
          --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
 289        |          +-----+-----+-----+-----+-----+                  |      |
@@ -448,7 +462,7 @@ True Prime Vektors ζ(s):
      |                +-----+-----+-----+                              |      |
      |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
      |  |             +-----+-----+-----+                       |      |      |
-     |  |  86‹- {13}:9|   9 |  60 |  69 ({27}) «-- Δ (Rep Fork) | 2®   |      |
+     |  |  86‹- {13}:9|   9 |  60 | {69} (27) «-- Δ (Rep Fork)  |{2®}  |      |
      |  |  |          +-----+-----+-----+                       |      |     ---
      |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
      |  |             +-----+-----+-----+                              |      |
@@ -467,7 +481,7 @@ True Prime Vektors ζ(s):
          --|---› 28:17| 100 | 100 (50) --------------------------»           19¨
 168        |          +-----+                                                 |
 |         102-›29:{18}|  50 | 50({68}) ---------> Δ                           |
-----------------------+-----+           
+----------------------+-----+                                                ---
 ```
 
 Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
@@ -497,6 +511,12 @@ Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 2
 ''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
 
 Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
+
+Proses (6,12,18) ini dapat dikorelasikan dengan proses pada skema dobel helix dari '''DNA''', skema transkrip '''RNA''', dan translasi ke '''Protein'''. Anda bisa simak video nya dengan klik gambar berikut:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png>|https://youtu.be/6rv5Z8EBXwY]]
+
+Berikutnya kita akan bahas lebih lanjut filosofi (6,12,18) ini.
 
 ====Diagram====
 
