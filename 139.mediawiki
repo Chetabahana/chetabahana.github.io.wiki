@@ -650,6 +650,21 @@ Dengan adanya formasi ini Anda bisa lihat bahwa formasi 43 akan dibawa ke formas
                     Δ                 Δ                 Δ       
 ```
 
+Sedangkan pada Skema-12 konfigurasi detilnya adalah seperti berikut ini:
+
+```json
+#8  |--------- 6® ----------|---------- 6® ------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}| 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | (1,77) = 12®
+------+---|---+---+---+---+---+---+---+---+----+----+----+----
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6®
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - | (4,2) = 6®
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ   Δ                                          Δ
+       Φ17 Φ29                                        123
+```
+
 Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
 
 ''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
