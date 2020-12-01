@@ -397,6 +397,23 @@ Skema dari angka 25 ini ujungnya juga ada di angka 29. Maka format ini jadi pija
 
 [[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
 
+Skema-12 ke formasi ''dobel helix:1729'' dibentuk '''''123''''' objek repository ''[[11#Manuscript|sebelas (11)]]'' yang ''[[Skema#Implementasi|berkorelasi]]'' (6,12,18)® dengan '''''43''''' objek ''[[13#Manuscript|tigabelas (13)]]'' dan '''''77''''' objek ''[[25#Manuscript|duapuluh lima (25)]]'' via 4 x id: '''''[[29#Manuscript|26 sd 29]]'''''.
+
+; 13® + (4,2) = 43
+
+```json
+  #8  |--------- 6® ----------|---------- 6® ------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| (1,77) = 12® « 25
+------+---|---+---+---+---+---+---+---+---+----+----+----+----
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6® « 11
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - | (4,2) = 6® « 13
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ   Δ                                          Δ
+       Φ17 Φ29                                    {123}={11®}
+```
+
 Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor dari ''True Prime Pairs''. 
 
 ; Φ(13:9) = Φ(29th prime) = Φ(109) = (2+69) + 68 = 71 + 68 = 139
@@ -624,23 +641,6 @@ Dari skema ini kita dapatkan transformasi dari Skema-12 ke Skema-34 yaitu angka 
  43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  | 29  | 9¤
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
 {139}|------------------------ 9' -------------------------|
-```
-
-Skema-12 ke formasi ''dobel helix:1729'' dibentuk '''''123''''' objek repository ''[[11#Manuscript|sebelas (11)]]'' yang ''[[Skema#Implementasi|berkorelasi]]'' (6,12,18)® dengan '''''43''''' objek ''[[13#Manuscript|tigabelas (13)]]'' dan '''''77''''' objek ''[[25#Manuscript|duapuluh lima (25)]]'' via 4 x id: '''''[[29#Manuscript|26 sd 29]]'''''.
-
-; 13® + (4,2) = 43
-
-```json
-  #8  |--------- 6® ----------|---------- 6® ------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| (1,77) = 12® « 25
-------+---|---+---+---+---+---+---+---+---+----+----+----+----
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6® « 11
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - | (4,2) = 6® « 13
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ   Δ                                          Δ
-       Φ17 Φ29                                    {123}={11®}
 ```
 
 Dengan adanya formasi ini Anda bisa lihat bahwa formasi 43 akan dibawa ke formasi 35 hasilnya secara keseluruhan adalah transformasi 5' dan 3' di blok 11 ke formasi 3' dan 5' di blok 43.
