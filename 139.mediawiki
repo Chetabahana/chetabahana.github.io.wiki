@@ -272,8 +272,6 @@ Jika dengan cara ini kita sudah dapatkan angka 10 maka dapat dipastikan bahwasan
 
 ====Profile====
 
-===Node===
-
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
 [[13#Analogi|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
@@ -289,6 +287,8 @@ Angka 25 merupakan angka persegi dari angka ''[[5#Pola|lima (5)]]'' sehingga dob
 Skema angka 25 ini ujungnya juga ada di '''17 dan 29'''. Maka format ini jadi pijakan karena makin sedikit rumus yang beroperasi hasil akhirnya semakin akurat seperti yang seharusnya terjadi.
 
 [[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
+
+===Node===
 
 Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor '''(6,12,18)''' dari ''True Prime Pairs'':
 
@@ -355,6 +355,16 @@ True Prime Vektors ζ(s):
 ----------------------+-----+                                                ---
 ```
 
+Formasi ''True Prime Pairs'' ini bekerja sesuai kaidah bilangan prima yaitu di angka dua (2) yang dibawa oleh '''5 ke 7''' kemudian enam (6) membawa mereka dua (2) kali ke (11,13) dan (17,19).
+
+Proses ini menimbulkan formasi tiga (3) kali enam (6) secara berurut (6,12,18) dimana pada titik 18 dibawa ke akar digitalnya yaitu sembilan (9), proses ini dikenal dengan istilah 3,6,9.
+
+Faktor prima dari 9 adalah '''3x3''' maka sistem bekerja pada bidang persegi dimana proses sebelumnya menjadi satu (1) unit sehingga membawa angka '''18 ke 19''' karenanya dia merupakan ''[[program#pattern|angka batas]]''. 
+
+Proses yang sama kembali berulang membawa mereka ke '''3x3x3''' yaitu 27 yang merupakan bidang kubus danterus berulang dengan skema yang sama dimana ujungnya adalah skema '''in-out'''.
+ 
+====Theory====
+
 Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
 
 ; Φ(11,13) = (114 - 10²) + 13 = 27
@@ -382,8 +392,6 @@ Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 2
 ''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
 
 Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
-
-====Theory====
 
 ====Outline====
 
