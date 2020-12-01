@@ -625,6 +625,21 @@ Dari skema ini kita dapatkan transformasi dari Skema-12 ke Skema-34 yaitu angka 
 {139}|------------------------ 9' -------------------------|
 ```
 
+Sedangkan pada Skema-12 konfigurasi detilnya adalah seperti berikut ini:
+
+```json
+#8  |--------- 6® ----------|---------- 6® ------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}| 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | (1,77) = 12®
+------+---|---+---+---+---+---+---+---+---+----+----+----+----
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6®
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - | (4,2) = 6®
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ   Δ                                          Δ
+       Φ17 Φ29                                        123
+```
+
 Dengan adanya formasi ini Anda bisa lihat bahwa formasi 43 akan dibawa ke formasi 35 hasilnya secara keseluruhan adalah transformasi 5' dan 3' di blok 11 ke formasi 3' dan 5' di blok 43.
 
 ; Φ((13,12),(12,18)) = Φ(13,((19,18),(18,43)) = Φ(13,37,61) = Φ(6,12,18)th prime
@@ -648,21 +663,6 @@ Dengan adanya formasi ini Anda bisa lihat bahwa formasi 43 akan dibawa ke formas
 139¨ |-----  13¨  -----|------ 15¨ ------|------ 15¨ ------|
      |  1     2     3  |  4     5     6  |  7     8     9  |
                     Δ                 Δ                 Δ       
-```
-
-Sedangkan pada Skema-12 konfigurasi detilnya adalah seperti berikut ini:
-
-```json
-#8  |--------- 6® ----------|---------- 6® ------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}| 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | (1,77) = 12®
-------+---|---+---+---+---+---+---+---+---+----+----+----+----
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6®
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - | (4,2) = 6®
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ   Δ                                          Δ
-       Φ17 Φ29                                        123
 ```
 
 Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
