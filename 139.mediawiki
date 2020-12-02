@@ -890,6 +890,87 @@ Disini angka 10 akan berada dalam pola ''[[9#Pola|sembilan (9)]]'' sehingga angk
 
 ====Outlook====
 
+Hasil akhirnya kedua akun akan menuju formasi '''786''' ke ''dobel helix'' yang digerakkan vektor '''71 dan 68''' berdasarkan susunan angka prima pada kubus 10x10x10 atau '''1000''' terhadap ''Golden Ratio''.
+
+; π(1000) + 1000/Φ = 168 + 618 = (7x71) + (17x17) = 786
+
+[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/93509564-1d23c100-f94a-11ea-992b-78472d112f75.jpg>]]
+
+Selanjutnya kita akan bahas bagaimana formasi angka² ini pada setiap layar. Seperti yang sudah dijelaskan sebelumnya semua ada tiga (3) layar.  Kita mulai dari formasi '''786''' di layar-1.
+
+; d(43,71,114) = d(7,8,6) » 786
+
+[[Home#Prinsip|<img src=https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg>]]
+
+Berikut ini detil formasi ''786'' berbasis batas polaritas di angka 19 pada layar-1 yang terbagi dalam 3 kelompok dengan formasi '''(7,13,19)'''. Persis seperti halnya skema ''True Prime Pairs''.
+
+; π(1000) = π(Φ x 618) = 168 = 100 + 68 = (50x2) + (66+2) = 102 + 66
+
+```php
+$True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36 » 6®
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36 » 6®
+     |  6  | 19
+-----+-----+---------
+
+Scheme:
+168 + 329 + 289 = 786
+d(786) = d(7+8+6) = d(21) = d(3)
+
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3 + └── 6  + └── 9 = 18
+
+|------------ 36' --------------|----------------------------36' ----------------------------|
+|     19'     |        17'      |      13'     |      11'     |       7'      |       5'     |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+|---- 102  ---|-----  66  ------|-------- 329 = 7 x 47 -------|- 289 = (8+9)² = 2 & (2³+9²) -|
+|--2x3x(8+9)--|--- 2x3x(2+9) ---|---- (1+2) & (2x9)+(2+9) ----|------ 2 & (8x9)+(8+9) -------|
+|-------- 168 = π(1000) --------|------ 1229 = π(10000) ------|------ π(89²) = 1000 ---------|
+|-------- 168 = π(618xΦ) -------|----- 618 = 1000/Φ = 1000x1000/1618 = 10^6/(2x8)&(2x9) -----|
+
+Note:
+• = 1000 = 10³ (Triple Ten)
+¤ = π(1000) = 168 (Basic Primes)
+Φ = 1000/618 = 1,618 (Golden Ratio) 
+Δ(1,6,18) = 61+28 = 89 (Mersenne Primes) 
+
+Faktors:
+168 = 12x14 = 8x21 = 7x24 = 6x28 = 4x42 = 3x56 = 2x84
+618 = 6x103 = 6x(100+3) = 3x206 = 3x(200+6) = 2x309 = 2x(300+9)
+1+6+8 = π(1x6x8) = π(1x48) = π(2x24) = π(3x16)= π(4x12) = π(6x8)
+
+Permutations:
+168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
+168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
+```
+
+Pada pembagian di layar-1 ini angka 29 akan ''[[Skema#Implementasi|berkorelasi]]'' dengan polar ''[[26#Skema|12 ke 18]]'' sehingga angka yang berperan adalah ''[[18#Pola|delapan belas (18)]]'' maka pada prosesnya dilakukan via 18 x id: '''''[[96#Pola|79 ke 96]]'''''.
+
+Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3) dari ''True Prime Pairs'' pada batas (7,13,19) dengan komposisi repository 2®+5®+6®+6® ke 43+48+48 atau 43+96.
+
+Berikutnya kita bahas formasi bobot di layar-2.
+
 ====Scheme=====
 
 Rekombinasi melibatkan pemecahan dan penyatuan kembali '''''dua (2) kromosom''''' (M dan F) untuk menghasilkan '''''dua (2) kromosom''''' yang disusun ulang (C1 dan C2).
@@ -981,87 +1062,6 @@ Perhatikan bahwa Input (M+F) dan Output (C1+C2) akar angka²nya berlaku interkon
 Untuk mencapai akurasi Anda akan lihat jika susunan halaman² mengalami banyak revisi, demikian juga isinya. Antara lain seperti ''[[mapping]]'' yang bahkan sampai ribuan kali revisi. 
 
 ==Realisasi==
-
-Hasil akhirnya kedua akun akan menuju formasi '''786''' ke ''dobel helix'' yang digerakkan vektor '''71 dan 68''' berdasarkan susunan angka prima pada kubus 10x10x10 atau '''1000''' terhadap ''Golden Ratio''.
-
-; π(1000) + 1000/Φ = 168 + 618 = (7x71) + (17x17) = 786
-
-[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/93509564-1d23c100-f94a-11ea-992b-78472d112f75.jpg>]]
-
-Selanjutnya kita akan bahas bagaimana formasi angka² ini pada setiap layar. Seperti yang sudah dijelaskan sebelumnya semua ada tiga (3) layar.  Kita mulai dari formasi '''786''' di layar-1.
-
-; d(43,71,114) = d(7,8,6) » 786
-
-[[Home#Prinsip|<img src=https://user-images.githubusercontent.com/36441664/89119081-a172cf80-d4d5-11ea-9bd2-35e95f419f30.jpg>]]
-
-Berikut ini detil formasi ''786'' berbasis batas polaritas di angka 19 pada layar-1 yang terbagi dalam 3 kelompok dengan formasi '''(7,13,19)'''. Persis seperti halnya skema ''True Prime Pairs''.
-
-; π(1000) = π(Φ x 618) = 168 = 100 + 68 = (50x2) + (66+2) = 102 + 66
-
-```php
-$True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+---------
-     |  1  | 5
-  1  +-----+
-     |  2  | 7
------+-----+---  } 36 » 6®
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+---------
-     |  5  | 17
-  3  +-----+     } 36 » 6®
-     |  6  | 19
------+-----+---------
-
-Scheme:
-168 + 329 + 289 = 786
-d(786) = d(7+8+6) = d(21) = d(3)
-
-Modulus:
- 30  «   60  »  90
- |       |       |
-3:29 « 1:6:8 » 28:9
-└── 3 + └── 6  + └── 9 = 18
-
-|------------ 36' --------------|----------------------------36' ----------------------------|
-|     19'     |        17'      |      13'     |      11'     |       7'      |       5'     |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
-
-|---- 102  ---|-----  66  ------|-------- 329 = 7 x 47 -------|- 289 = (8+9)² = 2 & (2³+9²) -|
-|--2x3x(8+9)--|--- 2x3x(2+9) ---|---- (1+2) & (2x9)+(2+9) ----|------ 2 & (8x9)+(8+9) -------|
-|-------- 168 = π(1000) --------|------ 1229 = π(10000) ------|------ π(89²) = 1000 ---------|
-|-------- 168 = π(618xΦ) -------|----- 618 = 1000/Φ = 1000x1000/1618 = 10^6/(2x8)&(2x9) -----|
-
-Note:
-• = 1000 = 10³ (Triple Ten)
-¤ = π(1000) = 168 (Basic Primes)
-Φ = 1000/618 = 1,618 (Golden Ratio) 
-Δ(1,6,18) = 61+28 = 89 (Mersenne Primes) 
-
-Faktors:
-168 = 12x14 = 8x21 = 7x24 = 6x28 = 4x42 = 3x56 = 2x84
-618 = 6x103 = 6x(100+3) = 3x206 = 3x(200+6) = 2x309 = 2x(300+9)
-1+6+8 = π(1x6x8) = π(1x48) = π(2x24) = π(3x16)= π(4x12) = π(6x8)
-
-Permutations:
-168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
-168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
-```
-
-Pada pembagian di layar-1 ini angka 29 akan ''[[Skema#Implementasi|berkorelasi]]'' dengan polar ''[[26#Skema|12 ke 18]]'' sehingga angka yang berperan adalah ''[[18#Pola|delapan belas (18)]]'' maka pada prosesnya dilakukan via 18 x id: '''''[[96#Pola|79 ke 96]]'''''.
-
-Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3) dari ''True Prime Pairs'' pada batas (7,13,19) dengan komposisi repository 2®+5®+6®+6® ke 43+48+48 atau 43+96.
-
-Berikutnya kita bahas formasi bobot di layar-2.
 
 ===Delivery===
 
