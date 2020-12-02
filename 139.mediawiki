@@ -965,6 +965,92 @@ Berikutnya kita bahas formasi bobot di layar-2.
 
 ===Delivery===
 
+Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita bagi dalam dua (2) grup yaitu '''13 ke 68''' untuk Skema-23 (mulai dari ''[[Home|Pratinjau]]'') dan '''13 ke 139''' untuk Skema-34.
+
+```json
+                                   ----> Skema-12 | Skema-23 --->
+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
+ 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | .. |{68}|
+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
+                                             | 13 |
+                                             +----+
+                                             | .. |
+                                             +----+
+                                             |{68}|
+                                             +----+ ---
+                                             | 69 |   |
+                                       Δ     +----+   |
+                                       |     | .. |  {71}
+                                       |     +----+   |
+                                   Skema-34  |139 |   |
+                                             +----+ ---
+```
+
+Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan (69)]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat '''''[[71#Pola|tujuhpuluh satu (71)]]'''''.
+
+; 71 + 68 = 139
+
+```json
+True Prime Vektors ζ(s):
+(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
+
+----------------------+-----+-----+-----+                                    ---
+     7 --------- 1,2:1|   1 |  30 |  40 | {71} (2,3) ‹----------------        |
+     |                +-----+-----+-----+-----+                        |      |
+     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨
+     |  |             +-----+-----+-----+-----+             |          |      |
+     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
+     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
+      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | 5®   |      |
+        |  |          +-----+-----+-----+-----+                 |      |      |
+         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
+289        |          +-----+-----+-----+-----+-----+                  |      |
+ |          ----› 10:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6®   |
+  --------------------+-----+-----+-----+-----+-----+                  |     ---
+     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
+     |                +-----+-----+-----+                              |      |
+     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
+     |  |             +-----+-----+-----+                       |      |      |
+     |  |  86‹{13}:{9}|  60 |   9 |  {69} (27) «--- Δ (Rep Fork)| 2®   |      |
+     |  |  |          +-----+-----+-----+                       |      |     ---
+     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
+     |  |             +-----+-----+-----+                              |      |
+     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ----------        13¨
+329  |                +-----+-----+-----+                                     |
+  |   ‹--------- 19:12|  60 |  10 | 70 (36) ‹--------------------- Φ          |
+   -------------------+-----+-----+                                          ---
+    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
+     |                +-----+-----+                                           |
+     | 618 ‹- 21,22:14|  40 |   8 |  48 (40,41) ‹----------------------      17¨
+     |  |             +-----+-----+-----+-----+-----+                  |      |
+     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     | 6'®  |
+     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
+      --|--|-»24,27:16|  40 |   8 |  48 (43,44,45,46) ------------|----       |
+        |  |          +-----+-----+                               |           |
+         --|---› 28:17| 100 | 100 (50) --------------------------»           19¨
+168        |          +-----+                                                 |
+|         102 -› 29:18| 50  | 50({68}) ---------> Δ                           |
+----------------------+-----+
+```
+
+Skema 12 repository ini akan merupakan basis dari Skema-12 karenanya akan berlaku di setiap dari 114 repository sebelum lanjut ke Skema-23 (13 ke 68) dan Skema-34 (13 ke jumlah objek).
+
+Untuk membedakannya maka halaman² yang membahas Skema-34 diberi judul angka saja yaitu '''1 sd 139''' seperti halaman yang sedang Anda baca ini.
+
+Sedangkan untuk angka '''''[[Home#Polarisasi|13 ke 68]]''''' dari Skema-23 akan berupa susunan seperti ini:
+
+[[Home#Skema|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
+
+Seperti yang Anda lihat pada gambar maka <code>input</code> akan mewakili formasi repository dari angka '''1 sd 12''' ke Skema-12 sedangkan <code>query</code> dan <code>result</code> akan mewakili proses ke Skema-34.
+
+; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
+
+Maka titik temunya adalah pada jumlah angka dari kedua skema yaitu '''12 dan 34''' atau ''[[46#Pola|empatpuluh enam (46)]]'' yang merepresentasikan 23 pasang kromosom. 
+
+; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = (2 x 23) + 22 = 68
+
+Berikutnya kita akan bahas lebih detil tentang skema 2x23 ini.
+
 ====Grounds====
 
 ```json
@@ -1053,92 +1139,6 @@ Hal sama berlaku untuk angka keramat dari halaman untuk '''id: 139''' ini yang t
 Untuk id yang lain tentunya tak semudah itu. Anda bisa simak caranya pada halaman² dari angka terkait. Nah pada bagian ujung dari halaman 139 ini kita kumpulkan semua angka ''[[139#Skema|dobel helix]]'' ini.
 
 ====Diagram====
-
-Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita bagi dalam dua (2) grup yaitu '''13 ke 68''' untuk Skema-23 (mulai dari ''[[Home|Pratinjau]]'') dan '''13 ke 139''' untuk Skema-34.
-
-```json
-                                   ----> Skema-12 | Skema-23 --->
----+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
- 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | .. |{68}|
----+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
-                                             | 13 |
-                                             +----+
-                                             | .. |
-                                             +----+
-                                             |{68}|
-                                             +----+ ---
-                                             | 69 |   |
-                                       Δ     +----+   |
-                                       |     | .. |  {71}
-                                       |     +----+   |
-                                   Skema-34  |139 |   |
-                                             +----+ ---
-```
-
-Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan (69)]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat '''''[[71#Pola|tujuhpuluh satu (71)]]'''''.
-
-; 71 + 68 = 139
-
-```json
-True Prime Vektors ζ(s):
-(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
-
-----------------------+-----+-----+-----+                                    ---
-     7 --------- 1,2:1|   1 |  30 |  40 | {71} (2,3) ‹----------------        |
-     |                +-----+-----+-----+-----+                        |      |
-     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨
-     |  |             +-----+-----+-----+-----+             |          |      |
-     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
-     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
-      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | 5®   |      |
-        |  |          +-----+-----+-----+-----+                 |      |      |
-         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
-289        |          +-----+-----+-----+-----+-----+                  |      |
- |          ----› 10:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6®   |
-  --------------------+-----+-----+-----+-----+-----+                  |     ---
-     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
-     |                +-----+-----+-----+                              |      |
-     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
-     |  |             +-----+-----+-----+                       |      |      |
-     |  |  86‹{13}:{9}|  60 |   9 |  {69} (27) «--- Δ (Rep Fork)| 2®   |      |
-     |  |  |          +-----+-----+-----+                       |      |     ---
-     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
-     |  |             +-----+-----+-----+                              |      |
-     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ----------        13¨
-329  |                +-----+-----+-----+                                     |
-  |   ‹--------- 19:12|  60 |  10 | 70 (36) ‹--------------------- Φ          |
-   -------------------+-----+-----+                                          ---
-    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
-     |                +-----+-----+                                           |
-     | 618 ‹- 21,22:14|  40 |   8 |  48 (40,41) ‹----------------------      17¨
-     |  |             +-----+-----+-----+-----+-----+                  |      |
-     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     | 6'®  |
-     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
-      --|--|-»24,27:16|  40 |   8 |  48 (43,44,45,46) ------------|----       |
-        |  |          +-----+-----+                               |           |
-         --|---› 28:17| 100 | 100 (50) --------------------------»           19¨
-168        |          +-----+                                                 |
-|         102 -› 29:18| 50  | 50({68}) ---------> Δ                           |
-----------------------+-----+
-```
-
-Skema 12 repository ini akan merupakan basis dari Skema-12 karenanya akan berlaku di setiap dari 114 repository sebelum lanjut ke Skema-23 (13 ke 68) dan Skema-34 (13 ke jumlah objek).
-
-Untuk membedakannya maka halaman² yang membahas Skema-34 diberi judul angka saja yaitu '''1 sd 139''' seperti halaman yang sedang Anda baca ini.
-
-Sedangkan untuk angka '''''[[Home#Polarisasi|13 ke 68]]''''' dari Skema-23 akan berupa susunan seperti ini:
-
-[[Home#Skema|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
-
-Seperti yang Anda lihat pada gambar maka <code>input</code> akan mewakili formasi repository dari angka '''1 sd 12''' ke Skema-12 sedangkan <code>query</code> dan <code>result</code> akan mewakili proses ke Skema-34.
-
-; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
-
-Maka titik temunya adalah pada jumlah angka dari kedua skema yaitu '''12 dan 34''' atau ''[[46#Pola|empatpuluh enam (46)]]'' yang merepresentasikan 23 pasang kromosom. 
-
-; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = (2 x 23) + 22 = 68
-
-Berikutnya kita akan bahas lebih detil tentang skema 2x23 ini.
 
 ===Template===
 
