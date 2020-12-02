@@ -969,15 +969,21 @@ Berikutnya kita bahas formasi bobot di layar-2.
 
 ===Delivery===
 
+'''100 ke 123'''
+
+[[https://user-images.githubusercontent.com/36441664/97624228-6858e580-1a59-11eb-9e84-b3968a763309.jpg]]
+
+''<blockquote>'''A yeast ARS element''': The element contains an '''11-base-pair''' ARS consensus sequence (ACS), which is the specific binding site of the origin replication complex (ORC). '''Three additional elements (B1, B2, and B3)''' are individually not essential but together contribute to ARS function.</blockquote>''
+
 ```json
-#8  |------- 5® --------|----------- 6® -----------|
-------+---+---+---+---+---+---+---+---+----+----+----+
- repo | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 77
-------+---+---+---+---+---+---+---+---+----+----+----+----
- blok | 9 | 7 | 9 | 6 | 7 | 8 | 8 | 5 |  8 |  8 | {3}| 78
-------+---+---+---+---+---+---+---+---+----+----+----+
-                                                   Δ
-                                                100-123
+  #8  |   |------- 5® --------|----------- 6® -----------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | - | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 77
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ blok | - | 9 | 7 | 9 | 6 | 7 | 8 | 8 | 5 |  8 |  8 | {3}| 78
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+                                                      Δ
+                                                   100-123
 ```
 
 Karena '''78 ke 96''' dan '''77 ke 139''' merupakan ujung dari pemetaan maka angka untuk '''id: 96''' akan sama dengan jumlah objek dari angka ''[[78#Pola|tujuhpuluh tujuh (78)]]'' yaitu '''empat puluh (40)''':
