@@ -93,12 +93,13 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 139|https://e
 
 Dengan menyertakan basis angka [[139#Basis|enam (6)]] ke [[139#Khusus|tigapuluh enam (36)]] dari formasi [[139#Skema|True Prime Pairs]] maka kita akan sampai ke konfigurasi sistem secara keseluruhan:
 
-; 786 - 594 = 192 = 139 + 53
-
-
 ''<blockquote>114 is the biggest difference of two consecutive six-digit primes (492113 and 492227).</blockquote>''
 
 ; 114 = 2 x 3 x 19
+
+Cara memyusunnya adalah dengan menyandingkan angka 114 dengan skema ''True Prime Pairs'' dimana targetnya adalah angka 192 yang merupakan jumlah dari '''53 dan 139'''.
+
+; 786 - 594 = 192 = 139 + 53
 
 ```json
  i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
@@ -107,11 +108,11 @@ Dengan menyertakan basis angka [[139#Basis|enam (6)]] ke [[139#Khusus|tigapuluh 
 ----+----+------+------+-----+------+-----+-----
  2  |  7 |   27 |  228 | 201 |  247 | 200 | {47}
 ----+----+------+------+-----+------+-----+-----
- 3  | 11 |  311 |  342 |  31 |  139 |  41 |  98
+ 3  | 11 |  311 |  342 |  31 | {139}|  41 |  98
 ----+----+------+------+-----+------+-----+-----
  4  | 13 |  413 |  456 |  43 |  286 | 200 |  86
 ----+----+------+------+-----+------+-----+-----
- 5  | 17 |  517 |  570 |  53 |  157 |  50 | 107
+ 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
 ----+----+------+------+-----+------+-----+-----
  6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
 ----+----+------+------+-----+------+-----+-----
