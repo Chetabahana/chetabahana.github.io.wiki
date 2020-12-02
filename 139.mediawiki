@@ -1529,11 +1529,29 @@ Permutation:
 20x10 + 2x(13+12+18) = 200 + 2x(25+18) = 200 + 2x43 = 286
 ```
 
-'''100 ke 123'''
+; 2x10 + 9 = 20 + 9 = 29
 
-[[18#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624228-6858e580-1a59-11eb-9e84-b3968a763309.jpg width=600>]]
-
-''<blockquote>'''A yeast ARS element''': The element contains an '''11-base-pair''' ARS consensus sequence (ACS), which is the specific binding site of the origin replication complex (ORC). '''Three additional elements (B1, B2, and B3)''' are individually not essential but together contribute to ARS function.</blockquote>''
+```json
+               --------------‹-----------
+              |                          |
+              v                          |
+-----+-----+-----+-----+-----+           |
+  1' |  1  | {2} |  3  |  4  | 4¤        |
+     +-----+-----+-----+-----+           |
+  2' |  5  |  6  |  7  |  8  | 4¤        |
+     +-----+-----+-----+-----+           Δ 20 x10 = 200
+  3' |  9  |{10} |  2¤ (M dan F)         |
+     +-----+-----+-----+                 |
+  4' | 11  | 12  | 13  | 3¤              |
+     +-----+-----+-----+-----+           |                                  
+  5' | 14  | 15  | 16  | 17  | 4¤        |
+     +-----+-----+-----+-----+           |
+  6' | 18  | 19  |{20} | 3¤   -----›-----
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  ∑  | 21  | 22  | 23  | 24  |{25} | 26  | 27  | 28  | 29  | 9¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     |----------------------- {9'} ------------------------|
+```
 
 ```json
 -----+-----+-----+-----+-----+                                               ---
@@ -1556,6 +1574,12 @@ Permutation:
               Δ                 Δ                 Δ      
                              100+43            100+43
 ```
+
+'''100 ke 123'''
+
+[[18#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624228-6858e580-1a59-11eb-9e84-b3968a763309.jpg width=600>]]
+
+''<blockquote>'''A yeast ARS element''': The element contains an '''11-base-pair''' ARS consensus sequence (ACS), which is the specific binding site of the origin replication complex (ORC). '''Three additional elements (B1, B2, and B3)''' are individually not essential but together contribute to ARS function.</blockquote>''
 
 ```json
     | 286=2x11x13  |
