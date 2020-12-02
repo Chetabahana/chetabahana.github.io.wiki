@@ -1048,6 +1048,17 @@ Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita b
 
 ====Grounds====
 
+```json
+#8  |------- 5® --------|----------- 6® -----------|
+------+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 77
+------+---+---+---+---+---+---+---+---+----+----+----+----
+ blok | 9 | 7 | 9 | 6 | 7 | 8 | 8 | 5 |  8 |  8 | {3}| 78
+------+---+---+---+---+---+---+---+---+----+----+----+
+                                                   Δ
+                                                100-123
+```
+
 Karena '''78 ke 96''' dan '''77 ke 139''' merupakan ujung dari pemetaan maka angka untuk '''id: 96''' akan sama dengan jumlah objek dari angka ''[[78#Pola|tujuhpuluh tujuh (78)]]'' yaitu '''empat puluh (40)''':
 
 ; 96 (output) = 78 (objek) = 40
