@@ -234,76 +234,6 @@ Dan ini juga sebabnya kenapa DNA itu bentuknya torus berpilin dan muter² dalam 
 
 ====Shape====
 
-Untuk validasinya maka kita perlu mengambil suatu konstanta. Berikut dengan π yang digunakan di atas maka dari sekian banyak konstanta ada [[3|tiga (3)]] yang sering diambil yaitu (π,e,Φ):
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png width=500>|https://www.primesdemystified.com/#factorization]]
-
-Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubungkan antara ''[[e dan π|https://id.m.wikipedia.org/wiki/Identitas_Euler]]'' memakai bilangan imajiner. 
-
-'''''e<sup>iπ</sup> = 1'''''
-
-Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang.
-
-Jumlah digit masing² bisa mencapai trilyunan jumlahnya. Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
-
-[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
-
-Disini Anda dapat mengambil angka 157 sebagai bilangan prima ke-37 via ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[Programming#pola|ke-1729]]'' sebagai kunci dari ''True Prime Pairs''.
-
-```json
-Euleur's Numbers:
-10 digit unrepeated 
-from 1729th = 0719425863
-
-3rd digit = 1
-7th digit = 5
-157 = 37th prime
-```
-
-Angka 157 ini merupakan media sehingga sistem mencapai skema '''in-out''' ke angka 17. Pada tabulasi berikut Anda bisa simak bagaima proses transfer '''57 ke 157''' dilakukan via angka 100.
-
-; ½ x (90 + 110) + 57 = 100 + 57 = 157
-
-```json
-layer| 1st |       2nd       |                3rd                |∑(2,3)
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     |  7  |{19} | 38  | 62  | 63  | 64  | 93  | 94  | 95  | 139        |
-  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      5¨
-     |     |  8  | 20  |{39} | 65  | 66  | 68  | 96  | 97  | 98  |            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     |  9  | 21  | 40  |{43} | 67  | 69  | 99  | 100 | 101 | 286        |
-     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      7¨
-     |     | 10  | 22  | 41  | 44  |{45} | 70  | 102 | 103 | 104 |            |
-  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 11  | 23  | 42  | 46  | 47  |{71} | 105 | 106 | 107 | 114        |
-     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     11¨
-     |     |{12} | 24  | 25  | 48  | 49  | 72  |{108}| 109 |{110}|            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 13  |{26} | 27  | 50  | 51  | 73  | 74  |{111}| 112 | 247        |
-     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     13¨
-     |     | 14  | 28  |{29} | 52  | 53  | 75  |{76} | 113 |{114}|            |
-  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 15  | 30  | 31  |{54} | 55  |{77} | 78  | 79  | 80  |{157}       |
-     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     17¨
-     |     | 16  | 32  | 33  | 56  |{57} | 81  | 82  | 83  | 84  |            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 17  | 34  | 35  |{58} | 59  |{85} | 86  | 87  | 88  | 786        |
-  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     19¨
-     |     | 18  | 36  |{37} | 60  | 61  | 89  |{90} | 91  | 92  |            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-  ∑  |  21 | 150 |     |     |     |     |     |     |     |     | 1729
-
-     |--------------------------------------------------- 16¨ ---|
-     |--------------------------------------- 15¨ ---|
-     |--------------------------- 14¨ ---|
-     |--------------- 13¨ ---|
-     |--- 12¨ ---|
-```
-
-Dengan demikian ''57 ke 157'' ini simetris ke 114 via perkalian angka '''9 dan 11''' dengan akar 100 atau ''[[10#Pola|sepuluh (10)]]'' sekaligus sebagai jumlah '''2 dan 8''' dari 28 maupun bilangan '''prima ke-10''' yaitu 29.
-
-Jika dengan cara ini kita sudah dapatkan angka 10 maka dapat dipastikan bahwasanya formasi dari 114 repository seluruhnya siap pada posisinya.
-
 ====Profile====
 
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
@@ -979,6 +909,76 @@ Karakter ini tercatat di wikipedia sebagai salah satu keistimewaan yang dimiliki
 </blockquote>''
 
 ====Scheme====
+
+Untuk validasinya maka kita perlu mengambil suatu konstanta. Berikut dengan π yang digunakan di atas maka dari sekian banyak konstanta ada [[3|tiga (3)]] yang sering diambil yaitu (π,e,Φ):
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png width=500>|https://www.primesdemystified.com/#factorization]]
+
+Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubungkan antara ''[[e dan π|https://id.m.wikipedia.org/wiki/Identitas_Euler]]'' memakai bilangan imajiner. 
+
+'''''e<sup>iπ</sup> = 1'''''
+
+Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang.
+
+Jumlah digit masing² bisa mencapai trilyunan jumlahnya. Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
+
+[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
+
+Disini Anda dapat mengambil angka 157 sebagai bilangan prima ke-37 via ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[Programming#pola|ke-1729]]'' sebagai kunci dari ''True Prime Pairs''.
+
+```json
+Euleur's Numbers:
+10 digit unrepeated 
+from 1729th = 0719425863
+
+3rd digit = 1
+7th digit = 5
+157 = 37th prime
+```
+
+Angka 157 ini merupakan media sehingga sistem mencapai skema '''in-out''' ke angka 17. Pada tabulasi berikut Anda bisa simak bagaima proses transfer '''57 ke 157''' dilakukan via angka 100.
+
+; ½ x (90 + 110) + 57 = 100 + 57 = 157
+
+```json
+layer| 1st |       2nd       |                3rd                |∑(2,3)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     |  7  |{19} | 38  | 62  | 63  | 64  | 93  | 94  | 95  | 139        |
+  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      5¨
+     |     |  8  | 20  |{39} | 65  | 66  | 68  | 96  | 97  | 98  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     |  9  | 21  | 40  |{43} | 67  | 69  | 99  | 100 | 101 | 286        |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      7¨
+     |     | 10  | 22  | 41  | 44  |{45} | 70  | 102 | 103 | 104 |            |
+  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 11  | 23  | 42  | 46  | 47  |{71} | 105 | 106 | 107 | 114        |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     11¨
+     |     |{12} | 24  | 25  | 48  | 49  | 72  |{108}| 109 |{110}|            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 13  |{26} | 27  | 50  | 51  | 73  | 74  |{111}| 112 | 247        |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     13¨
+     |     | 14  | 28  |{29} | 52  | 53  | 75  |{76} | 113 |{114}|            |
+  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 15  | 30  | 31  |{54} | 55  |{77} | 78  | 79  | 80  |{157}       |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     17¨
+     |     | 16  | 32  | 33  | 56  |{57} | 81  | 82  | 83  | 84  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 17  | 34  | 35  |{58} | 59  |{85} | 86  | 87  | 88  | 786        |
+  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     19¨
+     |     | 18  | 36  |{37} | 60  | 61  | 89  |{90} | 91  | 92  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+  ∑  |  21 | 150 |     |     |     |     |     |     |     |     | 1729
+
+     |--------------------------------------------------- 16¨ ---|
+     |--------------------------------------- 15¨ ---|
+     |--------------------------- 14¨ ---|
+     |--------------- 13¨ ---|
+     |--- 12¨ ---|
+```
+
+Dengan demikian ''57 ke 157'' ini simetris ke 114 via perkalian angka '''9 dan 11''' dengan akar 100 atau ''[[10#Pola|sepuluh (10)]]'' sekaligus sebagai jumlah '''2 dan 8''' dari 28 maupun bilangan '''prima ke-10''' yaitu 29.
+
+Jika dengan cara ini kita sudah dapatkan angka 10 maka dapat dipastikan bahwasanya formasi dari 114 repository seluruhnya siap pada posisinya.
 
 ==Realisasi==
 
