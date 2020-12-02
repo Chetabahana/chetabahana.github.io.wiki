@@ -1553,6 +1553,12 @@ Permutation:
      |----------------------- {9'} ------------------------|
 ```
 
+'''100 ke 123'''
+
+[[18#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624228-6858e580-1a59-11eb-9e84-b3968a763309.jpg width=600>]]
+
+''<blockquote>'''A yeast ARS element''': The element contains an '''11-base-pair''' ARS consensus sequence (ACS), which is the specific binding site of the origin replication complex (ORC). '''Three additional elements (B1, B2, and B3)''' are individually not essential but together contribute to ARS function.</blockquote>''
+
 ```json
 -----+-----+-----+-----+-----+                                               ---
  19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
@@ -1572,16 +1578,10 @@ Permutation:
 139¨ |-----  13¨  -----|------ 15¨ ------|------ 15¨ ------|
      |  1     2     3  |  4     5     6  |  7     8     9  |
               Δ                 Δ                 Δ      
-                             100+43            100+43
+         (B1,B2,B3)        100+43 (ORC)     100+43 (ORC) 
 ```
 
-'''100 ke 123'''
-
-[[18#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624228-6858e580-1a59-11eb-9e84-b3968a763309.jpg width=600>]]
-
-''<blockquote>'''A yeast ARS element''': The element contains an '''11-base-pair''' ARS consensus sequence (ACS), which is the specific binding site of the origin replication complex (ORC). '''Three additional elements (B1, B2, and B3)''' are individually not essential but together contribute to ARS function.</blockquote>''
-
-; 100+43 + 100+43 = 143 + 143 = 200 + 86 =286 = 2 x 11 x 13
+; 100+43 + 100+43 = 143 + 143 = 200 + 86 =286 = 2 x 11 x 13 = 11-base-pair
 
 ```json
     |100+43 100+43 |
