@@ -121,71 +121,6 @@ Kedua angka ini pada ahirnya akan saling berebut pengaruh satu sama lain, dampak
 
 ===Form===
 
-Secara perhitungan matematis pengaruh vektor ini tentunya tidaklah sesederhana cerita di atas. 
-
-Sampai saat ini perhitungan terhadap dampak persis yang diakibatkan khususnya pada benda² bergerak di sekitar kehidupan kita seperti benda cair atau asap masih menjadi ''[[Collections#turbulen|unsolved case]]''. 
-
-Hal ini akan saya bahas khusus secara terpisah di [[bagian tersendiri|https://github.com/chetabahana/model/wiki]].
-
-Sekarang kita bahas lebih detil pengaruh vektor 71 pada angka dua dan tiga ini. Tabulasinya dapat dilihat pada tabel 31 angka berikut:
-
-; 71 = 1 + 30 + 40, 71 - 40 = 31
-
-```
-13, 16, 18, 21, 23, 25, 28, 30,
-32, 34, 36, 38, 40, 42, 45,
-47, 49, 51, 53, 55, 57,
-59, 61, 63, 65, 67,
-69, 71, 73, 75, 77
-```
-
-[[55#manuscript|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
-
-Jadi tiga (3) ambil posisi pada angka 13, 18, 25, 42 dan berhenti di angka 45 selanjutnya hanya angka dua (2) yang punya kendali sampai 77 via angka ''[[55#manuscript|limapuluh lima (55)]]''.
-
-```
-2"=22, 3"=33, 2" + 3" = 5" = 55
-2" + 5" = 7" = 77
-
-2' and 3' » 13 to 45, Δ = 32
-2' » 13 to 77, Δ = 64
-
-3': 13,18,25,42
-Δ = 5,7,17
-Φ = 2,10
-```
-
-Dari sini kita dapat lihat bahwa angka 2 menggandeng ke angka 10 dalam mengimbangi tarik menarik ini di angka lima sehingga muncul istilah simbol prime 5' dan 3'. 
-
-''<blockquote><b>2</b> and <b>10</b> act as '''doubler''' alternating between the doubling of prime next to them and across (Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>).</blockquote>''
-
-Itu pula sebabnya angka ''[[102#pola|seratus dua (102)]]'' adalah satu²nya solusi terbaik memulai proses karena selain memiliki angka 10 dan 2 dia juga berada diatas 77 dan dibawah ''[[Program#metode|angka dasar]]'' yaitu 114.
-
-; 3Φ = 200 = 100 x 2 » 100 + 2 = 102
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|{102}|   1 |   - |   - |   - |   - |   - |  36 | 139
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  47 | 247
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |  40 |   1 |   - |   - |  73 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  86 | 286
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208    90 |  31   208    50 | 943 | 1729
-
-Permutations:
-943 - 594 = 349, 786 - 594 = 192
-31 + 208 + 90 + 31 + 208 + 50 = 618
-102 + 1 + 200 + 40 + 1 + 200 + 50 = 594
-66 + (31,8,50,31,8) = 78 + (50+66) » 786
-168+618=786, 786+157=943, 786+786+157=1729
-```
 
 ====Shape====
 
@@ -393,6 +328,72 @@ Dengan demikian seberapun kekuatan dua (2) dan tiga (3) mereka akhirnya tunduk p
 <br>Dengan kata lain angka 168 ini yang menyeimbangkan tarik menarik vektor antara angka dua dan tiga karena sistem akan selalu kembali ke angka ini.
 
 ====Khusus====
+
+Secara perhitungan matematis pengaruh vektor ini tentunya tidaklah sesederhana cerita di atas. 
+
+Sampai saat ini perhitungan terhadap dampak persis yang diakibatkan khususnya pada benda² bergerak di sekitar kehidupan kita seperti benda cair atau asap masih menjadi ''[[Collections#turbulen|unsolved case]]''. 
+
+Hal ini akan saya bahas khusus secara terpisah di [[bagian tersendiri|https://github.com/chetabahana/model/wiki]].
+
+Sekarang kita bahas lebih detil pengaruh vektor 71 pada angka dua dan tiga ini. Tabulasinya dapat dilihat pada tabel 31 angka berikut:
+
+; 71 = 1 + 30 + 40, 71 - 40 = 31
+
+```
+13, 16, 18, 21, 23, 25, 28, 30,
+32, 34, 36, 38, 40, 42, 45,
+47, 49, 51, 53, 55, 57,
+59, 61, 63, 65, 67,
+69, 71, 73, 75, 77
+```
+
+[[55#manuscript|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
+
+Jadi tiga (3) ambil posisi pada angka 13, 18, 25, 42 dan berhenti di angka 45 selanjutnya hanya angka dua (2) yang punya kendali sampai 77 via angka ''[[55#manuscript|limapuluh lima (55)]]''.
+
+```
+2"=22, 3"=33, 2" + 3" = 5" = 55
+2" + 5" = 7" = 77
+
+2' and 3' » 13 to 45, Δ = 32
+2' » 13 to 77, Δ = 64
+
+3': 13,18,25,42
+Δ = 5,7,17
+Φ = 2,10
+```
+
+Dari sini kita dapat lihat bahwa angka 2 menggandeng ke angka 10 dalam mengimbangi tarik menarik ini di angka lima sehingga muncul istilah simbol prime 5' dan 3'. 
+
+''<blockquote><b>2</b> and <b>10</b> act as '''doubler''' alternating between the doubling of prime next to them and across (Red: illustrated by an [[hexagon|https://en.wikipedia.org/wiki/Hexagon]] covering number <b>2</b>).</blockquote>''
+
+Itu pula sebabnya angka ''[[102#pola|seratus dua (102)]]'' adalah satu²nya solusi terbaik memulai proses karena selain memiliki angka 10 dan 2 dia juga berada diatas 77 dan dibawah ''[[Program#metode|angka dasar]]'' yaitu 114.
+
+; 3Φ = 200 = 100 x 2 » 100 + 2 = 102
+
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+|{102}|   1 |   - |   - |   - |   - |   - |  36 | 139
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - |  47 | 247
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |  40 |   1 |   - |   - |  73 | 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - |  86 | 286
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208    90 |  31   208    50 | 943 | 1729
+
+Permutations:
+943 - 594 = 349, 786 - 594 = 192
+31 + 208 + 90 + 31 + 208 + 50 = 618
+102 + 1 + 200 + 40 + 1 + 200 + 50 = 594
+66 + (31,8,50,31,8) = 78 + (50+66) » 786
+168+618=786, 786+157=943, 786+786+157=1729
+```
 
 ===System===
 ====Filosofi====
