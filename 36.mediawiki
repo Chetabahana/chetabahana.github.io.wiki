@@ -26,88 +26,174 @@ __TOC__
 
 ==Skema==
 
-[[https://user-images.githubusercontent.com/36441664/83151516-db66d480-a126-11ea-9ed4-d47b593c5bad.png]]
+Prosesnya kita susun berdasarkan kaidah bilangan prima yang dimulai dari angka '''dua (2)'''. Disini kita ambil pasangan kedua dari ''True Prime Pairs'' yaitu '''11 dan 13''' secara rangkap:
 
-[[Implementasi#method|<img src=https://user-images.githubusercontent.com/36441664/84699769-5419bd80-af7c-11ea-8eba-f1d78afbb20f.png width=200>]]
+; 2 x 11 x 13 = 286
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100395726-8d4e7180-3074-11eb-8c18-31b9dc943401.jpg width=300>]]
+
+<br>Untuk mendapatkan hubungan antara kedua bilangan prima ini dengan angka 25 yang menjadi basis sebaran maka kita susun keduanya dengan urutan '''(11,12,13)''' seperti berikut ini:
+
+; 13² = 169 = 25 + 144 = 5² + 12²
 
 ```json
-Twin Primes: 
+     |-- {36} = 6x6 ---|
+     | 11  |--- 25 ----|
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤ » {11¨|13¨}
+-----+-----+-----+-----+         ---
+```
+
+Akar digital dari angka duapuluhdelapan (28) adalah angka satu (1). Jadi hampir mirip dengan angka batas sembilanbelas (19).
+
+''<blockquote>Twenty-eight is the only known number which can be expressed as a sum of the first non negative integers (1 + 2 + 3 + 4 + 5 + 6 + 7), a sum of the first primes (2 + 3 + 5 + 7 + 11) and a sum of the first non primes (1 + 4 + 6 + 8 + 9) and <b>there is probably no other number with this property.</b></blockquote>''
+
+Disini korelasi dari ''formasi-285'' dan ''formasi-114'' dengan angka empat (4) dan tujuh (7) sebagai faktor angka duapuluhdelapan (28). 
+
+[[Method#korelasi|<img src=https://user-images.githubusercontent.com/36441664/81162523-874d5200-8fb7-11ea-9b66-65f476bc5427.jpg>]]
+
+Angka ''[[28#Skema|duapuluh delapan (28)]]'' berperan pada konfigurasi (6®,6®) di angka ''111+11+1=123'' dimana '''111 dan 123''' merupakan objek dari angka ''[[11#Skema|sebelas (11)]]'' dan ''[[12#Skema|duabelas (12)]]''.
+
+''<blockquote>'''11=1<sub>2</sub>+11<sub>2</sub>+111<sub>2</sub> = 1+2+8''' and the only known values of n for which (p(n)^p(n)-1)/(p(n)-1) is prime are n=1,2,8, and 11.</blockquote>''
+
+Berdasarkan urutan bilangan '''basis 10''' maka formasi berurut 1,2,3 ini tergiring ke formasi bidang persegi dari angka '''(2,3,4)''' yang berjumlah tepat 29 sebagai bilangan prima ke-10.
+
+; 2² + 3² + 4² = 4 + 9 + 16 = 29
+
+```json
+-----+-----+-----+
+  1' |  9  | 10  |{2¤}              » 2²         
+-----+-----+-----+-----+             ---  } 13            
+  2' | 11  | 12  | 13  | {3¤}       » 3²        } Δ12           
+-----+-----+-----+-----+-----+       ---  } 25
+  3' | 14  | 15  | 16  | 17  | {4¤} » 4²            
+-----+-----+-----+-----+-----+       ---
+  6' = 1 + 2 + 3 = 1 x 2 x 3         {9¤}                             
+```
+
+Seperti yang Anda lihat formasi dari '''69''' objek dari angka 29 berujung matriks '''6 x 9''' secara sentral di angka '''25''' sehingga alokasi vektor seluruhnya dalam kondisi siap pada posisinya. 
+
+====Profile====
+
+Konfigurasi ini akan menyebabkan ketiga angka terhubung secara ''[[kubus metatron|https://www.google.com/search?q=metatron&tbm=isch]]'' yang berlaku dominan pada angka 13 karena dia adalah bilangan prima ke enam (6) dimana 6x6 adalah '''36'''.
+
+; (12/2) th prime = 13
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=350>|https://www.google.com/search?q=metatron&tbm=isch]]
+
+<br>Bentuk ini terdiri dari satu lingkaran terpusat dikelilingi oleh 12 lingkaran terbagi rata menjadi 6 lingkaran dalam dan 6 lingkaran luar sehingga akhirnya membentuk formasi '''(6,12,18)'''.
+
+; 6 + 12 + 18 = 36 = 6 x 6
+
+```json
+            2 x 6
+              Δ
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤     {11¨}
+-----+-----+-----+-----+         ---
+                    Δ
+                6th prime
+```
+
+Ketiga angka 6, 12 dan 18 ini semuanya adalah angka² sentral secara berurut 1,2,3. Disini angka 29 ''[[Skema#Implementasi|berkorelasi]]'' dengan '''''[[36#Manuscript|30 ke 36]]''''' membentuk proses 69 objek ke formasi (1,2,3):
+
+;  Φ(6,12,18) = Φ(3,6,9) = Φ(1,2,3) = 123 = object (11)
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
+
+<br>Berikutnya polar (6,12,18) akan memainkan peranan membagi susunan angka (9,10) menjadi 2 grup yaitu blok '''(1,4), (5,8)''' dan '''(18,20), (21,29)''' yang seluruhnya juga tepat akan berjumlah 29.
+
+; 2x10 + 9 = 20 + 9 = 29
+
+```json
+-----+-----+-----+-----+-----+
+  1' |  1  | {2} |  3  |  4  | 4¤
+     +-----+-----+-----+-----+
+  2' |  5  |  6  |  7  |  8  | 4¤
+     +-----+-----+-----+-----+
+  3' |  9  |{10} |  2¤ (M dan F)
+     +-----+-----+-----+      
+  4' | 11  | 12  | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
+     +-----+-----+-----+-----+                                        
+  5' | 14  | 15  | 16  | 17  | 4¤    
+     +-----+-----+-----+-----+
+  6' | 18  | 19  |{20} | 3¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  ∑  | 21  | 22  | 23  | 24  |{25} | 26  | 27  | 28  | 29  | 9¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     |----------------------- {9'} ------------------------|
+```
+
+Ujung vektor ada di angka '''71 dan 68''' yang jika dijumlahkan berada tepat di angka 139 sesuai dengan judul dari halaman ini. Karenanya kita akan mengambil patokan ini sebagai acuan.
+
+; Φ(13:9) = Φ(29th prime) = Φ(109) = (2+69) + 68 = 71 + 68 = 139
+
+```json
+True Prime Pairs:
 (5,7), (11,13), (17,19)
 
 layer|  i  |   f
------+-----+------
-     |  1  | (5) 
-  1  +-----+      } 12   
-     |  2  | (7)        
------+-----+------       } {36} 
-     |  3  | (11) 
-  2  +-----+      } 24 
-     |  4  | (13)       
------+-----+------   
-     |  5  | (17) 
-  3  +-----+      } {36}
-     |  6  | (19)
------+-----+------
+-----+-----+---------
+     |  1  | {5}
+ {1}  +-----+
+     |  2  | {7}
+-----+-----+---  } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36
+     |  6  | 19
+-----+-----+---------
 
-Permutation:
-66 = 6 & 6
-6 + 6 = 12
+True Prime Vektors ζ(s):
+(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
-5 + 7 = 12 = d(3)
-11 + 13 = 24 = d(6)
-17 + 19 = 6 x 6 = d(9)
-
-6 + 6 » d(3,6,9) » 6 x 6
+----------------------+-----+-----+-----+                                    ---
+     7 --------- 1,2:1|   1 |  30 |  40 | {71} (2,3) ‹-----------------       |
+     |                +-----+-----+-----+-----+                        |      |
+     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨
+     |  |             +-----+-----+-----+-----+             |          |      |
+     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
+     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
+      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    |{5®}  |      |
+        |  |          +-----+-----+-----+-----+                 |      |      |
+         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
+289        |          +-----+-----+-----+-----+-----+                  |      |
+ |          --› 10:{6}|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   |{6®}  |
+  --------------------+-----+-----+-----+-----+-----+                  |     ---
+     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
+     |                +-----+-----+-----+                              |      |
+     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
+     |  |             +-----+-----+-----+                       |      |      |
+     |  |  86‹- {13}:9|   9 |  60 | {69} (27) «-- Δ (Rep Fork)  |{2®}  |      |
+     |  |  |          +-----+-----+-----+                       |      |     ---
+     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
+     |  |             +-----+-----+-----+                              |      |
+     |   ---› 15,18:11|   1 |  30 |  40 | {71} (29,30,31,32) ----------      13¨
+329  |                +-----+-----+-----+                                     |
+  |   ‹------- 19:{12}|  10 |  60 | 70 (36) ‹--------------------- Φ          |
+   -------------------+-----+-----+                                          ---
+    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
+     |                +-----+-----+                                           |
+     | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------      17¨
+     |  |             +-----+-----+-----+-----+-----+                  |      |
+     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6'®} |
+     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
+      --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
+        |  |          +-----+-----+                               |           |
+         --|---› 28:17| 100 | 100 (50) --------------------------»           19¨
+168        |          +-----+                                                 |
+|         102-›29:{18}|  50 | 50({68}) ---------> Δ                           |
+----------------------+-----+                                                ---
 ```
 
-[[Bagan#skema|<img src=https://user-images.githubusercontent.com/36441664/83331773-59abae00-a2c2-11ea-94e5-ae9035e4f2ff.jpg width=400>]]
+Faktor prima dari 9 adalah '''3x3''' sehingga pindah ke bidang persegi dimana proses sebelumnya menjadi satu (1) unit sehingga membawa angka '''18 ke 19''' yang merupakan ''[[program#pattern|angka batas]]''. 
 
-; (1 & 3) + 55 = (13 + 23) + 32 = (11+12+13) + 32 = 36 + 32 = 68
+[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png>]]
 
-```json
-layer|      i   |   f
------+----------+------
-     |    1,2:1 | (2,3) --------------
-     +----------+                     |
-     |      3:2 | (7)                 |
-     +----------+------               |
-     |    4,6:3 | (10,11,12) ---      |
-  1  +----------+               |     |
-     |      7:4 | (13)          | 5x  |
-     +----------+------         |     |
-     |    8,9:5 |(14,15) -------      |
-     +----------+                     |
-     |     10:6 | (19)                |
------+----------+------               | {6x}
-     |     11:7 | (20)                |
-     +----------+                     |
-     |     12:8 | (26) ---------      |
-     +----------+               |     |
-     |     13:9 | (27)          | 2x  |
-  2  +----------+------         |     |
-     |    14:10 |(28)  ---------      |
-     +----------+                     |
-     | 15,18:11 | (29,30,31,32) ------
-     +----------+
-     |    19:12 | (36)
------+----------+------
-     |    20:13 | (38)
-     +----------+            
-     | 21,22:14 | (40,41) ------------
-     +----------+                     |
-     |    23:15 | (42)                | {6x}
-  3  +----------+                     |
-     | 24,27:16 | (43,44,45,46) ------
-     +----------+
-     |    28:17 | 50
-     +----------+
-     |    29:18 | 68
------+----------+------
-
-Permutation:
-114 - 46 = 68
-d(29) + 66 = 2 + 66 = 68
-```
+Proses ini menimbulkan formasi tiga (3) kali enam (6) secara berurut '''(6,12,18)''' dimana pada titik 18 dibawa ke akar digitalnya yaitu sembilan (9), proses ini dikenal dengan istilah '''''[[Home#Model|3 6 9]]'''''.
 
 Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 36|https://en.wikipedia.org/wiki/36_(number)]]'' menurut wikipedia:
 <blockquote>
@@ -684,89 +770,6 @@ Berikut kita ulas bagaimana dia bekerja.
 
 ===Template===
 
-Prosesnya kita susun berdasarkan kaidah bilangan prima yang dimulai dari angka '''dua (2)'''. Disini kita ambil pasangan kedua dari ''True Prime Pairs'' yaitu '''11 dan 13''' secara rangkap:
-
-; 2 x 11 x 13 = 286
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/100395726-8d4e7180-3074-11eb-8c18-31b9dc943401.jpg width=300>]]
-
-<br>Untuk mendapatkan hubungan antara kedua bilangan prima ini dengan angka 25 yang menjadi basis sebaran maka kita susun keduanya dengan urutan '''(11,12,13)''' seperti berikut ini:
-
-; 13² = 169 = 25 + 144 = 5² + 12²
-
-```json
-     |-- {36} = 6x6 ---|
-     | 11  |--- 25 ----|
------+-----+-----+-----+         ---
- 11¨ | 11  |{12} | 13  | 3¤ » {11¨|13¨}
------+-----+-----+-----+         ---
-```
-
-Konfigurasi ini akan menyebabkan ketiga angka terhubung secara ''[[kubus metatron|https://www.google.com/search?q=metatron&tbm=isch]]'' yang berlaku dominan pada angka 13 karena dia adalah bilangan prima ke enam (6) dimana 6x6 adalah '''36'''.
-
-; (12/2) th prime = 13
-
-[[<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=350>|https://www.google.com/search?q=metatron&tbm=isch]]
-
-<br>Bentuk ini terdiri dari satu lingkaran terpusat dikelilingi oleh 12 lingkaran terbagi rata menjadi 6 lingkaran dalam dan 6 lingkaran luar sehingga akhirnya membentuk formasi '''(6,12,18)'''.
-
-; 6 + 12 + 18 = 36 = 6 x 6
-
-```json
-            2 x 6
-              Δ
------+-----+-----+-----+         ---
- 11¨ | 11  |{12} | 13  | 3¤     {11¨}
------+-----+-----+-----+         ---
-                    Δ
-                6th prime
-```
-
-Ketiga angka 6, 12 dan 18 ini semuanya adalah angka² sentral secara berurut 1,2,3. Disini angka 29 ''[[Skema#Implementasi|berkorelasi]]'' dengan '''''[[36#Manuscript|30 ke 36]]''''' membentuk proses 69 objek ke formasi ''[[Home#Model|3,6,9]]'':
-
-; Φ(1,2,3) = Φ(3,6,9) = Φ(6,12,18)
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
-
-Berdasarkan urutan bilangan '''basis 10''' maka formasi berurut 1,2,3 ini tergiring ke formasi bidang persegi dari angka '''(2,3,4)''' yang berjumlah tepat 29 sebagai bilangan prima ke-10.
-
-; 2² + 3² + 4² = 4 + 9 + 16 = 29
-
-```json
------+-----+-----+
-  1' |  9  | 10  |{2¤}              » 2²         
------+-----+-----+-----+             ---  } 13            
-  2' | 11  | 12  | 13  | {3¤}       » 3²        } Δ12           
------+-----+-----+-----+-----+       ---  } 25
-  3' | 14  | 15  | 16  | 17  | {4¤} » 4²            
------+-----+-----+-----+-----+
-  6' = 1 + 2 + 3 = 1 x 2 x 3                                  
-```
-
-Berikutnya polar (6,12,18) akan memainkan peranan membagi susunan angka (9,10) menjadi 2 grup yaitu blok '''(1,4), (5,8)''' dan '''(18,20), (21,29)''' yang seluruhnya juga tepat akan berjumlah 29.
-
-; 2x10 + 9 = 20 + 9 = 29
-
-```json
------+-----+-----+-----+-----+
-  1' |  1  | {2} |  3  |  4  | 4¤
-     +-----+-----+-----+-----+
-  2' |  5  |  6  |  7  |  8  | 4¤
-     +-----+-----+-----+-----+
-  3' |  9  |{10} |  2¤ (M dan F)
-     +-----+-----+-----+      
-  4' | 11  | 12  | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
-     +-----+-----+-----+-----+                                        
-  5' | 14  | 15  | 16  | 17  | 4¤    
-     +-----+-----+-----+-----+
-  6' | 18  | 19  |{20} | 3¤
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-  ∑  | 21  | 22  | 23  | 24  |{25} | 26  | 27  | 28  | 29  | 9¤
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-     |----------------------- {9'} ------------------------|
-```
-
-Seperti yang Anda lihat formasi dari '''69''' objek dari angka 29 berujung matriks '''6 x 9''' secara sentral di angka '''25''' sehingga alokasi vektor seluruhnya dalam kondisi siap pada posisinya. 
 
 ====Package====
 
