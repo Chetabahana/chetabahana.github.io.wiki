@@ -409,38 +409,9 @@ Berikutnya polar (6,12,18) akan memainkan peranan membagi susunan angka (9,10) m
      |----------------------- {9'} ------------------------|
 ```
 
-Proses ini menimbulkan formasi tiga (3) kali enam (6) secara berurut '''(6,12,18)''' dimana pada titik 18 dibawa ke akar digitalnya yaitu sembilan (9), proses ini dikenal dengan istilah '''''[[Home#Model|3,6,9]]'''''.
-
-[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png>]]
-
-Berikutnya kita akan bahas lebih lanjut filosofi (6,12,18) ini.
-
-===Node===
-
 Ujung vektor ada di angka '''71 dan 68''' yang jika dijumlahkan berada tepat di angka 139 sesuai dengan judul dari halaman ini. Karenanya kita akan mengambil patokan ini sebagai acuan.
 
 ; Φ(13:9) = Φ(29th prime) = Φ(109) = (2+69) + 68 = 71 + 68 = 139
-
-Noktah dari Skema-34 akan mengikuti Skema-23 yaitu [[139#Konsep|duapuluh sembilan (29)]] dimana jumlah dari vektornya 139 dengan arah anti paralel yaitu formasi '''3‘ dan 5‘''' ke '''5‘ dan 3‘'''.
-
-; 192 = 139 + 53
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/99129100-38a40300-263f-11eb-8715-a657fec3aaf1.jpg width=450>]]
-
-Susunan vektor ini bekerja sesuai kaidah bilangan prima yaitu di angka dua (2) yang dibawa oleh '''5 ke 7''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19).
-
-Dengan demikian bisa kita tarik kesimpulan bahwa skema ''True Prime Pairs'' dari formasi (7,13,19) dikemas
-kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampuluh enam (66)]]''.
-
-; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
-
-[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
-
-Faktor prima dari 9 adalah '''3x3''' sehingga pindah ke bidang persegi dimana proses sebelumnya menjadi satu (1) unit sehingga membawa angka '''18 ke 19''' yang merupakan ''[[program#pattern|angka batas]]''. 
-
-[[Home#Prinsip|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
-
-Proses yang sama kembali berulang membawa mereka ke '''3x3x3''' yaitu 27 berupa bidang kubus dan terus berulang dengan skema yang sama sehingga berujung di ''[[Home#Prinsip|Skema in-out]]''.
 
 ```json
 True Prime Pairs:
@@ -503,6 +474,29 @@ True Prime Vektors ζ(s):
 ----------------------+-----+                                                ---
 ```
 
+Proses ini menimbulkan formasi tiga (3) kali enam (6) secara berurut '''(6,12,18)''' dimana pada titik 18 dibawa ke akar digitalnya yaitu sembilan (9), proses ini dikenal dengan istilah '''''[[Home#Model|3,6,9]]'''''.
+
+[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png>]]
+
+===Node===
+
+Noktah dari Skema-34 akan mengikuti Skema-23 yaitu [[139#Konsep|duapuluh sembilan (29)]] dimana jumlah dari vektornya 139 dengan arah anti paralel yaitu formasi '''3‘ dan 5‘''' ke '''5‘ dan 3‘'''.
+
+; 192 = 139 + 53
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/99129100-38a40300-263f-11eb-8715-a657fec3aaf1.jpg width=450>]]
+
+Susunan vektor ini bekerja sesuai kaidah bilangan prima yaitu di angka dua (2) yang dibawa oleh '''5 ke 7''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19).
+
+Dengan demikian bisa kita tarik kesimpulan bahwa skema ''True Prime Pairs'' dari formasi (7,13,19) dikemas
+kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampuluh enam (66)]]''.
+
+; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
+
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+Faktor prima dari 9 adalah '''3x3''' sehingga pindah ke bidang persegi dimana proses sebelumnya menjadi satu (1) unit sehingga membawa angka '''18 ke 19''' yang merupakan ''[[program#pattern|angka batas]]''. 
+
 ====Theory====
 
 Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
@@ -532,6 +526,12 @@ Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 2
 ''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
 
 Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
+
+Proses yang sama kembali berulang membawa mereka ke '''3x3x3''' yaitu 27 berupa bidang kubus dan terus berulang dengan skema yang sama sehingga berujung di ''[[Home#Prinsip|Skema in-out]]''.
+
+[[Home#Prinsip|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
+
+Berikutnya kita akan bahas lebih lanjut filosofi (6,12,18) ini.
 
 ====Outline====
 
