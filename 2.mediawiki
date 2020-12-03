@@ -383,9 +383,70 @@ Karena  proses regenerasi pada angka ''[[2|dua (2)]]'' bersinergi terhadap angka
 [[https://user-images.githubusercontent.com/36441664/85205813-e38dea80-b347-11ea-87d1-0f0dddd354ae.png]]
 
 ==Konsep==
-[[<img src=https://user-images.githubusercontent.com/36441664/72921220-787ebe80-3d7d-11ea-8ec0-94278f5ce7fc.jpg width=400>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72920854-bfb87f80-3d7c-11ea-947f-1ee15af3a944.jpg width=400>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
+Caranya adalah dengan menyusun frame [[139#branching|114 ke 1729]] via skema ''True Prime Pairs'' hingga didapat korelasinya pada gabungan angka '''(1,9,2)''' yaitu 192 yang merupakan jumlah dari ''53 dan 139''.
+
+; 786 - 594 = 192 = 139 + 53
+
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  247 | 200 | {47}
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 |  31 | {139}|  41 |  98
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 |  43 |  286 | 200 |  86
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
+```
+
+Frame ini diawali 11 dan 47 dimana akar digitalnya masing² adalah 2 dan 11. Maka pada tahap awal kita buat susunan angka dari 2 ke 12 (total 11) berdasarkan jumlah blok dari objeknya.
+
+```json
+      |------------------- 11¤ ---------------------|
+------+---+---+---+---+---+---+---+---+---+----+----+
+ repo | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10| 11 |{12}| 77
+------+---+---+---+---+---+---+---+---+---+----+----+
+ blok | 9 | 7 | 9 | 6 | 7 | 8 | 8 | 5 | 8 |  8 | {3}| 78
+------+---+---+---+---+---+---+---+---+---+----+----+
+                                                  Δ
+                                               100-123
+```
+
+Hubungan antara 11 angka ini dengan 53,139, dan 192 adalah [[139#updating|membedah]] skema ''True Prime Pairs'' dari angka ke-6 yaitu 19 kedalam format pasangan prima pertama yaitu (5,7):
+
+; 139 - (25-18-18-25) = (114-18) - 18 - 25 = (96-18) - 25 = 78 - 25 = 53
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|------------------------ Skema-192 ------------------------|
+|--------------------------- 192 ---------------------------|
+|------------ 6¤ -------------|------------- 6¤ ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+| {5}| {7}| 11 | 13 | 17 | 19'| 17'| 12'| 11'| 19'| 18'| 43'|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----  23 -----|---30 ---|-----  36' ---|-11'| ---- 80' ----|
+|---------- 53 ----------|-------------- 139 ---------------|
+|---------  {5¤} --------|--------------- {7¤} -------------|
+|------- Skema-53 -------|------------ Skema-139 -----------|
+
+```
+
+Hasil pembedahan ke formasi (5,7) ini maka angka 11 berada tepat ditengah² Skema-53 dan -139 dimana dia berpasangan dengan 13 sebagai kembar ke-2 dari skema ''True Prime Pairs''.
+
+; 2 x 11 x 13 = 286
+
+[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg>]]
+
+Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka 11 dan 13 ini hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
 
 ===Logics===
 [[Bagan#filter|<img src=https://user-images.githubusercontent.com/36441664/83189806-b2146b80-a15b-11ea-869a-49a568775566.jpg>]]
@@ -466,6 +527,11 @@ Urutan juga muncul pada pembagian dari angka ''[[2|dua (2)]]'':
 [[https://user-images.githubusercontent.com/36441664/83333206-9a5af580-a2c9-11ea-82b0-46b7946cd4ef.png]]
 
 ====Outlook====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72921220-787ebe80-3d7d-11ea-8ec0-94278f5ce7fc.jpg width=400>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72920854-bfb87f80-3d7c-11ea-947f-1ee15af3a944.jpg width=400>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
+
 ====Scheme====
 [[<img src=https://user-images.githubusercontent.com/36441664/72905506-3a74a100-3d63-11ea-94c5-b801085cea2b.png >|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
 
