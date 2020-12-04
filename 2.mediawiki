@@ -107,6 +107,41 @@ Permutation:
 
 ====Basis====
 
+untuk keseluruhan layar berupa tabulasi vektor dengan <b><i>[[Skema#Implementasi|duapuluh sembilan (29)]]</i></b> angka² kunci.
+
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - |  86 | 286 (400)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139 (539)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - |  47 | 247 (786)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157 (943)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 |  50 |  30 |   8 |   - |{594}| 786 (1729)
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208    90 |  31   208    50 | 943 | 1729
+```
+
+Bisa Anda lihat bahwa pada formasi dasar pola angka dari angka sembilan (9) ini saat melakukan transformasi maka pada ''[[Mapping#Penelusuran|ujung pemetaan]]'' dari 102 muncul angka '''594'''.
+
+; 786 - 594 = 192
+
+Selisih 594 dengan 786 adalah 192. Angka ini merepresentasikan pemisahan kromosom dengan faktor 50 yaitu ''[[Program#Internal|seratus (100)]]'' ke angka 92 berlanjut ke 46 dan berujung di 23 via <i>[[2#Manuscript|kelipatan 1/2]]</i>.
+
+; XX + XY = 92 = 46 + 46 = (23,23) + (23,23)
+
+[[Mapping#Instance|<img src=https://user-images.githubusercontent.com/36441664/84945728-cff93e80-b111-11ea-81f7-9cea70c8e6c7.jpg width=500>]]
+
+Formasi ini kita proses via fungsi invarian untuk menentukan kelas konjugasi subalgebra satu dimensi dengan menggunakan reduksi proses terminasi dari 100 invarian dasar:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/81476226-e5d63280-923a-11ea-8853-1a4b24419561.png width=800>|https://www.mdpi.com/2227-7390/5/2/34/htm]]
+
+Hasilnya akan berupa tabulasi pemetaan formasi 23 ke (2,3) dimana outputnya akan muncul di indek dari angka 29 merupakan mirror dari angka 92.
+
 ====Frame====
 
 Caranya adalah dengan menyusun frame [[139#branching|114 ke 1729]] via skema ''True Prime Pairs'' hingga didapat korelasinya pada gabungan angka '''(1,9,2)''' yaitu 192 yang merupakan jumlah dari ''53 dan 139''.
@@ -235,41 +270,7 @@ Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentra
 
 ; 2x13x11 = 2x10x11 + 2x3x11 = 220 + 66 = 286
 
-Berikut ini ''[[Sizing#Dimensi|sebaran polaritas]]'' angka tujuhpuluh satu (71) dari "true prime pairs" untuk keseluruhan layar berupa tabulasi vektor dengan <b><i>[[Skema#Implementasi|duapuluh sembilan (29)]]</i></b> angka² kunci.
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  86 | 286 (400)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139 (539)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  47 | 247 (786)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157 (943)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - |{594}| 786 (1729)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208    90 |  31   208    50 | 943 | 1729
-```
-
-Bisa Anda lihat bahwa pada formasi dasar pola angka dari angka sembilan (9) ini saat melakukan transformasi maka pada ''[[Mapping#Penelusuran|ujung pemetaan]]'' dari 102 muncul angka '''594'''.
-
-; 786 - 594 = 192
-
-Selisih 594 dengan 786 adalah 192. Angka ini merepresentasikan pemisahan kromosom dengan faktor 50 yaitu ''[[Program#Internal|seratus (100)]]'' ke angka 92 berlanjut ke 46 dan berujung di 23 via <i>[[2#Manuscript|kelipatan 1/2]]</i>.
-
-; XX + XY = 92 = 46 + 46 = (23,23) + (23,23)
-
-[[Mapping#Instance|<img src=https://user-images.githubusercontent.com/36441664/84945728-cff93e80-b111-11ea-81f7-9cea70c8e6c7.jpg width=500>]]
-
-Formasi ini kita proses via fungsi invarian untuk menentukan kelas konjugasi subalgebra satu dimensi dengan menggunakan reduksi proses terminasi dari 100 invarian dasar:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/81476226-e5d63280-923a-11ea-8853-1a4b24419561.png width=800>|https://www.mdpi.com/2227-7390/5/2/34/htm]]
-
-Hasilnya akan berupa tabulasi pemetaan formasi 23 ke (2,3) dimana outputnya akan muncul di indek dari angka 29 merupakan mirror dari angka 92.
-
+Berikut ini ''[[Sizing#Dimensi|sebaran polaritas]]'' angka tujuhpuluh satu (71) dari "true prime pairs" 
 ====Profile====
 
 ===Node===
