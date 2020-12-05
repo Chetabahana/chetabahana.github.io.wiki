@@ -371,6 +371,54 @@ Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentra
 
 ==Konsep==
 
+[[<img src=https://user-images.githubusercontent.com/36441664/73369724-a6b44f00-42e5-11ea-9d0e-33eb6c3ff99e.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73369733-ac119980-42e5-11ea-9245-77ecab3b3e9a.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png>|https://en.wikipedia.org/wiki/Square_root_of_2]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72925221-eb3f6800-3d84-11ea-984b-9bfb80b974fb.png width=400>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
+
+Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya '''''[[29#umum|duapuluh sembilan (29)]]'''''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
+
+[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/80992555-e306c680-8e63-11ea-9316-6902880eccac.jpg>]]
+
+Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'', salah satu dari angka ''[[Program#model|1771]]'' berada di ujung kiri bawah dengan faktor replikasi ''[[11|sebelas (11)]]'' sedangkan faktor ''[[41|empatpuluh satu (41)]]'' ada di ujung kanan atas dengan angka tunggal ''2009''
+
+```
++------+------+------+------+------+------+------+------+
+| 1771 | .... | 1463 | .... | 1309 | 1001 |  847 |  539 | 6 ---+
++------+------+------+------+------+------+------+------+      | 14    
+| 2093 | 1859 | 1729 | 1578 | 1547 | 1183 | 1001 |  637 | 8 ---+     
++------+------+------+------+------+------+------+------+------------  
+                     | 2057 | 2023 | 1547 | 1309 |  833 | 5 ---+     
+                     +------+------+------+------+------+      | 8 ----+ 
+                                   | 1729 | 1463 |  931 | 3 ---+       |
+                                   +------+------+------+              | 
+                                   | 2093 | 1771 | 1127 | 3 ---+       |
+                                   +------+------+------+      | 4 ----+ 14
+                                                 | 1421 | 1 ---+       |
+                                                 +------+              |
+                                                 | 1519 | 1 ---+       |
+                                                 +------+      | 2 ----+
+                                                 | 1813 | 1 ---+     
+                                                 +------+-----------        
+                                                 | 2009 | 1*
+                                                 +------+
+
+Replicants:
+14 = 7 x 2 = 7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
+```
+
+Formasi dari tabulasi ini tidak lain adalah formasi distribusi bilangan prima ''[[7#pola|7:P(142857)]]''.
+
+```
+7P:(142857)
+1421 = 14 & 21
+14 x 2 = 21 + 7 = 28
+28 x 2 + 1 = 28 + 29 = 57
+```
+
 ===Logics===
 
 Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita bagi dalam dua (2) grup yaitu '''13 ke 68''' untuk Skema-23 (mulai dari ''[[Home|Pratinjau]]'') dan '''13 ke 139''' untuk Skema-34.
@@ -461,6 +509,8 @@ Skema percabangan ini berlaku pada setiap repository. Jika repository ''[[Home|s
 
 ====Umum====
 
+====Khusus====
+
 Dapat Anda amati bahwa tabulasi di atas ini adalah peta vektor angka 1,2,3 pada formasi sistem:
 
 ```php
@@ -506,7 +556,8 @@ Dengan demikian seberapun kekuatan dua (2) dan tiga (3) mereka akhirnya tunduk p
 
 <br>Dengan kata lain angka 168 ini yang menyeimbangkan tarik menarik vektor antara angka dua dan tiga karena sistem akan selalu kembali ke angka ini.
 
-====Khusus====
+===System===
+====Filosofi====
 
 Berikut ini akan dijelaskan tentang bagaimana formasi angka² ini disusun sehingga kita dapat mensimulasi skema ''dobel helix'' berdasarkan karakternya masing².
 
@@ -541,57 +592,6 @@ C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (u
 
 Dari ''Formasi-1729'' kita akan terus bergerak sampai ke titik akhir yaitu skema '''[[Home#Prinsip|in-out]]'''. Agar sampai kesana maka disini saya sudah pilih program² untuk formasi angka ''10 dan 143'' ini. 
 
-
-===System===
-====Filosofi====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73369724-a6b44f00-42e5-11ea-9d0e-33eb6c3ff99e.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73369733-ac119980-42e5-11ea-9245-77ecab3b3e9a.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png>|https://en.wikipedia.org/wiki/Square_root_of_2]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72925221-eb3f6800-3d84-11ea-984b-9bfb80b974fb.png width=400>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
-
-Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya '''''[[29#umum|duapuluh sembilan (29)]]'''''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
-
-[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/80992555-e306c680-8e63-11ea-9316-6902880eccac.jpg>]]
-
-Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'', salah satu dari angka ''[[Program#model|1771]]'' berada di ujung kiri bawah dengan faktor replikasi ''[[11|sebelas (11)]]'' sedangkan faktor ''[[41|empatpuluh satu (41)]]'' ada di ujung kanan atas dengan angka tunggal ''2009''
-
-```
-+------+------+------+------+------+------+------+------+
-| 1771 | .... | 1463 | .... | 1309 | 1001 |  847 |  539 | 6 ---+
-+------+------+------+------+------+------+------+------+      | 14    
-| 2093 | 1859 | 1729 | 1578 | 1547 | 1183 | 1001 |  637 | 8 ---+     
-+------+------+------+------+------+------+------+------+------------  
-                     | 2057 | 2023 | 1547 | 1309 |  833 | 5 ---+     
-                     +------+------+------+------+------+      | 8 ----+ 
-                                   | 1729 | 1463 |  931 | 3 ---+       |
-                                   +------+------+------+              | 
-                                   | 2093 | 1771 | 1127 | 3 ---+       |
-                                   +------+------+------+      | 4 ----+ 14
-                                                 | 1421 | 1 ---+       |
-                                                 +------+              |
-                                                 | 1519 | 1 ---+       |
-                                                 +------+      | 2 ----+
-                                                 | 1813 | 1 ---+     
-                                                 +------+-----------        
-                                                 | 2009 | 1*
-                                                 +------+
-
-Replicants:
-14 = 7 x 2 = 7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
-```
-
-Formasi dari tabulasi ini tidak lain adalah formasi distribusi bilangan prima ''[[7#pola|7:P(142857)]]''.
-
-```
-7P:(142857)
-1421 = 14 & 21
-14 x 2 = 21 + 7 = 28
-28 x 2 + 1 = 28 + 29 = 57
-```
 
 ===Pattern===
 
