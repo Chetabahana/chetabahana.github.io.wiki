@@ -297,6 +297,87 @@ Disini terbentuk Skema-139 via '''''123''''' objek repository ''[[11#Manuscript|
 Antara 7 dan 19 ada angka 13 sebagai angka prima ke enam (6) sehingga di angka 1 dan 2 akan didapat korelasi ''True Prime Pairs'' berupa perkalian dari ketiganya (7,13,19) ke ''Formasi-1729'':
 
 ====Profile====
+Pola pada angka '''''[[sembilanpuluh enam (96)|https://github.com/chetabahana/iqro/wiki]]''''' ini adalah berupa '''[[19#pola|19]]''' tahapan terdiri dari gabungan '''[[96#Basis|proses (4+1)]]''' dengan paket berikutnya yaitu '''[[96#Frame|14 tahapan]]''' menuju sistem '''''[[Looping|114]]''''':
+
+''<blockquote>
+* The smallest integer n for which π(n) = n/4.
+* The only double-digit number that can be expressed as sum of two distinct primes, each ending with the digit 3, in the largest number n of different ways, (case n=3), i.e., 96 = 13 + 83 = 23 + 73 = 43 + 53.
+* Every integer greater than 96 may be represented as a sum of distinct super-prime numbers.
+</blockquote>''
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
+```json
+id: 96
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 1   | 5  | 20 |  76 |  76
+---+-----+----+----+-----+-----
+ 2 | 6   | 8  | 11 |  11 |  87
+---+-----+----+----+-----+-----
+ 3 | 9   |{14}| 23 | 116 | 203
+---+-----+----+----+-----+-----
+ 4 | 15  | 18 | 13 |  62 | 265
+---+-----+----+----+-----+-----
+ 5 | 19  | 19 |  5 |  20 | 285
+===+=====+====+====+=====+=====
+15 | 50  | 64 | 72 | 285 | 285
+
+Permutations:
+5 = 1 + 4
+15 = 9 + 6
+19 = 5 + 14
+72 = 4 x 18
+114 = 72 + 42
+285 = 15 x 19
+47 = 15th prime
+```
+
+Sesuai pola di atas maka 30 topik bahasan saya bagi untuk angka 96 ini mengikuti pola ''[[Interface#Identifikasi|interface]]''.
+
+''<blockquote>
+* 14 is the smallest semiprime whose reversal 41 is a prime.
+* 10<sup>14</sup> - 29 and 10<sup>14</sup> - 27 are 14 digit twin primes. Note that 29 and 27 = 2 * 14 ± 1.
+* The sum of the first 14 primes, the first 14 composites and the first 14 non-composites are each prime. (The sums are respectively: 281, '''199 and 239''').
+* 14 is the first number such that it and the next number are both the product of two distinct primes (14 = 2*7 and 15 = 3*5).
+* 14 = π(1*4) * prime(1*4). Note that 14 is the smallest number with this property.
+</blockquote>''
+
+Disini sub bahasan [[96#Frame|Frame]] berlaku sebagai framing berupa satu (1) query (1Δ) dari empat (4) input (4Δ) dengan empatbelas (14) result menjadi sembilanbelas (19) output (19Δ).
+
+; 1Δ + 4Δ + 14Δ = 19Δ
+
+Hasilnya akan kembali [[96#Manuscript|dirangkum]] dalam lima (5) kelompok sesuai pola di atas. Dengan demikian pola ini merupakan ''[[Publishing#Pengelolaan|basis interface]]''.
+
+; 1Δ + 4Δ = d(14Δ) = 5Δ
+
+Sebelum masuk bahasan [[96#pola|angka 96]] ini maka perlu saya inventarisir semua yang sudah saya uraikan berdasarkan skema dibawah ini sehingga selanjutnya Anda dapat mengikutinya. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#theory]]
+
+Secara singkat ''[[skemanya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#theory]]'' dapat dilihat pada susunan layar berikut dimana proses yang diwakili oleh angka 96 ini sudah masuk ke layar-2.
+
+'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
+
+```json
+Layer-3: 72 = 6² + 6² » 6 x 6 = 36   « π(89²) = 1000
+-------------------------------- |--  
+Layer-2: 42 » 4+2 =  {6x1}     {3+6} « π(10000) = 1229
+---------------------- | ------- |--
+Layer-1:               61        9   « π(1000) = 168
+---------------------- |---------|--
+                     π(61    &   9)  = π(619) = 114
+
+Permutations:
+Layer-2: (6x1) & (3+6) = 6 & 9 = 69 Φ 96
+```
+
+Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka (11,12,13) via objek [[2#Pola|142 sd 152]] hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
+
+Untuk memahami susunan layar ini maka Anda perlu ikuti apa yang terjadi di layar-1. Untuk itu saya uraikan dalam dalam ''[[4#pola|empat (4)]]'' topik bahasan berikut ini.
+
+===Node===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73369724-a6b44f00-42e5-11ea-9d0e-33eb6c3ff99e.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
 
@@ -386,7 +467,7 @@ Formasi dari tabulasi ini tidak lain adalah formasi distribusi bilangan prima ''
 28 x 2 + 1 = 28 + 29 = 57
 ```
 
-===Node===
+====Theory====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/101203045-aec6e300-369c-11eb-9a81-84edffc60bed.png width=700>|https://johnjoemcfadden.co.uk/popular-science/quantum-biology/mutation/]]
 
@@ -418,7 +499,7 @@ Bunyi aslinya adalah seperti ini:
 
 Untuk lebih detilnya Anda bisa ikuti uraian pada angka ''[[11#Form|sebelas (11)]]''.
 
-====Theory====
+====Outline====
 
 [[https://user-images.githubusercontent.com/36441664/97763867-7ed96c80-1b3f-11eb-832a-c6f680788c1c.jpg]]
 
@@ -449,88 +530,6 @@ Jadi proses ke urutan 11 akan terjadi di aktifasi-8 dan berujung pada aktifasi-1
 ; 64 = 8 x 8 = 4 x 4 x 4 = 2 x 2 x 2 x 2 x 2 x 2 = 8<sup>2</sup> = 4<sup>3</sup> = 2<sup>6</sup>
 
 Berikutnya kita akan bahas secara detil bagaimana hal ini bisa terjadi.
-
-====Outline====
-
-Pola pada angka '''''[[sembilanpuluh enam (96)|https://github.com/chetabahana/iqro/wiki]]''''' ini adalah berupa '''[[19#pola|19]]''' tahapan terdiri dari gabungan '''[[96#Basis|proses (4+1)]]''' dengan paket berikutnya yaitu '''[[96#Frame|14 tahapan]]''' menuju sistem '''''[[Looping|114]]''''':
-
-''<blockquote>
-* The smallest integer n for which π(n) = n/4.
-* The only double-digit number that can be expressed as sum of two distinct primes, each ending with the digit 3, in the largest number n of different ways, (case n=3), i.e., 96 = 13 + 83 = 23 + 73 = 43 + 53.
-* Every integer greater than 96 may be represented as a sum of distinct super-prime numbers.
-</blockquote>''
-
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
-
-```json
-id: 96
-
- i | q   | r  | o  |   primes
-===+=====+====+====+=====+=====
- 1 | 1   | 5  | 20 |  76 |  76
----+-----+----+----+-----+-----
- 2 | 6   | 8  | 11 |  11 |  87
----+-----+----+----+-----+-----
- 3 | 9   |{14}| 23 | 116 | 203
----+-----+----+----+-----+-----
- 4 | 15  | 18 | 13 |  62 | 265
----+-----+----+----+-----+-----
- 5 | 19  | 19 |  5 |  20 | 285
-===+=====+====+====+=====+=====
-15 | 50  | 64 | 72 | 285 | 285
-
-Permutations:
-5 = 1 + 4
-15 = 9 + 6
-19 = 5 + 14
-72 = 4 x 18
-114 = 72 + 42
-285 = 15 x 19
-47 = 15th prime
-```
-
-Sesuai pola di atas maka 30 topik bahasan saya bagi untuk angka 96 ini mengikuti pola ''[[Interface#Identifikasi|interface]]''.
-
-''<blockquote>
-* 14 is the smallest semiprime whose reversal 41 is a prime.
-* 10<sup>14</sup> - 29 and 10<sup>14</sup> - 27 are 14 digit twin primes. Note that 29 and 27 = 2 * 14 ± 1.
-* The sum of the first 14 primes, the first 14 composites and the first 14 non-composites are each prime. (The sums are respectively: 281, '''199 and 239''').
-* 14 is the first number such that it and the next number are both the product of two distinct primes (14 = 2*7 and 15 = 3*5).
-* 14 = π(1*4) * prime(1*4). Note that 14 is the smallest number with this property.
-</blockquote>''
-
-Disini sub bahasan [[96#Frame|Frame]] berlaku sebagai framing berupa satu (1) query (1Δ) dari empat (4) input (4Δ) dengan empatbelas (14) result menjadi sembilanbelas (19) output (19Δ).
-
-; 1Δ + 4Δ + 14Δ = 19Δ
-
-Hasilnya akan kembali [[96#Manuscript|dirangkum]] dalam lima (5) kelompok sesuai pola di atas. Dengan demikian pola ini merupakan ''[[Publishing#Pengelolaan|basis interface]]''.
-
-; 1Δ + 4Δ = d(14Δ) = 5Δ
-
-Sebelum masuk bahasan [[96#pola|angka 96]] ini maka perlu saya inventarisir semua yang sudah saya uraikan berdasarkan skema dibawah ini sehingga selanjutnya Anda dapat mengikutinya. 
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#theory]]
-
-Secara singkat ''[[skemanya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#theory]]'' dapat dilihat pada susunan layar berikut dimana proses yang diwakili oleh angka 96 ini sudah masuk ke layar-2.
-
-'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
-
-```json
-Layer-3: 72 = 6² + 6² » 6 x 6 = 36   « π(89²) = 1000
--------------------------------- |--  
-Layer-2: 42 » 4+2 =  {6x1}     {3+6} « π(10000) = 1229
----------------------- | ------- |--
-Layer-1:               61        9   « π(1000) = 168
----------------------- |---------|--
-                     π(61    &   9)  = π(619) = 114
-
-Permutations:
-Layer-2: (6x1) & (3+6) = 6 & 9 = 69 Φ 96
-```
-
-Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka (11,12,13) via objek [[2#Pola|142 sd 152]] hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
-
-Untuk memahami susunan layar ini maka Anda perlu ikuti apa yang terjadi di layar-1. Untuk itu saya uraikan dalam dalam ''[[4#pola|empat (4)]]'' topik bahasan berikut ini.
 
 ==Konsep==
 
