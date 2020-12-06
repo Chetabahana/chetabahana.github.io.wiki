@@ -431,7 +431,71 @@ Berikutnya kita akan bahas secara detil bagaimana hal ini bisa terjadi.
 
 ====Outline====
 
+Pola pada angka '''''[[sembilanpuluh enam (96)|https://github.com/chetabahana/iqro/wiki]]''''' ini adalah berupa '''[[19#pola|19]]''' tahapan terdiri dari gabungan '''[[96#Basis|proses (4+1)]]''' dengan paket berikutnya yaitu '''[[96#Frame|14 tahapan]]''' menuju sistem '''''[[Looping|114]]''''':
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
+```json
+id: 96
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 1   | 5  | 20 |  76 |  76
+---+-----+----+----+-----+-----
+ 2 | 6   | 8  | 11 |  11 |  87
+---+-----+----+----+-----+-----
+ 3 | 9   | 14 | 23 | 116 | 203
+---+-----+----+----+-----+-----
+ 4 | 15  | 18 | 13 |  62 | 265
+---+-----+----+----+-----+-----
+ 5 | 19  | 19 |  5 |  20 | 285
+===+=====+====+====+=====+=====
+15 | 50  | 64 | 72 | 285 | 285
+
+Permutations:
+5 = 1 + 4
+15 = 9 + 6
+19 = 5 + 14
+72 = 4 x 18
+114 = 72 + 42
+285 = 15 x 19
+47 = 15th prime
+```
+
+Sesuai pola di atas maka 30 topik bahasan saya bagi untuk angka 96 ini mengikuti pola ''[[Interface#Identifikasi|interface]]''.
+
+Disini sub bahasan [[96#Frame|Frame]] berlaku sebagai framing berupa satu (1) query (1Δ) dari empat (4) input (4Δ) dengan empatbelas (14) result menjadi sembilanbelas (19) output (19Δ).
+
+; 1Δ + 4Δ + 14Δ = 19Δ
+
+Hasilnya akan kembali [[96#Manuscript|dirangkum]] dalam lima (5) kelompok sesuai pola di atas. Dengan demikian pola ini merupakan ''[[Publishing#Pengelolaan|basis interface]]''.
+
+; 1Δ + 4Δ = d(14Δ) = 5Δ
+
+Sebelum masuk bahasan [[96#pola|angka 96]] ini maka perlu saya inventarisir semua yang sudah saya uraikan berdasarkan skema dibawah ini sehingga selanjutnya Anda dapat mengikutinya. 
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/81166148-6f78cc80-8fbd-11ea-85b4-7ad64492e950.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#theory]]
+
+Secara singkat ''[[skemanya|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#theory]]'' dapat dilihat pada susunan layar berikut dimana proses yang diwakili oleh angka 96 ini sudah masuk ke layar-2.
+
+'''''3'''29'' » ''1'''6'''8'' » ''28'''9''''' = '''''{3,6,9}'''''
+
+```json
+Layer-3: 72 = 6² + 6² » 6 x 6 = 36   « π(89²) = 1000
+-------------------------------- |--  
+Layer-2: 42 » 4+2 =  {6x1}     {3+6} « π(10000) = 1229
+---------------------- | ------- |--
+Layer-1:               61        9   « π(1000) = 168
+---------------------- |---------|--
+                     π(61    &   9)  = π(619) = 114
+
+Permutations:
+Layer-2: (6x1) & (3+6) = 6 & 9 = 69 Φ 96
+```
+
 Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka (11,12,13) via objek [[2#Pola|142 sd 152]] hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
+
+Untuk memahami susunan layar ini maka Anda perlu ikuti apa yang terjadi di layar-1. Untuk itu saya uraikan dalam dalam ''[[4#pola|empat (4)]]'' topik bahasan berikut ini.
 
 ==Konsep==
 
