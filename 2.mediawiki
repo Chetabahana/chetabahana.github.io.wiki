@@ -182,6 +182,67 @@ Hasilnya outputnya akan muncul di indek dari angka 29 merupakan mirror dari angk
 
 ====Frame====
 
+Prosesnya kita susun berdasarkan kaidah bilangan prima yang dimulai dari angka '''dua (2)'''. Disini kita ambil pasangan kedua dari ''True Prime Pairs'' yaitu '''11 dan 13''' secara rangkap:
+
+; 2 x 11 x 13 = 286
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100395726-8d4e7180-3074-11eb-8c18-31b9dc943401.jpg width=300>]]
+
+<br>Untuk mendapatkan hubungan antara kedua bilangan prima ini dengan angka 25 yang menjadi basis sebaran maka kita susun keduanya dengan urutan '''(11,12,13)''' seperti berikut ini:
+
+; 13² = 169 = 25 + 144 = 5² + 12²
+
+```json
+     |-- {36} = 6x6 ---|
+     | 11  |--- 25 ----|
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤ » {11¨|13¨}
+-----+-----+-----+-----+         ---
+```
+
+Berdasarkan urutan bilangan '''basis 10''' maka formasi berurut 1,2,3 ini tergiring ke formasi bidang persegi dari angka '''(2,3,4)''' yang berjumlah tepat 29 sebagai bilangan prima ke-10.
+
+; 2² + 3² + 4² = 4 + 9 + 16 = 29
+
+```json
+-----+-----+-----+
+  1' |  9  | 10  |{2¤}              » 2²         
+-----+-----+-----+-----+             ---  } 13            
+  2' | 11  | 12  | 13  | {3¤}       » 3²        } Δ12           
+-----+-----+-----+-----+-----+       ---  } 25
+  3' | 14  | 15  | 16  | 17  | {4¤} » 4²            
+-----+-----+-----+-----+-----+       ---
+  6' = 1 + 2 + 3 = 1 x 2 x 3         {9¤}                             
+```
+
+Seperti yang Anda lihat formasi dari '''69''' objek dari angka 29 berujung matriks '''6 x 9''' secara sentral di angka '''25''' sehingga alokasi vektor seluruhnya dalam kondisi siap pada posisinya. 
+
+[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg>]]
+
+Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka (11,12,13) via objek [[2#Pola|142 sd 152]] hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
+
+===Form===
+
+Faktor angka 10 terhadap bilangan prima ada di angka dua (2) dan lima (5) yang jika keduanya digabung akan kita dapatkan angka ''[[25#Pola|duapuluh lima (25)]]''.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100393572-b7039a80-306c-11eb-8d57-95c5d6bda6f6.jpg width=300>]]
+
+Angka 25 merupakan angka persegi dari angka ''[[5#Pola|lima (5)]]'' sehingga dobel faktor dari angka prima ini akan memiliki karakter sangat luas bahkan sampai angka kunci 619 sebagai prima ke-114.
+
+''<blockquote>Sum of primes up to 114 with chain length of 5:<br>29 + 31 + 47 + 67 + 73 + 79 + 89 + 101 + 103 = 619</blockquote>''
+
+Yang paling esensial mengenai angka 25 pada projek ini adalah sifat persegi yang ada padanya merupakan jumlah dari angka persegi berurut dibawahnya yaitu '''3 dan 4'''.
+
+; 25 = 5x5 = 4x4 + 3x3
+
+Hal ini jika kita korelasikan dengan Struktur DNA maka angka ini akan sempurna menjadi satu (1) unit untuk layar diatasnya menjadi '''1 plus 25''' atau ''[[26#Skema|duapuluh enam (26)]]''.
+
+<br>[[26#Pola|<img src=https://user-images.githubusercontent.com/36441664/100797238-674e1600-3454-11eb-8f03-826286068796.gif width=350>]]
+
+Skema angka 25 ini ujungnya juga ada di '''17 dan 29'''. Maka format ini jadi pijakan karena makin sedikit rumus yang beroperasi hasil akhirnya semakin akurat seperti yang seharusnya terjadi.
+
+[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
+
 Pada prinsipnya kedua angka 17 dan 29 menjadi basis dari skema '''''[[Home#Prinsip|in-out]]''''' yang merupakan prinsip dasar dari projek ini. Anda bisa ikuti lebih detilnya pada bahasan tentang ''[[Mapping#eksternal|eksternal]]''.
 
 ; 786 - 594 = 192 = 139 + 53
@@ -250,68 +311,7 @@ True Prime Pairs:
 
 Hasil pembedahan ke formasi (5,7) ini maka angka 11 berada tepat ditengah² Skema-53 dan -139 dimana dia berpasangan dengan 13 sebagai kembar ke-2 dari skema ''True Prime Pairs''.
 
-===Form===
-
-Prosesnya kita susun berdasarkan kaidah bilangan prima yang dimulai dari angka '''dua (2)'''. Disini kita ambil pasangan kedua dari ''True Prime Pairs'' yaitu '''11 dan 13''' secara rangkap:
-
-; 2 x 11 x 13 = 286
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/100395726-8d4e7180-3074-11eb-8c18-31b9dc943401.jpg width=300>]]
-
-<br>Untuk mendapatkan hubungan antara kedua bilangan prima ini dengan angka 25 yang menjadi basis sebaran maka kita susun keduanya dengan urutan '''(11,12,13)''' seperti berikut ini:
-
-; 13² = 169 = 25 + 144 = 5² + 12²
-
-```json
-     |-- {36} = 6x6 ---|
-     | 11  |--- 25 ----|
------+-----+-----+-----+         ---
- 11¨ | 11  |{12} | 13  | 3¤ » {11¨|13¨}
------+-----+-----+-----+         ---
-```
-
-Berdasarkan urutan bilangan '''basis 10''' maka formasi berurut 1,2,3 ini tergiring ke formasi bidang persegi dari angka '''(2,3,4)''' yang berjumlah tepat 29 sebagai bilangan prima ke-10.
-
-; 2² + 3² + 4² = 4 + 9 + 16 = 29
-
-```json
------+-----+-----+
-  1' |  9  | 10  |{2¤}              » 2²         
------+-----+-----+-----+             ---  } 13            
-  2' | 11  | 12  | 13  | {3¤}       » 3²        } Δ12           
------+-----+-----+-----+-----+       ---  } 25
-  3' | 14  | 15  | 16  | 17  | {4¤} » 4²            
------+-----+-----+-----+-----+       ---
-  6' = 1 + 2 + 3 = 1 x 2 x 3         {9¤}                             
-```
-
-Seperti yang Anda lihat formasi dari '''69''' objek dari angka 29 berujung matriks '''6 x 9''' secara sentral di angka '''25''' sehingga alokasi vektor seluruhnya dalam kondisi siap pada posisinya. 
-
-[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg>]]
-
-Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka (11,12,13) via objek [[2#Pola|142 sd 152]] hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
-
 ====Shape====
-
-Faktor angka 10 terhadap bilangan prima ada di angka dua (2) dan lima (5) yang jika keduanya digabung akan kita dapatkan angka ''[[25#Pola|duapuluh lima (25)]]''.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/100393572-b7039a80-306c-11eb-8d57-95c5d6bda6f6.jpg width=300>]]
-
-Angka 25 merupakan angka persegi dari angka ''[[5#Pola|lima (5)]]'' sehingga dobel faktor dari angka prima ini akan memiliki karakter sangat luas bahkan sampai angka kunci 619 sebagai prima ke-114.
-
-''<blockquote>Sum of primes up to 114 with chain length of 5:<br>29 + 31 + 47 + 67 + 73 + 79 + 89 + 101 + 103 = 619</blockquote>''
-
-Yang paling esensial mengenai angka 25 pada projek ini adalah sifat persegi yang ada padanya merupakan jumlah dari angka persegi berurut dibawahnya yaitu '''3 dan 4'''.
-
-; 25 = 5x5 = 4x4 + 3x3
-
-Hal ini jika kita korelasikan dengan Struktur DNA maka angka ini akan sempurna menjadi satu (1) unit untuk layar diatasnya menjadi '''1 plus 25''' atau ''[[26#Skema|duapuluh enam (26)]]''.
-
-<br>[[26#Pola|<img src=https://user-images.githubusercontent.com/36441664/100797238-674e1600-3454-11eb-8f03-826286068796.gif width=350>]]
-
-Skema angka 25 ini ujungnya juga ada di '''17 dan 29'''. Maka format ini jadi pijakan karena makin sedikit rumus yang beroperasi hasil akhirnya semakin akurat seperti yang seharusnya terjadi.
-
-[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
 
 Antara 7 dan 19 ada angka 13 sebagai angka prima ke enam (6) sehingga di angka 1 dan 2 akan didapat korelasi ''True Prime Pairs'' berupa perkalian dari ketiganya (7,13,19) ke ''Formasi-1729'':
 
