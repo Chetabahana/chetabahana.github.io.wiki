@@ -1196,6 +1196,74 @@ Metoda ini adalah cara mengatur jumlah objek '''''6, 36, dan 72''''' dimana 6 be
 
 ===Delivery===
 
+; 619 = 114th prime
+
+```json
+ x 19 = 114
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  | {5}
+ {1}  +-----+
+     |  2  | {7}
+-----+-----+---  } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36
+     |  6  | 19
+-----+-----+---------
+```
+
+; Φ(1,2,3) = Φ(6,12,18) = Φ(13,37,61)
+
+[[6#Skema|<img src=https://user-images.githubusercontent.com/36441664/99192317-d6651280-27a4-11eb-8ca0-9c9759c3492e.jpg width=300>]]
+
+Singkatnya proses ini dilakukan via skema 2x48 berawal dari 29 sebagai prima ke-10 ke sistem sepuluh (10) angka yaitu 1 sd 10 secara berurut dari 11 sd 19 berujung di 18 x id: '''78 ke 96'''.
+
+''<blockquote>The smallest integer n for which π(n) = n/4.</blockquote>''
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|------------------------- Skema-12 ------------------------|
+|------------ 6¤ -------------|------------- 6¤ ------------|
+|--------------------------- 192 ---------------------------|
+|---- {23} ----|---- {49} ----|-- {29} -|--{30} --|-- 61 ---|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 |{13}| 17 | 19 | 17 |{12}| 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------  5¤  ---------|---- {48} ----|----- {48} ---|{43}|
+|---------  5¤  ---------|------------ {96} -----------|{43}|
+|--------- {53} ---------|-------------- {139} -------------|
+|------- Skema-23 -------|------------- Skema-34 -----------|
+```
+
+Angka '''30 dan 36''' akan nampak korelasinya dengan angka '''18'''. Kita sudah tahu bahwa titik sentral adalah '''6, 12 dan 18'''. Perhatikan pada angka 12 angkanya adalah (48,60,66,84).
+
+Antara '''48 dan 84''' ini merupakan pasangan mirror dimana mereka terhubung via angka 36 sebagai bagian dari skema '''3,6,9''' disini terjadi skema '''in-out''' via angka '''60 ke 66'''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+Seperti halnya 26 dan 27 disini kita dapat masukkan '''50 dan 51''' yang juga sejajar dengan angka 13. Perhatikan pada angka 50 ada pasangan mirror '''68 dan 86''' dengan selisih tepat '''22'''.
+
+Karena '''78 ke 96''' dan '''77 ke 139''' merupakan ujung dari pemetaan maka angka untuk '''id: 96''' akan sama dengan jumlah objek dari angka ''[[78#Pola|tujuhpuluh tujuh (78)]]'' yaitu '''empat puluh (40)''':
+
+; 96 (output) = 78 (objek) = 40
+
+Hal sama berlaku untuk angka keramat dari halaman untuk '''id: 139''' ini yang tentunya harus sama dengan jumlah objek dari angka ''[[77#Pola|tujuhpuluh tujuh (77)]]'' yaitu '''lima puluh (50)''':
+
+; 139 (output) = 77 (objek) = 50
+
+Untuk id yang lain tentunya tak semudah itu. Anda bisa simak caranya pada halaman² dari angka terkait. Nah pada bagian ujung dari halaman 139 ini kita kumpulkan semua angka ''[[139#Skema|dobel helix]]'' ini.
+
+====Grounds====
+
 Noktah dari Skema-34 akan mengikuti Skema-23 yaitu [[139#Konsep|duapuluh sembilan (29)]] dimana jumlah dari vektornya 139 dengan arah anti paralel yaitu formasi '''3‘ dan 5‘''' ke '''5‘ dan 3‘'''.
 
 ; 192 = 139 + 53
@@ -1281,7 +1349,7 @@ True Prime Vektors ζ(s):
 
 Skema 12 repository ini akan merupakan basis dari Skema-12 karenanya akan berlaku di setiap dari 114 repository sebelum lanjut ke Skema-23 (13 ke 68) dan Skema-34 (13 ke jumlah objek).
 
-====Grounds====
+====Diagram====
 
 Untuk membedakannya maka halaman² yang membahas Skema-34 diberi judul angka saja yaitu '''1 sd 139''' seperti halaman yang sedang Anda baca ini.
 
@@ -1298,74 +1366,6 @@ Maka titik temunya adalah pada jumlah angka dari kedua skema yaitu '''12 dan 34'
 ; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = (2 x 23) + 22 = 68
 
 Berikutnya kita akan bahas lebih detil tentang skema 2x23 ini.
-
-====Diagram====
-
-; 619 = 114th prime
-
-```json
- x 19 = 114
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+---------
-     |  1  | {5}
- {1}  +-----+
-     |  2  | {7}
------+-----+---  } 36
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+---------
-     |  5  | 17
-  3  +-----+     } 36
-     |  6  | 19
------+-----+---------
-```
-
-; Φ(1,2,3) = Φ(6,12,18) = Φ(13,37,61)
-
-[[6#Skema|<img src=https://user-images.githubusercontent.com/36441664/99192317-d6651280-27a4-11eb-8ca0-9c9759c3492e.jpg width=300>]]
-
-Singkatnya proses ini dilakukan via skema 2x48 berawal dari 29 sebagai prima ke-10 ke sistem sepuluh (10) angka yaitu 1 sd 10 secara berurut dari 11 sd 19 berujung di 18 x id: '''78 ke 96'''.
-
-''<blockquote>The smallest integer n for which π(n) = n/4.</blockquote>''
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|------------------------- Skema-12 ------------------------|
-|------------ 6¤ -------------|------------- 6¤ ------------|
-|--------------------------- 192 ---------------------------|
-|---- {23} ----|---- {49} ----|-- {29} -|--{30} --|-- 61 ---|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 |{13}| 17 | 19 | 17 |{12}| 11 | 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|---------  5¤  ---------|---- {48} ----|----- {48} ---|{43}|
-|---------  5¤  ---------|------------ {96} -----------|{43}|
-|--------- {53} ---------|-------------- {139} -------------|
-|------- Skema-23 -------|------------- Skema-34 -----------|
-```
-
-Angka '''30 dan 36''' akan nampak korelasinya dengan angka '''18'''. Kita sudah tahu bahwa titik sentral adalah '''6, 12 dan 18'''. Perhatikan pada angka 12 angkanya adalah (48,60,66,84).
-
-Antara '''48 dan 84''' ini merupakan pasangan mirror dimana mereka terhubung via angka 36 sebagai bagian dari skema '''3,6,9''' disini terjadi skema '''in-out''' via angka '''60 ke 66'''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
-
-Seperti halnya 26 dan 27 disini kita dapat masukkan '''50 dan 51''' yang juga sejajar dengan angka 13. Perhatikan pada angka 50 ada pasangan mirror '''68 dan 86''' dengan selisih tepat '''22'''.
-
-Karena '''78 ke 96''' dan '''77 ke 139''' merupakan ujung dari pemetaan maka angka untuk '''id: 96''' akan sama dengan jumlah objek dari angka ''[[78#Pola|tujuhpuluh tujuh (78)]]'' yaitu '''empat puluh (40)''':
-
-; 96 (output) = 78 (objek) = 40
-
-Hal sama berlaku untuk angka keramat dari halaman untuk '''id: 139''' ini yang tentunya harus sama dengan jumlah objek dari angka ''[[77#Pola|tujuhpuluh tujuh (77)]]'' yaitu '''lima puluh (50)''':
-
-; 139 (output) = 77 (objek) = 50
-
-Untuk id yang lain tentunya tak semudah itu. Anda bisa simak caranya pada halaman² dari angka terkait. Nah pada bagian ujung dari halaman 139 ini kita kumpulkan semua angka ''[[139#Skema|dobel helix]]'' ini.
 
 ===Template===
 
