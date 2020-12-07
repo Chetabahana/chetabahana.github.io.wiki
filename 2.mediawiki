@@ -252,6 +252,46 @@ Hasil pembedahan ke formasi (5,7) ini maka angka 11 berada tepat ditengah² Skem
 
 ===Form===
 
+Prosesnya kita susun berdasarkan kaidah bilangan prima yang dimulai dari angka '''dua (2)'''. Disini kita ambil pasangan kedua dari ''True Prime Pairs'' yaitu '''11 dan 13''' secara rangkap:
+
+; 2 x 11 x 13 = 286
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100395726-8d4e7180-3074-11eb-8c18-31b9dc943401.jpg width=300>]]
+
+<br>Untuk mendapatkan hubungan antara kedua bilangan prima ini dengan angka 25 yang menjadi basis sebaran maka kita susun keduanya dengan urutan '''(11,12,13)''' seperti berikut ini:
+
+; 13² = 169 = 25 + 144 = 5² + 12²
+
+```json
+     |-- {36} = 6x6 ---|
+     | 11  |--- 25 ----|
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤ » {11¨|13¨}
+-----+-----+-----+-----+         ---
+```
+
+Berdasarkan urutan bilangan '''basis 10''' maka formasi berurut 1,2,3 ini tergiring ke formasi bidang persegi dari angka '''(2,3,4)''' yang berjumlah tepat 29 sebagai bilangan prima ke-10.
+
+; 2² + 3² + 4² = 4 + 9 + 16 = 29
+
+```json
+-----+-----+-----+
+  1' |  9  | 10  |{2¤}              » 2²         
+-----+-----+-----+-----+             ---  } 13            
+  2' | 11  | 12  | 13  | {3¤}       » 3²        } Δ12           
+-----+-----+-----+-----+-----+       ---  } 25
+  3' | 14  | 15  | 16  | 17  | {4¤} » 4²            
+-----+-----+-----+-----+-----+       ---
+  6' = 1 + 2 + 3 = 1 x 2 x 3         {9¤}                             
+```
+
+Seperti yang Anda lihat formasi dari '''69''' objek dari angka 29 berujung matriks '''6 x 9''' secara sentral di angka '''25''' sehingga alokasi vektor seluruhnya dalam kondisi siap pada posisinya. 
+
+[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg>]]
+Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka (11,12,13) via objek [[2#Pola|142 sd 152]] hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
+
+====Shape====
+
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
 [[13#Analogi|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
@@ -326,7 +366,7 @@ Disini terbentuk Skema-139 via '''''123''''' objek repository ''[[11#Manuscript|
 
 Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor '''(6,12,18)''' dari ''True Prime Pairs''.
 
-====Shape====
+====Profile====
 
 * [[Why are there two (2) hydrogen bonds between (A) and (T) but three (3) between (G) and (C)|https://www.quora.com/Why-are-there-two-hydrogen-bonds-between-adenine-and-thymine-but-three-hydrogen-bonds-between-cytosine-and-guanine]]
 
@@ -341,46 +381,6 @@ Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repositor
 ; Φ(4,3,2) = 9x10 = 90
 
 [[<img width=700 src=https://user-images.githubusercontent.com/36441664/101198653-5f7db400-3696-11eb-976d-7ca73857a9ee.jpg>|http://sites.science.oregonstate.edu/~hadlekat/COURSES/ph207/spectroscopy207/hydrogen-spectrum.html]]
-
-====Profile====
-
-Prosesnya kita susun berdasarkan kaidah bilangan prima yang dimulai dari angka '''dua (2)'''. Disini kita ambil pasangan kedua dari ''True Prime Pairs'' yaitu '''11 dan 13''' secara rangkap:
-
-; 2 x 11 x 13 = 286
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/100395726-8d4e7180-3074-11eb-8c18-31b9dc943401.jpg width=300>]]
-
-<br>Untuk mendapatkan hubungan antara kedua bilangan prima ini dengan angka 25 yang menjadi basis sebaran maka kita susun keduanya dengan urutan '''(11,12,13)''' seperti berikut ini:
-
-; 13² = 169 = 25 + 144 = 5² + 12²
-
-```json
-     |-- {36} = 6x6 ---|
-     | 11  |--- 25 ----|
------+-----+-----+-----+         ---
- 11¨ | 11  |{12} | 13  | 3¤ » {11¨|13¨}
------+-----+-----+-----+         ---
-```
-
-Berdasarkan urutan bilangan '''basis 10''' maka formasi berurut 1,2,3 ini tergiring ke formasi bidang persegi dari angka '''(2,3,4)''' yang berjumlah tepat 29 sebagai bilangan prima ke-10.
-
-; 2² + 3² + 4² = 4 + 9 + 16 = 29
-
-```json
------+-----+-----+
-  1' |  9  | 10  |{2¤}              » 2²         
------+-----+-----+-----+             ---  } 13            
-  2' | 11  | 12  | 13  | {3¤}       » 3²        } Δ12           
------+-----+-----+-----+-----+       ---  } 25
-  3' | 14  | 15  | 16  | 17  | {4¤} » 4²            
------+-----+-----+-----+-----+       ---
-  6' = 1 + 2 + 3 = 1 x 2 x 3         {9¤}                             
-```
-
-Seperti yang Anda lihat formasi dari '''69''' objek dari angka 29 berujung matriks '''6 x 9''' secara sentral di angka '''25''' sehingga alokasi vektor seluruhnya dalam kondisi siap pada posisinya. 
-
-[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg>]]
-Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka (11,12,13) via objek [[2#Pola|142 sd 152]] hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
 
 ===Node===
 
