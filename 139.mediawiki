@@ -256,27 +256,6 @@ Hasil pembedahan ke formasi (5,7) ini maka angka 11 berada tepat ditengah² Skem
 
 [[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg>]]
 
-Antara 7 dan 19 ada angka 13 sebagai angka prima ke enam (6) sehingga di angka 1 dan 2 akan didapat korelasi ''True Prime Pairs'' berupa perkalian dari ketiganya (7,13,19) ke ''Formasi-1729'':
-
-; (1,7) & (2,9) = 1729 = 7 x 13 x 19 = Φ(4,6,8)th prime
-```json
-  #8  |--------- 6® ----------|---------- 6® ------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| (1,77) = 12® « 25
-------+---|---+---+---+---+---+---+---+---+----+----+----+----
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6® « 11
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - | (4,2) = 6® « 13
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ   Δ                                          Δ
-       Φ17 Φ29                                    {123}={11®}
-```
-
-Disini terbentuk Skema-139 via '''''123''''' objek repository ''[[11#Manuscript|sebelas (11)]]'' ke '''''111''''' objek ''[[12#Manuscript|duabelas (12)]]'' yang ''[[Skema#Implementasi|berkorelasi]]'' (6®,12®,18®) dengan '''''43''''' objek ''[[13#Manuscript|tigabelas (13)]]'' dan '''''77''''' objek ''[[25#Manuscript|duapuluh lima (25)]]''.
-
-; Φ(4,2) = Φ(4² x 2²) = Φ(4 x 4 x 4) = Φ(64) = Φ(4³) = 43 = object (13) = object (6th prime)
-
 Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka (11,12,13) via objek ''[[2#Pola|142 sd 152]]'' hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
 
 ===Form===
@@ -328,16 +307,17 @@ Skema angka 25 ini ujungnya juga ada di '''17 dan 29'''. Maka format ini jadi pi
 ; (1,7) & (2,9) = 1729 = 7 x 13 x 19 = Φ(4,6,8)th prime
 
 ```json
- #7  |--------- 6® ----------|---------- 6® ------------|
+  #8  |--------- 6® ----------|---------- 6® ------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |{9}|{10}| 11 | 12 | (1,77) = 12®
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| (1,77) = 12® « 25
 ------+---|---+---+---+---+---+---+---+---+----+----+----+----
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6®
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6® « 11
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
- main | - |{9}| 7 |{9}| 6 | - | - | 8 | 5 |  - |  - |  - | (4,2)= 6®
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - | (4,2) = 6® « 13
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
-            Δ       Δ                             Δ
-           Φ11     Φ13.                         96-99
+        Δ   Δ                                          Δ
+       Φ17 Φ29                                    {123}={11®}
 ```
 
 Antara 7 dan 19 ada angka 13 sebagai angka prima ke enam (6) sehingga di angka 1 dan 2 akan didapat korelasi ''True Prime Pairs'' berupa perkalian dari ketiganya (7,13,19) ke ''Formasi-1729'':
@@ -1437,6 +1417,8 @@ Pada pembagian bobot di layar-2 terjadi proses rangkap 18 x id: '''''[[114#Pola|
                      Δ | Δ
                  2x3x19|23x5
 ```
+
+; Φ(4,2) = Φ(4² x 2²) = Φ(4 x 4 x 4) = Φ(64) = Φ(4³) = 43 = object (13) = object (6th prime)
 
 ```json
 True Prime Pairs:
