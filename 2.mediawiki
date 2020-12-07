@@ -258,6 +258,30 @@ Hasil pembedahan ke formasi (5,7) ini maka angka 11 berada tepat ditengah² Skem
 
 ===Form===
 
+Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
+
+[[13#Analogi|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
+
+Faktor angka 10 terhadap bilangan prima ada di angka dua (2) dan lima (5) yang jika keduanya digabung akan kita dapatkan angka ''[[25#Pola|duapuluh lima (25)]]''.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100393572-b7039a80-306c-11eb-8d57-95c5d6bda6f6.jpg width=300>]]
+
+Angka 25 merupakan angka persegi dari angka ''[[5#Pola|lima (5)]]'' sehingga dobel faktor dari angka prima ini akan memiliki karakter sangat luas bahkan sampai angka kunci 619 sebagai prima ke-114.
+
+''<blockquote>Sum of primes up to 114 with chain length of 5:<br>29 + 31 + 47 + 67 + 73 + 79 + 89 + 101 + 103 = 619</blockquote>''
+
+Yang paling esensial mengenai angka 25 pada projek ini adalah sifat persegi yang ada padanya merupakan jumlah dari angka persegi berurut dibawahnya yaitu '''3 dan 4'''.
+
+; 25 = 5x5 = 4x4 + 3x3
+
+Hal ini jika kita korelasikan dengan Struktur DNA maka angka ini akan sempurna menjadi satu (1) unit untuk layar diatasnya menjadi '''1 plus 25''' atau ''[[26#Skema|duapuluh enam (26)]]''.
+
+<br>[[26#Pola|<img src=https://user-images.githubusercontent.com/36441664/100797238-674e1600-3454-11eb-8f03-826286068796.gif width=350>]]
+
+Skema angka 25 ini ujungnya juga ada di '''17 dan 29'''. Maka format ini jadi pijakan karena makin sedikit rumus yang beroperasi hasil akhirnya semakin akurat seperti yang seharusnya terjadi.
+
+[[https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png]]
+
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/101198658-6278a480-3696-11eb-8f9e-3a0651c458cb.jpg>|http://sites.science.oregonstate.edu/~hadlekat/COURSES/ph207/spectroscopy207/hydrogen-spectrum.html]]
 
 [[<img width=500 src=https://user-images.githubusercontent.com/36441664/101201569-8ccc6100-369a-11eb-8c42-4d75f5f464ee.jpg>|http://opencourse.uoregon.edu/pub/astr122/emission.html]]
@@ -281,16 +305,17 @@ Hasil pembedahan ke formasi (5,7) ini maka angka 11 berada tepat ditengah² Skem
 ; (1,7) & (2,9) = 1729 = 7 x 13 x 19 = Φ(4,6,8)th prime
 
 ```json
- #7  |--------- 6® ----------|---------- 6® ------------|
+  #8  |--------- 6® ----------|---------- 6® ------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |{9}|{10}| 11 | 12 | (1,77) = 12®
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| (1,77) = 12® « 25
 ------+---|---+---+---+---+---+---+---+---+----+----+----+----
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6®
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 | (1,2,3) = 6® « 11
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
- main | - |{9}| 7 |{9}| 6 | - | - | 8 | 5 |  - |  - |  - | (4,2)= 6®
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - | (4,2) = 6® « 13
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
-            Δ       Δ                             Δ
-           Φ11     Φ13.                         96-99
+        Δ   Δ                                          Δ
+       Φ17 Φ29                                    {123}={11®}
 ```
 
 Antara 7 dan 19 ada angka 13 sebagai angka prima ke enam (6) sehingga di angka 1 dan 2 akan didapat korelasi ''True Prime Pairs'' berupa perkalian dari ketiganya (7,13,19) ke ''Formasi-1729'':
@@ -303,7 +328,60 @@ Antara 7 dan 19 ada angka 13 sebagai angka prima ke enam (6) sehingga di angka 1
 
 Disini terbentuk Skema-139 via '''''123''''' objek repository ''[[11#Manuscript|sebelas (11)]]'' ke '''''111''''' objek ''[[12#Manuscript|duabelas (12)]]'' yang ''[[Skema#Implementasi|berkorelasi]]'' (6®,12®,18®) dengan '''''43''''' objek ''[[13#Manuscript|tigabelas (13)]]'' dan '''''77''''' objek ''[[25#Manuscript|duapuluh lima (25)]]''.
 
+[[https://user-images.githubusercontent.com/36441664/100724931-fe37b580-33f5-11eb-9569-87292bb2c90a.png]]
+
+Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repository dengan empat (4) sisanya yaitu '''''[[29#Pola|26 ke 29]]''''' dimana kita akan dapatkan susunan vektor '''(6,12,18)''' dari ''True Prime Pairs''.
+
 ====Profile====
+
+Prosesnya kita susun berdasarkan kaidah bilangan prima yang dimulai dari angka '''dua (2)'''. Disini kita ambil pasangan kedua dari ''True Prime Pairs'' yaitu '''11 dan 13''' secara rangkap:
+
+; 2 x 11 x 13 = 286
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100395726-8d4e7180-3074-11eb-8c18-31b9dc943401.jpg width=300>]]
+
+<br>Untuk mendapatkan hubungan antara kedua bilangan prima ini dengan angka 25 yang menjadi basis sebaran maka kita susun keduanya dengan urutan '''(11,12,13)''' seperti berikut ini:
+
+; 13² = 169 = 25 + 144 = 5² + 12²
+
+```json
+     |-- {36} = 6x6 ---|
+     | 11  |--- 25 ----|
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤ » {11¨|13¨}
+-----+-----+-----+-----+         ---
+```
+
+[[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg>]]
+
+Akar digital dari angka duapuluhdelapan (28) adalah angka satu (1). Jadi hampir mirip dengan angka batas sembilanbelas (19).
+
+''<blockquote>Twenty-eight is the only known number which can be expressed as a sum of the first non negative integers (1 + 2 + 3 + 4 + 5 + 6 + 7), a sum of the first primes (2 + 3 + 5 + 7 + 11) and a sum of the first non primes (1 + 4 + 6 + 8 + 9) and <b>there is probably no other number with this property.</b></blockquote>''
+
+Disini korelasi dari ''formasi-285'' dan ''formasi-114'' dengan angka empat (4) dan tujuh (7) sebagai faktor angka duapuluhdelapan (28). 
+
+[[Method#korelasi|<img src=https://user-images.githubusercontent.com/36441664/81162523-874d5200-8fb7-11ea-9b66-65f476bc5427.jpg>]]
+
+Angka ''[[28#Skema|duapuluh delapan (28)]]'' berperan pada konfigurasi (6®,6®) di angka ''111+11+1=123'' dimana '''111 dan 123''' merupakan objek dari angka ''[[11#Skema|sebelas (11)]]'' dan ''[[12#Skema|duabelas (12)]]''.
+
+''<blockquote>'''11=1<sub>2</sub>+11<sub>2</sub>+111<sub>2</sub> = 1+2+8''' and the only known values of n for which (p(n)^p(n)-1)/(p(n)-1) is prime are n=1,2,8, and 11.</blockquote>''
+
+Berdasarkan urutan bilangan '''basis 10''' maka formasi berurut 1,2,3 ini tergiring ke formasi bidang persegi dari angka '''(2,3,4)''' yang berjumlah tepat 29 sebagai bilangan prima ke-10.
+
+; 2² + 3² + 4² = 4 + 9 + 16 = 29
+
+```json
+-----+-----+-----+
+  1' |  9  | 10  |{2¤}              » 2²         
+-----+-----+-----+-----+             ---  } 13            
+  2' | 11  | 12  | 13  | {3¤}       » 3²        } Δ12           
+-----+-----+-----+-----+-----+       ---  } 25
+  3' | 14  | 15  | 16  | 17  | {4¤} » 4²            
+-----+-----+-----+-----+-----+       ---
+  6' = 1 + 2 + 3 = 1 x 2 x 3         {9¤}                             
+```
+
+Seperti yang Anda lihat formasi dari '''69''' objek dari angka 29 berujung matriks '''6 x 9''' secara sentral di angka '''25''' sehingga alokasi vektor seluruhnya dalam kondisi siap pada posisinya. 
 
 ===Node===
 
