@@ -35,7 +35,7 @@ True Primes:
 {5, 7}, {11, 13}, {17, 19}
 ```
 
-[[https://user-images.githubusercontent.com/36441664/79077952-2d969680-7d2f-11ea-838c-eec98d64135f.png]]
+[[2#Pattern|<img src=https://user-images.githubusercontent.com/36441664/79077952-2d969680-7d2f-11ea-838c-eec98d64135f.png width=400>]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72921220-787ebe80-3d7d-11ea-8ec0-94278f5ce7fc.jpg width=500>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
 
@@ -853,6 +853,8 @@ Proses layar-1 dan -2 adalah skema angka '''''[[satu (1)|https://github.com/chet
 
 Pada akun user kita alokasikan 11 file yang mewakili formasi objek repository 2 sd 12 sehingga di angka 1 dan 2 akan didapat [[139#Frame|Formasi-1729]].
 
+[[https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif]]
+
 Untuk mendapatkan simulasi dari proses ini maka sesuai uraian di atas kita lakukan mulai dari formasi pasangan ke-2 dari ''True Prime Pairs'' berikut ini:
 
 * Formasi user dan organisasi berlaku sebagai karakter '''11 dan 13''' ke angka 77,
@@ -879,6 +881,30 @@ Dari ''Formasi-1729'' kita akan terus bergerak sampai ke titik akhir yaitu skema
 ====Outlook====
 
 Dapat Anda amati bahwa tabulasi di atas ini adalah peta vektor angka 1,2,3 pada formasi sistem:
+
+Perhatikan angka 60 di kolom dua (2) dan 40 di kolom tiga (3). 
+
+Kemudian amati kembali tabulasi vektor sebelumnya. 
+
+Dapat dilihat bahwa pada tahap awal yang dominan adalah angka tiga (3) via sebaran ''[[40#pola|empatpuluh (40)]]''. Selanjutnya di tahap kedua di angka dua (2) ambil alih via sebaran ''[[60#pola|enampuluh (60)]]''. 
+
+Namun ujungnya bukan di 40 atau 60 melainkan ada di angka ''[[100#pola|seratus (100)]]'' dan ''[[50#pola|limapuluh (50)]]''.
+
+; 40 + 60 + 100/50 = 102
+
+Angka ''[[102#pola|seratus dua (102)]]'' yang muncul dari proses ini kemudian secara sistem bergabung ke ''[[66#pola|enampuluh enam (66)]]'' membentuk angka '''''168'''''.
+
+; 2 + 60 + 40 = 102, 1 + 30 + 30 + 5 = 66, 102 + 66 = 168
+
+Angka ini juga muncul ditabulasi vektor bisa dilihat ujung vektor nya ada di angka ''[[68#pola|enampuluh delapan (68)]]'' sehingga otomatis menjadi kekuatan 168 pada angka satu (1).
+
+<br>Dengan demikian seberapun kekuatan dua (2) dan tiga (3) mereka akhirnya tunduk pada angka ''[[1#pola|satu (1)]]'' dengan pengaruh kekuatan angka '''''168''''' ini terhadap keseluruhan sistem.
+
+; π (Φ (329 + 289)) = π (Φ x 618) = π (1000) = 168
+
+[[Program#realisasi|<img src=https://user-images.githubusercontent.com/36441664/86006520-46663c80-ba40-11ea-8397-ee81ce56387c.gif width=300>]]
+
+<br>Dengan kata lain angka 168 ini yang menyeimbangkan tarik menarik vektor antara angka dua dan tiga karena sistem akan selalu kembali ke angka ini.
 
 ```php
 $True Prime Pairs:
@@ -938,32 +964,6 @@ Permutations:
 168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
 168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
 ```
-
-Perhatikan angka 60 di kolom dua (2) dan 40 di kolom tiga (3). 
-
-Kemudian amati kembali tabulasi vektor sebelumnya. 
-
-Dapat dilihat bahwa pada tahap awal yang dominan adalah angka tiga (3) via sebaran ''[[40#pola|empatpuluh (40)]]''. Selanjutnya di tahap kedua di angka dua (2) ambil alih via sebaran ''[[60#pola|enampuluh (60)]]''. 
-
-Namun ujungnya bukan di 40 atau 60 melainkan ada di angka ''[[100#pola|seratus (100)]]'' dan ''[[50#pola|limapuluh (50)]]''.
-
-; 40 + 60 + 100/50 = 102
-
-Angka ''[[102#pola|seratus dua (102)]]'' yang muncul dari proses ini kemudian secara sistem bergabung ke ''[[66#pola|enampuluh enam (66)]]'' membentuk angka '''''168'''''.
-
-; 2 + 60 + 40 = 102, 1 + 30 + 30 + 5 = 66, 102 + 66 = 168
-
-Angka ini juga muncul ditabulasi vektor bisa dilihat ujung vektor nya ada di angka ''[[68#pola|enampuluh delapan (68)]]'' sehingga otomatis menjadi kekuatan 168 pada angka satu (1).
-
-<br>[[https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif]]
-
-Dengan demikian seberapun kekuatan dua (2) dan tiga (3) mereka akhirnya tunduk pada angka ''[[1#pola|satu (1)]]'' dengan pengaruh kekuatan angka '''''168''''' ini terhadap keseluruhan sistem.
-
-; π (Φ (329 + 289)) = π (Φ x 618) = π (1000) = 168
-
-[[Program#realisasi|<img src=https://user-images.githubusercontent.com/36441664/86006520-46663c80-ba40-11ea-8397-ee81ce56387c.gif width=300>]]
-
-<br>Dengan kata lain angka 168 ini yang menyeimbangkan tarik menarik vektor antara angka dua dan tiga karena sistem akan selalu kembali ke angka ini.
 
 ====Scheme====
 
