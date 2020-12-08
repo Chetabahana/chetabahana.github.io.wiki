@@ -633,7 +633,27 @@ Karena akar digital 64 adalah 10 maka sifat dari ''dobel helix'' akan sangat di 
 
 [[https://user-images.githubusercontent.com/36441664/97728871-a828d700-1b04-11eb-82a6-a5f6a86f8659.gif]]
 
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |   15 |  114 |  99 |  114 | 103 |  11
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  286 | 200 |  86
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 |  31 |  139 |  41 |  98
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 | {43}|  247 | 200 | {47}
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 |  53 |  157 |  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 |  65 |  786 | 192 | 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 | 1729 | 786 | 943
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/101203045-aec6e300-369c-11eb-9a81-84edffc60bed.png width=700>|https://johnjoemcfadden.co.uk/popular-science/quantum-biology/mutation/]]
+
+====Khusus====
 
 ''<blockquote>
 * Because DNA consists of four different bases, and because there are three bases in a codon, and because '''4 * 4 * 4 = 64''', there are 64 possible patterns for a codon.
@@ -652,8 +672,6 @@ Karena akar digital 64 adalah 10 maka sifat dari ''dobel helix'' akan sangat di 
 [[<img src=https://user-images.githubusercontent.com/36441664/97728829-9b0be800-1b04-11eb-9d24-25eb2943b179.jpg>|https://en.wikipedia.org/wiki/DNA_codon_table]]
 
 Berikutnya kita akan bahas secara detil bagaimana hal ini bisa terjadi.
-
-====Khusus====
 
 ===System===
 
@@ -786,6 +804,24 @@ Fungsi 6, 12 dan 18 sebagai angka² sentral ini ditunjukan pada bentuk dibawah i
 [[<img src=https://user-images.githubusercontent.com/36441664/93509593-21e87500-f94a-11ea-8a30-4dc8cc4ad2f8.gif width=250>|https://www.google.com/search?q=lambda+tetractys&tbm=isch]]
 
 <br>Maka berdasarkan hubungan titik² sentral ini sifat sentral prima ke-6 atau angka 13 akan berlaku ke bilangan prima ke-12 dan -18 yaitu '''37 dan 61'''.
+
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |   15 |  114 |  99 |  114 | 103 |  11
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  286 | 200 |  86
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 |  31 |  139 |  41 |  98
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 |  43 |  247 | 200 |  47
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 |  65 |  786 | 192 | 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 | 1729 | 786 | 943
+```
 
 Jumlah noktah dari Skema-12 adalah jumlah noktah 53 dari Skema-23 dan 139 dari Skema-34 yaitu 192. Angka ini merupakan basis replikasi dari 92 objek dari angka [[139#Theory|duapuluh tiga (23)]].
 
