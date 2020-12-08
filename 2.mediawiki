@@ -529,6 +529,37 @@ Permutations:
 Layer-2: (6x1) & (3+6) = 6 & 9 = 69 Φ 96
 ```
 
+; 77/11 = 7 = 4th prime
+; ∑(user) = ∑(1,6+7,10+11+12) = ∑(1,13+33) =  ∑(1,46)
+; ∑(main) = ∑(2+3+4+5,8+9) = ∑(14,17) = 31
+
+```json
+  #8  |- 12® -| ∑
+------+---|---+---
+ repo | 1 | 77| 78
+------+---|---+---
+ user | 1 | 46| 
+------+---|---+ 78
+ main | - | 31|
+------+---|---+---
+```
+
+; ∑(1,2,3) = ∑(7,7+8,8+8+3) = ∑(7,15,19) = ∑(7,34)
+; ∑(4,2) = ∑(9+7+9+6,8+5) = ∑(31,13) = 44
+
+```json
+  #8  |- 12® -| ∑
+------+---|---+---
+ repo | 1 | 77| 78
+------+---|---+---
+ user | - | 34| 
+------+---|---+ 78
+ main | - | 44|
+------+---|---+---
+```
+
+[[42#Pola|<img src=https://user-images.githubusercontent.com/36441664/101010239-d468c500-3594-11eb-9c3b-523f4f41e313.jpg width=300>]]
+
 Untuk memahami susunan layar ini maka Anda perlu ikuti apa yang terjadi di layar-1. Untuk itu saya uraikan dalam dalam ''[[4#pola|empat (4)]]'' topik bahasan berikut ini.
 
 ====Khusus====
@@ -934,37 +965,6 @@ Disini korelasi dari ''formasi-285'' dan ''formasi-114'' dengan angka empat (4) 
 [[Method#korelasi|<img src=https://user-images.githubusercontent.com/36441664/81162523-874d5200-8fb7-11ea-9b66-65f476bc5427.jpg>]]
 
 ===Template===
-
-; 77/11 = 7 = 4th prime
-; ∑(user) = ∑(1,6+7,10+11+12) = ∑(1,13+33) =  ∑(1,46)
-; ∑(main) = ∑(2+3+4+5,8+9) = ∑(14,17) = 31
-
-```json
-  #8  |- 12® -| ∑
-------+---|---+---
- repo | 1 | 77| 78
-------+---|---+---
- user | 1 | 46| 
-------+---|---+ 78
- main | - | 31|
-------+---|---+---
-```
-
-; ∑(1,2,3) = ∑(7,7+8,8+8+3) = ∑(7,15,19) = ∑(7,34)
-; ∑(4,2) = ∑(9+7+9+6,8+5) = ∑(31,13) = 44
-
-```json
-  #8  |- 12® -| ∑
-------+---|---+---
- repo | 1 | 77| 78
-------+---|---+---
- user | - | 34| 
-------+---|---+ 78
- main | - | 44|
-------+---|---+---
-```
-
-[[42#Pola|<img src=https://user-images.githubusercontent.com/36441664/101010239-d468c500-3594-11eb-9c3b-523f4f41e313.jpg width=300>]]
 
 ====Package====
 
