@@ -149,6 +149,64 @@ Tahap berikutnya masuk ke formasi '''5‘ ke 3‘''' dan '''3‘ ke 5‘''' pada
 
 ====Frame====
 
+[[<img src=https://user-images.githubusercontent.com/36441664/73369724-a6b44f00-42e5-11ea-9d0e-33eb6c3ff99e.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73369733-ac119980-42e5-11ea-9245-77ecab3b3e9a.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png>|https://en.wikipedia.org/wiki/Square_root_of_2]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72925221-eb3f6800-3d84-11ea-984b-9bfb80b974fb.png width=400>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
+
+; 1 + 40 + 100 = 141
+
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - |  86 | 286 (400)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - | {40}|  {1}|   - |   - |  98 |{139}(539)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - |  47 | 247 (786)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157 (943)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786 (1729)
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208    90 |  31   208    50 | 943 | 1729
+```
+
+Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya '''''[[29#umum|duapuluh sembilan (29)]]'''''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
+
+[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/80992555-e306c680-8e63-11ea-9316-6902880eccac.jpg>]]
+
+Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'', salah satu dari angka ''[[Program#model|1771]]'' berada di ujung kiri bawah dengan faktor replikasi ''[[11|sebelas (11)]]'' sedangkan faktor '''''[[41|empatpuluh satu (41)]]''''' ada di ujung kanan atas dengan angka tunggal ''2009''
+
+```
++------+------+------+------+------+------+------+------+
+| 1771 | .... | 1463 | .... | 1309 | 1001 |  847 |  539 | 6 ---+
++------+------+------+------+------+------+------+------+      | 14    
+| 2093 | 1859 | 1729 | 1578 | 1547 | 1183 | 1001 |  637 | 8 ---+     
++------+------+------+------+------+------+------+------+------------  
+                     | 2057 | 2023 | 1547 | 1309 |  833 | 5 ---+     
+                     +------+------+------+------+------+      | 8 ----+ 
+                                   | 1729 | 1463 |  931 | 3 ---+       |
+                                   +------+------+------+              | 
+                                   | 2093 | 1771 | 1127 | 3 ---+       |
+                                   +------+------+------+      | 4 ----+ 14
+                                                 | 1421 | 1 ---+       |
+                                                 +------+              |
+                                                 | 1519 | 1 ---+       |
+                                                 +------+      | 2 ----+
+                                                 | 1813 | 1 ---+     
+                                                 +------+-----------        
+                                                 | 2009 | 1*
+                                                 +------+
+
+Replicants:
+14 = 7 x 2 = 7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
+```
+
 ===Form===
 
 * [[Why are there two (2) hydrogen bonds between (A) and (T) but three (3) between (G) and (C)|https://www.quora.com/Why-are-there-two-hydrogen-bonds-between-adenine-and-thymine-but-three-hydrogen-bonds-between-cytosine-and-guanine]]
@@ -599,64 +657,6 @@ Berikutnya kita akan bahas secara detil bagaimana hal ini bisa terjadi.
 
 ===System===
 ====Filosofi====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73369724-a6b44f00-42e5-11ea-9d0e-33eb6c3ff99e.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/73369733-ac119980-42e5-11ea-9245-77ecab3b3e9a.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png>|https://en.wikipedia.org/wiki/Square_root_of_2]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72925221-eb3f6800-3d84-11ea-984b-9bfb80b974fb.png width=400>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
-
-; 1 + 40 + 100 = 141
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  86 | 286 (400)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - | {40}|  {1}|   - |   - |  98 |{139}(539)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  47 | 247 (786)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157 (943)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786 (1729)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208    90 |  31   208    50 | 943 | 1729
-```
-
-Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya '''''[[29#umum|duapuluh sembilan (29)]]'''''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
-
-[[Program#layout|<img src=https://user-images.githubusercontent.com/36441664/80992555-e306c680-8e63-11ea-9316-6902880eccac.jpg>]]
-
-Pada tabel dari ''[[29#node|29 Faktor Replikasi]]'' basis ''[[30|modulus-30]]'', salah satu dari angka ''[[Program#model|1771]]'' berada di ujung kiri bawah dengan faktor replikasi ''[[11|sebelas (11)]]'' sedangkan faktor '''''[[41|empatpuluh satu (41)]]''''' ada di ujung kanan atas dengan angka tunggal ''2009''
-
-```
-+------+------+------+------+------+------+------+------+
-| 1771 | .... | 1463 | .... | 1309 | 1001 |  847 |  539 | 6 ---+
-+------+------+------+------+------+------+------+------+      | 14    
-| 2093 | 1859 | 1729 | 1578 | 1547 | 1183 | 1001 |  637 | 8 ---+     
-+------+------+------+------+------+------+------+------+------------  
-                     | 2057 | 2023 | 1547 | 1309 |  833 | 5 ---+     
-                     +------+------+------+------+------+      | 8 ----+ 
-                                   | 1729 | 1463 |  931 | 3 ---+       |
-                                   +------+------+------+              | 
-                                   | 2093 | 1771 | 1127 | 3 ---+       |
-                                   +------+------+------+      | 4 ----+ 14
-                                                 | 1421 | 1 ---+       |
-                                                 +------+              |
-                                                 | 1519 | 1 ---+       |
-                                                 +------+      | 2 ----+
-                                                 | 1813 | 1 ---+     
-                                                 +------+-----------        
-                                                 | 2009 | 1*
-                                                 +------+
-
-Replicants:
-14 = 7 x 2 = 7 pairs: 1771, 1463, 1309, 1001, 2093, 1729, 1547
-```
 
 ====Analogi====
 ===Pattern===
