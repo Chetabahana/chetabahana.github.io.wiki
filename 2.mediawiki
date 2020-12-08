@@ -123,23 +123,25 @@ Selain angka tujuh (7) maka dua (2) juga berperan terhadap ''[[9|sembilan (9)]]'
 
 [[29#filosofi|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=300>]]
 
-; 1 + 40 = 41
+Skema ini didapat dengan cara menyusun frame [[139#branching|114 ke 1729]] via skema ''True Prime Pairs'' 
+hingga muncul korelasi natural pada angka 192 yang merupakan jumlah dari ''53 dan 139''.
 
 ```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  86 | 286 (400)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - | {40}|  {1}|   - |   - |  98 |{139}(539)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  47 | 247 (786)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157 (943)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786 (1729)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208    90 |  31   208    50 | 943 | 1729
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  286 | 200 | {86}
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 |  31 | {139}|  41 |  98
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 |  43 |  247 | 200 |  47
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
 ```
 
 Berikut ini tabel dari Faktor Replikasi dengan jumlah seluruhnya '''''[[29#umum|duapuluh sembilan (29)]]'''''. Detilnya bisa diikuti di ''[[Prime Number Counting Methodology|https://www.primesdemystified.com/countingprimes.html]]''.
@@ -1233,27 +1235,6 @@ Maka titik temunya adalah pada jumlah angka dari kedua skema yaitu '''12 dan 34'
 Skema percabangan ini berlaku pada setiap repository. Jika repository ''[[Home|satu (1)]]'' ini dia menuju '''Skema-1729''' maka pada ''[[dua (2)|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' menuju '''Skema-139''', ''[[tiga (3)|https://github.com/MarketLeader/bagan/wiki]]'' ke '''Skema-286''' dan seterusnya. 
 
 ===Template===
-
-Skema ini didapat dengan cara menyusun frame [[139#branching|114 ke 1729]] via skema ''True Prime Pairs'' 
-hingga muncul korelasi natural pada angka 192 yang merupakan jumlah dari ''53 dan 139''.
-
-```json
- i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
-----+----+------+------+-----+------+-----+-----
- 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
-----+----+------+------+-----+------+-----+-----
- 2  |  7 |   27 |  228 | 201 |  286 | 200 | {86}
-----+----+------+------+-----+------+-----+-----
- 3  | 11 |  311 |  342 |  31 | {139}|  41 |  98
-----+----+------+------+-----+------+-----+-----
- 4  | 13 |  413 |  456 |  43 |  247 | 200 |  47
-----+----+------+------+-----+------+-----+-----
- 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
-----+----+------+------+-----+------+-----+-----
- 6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
-----+----+------+------+-----+------+-----+-----
- ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
-```
 
 Bisa Anda lihat bahwa pada formasi dasar pola angka dari angka sembilan (9) ini saat melakukan transformasi maka pada ''[[Mapping#Penelusuran|ujung pemetaan]]'' dari mirror '''201 ke 102''' muncul angka '''594'''.
 
