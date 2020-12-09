@@ -28,18 +28,35 @@ __TOC__
 
 * [[Square root of 2|https://en.wikipedia.org/wiki/Square_root_of_2]]
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/73369724-a6b44f00-42e5-11ea-9d0e-33eb6c3ff99e.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
+Angka ''[[2#skema|dua (2)]]'' adalah bilangan prima terkecil bentuk dualitas atau pasangan. Dengan dominasi angka hexagon yaitu ''[[6#skema|enam (6)]]'' akan memunculkan ''[[3#skema|tiga (3)]]'' pasang bilangan '''''[[Programming#konsep|prima kembar]]''''':
+
+; 6 x 19 = 114
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  |   5
+  1  +-----+
+     |  2  |  {7}
+-----+-----+---    } 36
+     |  3  |  11
+ {2} +-----+
+     |  4  | {13}
+-----+-----+---------
+     |  5  |  17
+  3  +-----+       } 36
+     |  6  | {19}
+-----+-----+---------
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/73369724-a6b44f00-42e5-11ea-9d0e-33eb6c3ff99e.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73369733-ac119980-42e5-11ea-9245-77ecab3b3e9a.png>|https://www.mathsisfun.com/numbers/nature-golden-ratio-fibonacci.html]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72924851-3dcc5480-3d84-11ea-97a3-7644bb5968c7.png>|https://en.wikipedia.org/wiki/Square_root_of_2]]
-
-Angka ''[[2#skema|dua (2)]]'' adalah bilangan prima terkecil bentuk dualitas atau pasangan. Dengan dominasi angka hexagon yaitu ''[[6#skema|enam (6)]]'' akan memunculkan ''[[3#skema|tiga (3)]]'' pasang bilangan '''''[[Programming#konsep|prima kembar]]''''':<br><br>
-
-```
-True Primes:
-{5, 7}, {11, 13}, {17, 19}
-```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72925221-eb3f6800-3d84-11ea-984b-9bfb80b974fb.png width=400>|https://onedio.co/content/9-mind-blowing-math-equations-true-geeks-should-know-13494]]
 
