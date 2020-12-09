@@ -799,9 +799,41 @@ True Prime Vektors ζ(s):
 
 Faktor prima dari 9 adalah '''3x3''' sehingga pindah ke bidang persegi dimana proses sebelumnya menjadi satu (1) unit sehingga membawa angka '''18 ke 19''' yang merupakan ''[[program#pattern|angka batas]]''. 
 
-[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png>]]
+''<blockquote>47 is self-conscious: 4 + 7 = 11, 7 + 11 = 18, 11 + 18 = 29, and 18 + 29 = 47. It refers to itself. Note that 4, 7 and 47 are Lucas numbers</blockquote>''
 
-Proses ini menimbulkan formasi tiga (3) kali enam (6) secara berurut '''(6,12,18)''' dimana pada titik 18 dibawa ke akar digitalnya yaitu sembilan (9), proses ini dikenal dengan istilah '''''[[Home#Model|3 6 9]]'''''.
+Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
+
+; Φ(11,13) = (114 - 10²) + 13 = 27
+
+```json
+1729 = 7 x 13 x 19
+1729 / 7 = 13 x 19 = 247
+
+1729 = 7 x 13 x 19
+       7 + 13 = 20 = d(2)
+                     └──  2 x 19 = 38
+
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {1}|  2 |  3 |  4 |  5 | {6}| {7}|  8 |  9 | 10 | 11 | 12 | 13 | 14 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {3}| {4}|  3 |  4 |  5 |  2 |  3 |  2 |  2 |  1 |  2 |  5 |  1 |  1 |{38}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+---- } 285
+|  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}|{247}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+|-- 38 ---|              |-- 33 ---|                        |-- {27}--|
+```
+
+Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 247 dimana via angka satu (1) menjadikan 10 terkoneksi dengan '''13 dan 14''' ke angka ''[[27#Pola|duapuluh tujuh (27)]]''.
+
+''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
+
+Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
+
+[[Home#Prinsip|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
+
+Proses yang sama kembali berulang membawa mereka ke '''3x3x3''' yaitu 27 berupa bidang kubus dan terus berulang dengan skema yang sama sehingga berujung di ''[[Home#Prinsip|Skema in-out]]''.
+
+Berikutnya kita akan bahas lebih lanjut filosofi (6,12,18) ini.
 
 ====Filosofi====
 
@@ -857,41 +889,9 @@ Semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada p
 
 <br>Pada proses transformasi dari ''13 ke 49'' ini angka 29 akan ''[[Skema#Implementasi|berkorelasi]]'' dengan 12 x id: '''''[[48#Pola|37 ke 48]]''''' dimana polanya terbagi dalam dua (2) bagian yaitu untuk angka ''37 ke 49'' dan ''49 ke 61''.
 
-''<blockquote>47 is self-conscious: 4 + 7 = 11, 7 + 11 = 18, 11 + 18 = 29, and 18 + 29 = 47. It refers to itself. Note that 4, 7 and 47 are Lucas numbers</blockquote>''
+[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png>]]
 
-Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
-
-; Φ(11,13) = (114 - 10²) + 13 = 27
-
-```json
-1729 = 7 x 13 x 19
-1729 / 7 = 13 x 19 = 247
-
-1729 = 7 x 13 x 19
-       7 + 13 = 20 = d(2)
-                     └──  2 x 19 = 38
-
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| {1}|  2 |  3 |  4 |  5 | {6}| {7}|  8 |  9 | 10 | 11 | 12 | 13 | 14 |
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| {3}| {4}|  3 |  4 |  5 |  2 |  3 |  2 |  2 |  1 |  2 |  5 |  1 |  1 |{38}
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+---- } 285
-|  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}|{247}
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-|-- 38 ---|              |-- 33 ---|                        |-- {27}--|
-```
-
-Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 247 dimana via angka satu (1) menjadikan 10 terkoneksi dengan '''13 dan 14''' ke angka ''[[27#Pola|duapuluh tujuh (27)]]''.
-
-''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
-
-Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
-
-[[Home#Prinsip|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
-
-Proses yang sama kembali berulang membawa mereka ke '''3x3x3''' yaitu 27 berupa bidang kubus dan terus berulang dengan skema yang sama sehingga berujung di ''[[Home#Prinsip|Skema in-out]]''.
-
-Berikutnya kita akan bahas lebih lanjut filosofi (6,12,18) ini.
+Proses ini menimbulkan formasi tiga (3) kali enam (6) secara berurut '''(6,12,18)''' dimana pada titik 18 dibawa ke akar digitalnya yaitu sembilan (9), proses ini dikenal dengan istilah '''''[[Home#Model|3 6 9]]'''''.
 
 ====Analogi====
 
