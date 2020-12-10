@@ -685,6 +685,67 @@ Berikut adalah formasi akhir angka '''123''' berupa pasangan A,T,G,C dengan Stru
 
 ==Konsep==
 
+
+Sekarang kita bahas tentang pengaruh angka 14 pada angka dua (2). Untuk itu kita simak karakter dari angka yang membentuknya yaitu angka ''[[7#pola|tujuh (7)]]'':
+
+Angka ini ada sepasang di 77 saling menempel satu sama lain sehingga totalnya ''[[14#pola|empat belas (14)]]''. Kemudian dengan pengaruh angka dua (2) menjadi ''[[28#pola|duapuluh delapan (28)]]''.
+
+; 284 / 2 = 142
+
+[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png width=200>]]
+
+Formasi dari tabulasi ini tidak lain adalah formasi distribusi bilangan prima ''[[7#pola|7:P(142857)]]''.
+
+```
+7P:(142857)
+1421 = 14 & 21
+14 x 2 = 21 + 7 = 28
+28 x 2 + 1 = 28 + 29 = 57
+```
+
+Siklusnya berhenti ketika dia menjumpai angka pasangan 7 nya yaitu di angka ''[[57#pola|limapuluh (57)]]'' untuk kemudian mulai lagi dari awal. Jika Anda bagi suatu bilangan bulat dengan 7 maka hal ini akan berlangsung terus menerus [[Program#skema|tanpa batas]]. 
+
+Dengan demikian yang membuatnya memulai siklus adalah di angka selisih terakhir antara 28 ke 57 yaitu ''[[29#pola|duapuluh sembilan (29)]]'' ini terjadi karena karakter dari angka ''[[9#pola|sembilan (9)]]'' sebagai terminator tanpa pandang bulu.
+
+[[https://user-images.githubusercontent.com/36441664/83051882-caf82080-a078-11ea-84f9-ef3764a722ac.png]]
+
+Itu juga yang membuat vektor 71 dari angka tiga (3) yaitu 329 mau tidak mau harus berhenti di angka 29 ini sedangkan angka dua (2) yaitu 289 masih bisa lanjut karena vektornya baru jumpa angka sembilan (9) ini di angka 89.
+
+; 168 = π(10³) » 10³ = π (89²)
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/87791952-5a49d500-c86d-11ea-91a5-1d982931d862.jpg width=400>]]
+
+<br>Angka ''[[28#Skema|duapuluh delapan (28)]]'' berperan pada konfigurasi (6®,6®) di angka ''111+11+1=123'' dimana '''111 dan 123''' merupakan objek dari angka ''[[11#Skema|sebelas (11)]]'' dan ''[[12#Skema|duabelas (12)]]''.
+
+''<blockquote>'''11=1<sub>2</sub>+11<sub>2</sub>+111<sub>2</sub> = 1+2+8''' and the only known values of n for which (p(n)^p(n)-1)/(p(n)-1) is prime are n=1,2,8, and 11.</blockquote>''
+
+Akar digital dari angka duapuluhdelapan (28) adalah angka satu (1). Jadi hampir mirip dengan angka batas sembilanbelas (19).
+
+''<blockquote>Twenty-eight is the only known number which can be expressed as a sum of the first non negative integers (1 + 2 + 3 + 4 + 5 + 6 + 7), a sum of the first primes (2 + 3 + 5 + 7 + 11) and a sum of the first non primes (1 + 4 + 6 + 8 + 9) and <b>there is probably no other number with this property.</b></blockquote>''
+
+Disini korelasi dari ''formasi-285'' dan ''formasi-114'' dengan angka empat (4) dan tujuh (7) sebagai faktor angka duapuluhdelapan (28). 
+
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - |  86 | 286 (400)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139 (539)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - | {47}| 247 (786)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157 (943)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786 (1729)
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208    90 |  31   208    50 | 943 | 1729
+```
+
+[[Method#korelasi|<img src=https://user-images.githubusercontent.com/36441664/81162523-874d5200-8fb7-11ea-9b66-65f476bc5427.jpg>]]
+
+===Logics===
+
 Prosesnya kita susun berdasarkan kaidah bilangan prima yang dimulai dari angka '''dua (2)'''. Disini kita ambil pasangan kedua dari ''True Prime Pairs'' yaitu '''11 dan 13''' secara rangkap:
 
 ; 2 x 11 x 13 = 286
@@ -736,7 +797,7 @@ Perhatikan bahwa urutan ''1 & 2'' ke ''11 & 12'' berada pada proses aktifasi '''
 
 Jadi proses ke urutan 11 akan terjadi di aktifasi-8 dan berujung pada aktifasi-13 di urutan '''64''' yang tak lain merupakan skema ''2 dan 8'' ke 8 pangkat 2 atau ''3 dan 4'' ke '''4 pangkat 3'''.
 
-===Logics===
+====Umum====
 
 Konfigurasi ini akan menyebabkan ketiga angka terhubung secara ''[[kubus metatron|https://www.google.com/search?q=metatron&tbm=isch]]'' yang berlaku dominan pada angka 13 karena dia adalah bilangan prima ke enam (6) dimana 6x6 adalah '''36'''.
 
@@ -885,66 +946,6 @@ Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 2
 Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
 
 Proses yang sama kembali berulang membawa mereka ke '''3x3x3''' yaitu 27 berupa bidang kubus dan terus berulang dengan skema yang sama sehingga berujung di ''[[Home#Prinsip|Skema in-out]]''.
-
-====Umum====
-
-Sekarang kita bahas tentang pengaruh angka 14 pada angka dua (2). Untuk itu kita simak karakter dari angka yang membentuknya yaitu angka ''[[7#pola|tujuh (7)]]'':
-
-Angka ini ada sepasang di 77 saling menempel satu sama lain sehingga totalnya ''[[14#pola|empat belas (14)]]''. Kemudian dengan pengaruh angka dua (2) menjadi ''[[28#pola|duapuluh delapan (28)]]''.
-
-; 284 / 2 = 142
-
-[[7|<img src=https://user-images.githubusercontent.com/36441664/75158168-24824380-5748-11ea-8687-13d3f3183e15.png width=200>]]
-
-Formasi dari tabulasi ini tidak lain adalah formasi distribusi bilangan prima ''[[7#pola|7:P(142857)]]''.
-
-```
-7P:(142857)
-1421 = 14 & 21
-14 x 2 = 21 + 7 = 28
-28 x 2 + 1 = 28 + 29 = 57
-```
-
-Siklusnya berhenti ketika dia menjumpai angka pasangan 7 nya yaitu di angka ''[[57#pola|limapuluh (57)]]'' untuk kemudian mulai lagi dari awal. Jika Anda bagi suatu bilangan bulat dengan 7 maka hal ini akan berlangsung terus menerus [[Program#skema|tanpa batas]]. 
-
-Dengan demikian yang membuatnya memulai siklus adalah di angka selisih terakhir antara 28 ke 57 yaitu ''[[29#pola|duapuluh sembilan (29)]]'' ini terjadi karena karakter dari angka ''[[9#pola|sembilan (9)]]'' sebagai terminator tanpa pandang bulu.
-
-[[https://user-images.githubusercontent.com/36441664/83051882-caf82080-a078-11ea-84f9-ef3764a722ac.png]]
-
-Itu juga yang membuat vektor 71 dari angka tiga (3) yaitu 329 mau tidak mau harus berhenti di angka 29 ini sedangkan angka dua (2) yaitu 289 masih bisa lanjut karena vektornya baru jumpa angka sembilan (9) ini di angka 89.
-
-; 168 = π(10³) » 10³ = π (89²)
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/87791952-5a49d500-c86d-11ea-91a5-1d982931d862.jpg width=400>]]
-
-<br>Angka ''[[28#Skema|duapuluh delapan (28)]]'' berperan pada konfigurasi (6®,6®) di angka ''111+11+1=123'' dimana '''111 dan 123''' merupakan objek dari angka ''[[11#Skema|sebelas (11)]]'' dan ''[[12#Skema|duabelas (12)]]''.
-
-''<blockquote>'''11=1<sub>2</sub>+11<sub>2</sub>+111<sub>2</sub> = 1+2+8''' and the only known values of n for which (p(n)^p(n)-1)/(p(n)-1) is prime are n=1,2,8, and 11.</blockquote>''
-
-Akar digital dari angka duapuluhdelapan (28) adalah angka satu (1). Jadi hampir mirip dengan angka batas sembilanbelas (19).
-
-''<blockquote>Twenty-eight is the only known number which can be expressed as a sum of the first non negative integers (1 + 2 + 3 + 4 + 5 + 6 + 7), a sum of the first primes (2 + 3 + 5 + 7 + 11) and a sum of the first non primes (1 + 4 + 6 + 8 + 9) and <b>there is probably no other number with this property.</b></blockquote>''
-
-Disini korelasi dari ''formasi-285'' dan ''formasi-114'' dengan angka empat (4) dan tujuh (7) sebagai faktor angka duapuluhdelapan (28). 
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  86 | 286 (400)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139 (539)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - | {47}| 247 (786)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157 (943)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786 (1729)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208    90 |  31   208    50 | 943 | 1729
-```
-
-[[Method#korelasi|<img src=https://user-images.githubusercontent.com/36441664/81162523-874d5200-8fb7-11ea-9b66-65f476bc5427.jpg>]]
 
 ====Khusus====
 
