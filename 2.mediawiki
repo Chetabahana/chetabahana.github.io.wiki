@@ -1006,6 +1006,8 @@ Berikutnya kita satukan formatnya dengan nukleotida A,T,G,C yang berpasangan 9+6
 
 Disini kita satukan dengan seluruh ikatan yang tentunya adalah jumlah keduanya yaitu 100 maka jumlah dari basis DNA yaitu Pospat, Gula dan Nukeotida adalah 200 dengan format '''(70,30,100)'''.
 
+; 100x + 6x + 14x = 24 x 5 = 120 = 5th object
+
 ```json
   #8  |--------- 6® ----------|---------- 6® ------------|
       | 1 |-------------- 77 = 4² + 5² + 6² -------------|
@@ -1016,11 +1018,11 @@ Disini kita satukan dengan seluruh ikatan yang tentunya adalah jumlah keduanya y
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
  main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ   Δ                                    Δ     Δ
-       Φ17 Φ29                                 96-99   100 - 123 (24x)
-                                                       └── 100 - 103 (4x) » 100
-                                                       └── 104 - 109 (6x) » 30
-                                                       └── 110 - 123 (14x)» 70
+        Δ | Δ             |                      Δ  |   Δ
+       Φ17|Φ29            |                    96-99|  100 - 123 ({24x4=96})
+          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
+          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
+         {98}                                       |  └── 110 - 123 (14x)» 70
 ```
 
 Pada tabulasi vektor angka 70 ada di indek ke-12 sedangkan 100 di indek ke-18. Angka 30 yang berada di tengah keduanya merupakan hasil proses 5x6 di indek '''13:9''' berupa Skema-139.
@@ -1030,7 +1032,7 @@ True Prime Vektors ζ(s):
 (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
 ----------------------+-----+-----+-----+                                    ---
-     7 --------- 1,2:1|   1 |  30 |  40 |  71 (2,3) ‹-----------------       |
+     7 --------- 1,2:1|   1 |  30 |  40 |  71 (2,3) ‹-----------------        |
      |                +-----+-----+-----+-----+                        |      |
      |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨
      |  |             +-----+-----+-----+-----+             |          |      |
