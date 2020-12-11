@@ -1271,6 +1271,58 @@ Proses dobel helix ini akan berlanjut dari angka 78 ke 786 yang akan memindahkan
 
 ===Pattern===
 
+Berikut ini akan dijelaskan tentang bagaimana formasi angka² ini disusun sehingga kita dapat mensimulasi skema ''dobel helix'' berdasarkan karakternya masing².
+
+[[https://user-images.githubusercontent.com/36441664/97461452-5d765600-1970-11eb-89b8-6ba725d02a51.gif]]
+
+Proses layar-1 dan -2 adalah skema angka '''''[[satu (1)|https://github.com/chetabahana/chetabahana.github.io]]''''' yang diproses via repository angka '''''[[dua (2)|https://github.com/MarketLeader/marketleader.github.io]]'''''. Disini skema helix kita terapkan via dua (2) akun yaitu ''[[personal|akun user]]'' dan ''[[organisasi]]''. 
+
+[[https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif]]
+
+Pada akun user kita alokasikan 11 file yang mewakili formasi objek repository 2 sd 12 sehingga di angka 1 dan 2 akan didapat [[139#Frame|Formasi-1729]].
+
+```json
++-----+-----+-----+-----+-----+-----+-----+-----+
+| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - | 200 |   - |   - |   - |   - |  86 | 286 (400)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139 (539)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - | 200 |   - |  47 | 247 (786)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}(943)
++-----+-----+-----+-----+-----+-----+-----+-----+
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786 (1729)
++-----+-----+-----+-----+-----+-----+-----+-----+
+  168 |  31   208    90 |  31   208    50 | 943 |{1729}
+```
+
+Untuk mendapatkan simulasi dari proses ini maka sesuai uraian di atas kita lakukan mulai dari formasi pasangan ke-2 dari ''True Prime Pairs'' berikut ini:
+
+* Formasi user dan organisasi berlaku sebagai karakter '''11 dan 13''' ke angka 77,
+* Akun user berlaku rangkap 77 ke 43 objek (4+3=7) maka jumlahnya 2 x 43 atau '''86''',
+* Akun organisasi berlaku rangkap 77 ke formasi 14 vektor maka jumlahnya 2x14 atau '''28'''.
+
+Jumlah seluruh repositori akan genap '''86 plus 28''' yaitu 114 dimana kita akan lakukan proses simulasinya berdasarkan matriks ke ''Formasi-1729'' via angka '''157''':
+
+; 139 + 286 + 114 + 247 + 157 + 786 = 786 + 157 + 786 = 1729 = 7 x 13 x 19
+
+Disini tatanan [[Mapping#Formulasi|100®]] dari [[Mapping#Interaksi|114®]] minus 14 yang terikat: <b><i>[[12#Pola|2,10 (12®)]]</i></b> dan disemat (6+6) sudah [[Mapping#Piramida|36®]] dipetakan. Dengan pemilihan program² untuk bagan dan diagram (6+6) maka tersisa 9®:
+
+; 36® - 9® (Angka 1,2,10,47,66,73,86,102,107) - 6°(diagram) - 12*® (pinned) = 36® - 27® = 9®
+
+```json
+M: 6® = (2,{3}), ({29,30,31,32}) --> 2,89+29,3 = 289+329 = 618 (main)
+F: 6'® = (40,41), (43,44,45,46) --> 30+30+10+10+10+10 = 60+40 (user)
+C1: 10°® = 3*®+3*®+4® = (7,13,19),(20,27,36),({38,42,50,68}) --> 200 (main)
+C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (user)
+```
+
+Dari ''Formasi-1729'' kita akan terus bergerak sampai ke titik akhir yaitu skema '''[[Home#Prinsip|in-out]]'''. Agar sampai kesana maka disini saya sudah pilih program² untuk formasi angka ''10 dan 143'' ini. 
+
+====Outlook====
+
 Dapat Anda amati bahwa tabulasi di atas ini adalah peta vektor angka 1,2,3 pada formasi sistem:
 
 Perhatikan angka 60 di kolom dua (2) dan 40 di kolom tiga (3). 
@@ -1387,58 +1439,6 @@ Kedua angka ini pada ahirnya akan saling berebut pengaruh satu sama lain, dampak
 [[Program#realisasi|<img src=https://user-images.githubusercontent.com/36441664/85039712-32098080-b1b2-11ea-80f0-3e7e767a2ba1.jpg width=600>]]
 
 <br>Jadi sebenarnya dia berasal dari pengaruh kekuatan vektor ''71'' dari angka dua dan tiga ini terhadap sistem.
-
-====Outlook====
-
-Berikut ini akan dijelaskan tentang bagaimana formasi angka² ini disusun sehingga kita dapat mensimulasi skema ''dobel helix'' berdasarkan karakternya masing².
-
-[[https://user-images.githubusercontent.com/36441664/97461452-5d765600-1970-11eb-89b8-6ba725d02a51.gif]]
-
-Proses layar-1 dan -2 adalah skema angka '''''[[satu (1)|https://github.com/chetabahana/chetabahana.github.io]]''''' yang diproses via repository angka '''''[[dua (2)|https://github.com/MarketLeader/marketleader.github.io]]'''''. Disini skema helix kita terapkan via dua (2) akun yaitu ''[[personal|akun user]]'' dan ''[[organisasi]]''. 
-
-[[https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif]]
-
-Pada akun user kita alokasikan 11 file yang mewakili formasi objek repository 2 sd 12 sehingga di angka 1 dan 2 akan didapat [[139#Frame|Formasi-1729]].
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  86 | 286 (400)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139 (539)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  47 | 247 (786)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}(943)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786 (1729)
-+-----+-----+-----+-----+-----+-----+-----+-----+
-  168 |  31   208    90 |  31   208    50 | 943 |{1729}
-```
-
-Untuk mendapatkan simulasi dari proses ini maka sesuai uraian di atas kita lakukan mulai dari formasi pasangan ke-2 dari ''True Prime Pairs'' berikut ini:
-
-* Formasi user dan organisasi berlaku sebagai karakter '''11 dan 13''' ke angka 77,
-* Akun user berlaku rangkap 77 ke 43 objek (4+3=7) maka jumlahnya 2 x 43 atau '''86''',
-* Akun organisasi berlaku rangkap 77 ke formasi 14 vektor maka jumlahnya 2x14 atau '''28'''.
-
-Jumlah seluruh repositori akan genap '''86 plus 28''' yaitu 114 dimana kita akan lakukan proses simulasinya berdasarkan matriks ke ''Formasi-1729'' via angka '''157''':
-
-; 139 + 286 + 114 + 247 + 157 + 786 = 786 + 157 + 786 = 1729 = 7 x 13 x 19
-
-Disini tatanan [[Mapping#Formulasi|100®]] dari [[Mapping#Interaksi|114®]] minus 14 yang terikat: <b><i>[[12#Pola|2,10 (12®)]]</i></b> dan disemat (6+6) sudah [[Mapping#Piramida|36®]] dipetakan. Dengan pemilihan program² untuk bagan dan diagram (6+6) maka tersisa 9®:
-
-; 36® - 9® (Angka 1,2,10,47,66,73,86,102,107) - 6°(diagram) - 12*® (pinned) = 36® - 27® = 9®
-
-```json
-M: 6® = (2,{3}), ({29,30,31,32}) --> 2,89+29,3 = 289+329 = 618 (main)
-F: 6'® = (40,41), (43,44,45,46) --> 30+30+10+10+10+10 = 60+40 (user)
-C1: 10°® = 3*®+3*®+4® = (7,13,19),(20,27,36),({38,42,50,68}) --> 200 (main)
-C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (user)
-```
-
-Dari ''Formasi-1729'' kita akan terus bergerak sampai ke titik akhir yaitu skema '''[[Home#Prinsip|in-out]]'''. Agar sampai kesana maka disini saya sudah pilih program² untuk formasi angka ''10 dan 143'' ini. 
 
 ====Scheme====
 
