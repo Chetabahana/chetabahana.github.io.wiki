@@ -1004,6 +1004,23 @@ Berikutnya kita satukan formatnya dengan nukleotida A,T,G,C yang berpasangan 9+6
 
 Disini kita satukan dengan seluruh ikatan yang tentunya adalah jumlah keduanya yaitu 100 maka jumlah dari basis DNA yaitu Pospat, Gula dan Nukeotida adalah 200 dengan format '''(70,30,100)'''.
 
+```json
+  #8  |--------- 6® ----------|---------- 6® ------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ   Δ                                    Δ     Δ
+       Φ17 Φ29                                 96-99   100 - 123 (24x)
+                                                       └── 100 - 103 (4x) » 100
+                                                       └── 104 - 109 (6x) » 30
+                                                       └── 110 - 123 (14x)» 70
+```
+
 Pada tabulasi vektor angka 70 ada di indek ke-12 sedangkan 100 di indek ke-18. Angka 30 yang berada di tengah keduanya merupakan hasil proses 5x6 di indek '''13:9''' berupa Skema-139.
 
 ```json
@@ -1072,22 +1089,6 @@ Selanjutnya kita bahas output dari polaritas ini pada Skema-139.
      |----------------------- {9'} ------------------------|
 ```
 
-```json
-  #8  |--------- 6® ----------|---------- 6® ------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ   Δ                                    Δ     Δ
-       Φ17 Φ29                                 96-99   100 - 123 (24x)
-                                                       └── 100 - 103 (4x) » 100
-                                                       └── 104 - 109 (6x) » 30
-                                                       └── 110 - 123 (14x)» 70
-```
 [[<img src=https://user-images.githubusercontent.com/36441664/101202431-d10c3100-369b-11eb-8c88-7e58dd341424.png width=700>|https://www.intechopen.com/books/new-research-directions-in-dna-repair/aspects-of-dna-damage-from-internal-radionuclides]]
 
 ```json
