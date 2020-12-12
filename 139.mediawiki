@@ -1707,86 +1707,68 @@ Permutation:
 20x10 + 2x(13+12+18) = 200 + 2x(25+18) = 200 + 2x43 = 286
 ```
 
-; 2x10 + 9 = 20 + 9 = 29
+
+* [[Molecular Interaction (Noncovalent) and the Behaviors of Biological Macromolecules|https://ww2.chemistry.gatech.edu/~lw26/structure/molecular_interactions/mol_int.html]]
+
+Disini saya pisahkan prosesnya menjadi urutan tahapan proses pembentukan DNA. Pertama² kita ulas secara garis besar terlebih dahulu, kemudian kita bahas detilnya satu persatu.
+
+<br>[[Program#Diagram|<img src=https://user-images.githubusercontent.com/36441664/81013452-54a33c80-8e85-11ea-88c8-97a63b7817e1.png>]]
+
+Framenya berbasis ''True Prime Pairs'' dalam enam (6) tahap yaitu [[139#branching|114 ke 1729]] berupa proses ''DNA'' menjadi ''Kromosom'' via proses replikasi dari ''[[Program#Struktur|Skema 5‘ ke 3’]]'' yang diproyeksi ke angka '''53'''.
 
 ```json
-               --------------‹-----------
-              |                          |
-              v                          |
------+-----+-----+-----+-----+           |
-  1' |  1  | {2} |  3  |  4  | 4¤        |
-     +-----+-----+-----+-----+           |
-  2' |  5  |  6  |  7  |  8  | 4¤        |
-     +-----+-----+-----+-----+           Δ 20 x10 = 200 = β(20)
-  3' |  9  |{10} |  2¤ (M dan F)         |
-     +-----+-----+-----+                 |
-  4' | 11  | 12  | 13  | 3¤              |
-     +-----+-----+-----+-----+           |                                  
-  5' | 14  | 15  | 16  | 17  | 4¤        |
-     +-----+-----+-----+-----+           |
-  6' | 18  | 19  |{20} | 3¤   -----›-----
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-  ∑  | 21  | 22  | 23  | 24  |{25} | 26  | 27  | 28  | 29  | 9¤
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-     |----------------------- {9'} ------------------------|
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  286 | 200 | {86}
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 |  31 | {139}|  41 |  98
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 |  43 |  247 | 200 |  47
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
 ```
 
-'''100 ke 123'''
+Prosesnya diawali lima (5) tahapan yang diinisiasi oleh angka prima ke-5 yaitu 11 ke angka prima ke-16 yaitu 53 hingga muncul korelasi natural pada angka '''192''' sebagai jumlah dari ''53 dan 139''.
 
-[[18#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624228-6858e580-1a59-11eb-9e84-b3968a763309.jpg width=600>]]
+; 192 = 139 + 53
 
-''<blockquote>'''A yeast ARS element''': The element contains an '''11-base-pair''' ARS consensus sequence (ACS), which is the specific binding site of the origin replication complex (ORC). '''Three additional elements (B1, B2, and B3)''' are individually not essential but together contribute to ARS function.</blockquote>''
+Tahap pertama ''5 ke 15'' berada di selisih angka ''[[10#Pola|sepuluh (10)]]'' pada ''[[11#Pola|sebelas (11)]]'' angka setelah '''103''' yaitu posisi ''104 ke 114'' yang merupakan basis elemen dari konfigurasi ''[[Program#Metode|114 angka dasar]]''.
 
-```json
------+-----+-----+-----+-----+                                               ---
- 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
------+-----+-----+-----+-----+                                                |
- 17¨ | {5¨}| {3¨}|  2¨ |  7¨ | 4¤                                             |
-     +-----+-----+-----+-----+                                                |
-{12¨}|  6¨ |  6¨ |  2¤ (M dan F)                                              |
-     +-----+-----+-----+                                                     17¤
- 11¨ |  3¨ | {3¨}| {5¨}| 3¤                                                   |
------+-----+-----+-----+-----+                                                |
- 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤                                             |
-     +-----+-----+-----+-----+                                               ---
-{18¨}|  5¨ |  5¨ |  8¨ | 3¤                                                   |
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 12¤
- 43¨ | {3¨}| {5¨}|  5¨ | {5¨}| {3¨}|  7¨ | {5¨}| {3¨}|  7¨ | 9¤ (C1 dan C2)   |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
-139¨ |-----  13¨  -----|------ 15¨ ------|------ 15¨ ------|
-     |  1     2     3  |  4     5     6  |  7     8     9  |
-              Δ                 Δ                 Δ      
-         (B1,B2,B3)        100+43 (ORC)     100+43 (ORC) 
-```
+; 11 to 114 base
 
-; 100+43 + 100+43 = 143 + 143 = 200 + 86 =286 = 2 x 11 x 13 = 11-base-pair
+[[2#Outline|<img src=https://user-images.githubusercontent.com/36441664/75627425-9b18b880-5c02-11ea-97e5-7beb774079a7.png width=600>]]
 
-```json
-    |100+43 100+43 | <------ ACS
-    |   Δ     Δ    |
-----+-----+-----+--|--+-----+     -----------------------------------------------
- 786|  2  |  2  | 2,3 | 3,4 | {19}                                          |
-----+-----+-----+-----+-----+                                               |
-{86}|  4  | 4,5 | 5,6 |{6,7}| 17                                        Base Zone
-    +-----+-----+-----+-----+                                               |
-{78}|{7,8}| 8,9 | 12 (M dan F) ----> Δ RNA                                  |
-    +-----+-----+-----+                                               -----------
-{67}| 9,11|11,12|12,14| 11 <----------- Mid Zone (DNA)                      |
-----+-----+-----+-----+-----+                                               |
- {6}|15,16|17,18|18,20|21,22| 19                                      Mirror Zone
-    +-----+-----+-----+-----+                                               |
- {8}|23,25|25,27|27,29| 18                                                  |
-    +-----+-----+-----+-----+-----+-----+-----+-----+-------+         -----------
- {7}|29,33|33,36|36,39|39,41|41,45|46,51|51,57|58,66|{67,77}| 43 (C1 dan C2)<---Δ
-----+-----+-----+-----+-----+-----+-----+-----+-----+-------+         -----------
-    |  1     2     3  |   4     5     6 |   7     8      9  |
-    |------ 102¨ -----|---------------  66¨ ----------------|
-    |------ 168'------|--------------- 618' ----------------|
-```
+<br>Pada skema ''True Prime Pairs'' angka '''11 dan 13''' merupakan pasangan kembar ke-2 hingga muncul angka '''286''' sebagai objek dari angka dua (2) maka span melebar dari [[2#Profile|114 ke 400]].
 
-Proses (6,12,18) ini dapat dikorelasikan dengan proses pada skema dobel helix dari '''DNA''', skema transkrip '''RNA''', dan translasi ke '''Protein'''. Anda bisa simak video nya dengan klik gambar berikut:
+; 114 + 2x11x13 = 114 + 286 = 400
 
-[[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png>|https://youtu.be/6rv5Z8EBXwY]]
+[[2#Khusus|<img src=https://user-images.githubusercontent.com/36441664/101619656-26529480-3a46-11eb-8498-3a7867c500a9.png width=700>]]
+
+Tahap berikutnya masuk ke formasi '''5‘ ke 3‘''' dan '''3‘ ke 5‘''' pada ''[[139#Skema|Skema-139]]'' yang memunculkan angka 253 dimana sebelumnya 11 menempati posisi sebelum angka 153 yaitu [[2#Profile|142 dan 152]].
+
+; 247 + 400/2 + 53 = 247 + 253 = 500
+
+[[2#Analogi|<img src=https://user-images.githubusercontent.com/36441664/101109759-357eb000-360a-11eb-8873-b9d73b7bb10d.jpg>]]
+
+<br>Hasilnya berupa formasi ''Dobel Helix'' pada formasi angka '''1 dan 2''' yang bekerja berdasarkan basis transformasi angka ''10 dan 2'' ke angka 102 yang memunculkan angka prima ke-12 yaitu 37.
+
+; Φ(10,2) = 10² + 2x(10th prime) + 10¹ = 100+29 + 29+10 = 129 + 39 = 168 = π(1000)
+
+[[2#Scheme|<img src=https://user-images.githubusercontent.com/36441664/101093483-6ac8d500-35ed-11eb-92d1-e264d22b341f.jpg>]]
+
+<br>Proses DNA ini berlanjut ke sistem transkrip dan translasi ke RNA dan protein dengan mengambil formasi dari 11 terhadap 7 ke 18 hingga terjadi pemisahan di angka '''77 ke 78'''.
+
+; 100 + 11x7 = 177
+
+[[2#Diagram|<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png>]]
+
+<br>Dari lima (5) tahapan ini angka 78 berlanjut ke tahap enam (6) yaitu ke angka '''786''' berupa skema kromosom dimana pada sistem 114 angka dasar ini semua menuju angka '''1729'''.
 
 Hal sama berlangsung pada 114 angka sampai ke layar-3 secara lebih kompleks. Karenanya kita terapkan lebih lanjut dalam bentuk '' [[Programming|pemrograman]]''.
 
