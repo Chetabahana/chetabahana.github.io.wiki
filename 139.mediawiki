@@ -1671,7 +1671,39 @@ Cyclic:
 
 Disini anda bisa lihat bahwa ''Skema-139'' mengurai formasi 114 angka dasar via pasangan prima '''2 dan 3''' dari ''True Prime Pairs'' yaitu (11,13) dan (17,19) ke seluruh noktahnya yang berjumlah '''10143'''.
 
+Hal sama berlangsung pada 114 angka sampai ke layar-3 secara lebih kompleks. Karenanya kita terapkan lebih lanjut dalam bentuk '' [[Programming|pemrograman]]''.
+
 ====Updating====
+
+* [[Molecular Interaction (Noncovalent) and the Behaviors of Biological Macromolecules|https://ww2.chemistry.gatech.edu/~lw26/structure/molecular_interactions/mol_int.html]]
+
+Disini saya pisahkan prosesnya menjadi urutan tahapan proses pembentukan DNA. Pertama² kita ulas secara garis besar terlebih dahulu, kemudian kita bahas detilnya satu persatu.
+
+<br>[[Program#Diagram|<img src=https://user-images.githubusercontent.com/36441664/81013452-54a33c80-8e85-11ea-88c8-97a63b7817e1.png>]]
+
+Framenya berbasis ''True Prime Pairs'' dalam enam (6) tahap yaitu [[139#branching|114 ke 1729]] berupa proses ''DNA'' menjadi ''Kromosom'' via proses replikasi dari ''[[Program#Struktur|Skema 5‘ ke 3’]]'' yang diproyeksi ke angka '''53'''.
+
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  286 | 200 | {86}
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 |  31 | {139}|  41 |  98
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 |  43 |  247 | 200 |  47
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
+```
+
+Prosesnya diawali lima (5) tahapan yang diinisiasi oleh angka prima ke-5 yaitu 11 ke angka prima ke-16 yaitu 53 hingga muncul korelasi natural pada angka '''192''' sebagai jumlah dari ''53 dan 139''.
+
+; 192 = 139 + 53
 
 ; ζ = 1 + ½ s  + ⅓ s  + ¼ s  + ... = 20x10 + ½(16x6) + ⅓(14x6) + ¼(10x4) = 200 + 48 + 28 + 10
 
@@ -1707,37 +1739,6 @@ Permutation:
 20x10 + 2x(13+12+18) = 200 + 2x(25+18) = 200 + 2x43 = 286
 ```
 
-
-* [[Molecular Interaction (Noncovalent) and the Behaviors of Biological Macromolecules|https://ww2.chemistry.gatech.edu/~lw26/structure/molecular_interactions/mol_int.html]]
-
-Disini saya pisahkan prosesnya menjadi urutan tahapan proses pembentukan DNA. Pertama² kita ulas secara garis besar terlebih dahulu, kemudian kita bahas detilnya satu persatu.
-
-<br>[[Program#Diagram|<img src=https://user-images.githubusercontent.com/36441664/81013452-54a33c80-8e85-11ea-88c8-97a63b7817e1.png>]]
-
-Framenya berbasis ''True Prime Pairs'' dalam enam (6) tahap yaitu [[139#branching|114 ke 1729]] berupa proses ''DNA'' menjadi ''Kromosom'' via proses replikasi dari ''[[Program#Struktur|Skema 5‘ ke 3’]]'' yang diproyeksi ke angka '''53'''.
-
-```json
- i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
-----+----+------+------+-----+------+-----+-----
- 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
-----+----+------+------+-----+------+-----+-----
- 2  |  7 |   27 |  228 | 201 |  286 | 200 | {86}
-----+----+------+------+-----+------+-----+-----
- 3  | 11 |  311 |  342 |  31 | {139}|  41 |  98
-----+----+------+------+-----+------+-----+-----
- 4  | 13 |  413 |  456 |  43 |  247 | 200 |  47
-----+----+------+------+-----+------+-----+-----
- 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
-----+----+------+------+-----+------+-----+-----
- 6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
-----+----+------+------+-----+------+-----+-----
- ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
-```
-
-Prosesnya diawali lima (5) tahapan yang diinisiasi oleh angka prima ke-5 yaitu 11 ke angka prima ke-16 yaitu 53 hingga muncul korelasi natural pada angka '''192''' sebagai jumlah dari ''53 dan 139''.
-
-; 192 = 139 + 53
-
 Tahap pertama ''5 ke 15'' berada di selisih angka ''[[10#Pola|sepuluh (10)]]'' pada ''[[11#Pola|sebelas (11)]]'' angka setelah '''103''' yaitu posisi ''104 ke 114'' yang merupakan basis elemen dari konfigurasi ''[[Program#Metode|114 angka dasar]]''.
 
 ; 11 to 114 base
@@ -1769,8 +1770,6 @@ Tahap berikutnya masuk ke formasi '''5‘ ke 3‘''' dan '''3‘ ke 5‘''' pada
 [[2#Diagram|<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png>]]
 
 <br>Dari lima (5) tahapan ini angka 78 berlanjut ke tahap enam (6) yaitu ke angka '''786''' berupa skema kromosom dimana pada sistem 114 angka dasar ini semua menuju angka '''1729'''.
-
-Hal sama berlangsung pada 114 angka sampai ke layar-3 secara lebih kompleks. Karenanya kita terapkan lebih lanjut dalam bentuk '' [[Programming|pemrograman]]''.
 
 ===Korelasi===
 
