@@ -405,8 +405,6 @@ Dan ini juga sebabnya kenapa DNA itu bentuknya torus berpilin dan muter² dalam 
 
 Disini mulai nyambung kan? Padahal saya gak pakai rumus², cuma cerita dengan kait mengkait angka satu (1) dan tujuh (7) via angka enam (6), tapi sekali sikat Anda paham Sistem DNA.
 
-===Identifikasi===
-
 Jadi prinsipnya adalah akurasi dari kaitan²nya. Soal operasinya mau tambah, kurang, kali, bagi atau apapun rumusnya terserah mereka toh nanti ujung²nya mereka akan kasih tahu sendiri.
 
 Contohnya soal angka 9, 19 dan 29 pada Sistem DNA ini. Anda boleh uji kebenarannya. Yang jelas dimana² ilmu tentang DNA yang ada saat ini belum belum ada yang mengarah kesini. 
@@ -429,9 +427,140 @@ Dilain pihak karena ini soal kaitan antara angka² maka tema cerita sama sekali 
 
 Nah cerita versi saya tadi baru beberapa angka saja yang tersentuh yaitu 0, 1, 2, 4, 5, 6, 7, 8, 29, 30, 66, 68, 100, dan 102. Baru 14 angka, relatif sedikit dari ''[[Program#Metode|114 angka dasar]]'' yang akan kita terapkan.
 
+===Identifikasi===
+
+Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
+
+[[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
+
+Untuk itu kita perlu bahas cara ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini. Dimana kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² objek. 
+
+[[1#Skema|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png width=250>]]
+
+Nah '''''[[35#Pola|tigapuluh lima (35)]]''''' ini ada di angka '''17''' pada [[hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] maka dia merupakan skema 3‘ dan 5‘. Namun hanya berupa pasangan '''in-out''' dari 5‘ dan 3‘ karena prosesnya berlanjut ke '''50 dan 68'''.
+
+Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[68 dan 86|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''' dimana '''22''' selisihnya akan menjadi basis dari siklus 25 ke 43 dan 43 ke 71 sampai ke angka 114.
+
+Dari batas² angka yang menjadi patokan yaitu 35, 43, 50 dan 68 ini maka dengan prinsip serupa kita dapat kelompokkan angka² berdasarkan urutan dari prosesnya sebagai berikut:
+
+# '''input (12)''' mewakili polarisasi 12 via 1, 2 dan 11
+# '''query (15)''' mewakili polarisasi 15 via 12, 13 dan 14
+# '''result (19)''' mewakili polarisasi 15 ke 16 dan 16 ke 17
+# '''output (22)''' mewakili polarisasi 17 ke 29 kembali ke 12
+
+Karena basis 18 ke 30 adalah '''tujuhbelas (17)''' dan '''duapuluh sembilan (29)''', sedangkan basis 69 objek dari 29 adalah '''enampuluh delapan (68)''' maka jumlah karakter semuanya akan ada '''114''':
+
 ; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
 
-[[Package#Directions|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/91359284-75214900-e81e-11ea-995f-fab5f3aa5180.png width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
+
+<br>Hasilnya angka² akan tersusun dalam formasi ''[[delapanbelas (18)|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]'' sampai ''[[duapuluh sembilan (29)|https://github.com/chetabahana/chetabahana.github.io/wiki#Chart]]'' via angka silang ''[[43#Pola|43 ke 26]]'' dan ''[[50#Pola|50 ke 16]]''. Susunan ini saya terapkan berupa halaman² berikut:
+
+; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = 68
+
+```json
+
+Chetabahana Project
+
+1: Site
+2: Main
+3: Project
+4: Pratinjau
+5: Pola Dasar
+6: Bagan Kerja
+7: Field Tutorial
+8: Cloud Site API
+9: Google Ads API
+10: Cloud Tasks API
+11: Google Trends API
+{12}: Basis Implementasi
+
+Daftar Isi
+
+13: Beranda
+14: Dunia Internet
+    18: Situs Online
+    19: Project Online
+    20: Apa itu GitHub
+15: Programming
+    21: Cara Daftar
+        30: Personal
+        31: Organisasi
+    22: Implementasi
+        32: GitHub API
+        33: Fitur GitHub
+    23: Kenapa GitHub
+        34: GitHub Actions
+        35: Metoda GitHub
+16: Publishing
+    24: Program
+        36: Skema
+        37: API v3
+        38: API v4
+    25: Optimasi
+        39: Form
+        40: Plugin
+        41: Redirect
+        42: Sub Modul
+        43: Situs GitHub
+    26: Collections
+        44: Jekyll/Liquid
+        45: Size
+        46: Hooks
+        47: Big Size
+        48: Interface
+        49: Branching
+        50: Application
+{17}: Package
+    27: Bagan
+        51: Attribute
+        52: Artifacts
+        53: Method
+        54: Model
+        55: Trace
+        56: Track
+    28: Diagram
+        57: Flowchart
+        58: Sequence
+        59: Grammar
+        60: Channel
+        61: Route
+        62: Tree
+   {29}:Mapping
+        63: Sizing
+        64: Sorting
+        65: Listener
+        66: Looping
+        67: Capturing
+       {68}:Directions
+```
+
+Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka''' lanjut ke angka 51 via 27 dimana selisih di '''10 ke 50''', jika kita hitung dari angka '''9 di 38''', 10 di 17, 11 di 27, 12 di 51 maka akan berujung '''''[[1#Skema|29 di 68]]'''''.
+
+''<blockquote>The smallest prime average of seven consecutive primes: 7, 11, 13, 17, 19, 23, 29.</blockquote>''
+
+[[2#Node|<img src=https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png>]]
+
+Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''. Silang ''[[Home#Delegasi|17 dan 29]]'' ini menjadi signifikan karena pada prime hexagon angka '''''[[0#Manuscript|50 dan 68]]''''' ada di kotak yang sama. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]]'' di setel seperti berikut ini:
+
+* 29 Faktor pada '''Tabulasi Vektor''' dipetakan via angka 13 sd 29 (17x) lanjut 39 sd 50 (12x)
+* 29 Blok pada '''Formasi-1729''' dipetakan via angka 30 sd 38 (9x), '''17 dan 27''' (2x), 51 sd 68 (18x)
+
+Konfigurasi ini kita mulai dari Skema-12 berdasarkan angka silang '''43''' berupa susunan polarisasi '''12 ke 17''' dan '''17 ke 29''' dalam ''[[4#Pola|empat (4)]]'' kelompok yang masing² diproses dalam ''[[3#Pola|tiga (3)]]'' tahap:
+
+; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
+
+<br>[[Package#Directions|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
+
+Jadi keduanya hanya akan bertemu di dua (2) angka yaitu angka ''17 dan 27'' dimana selisihnya adalah sepuluh (10) sedangkan jumlah angkanya adalah 10 plus 1 atau sebelas (11).
+
+; 10² + 11 = 111
+
+Skema inilah yang saya maksud dengan '''[[111+3|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]''' yang diproses via prima kembar ''11 dan 13'' dimana output di angka ''17 dan 29'' merupakan formasi dasar dari projek ini yaitu '''''Formasi-1729'''''.<br><br>
 
 ====Penampilan====
 
