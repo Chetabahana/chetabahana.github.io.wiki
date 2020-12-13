@@ -96,7 +96,7 @@ id: 10
 # Proses 6 ke 9
 # Proses 7 ke 5 dan 7 ke 8 (paralel) 
 
-====Umum====
+====Basis====
 
 Kesimpulannya pola '''2 ke 5''' ada di kisaran segi enam dengan memutar sampai karakter angka 11 terpenuhi, kemudian melompat ke segi enam minor berikutnya dan mulai berputar lagi.
 
@@ -157,28 +157,7 @@ Angka 64 ini akan merupakan basis kombinasi seperti halnya yang terjadi pada kod
 
 Dengan demikian jika kita teruskan dengan kelompok ketiga maka angkanya akan berujung di angka '''71''' semuanya tak lepas dari peranan angka enam (6) yang akan kita bahas berikutnya.
 
-====Khusus====
-
-```json
-  #8  |--------- 6® ----------|---------- 6® ------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
-------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ | Δ             |                      Δ  |   Δ
-       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
-          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
-          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
-         {98}                                       |  └── 110 - 123 (14x)» 70
-```
-
-[[https://user-images.githubusercontent.com/36441664/101850767-05488b80-3b8d-11eb-80df-214c4b6c0acc.jpg]]
-
-===Form===
+====Frame====
 
 ; 49 = 7 x 7
 
@@ -244,7 +223,27 @@ layer|  i  |   f
            Φ11 Φ10 Φ13
 ```
 
-====Frame====
+```json
+  #8  |--------- 6® ----------|---------- 6® ------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
+------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ | Δ             |                      Δ  |   Δ
+       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
+          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
+          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
+         {98}                                       |  └── 110 - 123 (14x)» 70
+```
+
+[[https://user-images.githubusercontent.com/36441664/101850767-05488b80-3b8d-11eb-80df-214c4b6c0acc.jpg]]
+
+===Form===
+
 ```
 1¹ + 2¹ + 3¹ + 4¹ = 10
 1! + 2! + 3! + 4! =33
@@ -253,39 +252,39 @@ Bilangan prima ke 33 = 137
 1/137 = “fine structure constant”
 ```
 
-====Outline====
+[[Programming#pattern|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
+
+[[https://user-images.githubusercontent.com/36441664/85205816-e5f04480-b347-11ea-8940-1d6e5a737a86.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/85205821-e8529e80-b347-11ea-9f70-4ad081b4a81e.jpg]]
+
 [[https://user-images.githubusercontent.com/36441664/83189901-ceb0a380-a15b-11ea-9125-d6c38e083216.jpg]]
 
 [[https://user-images.githubusercontent.com/36441664/85206005-39af5d80-b349-11ea-851a-56309342b53f.png]]
 
 [[https://user-images.githubusercontent.com/36441664/85206009-3ae08a80-b349-11ea-8a88-a814855897e8.png]]
 
-===Node===
-
 ====Shape====
-[[Programming#pattern|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
-
 ====Profile====
-
-[[https://user-images.githubusercontent.com/36441664/85205816-e5f04480-b347-11ea-8940-1d6e5a737a86.jpg]]
-
-[[https://user-images.githubusercontent.com/36441664/85205821-e8529e80-b347-11ea-9f70-4ad081b4a81e.jpg]]
+===Node===
+====Theory====
+====Outline====
 
 ==Konsep==
 ===Logics===
-====Basis====
-====Theory====
+====Umum====
+====Khusus====
 ===System===
-====Scheme====
-====Outlook====
+====Filosofi====
+====Analogi====
 ===Pattern===
-====Grounds====
-====Diagram====
+====Outlook====
+====Scheme====
 
 ==Realisasi==
 ===Korelasi===
-====Analogi====
-====Filosofi====
+====Grounds====
+====Diagram====
 ===Template===
 ====Package====
 ====Updating====
