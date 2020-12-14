@@ -485,6 +485,24 @@ Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]
 * 29 Faktor pada '''Tabulasi Vektor''' dipetakan via angka 13 sd 29 (17x) lanjut 39 sd 50 (12x)
 * 29 Blok pada '''Formasi-1729''' dipetakan via angka 30 sd 38 (9x), '''17 dan 27''' (2x), 51 sd 68 (18x)
 
+Dengan demikian urutan pemetaan dilakukan melalui persialngan antar vektor dengan blok sebagai berikut:
+
+''<blockquote>
+# Vektor Pertama (17x): via angka '''13 sd 29'''
+# Blok Pertama (9x): via angka '''30 sd 38'''
+# Silang (2x): di angka '''17 dan 27''' via angka '''1 sd 12'''
+# Vektor Kedua (12x): via angka '''39 sd 50'''
+# Blok Kedua (18x): via angka '''51 dan 68'''
+</blockquote>''
+
+[[https://user-images.githubusercontent.com/36441664/101999469-f4745300-3d0f-11eb-9c95-be43748b42c8.jpg]]
+
+Pada 18 blok terakhir kita sudah dapatkan semua formasi dari angka ''50 ke 10'' yang diperlukan untuk mendapatkan pemetaan final yang terbagi dalam 3 kelompok yaitu:
+
+# id 51 sd 56: Kelompok Bagan
+# id 57 sd 62: Kelompok Diagram
+# id 63 sd 68: Kelompok Mapping
+
 ====Profile====
 
 ```json
