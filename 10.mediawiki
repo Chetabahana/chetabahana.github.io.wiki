@@ -311,6 +311,17 @@ Berikutnya saya akan uraikan langkah²nya satu persatu.
 
 ====Shape====
 
+
+====Profile====
+===Node===
+
+====Theory====
+
+''<blockquote>The 46th prime is 199. Let C = the number of combinations of a group of 199 objects taken 46 at a time. Note that 199!/[46!(199-46)!] has 46 digits and C ± 1 are both primes!</blockquote>''
+
+====Outline====
+
+==Konsep==
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
 [[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
@@ -432,7 +443,7 @@ Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]
 * 29 Faktor pada '''Tabulasi Vektor''' dipetakan via angka 13 sd 29 (17x) lanjut 39 sd 50 (12x)
 * 29 Blok pada '''Formasi-1729''' dipetakan via angka 30 sd 38 (9x), '''17 dan 27''' (2x), 51 sd 68 (18x)
 
-====Profile====
+===Logics===
 
 ```json
  i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
@@ -486,22 +497,11 @@ Pada 18 blok terakhir kita sudah dapatkan semua formasi dari angka ''50 ke 10'' 
 
 Skema inilah yang saya maksud dengan '''[[111+3|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]''' yang diproses via prima kembar ''11 dan 13'' dimana output di angka ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' merupakan formasi dasar dari projek ini yaitu '''''[[Mapping#Penelusuran|Formasi-1729]]'''''.
 
-===Node===
-
-====Theory====
-
-''<blockquote>The 46th prime is 199. Let C = the number of combinations of a group of 199 objects taken 46 at a time. Note that 199!/[46!(199-46)!] has 46 digits and C ± 1 are both primes!</blockquote>''
-
-====Outline====
-
-==Konsep==
-
-[[#|<img width=500 src=https://user-images.githubusercontent.com/36441664/85206009-3ae08a80-b349-11ea-8a88-a814855897e8.png>]]
-
-===Logics===
 ====Umum====
 
 ====Khusus====
+
+[[#|<img width=500 src=https://user-images.githubusercontent.com/36441664/85206009-3ae08a80-b349-11ea-8a88-a814855897e8.png>]]
 
 [[https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png]]
 
