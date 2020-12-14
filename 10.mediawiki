@@ -96,13 +96,33 @@ Sesuai dengan pola maka bahasan untuk angka 10 ini terbagi menjadi '''delapan (8
 
 Seluruh proses disetel via angka '''2 sd 9''' sehingga polanya ada di angka ''[[29#Pola|duapuluh sembilan (29)]]'' berlaku sebagai interkoneksi ''[[Mapping#penelusuran|Formasi-1729]]'' ke prima ke-10 dengan prima ke-29 yaitu 109.
 
+; 109 - 99 = 10
+
+```json
+ i  |  n |  i&n | 114i |  Δ  |
+----+----+------+------+-----+
+ 1  |  5 |   15 |  114 | {99}|
+----+----+------+------+-----+
+ 2  |  7 |   27 |  228 | 201 |
+----+----+------+------+-----+
+ 3  | 11 |  311 |  342 |  31 |
+----+----+------+------+-----+
+ 4  | 13 |  413 |  456 |  43 |
+----+----+------+------+-----+
+ 5  | 17 |  517 |  570 | {53}|
+----+----+------+------+-----+
+ 6  | 19 |  619 |  684 |  65 |
+----+----+------+------+-----+
+ ∑  | 72 | 1902 | 2394 | 492 |
+```
+
 ; 109 = 29th prime = (10th prime)th prime
 
 [[2#Frame|<img src=https://user-images.githubusercontent.com/36441664/101807202-6d747e80-3b47-11eb-8a6b-9e2c6408b091.jpg width=500>]]
 
-[[https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png]]
-
 [[https://user-images.githubusercontent.com/36441664/99020210-96c5dd00-2590-11eb-8201-7590eb31ac59.jpg]]
+
+[[https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png]]
 
 ====Basis====
 
@@ -388,6 +408,24 @@ Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]
 * 29 Blok pada '''Formasi-1729''' dipetakan via angka 30 sd 38 (9x), '''17 dan 27''' (2x), 51 sd 68 (18x)
 
 ====Profile====
+
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  247 | 200 | {47}
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 |  31 | {139}|  41 |  98
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 |  43 |  286 | 200 |  86
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
+```
 
 Jadi keduanya hanya akan bertemu di dua (2) angka yaitu angka '''17 dan 27''' dimana selisihnya adalah sepuluh (10) sedangkan jumlah angkanya adalah '''10 plus 1''' atau sebelas (11).
 
