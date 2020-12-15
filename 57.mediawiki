@@ -56,18 +56,17 @@ id: 57
 ---+-----+-----
 ```
 
-
-``json
+```json
 {17}: Package        « {10}
     27: Bagan        « {11}
         51: Attribute    « {12}
-        52: Artifacts    « {13}
-        53: Method       « {14}
-        54: Model        « {15}
-        55: Trace        « {16}
+        52: Artifacts    «  13
+        53: Method       «  14
+        54: Model        «  15
+        55: Trace        «  16 
         56: Track        « {17}
     28: Diagram
-        57: Flowchart    « {18}
+       {57}: Flowchart    « {18}
         58: Sequence    « 19
         59: Grammar    « 20
         60: Channel   « 21
