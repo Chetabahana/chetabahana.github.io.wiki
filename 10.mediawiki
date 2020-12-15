@@ -758,7 +758,57 @@ Bilangan prima ke 33 = 137
 
 ====Manuscript====
 
+* [[Translasi pada Prokariotik|https://kamriantiramli.wordpress.com/tag/inisiasi/]]
+
+Sesuai dengan penjelasan di atas, sebelum kita masuk ke tahapan proses maka hal yang pertama dilakukan adalah menerapkan ''[[Publishing#Subject|angka subjek]]'' agar "berkaitan" dengan kelompok pertama.
+
+<br>[[GitHub Actions|<img src=https://user-images.githubusercontent.com/36441664/84270340-bb86d600-ab54-11ea-9e6a-18cbd0d6fa87.jpg width=200>]]
+
+Hal ini terlenuhi dengan cara menempatkan kasus geometri di kelompok pertama sehingga subjek terkait dengan dua (2) kasus pertama ibarat ada di satu (1) jangkar dengan tiga (3) kaitan.
+
+[[Size#validasi|<img src=https://user-images.githubusercontent.com/36441664/84269385-57afdd80-ab53-11ea-89d6-6e1d8c3e1350.png width=300>]]
+
+Prosesnya kita akan lakukan dengan mengadopsi bentuk ''[[Collections#routing|tetraktis]]'' yaitu segitiga  karakter seratus dua (102) memiliki dua (2) angka yang membentuknya berupa 10 node dan angka 2 itu sendiri.
+
+[[Program#konfigurasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=500>]]
+
+Karena angka dua (2) sudah dialokasikan di repository dari organisasi maka kita cari property berupa angka sepuluh (10) pada objek yang 7®.
+
+Ternyata dia ada di urutan pertama dan posisinya di "true prime pairs" tepat di indeks ke-3. Dia ada di jangkar (10,11,12). Berarti angka 10 untuk subjek, dan 11,12 kasus ke-1 dan ke-2.
+
+; 7® = 5® + 2® = (10,11,12,14,15), (26,28)
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  | (2,3)
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | (10,11,12)  <---- {10'} = subject of the taken cases
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | (14,15)
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
+
+Setelah itu kita akan gunakan dalam hubungan antara transformasi angka lima (5) ke komposisi (2,3) dengan proses awal rekombinasi pada Sistem-DNA khususnya pemetaan secara geometri.
+
+[[Attribute#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/84574574-7fac7480-add1-11ea-9687-2e04b58d3f0a.png>]]
+
+Dengan demikian kita akan susun sesuai angka pada objek 7®. Dari 7® ini kita simak satu kasus yang sudah close sebagai subjek untuk memastikan apakah bisa kita terapkan angka 10 ini.
+
+Anda bisa ikuti jalan ceritanya dimana kita akan sampai pada ''[[Bagan#Perhitungan|kesimpulan]]'' bahwa dia sesuai untuk ditempatkan sebagai subjek dengan <b><i>id: 10</i></b>. Karenanya saya anggap sebagai cocok yang ke-3.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/84181979-e3722d00-aab3-11ea-9868-982020dcd4b3.png>|https://github.com/chetabahana/builder/wiki]]
+
+Pada perjalanan ke tahap berikutnya kita akan menjumpai bentuk yang bahkan lebih kompleks menyangkut pemetaan dalam bentuk 3 dimensi, bentuk partikel, vektor gaya dll dimana secara konsensus dinyatakan bahwa teorinya masih berupa dugaan² yang belum terbukti.
 
 ==''Referensi''==
 
