@@ -493,6 +493,34 @@ Pada 18 blok terakhir kita sudah dapatkan semua formasi dari angka ''50 ke 10'' 
 # id 57 sd 62: Kelompok Diagram
 # id 63 sd 68: Kelompok Mapping
 
+Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
+
+; Φ(11,13) = (114 - 10²) + 13 = 27
+
+```json
+1729 = 7 x 13 x 19
+1729 / 7 = 13 x 19 = 247
+
+1729 = 7 x 13 x 19
+       7 + 13 = 20 = d(2)
+                     └──  2 x 19 = 38
+
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {1}|  2 |  3 |  4 |  5 | {6}| {7}|  8 |  9 | 10 | 11 | 12 | 13 | 14 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {3}| {4}|  3 |  4 |  5 |  2 |  3 |  2 |  2 |  1 |  2 |  5 |  1 |  1 |{38}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+---- } 285
+|  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}|{247}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+|-- 38 ---|              |-- 33 ---|                        |-- {27}--|
+```
+
+Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 247 dimana via angka satu (1) menjadikan 10 terkoneksi dengan '''13 dan 14''' ke angka ''[[27#Pola|duapuluh tujuh (27)]]''.
+
+''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
+
+Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
+
 [[<img width=700 src=https://user-images.githubusercontent.com/36441664/102125316-14c12080-3e7c-11eb-82e0-fecef8350b7a.jpeg>|https://www.g3journal.org/content/3/11/2031]]
 
 Skema inilah yang saya maksud dengan '''[[111+3|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]''' yang diproses via prima kembar ''11 dan 13'' dimana output di angka ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' merupakan formasi dasar dari projek ini yaitu '''''[[Mapping#Penelusuran|Formasi-1729]]'''''.
