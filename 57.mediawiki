@@ -101,11 +101,32 @@ id: 57
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/99192321-d7963f80-27a4-11eb-956f-da6d4e5a0e65.jpg width=400>]]
 
-====Frame====
-
 ; 18th prime = 61
 
 [[#|<img width=500 src=https://user-images.githubusercontent.com/36441664/85206005-39af5d80-b349-11ea-851a-56309342b53f.png>]]
+
+====Frame====
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   | 15   Δ14
+---+-----+-----
+ 2 | 16  | 17   Δ1
+---+-----+-----     } Δ3
+ 3 | 18  | 20   Δ2
+---+-----+-----          } Δ 10
+ 4 |{21} | 24   Δ3
+---+-----+-----     } Δ7
+ 5 |{25} | 29  {Δ4}
+---+-----+-----
+15 |
+```
+
+; π(100) = 25
+
+[[<img width=500 src=https://user-images.githubusercontent.com/36441664/85206009-3ae08a80-b349-11ea-8a88-a814855897e8.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#frame]]
 
 ; d(95 + 61) = d(156) = d(57) = d(12) = d(3)
 
