@@ -445,6 +445,10 @@ Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]
 
 ===Logics===
 
+Kesimpulannya pola '''2 ke 5''' ada di kisaran segi enam dengan memutar sampai karakter angka 11 terpenuhi, kemudian melompat ke segi enam minor berikutnya dan mulai berputar lagi dari angka '''50 ke 10'''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://www.google.com/search?q=minor+hexagon&tbm=isch]]
+
 ```json
  i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
 ----+----+------+------+-----+------+-----+-----
@@ -487,7 +491,7 @@ Dengan demikian urutan pemetaan dilakukan melalui persilangan antar vektor denga
 
 [[1#Skema|<img src=https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg width=600>]]
 
-Maka pada '''18''' blok terakhir id: '''51 sd 68''' kita sudah dapatkan ''[[0#Manuscript|formasi vektor]]'' dari angka '''50 ke 10''' yang diperlukan untuk mendapatkan pemetaan final yang terbagi dalam 3 kelompok yaitu:
+Maka dari putaran '''50 ke 10''' pada '''18''' blok terakhir id: '''51 sd 68''' kita sudah dapatkan ''[[0#Manuscript|formasi vektor]]'' yang diperlukan untuk mendapatkan pemetaan final yang terbagi dalam 3 kelompok yaitu:
 
 ''<blockquote>
 # Via id '''[[27]]''': Kelompok [[Bagan]] diawali dengan [[Attribute]] pada id: '''[[51]]'''
@@ -623,10 +627,6 @@ Maka tahap berikutnya kita alokasikan 10 bilangan prima secara urut dari '''2 ke
 [[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
 
 ===System===
-
-Kesimpulannya pola '''2 ke 5''' ada di kisaran segi enam dengan memutar sampai karakter angka 11 terpenuhi, kemudian melompat ke segi enam minor berikutnya dan mulai berputar lagi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://www.google.com/search?q=minor+hexagon&tbm=isch]]
 
 Hal ini terjadi atas dominasi angka dua (2) dan tiga (3) ke angka 11 via '''5 dan 6''' maka disini kita akan lakukan pengelompokan angka² ini menurut sifat dari objeknya ke angka '''1 dan 2'''. 
 
