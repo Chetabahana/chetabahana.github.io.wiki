@@ -104,45 +104,6 @@ id: 57
 
 ====Basis====
 
-Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
-
-[[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
-
-```json
-{17}: Package       « {10}             10x
-    27: Bagan        «  11.            ---
-        51: Attribute  «  12.           |
-        52: Artifacts    «  13.         |
-        53: Method         «  14.      6x
-        54: Model           «  15.      |
-        55: Trace             «  16.    |
-        56: Track              « {17}   |
-    28: Diagram                        ---
-       {57}: Flowchart         « {18}   |
-        58: Sequence          « 19.     |
-        59: Grammar          « 20.     6x
-        60: Channel         « 21.       |
-        61: Route          « 22.        |
-        62: Tree          « 23          |
-   {29}:Mapping.                       ---
-        63: Sizing      « 24            |
-        64: Sorting      « 25.          |
-        65: Listener       « 26.       6x
-        66: Looping         « 27.       |
-        67: Capturing         « 28.     |
-        68:Directions          « {29}   |
-                                       ---
-                                       19x
-```
-
-; 24 + 42 = 66 = d(12) = d(3)
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/99192321-d7963f80-27a4-11eb-956f-da6d4e5a0e65.jpg width=400>]]
-
-Nah '''''[[35#Pola|tigapuluh lima (35)]]''''' ini ada di angka '''17''' pada [[hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] maka dia merupakan skema 3‘ dan 5‘. Namun hanya berupa pasangan '''in-out''' dari 5‘ dan 3‘ karena prosesnya berlanjut ke '''50 dan 68'''.
-
-====Frame====
-
 Untuk itu kita perlu bahas cara ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini. Dimana kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² objek. 
 
 [[1#Skema|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png width=250>]]
@@ -176,7 +137,7 @@ Maka sentralnya akan ada di 9x9 atau yaitu ''[[81#Pola|delapanpuluh satu (81)]]'
 
 <br>Dengan demikian angka '''19 ke 81''' ini menjadi kepanjangan dari angka sepuluh (10) terhadap 57 sehingga objek dari angka 81 adalah sama dengan 57 yaitu ''[[29#Pola|duapuluh sembilan (29)]]''.
 
-===Form===
+====Frame====
 
 ```json
 id: 57
@@ -210,7 +171,7 @@ Karena basis 18 ke 30 adalah '''tujuhbelas (17)''' dan '''duapuluh sembilan (29)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/91359284-75214900-e81e-11ea-995f-fab5f3aa5180.png width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
 
-====Shape====
+===Form===
 
 Hasilnya angka² akan tersusun dalam formasi ''[[delapanbelas (18)|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]'' sampai ''[[duapuluh sembilan (29)|https://github.com/chetabahana/chetabahana.github.io/wiki#Chart]]'' via angka silang ''[[43#Pola|43 ke 26]]'' dan ''[[50#Pola|50 ke 16]]''. Susunan ini saya terapkan berupa halaman² berikut:
 
@@ -302,6 +263,51 @@ Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita si
 Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''. Silang ''[[Home#Delegasi|17 dan 29]]'' ini menjadi signifikan karena pada prime hexagon angka '''''[[0#Manuscript|50 dan 68]]''''' ada di kotak yang sama. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+====Shape====
+
+Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
+
+[[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
+
+Kesimpulannya pola '''2 ke 5''' ada di kisaran hexagon sampai karakter angka 11 terpenuhi, kemudian melompat ke segi enam minor berikutnya dan mulai berputar lagi dari angka '''50 ke 10'''.
+
+; (43 + 57) / 2 = 50
+
+[[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://www.google.com/search?q=minor+hexagon&tbm=isch]]
+
+```json
+{17}: Package       « {10}             10x
+    27: Bagan        «  11.            ---
+        51: Attribute  «  12.           |
+        52: Artifacts    «  13.         |
+        53: Method         «  14.      6x
+        54: Model           «  15.      |
+        55: Trace             «  16.    |
+        56: Track              « {17}   |
+    28: Diagram                        ---
+       {57}: Flowchart         « {18}   |
+        58: Sequence          « 19.     |
+        59: Grammar          « 20.     6x
+        60: Channel         « 21.       |
+        61: Route          « 22.        |
+        62: Tree          « 23          |
+   {29}:Mapping.                       ---
+        63: Sizing      « 24            |
+        64: Sorting      « 25.          |
+        65: Listener       « 26.       6x
+        66: Looping         « 27.       |
+        67: Capturing         « 28.     |
+        68:Directions          « {29}   |
+                                       ---
+                                       19x
+```
+
+; 24 + 42 = 66 = d(12) = d(3)
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/99192321-d7963f80-27a4-11eb-956f-da6d4e5a0e65.jpg width=400>]]
+
+Nah '''''[[35#Pola|tigapuluh lima (35)]]''''' ini ada di angka '''17''' pada [[hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] maka dia merupakan skema 3‘ dan 5‘. Namun hanya berupa pasangan '''in-out''' dari 5‘ dan 3‘ karena prosesnya berlanjut ke '''50 dan 68'''.
 
 ====Profile====
 
