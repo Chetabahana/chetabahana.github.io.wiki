@@ -415,6 +415,33 @@ Disini fungsi angka 19 akan tergenapkan ke angka 100 sehingga duapuluh lima (25)
 
 ==Konsep==
 
+satu (1) ke sepuluh (10)
+
+```json
+id: 57
+
+---+-----+-----
+{1}| 1   | 15  {Δ14}
+---+-----+-----
+ 2 | 16  | 17   Δ1
+---+-----+-----     } Δ3
+ 3 | 18  | 20   Δ2
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3
+---+-----+-----     } Δ7
+ 5 | 25  | 29   Δ4
+---+-----+-----
+15 |
+```
+
+; 200 + 29 - 24 - 57 - 81 = 229 - 162 = 67 = 19th prime
+
+[[#|<img width=500 src=https://user-images.githubusercontent.com/36441664/85206005-39af5d80-b349-11ea-851a-56309342b53f.png>]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
+
+===Logics===
+
 Dengan demikian angka '''19 ke 81''' ini menjadi kepanjangan dari angka sepuluh (10) terhadap 57 sehingga objek dari angka 81 adalah sama dengan 57 yaitu ''[[29#Pola|duapuluh sembilan (29)]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif>|https://oeis.org/A003215]]
@@ -463,33 +490,6 @@ Maka '''tiga (3)''' angka (48,57,81) ini mempunyai objek sama di prima ke-10 yai
 # Sel 48 berada di ujung baris '''ke-10''' mengisi 10 baris awal via tujuh (7) sel yaitu sel '''30 sd 36''' berhenti di 7x7 atau 49 kemudian masuk di hexagon minor berikutnya di angka 50 ke 10.
 # Sel 57 berada di baris 13 melanjutkan putaran 50 ke 10 ini di angka satu (1) dengan selisih 48 ke bobot 95 yaitu 47 sehingga berhenti di '''sel 96''' yaitu sampai baris '''ke-20''',
 # Sel 81 berada di baris 18 melanjutkan 20 baris ini di angka 20/10 atau dua (2) dengan selisih 18 dari bobot 61 yaitu 43 sehingga berhenti di '''sel 139''' yaitu baris '''ke-29'''.
-
-===Logics===
-
-satu (1) ke dua (2)
-
-```json
-id: 57
-
----+-----+-----
-{1}| 1   | 15  {Δ14}
----+-----+-----
- 2 | 16  | 17   Δ1
----+-----+-----     } Δ3
- 3 | 18  | 20   Δ2
----+-----+-----          } Δ 10
- 4 | 21  | 24   Δ3
----+-----+-----     } Δ7
- 5 | 25  | 29   Δ4
----+-----+-----
-15 |
-```
-
-; 200 + 29 - 24 - 57 - 81 = 229 - 162 = 67 = 19th prime
-
-[[#|<img width=500 src=https://user-images.githubusercontent.com/36441664/85206005-39af5d80-b349-11ea-851a-56309342b53f.png>]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
 
 ====Umum====
 
