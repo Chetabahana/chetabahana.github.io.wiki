@@ -178,53 +178,6 @@ Maka sentralnya akan ada di 9x9 atau yaitu ''[[81#Pola|delapanpuluh satu (81)]]'
 
 ===Form===
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif>|https://oeis.org/A003215]]
-
-Seperti halnya angka prima yang dimulai dari angka dua (2) maka ''True Prime Pairs'' dimulai dari pasangan dua (2) angka pertama yaitu '''5 dan 7''' yang merupakan dasar dari ''[[Home#Properti|Skema-12]]'':
-
-; d(95 + 61) = d(156) = d(57) = d(12) = d(3)
-
-[[<img width=700 src=https://user-images.githubusercontent.com/36441664/72667103-cd06fe80-3a4a-11ea-85fe-c75d551fa049.jpg>|https://freemason90xy.wixsite.com/quantume8/single-post/2017/05/10/Untitled>]]
-
-Karenanya pada kedua posisi di '''57 dan 81''' ini dialokasikan angka '''empat (4)''' dimana pada ujung formasi yaitu di baris '''duapuluh (20)''' akan muncul angka ''[[96#Pola|sembilanpuluh enam (96)]]''.
-
-; π(96) = 96/4 = 24
-
-```json
- i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
-====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
- 11 |  3  | 2:1:0 | {49}|  50 |  51 |  -  |  -  |  -  |  -  |  -  |  90 |      3Φ
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+       |
- 12 |  3  | 2:2:1 |  52 |  53 |  54 |  -  |  -  |  -  |  -  |  -  |  56 |  241
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-{13}| {5} |*2:2:2 | {55}|  56 | {57}|  58 | {59}|  -  |  -  |  -  | {95}|
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
- 14 |  4  |*2:3:3 |  60 |  61 |  62 |  63 |  -  |  -  |  -  |  -  |  32 |
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 15 |  4  | 2:3:4 |  64 |  65 |  66 |  67 |  -  |  -  |  -  |  -  | 126 |
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+  836
- 16 |  5  |*2:3:5 |  68 |  69 |  70 |  71 |  72 |  -  |  -  |  -  |  38 |
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 17 |  6  |*2:4:6 |  73 |  74 |  75 |  76 |  77 |  78 |  -  |  -  | 640 |
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
-{18}| {5} | 2:4:7 | {79}|  80 | {81}|  82 | {83}|  -  |  -  |  -  | {61}|
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 19 |  5  |*2:4:8 |  84 |  85 |  86 |  87 |  88 |  -  |  -  |  -  | 330 | 1072
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 20 |  8  |*2:4:9 |  89 |  90 |  91 |  92 |  93 |  94 |  95 | {96}|{681}|       |
-====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
-```
-
-Distribusi pembobotan berlangsung dari sel '''57''' yang dialokasikan ke '''48''' untuk 10 baris awal dan '''81''' untuk 10 baris akhir maka '''tiga (3)''' angka ini mempunyai objek di prima ke-10 yaitu 29.
-
-# Sel 48 berada di ujung baris '''ke-10''' mengisi 10 baris awal via tujuh (7) sel yaitu sel '''30 sd 36''' berhenti di 7x7 atau 49 kemudian masuk di hexagon minor berikutnya di angka 50 ke 10.
-# Sel 57 berada di baris 13 melanjutkan putaran 50 ke 10 ini di angka satu (1) dengan selisih 48 ke bobot 95 yaitu 47 sehingga berhenti di '''sel 96''' yaitu sampai baris '''ke-20''',
-# Sel 81 berada di baris 18 melanjutkan 20 baris ini di angka 20/10 atau dua (2) dengan selisih 18 dari bobot 61 yaitu 43 sehingga berhenti di '''sel 139''' yaitu baris '''ke-29'''.
-
-Disini fungsi angka 19 akan tergenapkan ke angka 100 sehingga duapuluh lima (25) angka prima bisa diproyeksikan via angka empat (4) ke duapuluh sembilan (29).
-
-====Shape====
-
 ```json
 id: 57
 
@@ -257,7 +210,7 @@ Karena basis 18 ke 30 adalah '''tujuhbelas (17)''' dan '''duapuluh sembilan (29)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/91359284-75214900-e81e-11ea-995f-fab5f3aa5180.png width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
 
-====Profile====
+====Shape====
 
 Hasilnya angka² akan tersusun dalam formasi ''[[delapanbelas (18)|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]'' sampai ''[[duapuluh sembilan (29)|https://github.com/chetabahana/chetabahana.github.io/wiki#Chart]]'' via angka silang ''[[43#Pola|43 ke 26]]'' dan ''[[50#Pola|50 ke 16]]''. Susunan ini saya terapkan berupa halaman² berikut:
 
@@ -349,6 +302,53 @@ Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita si
 Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''. Silang ''[[Home#Delegasi|17 dan 29]]'' ini menjadi signifikan karena pada prime hexagon angka '''''[[0#Manuscript|50 dan 68]]''''' ada di kotak yang sama. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
+
+====Profile====
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif>|https://oeis.org/A003215]]
+
+Seperti halnya angka prima yang dimulai dari angka dua (2) maka ''True Prime Pairs'' dimulai dari pasangan dua (2) angka pertama yaitu '''5 dan 7''' yang merupakan dasar dari ''[[Home#Properti|Skema-12]]'':
+
+; d(95 + 61) = d(156) = d(57) = d(12) = d(3)
+
+[[<img width=700 src=https://user-images.githubusercontent.com/36441664/72667103-cd06fe80-3a4a-11ea-85fe-c75d551fa049.jpg>|https://freemason90xy.wixsite.com/quantume8/single-post/2017/05/10/Untitled>]]
+
+Karenanya pada kedua posisi di '''57 dan 81''' ini dialokasikan angka '''empat (4)''' dimana pada ujung formasi yaitu di baris '''duapuluh (20)''' akan muncul angka ''[[96#Pola|sembilanpuluh enam (96)]]''.
+
+; π(96) = 96/4 = 24
+
+```json
+ i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
+====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
+ 11 |  3  | 2:1:0 | {49}|  50 |  51 |  -  |  -  |  -  |  -  |  -  |  90 |      3Φ
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+       |
+ 12 |  3  | 2:2:1 |  52 |  53 |  54 |  -  |  -  |  -  |  -  |  -  |  56 |  241
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+{13}| {5} |*2:2:2 | {55}|  56 | {57}|  58 | {59}|  -  |  -  |  -  | {95}|
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
+ 14 |  4  |*2:3:3 |  60 |  61 |  62 |  63 |  -  |  -  |  -  |  -  |  32 |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 15 |  4  | 2:3:4 |  64 |  65 |  66 |  67 |  -  |  -  |  -  |  -  | 126 |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+  836
+ 16 |  5  |*2:3:5 |  68 |  69 |  70 |  71 |  72 |  -  |  -  |  -  |  38 |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 17 |  6  |*2:4:6 |  73 |  74 |  75 |  76 |  77 |  78 |  -  |  -  | 640 |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
+{18}| {5} | 2:4:7 | {79}|  80 | {81}|  82 | {83}|  -  |  -  |  -  | {61}|
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 19 |  5  |*2:4:8 |  84 |  85 |  86 |  87 |  88 |  -  |  -  |  -  | 330 | 1072
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 20 |  8  |*2:4:9 |  89 |  90 |  91 |  92 |  93 |  94 |  95 | {96}|{681}|       |
+====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
+```
+
+Distribusi pembobotan berlangsung dari sel '''57''' yang dialokasikan ke '''48''' untuk 10 baris awal dan '''81''' untuk 10 baris akhir maka '''tiga (3)''' angka ini mempunyai objek di prima ke-10 yaitu 29.
+
+# Sel 48 berada di ujung baris '''ke-10''' mengisi 10 baris awal via tujuh (7) sel yaitu sel '''30 sd 36''' berhenti di 7x7 atau 49 kemudian masuk di hexagon minor berikutnya di angka 50 ke 10.
+# Sel 57 berada di baris 13 melanjutkan putaran 50 ke 10 ini di angka satu (1) dengan selisih 48 ke bobot 95 yaitu 47 sehingga berhenti di '''sel 96''' yaitu sampai baris '''ke-20''',
+# Sel 81 berada di baris 18 melanjutkan 20 baris ini di angka 20/10 atau dua (2) dengan selisih 18 dari bobot 61 yaitu 43 sehingga berhenti di '''sel 139''' yaitu baris '''ke-29'''.
+
+Disini fungsi angka 19 akan tergenapkan ke angka 100 sehingga duapuluh lima (25) angka prima bisa diproyeksikan via angka empat (4) ke duapuluh sembilan (29).
 
 ===Node===
 
