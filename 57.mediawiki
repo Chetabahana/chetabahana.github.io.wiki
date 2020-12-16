@@ -372,12 +372,6 @@ Posisi ini dibangun oleh '''empat (4)''' angka berturut dari '''1 sd 4''' yang j
 
 [[2#Pola|<img width=400 src=https://user-images.githubusercontent.com/36441664/85205835-f1dc0680-b347-11ea-9d55-ef17b3efff44.jpg>]]
 
-Korelasi angka 109 dengan ''[[Home#Prinsip|Skema in-out]]'' adalah antara angka '''5 dan 15''' pada formasi 114 yang pertama dimana selisih ke angka '''104''' sama dengan '''99 ke 109''' yaitu tepat sepuluh (10).
-
-; 15 - 5 = 109 - 99 = 114 - 104
-
-[[2#Frame|<img src=https://user-images.githubusercontent.com/36441664/101807202-6d747e80-3b47-11eb-8a6b-9e2c6408b091.jpg width=450>]]
-
 ====Outline====
 
 Untuk itu kita perlu bahas cara ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini. Dimana kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² objek. 
@@ -426,10 +420,10 @@ id: 57
  2 | 16  | 17   Δ1
 ---+-----+-----     } Δ3
  3 | 18  | 20   Δ2
----+-----+-----          } Δ 10
+---+-----+-----          } {Δ10}
  4 | 21  | 24   Δ3
 ---+-----+-----     } Δ7
- 5 | 25  | 29   Δ4
+ 5 | 25  | 29  {Δ4}
 ---+-----+-----
 15 |
 ```
@@ -493,6 +487,25 @@ Maka '''tiga (3)''' angka (48,57,81) ini mempunyai objek sama di prima ke-10 yai
 
 ====Umum====
 
+satu (1) ke dua (2)
+
+```json
+id: 57
+
+---+-----+-----
+{1}| 1   | 15  {Δ14}
+---+-----+-----
+ 2 | 16  | 17   Δ1
+---+-----+-----     } Δ3
+ 3 | 18  | 20   Δ2
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3
+---+-----+-----     } Δ7
+ 5 | 25  | 29   Δ4
+---+-----+-----
+15 |
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/102301549-918df080-3f89-11eb-8eaf-3befb75c2c0e.png width=600>|https://github.com/chetabahana/chetabahana.github.io/files/5700100/PEKI4204-M1.pdf]]
 
 ====Khusus====
@@ -509,7 +522,7 @@ id: 57
  2 | 16  | 17   Δ1
 ---+-----+-----     } Δ3
  3 | 18  | 20   Δ2
----+-----+-----          } Δ 10
+---+-----+-----          } Δ10
  4 | 21  | 24   Δ3
 ---+-----+-----     } Δ7
  5 | 25  | 29   Δ4
@@ -533,7 +546,7 @@ id: 57
  2 | 16  |{17}  Δ1
 ---+-----+-----     } Δ3
  3 |{18} | 20   Δ2
----+-----+-----          } Δ 10
+---+-----+-----          } Δ10
  4 | 21  | 24   Δ3
 ---+-----+-----     } Δ7
  5 | 25  | 29   Δ4
@@ -643,9 +656,16 @@ id: 57
 
 ====Branching====
 
+Korelasi angka 109 dengan ''[[Home#Prinsip|Skema in-out]]'' adalah antara angka '''5 dan 15''' pada formasi 114 yang pertama dimana selisih ke angka '''104''' sama dengan '''99 ke 109''' yaitu tepat sepuluh (10).
+
+; 15 - 5 = 109 - 99 = 114 - 104
+
+[[2#Frame|<img src=https://user-images.githubusercontent.com/36441664/101807202-6d747e80-3b47-11eb-8a6b-9e2c6408b091.jpg width=450>]]
+
 [[<img width=400 src=https://user-images.githubusercontent.com/36441664/102299922-7077d080-3f86-11eb-90d8-9e34703ab614.png>|https://www.nature.com/articles/s41598-020-59889-1]]
 
 ====Manuscript====
+
 Sebagai contoh, berikut ini akan saya jelaskan bagaimana menerapkan Skema-139 ini kedalam proses yang kita tuju. Disini kita mulai prosesnya dengan Skema ''True Prime Pairs''.
 
 ```json
