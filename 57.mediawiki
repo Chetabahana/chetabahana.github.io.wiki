@@ -139,22 +139,15 @@ Maka sentralnya akan ada di 9x9 atau yaitu ''[[81#Pola|delapanpuluh satu (81)]]'
 
 ====Frame====
 
-```json
-id: 57
+Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
----+-----+-----
- 1 | 1   | 15   Δ14
----+-----+-----
- 2 | 16  | 17   Δ1
----+-----+-----     } Δ3
- 3 | 18  | 20   Δ2
----+-----+-----          } {Δ10}
- 4 | 21  | 24   Δ3
----+-----+-----     } Δ7
- 5 | 25  | 29  {Δ4}
----+-----+-----
-15 |
-```
+[[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
+
+Kesimpulannya pola '''2 ke 5''' ada di kisaran hexagon sampai karakter angka 11 terpenuhi, kemudian melompat ke segi enam minor berikutnya dan mulai berputar lagi dari angka '''50 ke 10'''.
+
+; (43 + 57) / 2 = 50
+
+[[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://www.google.com/search?q=minor+hexagon&tbm=isch]]
 
 Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[68 dan 86|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''' dimana '''22''' selisihnya akan menjadi basis dari siklus 25 ke 43 dan 43 ke 71 sampai ke angka 114.
 
@@ -265,17 +258,6 @@ Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
 ====Shape====
-
-Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
-
-[[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
-
-Kesimpulannya pola '''2 ke 5''' ada di kisaran hexagon sampai karakter angka 11 terpenuhi, kemudian melompat ke segi enam minor berikutnya dan mulai berputar lagi dari angka '''50 ke 10'''.
-
-; (43 + 57) / 2 = 50
-
-[[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://www.google.com/search?q=minor+hexagon&tbm=isch]]
-
 ```json
 {17}: Package       « {10}             10x
     27: Bagan        «  11.            ---
@@ -309,8 +291,6 @@ Kesimpulannya pola '''2 ke 5''' ada di kisaran hexagon sampai karakter angka 11 
 
 Nah '''''[[35#Pola|tigapuluh lima (35)]]''''' ini ada di angka '''17''' pada [[hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] maka dia merupakan skema 3‘ dan 5‘. Namun hanya berupa pasangan '''in-out''' dari 5‘ dan 3‘ karena prosesnya berlanjut ke '''50 dan 68'''.
 
-====Profile====
-
 Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]]'' di setel seperti berikut ini:
 
 * 29 Faktor pada '''Tabulasi Vektor''' dipetakan via angka 13 sd 29 (17x) lanjut 39 sd 50 (12x)
@@ -327,6 +307,8 @@ Dengan demikian urutan pemetaan dilakukan melalui persilangan antar vektor denga
 </blockquote>''
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/flowchart/wiki]]
+
+====Profile====
 
 ===Node===
 
