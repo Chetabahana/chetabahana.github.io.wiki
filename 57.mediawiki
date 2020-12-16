@@ -104,8 +104,6 @@ id: 57
 
 ====Basis====
 
-====Frame====
-
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
 [[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
@@ -137,7 +135,7 @@ Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[
 
 Nah '''''[[35#Pola|tigapuluh lima (35)]]''''' ini ada di angka '''17''' pada [[hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] maka dia merupakan skema 3‘ dan 5‘. Namun hanya berupa pasangan '''in-out''' dari 5‘ dan 3‘ karena prosesnya berlanjut ke '''50 dan 68'''.
 
-===Form===
+====Frame====
 
 Hasilnya angka² akan tersusun dalam formasi ''[[delapanbelas (18)|https://github.com/chetabahana/chetabahana.github.io/wiki#Model]]'' sampai ''[[duapuluh sembilan (29)|https://github.com/chetabahana/chetabahana.github.io/wiki#Chart]]'' via angka silang ''[[43#Pola|43 ke 26]]'' dan ''[[50#Pola|50 ke 16]]''. Susunan ini saya terapkan berupa halaman² berikut:
 
@@ -220,7 +218,7 @@ Daftar Isi
        {68}:Directions
 ```
 
-====Shape====
+===Form===
 
 Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita silang ke 29 di '''[[10#Basis|50 ke 10]]''', maka jika kita hitung mulai angka 1 di 30 sd 9 di 38, lanjut '''10 di 17''', 11 di 27, dan 12 di 51 akan berujung '''''[[1#Skema|29 di 68]]'''''.
 
@@ -272,7 +270,7 @@ Dengan demikian urutan pemetaan dilakukan melalui persilangan antar vektor denga
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/flowchart/wiki]]
 
-====Profile====
+====Shape====
 
 Untuk itu kita perlu bahas cara ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini. Dimana kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² objek. 
 
@@ -307,7 +305,7 @@ Maka sentralnya akan ada di 9x9 atau yaitu ''[[81#Pola|delapanpuluh satu (81)]]'
 
 <br>Dengan demikian angka '''19 ke 81''' ini menjadi kepanjangan dari angka sepuluh (10) terhadap 57 sehingga objek dari angka 81 adalah sama dengan 57 yaitu ''[[29#Pola|duapuluh sembilan (29)]]''.
 
-===Node===
+====Profile====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif>|https://oeis.org/A003215]]
 
@@ -357,6 +355,8 @@ Maka '''tiga (3)''' angka (48,57,81) ini mempunyai objek sama di prima ke-10 yai
 # Sel 81 berada di baris 18 melanjutkan 20 baris ini di angka 20/10 atau dua (2) dengan selisih 18 dari bobot 61 yaitu 43 sehingga berhenti di '''sel 139''' yaitu baris '''ke-29'''.
 
 Disini fungsi angka 19 akan tergenapkan ke angka 100 sehingga duapuluh lima (25) angka prima bisa diproyeksikan via angka empat (4) ke duapuluh sembilan (29).
+
+===Node===
 
 ====Theory====
 
