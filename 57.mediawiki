@@ -284,7 +284,25 @@ Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita si
 Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''. Silang ''[[Home#Delegasi|17 dan 29]]'' ini menjadi signifikan karena pada prime hexagon angka '''''[[0#Manuscript|50 dan 68]]''''' ada di kotak yang sama. 
 
 ====Profile====
+
 ===Node===
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   | 15   Δ14
+---+-----+-----
+ 2 | 16  | 17   Δ1
+---+-----+-----     } Δ3
+ 3 | 18  | 20   Δ2
+---+-----+-----          } {Δ10}
+ 4 | 21  | 24   Δ3
+---+-----+-----     } Δ7
+ 5 | 25  | 29  {Δ4}
+---+-----+-----
+15 |
+```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki#Finalisasi]]
 
