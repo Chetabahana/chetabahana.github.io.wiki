@@ -104,39 +104,6 @@ id: 57
 
 ====Basis====
 
-Untuk itu kita perlu bahas cara ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini. Dimana kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² objek. 
-
-[[1#Skema|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png width=250>]]
-
-```json
-id: 57
-
----+-----+-----
- 1 | 1   | 15   Δ14
----+-----+-----
- 2 | 16  | 17   Δ1
----+-----+-----     } Δ3
- 3 | 18  | 20   Δ2
----+-----+-----          } Δ 10
- 4 |{21} | 24   Δ3
----+-----+-----     } Δ7
- 5 |{25} | 29  {Δ4}
----+-----+-----
-15 |
-```
-
-; π(100) = 25
-
-[[<img width=500 src=https://user-images.githubusercontent.com/36441664/85206009-3ae08a80-b349-11ea-8a88-a814855897e8.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#frame]]
-
-Maka sentralnya akan ada di 9x9 atau yaitu ''[[81#Pola|delapanpuluh satu (81)]]'' yang tak lain adalah mirror angka delapan belas (18) dimana akar digitalnya tentu sama yaitu sembilan (9).
-
-; 19 + 81 = 100 = 10 x 10
-
-[[81#Skema|<img src=https://user-images.githubusercontent.com/36441664/75865734-93415a00-5e36-11ea-820e-5e8283f9bb9a.png width=700>]]
-
-<br>Dengan demikian angka '''19 ke 81''' ini menjadi kepanjangan dari angka sepuluh (10) terhadap 57 sehingga objek dari angka 81 adalah sama dengan 57 yaitu ''[[29#Pola|duapuluh sembilan (29)]]''.
-
 ====Frame====
 
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
@@ -306,6 +273,39 @@ Dengan demikian urutan pemetaan dilakukan melalui persilangan antar vektor denga
 [[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/flowchart/wiki]]
 
 ====Profile====
+
+Untuk itu kita perlu bahas cara ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini. Dimana kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² objek. 
+
+[[1#Skema|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png width=250>]]
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   | 15   Δ14
+---+-----+-----
+ 2 | 16  | 17   Δ1
+---+-----+-----     } Δ3
+ 3 | 18  | 20   Δ2
+---+-----+-----          } Δ 10
+ 4 |{21} | 24   Δ3
+---+-----+-----     } Δ7
+ 5 |{25} | 29  {Δ4}
+---+-----+-----
+15 |
+```
+
+; π(100) = 25
+
+[[<img width=500 src=https://user-images.githubusercontent.com/36441664/85206009-3ae08a80-b349-11ea-8a88-a814855897e8.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#frame]]
+
+Maka sentralnya akan ada di 9x9 atau yaitu ''[[81#Pola|delapanpuluh satu (81)]]'' yang tak lain adalah mirror angka delapan belas (18) dimana akar digitalnya tentu sama yaitu sembilan (9).
+
+; 19 + 81 = 100 = 10 x 10
+
+[[81#Skema|<img src=https://user-images.githubusercontent.com/36441664/75865734-93415a00-5e36-11ea-820e-5e8283f9bb9a.png width=700>]]
+
+<br>Dengan demikian angka '''19 ke 81''' ini menjadi kepanjangan dari angka sepuluh (10) terhadap 57 sehingga objek dari angka 81 adalah sama dengan 57 yaitu ''[[29#Pola|duapuluh sembilan (29)]]''.
 
 ===Node===
 
