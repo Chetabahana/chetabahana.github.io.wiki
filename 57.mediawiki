@@ -272,89 +272,7 @@ Dengan demikian urutan pemetaan dilakukan melalui persilangan antar vektor denga
 
 ====Shape====
 
-Untuk itu kita perlu bahas cara ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini. Dimana kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² objek. 
-
-[[1#Skema|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png width=250>]]
-
-```json
-id: 57
-
----+-----+-----
- 1 | 1   | 15   Δ14
----+-----+-----
- 2 | 16  | 17   Δ1
----+-----+-----     } Δ3
- 3 | 18  | 20   Δ2
----+-----+-----          } Δ 10
- 4 |{21} | 24   Δ3
----+-----+-----     } Δ7
- 5 |{25} | 29  {Δ4}
----+-----+-----
-15 |
-```
-
-; π(100) = 25
-
-[[<img width=500 src=https://user-images.githubusercontent.com/36441664/85206009-3ae08a80-b349-11ea-8a88-a814855897e8.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#frame]]
-
-Maka sentralnya akan ada di 9x9 atau yaitu ''[[81#Pola|delapanpuluh satu (81)]]'' yang tak lain adalah mirror angka delapan belas (18) dimana akar digitalnya tentu sama yaitu sembilan (9).
-
-; 19 + 81 = 100 = 10 x 10
-
-[[81#Skema|<img src=https://user-images.githubusercontent.com/36441664/75865734-93415a00-5e36-11ea-820e-5e8283f9bb9a.png width=700>]]
-
-<br>Dengan demikian angka '''19 ke 81''' ini menjadi kepanjangan dari angka sepuluh (10) terhadap 57 sehingga objek dari angka 81 adalah sama dengan 57 yaitu ''[[29#Pola|duapuluh sembilan (29)]]''.
-
 ====Profile====
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif>|https://oeis.org/A003215]]
-
-Seperti halnya angka prima yang dimulai dari angka dua (2) maka ''True Prime Pairs'' dimulai dari pasangan dua (2) angka pertama yaitu '''5 dan 7''' yang merupakan dasar dari ''[[Home#Properti|Skema-12]]'':
-
-; d(95 + 61) = d(156) = d(57) = d(12) = d(3)
-
-[[<img width=700 src=https://user-images.githubusercontent.com/36441664/72667103-cd06fe80-3a4a-11ea-85fe-c75d551fa049.jpg>|https://freemason90xy.wixsite.com/quantume8/single-post/2017/05/10/Untitled>]]
-
-Karenanya pada kedua posisi di '''57 dan 81''' ini dialokasikan angka '''empat (4)''' dimana pada ujung formasi yaitu di baris '''duapuluh (20)''' akan muncul angka ''[[96#Pola|sembilanpuluh enam (96)]]''.
-
-; π(96) = 96/4 = 24
-
-Distribusi pembobotan berlangsung dari sel '''57''' yang dialokasikan separuh dari 96 yaitu ke sel '''48''' untuk 10 baris awal dan ke sel '''81''' di baris ke-18 dengan angka prima 61 ke baris akhir.
-
-; 18th prime = 61
-
-```json
- i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
-====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
- 11 |  3  | 2:1:0 | {49}|  50 |  51 |  -  |  -  |  -  |  -  |  -  |  90 |      3Φ
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+       |
- 12 |  3  | 2:2:1 |  52 |  53 |  54 |  -  |  -  |  -  |  -  |  -  |  56 |  241
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-{13}| {5} |*2:2:2 | {55}|  56 | {57}|  58 | {59}|  -  |  -  |  -  | {95}|
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
- 14 |  4  |*2:3:3 |  60 |  61 |  62 |  63 |  -  |  -  |  -  |  -  |  32 |
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 15 |  4  | 2:3:4 |  64 |  65 |  66 |  67 |  -  |  -  |  -  |  -  | 126 |
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+  836
- 16 |  5  |*2:3:5 |  68 |  69 |  70 |  71 |  72 |  -  |  -  |  -  |  38 |
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 17 |  6  |*2:4:6 |  73 |  74 |  75 |  76 |  77 |  78 |  -  |  -  | 640 |
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
-{18}| {5} | 2:4:7 | {79}|  80 | {81}|  82 | {83}|  -  |  -  |  -  | {61}|
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 19 |  5  |*2:4:8 |  84 |  85 |  86 |  87 |  88 |  -  |  -  |  -  | 330 | 1072
-----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
- 20 |  8  |*2:4:9 |  89 |  90 |  91 |  92 |  93 |  94 |  95 | {96}|{681}|       |
-====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
-```
-
-Maka '''tiga (3)''' angka (48,57,81) ini mempunyai objek sama di prima ke-10 yaitu duapuluh sembilan (29) sehingga prosesnya dilakukan dengan skema per 10 baris seperti berikut ini:
-
-# Sel 48 berada di ujung baris '''ke-10''' mengisi 10 baris awal via tujuh (7) sel yaitu sel '''30 sd 36''' berhenti di 7x7 atau 49 kemudian masuk di hexagon minor berikutnya di angka 50 ke 10.
-# Sel 57 berada di baris 13 melanjutkan putaran 50 ke 10 ini di angka satu (1) dengan selisih 48 ke bobot 95 yaitu 47 sehingga berhenti di '''sel 96''' yaitu sampai baris '''ke-20''',
-# Sel 81 berada di baris 18 melanjutkan 20 baris ini di angka 20/10 atau dua (2) dengan selisih 18 dari bobot 61 yaitu 43 sehingga berhenti di '''sel 139''' yaitu baris '''ke-29'''.
-
-Disini fungsi angka 19 akan tergenapkan ke angka 100 sehingga duapuluh lima (25) angka prima bisa diproyeksikan via angka empat (4) ke duapuluh sembilan (29).
 
 ===Node===
 
@@ -446,9 +364,91 @@ Korelasi angka 109 dengan ''[[Home#Prinsip|Skema in-out]]'' adalah antara angka 
 
 ====Outline====
 
+Untuk itu kita perlu bahas cara ''[[publishing|menampilkan]]'' proses yang terjadi pada 114 angka² ini. Dimana kita petakan komposisi ''[[In/Out (IO)|https://github.com/chetabahana/chetabahana.github.io/wiki#Property]]'' dari titik² input dan ouput pada masing² objek. 
+
+[[1#Skema|<img src=https://user-images.githubusercontent.com/36441664/71587951-4f8a5580-2b52-11ea-84cd-a2b1465fce8b.png width=250>]]
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   | 15   Δ14
+---+-----+-----
+ 2 | 16  | 17   Δ1
+---+-----+-----     } Δ3
+ 3 | 18  | 20   Δ2
+---+-----+-----          } Δ 10
+ 4 |{21} | 24   Δ3
+---+-----+-----     } Δ7
+ 5 |{25} | 29  {Δ4}
+---+-----+-----
+15 |
+```
+
+; π(100) = 25
+
+[[<img width=500 src=https://user-images.githubusercontent.com/36441664/85206009-3ae08a80-b349-11ea-8a88-a814855897e8.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#frame]]
+
+Maka sentralnya akan ada di 9x9 atau yaitu ''[[81#Pola|delapanpuluh satu (81)]]'' yang tak lain adalah mirror angka delapan belas (18) dimana akar digitalnya tentu sama yaitu sembilan (9).
+
+; 19 + 81 = 100 = 10 x 10
+
+[[81#Skema|<img src=https://user-images.githubusercontent.com/36441664/75865734-93415a00-5e36-11ea-820e-5e8283f9bb9a.png width=700>]]
+
+<br>Dengan demikian angka '''19 ke 81''' ini menjadi kepanjangan dari angka sepuluh (10) terhadap 57 sehingga objek dari angka 81 adalah sama dengan 57 yaitu ''[[29#Pola|duapuluh sembilan (29)]]''.
+
 ==Konsep==
 
 satu (1) ke empat (4)
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72177857-3451fc80-3414-11ea-867e-3c3d6727b4f2.gif>|https://oeis.org/A003215]]
+
+Seperti halnya angka prima yang dimulai dari angka dua (2) maka ''True Prime Pairs'' dimulai dari pasangan dua (2) angka pertama yaitu '''5 dan 7''' yang merupakan dasar dari ''[[Home#Properti|Skema-12]]'':
+
+; d(95 + 61) = d(156) = d(57) = d(12) = d(3)
+
+[[<img width=700 src=https://user-images.githubusercontent.com/36441664/72667103-cd06fe80-3a4a-11ea-85fe-c75d551fa049.jpg>|https://freemason90xy.wixsite.com/quantume8/single-post/2017/05/10/Untitled>]]
+
+Karenanya pada kedua posisi di '''57 dan 81''' ini dialokasikan angka '''empat (4)''' dimana pada ujung formasi yaitu di baris '''duapuluh (20)''' akan muncul angka ''[[96#Pola|sembilanpuluh enam (96)]]''.
+
+; π(96) = 96/4 = 24
+
+Distribusi pembobotan berlangsung dari sel '''57''' yang dialokasikan separuh dari 96 yaitu ke sel '''48''' untuk 10 baris awal dan ke sel '''81''' di baris ke-18 dengan angka prima 61 ke baris akhir.
+
+; 18th prime = 61
+
+```json
+ i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
+====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
+ 11 |  3  | 2:1:0 | {49}|  50 |  51 |  -  |  -  |  -  |  -  |  -  |  90 |      3Φ
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+       |
+ 12 |  3  | 2:2:1 |  52 |  53 |  54 |  -  |  -  |  -  |  -  |  -  |  56 |  241
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+{13}| {5} |*2:2:2 | {55}|  56 | {57}|  58 | {59}|  -  |  -  |  -  | {95}|
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
+ 14 |  4  |*2:3:3 |  60 |  61 |  62 |  63 |  -  |  -  |  -  |  -  |  32 |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 15 |  4  | 2:3:4 |  64 |  65 |  66 |  67 |  -  |  -  |  -  |  -  | 126 |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+  836
+ 16 |  5  |*2:3:5 |  68 |  69 |  70 |  71 |  72 |  -  |  -  |  -  |  38 |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 17 |  6  |*2:4:6 |  73 |  74 |  75 |  76 |  77 |  78 |  -  |  -  | 640 |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
+{18}| {5} | 2:4:7 | {79}|  80 | {81}|  82 | {83}|  -  |  -  |  -  | {61}|
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 19 |  5  |*2:4:8 |  84 |  85 |  86 |  87 |  88 |  -  |  -  |  -  | 330 | 1072
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 20 |  8  |*2:4:9 |  89 |  90 |  91 |  92 |  93 |  94 |  95 | {96}|{681}|       |
+====+=====+=======+=====+=====+=====+=====+=====+=====+=====+=====+=====+========
+```
+
+Maka '''tiga (3)''' angka (48,57,81) ini mempunyai objek sama di prima ke-10 yaitu duapuluh sembilan (29) sehingga prosesnya dilakukan dengan skema per 10 baris seperti berikut ini:
+
+# Sel 48 berada di ujung baris '''ke-10''' mengisi 10 baris awal via tujuh (7) sel yaitu sel '''30 sd 36''' berhenti di 7x7 atau 49 kemudian masuk di hexagon minor berikutnya di angka 50 ke 10.
+# Sel 57 berada di baris 13 melanjutkan putaran 50 ke 10 ini di angka satu (1) dengan selisih 48 ke bobot 95 yaitu 47 sehingga berhenti di '''sel 96''' yaitu sampai baris '''ke-20''',
+# Sel 81 berada di baris 18 melanjutkan 20 baris ini di angka 20/10 atau dua (2) dengan selisih 18 dari bobot 61 yaitu 43 sehingga berhenti di '''sel 139''' yaitu baris '''ke-29'''.
+
+Disini fungsi angka 19 akan tergenapkan ke angka 100 sehingga duapuluh lima (25) angka prima bisa diproyeksikan via angka empat (4) ke duapuluh sembilan (29).
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
 
