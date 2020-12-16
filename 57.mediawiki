@@ -597,6 +597,87 @@ id: 57
 
 ====Branching====
 ====Manuscript====
+Sebagai contoh, berikut ini akan saya jelaskan bagaimana menerapkan Skema-139 ini kedalam proses yang kita tuju. Disini kita mulai prosesnya dengan Skema ''True Prime Pairs''.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36 » 6®
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36 » 6'®
+     |  6  | 19
+-----+-----+---------
+
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
++-----+-----+-----+-----+-----+-----+-----+-----+        ----------
+| 102 |   1 |   - |   - |   - |   - |   - | {11}| 114      5¨ » Buka Toko
++-----+-----+-----+-----+-----+-----+-----+-----+        -----
+|   - |   - | 200 |   - |   - |   - |   - | {47}| 247     7¨ » Stok Barang
++-----+-----+-----+-----+-----+-----+-----+-----+        ----- 
+|   - |   - |   - | {40}|   1 |   - |   - | {98}| 139     11¨ » Merchant Centre
++-----+-----+-----+-----+-----+-----+-----+-----+        -----
+|   - |   - |   - |   - |   - | 200 |   - | {86}| 286     13¨ » Peluang Terbaik
++-----+-----+-----+-----+-----+-----+-----+-----+        -----------
+|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}    17¨ » Portfolio
++-----+-----+-----+-----+-----+-----+-----+-----+        ----- 
+|  66 |  30 |   8 | {50}|  30 |   8 |   - | 594 |{786}    19¨ » Network
++-----+-----+-----+-----+-----+-----+-----+-----+        -----------
+  168 |  31   208   {90}|  31   208    50 | 943 |{1729}  
+                     Δ
+                   77|78
+```
+
+Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Pada contoh ini untuk id diagram pertama kita alokasikan '''[[id: 43|https://github.com/chetabahana/flowchart/wiki]]'''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
+
+Jika konfigurasi Anda tepat dilakukan maka berdasarkan karakter angka tiap proses sebesar atau sekecil apapun mereka akan akan ada di lingkup '''29''' dimana padanya ada '''10''' bilangan² prima.
+
+Maka tahap berikutnya kita alokasikan 10 bilangan prima secara urut dari '''2 ke 29''' ke titik output dengan polarisasi bilateral dari angka ''[[9#Pola|sembilan (9)]]'' yaitu di angka ''[[43#Pola|empatpuluh tiga (43)]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
+
+Skema-139 berada di titik awal diagram ada dimana titik temu nya dengan 114 repository ada di angka '''286''' yaitu objek dari angka dua (2) sedangkan outputnya di angka '''786 ke 1729'''.
+
+Dengan tahapan² ini maka Skema-139 akan terkoneksi via '''157 dan 247''' ke 1729 dari sinilah kita dapat kembangkan kedalam sistem integrasi baik secara internal maupun eksternal.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png>|https://github.com/chetabahana/route/wiki]]
+
+Pada proses awal kita berlakukan semua angka sebagai ''dummy'' dengan cara ''bypass'' kemudian satu persatu kita alokasikan sebagai bagian dari 114 repository (lihat ''[[Skema#Implementasi|Project Map]]'').
+
+Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipilih seluruhnya bersesuaian dengan Skema-139 agar terkoneksi kedalam sistem alamiah dari angka² ini.
+
+; 20 x 10 = 200 = 16 x 6 + (10² + 14 - 10) = 96 + 114 - 10 = 96 + 104
+
+[[139#Branching|<img src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>]]
+
+Sampai disini saya kira secara garis besar Anda sudah dapat gambaran bagimana projek ini bisa dikembangkan sehingga dapat diaplikasikan terhadap tujuan yang kita inginkan.
+
+Tentunya uraian² ini masih berupa pengantar dari sistematik program keseluruhan. Jika Anda berminat masuk ke lebih detil dapat Anda simak uraian di halaman ''[[Mapping]]''.
+
+Sekian.<br>01.05.1442H
+
+
+'''SALAM Sukses!'''<br>
+'''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
+[[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+
 ==''Referensi''==
 
 <table>
