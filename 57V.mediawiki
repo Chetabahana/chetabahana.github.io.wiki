@@ -279,7 +279,27 @@ Contoh [[konstruksi kromosom|https://www.cell.com/molecular-therapy-family/molec
 * '''Kloning tipe translokasi (d)''': Contoh dari metode ini adalah kloning distrofin manusia pada lengan-p kromosom X manusia. Manipulasi kromosom dilakukan dalam sel DT40 yang mahir rekombinasi homolog. Untuk mengkloning gen distrofin manusia ke dalam vektor 21HAC2, situs loxP ditargetkan ke lokus proksimal dari gen distrofin pada kromosom X manusia. Gen ekstra distal dari gen distrofin dihapus oleh pemotongan kromosom terkait telomer. Fragmen kromosom X manusia yang dimodifikasi ditransfer ke hibrida CHO yang mengandung 21HAC2, termasuk situs loxP dengan transfer kromosom bermediasi mikro (MMCT). Gen distrofin berukuran besar (2,4 Mb) dapat diklon ke dalam vektor 21HAC2 dalam sel CHO menggunakan translokasi kromosom yang dimediasi Cre-loxP (disebut sebagai DYS-HAC).
 * '''Transfer HAC ke sel penerima (e)''': HAC dengan gen yang diinginkan dapat ditransfer ke sel penerima yang diinginkan melalui MMCT.
 </blockquote>''
+
 ====Profile====
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14
+---+-----+-----
+ 2 | 16  | 17   Δ1
+---+-----+-----     } Δ3
+ 3 | 18  | 20   Δ2
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3
+---+-----+-----     } Δ7
+ 5 |{25} | 29   Δ4
+---+-----+-----
+15 |
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/102439863-a6ce5200-4051-11eb-9ac0-5d375aea9011.jpg>|https://www.biologycorner.com/worksheets/genetic_maps.html]]
 
 Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]]'' di setel seperti berikut ini:
 
