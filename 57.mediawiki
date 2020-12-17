@@ -438,14 +438,14 @@ Selanjutnya pengelompokkan angka² saya lakukan berdasarkan sifat objeknya terha
 ====Outline====
 
 ```json
-{17}: Package       « {10}             10x
+{17}: Package       «  10.            10x
     27: Bagan        «  11.            ---
-        51: Attribute  «  12.           |
+        51: Attribute  «  {12}          |
         52: Artifacts    «  13.         |
         53: Method         «  14.      6x
         54: Model           «  15.      |
         55: Trace             «  16.    |
-        56: Track              « {17}   |
+        56: Track              «  17.   |
     28: Diagram                        ---
        {57}: Flowchart         « {18}   |
         58: Sequence          « 19.     |
@@ -459,7 +459,7 @@ Selanjutnya pengelompokkan angka² saya lakukan berdasarkan sifat objeknya terha
         65: Listener       « 26.       6x
         66: Looping         « 27.       |
         67: Capturing         « 28.     |
-        68:Directions          « {29}   |
+        68:Directions          « 29.    |
                                        ---
                                        19x
 ```
