@@ -281,6 +281,34 @@ Contoh [[konstruksi kromosom|https://www.cell.com/molecular-therapy-family/molec
 </blockquote>''
 
 ====Profile====
+```json
+Scheme 13:9
+===========
+(1){1}-7:   7’
+(1){8}-13:  6‘
+(1)14-{19}: 6‘
+------------- 6+6 -----
+(2)20-24:   5’         |
+(2)25-{29}: 5’         |
+------------  5+5 -----
+(3)30-36:   7:70,30,10²|
+------------           |
+(4)37-48:   12• ---    |
+(5)49-59:   11°    |   |
+            --}30° 30• |
+(6)60-78:   19°    |   |
+(7)79-96:   18• ---    |
+--------------         |
+(8)97-109:  13         |
+(9)110-139:{30}=5x6 <--x-- (129/17-139/27)
+            --
+           {43}
+```
+
+Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]]'' di setel seperti berikut ini:
+
+* 29 Faktor pada '''Tabulasi Vektor''' dipetakan via angka 13 sd 29 (17x) lanjut 39 sd 50 (12x)
+* 29 Blok pada '''Formasi-1729''' dipetakan via angka 30 sd 38 (9x), '''17 dan 27''' (2x), 51 sd 68 (18x)
 
 ```json
 id: 57
@@ -299,24 +327,19 @@ id: 57
 15 |
 ```
 
-Langkah 1: Mulailah dengan gen yang jaraknya paling jauh terlebih dahulu: B dan C berjarak 45 unit peta dan akan ditempatkan berjauhan.
+''<blockquote>
+* Langkah 1: Mulailah dengan gen yang jaraknya paling jauh terlebih dahulu: B dan C berjarak 45 unit peta dan akan ditempatkan berjauhan.
 
+```
 B ----------------------------------------- 45% ------ ------------------------------------ C
+```
 
-
- 
-Langkah 2: Pecahkan seperti teka-teki, menggunakan pensil untuk menentukan posisi gen lainnya.
-
-
-
-Langkah 3: Pengurangan akan diperlukan un
+* Langkah 2: Pecahkan seperti teka-teki, menggunakan pensil untuk menentukan posisi gen lainnya.
+* Langkah 3: Pengurangan akan diperlukan u
 
 [[<img src=https://user-images.githubusercontent.com/36441664/102439863-a6ce5200-4051-11eb-9ac0-5d375aea9011.jpg>|https://www.biologycorner.com/worksheets/genetic_maps.html]]
 
-Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]]'' di setel seperti berikut ini:
-
-* 29 Faktor pada '''Tabulasi Vektor''' dipetakan via angka 13 sd 29 (17x) lanjut 39 sd 50 (12x)
-* 29 Blok pada '''Formasi-1729''' dipetakan via angka 30 sd 38 (9x), '''17 dan 27''' (2x), 51 sd 68 (18x)
+</blockquote>''
 
 Dengan demikian urutan pemetaan dilakukan melalui persilangan antar vektor dengan blok sehingga berpusar dari '''1 sd 29''' ke angka '''30 sd 38''' sebagai berikut:
 
