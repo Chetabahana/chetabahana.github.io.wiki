@@ -104,7 +104,500 @@ Berikutnya kita akan mulai lakukan proses ini pada formasi dari sistem yaitu ''[
 
 ==Metode==
 
-===Proses===
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   | 15   Δ14 --------------» {79}
+---+-----+-----
+ 2 | 16  |{17}  Δ1 ---------------»  80
+---+-----+-----     } Δ3
+ 3 | {18}|{20}  Δ2 ---------------»  81 > β(81) = β(57) = {4}
+---+-----+-----          } Δ 10
+ 4 | {21}| 24   Δ3 ---------------»  82
+---+-----+-----     } Δ7
+ 5 | 25  |{29}  Δ4 ---------------» {83}
+---+-----+-----
+15 |
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/102125306-12f75d00-3e7c-11eb-8bee-92a617e374bd.png width=700>|https://www.genome.gov/sites/default/files/tg/en/illustration/duplication.jpg]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/102438253-805ae780-404e-11eb-94bf-4afb9a3151fd.jpg>|https://user-images.githubusercontent.com/36441664/102438253-805ae780-404e-11eb-94bf-4afb9a3151fd.jpg]]
+
+''<blockquote>
+Contoh [[konstruksi kromosom|https://www.cell.com/molecular-therapy-family/molecular-therapy/fulltext/S1525-0016%2816%2932744-7]] buatan manusia yang direkayasa (HAC) melalui pendekatan top-down dan pengiriman gen selanjutnya.
+* '''Konstruksi HAC (a)''': 21HAC1 dihasilkan dengan memasukkan situs loxP ke dalam wilayah perikentromerik q-arm dari hChr. 21 dan pemotongan selanjutnya dari lengan-p dan q. 
+* '''Kloning jenis rekombinasi homolog (b)''': penyisipan gen sekuensial. Gen yang diinginkan dapat dikloning secara berurutan ke situs tertentu di HAC dalam sel DT40 dengan rekombinasi homolog. 
+* '''Kloning tipe penyisipan (c)''': Vektor melingkar yang berisi situs loxP dan gen yang diinginkan dapat diklon menjadi HAC di indung telur hamster Cina (CHO) (hprt - / -) sel oleh penyisipan gen yang dimediasi Cre-loxP dengan rekonstitusi gen HPRT
+* '''Kloning tipe translokasi (d)''': Contoh dari metode ini adalah kloning distrofin manusia pada lengan-p kromosom X manusia. Manipulasi kromosom dilakukan dalam sel DT40 yang mahir rekombinasi homolog. Untuk mengkloning gen distrofin manusia ke dalam vektor 21HAC2, situs loxP ditargetkan ke lokus proksimal dari gen distrofin pada kromosom X manusia. Gen ekstra distal dari gen distrofin dihapus oleh pemotongan kromosom terkait telomer. Fragmen kromosom X manusia yang dimodifikasi ditransfer ke hibrida CHO yang mengandung 21HAC2, termasuk situs loxP dengan transfer kromosom bermediasi mikro (MMCT). Gen distrofin berukuran besar (2,4 Mb) dapat diklon ke dalam vektor 21HAC2 dalam sel CHO menggunakan translokasi kromosom yang dimediasi Cre-loxP (disebut sebagai DYS-HAC).
+* '''Transfer HAC ke sel penerima (e)''': HAC dengan gen yang diinginkan dapat ditransfer ke sel penerima yang diinginkan melalui MMCT.
+</blockquote>''
+
+===Logics===
+
+```json
+Scheme 13:9
+===========
+(1){1}-7:   7’
+(1){8}-13:  6‘
+(1)14-{19}: 6‘
+------------- 6+6 -----
+(2)20-24:   5’         |
+(2)25-{29}: 5’         |
+------------  5+5 -----
+(3)30-36:   7:70,30,10²|
+------------           |
+(4)37-48:   12• ---    |
+(5)49-59:   11°    |   |
+            --}30° 30• |
+(6)60-78:   19°    |   |
+(7)79-96:   18• ---    |
+--------------         |
+(8)97-109:  13         |
+(9)110-139:{30}=5x6 <--x-- (129/17-139/27)
+            --
+           {43}
+```
+
+Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]]'' di setel seperti berikut ini:
+
+* 29 Faktor pada '''Tabulasi Vektor''' dipetakan via angka 13 sd 29 (17x) lanjut 39 sd 50 (12x)
+* 29 Blok pada '''Formasi-1729''' dipetakan via angka 30 sd 38 (9x), '''17 dan 27''' (2x), 51 sd 68 (18x)
+
+Pertanyaannya timbul ketika kita harus menentukan mana yang lebih dahulu kita lakukan. Nah kita simak lagi ke pola dari angka 57 tadi. 
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14
+---+-----+-----
+ 2 | 16  | 17   Δ1
+---+-----+-----     } Δ3
+ 3 | 18  | 20   Δ2
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3
+---+-----+-----     } Δ7
+ 5 |{25} | 29   Δ4
+---+-----+-----
+15 |
+```
+
+Cari sana-sini ahirnya ketemu cara yang menurut saya logis untuk dilakukan. Anda bisa dapatkan detilnya dengan kata kunci ''[[How to Create a Chromosome Map from Crossover Frequencies|https://www.google.com/search?q=How+to+Create+a+Chromosome+Map+from+Crossover+Frequencies&tbm=isch]]'':
+
+''<blockquote>
+* Langkah 1: Mulailah dengan gen yang jaraknya paling jauh terlebih dahulu: B dan C berjarak 45 unit peta dan akan ditempatkan berjauhan.
+
+```
+B ----------------------------- 45% ------------------------ C
+```
+
+* Langkah 2: Pecahkan seperti teka-teki, menggunakan pensil untuk menentukan posisi gen lainnya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/102441992-f747ae80-4055-11eb-9bce-470d2c1a1ed5.jpg>|https://www.biologycorner.com/worksheets/genetic_maps.html]]
+
+* Langkah 3: Pengurangan akan diperlukan untuk menentukan jarak akhir antara setiap gen
+
+[[<img src=https://user-images.githubusercontent.com/36441664/102439863-a6ce5200-4051-11eb-9ac0-5d375aea9011.jpg>|https://www.biologycorner.com/worksheets/genetic_maps.html]]
+
+</blockquote>''
+
+Dengan demikian urutan pemetaan dilakukan melalui persilangan antar vektor dengan blok sehingga berpusar dari '''1 sd 29''' ke angka '''30 sd 38''' sebagai berikut:
+
+''<blockquote>
+; 1. Vektor Pertama (17x): Format (1Δ,17Δ) via angka '''13 sd 29'''
+```json
+
+Chetabahana Project
+
+1: Site
+2: Main
+3: Project
+4: Pratinjau
+5: Pola Dasar
+6: Bagan Kerja
+7: Field Tutorial
+8: Cloud Site API
+9: Google Ads API
+10: Cloud Tasks API
+11: Google Trends API
+{12}: Basis Implementasi
+
+Daftar Isi
+
+13: Beranda
+14: Dunia Internet
+    18: Situs Online
+    19: Project Online
+    20: Apa itu GitHub
+15: Programming
+    21: Cara Daftar
+        30: Personal
+        31: Organisasi
+    22: Implementasi
+        32: GitHub API
+        33: Fitur GitHub
+    23: Kenapa GitHub
+        34: GitHub Actions
+        35: Metoda GitHub
+16: Publishing
+    24: Program
+        36: Skema
+        37: API v3
+        38: API v4
+    25: Optimasi
+        39: Form
+        40: Plugin
+        41: Redirect
+        42: Sub Modul
+        43: Situs GitHub
+    26: Collections
+        44: Jekyll/Liquid
+        45: Size
+        46: Hooks
+        47: Big Size
+        48: Interface
+        49: Branching
+        50: Application
+{17}: Package
+    27: Bagan
+        51: Attribute
+        52: Artifacts
+        53: Method
+        54: Model
+        55: Trace
+        56: Track
+    28: Diagram
+        57: Flowchart
+        58: Sequence
+        59: Grammar
+        60: Channel
+        61: Route
+        62: Tree
+   {29}:Mapping
+        63: Sizing
+        64: Sorting
+        65: Listener
+        66: Looping
+        67: Capturing
+       {68}:Directions
+```
+; 2. Blok Pertama (9x): Format (1,9) via angka '''30 sd 38'''
+```json
+
+Chetabahana Project
+
+1: Site
+2: Main
+3: Project
+4: Pratinjau
+5: Pola Dasar
+6: Bagan Kerja
+7: Field Tutorial
+8: Cloud Site API
+9: Google Ads API
+10: Cloud Tasks API
+11: Google Trends API
+{12}: Basis Implementasi
+
+Daftar Isi
+
+13: Beranda
+14: Dunia Internet
+    18: Situs Online
+    19: Project Online
+    20: Apa itu GitHub
+15: Programming
+    21: Cara Daftar
+        30: Personal
+        31: Organisasi
+    22: Implementasi
+        32: GitHub API
+        33: Fitur GitHub
+    23: Kenapa GitHub
+        34: GitHub Actions
+        35: Metoda GitHub
+16: Publishing
+    24: Program
+        36: Skema
+        37: API v3
+        38: API v4
+    25: Optimasi
+        39: Form
+        40: Plugin
+        41: Redirect
+        42: Sub Modul
+        43: Situs GitHub
+    26: Collections
+        44: Jekyll/Liquid
+        45: Size
+        46: Hooks
+        47: Big Size
+        48: Interface
+        49: Branching
+        50: Application
+{17}: Package
+    27: Bagan
+        51: Attribute
+        52: Artifacts
+        53: Method
+        54: Model
+        55: Trace
+        56: Track
+    28: Diagram
+        57: Flowchart
+        58: Sequence
+        59: Grammar
+        60: Channel
+        61: Route
+        62: Tree
+   {29}:Mapping
+        63: Sizing
+        64: Sorting
+        65: Listener
+        66: Looping
+        67: Capturing
+       {68}:Directions
+```
+; 3. Silang (2x): Format (10,11) di angka '''17 dan 27''' via angka '''1 sd 12'''
+```json
+
+Chetabahana Project
+
+1: Site
+2: Main
+3: Project
+4: Pratinjau
+5: Pola Dasar
+6: Bagan Kerja
+7: Field Tutorial
+8: Cloud Site API
+9: Google Ads API
+10: Cloud Tasks API
+11: Google Trends API
+{12}: Basis Implementasi
+
+Daftar Isi
+
+13: Beranda
+14: Dunia Internet
+    18: Situs Online
+    19: Project Online
+    20: Apa itu GitHub
+15: Programming
+    21: Cara Daftar
+        30: Personal
+        31: Organisasi
+    22: Implementasi
+        32: GitHub API
+        33: Fitur GitHub
+    23: Kenapa GitHub
+        34: GitHub Actions
+        35: Metoda GitHub
+16: Publishing
+    24: Program
+        36: Skema
+        37: API v3
+        38: API v4
+    25: Optimasi
+        39: Form
+        40: Plugin
+        41: Redirect
+        42: Sub Modul
+        43: Situs GitHub
+    26: Collections
+        44: Jekyll/Liquid
+        45: Size
+        46: Hooks
+        47: Big Size
+        48: Interface
+        49: Branching
+        50: Application
+{17}: Package
+    27: Bagan
+        51: Attribute
+        52: Artifacts
+        53: Method
+        54: Model
+        55: Trace
+        56: Track
+    28: Diagram
+        57: Flowchart
+        58: Sequence
+        59: Grammar
+        60: Channel
+        61: Route
+        62: Tree
+   {29}:Mapping
+        63: Sizing
+        64: Sorting
+        65: Listener
+        66: Looping
+        67: Capturing
+       {68}:Directions
+```
+; 4. Vektor Kedua (12x): Format (18Δ,29Δ) via angka '''39 sd 50'''
+```json
+
+Chetabahana Project
+
+1: Site
+2: Main
+3: Project
+4: Pratinjau
+5: Pola Dasar
+6: Bagan Kerja
+7: Field Tutorial
+8: Cloud Site API
+9: Google Ads API
+10: Cloud Tasks API
+11: Google Trends API
+{12}: Basis Implementasi
+
+Daftar Isi
+
+13: Beranda
+14: Dunia Internet
+    18: Situs Online
+    19: Project Online
+    20: Apa itu GitHub
+15: Programming
+    21: Cara Daftar
+        30: Personal
+        31: Organisasi
+    22: Implementasi
+        32: GitHub API
+        33: Fitur GitHub
+    23: Kenapa GitHub
+        34: GitHub Actions
+        35: Metoda GitHub
+16: Publishing
+    24: Program
+        36: Skema
+        37: API v3
+        38: API v4
+    25: Optimasi
+        39: Form
+        40: Plugin
+        41: Redirect
+        42: Sub Modul
+        43: Situs GitHub
+    26: Collections
+        44: Jekyll/Liquid
+        45: Size
+        46: Hooks
+        47: Big Size
+        48: Interface
+        49: Branching
+        50: Application
+{17}: Package
+    27: Bagan
+        51: Attribute
+        52: Artifacts
+        53: Method
+        54: Model
+        55: Trace
+        56: Track
+    28: Diagram
+        57: Flowchart
+        58: Sequence
+        59: Grammar
+        60: Channel
+        61: Route
+        62: Tree
+   {29}:Mapping
+        63: Sizing
+        64: Sorting
+        65: Listener
+        66: Looping
+        67: Capturing
+       {68}:Directions
+```
+; 5. Blok Kedua (18x): Format (12,17), (18,23), (24,29) via angka '''51 dan 68'''
+```json
+
+Chetabahana Project
+
+1: Site
+2: Main
+3: Project
+4: Pratinjau
+5: Pola Dasar
+6: Bagan Kerja
+7: Field Tutorial
+8: Cloud Site API
+9: Google Ads API
+10: Cloud Tasks API
+11: Google Trends API
+{12}: Basis Implementasi
+
+Daftar Isi
+
+13: Beranda
+14: Dunia Internet
+    18: Situs Online
+    19: Project Online
+    20: Apa itu GitHub
+15: Programming
+    21: Cara Daftar
+        30: Personal
+        31: Organisasi
+    22: Implementasi
+        32: GitHub API
+        33: Fitur GitHub
+    23: Kenapa GitHub
+        34: GitHub Actions
+        35: Metoda GitHub
+16: Publishing
+    24: Program
+        36: Skema
+        37: API v3
+        38: API v4
+    25: Optimasi
+        39: Form
+        40: Plugin
+        41: Redirect
+        42: Sub Modul
+        43: Situs GitHub
+    26: Collections
+        44: Jekyll/Liquid
+        45: Size
+        46: Hooks
+        47: Big Size
+        48: Interface
+        49: Branching
+        50: Application
+{17}: Package
+    27: Bagan
+        51: Attribute
+        52: Artifacts
+        53: Method
+        54: Model
+        55: Trace
+        56: Track
+    28: Diagram
+        57: Flowchart
+        58: Sequence
+        59: Grammar
+        60: Channel
+        61: Route
+        62: Tree
+   {29}:Mapping
+        63: Sizing
+        64: Sorting
+        65: Listener
+        66: Looping
+        67: Capturing
+       {68}:Directions
+```
+</blockquote>''
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
+
+Skema inilah yang saya maksud dengan '''[[111+3|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]''' yang diproses via prima kembar ''11 dan 13'' dimana output di angka ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' merupakan formasi dasar dari projek ini yaitu '''''[[Mapping#Penelusuran|Formasi-1729]]'''''.
+
+
 
 ====Faktor====
 
