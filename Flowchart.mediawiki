@@ -457,7 +457,7 @@ Chetabahana Project
 
 Daftar Isi
 
-13: Beranda
+{13}: Beranda
 14: Dunia Internet
     18: Situs Online
     19: Project Online
@@ -512,7 +512,7 @@ Daftar Isi
         65: Listener
         66: Looping
         67: Capturing
-       {68}:Directions
+        68:Directions
 ```
 ; 5. Blok Kedua (18x): Format (12,17), (18,23), (24,29) via angka '''51 dan 68'''
 ```json
@@ -567,29 +567,29 @@ Daftar Isi
         47: Big Size
         48: Interface
         49: Branching
-       {50}: Application
-17: Package
-    {27}: Bagan
-        {51}: Attribute
-        {52}: Artifacts
-        {53}: Method
-        {54}: Model
-        {55}: Trace
-        {56}: Track
+        50: Application
+{17}: Package « (10) 48
+    {27}: Bagan « (11) 51
+        {51}: Attribute « (12) 54
+        {52}: Artifacts « (13) 59
+        {53}: Method « (14) 63
+        {54}: Model « (15) 67
+        {55}: Trace « (16) 72
+        {56}: Track « (17) 78
     28: Diagram
-        {57}: Flowchart
-        {58}: Sequence
-        {59}: Grammar
-        {60}: Channel
-        {61}: Route
-        {62}: Tree
+        {57}: Flowchart « (18) 83
+        {58}: Sequence « (19) 88
+        {59}: Grammar « (20) 96
+        {60}: Channel « (21) 99
+        {61}: Route « (22) 104
+        {62}: Tree « (23) 109
     29:Mapping
-        {63}: Sizing
-        {64}: Sorting
-        {65}: Listener
-        {66}: Looping
-        {67}: Capturing
-        {68}:Directions
+        {63}: Sizing « (24) 114
+        {64}: Sorting « (25) 117
+        {65}: Listener « (26) 124
+        {66}: Looping « (27) 129
+        {67}: Capturing « (28) 132
+        {68}:Directions « (29) 139
 ```
 </blockquote>''
 
