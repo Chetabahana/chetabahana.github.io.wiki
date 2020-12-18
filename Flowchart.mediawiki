@@ -80,25 +80,6 @@ Korelasi ke bagan secara vertikal terbagi ''[[5#Pola|lima (5)]]'' dimana angka '
 
 ====Scope====
 
-Cari sana-sini ahirnya ketemu cara yang menurut saya logis untuk dilakukan. Anda bisa dapatkan detilnya dengan kata kunci ''[[How to Create a Chromosome Map from Crossover Frequencies|https://www.google.com/search?q=How+to+Create+a+Chromosome+Map+from+Crossover+Frequencies&tbm=isch]]'':
-
-''<blockquote>
-* Langkah 1: Mulailah dengan gen yang jaraknya paling jauh terlebih dahulu: B dan C berjarak 45 unit peta dan akan ditempatkan berjauhan.
-
-```
-B ----------------------------- 45% ------------------------ C
-```
-
-* Langkah 2: Pecahkan seperti teka-teki, menggunakan pensil untuk menentukan posisi gen lainnya.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/102441992-f747ae80-4055-11eb-9bce-470d2c1a1ed5.jpg>|https://www.biologycorner.com/worksheets/genetic_maps.html]]
-
-* Langkah 3: Pengurangan akan diperlukan untuk menentukan jarak akhir antara setiap gen
-
-[[<img src=https://user-images.githubusercontent.com/36441664/102439863-a6ce5200-4051-11eb-9ac0-5d375aea9011.jpg>|https://www.biologycorner.com/worksheets/genetic_maps.html]]
-
-</blockquote>''
-
 ```json
 Scheme 13:9
 ===========
@@ -122,6 +103,25 @@ Scheme 13:9
             --
            {43}
 ```
+
+Cari sana-sini ahirnya ketemu cara yang menurut saya logis untuk dilakukan. Anda bisa dapatkan detilnya dengan kata kunci ''[[How to Create a Chromosome Map from Crossover Frequencies|https://www.google.com/search?q=How+to+Create+a+Chromosome+Map+from+Crossover+Frequencies&tbm=isch]]'':
+
+''<blockquote>
+* Langkah 1: Mulailah dengan gen yang jaraknya paling jauh terlebih dahulu: B dan C berjarak 45 unit peta dan akan ditempatkan berjauhan.
+
+```
+B ----------------------------- 45% ------------------------ C
+```
+
+* Langkah 2: Pecahkan seperti teka-teki, menggunakan pensil untuk menentukan posisi gen lainnya.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/102441992-f747ae80-4055-11eb-9bce-470d2c1a1ed5.jpg>|https://www.biologycorner.com/worksheets/genetic_maps.html]]
+
+* Langkah 3: Pengurangan akan diperlukan untuk menentukan jarak akhir antara setiap gen
+
+[[<img src=https://user-images.githubusercontent.com/36441664/102439863-a6ce5200-4051-11eb-9ac0-5d375aea9011.jpg>|https://www.biologycorner.com/worksheets/genetic_maps.html]]
+
+</blockquote>''
 
 Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]]'' di setel seperti berikut ini:
 
