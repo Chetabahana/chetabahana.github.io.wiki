@@ -75,6 +75,25 @@ Contoh [[konstruksi kromosom|https://www.cell.com/molecular-therapy-family/molec
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
 
+====Scope====
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14
+---+-----+-----
+ 2 | 16  | 17   Δ1
+---+-----+-----     } Δ3
+ 3 | 18  | 20   Δ2
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3
+---+-----+-----     } Δ7
+ 5 |{25} | 29   Δ4
+---+-----+-----
+15 |
+```
+
 # Proses '''[[Flowchart#Scope|1 ke 2]]''': 
 # Proses '''[[Flowchart#Bentuk|2 ke 3]]''': 
 # Proses '''[[Flowchart#Formasi|3 ke 4]]''': 
@@ -84,8 +103,6 @@ Contoh [[konstruksi kromosom|https://www.cell.com/molecular-therapy-family/molec
 # Proses '''[[Flowchart#Internal|7 ke 8]]''': 
 # Proses '''[[Flowchart#Interface|8 ke 9]]''': 
 # Proses '''[[Flowchart#Eksternal|9 ke 10]]''': 
-
-====Scope====
 
 ```json
 Scheme 13:9
@@ -117,23 +134,6 @@ Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]
 * 29 Blok pada '''Formasi-1729''' dipetakan via angka 30 sd 38 (9x), '''17 dan 27''' (2x), 51 sd 68 (18x)
 
 Pertanyaannya timbul ketika kita harus menentukan mana yang lebih dahulu kita lakukan. Nah kita simak lagi ke pola dari angka 57 tadi. 
-
-```json
-id: 57
-
----+-----+-----
- 1 | 1   |{15}  Δ14
----+-----+-----
- 2 | 16  | 17   Δ1
----+-----+-----     } Δ3
- 3 | 18  | 20   Δ2
----+-----+-----          } Δ 10
- 4 | 21  | 24   Δ3
----+-----+-----     } Δ7
- 5 |{25} | 29   Δ4
----+-----+-----
-15 |
-```
 
 Cari sana-sini ahirnya ketemu cara yang menurut saya logis untuk dilakukan. Anda bisa dapatkan detilnya dengan kata kunci ''[[How to Create a Chromosome Map from Crossover Frequencies|https://www.google.com/search?q=How+to+Create+a+Chromosome+Map+from+Crossover+Frequencies&tbm=isch]]'':
 
