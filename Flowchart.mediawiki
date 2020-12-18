@@ -316,6 +316,28 @@ Pada tabel di atas 14 ini muncul bersama dengan angka '''9, 17, 20, 21'''. Jadi 
 
 [[Flowchart#Faktor|<img src=https://user-images.githubusercontent.com/36441664/102606612-92757c80-4159-11eb-86c5-b7ad40e0e9bd.png>]]
 
+Ini ditunjukkan oleh [[interpolasi|https://id.wikipedia.org/wiki/Interpolasi_(matematika)]] angka [[Flowchart#sinergi|1771]]:
+
+```
+139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
+           |                        |
+           17 +                     43 = 17 + 43 = 60
+                     |    |    |
+                     11 + 19 + 18      = 11 + 19 + 18 = 48
+      |         |
+248 = 19 + 1 + 12 + 48 + 60 + 60 + 48
+248 = 19 + 1 + 12 + 2 x (48 + 60)
+248 = 19 + 1 + 12 + 48 + 168
+
+Permutations:
+12 and 18 are composite, 11,17,19 and 43 are primes
+11+12=23, 17+12=29, 19+18=37, 43+18=61 and 23, 29, 37, 61 are primes
+```
+
+Detilnya saya bahas [[Program#struktur|terpisah]] terkait fungsi ''[[28|duapuluhdelapan (28)]]'' bilangan² seperti [[Flowchart#sinergi|1771]] sehingga total ada '''''[[29|29 Faktor Replikasi]]''''':
+
+[[29#umum|<img src=https://user-images.githubusercontent.com/36441664/81078410-6681ef80-8f18-11ea-923b-0d10fdf937ac.jpg>]]
+
 ===Logics===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73700949-a3242c00-471a-11ea-92b0-2aef6fc8514a.png width=400>|https://www.w3resource.com/java-exercises/method/java-method-exercise-16.php]]
@@ -591,28 +613,6 @@ Karena angka itu saling berkaitan maka ketiga formasi ini seharusnya berhubungan
 ===Matriks===
 
 [[Sequence#hirarki|<img src=https://user-images.githubusercontent.com/36441664/76367716-7211c980-6360-11ea-9f36-728b57c9ca34.png width=400]]
-
-Ini ditunjukkan oleh [[interpolasi|https://id.wikipedia.org/wiki/Interpolasi_(matematika)]] angka [[Flowchart#sinergi|1771]]:
-
-```
-139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
-           |                        |
-           17 +                     43 = 17 + 43 = 60
-                     |    |    |
-                     11 + 19 + 18      = 11 + 19 + 18 = 48
-      |         |
-248 = 19 + 1 + 12 + 48 + 60 + 60 + 48
-248 = 19 + 1 + 12 + 2 x (48 + 60)
-248 = 19 + 1 + 12 + 48 + 168
-
-Permutations:
-12 and 18 are composite, 11,17,19 and 43 are primes
-11+12=23, 17+12=29, 19+18=37, 43+18=61 and 23, 29, 37, 61 are primes
-```
-
-Detilnya saya bahas [[Program#struktur|terpisah]] terkait fungsi ''[[28|duapuluhdelapan (28)]]'' bilangan² seperti [[Flowchart#sinergi|1771]] sehingga total ada '''''[[29|29 Faktor Replikasi]]''''':
-
-[[29#umum|<img src=https://user-images.githubusercontent.com/36441664/81078410-6681ef80-8f18-11ea-923b-0d10fdf937ac.jpg>]]
 
 ====Turunan====
 [[https://user-images.githubusercontent.com/36441664/77237821-f46e7900-6bfd-11ea-92a5-477e3920f35f.jpg]]
