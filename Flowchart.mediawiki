@@ -350,26 +350,28 @@ Daftar Isi
 
 ==Struktur==
 
+; 3. Vektor Kedua (12x): Format (18Δ,29Δ) via angka '''39 sd 50'''
+
 ```json
 
 Chetabahana Project
 
-{1}: Site « (1) 7
-{2}: Main « (2) 9
-{3}: Project « (3) 7
-{4}: Pratinjau « (4) 9
-{5}: Pola Dasar « (5) 6
-{6}: Bagan Kerja « (6) 7
-{7}: Field Tutorial « (7) 8
-{8}: Cloud Site API « (8) 8
-{9}: Google Ads API « (9) 5
-{10}: Cloud Tasks API « (10) 8
-{11}: Google Trends API « (11) 8
-{12}: Basis Implementasi « (12) 3
+1: Site
+2: Main
+3: Project
+4: Pratinjau
+5: Pola Dasar
+6: Bagan Kerja
+7: Field Tutorial
+8: Cloud Site API
+9: Google Ads API
+10: Cloud Tasks API
+11: Google Trends API
+12: Basis Implementasi
 
 Daftar Isi
 
-{13}: Beranda « (13) 3
+13: Beranda
 14: Dunia Internet
     18: Situs Online
     19: Project Online
@@ -390,21 +392,21 @@ Daftar Isi
         37: API v3
         38: API v4
     25: Optimasi
-        39: Form
-        40: Plugin
-        41: Redirect
-        42: Sub Modul
-        43: Situs GitHub
+        {39}: Form « (18) 1:2
+        {40}: Plugin « (19) 2:3
+        {41}: Redirect « (20) 3:7
+        {42}: Sub Modul « (21) 4:10
+        {43}: Situs GitHub « (22) 5:11
     26: Collections
-        44: Jekyll/Liquid
-        45: Size
-        46: Hooks
-        47: Big Size
-        48: Interface
-        49: Branching
-        50: Application
-{17}: Package « (14) 10
-    {27}: Bagan « (13+14) 8
+        {44}: Jekyll/Liquid « (23) 6:12
+        {45}: Size « (24) 7:13
+        {46}: Hooks « (25) 8:14
+        {47}: Big Size « (26) 9:15
+        {48}: Interface « (27) 10:19
+        {49}: Branching « (28) 11:20
+        {50}: Application « (29) 12:26
+17: Package
+    27: Bagan
         51: Attribute
         52: Artifacts
         53: Method
@@ -418,7 +420,7 @@ Daftar Isi
         60: Channel
         61: Route
         62: Tree
-   29: Mapping
+    29: Mapping
         63: Sizing
         64: Sorting
         65: Listener
@@ -427,8 +429,7 @@ Daftar Isi
         68:Directions
 ```
 
-; 3. Silang (2x): Format (10,11) di angka '''17 dan 27''' via angka '''1 sd 12'''
-<blockquote>'''Kloning tipe penyisipan (c)''': Vektor melingkar yang berisi situs loxP dan gen yang diinginkan dapat diklon menjadi HAC di indung telur hamster Cina (CHO) (hprt - / -) sel oleh penyisipan gen yang dimediasi Cre-loxP dengan rekonstitusi gen HPRT</blockquote>
+<blockquote>'''Kloning tipe translokasi (d)''': Contoh dari metode ini adalah kloning distrofin manusia pada lengan-p kromosom X manusia. Manipulasi kromosom dilakukan dalam sel DT40 yang mahir rekombinasi homolog. Untuk mengkloning gen distrofin manusia ke dalam vektor 21HAC2, situs loxP ditargetkan ke lokus proksimal dari gen distrofin pada kromosom X manusia. Gen ekstra distal dari gen distrofin dihapus oleh pemotongan kromosom terkait telomer. Fragmen kromosom X manusia yang dimodifikasi ditransfer ke hibrida CHO yang mengandung 21HAC2, termasuk situs loxP dengan transfer kromosom bermediasi mikro (MMCT). Gen distrofin berukuran besar (2,4 Mb) dapat diklon ke dalam vektor 21HAC2 dalam sel CHO menggunakan translokasi kromosom yang dimediasi Cre-loxP (disebut sebagai DYS-HAC).</blockquote>
 
 ===Sinergi===
 
@@ -617,27 +618,28 @@ Karena angka itu saling berkaitan maka ketiga formasi ini seharusnya berhubungan
 
 ==Interaksi==
 
-; 4. Vektor Kedua (12x): Format (18Δ,29Δ) via angka '''39 sd 50'''
+; 4. Silang (2x): Format (10,11) di angka '''17 dan 27''' via angka '''1 sd 12'''
+
 ```json
 
 Chetabahana Project
 
-1: Site
-2: Main
-3: Project
-4: Pratinjau
-5: Pola Dasar
-6: Bagan Kerja
-7: Field Tutorial
-8: Cloud Site API
-9: Google Ads API
-10: Cloud Tasks API
-11: Google Trends API
-12: Basis Implementasi
+{1}: Site « (1) 7
+{2}: Main « (2) 9
+{3}: Project « (3) 7
+{4}: Pratinjau « (4) 9
+{5}: Pola Dasar « (5) 6
+{6}: Bagan Kerja « (6) 7
+{7}: Field Tutorial « (7) 8
+{8}: Cloud Site API « (8) 8
+{9}: Google Ads API « (9) 5
+{10}: Cloud Tasks API « (10) 8
+{11}: Google Trends API « (11) 8
+{12}: Basis Implementasi « (12) 3
 
 Daftar Isi
 
-13: Beranda
+{13}: Beranda « (13) 3
 14: Dunia Internet
     18: Situs Online
     19: Project Online
@@ -658,21 +660,21 @@ Daftar Isi
         37: API v3
         38: API v4
     25: Optimasi
-        {39}: Form « (18) 1:2
-        {40}: Plugin « (19) 2:3
-        {41}: Redirect « (20) 3:7
-        {42}: Sub Modul « (21) 4:10
-        {43}: Situs GitHub « (22) 5:11
+        39: Form
+        40: Plugin
+        41: Redirect
+        42: Sub Modul
+        43: Situs GitHub
     26: Collections
-        {44}: Jekyll/Liquid « (23) 6:12
-        {45}: Size « (24) 7:13
-        {46}: Hooks « (25) 8:14
-        {47}: Big Size « (26) 9:15
-        {48}: Interface « (27) 10:19
-        {49}: Branching « (28) 11:20
-        {50}: Application « (29) 12:26
-17: Package
-    27: Bagan
+        44: Jekyll/Liquid
+        45: Size
+        46: Hooks
+        47: Big Size
+        48: Interface
+        49: Branching
+        50: Application
+{17}: Package « (14) 10
+    {27}: Bagan « (13+14) 8
         51: Attribute
         52: Artifacts
         53: Method
@@ -686,7 +688,7 @@ Daftar Isi
         60: Channel
         61: Route
         62: Tree
-    29: Mapping
+   29: Mapping
         63: Sizing
         64: Sorting
         65: Listener
@@ -695,7 +697,7 @@ Daftar Isi
         68:Directions
 ```
 
-<blockquote>'''Kloning tipe translokasi (d)''': Contoh dari metode ini adalah kloning distrofin manusia pada lengan-p kromosom X manusia. Manipulasi kromosom dilakukan dalam sel DT40 yang mahir rekombinasi homolog. Untuk mengkloning gen distrofin manusia ke dalam vektor 21HAC2, situs loxP ditargetkan ke lokus proksimal dari gen distrofin pada kromosom X manusia. Gen ekstra distal dari gen distrofin dihapus oleh pemotongan kromosom terkait telomer. Fragmen kromosom X manusia yang dimodifikasi ditransfer ke hibrida CHO yang mengandung 21HAC2, termasuk situs loxP dengan transfer kromosom bermediasi mikro (MMCT). Gen distrofin berukuran besar (2,4 Mb) dapat diklon ke dalam vektor 21HAC2 dalam sel CHO menggunakan translokasi kromosom yang dimediasi Cre-loxP (disebut sebagai DYS-HAC).</blockquote>
+<blockquote>'''Kloning tipe penyisipan (c)''': Vektor melingkar yang berisi situs loxP dan gen yang diinginkan dapat diklon menjadi HAC di indung telur hamster Cina (CHO) (hprt - / -) sel oleh penyisipan gen yang dimediasi Cre-loxP dengan rekonstitusi gen HPRT</blockquote>
 
 ===Formasi===
 
