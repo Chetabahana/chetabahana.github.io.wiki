@@ -29,6 +29,10 @@ __TOC__
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422572-edf94a80-a453-11ea-95bf-30dd9a6f439d.jpeg>|https://github.com/chetabahana/flowchart/wiki]]
 
+Dalam project ini digunakan untuk analisa [[Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[Diagram#object|Object]]'' yang merupakan perwujudan ''[[Diagram#class|Class]]'' via ''[[Diagram#metode-oops|Metode OOP]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg width=800>|https://github.com/MarketLeader/Cloud-Tasks-API/wiki]]
+
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/flowchart]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/flowchart/wiki]] terkait.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/flowchart/wiki]]
@@ -38,71 +42,6 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Demo: [[Test Page|https://chetabahana.github.io/flowchart]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
 
 ===Model===
-Dalam project ini digunakan untuk analisa [[Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[Diagram#object|Object]]'' yang merupakan perwujudan ''[[Diagram#class|Class]]'' via ''[[Diagram#metode-oops|Metode OOP]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg width=800>|https://github.com/MarketLeader/Cloud-Tasks-API/wiki]]
-
-====Scope====
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (13,19)
-                         |--------------- 139 --------------|
-                         |--- 36---|-12-|----- 48 -----|-43-|
-                         |  1    2    3    4    5    6    7
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5'|  7'| 11'| 13'| 17'| 19 | 17 |{12}| 11 | 19 |{18}|    |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|---------36'-------|---36'---|                     └─>18+5²=11+7+5²=43
-   |                                                      ^
-   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
-
-
-|---------|---------|---------|---------|---------|---------|
-
-
-                         |  1    2    3    4    5    6    7
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  - |  - |  - |  - |  - | 19 | 17 |{12}| 11 | 19 |{18}| 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-                         |----- 48 -----|----- 48 -----| 43 |
-                         |---- 40+8 ----|---- 40+8 ----|35+8|
-                         |--- 6x(5+3)---|--- 6x(5+3)---|6+6+6+5+5+5+5+5
-                         |-- 5' to 3' --|-- 5' to 3' --|3'5'|
-                         |-- Base Zone -|- Mirror Zone |Fork|--> System
-                         |-- Base Replication Pairs ---| ΔΔ |
-
-Permutation:
-139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
-139 = (19,17,12) + (11,19,18) + 43
-139 = (17,12) + (11,19,18) + (43+19)
-139 = (29 + 48 + 62 + 29) - 29
-139 = (77 + 29 + 62) - 29
-139 = (102 + 66) - 29
-139 = 168 - 29
-```
-
-====Extend====
-
-Sesuai ''[[Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Sequence akan diproses berdasarkan [[Diagram#abstraction|Konsep Abstraction]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71574482-71b4b100-2b1b-11ea-857e-28ecc51f4171.png>|http://www.sts.rpi.edu/public_html/lynchm2/Courses/WDB-common/ThreePillars/OOP-5.html]]
-
-Berikutnya kita akan mulai lakukan proses ini pada formasi dari sistem yaitu ''[[Program#bagan|formasi-1729]]''.
-
-===Bentuk===
-
-====Simetri====
-
-====Typical====
-
-===Formasi===
-
-====Layout====
-
-====Standar====
-
-==Metode==
 
 ```json
 id: 57
@@ -604,8 +543,69 @@ Disini formasi bilateral ada di angka '''30 ke 60''' yang bergabung dengan angka
 
 Skema inilah yang saya maksud dengan '''[[111+3|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]''' yang diproses via prima kembar ''11 dan 13'' dimana output di angka ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' merupakan formasi dasar dari projek ini yaitu '''''[[Mapping#Penelusuran|Formasi-1729]]'''''.
 
+====Scope====
+
+====Extend====
+
+===Bentuk===
+
+====Simetri====
+
+====Typical====
+
+===Formasi===
+
+====Layout====
+
+====Standar====
+
+==Metode==
+
 ====Faktor====
 
+```json
+True Prime Pairs:
+(5,7), (11,13), (13,19)
+                         |--------------- 139 --------------|
+                         |--- 36---|-12-|----- 48 -----|-43-|
+                         |  1    2    3    4    5    6    7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5'|  7'| 11'| 13'| 17'| 19 | 17 |{12}| 11 | 19 |{18}|    |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------36'-------|---36'---|                     └─>18+5²=11+7+5²=43
+   |                                                      ^
+   └─ ─ ─ ─ ─ ─ ─ ─ ── ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─ ─  ─┘
+
+
+|---------|---------|---------|---------|---------|---------|
+
+
+                         |  1    2    3    4    5    6    7
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  - |  - |  - |  - |  - | 19 | 17 |{12}| 11 | 19 |{18}| 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+                         |----- 48 -----|----- 48 -----| 43 |
+                         |---- 40+8 ----|---- 40+8 ----|35+8|
+                         |--- 6x(5+3)---|--- 6x(5+3)---|6+6+6+5+5+5+5+5
+                         |-- 5' to 3' --|-- 5' to 3' --|3'5'|
+                         |-- Base Zone -|- Mirror Zone |Fork|--> System
+                         |-- Base Replication Pairs ---| ΔΔ |
+
+Permutation:
+139 = 19 + 17 + 12 + 11 + 19 + 18 + 43
+139 = (19,17,12) + (11,19,18) + 43
+139 = (17,12) + (11,19,18) + (43+19)
+139 = (29 + 48 + 62 + 29) - 29
+139 = (77 + 29 + 62) - 29
+139 = (102 + 66) - 29
+139 = 168 - 29
+```
+
+Sesuai ''[[Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|delegasi]] dan [[Sequence#instantiate|Interaksi]] dari Diagram Sequence akan diproses berdasarkan [[Diagram#abstraction|Konsep Abstraction]]
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71574482-71b4b100-2b1b-11ea-857e-28ecc51f4171.png>|http://www.sts.rpi.edu/public_html/lynchm2/Courses/WDB-common/ThreePillars/OOP-5.html]]
+
+Berikutnya kita akan mulai lakukan proses ini pada formasi dari sistem yaitu ''[[Program#bagan|formasi-1729]]''.
 
 ====Similar====
 [[https://user-images.githubusercontent.com/36441664/72429611-f6155e00-37c2-11ea-8f63-42ed1db1370f.jpg]]
