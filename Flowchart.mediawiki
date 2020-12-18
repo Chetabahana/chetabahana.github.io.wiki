@@ -1023,14 +1023,6 @@ Dari teori ''DNA'' maka fenomena yang paling cocok dengan uraian di atas adalah 
 <tr><td>[[<img src=https://user-images.githubusercontent.com/36441664/75581426-0431ec00-5a9c-11ea-8708-82e1ff2624c6.png width=300>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]</td><td>[[<img src=https://user-images.githubusercontent.com/36441664/75581511-36434e00-5a9c-11ea-8adf-522cb9568c4f.png width=300>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]</td></tr>
 </table>
 
-Untuk mendapatkan kombinasi ulang maka kita lakukan pemecahan dan penyatuan kembali seperti peta ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' berikut ini:
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
-
-''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali '''''[[2|dua (2) kromosom]]''''' (M dan F) untuk menghasilkan '''''[[2|dua (2) kromosom]]''''' yang disusun ulang (C1 dan C2).
-
-[[Program#matriks|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
-
 ```
 Twin Primes:
 P(5, 7), (11, 13), (17, 19)
@@ -1083,6 +1075,8 @@ Keistimewaan angka 139 menurut [[wikipedia|https://en.m.wikipedia.org/wiki/139_(
 
 ====Identifikasi====
 
+Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] dari Diagram Flowchart berikut dengan [[Flowchart#instantiation|instantiation]] dan [[Flowchart#implementasi|implementasinya]]. 
+
 ```json
 
 id: 43
@@ -1107,8 +1101,6 @@ id: 43
  9 | 81  | 89
 ---+-----+-----
 ```
-
-Pada bagian ini kita akan bahas tentang detil [[Flowchart#pewarisan|pewarisan]] dari Diagram Flowchart berikut dengan [[Flowchart#instantiation|instantiation]] dan [[Flowchart#implementasi|implementasinya]]. 
 
 ```
 Twin Primes: 
@@ -1334,10 +1326,17 @@ Permutations:
 119 + 217 + 312 + 411 + 519 + 618 + 743 = 2939 = 29 & 39
 ```
 
+Untuk mendapatkan kombinasi ulang maka kita lakukan pemecahan dan penyatuan kembali seperti peta ''[[Rekombinasi DNA|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]'' berikut ini:
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/74346136-b18cda80-4de1-11ea-8da0-8d2bcd831717.png width=400>|https://en.wikipedia.org/wiki/DNA#Genetic_recombination]]
+
+''Rekombinasi'' melibatkan pemecahan dan penyatuan kembali '''''[[2|dua (2) kromosom]]''''' (M dan F) untuk menghasilkan '''''[[2|dua (2) kromosom]]''''' yang disusun ulang (C1 dan C2).
+
+[[Program#matriks|<img src=https://user-images.githubusercontent.com/36441664/74215243-0261dd80-4cd3-11ea-83f3-280bdc27e407.png>]]
+
 Disini formasi bilateral ada di angka '''30 ke 60''' yang bergabung dengan angka 9 menjadi 69 objek karenanya proses kita alihkan ke angka dua (2) pada bagan berikutnya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
-
 
 Skema inilah yang saya maksud dengan '''[[111+3|https://github.com/chetabahana/chetabahana.github.io/wiki#Metode]]''' yang diproses via prima kembar ''11 dan 13'' dimana output di angka ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' merupakan formasi dasar dari projek ini yaitu '''''[[Mapping#Penelusuran|Formasi-1729]]'''''.
 
