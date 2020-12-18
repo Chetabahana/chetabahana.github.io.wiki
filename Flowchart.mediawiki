@@ -43,23 +43,6 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 
 ===Model===
 
-```json
-id: 57
-
----+-----+-----
- 1 | 1   | 15   Δ14 --------------» {79}
----+-----+-----
- 2 | 16  |{17}  Δ1 ---------------»  80
----+-----+-----     } Δ3
- 3 | {18}|{20}  Δ2 ---------------»  81 > β(81) = β(57) = {4}
----+-----+-----          } Δ 10
- 4 | {21}| 24   Δ3 ---------------»  82
----+-----+-----     } Δ7
- 5 | 25  |{29}  Δ4 ---------------» {83}
----+-----+-----
-15 |
-```
-
 [[<img src=https://user-images.githubusercontent.com/36441664/102125306-12f75d00-3e7c-11eb-8bee-92a617e374bd.png width=700>|https://www.genome.gov/sites/default/files/tg/en/illustration/duplication.jpg]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/102438253-805ae780-404e-11eb-94bf-4afb9a3151fd.jpg>|https://user-images.githubusercontent.com/36441664/102438253-805ae780-404e-11eb-94bf-4afb9a3151fd.jpg]]
@@ -77,19 +60,20 @@ Contoh [[konstruksi kromosom|https://www.cell.com/molecular-therapy-family/molec
 
 ====Scope====
 
+
 ```json
 id: 57
 
 ---+-----+-----
- 1 | 1   |{15}  Δ14
+ 1 | 1   | 15   Δ14 --------------» {79}
 ---+-----+-----
- 2 | 16  | 17   Δ1
+ 2 | 16  |{17}  Δ1 ---------------»  80
 ---+-----+-----     } Δ3
- 3 | 18  | 20   Δ2
+ 3 | {18}|{20}  Δ2 ---------------»  81 > β(81) = β(57) = {4}
 ---+-----+-----          } Δ 10
- 4 | 21  | 24   Δ3
+ 4 | {21}| 24   Δ3 ---------------»  82
 ---+-----+-----     } Δ7
- 5 |{25} | 29   Δ4
+ 5 | 25  |{29}  Δ4 ---------------» {83}
 ---+-----+-----
 15 |
 ```
