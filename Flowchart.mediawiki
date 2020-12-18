@@ -70,21 +70,21 @@ Korelasi ke bagan secara vertikal terbagi ''[[5#Pola|lima (5)]]'' dimana angka '
 
 Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita bagi berdasarkan arah panah yang masuk ke partisi yang bersangkutan maka semuanya akan ada ''[[12#Pola|duabelas (12)]]'':
 
-; Partisi-1 
+; [[Flowchart#Bentuk|Partisi-1]]
 # Proses '''[[Flowchart#Scope|1 ke 2]]''': 
-; Partisi-2
+; [[Flowchart#Formasi|Partisi-2]]
 # Proses '''[[Flowchart#Bentuk|2 ke 3]]''': 
 # Proses 8 ke 3: 83 via 38
-; Partisi-3
+; [[Flowchart#Metode|Partisi-3]]
 # Proses '''[[Flowchart#Formasi|3 ke 4]]''': 
 # Proses 4 ke 8
 # 7 ke 8
-; Partisi-4
+; [[Flowchart#Interaksi|Partisi-4]]
 # Proses '''[[Flowchart#Logics|4 ke 5]]''': 
 # Proses '''[[Flowchart#Sinergi|5 ke 6]]''': 
 # Proses '''[[Flowchart#Matriks|6 ke 7]]''': 
 # Proses '''[[Flowchart#Internal|7 ke 5]]''': 
-; Partisi-5
+; [[Flowchart#Eksternal|Partisi-5]]
 # Proses 6 ke 9
 # Proses '''[[Flowchart#Eksternal|9 ke 10]]''': 
 
@@ -556,13 +556,13 @@ Contoh [[konstruksi kromosom|https://www.cell.com/molecular-therapy-family/molec
 * '''Transfer HAC ke sel penerima (e)''': HAC dengan gen yang diinginkan dapat ditransfer ke sel penerima yang diinginkan melalui MMCT.
 </blockquote>''
 
-====Simetri====
+====Layout====
 
 ====Typical====
 
 ===Formasi===
 
-====Layout====
+====Simetri====
 
 ====Standar====
 
@@ -614,6 +614,7 @@ Sesuai ''[[Diagram#piramida|prinsip dasar piramida]]'' maka [[Sequence#delegasi|
 [[<img src=https://user-images.githubusercontent.com/36441664/71574482-71b4b100-2b1b-11ea-857e-28ecc51f4171.png>|http://www.sts.rpi.edu/public_html/lynchm2/Courses/WDB-common/ThreePillars/OOP-5.html]]
 
 ====Similar====
+
 [[https://user-images.githubusercontent.com/36441664/72429611-f6155e00-37c2-11ea-8f63-42ed1db1370f.jpg]]
 
 ===Sinergi===
@@ -658,7 +659,7 @@ Detilnya saya bahas [[Program#struktur|terpisah]] terkait fungsi ''[[28|duapuluh
 
 [[https://user-images.githubusercontent.com/36441664/80139906-66592a00-85d1-11ea-8b22-323536366108.jpg]]
 
-====Modulus====
+====Proporsi====
 
 
 ===Matriks===
@@ -750,7 +751,7 @@ Karena angka itu saling berkaitan maka ketiga formasi ini seharusnya berhubungan
 ```
 [[https://user-images.githubusercontent.com/36441664/84499161-33cbd380-acdc-11ea-94d1-34bf1c6cdb83.jpg]]
 
-====Proporsi====
+====Modulus====
 
 [[https://user-images.githubusercontent.com/36441664/83051831-b6b42380-a078-11ea-9592-d40dca9ca9f5.png]]
 
