@@ -651,6 +651,93 @@ Karena angka itu saling berkaitan maka ketiga formasi ini seharusnya berhubungan
 
 ====Dimensi====
 
+[[Sequence|<img src=https://user-images.githubusercontent.com/36441664/83051856-c0d62200-a078-11ea-84f2-e0d7ce1cb3ac.jpg width=300>]]
+
+```
+                                            |
+                                            |
+                Internal                    |			Eksternal
+                                            |
+                                            |
+```
+```
+                             |                            |
+                             |                            |
+          Eksternal          |          Internal          |          Eksternal
+                             |                            |
+                             |                            |
+
+```
+
+[[Size|<img src=https://user-images.githubusercontent.com/36441664/83331773-59abae00-a2c2-11ea-94e5-ae9035e4f2ff.jpg width=400>]]
+
+```
+                             |                            |
+                             |                            |
+            Input    ------->|          Internal          |------->   Output
+                             |                            |
+                             |                            |
+```
+```
+              |              |              |             |              |
+     Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output
+              |              |              |             |              |
+```
+
+[[Diagram|<img src=https://user-images.githubusercontent.com/36441664/83051849-be73c800-a078-11ea-810a-9cce70523a73.jpeg>]]
+
+```
+              |              |              |             |              |
+        1     |       2      |       3      |       4     |       5      |      6
+              |              |              |             |              |
+     Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output
+              |              |              |             |              |
+
+```
+```
+              |              |              |             |              |
+        7     |       2      |       3      |       4     |       5      |      6
+              |              |              |             |              |
+  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
+              |              |              |             |              |
+```
+
+```
+              |              |              |             |              |
+        7     |       2      |       3      |       4     |       5      |      6
+              |              |              |             |              |
+  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
+              |              |              |             |              |
+              |            <-|--            |           <-|--            |
+              |              |              |             |              |
+```
+```
+              |              |              |             |              |
+        7     |       2      |       3      |       4     |       5      |      6
+              |              |              |             |              |
+     Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output
+              |              |              |             |              |
+              |           Method-1       Method-2      Method-3          |
+              |              |              |             |              |
+              |            <-|--         Method-4       <-|--            |
+              |              |              |             |              |
+```
+```
+              |              |              |             |              |
+        7     |       2      |       3      |       4     |       5      |      6
+              |              |              |             |              |
+  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
+              |              |              |             |              |
+           Method-6       Method-1       Method-2      Method-3       Method-5
+              |              |              |             |              |
+              |            <-|--         Method-4       <-|--            |
+              |              |              |             |              |
+              |              9              |             8              |
+              |              |              |             |              |
+```
+
+Detilnya saya bahas [[terpisah|https://github.com/MarketLeader/marketleader.github.io/wiki/Cara-Kerja]] dimana kita akan perlu tentukan alat bantu berupa [[bagan]] dan [[diagram]] guna [[mapping|pemetaan]] setiap proses.
+
 ====Modulus====
 
 ==Interaksi==
@@ -743,93 +830,6 @@ Daftar Isi
 ===Formasi===
 
 ====Kategori====
-
-[[Sequence|<img src=https://user-images.githubusercontent.com/36441664/83051856-c0d62200-a078-11ea-84f2-e0d7ce1cb3ac.jpg width=300>]]
-
-```
-                                            |
-                                            |
-                Internal                    |			Eksternal
-                                            |
-                                            |
-```
-```
-                             |                            |
-                             |                            |
-          Eksternal          |          Internal          |          Eksternal
-                             |                            |
-                             |                            |
-
-```
-
-[[Size|<img src=https://user-images.githubusercontent.com/36441664/83331773-59abae00-a2c2-11ea-94e5-ae9035e4f2ff.jpg width=400>]]
-
-```
-                             |                            |
-                             |                            |
-            Input    ------->|          Internal          |------->   Output
-                             |                            |
-                             |                            |
-```
-```
-              |              |              |             |              |
-     Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output
-              |              |              |             |              |
-```
-
-[[Diagram|<img src=https://user-images.githubusercontent.com/36441664/83051849-be73c800-a078-11ea-810a-9cce70523a73.jpeg>]]
-
-```
-              |              |              |             |              |
-        1     |       2      |       3      |       4     |       5      |      6
-              |              |              |             |              |
-     Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output
-              |              |              |             |              |
-
-```
-```
-              |              |              |             |              |
-        7     |       2      |       3      |       4     |       5      |      6
-              |              |              |             |              |
-  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
-              |              |              |             |              |
-```
-
-```
-              |              |              |             |              |
-        7     |       2      |       3      |       4     |       5      |      6
-              |              |              |             |              |
-  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
-              |              |              |             |              |
-              |            <-|--            |           <-|--            |
-              |              |              |             |              |
-```
-```
-              |              |              |             |              |
-        7     |       2      |       3      |       4     |       5      |      6
-              |              |              |             |              |
-     Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output
-              |              |              |             |              |
-              |           Method-1       Method-2      Method-3          |
-              |              |              |             |              |
-              |            <-|--         Method-4       <-|--            |
-              |              |              |             |              |
-```
-```
-              |              |              |             |              |
-        7     |       2      |       3      |       4     |       5      |      6
-              |              |              |             |              |
-  -> Input  --|-> f(Input) --|->   Data   --|-> f(Data) --|->  Result  --|->  Output ->
-              |              |              |             |              |
-           Method-6       Method-1       Method-2      Method-3       Method-5
-              |              |              |             |              |
-              |            <-|--         Method-4       <-|--            |
-              |              |              |             |              |
-              |              9              |             8              |
-              |              |              |             |              |
-```
-
-Detilnya saya bahas [[terpisah|https://github.com/MarketLeader/marketleader.github.io/wiki/Cara-Kerja]] dimana kita akan perlu tentukan alat bantu berupa [[bagan]] dan [[diagram]] guna [[mapping|pemetaan]] setiap proses.
 
 ====Delegasi====
 ===Sistemik===
