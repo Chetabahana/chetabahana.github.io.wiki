@@ -258,21 +258,6 @@ Base-7
 111={57}
 ```
 
-Penjumlahan 12 angka akan menghasilkan repdigit juga tepat di angka tujuh (7) yaitu 11x7 atau ''77''. Dengan demikian skema 111 objek pada angka 12 akan menjadi basis 114 angka dasar.
-
-; 114 = 111+3 = Φ(11,13)
-
-```json
-  #5  |   |------- 5® --------|----------- 6® -----------|
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |{77}
-------+---+---+---+---+---+---+---+---+---+----+----+----+----
- blok | 7 | 9 |{7}| 9 | 6 | 7 | 8 | 8 | 5 |  8 |  8 |  3 | 78
-------+---+---+---+---+---+---+---+---+---+----+----+----+
-        Δ   Δ                                          Δ
-       Φ17 Φ29.                                    111 object          
-```
-
 Maka angka 57 akan memulai proses di angka 13 dengan pola dari bagan flowchart yang sudah kita bahas yaitu dengan format (4,10) via angka '''1 sd 12''' ke angka '''17 dan 27'''.
 
 ; (17 - 13) + (27 - 17) = 4 + 10 = 14
@@ -352,6 +337,21 @@ Daftar Isi
         66: Looping
         67: Capturing
         68:Directions
+```
+
+Penjumlahan 12 angka akan menghasilkan repdigit juga tepat di angka tujuh (7) yaitu 11x7 atau '''77'''. Dengan demikian skema 111 objek pada angka 12 akan menjadi basis 114 angka dasar.
+
+; 114 = 111+3 = Φ(11,13)
+
+```json
+  #5  |   |------- 5® --------|----------- 6® -----------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |{77}
+------+---+---+---+---+---+---+---+---+---+----+----+----+----
+ blok | 7 | 9 |{7}| 9 | 6 | 7 | 8 | 8 | 5 |  8 |  8 |  3 | 78
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+        Δ   Δ                                          Δ
+       Φ17 Φ29.                                    111 object          
 ```
 
 Fragmen yang bertumpu di angka 14 ini juga muncul pada ''[[57#Umum|Struktur Atom]]''. Namun dalam rangka untuk mendapatkan perbandingan maka disini saya ambil rujukannya dari ''[[Program#Diagram|Sistem DNA]]''.
