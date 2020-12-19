@@ -241,21 +241,22 @@ Angka duabelas (12) ini merefleksi gabungan angka 5 dan 7 dari pola angka 57. Si
 Formasi '''[[Flowchart#Model|1 ke 14]]''' mengambil 111 objek ini di angka '''tiga (3)''' yang bloknya '''tujuh (7)'''. Maka akan ada angka yang dipanggil via ''[[repdigit 7(111)|https://en.wikipedia.org/wiki/57_(number)]]'' yang tak lain adalah sang '''[[Flowchart#Model|limapuluh tujuh (57)]]'''.
 
 ```json
-Base-7
-======
-1
-2
-3
-4
-5
-6
-10=7
-20=14
-50=35
-60=42
-100=48
-110=56
-111={57}
+Base
+7   | 10
+====+====
+1   |  1
+2   |  2
+3   |  3
+4   |  4
+5   |  5
+6   |  6
+10  |  7
+20  |  14
+50  |  35
+60  |  42
+100 |  48
+110 |  56
+111 | {57}
 ```
 
 Maka angka 57 akan memulai proses di angka 13 dengan pola dari bagan flowchart yang sudah kita bahas yaitu dengan format (4,10) via angka '''1 sd 12''' ke angka '''17 dan 27'''.
