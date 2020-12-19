@@ -74,19 +74,19 @@ Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita ba
 
 ; [[Flowchart#Bentuk|Partisi-1]] (id: 79): pola angka 4 ke β(10/10) = 1
 # Proses '''[[Flowchart#Similar|1 ke 2]]''': dimulai angka ''1 sd 12'' berujung '''13 ke 17''' dan '''17 ke 27''' via format (4,10)
-; [[Flowchart#Logics|Partisi-2]] (id: 80): pola angka 1 ke β(1+4) = 5
+; [[Flowchart#Logics|Partisi-2]] (id: 80): pola β(17-12) = 5
 # Proses '''[[Flowchart#Layout|2 ke 3]]''': 
 # Proses '''[[Flowchart#Typical|8 ke 3]]''': 83 via 38
-; [[Flowchart#Struktur|Partisi-3]] (id: 81): pola angka β(4) = 4
+; [[Flowchart#Struktur|Partisi-3]] (id: 81): pola β(9-5) = 4
 # Proses '''[[Flowchart#Sinergi|3 ke 4]]''': 
 # Proses '''[[Flowchart#Matriks|4 ke 8]]''':
 # Proses '''[[Flowchart#Intrrnal|7 ke 8]]'''
-; [[Flowchart#Interaksi|Partisi-4]] (id:82): pola angka 10 ke β(14) = 50
+; [[Flowchart#Interaksi|Partisi-4]] (id:82): pola β(4+10) = 50
 # Proses '''[[Flowchart#Kategori|4 ke 5]]''': 
 # Proses '''[[Flowchart#Delegasi|5 ke 6]]''': 
 # Proses '''[[Flowchart#Interface|6 ke 7]]''': 
 # Proses '''[[Flowchart#Formulasi|7 ke 5]]''': 
-; [[Flowchart#Eksternal|Partisi-5]] (id:83): pola angka 50 ke β(10/10) = 1
+; [[Flowchart#Eksternal|Partisi-5]] (id:83): pola β(50/50) = 1
 # Proses '''[[Flowchart#Parameter|6 ke 9]]''':
 # Proses '''[[Flowchart#Indikasi|9 ke 10]]''': 
 
