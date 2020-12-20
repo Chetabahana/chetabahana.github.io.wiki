@@ -76,10 +76,10 @@ Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita ba
 # Proses '''[[Flowchart#Matriks|4 ke 8]]''': Extend Blok '''19''' ke (25,26) via 16.
 # Proses '''[[Flowchart#Internal|7 ke 8]]''': Extenf Blok '''20''' ke (25,26,27,28,29) via 17.
 ; [[Flowchart#Interaksi|Partisi-4]] (id:82):
-# Proses '''[[Flowchart#Kategori|4 ke 5]]''': Extend Blok '''21''' ke (30,31)
-# Proses '''[[Flowchart#Delegasi|5 ke 6]]''': Extend Blok '''22''' ke (32,33)
-# Proses '''[[Flowchart#Interface|6 ke 7]]''': Extend Blok '''23''' ke (34,35)
-# Proses '''[[Flowchart#Formulasi|7 ke 5]]''': Extend Blok '''24''' ke (36,37,38)
+# Proses '''[[Flowchart#Kategori|4 ke 5]]''': Duplikasi Blok '''21''' ke (30,31)
+# Proses '''[[Flowchart#Delegasi|5 ke 6]]''': Duplikasi Blok '''22''' ke (32,33)
+# Proses '''[[Flowchart#Interface|6 ke 7]]''': Duplikasi Blok '''23''' ke (34,35)
+# Proses '''[[Flowchart#Formulasi|7 ke 5]]''': Duplikasi Blok '''24''' ke (36,37,38)
 ; [[Flowchart#Eksternal|Partisi-5]] (id:83):
 # Proses '''[[Flowchart#Parameter|6 ke 9]]''': Translokasi Blok 16 ke (39,40,41,42,43) via '''(25,26)'''
 # Proses '''[[Flowchart#Identifikasi|9 ke 10]]''': Translokasi Blok 17 ke (44,45,46,47,48,49,50) via '''(27,29)'''
