@@ -29,10 +29,6 @@ __TOC__
 
 [[<img src=https://user-images.githubusercontent.com/36441664/83422572-edf94a80-a453-11ea-95bf-30dd9a6f439d.jpeg>|https://github.com/chetabahana/flowchart/wiki]]
 
-Dalam project ini digunakan untuk analisa [[Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[Diagram#object|Object]]'' yang merupakan perwujudan ''[[Diagram#class|Class]]'' via ''[[Diagram#metode-oops|Metode OOP]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg width=800>|https://github.com/MarketLeader/Cloud-Tasks-API/wiki]]
-
 Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.com/chetabahana/flowchart]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/flowchart/wiki]] terkait.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/flowchart/wiki]]
@@ -40,6 +36,14 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 * Developer: [[Adriano Raiano|https://github.com/adrai/flowchart.js]]
 * Case Study: [[GitHub Action|https://github.com/chetabahana/flowchart/actions]] & [[Wiki|https://github.com/chetabahana/flowchart/wiki]]
 * Demo: [[Test Page|https://chetabahana.github.io/flowchart]] & [[Project Section|https://chetabahana.github.io/#chetabahana-skema?pad=1]]
+
+Dalam project ini digunakan untuk analisa [[Diagram#akurasi|akurasi]] terhadap ''Result'' dari suatu ''[[Tree#query|Query]]'' pada ''[[Tree#arsitektur|Diagram Tree]]'' berupa ''[[Diagram#object|Object]]'' yang merupakan perwujudan ''[[Diagram#class|Class]]'' via ''[[Diagram#metode-oops|Metode OOP]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg width=800>|https://github.com/MarketLeader/Cloud-Tasks-API/wiki]]
+
+Flowchart ini didesain terdiri dari duabelas (12) proses yang ada di partisi ke-1 sd ke-4 secara berurut 1 sd 4 maka 12 ini yang akan kita bagi kedalam lima (5) partisi:
+
+[[https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg]]
 
 ===Model===
 
@@ -181,10 +185,6 @@ Formasi (70,30,100) ini mengandung filosofi tiga (3) layar dari '''''[[Home#Meto
 ----+----+------+------+-----+------+-----+-----
  ∑  | 72 | 1902 | 2394 | 492 | 1729 | 786 | 943
 ```
-
-Seperti sudah dijelaskan bahwa flowchart ini terdiri dari duabelas (12) proses yang ada di partisi ke-1 sd ke-4 secara berurut 1 sd 4 maka 12 ini yang akan kita bagi kedalam lima (5) partisi:
-
-[[https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg]]
 
 Pada proses awalnya ini diinisiasi oleh angka '''2 dan 5''' ke '''10 dan 11''' yang ujungnya memberikan keluaran basis DNA dalam format (70,30,20) di atas. Detilnya diulas di angka ''[[10#Pola|sepuluh (10)]]''
 
