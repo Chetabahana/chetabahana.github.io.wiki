@@ -1156,9 +1156,13 @@ Angka 139 merupakan prima ke-34 dimana faktor kalinya dengan 68 jatuh di angka '
 
 [[Flowchart#Faktor|<img src=https://user-images.githubusercontent.com/36441664/102606612-92757c80-4159-11eb-86c5-b7ad40e0e9bd.png>]]
 
-Sampai tahap ini sistem sudah penuhi wadah '''tiga (3)''' sisi yaitu kubus 10x10x10 atau 1000 yang padanya terdapat angka² prima sebanyak '''168''' sesuai dengan tabulasi vektor.
+Sampai tahap ini sistem sudah penuhi wadah '''tiga (3)''' sisi yaitu kubus 10x10x10 atau 1000 yang padanya terdapat angka² prima sebanyak 139 plus 29 yaitu '''168'''.
+
+; π(1000) = 168 = 139 + 29
 
 ```json
+Scheme 139:
+
 1 + 7 = 8 = 2 x 2 x 2 = 2³ » 23
 -----+-----+-----+-----+-----+                                               ---
  19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
@@ -1175,7 +1179,7 @@ Sampai tahap ini sistem sudah penuhi wadah '''tiga (3)''' sisi yaitu kubus 10x10
      +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 12¤
  43¨ |  3¨ |  5¨ |  5¨ |  5¨ |  3¨ |  7¨ |  5¨ |  3¨ |  7¨ | 9¤ (C1 dan C2)   |
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
-     |----- {13¨} -----|------ 15¨ ------|------ 15¨ ------|
+ 139 |----- {13¨} -----|------ 15¨ ------|------ 15¨ ------|
      |  1     2     3  |  4     5     6  |  7     8     9  |
                     Δ                 Δ                 Δ      
 ```
