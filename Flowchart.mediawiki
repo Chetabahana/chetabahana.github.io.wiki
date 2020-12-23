@@ -186,7 +186,22 @@ Formasi (70,30,100) ini mengandung filosofi tiga (3) layar dari '''''[[Home#Meto
  ∑  | 72 | 1902 | 2394 | 492 | 1729 | 786 | 943
 ```
 
-Pada proses awalnya ini diinisiasi oleh angka '''2 dan 5''' ke '''10 dan 11''' yang ujungnya memberikan keluaran basis DNA dalam format (70,30,20) di atas. Detilnya diulas di angka ''[[10#Pola|sepuluh (10)]]''
+Jumlah partisi dari 12 hasilnya juga repdigit tepat di angka 7 yaitu 11x7 atau '''[[77]]'''. Dengan demikian skema 111 objek pada angka 12 akan menjadi basis 14 ke 114 angka dasar.
+
+; 10x10 + 7+7 = 114 = 111+3 = Φ(11,13)
+
+```json
+  #5  | ® |------- 5® --------|----------- 6® -----------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |{1,77}
+------+---+---+---+---+---+---+---+---+---+----+----+----+----
+ blok | 7 | 9 |{7}| 9 | 6 | 7 | 8 | 8 | 5 |  8 |  8 |  3 | 78
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+        Δ   Δ                                          Δ
+       Φ17 Φ29.                                    111 object          
+```
+
+Pada proses awalnya ini diinisiasi oleh angka '''2 dan 5''' ke '''10 dan 11''' yang ujungnya memberikan keluaran basis DNA dalam format (70,30,100) di atas. Detilnya diulas di angka ''[[10#Pola|sepuluh (10)]]''
 
 ; 70 + 30 + 100 = 200
 
@@ -338,21 +353,6 @@ Daftar Isi
         66: Looping
         67: Capturing
         68:Directions
-```
-
-Jumlah partisi dari 12 hasilnya juga repdigit tepat di angka 7 yaitu 11x7 atau '''[[77]]'''. Dengan demikian skema 111 objek pada angka 12 akan menjadi basis 14 ke 114 angka dasar.
-
-; 10x10 + 7+7 = 114 = 111+3 = Φ(11,13)
-
-```json
-  #5  | ® |------- 5® --------|----------- 6® -----------|
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |{1,77}
-------+---+---+---+---+---+---+---+---+---+----+----+----+----
- blok | 7 | 9 |{7}| 9 | 6 | 7 | 8 | 8 | 5 |  8 |  8 |  3 | 78
-------+---+---+---+---+---+---+---+---+---+----+----+----+
-        Δ   Δ                                          Δ
-       Φ17 Φ29.                                    111 object          
 ```
 
 ====Similar====
