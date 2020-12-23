@@ -207,6 +207,27 @@ Pada proses awalnya ini diinisiasi oleh angka '''2 dan 5''' ke '''10 dan 11''' y
 
 [[2#Frame|<img src=https://user-images.githubusercontent.com/36441664/101623118-8d724800-3a4a-11eb-8773-e2fb0033fa4b.png width=600>]]
 
+Berikut ini yang saya maksud dengan ''Skema 111+3''. Diproses via prima kembar ''11 dan 13'' dimana output di angka ''17 dan 29'' merupakan formasi dasar dari projek ini yaitu '''''[[Mapping#penelusuran|Formasi-1729]]'''''.
+
+; 109 + 30 + 29 = 139 + 29 = 168 = π(1000)
+
+```json
+  #8  |--------- 6® ----------|---------- 6® ------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
+------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ | Δ             |                      Δ  |   Δ
+       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
+          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
+          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
+         {98}                                       |  └── 110 - 123 (14x)» 70
+```
+
 ===Bentuk===
 
 Formasi '''[[1 ke 15|https://github.com/chetabahana/flowchart/wiki/Bentuk#Skema]]''' mengambil objek 12 ini di angka '''tiga (3)''' yang bloknya '''tujuh (7)'''. Maka akan ada angka yang dipanggil via ''[[repdigit 7(111)|https://en.wikipedia.org/wiki/57_(number)]]'' yang tak lain adalah sang '''[[Flowchart#Metode|limapuluh tujuh (57)]]'''.
@@ -369,27 +390,6 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 ```
 
 Pola 111+3 ini dicompile jadi '''''[[satu (1)|https://github.com/chetabahana/chetabahana.github.io/wiki/1#Skema]]''''' unit format (1,3,9) via tiga (3) angka '''(13,17,29)''' diawali pola ''[[Bentuk#Form|(1,2,3)]]'' dan ''[[Bentuk#Node|(4,2)]]'' ke 43 objek 13 membentuk 2x11x13 mewakili '''286 objek''' mulai angka '''''[[dua (2)|https://github.com/chetabahana/chetabahana.github.io/wiki/2#Skema]]'''''.
-
-Berikut ini yang saya maksud dengan ''Skema 111+3''. Diproses via prima kembar ''11 dan 13'' dimana output di angka ''17 dan 29'' merupakan formasi dasar dari projek ini yaitu '''''[[Mapping#penelusuran|Formasi-1729]]'''''.
-
-; 109 + 30 + 29 = 139 + 29 = 168 = π(1000)
-
-```json
-  #8  |--------- 6® ----------|---------- 6® ------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
-------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ | Δ             |                      Δ  |   Δ
-       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
-          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
-          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
-         {98}                                       |  └── 110 - 123 (14x)» 70
-```
 
 Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]]'' di setel seperti berikut ini:
 
