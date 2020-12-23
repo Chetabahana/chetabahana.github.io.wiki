@@ -37,6 +37,27 @@ Dalam project ini digunakan untuk analisa [[Diagram#akurasi|akurasi]] terhadap '
 
 [[<img width=700 src=https://user-images.githubusercontent.com/36441664/68235749-5c993580-0036-11ea-8f3b-8da3496c329e.jpg>|https://github.com/MarketLeader/Cloud-Tasks-API/wiki]]
 
+Pola yang akan diberlakukan pada bagan adalah karakter angka yang dibahas pada halaman ini yaitu angka ''[[57#Skema|limapuluh tujuh (57)]]'' sebagai angka tengan dari 114 ''[[Program#Metoda|angka dasar]]'':
+
+; 1 + 57 + 81 = 139
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
+---+-----+-----
+ 2 | 16  | 17   Δ1 ---------------»  80
+---+-----+-----     } Δ3
+{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3 ---------------»  82
+---+-----+-----     } Δ7
+ 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
+---+-----+-----
+15 |
+```
+
 Flowchart ini didesain terdiri dari '''duabelas (12)''' alur proses berfungsi untuk menjalankan program berupa ''Class'' di '''lima (5)''' partisi berdasarkan skema ''[[Mutasi DNA|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]'' seperti berikut:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/101999470-f50ce980-3d0f-11eb-9861-8a466e7ce2a5.jpg>|https://www.google.com/search?q=chromosome+mutation&tbm=isch]]
@@ -66,27 +87,6 @@ Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita ba
 ; [[Flowchart#Eksternal|Partisi-5]] (id:83):
 # Proses '''[[Flowchart#Parameter|6 ke 9]]''': Translokasi 12 Vektor ke (39,40,41,42,43) via '''(25,26)'''
 # Proses '''[[Flowchart#Identifikasi|9 ke 10]]''': Translokasi 17 Blok ke (44,45,46,47,48,49,50) via '''(27,29)'''
-
-Pola yang akan diberlakukan pada bagan adalah karakter angka yang dibahas pada halaman ini yaitu angka ''[[57#Skema|limapuluh tujuh (57)]]'' sebagai angka tengan dari 114 ''[[Program#Metoda|angka dasar]]'':
-
-; 1 + 57 + 81 = 139
-
-```json
-id: 57
-
----+-----+-----
- 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
----+-----+-----
- 2 | 16  | 17   Δ1 ---------------»  80
----+-----+-----     } Δ3
-{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
----+-----+-----          } Δ 10
- 4 | 21  | 24   Δ3 ---------------»  82
----+-----+-----     } Δ7
- 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
----+-----+-----
-15 |
-```
 
 ====Faktor====
 
