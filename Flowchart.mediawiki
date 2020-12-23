@@ -43,26 +43,9 @@ Flowchart ini didesain terdiri dari '''duabelas (12)''' alur proses berfungsi un
 
 ===Model===
 
-Pola yang akan diberlakukan pada bagan adalah karakter angka yang dibahas pada halaman ini yaitu angka ''[[57#Skema|limapuluh tujuh (57)]]'' sebagai angka tengan dari 114 ''[[Program#Metoda|angka dasar]]'':
+Korelasi ke bagan secara vertikal terbagi ''[[5#Pola|lima (5)]]'' dimana angka '''empat (4)''' ada di partisi '''ketiga (3)''' berlaku sebagai poros horizontal dari proses via formasi angka ''[[7#Pola|tujuh (7)]]'' dimana 5+7=4x3.
 
-; 1 + 57 + 81 = 139
-
-```json
-id: 57
-
----+-----+-----
- 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
----+-----+-----
- 2 | 16  | 17   Δ1 ---------------»  80
----+-----+-----     } Δ3
-{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
----+-----+-----          } Δ 10
- 4 | 21  | 24   Δ3 ---------------»  82
----+-----+-----     } Δ7
- 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
----+-----+-----
-15 |
-```
+[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
 
 Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita bagi berdasarkan arah panah yang masuk ke partisi yang bersangkutan maka semuanya akan ada ''[[12#Pola|duabelas (12)]]'':
 
@@ -84,9 +67,26 @@ Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita ba
 # Proses '''[[Flowchart#Parameter|6 ke 9]]''': Translokasi 12 Vektor ke (39,40,41,42,43) via '''(25,26)'''
 # Proses '''[[Flowchart#Identifikasi|9 ke 10]]''': Translokasi 17 Blok ke (44,45,46,47,48,49,50) via '''(27,29)'''
 
-Korelasi ke bagan secara vertikal terbagi ''[[5#Pola|lima (5)]]'' dimana angka '''empat (4)''' ada di partisi '''ketiga (3)''' berlaku sebagai poros horizontal dari proses via formasi angka ''[[7#Pola|tujuh (7)]]'' dimana 5+7=4x3.
+Pola yang akan diberlakukan pada bagan adalah karakter angka yang dibahas pada halaman ini yaitu angka ''[[57#Skema|limapuluh tujuh (57)]]'' sebagai angka tengan dari 114 ''[[Program#Metoda|angka dasar]]'':
 
-[[<img src=https://user-images.githubusercontent.com/36441664/86366180-a9f0a400-bca4-11ea-8eaf-cdd5fdd26932.png>|https://github.com/chetabahana/flowchart/wiki]]
+; 1 + 57 + 81 = 139
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
+---+-----+-----
+ 2 | 16  | 17   Δ1 ---------------»  80
+---+-----+-----     } Δ3
+{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3 ---------------»  82
+---+-----+-----     } Δ7
+ 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
+---+-----+-----
+15 |
+```
 
 ====Faktor====
 
