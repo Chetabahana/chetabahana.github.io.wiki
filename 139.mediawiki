@@ -1684,8 +1684,6 @@ Cyclic:
 ...and this pattern repeats to INFINITY!
 ```
 
-Angka khusus disini adalah angka empat (4) yang jumlahnya juga empat (4) terletak di baris 5, 13, 15 dan 18  di posisi sel 24, 57, 67 dan 81 berjumlah '''229''' persis bobot akhir '''922''' jika dibalik. 
-
 Disini Anda bisa lihat bahwa ''Skema-139'' mengurai formasi 114 angka dasar via pasangan prima '''2 dan 3''' dari ''True Prime Pairs'' yaitu (11,13) dan (17,19) ke noktahnya yang berjumlah '''10143'''.
 
 Kesimpulan dari 10143 ini adalah bahwasanya ''[[10#Pola|sepuluh (10)]]'' atas silang ''2 dan 5'' ke ''25 ke 50'' dan ''50 ke 100'' atau 10² dari angka 102 adalah titik awal skema ''68 ke 66'' ke silang '''10 dan 143''':
@@ -1695,6 +1693,25 @@ Kesimpulan dari 10143 ini adalah bahwasanya ''[[10#Pola|sepuluh (10)]]'' atas si
 Proses seperti ini berlangsung pada 114 angka sampai ke layar-3 secara lebih kompleks. Ini yang kita bahas pada halaman ''[[Home#Komposisi|pembukaan]]'' dalam rangka penerapan ke bentuk ''[[Programming|pemrograman]]''.
 
 ====Updating====
+
+Angka khusus disini adalah angka empat (4) yang jumlahnya juga empat (4) terletak di baris 5, 13, 15 dan 18  di posisi sel 24, 57, 67 dan 81 berjumlah '''229''' persis bobot akhir '''922''' jika dibalik. 
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14 --------------»  79 = 22th prime
+---+-----+-----
+ 2 | 16  | 17   Δ1 ---------------»  80
+---+-----+-----     } Δ3
+ 3 |{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = 4
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3 ---------------»  82
+---+-----+-----     } Δ7
+ 5 | 25  |{29}  Δ4 ---------------»  83 = 23th prime
+---+-----+-----
+15 |
+```
 
 ===Korelasi===
 
@@ -1897,6 +1914,8 @@ Maka tahap berikutnya kita alokasikan 10 bilangan prima secara urut dari '''2 ke
 
 Jika implementasi '''57''' dari flowchart kita melakukan transcript simbol kedalam angka² maka disini berlaku kebalikannya yaitu translasi angka yang ada pada text ke bentuk simbol.
 
+[[<img src=https://user-images.githubusercontent.com/36441664/103147521-b30c8a80-4788-11eb-8a52-3dc6cb74f9a4.png>|https://github.com/chetabahana/flowchart/wiki/%23#manuscript]]
+
 Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Pada contoh ini untuk id diagram pertama kita alokasikan '''[[id: 58|https://github.com/chetabahana/sequence/wiki]]'''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
@@ -1948,4 +1967,3 @@ Sekian.<br>24.03.1442H
     </tr>
   </tbody>
 </table>
-
