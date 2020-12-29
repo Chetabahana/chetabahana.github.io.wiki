@@ -25,17 +25,11 @@ __TOC__
 
 ==Skema==
 
-[[https://user-images.githubusercontent.com/36441664/82580993-18c4e280-9bba-11ea-9d86-f34a20a77270.jpg]]
-
 Sifat khusus dari angka ''[[6#skema|enam (6)]]'' yang tidak dimiliki angka lainnya adalah dia merupakan hasil dari baik penjumlahan maupun perkalian dari ''[[3|tiga (3)]]'' angka yang berurut:
 
 ```
 6 = 1 x 2 x 3 = 1 + 2 + 3
 ```
-
-Dengan demikian bentuk ''[[Programming#skema|hexagonal]]'' terbagi dalam ''[[3|tiga (3)]]'' layar:
-
-[[3#skema|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 Penjumlahan node pada masing² layar akan menghasilkan ''[[3|tiga (3)]]'' angka:
 
@@ -48,6 +42,10 @@ Layer3 => 13 + 6 = 19
 Perkalian tiga bilangan ini menghasilkan angka '''''[[Programming#implementasi|1729]]''''':
 
 [[Programming#skema|<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>]]
+
+Dengan demikian bentuk ''[[Programming#skema|hexagonal]]'' terbagi dalam ''[[3|tiga (3)]]'' layar:
+
+[[3#skema|<img src=https://user-images.githubusercontent.com/36441664/72572671-dd599500-38f5-11ea-9399-5a6c163ee8a3.jpg width=350>]]
 
 Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 6|https://en.wikipedia.org/wiki/6_(number)]]'' menurut wikipedia:
 <blockquote>
@@ -153,6 +151,8 @@ layer|  i  |   f
             Δ       Δ
            Φ11     Φ13
 ```
+
+[[https://user-images.githubusercontent.com/36441664/82580993-18c4e280-9bba-11ea-9d86-f34a20a77270.jpg]]
 
 ====Umum====
 ```
