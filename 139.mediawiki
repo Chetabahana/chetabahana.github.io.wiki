@@ -774,6 +774,27 @@ Prosesnya kita susun berdasarkan kaidah bilangan prima yang dimulai dari angka '
 -----+-----+-----+-----+         ---
 ```
 
+Format penyimpanan di angka 11 dilakukan dengan pola angka 57 secara berpasangan sehingga mencakup total dari 114 repository diarahkan pada angka 5 dan 7 selisih 2 ke 10 yaitu 17.
+
+```json
+2,10
+5,7,17
+13,18,25,42
+```
+
+Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di angka dua (2) sehingga selisih mereka terhadap angka berikutnya menjadi tiga (3).
+
+```json
+13, 16
+18, 21, 23
+25, 28, 30, 32, 34, 36, 38, 40,
+42, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
+```
+
+[[https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png]]
+
+Untuk sampai skema '''''[[Home#Prinsip|in-out]]''''' maka kita perlu bahas sampai ke layar-3. Jika angka 13 pada layar-2 ditransfer selisih enam (6) dari ''43 ke 49'' maka di layar-3 akan di transfer dari '''71 ke 77'''.
+
 [[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/75612568-4f5d0500-5b57-11ea-909d-856dcb7c139a.jpg>]]
 
 Angka ''[[28#Skema|duapuluh delapan (28)]]'' berperan pada konfigurasi (6®,6®) di angka ''111+11+1=123'' dimana '''111 dan 123''' merupakan objek dari angka ''[[11#Skema|sebelas (11)]]'' dan ''[[12#Skema|duabelas (12)]]''.
@@ -961,40 +982,6 @@ Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan g
 [[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg>]]
 
 ===Pattern===
-
-Proses yang sudah diuraikan di atas ini terjadi di layar-1 dan -2 dimana polaritas angka ada di batas angka '''19 dan 43'''. Jadi belum sampai ke semua dari 3 layar.
-
-Untuk sampai skema '''''[[Home#Prinsip|in-out]]''''' maka kita perlu bahas sampai ke layar-3. Jika angka 13 pada layar-2 ditransfer selisih enam (6) dari ''43 ke 49'' maka di layar-3 akan di transfer dari '''71 ke 77'''.
-
-Disini tiga (3) ambil posisi pada angka 13, 18, 25, 42 dan berhenti di angka 45 selanjutnya hanya angka dua (2) yang punya kendali sampai 77 via angka limapuluh lima (55).
-
-; 22 + 55 = (2,5)" = 77
-
-```json
-2"=22, 3"=33, 2" + 3" = 5" = 55
-2" + 5" = 7" = 77
-
-2' and 3' » 13 to 45, Δ = 32
-2' » 13 to 77, Δ = 64
-
-3': 13,18,25,42
-Δ = 5,7,17
-Φ = 2,10
-```
-
-Dari sini kita dapat lihat bahwa angka 2 menggandeng ke angka 10 dalam mengimbangi tarik menarik ini di angka lima sehingga muncul istilah simbol prime 5' dan 3'.
-
-Itu pula sebabnya angka ''[[102#Pola|seratus dua (102)]]'' adalah satu²nya solusi terbaik memulai proses karena selain memiliki angka 10 dan 2 dia juga berada diatas 77 dan dibawah angka dasar yaitu 114.
-
-; 114 = 102 + 66 - 29 - 25 = 6 + (6x6) + 6 x (6+6) = 6 x (6+6) + 6 + (6x6) = 25 + 89
-
-Secara keseluruhan proses ini akan terjadi pada angka² antara '''13 ke 77''' sebanyak refleksi mirror 13 ke 2 + 29 atau '''31'''. Detilnya dapat Anda simak pada gambar berikut dibawah ini:
-
-; 13 + Φ(Π(13)) = 13 + Π(43) = 13 + 4³ = 13 + 64 = 77
-
-[[25#Skema|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
-
-<br>Proses ini akan membawa arah perputaran pada proses '''11 ke 77''' sehingga berujung di pusaran secara berurut yaitu (17,18,19) terhadap 43 objek yang memiliki akar digital tujuh (7).
 
 ====Outlook====
 
