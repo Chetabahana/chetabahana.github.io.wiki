@@ -371,8 +371,6 @@ Dengan demikian angka kunci dari formasi ini ada pada ''[[2|dua (2)]]'' angka ya
 
 ===Identifikasi===
 
-====Penampilan====
-
 Mungkin Anda bertanya bagaimana skema ini bekerja. Detilnya sangat panjang jika dibahas sekarang. Kita langsung saja ke ''[[3#Manuscript|formasi akhir]]'' berikut ini:
 
 ; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
@@ -404,7 +402,7 @@ Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tu
 
 Prinsipnya [[Publishing#Penampilan|Skema 16]] ini menuju ''[[Skema#Operasional|Objek 17]]''. Kita bahas di ''[[Package#Implementasi|Package]]''.
 
-====Implementasi====
+====Penampilan====
 
 Ini ada hubungannya dengan angka 618..
 
@@ -432,28 +430,76 @@ Selebihnya kita kembalikan ke formasi dasarnya
 
 Ini adalah ''29 ke 92'' dari ''[[2#Manuscript|tabulasi vektor]]'' via transformasi ''34 ke 43 dan 89 ke 98'' berupa skema hexagon dari komposisi angka '''satu (1) dan enam (6)''' ke objek dari ''[[16#Pola|angka 16]]'' berikut ini:
 
-; 1 & 6 = 16
+====Implementasi====
+
+Disini [[139#Package|Skema-139]] ada di urutan ke-3. Titik temu dengan [[139#Branching|lima (5) tahapan]] antara 114 repository ke 786 merupakan formasi '''[[139#Updating|id: 57]]''' ke '''[[139#Pattern|157]]''' via angka '''[[139#Theory|247]]''' ke angka 286 yaitu objek angka [[139#Branching|dua (2)]].
 
 ```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
 
-id: 16
+layer|  i  |   f
+-----+-----+---------
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36 » 6®
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36 » 6'®
+     |  6  | 19
+-----+-----+---------
 
----+-----+-----
- 1 | 1   | 21
----+-----+-----
- 2 | 22  | 34
----+-----+-----
- 3 | 35  | 89
----+-----+-----
- 4 | 90  | 119
----+-----+-----
- 5 | 120 | 124
----+-----+-----
- 6 | 125 | 128
----+-----+-----
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
++-----+-----+-----+-----+-----+-----+-----+-----+        ----------
+| 102 |   1 |   - |   - |   - |   - |   - | {11}| 114     5¨ » Buka Toko
++-----+-----+-----+-----+-----+-----+-----+-----+        -----
+|   - |   - | 200 |   - |   - |   - |   - | {47}| 247     7¨ » Stok Barang
++-----+-----+-----+-----+-----+-----+-----+-----+        ----- 
+|   - |   - |   - | {40}|   1 |   - |   - | {98}| 139     11¨ » Merchant Centre
++-----+-----+-----+-----+-----+-----+-----+-----+        -----
+|   - |   - |   - |   - |   - | 200 |   - | {86}| 286     13¨ » Peluang Terbaik
++-----+-----+-----+-----+-----+-----+-----+-----+        -----------
+|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}    17¨ » Portfolio
++-----+-----+-----+-----+-----+-----+-----+-----+        ----- 
+|  66 |  30 |   8 | {50}|  30 |   8 |   - | 594 |{786}    19¨ » Network
++-----+-----+-----+-----+-----+-----+-----+-----+        -----------
+  168 |  31   208   {90}|  31   208    50 | 943 |{1729}  
+                     Δ
+                   77|78
 ```
 
-<br>Silahkan ikuti ''[[Program#Bagan|selanjutnya]]''..
+Jika implementasi '''id: 57''' dari flowchart kita melakukan transcript simbol kedalam angka² maka di '''157''' ini berlaku kebalikannya yaitu translasi angka yang ada pada text ke bentuk simbol.
+
+Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/sequence/wiki]]''''' sebagai kelanjutan ''id: 57''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
+
+Dengan tahapan² ini maka Skema-139 akan terkoneksi via '''157 dan 247''' ke 1729 dari sinilah kita dapat kembangkan sistem integrasi ''e-Commerce'' baik secara internal maupun eksternal.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png>|https://github.com/chetabahana/route/wiki]]
+
+Pada proses awal kita berlakukan semua angka sebagai ''dummy'' dengan cara ''bypass'' kemudian satu persatu kita alokasikan sebagai bagian dari 114 repository (lihat ''[[Skema#Implementasi|Project Map]]'').
+
+Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipilih seluruhnya bersesuaian dengan Skema-139 agar terkoneksi kedalam sistem alamiah dari angka² ini.
+
+[[16#Skema|<img src=https://user-images.githubusercontent.com/36441664/103327329-afc61700-4a86-11eb-829c-fa63105b3f0f.jpg>]]
+[[16#Skema|<img src=https://user-images.githubusercontent.com/36441664/103327448-32e76d00-4a87-11eb-8c80-97e760eb61b8.jpg>]]
+
+Sampai disini saya kira secara garis besar Anda sudah dapat gambaran bagimana projek ini bisa dikembangkan sehingga dapat diaplikasikan terhadap tujuan yang kita inginkan.
+
+Tentunya uraian² ini masih berupa pengantar dari sistematik program keseluruhan. Jika Anda berminat masuk ke lebih detil dapat Anda simak uraian di halaman ''[[Mapping]]''.
+
+Silahkan ikuti ''[[Program#Bagan|selanjutnya]]''..
 
 Sekian.
 13.01.1442H
