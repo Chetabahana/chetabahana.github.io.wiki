@@ -225,35 +225,12 @@ Skema angka 25 ini ujungnya juga ada di '''17 dan 29'''. Maka format ini jadi pi
 
 ===Form===
 
-Susunan vektor ini bekerja sesuai kaidah bilangan prima yaitu di angka dua (2) yang dibawa oleh '''5 ke 7''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19).
-
-; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
-
-[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
-
 Dengan demikian bisa kita tarik kesimpulan bahwa skema ''True Prime Pairs'' dari formasi (7,13,19) dikemas
 kedalam formasi angka ''[[25#Pola|duapuluh lima (25)]]'' dan ''[[66#Pola|enampuluh enam (66)]]''.
 
-```json
-                                   ----> Skema-12 | Skema-23 --->
----+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
- 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | .. |{68}|
----+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
-                                             | 13 |
-                                             +----+
-                                             | .. |
-                                             +----+
-                                             |{68}|
-                                             +----+ ---
-                                             | 69 |   |
-                                       Δ     +----+   |
-                                       |     | .. |  {71}
-                                       |     +----+   |
-                                   Skema-34  |139 |   |
-                                             +----+ ---
-```
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
-Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita bagi dalam dua (2) grup yaitu '''13 ke 68''' untuk Skema-23 (mulai dari ''[[Home|Pratinjau]]'') dan '''13 ke 139''' untuk Skema-34.
+Susunan vektor ini bekerja sesuai kaidah bilangan prima yaitu di angka dua (2) yang dibawa oleh '''5 ke 7''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19).
 
 ; 71 + 68 = 139
 
@@ -303,6 +280,29 @@ True Prime Vektors ζ(s):
 Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan (69)]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat ''[[71#Pola|tujuhpuluh satu (71)]]''.
 
 ====Shape====
+
+Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita bagi dalam dua (2) grup yaitu '''13 ke 68''' untuk Skema-23 (mulai dari ''[[Home|Pratinjau]]'') dan '''13 ke 139''' untuk Skema-34.
+
+; (2 & 5) + (6 + 6') = 25 + 12" = 25 + 4x3" = 25 + 43 = 68
+
+```json
+                                   ----> Skema-12 | Skema-23 --->
+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
+ 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | .. |{68}|
+---+---+---+---+---+---+---+---+---+----+----+----+----+----+----+
+                                             | 13 |
+                                             +----+
+                                             | .. |
+                                             +----+
+                                             |{68}|
+                                             +----+ ---
+                                             | 69 |   |
+                                       Δ     +----+   |
+                                       |     | .. |  {71}
+                                       |     +----+   |
+                                   Skema-34  |139 |   |
+                                             +----+ ---
+```
 
 Untuk membedakannya maka halaman² yang membahas Skema-34 diberi judul angka saja yaitu '''1 sd 139''' seperti halaman yang sedang Anda baca ini.
 
