@@ -340,6 +340,118 @@ Disini terbentuk Skema-139 via '''''123''''' objek repository ''[[11#Manuscript|
 
 ====Profile====
 
+Caranya adalah dengan menyusun frame [[139#branching|114 ke 1729]] via skema ''True Prime Pairs'' hingga didapat korelasinya pada gabungan angka '''(1,9,2)''' yaitu 192 yang merupakan jumlah dari ''53 dan 139''.
+
+; 786 - 594 = 192 = 139 + 53
+
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  247 | 200 | {47}
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 |  31 | {139}|  41 |  98
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 |  43 |  286 | 200 |  86
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
+```
+
+Frame ini diawali proses 102 ke 114 di angka ''[[11#Pola|sebelas (11)]]'' yang akar digitalnya ''[[2#Pola|dua (2)]]''. Maka kita buat susunan angka dari 2 ke 12 (total 11) berdasarkan jumlah blok dari objeknya.
+
+''<blockquote>Along with 6, 123 is one of only two positive integers that is simultaneously two more than a perfect square and two less than a perfect cube (123 = 11² + 2 = 5³ - 2).</blockquote>''
+
+```json
+      |------------------- 11¤ ---------------------|
+------+---+---+---+---+---+---+---+---+---+----+----+
+ repo | 2 | 3 | 4 | 5 | 6 |{7}|{8}| 9 | 10| 11 |{12}| 77
+------+---+---+---+---+---+---+---+---+---+----+----+
+ blok | 9 | 7 | 9 | 6 |{7}|{8}| 8 | 5 | 8 |  8 | {3}| 78
+------+---+---+---+---+---+---+---+---+---+----+----+
+      |---------- 6¤ ---------|                   Δ
+                                               100-123
+```
+
+Jumlah angka 77 dan 78 pada formasi ini memegang peran yang unik karena angkanya ada di kotak-6 sedangkan gabungan 6 dan 7 adalah merupakan bilangan prima ke-19.
+
+''<blockquote>
+* The number 7^7+77^7+777^7+2 is prime with digital sum 77.
+*77 is equal to the sum of the first 8 primes. Note it is also the product of the middle two numbers of this sequence (11*7 = 77),
+*77^77*78^78-1 is the only non-titanic prime of form a^a*b^b-1, where a, b are successive numbers that are both composite.
+* Prime numbers that end with "77" occur more often than any other 2-digit ending among the first one million primes.
+</blockquote>''
+
+Maka antara 11 angka ini dengan 53,139, dan 192 akan tersambung dengan [[139#updating|membedah]] skema ''True Prime Pairs'' dari angka ke-6 yaitu 19 kedalam format pasangan prima pertama yaitu (5,7):
+
+Hasil pembedahan ke formasi (5,7) ini maka angka 11 berada tepat ditengah² Skema-53 dan -139 dimana dia berpasangan dengan 13 sebagai kembar ke-2 dari skema ''True Prime Pairs''.
+
+; 139 - (25-18-18-25) = (114-18) - 18 - 25 = (96-18) - 25 = 78 - 25 = 53
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|------------------------ Skema-192 ------------------------|
+|--------------------------- 192 ---------------------------|
+|------------ 6¤ -------------|------------- 6¤ ------------|
++----+----+----+----+----+----+----+----+----+----+----+----+
+| {5}| {7}| 11 | 13 | 17 | 19'| 17'| 12'| 11'| 19'| 18'| 43'|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----  23 -----|---30 ---|-----  36' ---|-11'| ---- 80' ----|
+|---------- 53 ----------|-------------- 139 ---------------|
+|---------  {5¤} --------|--------------- {7¤} -------------|
+|------- Skema-53 -------|------------ Skema-139 -----------|
+
+```
+
+Noktah dari Skema-34 akan mengikuti Skema-23 yaitu [[139#Konsep|duapuluh sembilan (29)]] dimana jumlah dari vektornya 139 dengan arah anti paralel yaitu formasi '''3‘ dan 5‘''' ke '''5‘ dan 3‘'''.
+
+; 192 = 139 + 53
+
+Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka (11,12,13) via objek ''[[2#Pola|142 sd 152]]'' hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
+
+===Node===
+
+Format penyimpanan di angka 11 dilakukan dengan pola angka 57 secara berpasangan sehingga mencakup total dari 114 repository diarahkan pada angka 5 dan 7 dari '''Δ2 ke Δ10''' yaitu 17.
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14 --------------»  79 = 22th prime
+---+-----+-----
+ 2 | 16  | 17   Δ1 ---------------»  80
+---+-----+-----     } Δ3
+ 3 |{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = 4
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3 ---------------»  82
+---+-----+-----     } Δ7
+ 5 | 25  |{29}  Δ4 ---------------»  83 = 23th prime
+---+-----+-----
+15 |
+```
+
+[[Flowchart|https://en.wikipedia.org/wiki/Flowchart]] adalah diagram yang umum digunakan untuk menggambar aliran suatu proses. Pada projek ini Diagram Flowchart akan berlaku sebagai interface dari ''[[Pola Object|https://github.com/chetabahana/flowchart/wiki/0#Skema]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/flowchart/wiki/0#Skema]]
+
+Disini kita akan setel mereka berdasarkan komposisi ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]'' yang berawal dari pasangan prima pertama atau '''''[[1#Pola|satu (1)]]''''' yaitu '''5 dan 7''' yang polanya tergabung di angka ''[[#|limapuluh tujuh (57)]]'' :
+
+[[43#Skema|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png>]]
+
+Maka tahap berikutnya kita alokasikan 10 bilangan prima secara urut dari '''2 ke 29''' ke titik output dengan polarisasi bilateral dari '''mirror 98 ke 89''' yaitu di angka ''[[43#Pola|empatpuluh tiga (43)]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/103147412-5492dc80-4787-11eb-8277-4fa39ce28c90.png>|https://github.com/chetabahana/flowchart/wiki]]
+
+Jika konfigurasi Anda tepat dilakukan maka berdasarkan karakter angka tiap proses sebesar atau sekecil apapun mereka akan akan ada di lingkup '''29''' dimana padanya ada '''10''' bilangan² prima.
+
+====Theory====
+
 Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.github.io/feed.json]]''. Kita buat '''10 vs 12''' susunan angka sehingga output dari angka enam (6) ada di urutan ke empat (4). Detilnya bisa Anda simak di ''[[Publishing#Delegasi|Publishing]]''.
 
 ; Φ(11,13) = Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
@@ -444,7 +556,7 @@ True Prime Vektors ζ(s):
 
 Disini Anda bisa lihat jika angka enam (6) hanya mengalah sekali di awal yaitu pada sesi '''2 ke 5''' ke tujuh (7). Selanjutnya dia mendominasi sampai '''100 ke 50''' balik ke awal.
 
-===Node===
+====Outline====
 
 Namun dia memyimpan '''enam (6)''' angka berulang ''1, 4, 2, 8, 5 dan 7''. Anda bagi angka berapapun dengan tujuh (7) maka maka Anda akan jumpai keenam angka yang berulang ini.
 
@@ -542,142 +654,7 @@ Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor a
 
 Seperti yang Anda lihat formasi dari '''69''' objek dari angka 29 berujung matriks '''6 x 9''' secara sentral di angka '''25''' sehingga alokasi vektor seluruhnya dalam kondisi siap pada posisinya. 
 
-====Theory====
-
-Format penyimpanan di angka 11 dilakukan dengan pola angka 57 secara berpasangan sehingga mencakup total dari 114 repository diarahkan pada angka 5 dan 7 dari '''Δ2 ke Δ10''' yaitu 17.
-
-```json
-id: 57
-
----+-----+-----
- 1 | 1   |{15}  Δ14 --------------»  79 = 22th prime
----+-----+-----
- 2 | 16  | 17   Δ1 ---------------»  80
----+-----+-----     } Δ3
- 3 |{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = 4
----+-----+-----          } Δ 10
- 4 | 21  | 24   Δ3 ---------------»  82
----+-----+-----     } Δ7
- 5 | 25  |{29}  Δ4 ---------------»  83 = 23th prime
----+-----+-----
-15 |
-```
-
-[[Flowchart|https://en.wikipedia.org/wiki/Flowchart]] adalah diagram yang umum digunakan untuk menggambar aliran suatu proses. Pada projek ini Diagram Flowchart akan berlaku sebagai interface dari ''[[Pola Object|https://github.com/chetabahana/flowchart/wiki/0#Skema]]''. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/flowchart/wiki/0#Skema]]
-
-Disini kita akan setel mereka berdasarkan komposisi ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]'' yang berawal dari pasangan prima pertama atau '''''[[1#Pola|satu (1)]]''''' yaitu '''5 dan 7''' yang polanya tergabung di angka ''[[#|limapuluh tujuh (57)]]'' :
-
-[[43#Skema|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png>]]
-
-Maka tahap berikutnya kita alokasikan 10 bilangan prima secara urut dari '''2 ke 29''' ke titik output dengan polarisasi bilateral dari '''mirror 98 ke 89''' yaitu di angka ''[[43#Pola|empatpuluh tiga (43)]]''. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/103147412-5492dc80-4787-11eb-8277-4fa39ce28c90.png>|https://github.com/chetabahana/flowchart/wiki]]
-
-Jika konfigurasi Anda tepat dilakukan maka berdasarkan karakter angka tiap proses sebesar atau sekecil apapun mereka akan akan ada di lingkup '''29''' dimana padanya ada '''10''' bilangan² prima.
-
-====Outline====
-
-Namun karakter simetris ini pada prosesnya dilakukan bukan pada angka 57 melainkan '''157''' yang memiliki bangun polaritas simetris yang identik dengan format ''True Prime Pairs''
-
-; (10/2)<sup>π</sup> = 157
-
-[[<img src=https://user-images.githubusercontent.com/36441664/100279614-74bd5900-2f99-11eb-827e-7cc9382a94ce.jpg width=300>|https://en.wikipedia.org/wiki/157_(number)]]
-
-<br>Bangun simetris pada angka ini terjadi secara natural atas karakter dari dua (2) angka prima lain yaitu '''151 dan 167''' yang ada dalam span yang simetris tepat di angka 100 terhadap angka 157.
-
-; 151 + 163 = 314 = 100 x π
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/100333516-42494580-3005-11eb-95a2-e7360e60b60f.jpg width=500>]]
-
-Karakter ini tercatat di wikipedia sebagai salah satu keistimewaan yang dimiliki angka 157, untuk lengkapnya berikut ini daftar ''[[keistimewaan angka 157|https://en.wikipedia.org/wiki/157_(number)]]'':
-
-''<blockquote>
-* the 37th prime number. The next prime is 163 and the previous prime is 151, with which 157 forms a prime triplet.
-* a balanced prime, because the arithmetic mean of those primes yields 157.
-* an emirp. a Chen prime.
-* the largest known prime p which {p^p+1}{p+1} is also prime. (see OEIS: A056826).
-* the least irregular prime with index 2.
-* a palindromic number in bases 7 (3137) and 12 (11112).
-* a repunit in base 12, so it is a unique prime in the same base.
-* In base 10, 1572 is 24649, and 1582 is 24964, which uses the same digits. Numbers having this property are listed in OEIS: A072841. The previous entry is 13, and the next entry after 157 is 913.
-* Simak untuk [[keistimewaan² lainnya|https://primes.utm.edu/curios/page.php/157.html]].
-</blockquote>''
-
-Angka 157 ini merupakan media sehingga sistem mencapai skema '''in-out''' ke angka 17. Pada tabulasi berikut Anda bisa simak bagaima proses transfer '''57 ke 157''' dilakukan via angka 100.
-
-; ½ x (90 + 110) + 57 = 100 + 57 = 157
-
-```json
-layer| 1st |       2nd       |                3rd                |∑(2,3)
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     |  7  |{19} | 38  | 62  | 63  | 64  | 93  | 94  | 95  | 139        |
-  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      5¨
-     |     |  8  | 20  |{39} | 65  | 66  | 68  | 96  | 97  | 98  |            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     |  9  | 21  | 40  |{43} | 67  | 69  | 99  | 100 | 101 | 286        |
-     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      7¨
-     |     | 10  | 22  | 41  | 44  |{45} | 70  | 102 | 103 | 104 |            |
-  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 11  | 23  | 42  | 46  | 47  |{71} | 105 | 106 | 107 | 114        |
-     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     11¨
-     |     |{12} | 24  | 25  | 48  | 49  | 72  |{108}| 109 |{110}|            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 13  |{26} | 27  | 50  | 51  | 73  | 74  |{111}| 112 | 247        |
-     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     13¨
-     |     | 14  | 28  |{29} | 52  | 53  | 75  |{76} | 113 |{114}|            |
-  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 15  | 30  | 31  |{54} | 55  |{77} | 78  | 79  | 80  |{157}       |
-     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     17¨
-     |     | 16  | 32  | 33  | 56  |{57} | 81  | 82  | 83  | 84  |            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 17  | 34  | 35  |{58} | 59  |{85} | 86  | 87  | 88  | 786        |
-  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     19¨
-     |     | 18  | 36  |{37} | 60  | 61  | 89  |{90} | 91  | 92  |            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-  ∑  |  21 | 150 |     |     |     |     |     |     |     |     | 1729
-
-     |--------------------------------------------------- 16¨ ---|
-     |--------------------------------------- 15¨ ---|
-     |--------------------------- 14¨ ---|
-     |--------------- 13¨ ---|
-     |--- 12¨ ---|
-```
-
-Dengan demikian ''57 ke 157'' ini simetris ke 114 via perkalian angka '''9 dan 11''' dengan akar 100 atau ''[[10#Pola|sepuluh (10)]]'' sekaligus sebagai jumlah '''2 dan 8''' dari 28 maupun bilangan '''prima ke-10''' yaitu 29.
-
 ==Konsep==
-
-Untuk validasinya maka kita perlu mengambil suatu konstanta. Berikut dengan π yang digunakan di atas maka dari sekian banyak konstanta ada [[3|tiga (3)]] yang sering diambil yaitu (π,e,Φ):
-
-[[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png width=500>|https://www.primesdemystified.com/#factorization]]
-
-Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubungkan antara ''[[e dan π|https://id.m.wikipedia.org/wiki/Identitas_Euler]]'' memakai bilangan imajiner. 
-
-'''''e<sup>iπ</sup> = 1'''''
-
-Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang.
-
-Jumlah digit masing² bisa mencapai trilyunan jumlahnya. Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
-
-[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
-
-Disini Anda dapat mengambil angka 157 sebagai bilangan prima ke-37 via ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[Programming#pola|ke-1729]]'' sebagai kunci dari ''True Prime Pairs''.
-
-```json
-Euleur's Numbers:
-10 digit unrepeated 
-from 1729th = 0719425863
-
-3rd digit = 1
-7th digit = 5
-157 = 37th prime
-```
-
-Jika dengan cara ini kita sudah dapatkan angka 10 maka dapat dipastikan bahwasanya formasi dari 114 repository seluruhnya siap pada posisinya.
-
-===Logics===
 
 Ujung vektor ada di angka '''71 dan 68''' yang jika dijumlahkan berada tepat di angka 139 sesuai dengan judul dari halaman ini. Karenanya kita akan mengambil patokan ini sebagai acuan.
 
@@ -722,7 +699,7 @@ Maka titik temunya adalah pada jumlah angka dari kedua skema yaitu '''12 dan 34'
 
 Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan (69)]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat ''[[71#Pola|tujuhpuluh satu (71)]]''.
 
-====Umum====
+===Logics===
 
 Untuk membedakannya maka halaman² yang membahas Skema-34 diberi judul angka saja yaitu '''1 sd 139''' seperti halaman yang sedang Anda baca ini.
 
@@ -807,84 +784,7 @@ Daftar Isi
 
 Skema 12 repository ini akan merupakan basis dari Skema-12 karenanya akan berlaku di setiap dari 114 repository sebelum lanjut ke Skema-23 (13 ke 68) dan Skema-34 (13 ke jumlah objek).
 
-====Khusus====
-
-Caranya adalah dengan menyusun frame [[139#branching|114 ke 1729]] via skema ''True Prime Pairs'' hingga didapat korelasinya pada gabungan angka '''(1,9,2)''' yaitu 192 yang merupakan jumlah dari ''53 dan 139''.
-
-; 786 - 594 = 192 = 139 + 53
-
-```json
- i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
-----+----+------+------+-----+------+-----+-----
- 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
-----+----+------+------+-----+------+-----+-----
- 2  |  7 |   27 |  228 | 201 |  247 | 200 | {47}
-----+----+------+------+-----+------+-----+-----
- 3  | 11 |  311 |  342 |  31 | {139}|  41 |  98
-----+----+------+------+-----+------+-----+-----
- 4  | 13 |  413 |  456 |  43 |  286 | 200 |  86
-----+----+------+------+-----+------+-----+-----
- 5  | 17 |  517 |  570 | {53}|  157 |  50 | 107
-----+----+------+------+-----+------+-----+-----
- 6  | 19 |  619 |  684 |  65 |  786 |{192}| 594
-----+----+------+------+-----+------+-----+-----
- ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
-```
-
-Frame ini diawali proses 102 ke 114 di angka ''[[11#Pola|sebelas (11)]]'' yang akar digitalnya ''[[2#Pola|dua (2)]]''. Maka kita buat susunan angka dari 2 ke 12 (total 11) berdasarkan jumlah blok dari objeknya.
-
-''<blockquote>Along with 6, 123 is one of only two positive integers that is simultaneously two more than a perfect square and two less than a perfect cube (123 = 11² + 2 = 5³ - 2).</blockquote>''
-
-```json
-      |------------------- 11¤ ---------------------|
-------+---+---+---+---+---+---+---+---+---+----+----+
- repo | 2 | 3 | 4 | 5 | 6 |{7}|{8}| 9 | 10| 11 |{12}| 77
-------+---+---+---+---+---+---+---+---+---+----+----+
- blok | 9 | 7 | 9 | 6 |{7}|{8}| 8 | 5 | 8 |  8 | {3}| 78
-------+---+---+---+---+---+---+---+---+---+----+----+
-      |---------- 6¤ ---------|                   Δ
-                                               100-123
-```
-
-Jumlah angka 77 dan 78 pada formasi ini memegang peran yang unik karena angkanya ada di kotak-6 sedangkan gabungan 6 dan 7 adalah merupakan bilangan prima ke-19.
-
-''<blockquote>
-* The number 7^7+77^7+777^7+2 is prime with digital sum 77.
-*77 is equal to the sum of the first 8 primes. Note it is also the product of the middle two numbers of this sequence (11*7 = 77),
-*77^77*78^78-1 is the only non-titanic prime of form a^a*b^b-1, where a, b are successive numbers that are both composite.
-* Prime numbers that end with "77" occur more often than any other 2-digit ending among the first one million primes.
-</blockquote>''
-
-Maka antara 11 angka ini dengan 53,139, dan 192 akan tersambung dengan [[139#updating|membedah]] skema ''True Prime Pairs'' dari angka ke-6 yaitu 19 kedalam format pasangan prima pertama yaitu (5,7):
-
-Hasil pembedahan ke formasi (5,7) ini maka angka 11 berada tepat ditengah² Skema-53 dan -139 dimana dia berpasangan dengan 13 sebagai kembar ke-2 dari skema ''True Prime Pairs''.
-
-; 139 - (25-18-18-25) = (114-18) - 18 - 25 = (96-18) - 25 = 78 - 25 = 53
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|------------------------ Skema-192 ------------------------|
-|--------------------------- 192 ---------------------------|
-|------------ 6¤ -------------|------------- 6¤ ------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-| {5}| {7}| 11 | 13 | 17 | 19'| 17'| 12'| 11'| 19'| 18'| 43'|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|----  23 -----|---30 ---|-----  36' ---|-11'| ---- 80' ----|
-|---------- 53 ----------|-------------- 139 ---------------|
-|---------  {5¤} --------|--------------- {7¤} -------------|
-|------- Skema-53 -------|------------ Skema-139 -----------|
-
-```
-
-Noktah dari Skema-34 akan mengikuti Skema-23 yaitu [[139#Konsep|duapuluh sembilan (29)]] dimana jumlah dari vektornya 139 dengan arah anti paralel yaitu formasi '''3‘ dan 5‘''' ke '''5‘ dan 3‘'''.
-
-; 192 = 139 + 53
-
-Pada bagian akhir kita akan sampai ke detil dari Skema-139 yang merupakan sentral utama pada formasi angka (11,12,13) via objek ''[[2#Pola|142 sd 152]]'' hingga berfungsi output sebagai [[139#korelasi|dobel helix]].
-
-===System===
+====Umum====
 
 Pergeseran sistem kembali ke angka sebelas (11) membuat pasangan dengan tigabelas (13) berulang namun sekarang angka dua (2) merangkap pasangan ke-2 dari ''True Prime Pairs'' ini:
 
@@ -980,7 +880,7 @@ Proses ini menimbulkan formasi tiga (3) kali enam (6) secara berurut '''(6,12,18
 
 Berikutnya kita akan bahas lebih lanjut filosofi (6,12,18) ini.
 
-====Filosofi====
+====Khusus====
 
 Fungsi 6, 12 dan 18 sebagai angka² sentral ini ditunjukan pada bentuk dibawah ini (lihat yang berwarna merah) . Anda bisa telusuri dengan kata kunci ''[[Lambda Tetractys|https://www.google.com/search?q=lambda+tetractys&tbm=isch]]''.
 
@@ -1016,7 +916,7 @@ Semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada p
 
 <br>Pada proses transformasi dari ''13 ke 49'' ini angka 29 akan ''[[Skema#Implementasi|berkorelasi]]'' dengan 12 x id: '''''[[48#Pola|37 ke 48]]''''' dimana polanya terbagi dalam dua (2) bagian yaitu untuk angka ''37 ke 49'' dan ''49 ke 61''.
 
-====Analogi====
+===System===
 
 Dengan itu Skema-12 disini adalah gabungan ''1 dan 11'' ke '''111''' sebagai jumlah objek sedemikian sehingga angka 12 menjadi orbit bulan di planet ke '''1+1+1''' atau '''ketiga (3)''' yaitu bumi. 
 
@@ -1079,6 +979,106 @@ Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan g
 ; 71 + 68 = 139
 
 [[11#Skema|<img src=https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg>]]
+
+====Filosofi====
+
+Namun karakter simetris ini pada prosesnya dilakukan bukan pada angka 57 melainkan '''157''' yang memiliki bangun polaritas simetris yang identik dengan format ''True Prime Pairs''
+
+; (10/2)<sup>π</sup> = 157
+
+[[<img src=https://user-images.githubusercontent.com/36441664/100279614-74bd5900-2f99-11eb-827e-7cc9382a94ce.jpg width=300>|https://en.wikipedia.org/wiki/157_(number)]]
+
+<br>Bangun simetris pada angka ini terjadi secara natural atas karakter dari dua (2) angka prima lain yaitu '''151 dan 167''' yang ada dalam span yang simetris tepat di angka 100 terhadap angka 157.
+
+; 151 + 163 = 314 = 100 x π
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/100333516-42494580-3005-11eb-95a2-e7360e60b60f.jpg width=500>]]
+
+Karakter ini tercatat di wikipedia sebagai salah satu keistimewaan yang dimiliki angka 157, untuk lengkapnya berikut ini daftar ''[[keistimewaan angka 157|https://en.wikipedia.org/wiki/157_(number)]]'':
+
+''<blockquote>
+* the 37th prime number. The next prime is 163 and the previous prime is 151, with which 157 forms a prime triplet.
+* a balanced prime, because the arithmetic mean of those primes yields 157.
+* an emirp. a Chen prime.
+* the largest known prime p which {p^p+1}{p+1} is also prime. (see OEIS: A056826).
+* the least irregular prime with index 2.
+* a palindromic number in bases 7 (3137) and 12 (11112).
+* a repunit in base 12, so it is a unique prime in the same base.
+* In base 10, 1572 is 24649, and 1582 is 24964, which uses the same digits. Numbers having this property are listed in OEIS: A072841. The previous entry is 13, and the next entry after 157 is 913.
+* Simak untuk [[keistimewaan² lainnya|https://primes.utm.edu/curios/page.php/157.html]].
+</blockquote>''
+
+Angka 157 ini merupakan media sehingga sistem mencapai skema '''in-out''' ke angka 17. Pada tabulasi berikut Anda bisa simak bagaima proses transfer '''57 ke 157''' dilakukan via angka 100.
+
+; ½ x (90 + 110) + 57 = 100 + 57 = 157
+
+```json
+layer| 1st |       2nd       |                3rd                |∑(2,3)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     |  7  |{19} | 38  | 62  | 63  | 64  | 93  | 94  | 95  | 139        |
+  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      5¨
+     |     |  8  | 20  |{39} | 65  | 66  | 68  | 96  | 97  | 98  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     |  9  | 21  | 40  |{43} | 67  | 69  | 99  | 100 | 101 | 286        |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      7¨
+     |     | 10  | 22  | 41  | 44  |{45} | 70  | 102 | 103 | 104 |            |
+  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 11  | 23  | 42  | 46  | 47  |{71} | 105 | 106 | 107 | 114        |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     11¨
+     |     |{12} | 24  | 25  | 48  | 49  | 72  |{108}| 109 |{110}|            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 13  |{26} | 27  | 50  | 51  | 73  | 74  |{111}| 112 | 247        |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     13¨
+     |     | 14  | 28  |{29} | 52  | 53  | 75  |{76} | 113 |{114}|            |
+  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 15  | 30  | 31  |{54} | 55  |{77} | 78  | 79  | 80  |{157}       |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     17¨
+     |     | 16  | 32  | 33  | 56  |{57} | 81  | 82  | 83  | 84  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 17  | 34  | 35  |{58} | 59  |{85} | 86  | 87  | 88  | 786        |
+  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     19¨
+     |     | 18  | 36  |{37} | 60  | 61  | 89  |{90} | 91  | 92  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+  ∑  |  21 | 150 |     |     |     |     |     |     |     |     | 1729
+
+     |--------------------------------------------------- 16¨ ---|
+     |--------------------------------------- 15¨ ---|
+     |--------------------------- 14¨ ---|
+     |--------------- 13¨ ---|
+     |--- 12¨ ---|
+```
+
+Dengan demikian ''57 ke 157'' ini simetris ke 114 via perkalian angka '''9 dan 11''' dengan akar 100 atau ''[[10#Pola|sepuluh (10)]]'' sekaligus sebagai jumlah '''2 dan 8''' dari 28 maupun bilangan '''prima ke-10''' yaitu 29.
+
+====Analogi====
+
+Untuk validasinya maka kita perlu mengambil suatu konstanta. Berikut dengan π yang digunakan di atas maka dari sekian banyak konstanta ada [[3|tiga (3)]] yang sering diambil yaitu (π,e,Φ):
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72682696-8248bd80-3b02-11ea-935f-d016e46da4fc.png width=500>|https://www.primesdemystified.com/#factorization]]
+
+Hubungan antara ketiganya belum dapat ditemukan, sejauh ini Euler dapat menghubungkan antara ''[[e dan π|https://id.m.wikipedia.org/wiki/Identitas_Euler]]'' memakai bilangan imajiner. 
+
+'''''e<sup>iπ</sup> = 1'''''
+
+Masing² konstanta ini digambarkan dalam bentuk lingkaran yang memuat angka yang umum diperlukan padahal sebenarnya mempunyai deret yang panjang.
+
+Jumlah digit masing² bisa mencapai trilyunan jumlahnya. Untuk ''Angka Euler'' Anda bisa lihat dia diawali dengan angka ''[[2|dua (2)]]'' sama dengan sistem kita ini.
+
+[[5#khusus|<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png width=600>]]
+
+Disini Anda dapat mengambil angka 157 sebagai bilangan prima ke-37 via ''[[10|sepuluh (10)]]'' angka tak berulang mulai bilangan ''[[Programming#pola|ke-1729]]'' sebagai kunci dari ''True Prime Pairs''.
+
+```json
+Euleur's Numbers:
+10 digit unrepeated 
+from 1729th = 0719425863
+
+3rd digit = 1
+7th digit = 5
+157 = 37th prime
+```
+
+Jika dengan cara ini kita sudah dapatkan angka 10 maka dapat dipastikan bahwasanya formasi dari 114 repository seluruhnya siap pada posisinya.
 
 ===Pattern===
 
