@@ -78,27 +78,31 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 6|https://en.
 
 ===Pola===
 
+Angka enam (6) pada mempunyai selisih objek tepat 100 atau 10² dengan jumlah bobot pada blok di urutan 6 dari 29 pada Skema-139 sedangkan posisinya sebagai sel ada di angka 30.
+
 ; [[1#Shape|∑<sub>6</sub>(30,30,5) = 65]]
 
 ```json
 id: 6
 
 ---+-----+-----
- 1 | 1   |{73}
+ 1 | 1   |{73}  Δ72
 ---+-----+-----
- 2 |{74} | 94
+ 2 |{74} | 94   Δ20
 ---+-----+-----
- 3 | 95  | 113
+ 3 | 95  | 113  Δ18
 ---+-----+-----
- 4 |{114}| 121
+ 4 |{114}| 121  Δ7
 ---+-----+-----
- 5 | 122 | 135
+ 5 | 122 | 135  Δ13
 ---+-----+-----
- 6 | 136 | 156
+ 6 | 136 | 156  Δ20
 ---+-----+-----
- 7 |{157}|{165}
+ 7 |{157}|{165} Δ8
 ---+-----+-----
 ```
+
+Formasi objeknya secara selisih angka tidak nampak ada keteraturan kecuali sentralnya juga di angka sama dengan total formasi dari komposisi yaitu '''tujuh (7)'''.
 
 ```json
 Twin Primes: 
