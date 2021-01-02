@@ -920,6 +920,81 @@ Hal yang menjadi prinsip pada projek ini adalah bahwasanya sistem alam itu tidak
 Karenanya untuk angka yang belum terpetakan maka kita akan cari skema lain lagi.
 
 ====Filosofi====
+
+Sampai disini pola dari angka dua (2) terhadap skema in-out dari 114 angka dasar berupa formasi 2 dan 5 pada angka 10 menjadi proses '''11 ke 200''' objek sudah selesai dijelaskan. 
+
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |  {15}|  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  286 |{200}|  86
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 |  31 |  139 |  41 |  98
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 |  43 |  247 | 200 |  47
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 |  53 |  157 |  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 |  65 |  786 | 192 | 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 | 1729 | 786 | 943
+```
+
+Berdasarkan pola yang sudah diuraikan sekarang kita simak satu persatu bagaimana angka dua (2) ini berperan dalam skema in-out tersebut.
+
+```json
+id: 2
+
+---+-----+-----+-----+-----+
+ 1 |{19} | 1   |{20} | 21  |-----------------------
+---+-----+-----+-----+-----+                       |
+ 2 | 18  | 21  | 39  | 60  |-----------------      |
+---+-----+-----+-----+-----+                 |     |
+ 3 | 63  | 40  | 103 |{143}|-----------      |     |
+---+-----+-----+-----+-----+           |     |     |
+ 4 | 37  | 104 | 141 | 245 |-----      |     |     |
+---+-----+-----+-----+-----+     |     |     |     |
+ 5 | 10  | 142 | 152 | 294 |-{10}|{13} |{12} |{12} |{18}
+---+-----+-----+-----+-----+     |     |     |     |
+ 6 | 24  | 153 |{177}| 332 |-----      |     |     |
+---+-----+-----+-----+-----+           |     |     |
+ 7 | 75  | 178 | 253 | 431 |-----------      |     |
+---+-----+-----+-----+-----+                 |     |
+ 8 | 30  | 254 | 284 | 538 |-----------------      |
+---+-----+-----+-----+-----+                       |
+ 9 | 1   | 285 | 286 |{571}|-----------------------
+===+=====+=====+=====+=====+
+45 |{277}|
+---+-----+
+
+Permutation:
+143 x 2 = 286
+143 = d(8), 286 = d(7)
+10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
+20x10 + 2x(13+12+18) = 200 + 2x(25+18) = 200 + 2x43 = 286
+```
+
+Kesimpulannya ini adalah proyeksi formasi angka '''12''' dari angka '''1 dan 2''' via angka 10 format (2,5) dimana angka '''dua (2)''' mengantar pasangan ke-2 yaitu ''11 dan 13'' dari 286 ke format '''dobel helix''' di angka 12x10 atau 120 yang  prosesnya dilakukan dalam '''lima (5)''' tahap:
+
+# tahap [[2#Node|satu (1)]]: proses prima ke-5 yaitu sebelas (11) via [[2#Node|96 sd 99]] berujung 11x7 di angka 77.
+# tahap [[2#Logics|dua (2)]]: prose prima kembar ke-5 dan ke-7 yaitu ke 11 dan 13 berujung di angka 286
+# tahap [[2#System|tiga (3)]]: proses prima ke-11 yaitu tigapuluh satu (31) berujung 10x20 di angka 200
+# tahap [[2#Pattern|empat (4)]]: proses prima ke-14 yaitu empatpuluh tiga (43) via 90+86 di angka 176
+# tahap [[2#Korelasi|lima (5)]]: proses prima ke-16 yaitu limapuluh tiga (53) via 11+23+86 di angka 120
+
+Formasi (3,4) mengantarkan angka dua (2) ke formasi (2,5) diawali dengan proses terhadap 200 objek hingga berujung di formasi sentral angka 25 terhadap selisih 286 antara span 500 ke 786.
+
+; digit (2,3,4,5) + object (286,200,176,120) = 4 + 286 + 496 = 786
+
+Kelima tahap ada dalam span ''100 ke 500'' dari 10^2 atas releksi mirror ''201 ke 102'' yang terkorelasi hexagon via '''39 dan 45''' ke angka ''[[50#Pola|limapuluh (50)]]'' terhadap ''86 dan 68'' yang selisihnya 11x2 atau 22.
+
+; 2 x 11 x 13 - 2 x 43 = 286 - 86 = 200 = 70 + 30 + 100
+
+Dari tahap (3,4,5) proses akan masuk tahap [[2#Template|enam (6)]] yaitu dari angka 78 ke 786 yang berkorelasi dengan bilangan² berikutnya hingga berujung prima ke-114 menuju angka 1729.
+
+Berikutnya kita bahas peran angka (3,4,5) dalam proses ini. 
+
 ====Analogi====
 
 Peran angka ''[[3|tiga (3)]]'' ke angka dua (2) membentuk ''Skema-23'' via formasi angka 123 yaitu [[2#Theory|(4,6,14)]] ke 200 objek dari formasi [[2#Outline|(70,30,100)]] yang diinisiasi selisih 4 dan 23 yaitu 19.
