@@ -70,42 +70,6 @@ Karena bilangan² prima ini merupakan angka prima kembar maka kita dapat posisik
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72533380-a9f01980-38a7-11ea-8609-6cb6f37645d1.jpg width=400>|https://www.primesdemystified.com/#factorization]]
 
-<table><tr>
-<td>[[<img src=https://user-images.githubusercontent.com/36441664/73049199-63ee1380-3eae-11ea-8b2b-dc789b5bdfc7.png>|https://hexnet.org/content/hexagonal-geometry]]</td>
-<td>
-
-```
-7 = 1 + 6
-13 = 1 + 6 + 6
-19 = 1 + 6 + 6 + 6
------------------- x
-7 x 13 x 19 = 1729
-```
-[[<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>|https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
-
-</td><td>
-[[Harshad number|https://en.wikipedia.org/wiki/Harshad_number]]
-```
-1 + 7 + 2 + 9 = 19
-1729 / 19 = 91
-91 Mirror 19
-```
-
-[[Kaprekar number|https://en.wikipedia.org/wiki/Kaprekar_number]]:
-```
-6048 + 1729 = 7777
-7777 x 7777 = 60481729
-```
-[[Programming#implementasi|Chetabahana number]]:
-```
-1 6 6 6 => 766
-786 = 766 + 19 + 1
-1729 = 786 + 157 + 786
-```
-
-</td>
-</tr></table>
-
 Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 6|https://en.wikipedia.org/wiki/6_(number)]]'' menurut wikipedia:
 
 <blockquote>
@@ -274,7 +238,9 @@ Jika kita gabung dengan dominasi angka enam (6) terhadap angka dua (2) dan tiga 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72911873-61d06b80-3d6d-11ea-8d83-6c56e3c41fda.png width=700>|https://github.com/chetabahana/chetabahana.github.io/files/4098298/Perfect.Ali.Pi.pdf]]
 
-Pada dasarnya kekuatan² ini tersimpan di angka 1729 tadi.<br>
+Pada dasarnya kekuatan² ini tersimpan di angka '''[[6#Skema|1729]]''' tadi.<br>
+
+Bagaimana ceritanya bisa sampai pada kesimpulan ini?<br>
 Ini yang akan kita bahas lebih jauh.
 
 ====Frame====
@@ -300,6 +266,44 @@ Penemuan keistimewaan baik dari angka ''[[1729]]'' maupun angka ''[[139]]'' ini 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73604434-419d7980-45c3-11ea-8ad0-b62d8a27c5b0.png width=600>|https://en.wikipedia.org/wiki/1729_(number)]]
 
+===Form===
+
+<table><tr>
+<td>[[<img src=https://user-images.githubusercontent.com/36441664/73049199-63ee1380-3eae-11ea-8b2b-dc789b5bdfc7.png>|https://hexnet.org/content/hexagonal-geometry]]</td>
+<td>
+
+```
+7 = 1 + 6
+13 = 1 + 6 + 6
+19 = 1 + 6 + 6 + 6
+------------------ x
+7 x 13 x 19 = 1729
+```
+[[<img src=https://user-images.githubusercontent.com/36441664/72199762-e8827000-3472-11ea-8185-d8caf6c77af3.jpg>|https://mathinstructor.net/2014/04/ncert-solutions-class-6th-chapter-3-playing-with-numbers-exercise-3-5-question-6/]]
+
+</td><td>
+[[Harshad number|https://en.wikipedia.org/wiki/Harshad_number]]
+```
+1 + 7 + 2 + 9 = 19
+1729 / 19 = 91
+91 Mirror 19
+```
+
+[[Kaprekar number|https://en.wikipedia.org/wiki/Kaprekar_number]]:
+```
+6048 + 1729 = 7777
+7777 x 7777 = 60481729
+```
+[[Programming#implementasi|Chetabahana number]]:
+```
+1 6 6 6 => 766
+786 = 766 + 19 + 1
+1729 = 786 + 157 + 786
+```
+
+</td>
+</tr></table>
+
 Posisi desimal ke-1729 adalah awal dari kemunculan berurutan pertama kalinya dari sepuluh digit tanpa pengulangan dalam representasi desimal dari ''[[Angka Euler (<i>e</i>)|https://en.wikipedia.org/wiki/E_(mathematical_constant)]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/73480257-261c4e00-43cc-11ea-8c80-b2cd7b8d98b0.png>|https://www.mathpages.com/home/kmath287.htm]]
@@ -309,7 +313,6 @@ Hal yang menarik adalah bahwasanya ''[[Leonhard Euler|https://en.wikipedia.org/w
 Angka tahun ini persis setahun sebelum angka [[1729]].<br>
 Angka yang sedang kita bahas pada halaman ini.
 
-===Form===
 ====Shape====
 ====Profile====
 ===Node===
