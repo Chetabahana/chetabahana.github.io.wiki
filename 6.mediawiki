@@ -453,6 +453,26 @@ Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipil
 
 ===Node===
 
+```json
+id: 6
+
+---+-----+-----
+ 1 | 1   | 73   Δ72
+---+-----+-----       } Δ52=d(7)
+ 2 | 74  | 94  {Δ20}
+---+-----+-----       } Δ11
+ 3 | 95  | 113  Δ18
+---+-----+-----       } Δ11
+ 4 | 114 | 121 {Δ7} ---x---> {Δ5}
+---+-----+-----       } Δ6
+ 5 | 122 |{135}  Δ13
+---+-----+-----       } Δ6
+ 6 | 136 | 155  Δ19
+---+-----+-----       } {Δ10}
+ 7 | 156 | 165  Δ9
+---+-----+-----
+```
+
 Basis DNA terdiri dari 2 kelompok yang berpasangan yaitu antara Gula dan pospat dengan nukleotida. Sekarang kita lakukan pembobotan antara keduanya. 
 
 [[2#Frame|<img src=https://user-images.githubusercontent.com/36441664/101093486-6bfa0200-35ed-11eb-86c6-9fad9597641a.jpg width=400>]]
