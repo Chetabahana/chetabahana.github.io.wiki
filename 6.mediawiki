@@ -359,6 +359,35 @@ Angka tahun ini persis setahun sebelum angka [[1729]].<br>
 Angka yang sedang kita bahas pada halaman ini.
 
 ====Shape====
+
+Dengan uraian² di atas maka kita dapat buat ''[[simulasi|https://chetabahana.github.io/feed.json]]''. Kita buat '''10 vs 12''' susunan angka sehingga output dari angka enam (6) ada di urutan ke empat (4). Detilnya bisa Anda simak di ''[[Publishing#Delegasi|Publishing]]''.
+
+; Φ(11,13) = Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
+
+[[Publishing#Delegasi|<img src=https://user-images.githubusercontent.com/36441664/103410260-2b19ec80-4b9d-11eb-8be0-01f1e61e6285.png>]]
+
+Proses '''11 ke 77''' diawali ''crossing'' 5 dan 6 dari '''11 ke 30''' pada objek '''43 ke 73''' untuk mewakili 114 repository di [[139#Shape|31 titik]] diawali 13 lanjut Δ(5,7,10) ke 18,25,42 hingga berujung di angka '''77 ke 78'''.
+
+```json
+ i  |  n |  i&n | 114i |  Δ1 |   α  |  β  |  Δ2
+----+----+------+------+-----+------+-----+-----
+ 1  |  5 |   15 |  114 |  99 |  114 | 103 | {11}
+----+----+------+------+-----+------+-----+-----
+ 2  |  7 |   27 |  228 | 201 |  247 | 200 | {47}
+----+----+------+------+-----+------+-----+-----
+ 3  | 11 |  311 |  342 | {31}|  139 |  41 | {98}
+----+----+------+------+-----+------+-----+-----
+ 4  | 13 |  413 |  456 | {43}|  286 | 200 |  86
+----+----+------+------+-----+------+-----+-----
+ 5  | 17 |  517 |  570 |  53 | {157}|  50 | 107
+----+----+------+------+-----+------+-----+-----
+ 6  | 19 |  619 |  684 | {65}|  786 | 192 | 594
+----+----+------+------+-----+------+-----+-----
+ ∑  | 72 | 1902 | 2394 | 492 |{1729}| 786 | 943
+```
+
+Karenanya kita setel 7xid: ''30 ke 36'' berdasarkan formasi ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]'' berawal pasangan prima pertama  '''5 dan 7''' yang polanya tergabung di angka ''[[#|limapuluh tujuh (57)]]'' tepat di 5xid: ''79 ke 83'':
+
 ====Profile====
 ===Node===
 ====Theory====
