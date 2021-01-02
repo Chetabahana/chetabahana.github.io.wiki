@@ -1131,6 +1131,14 @@ Untuk simulasikan proses ini kedalam pemrograman maka kita siapkan 168 bilanganÂ
 
 Tugas pertama yang akan dilakukan oleh sistem ini adalah membuat kerangka bagi 139 objek turunan dari tujuh (7) objek yang kita sudah setel. Detilnya bisa anda ikuti pada uraian angka ''[[102#Profile|seratus dua (102)]]'' yang hasilnya adalah seperti berikut ini:
 
+* layar-1 ada 6 angka, digandakan 6x ke 36 maka ada 6 - 1 atau '''5''' yang rangkap
+* layar-2 ada 36 angka, digandakan 6x ke 216 maka ada 36 - 6 atau '''30''' yang rangkap
+* layar-3 ada 72 angka, digandakan 6x ke 432 maka ada 72 - 36 - 6 atau '''30''' yang rangkap
+
+Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi:
+
+; 114 x 6 - 5 - 30 - 30 = 684 - 65 = 619 = 114th prime
+
 [[1#Shape|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
 
 ====Outlook====
