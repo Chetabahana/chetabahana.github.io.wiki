@@ -548,6 +548,30 @@ Pada tahap awal di id: 30 sd 36 ini kita terapkan ''[[Flowchart#Skema|Flowchart]
 
 ==Konsep==
 
+Konsep yang dibawa oleh pola angka enam (6) dapat dijelaskan via Skema ''True Prime Pairs'' dimana formasi dibawa ke angka prima kembar ke 113 dan -114 yaitu '''617 dan 619'''.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     | {1} | {5}
+  1  +-----+
+     |  2  | {7}
+-----+-----+---   } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------
+     |  5  | {17}
+  3  +-----+      } 36
+     | {6} | {19}
+-----+-----+------
+```
+
+Prosesnya dimulai dari pasangan yang pertama yaitu '''5 dan 7''' berujung sampai span angka 157 yang di transcript dalam formasi '''9 ke 10''' yaitu di angka '''156 ke 165'''.
+
 ; 1 + 5x6 + 7x6 = 1 + 72 = 73
 
 ```json
