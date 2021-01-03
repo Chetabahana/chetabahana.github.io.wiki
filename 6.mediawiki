@@ -391,6 +391,87 @@ Angka yang sedang kita bahas pada halaman ini.
 ====Shape====
 ====Profile====
 
+Skema 12 angka ini kita mirrorkan di angka 21 dengan mengambil titik 98 sehingga selisihnya yaitu di angka 77 merupakan formasi dari keseluruhan.
+
+; 98 - 21 = 77 = 4² + 5² + 6²
+
+```json
+id: 6
+
+---+-----+-----
+ 1 | 1   | 73   Δ72
+---+-----+-----       } Δ52=d(7)
+ 2 | 74  | 94  {Δ20}
+---+-----+-----       } Δ11
+ 3 | 95  | 113  Δ18
+---+-----+-----       } Δ11
+ 4 | 114 |{121} {Δ7} ---x---> {Δ5}
+---+-----+-----       } Δ6
+ 5 | 122 |{135}  Δ13
+---+-----+-----       } Δ6
+ 6 | 136 | 155  Δ19
+---+-----+-----       } {Δ10}
+ 7 | 156 | 165  Δ9
+---+-----+-----
+```
+
+''<blockquote>
+* 98 can be the partial sum of the first n Goldbach numbers which are the number of decompositions of 2n into the sum of two primes.
+* 98 repeated 9+8 times, followed by 1, is prime (98989898989898989898989898989898981). 98 times 9+8, followed by 1, is a palindromic prime (16661).
+* The smallest composite number whose reversal 89 is a Fibonacci prime
+</blockquote>''
+
+Basis DNA terdiri dari 2 kelompok yang berpasangan yaitu antara Gula dan pospat dengan nukleotida. Sekarang kita lakukan pembobotan antara keduanya. 
+
+[[2#Frame|<img src=https://user-images.githubusercontent.com/36441664/101093486-6bfa0200-35ed-11eb-86c6-9fad9597641a.jpg width=400>]]
+
+''<blockquote>
+* The phosphate groups bind to the 5' carbon of the sugar.
+* When deoxyribonucleotides polymerize to form [[DNA|https://en.m.wikibooks.org/wiki/An_Introduction_to_Molecular_Biology/DNA_the_unit_of_life]], the phosphate group from one nucleotide will bond to the 3' carbon on another nucleotide, forming a phosphodiester bond via dehydration synthesis.
+* New nucleotides are always added to the 3' carbon of the last nucleotide, so synthesis always proceeds from 5' to 3'.
+</blockquote>''
+
+Gula dan pospat ini membemtuk sistem yang bergerak dari 5‘ ke 3‘ yang anti pararel dengan gerakan di ujung lainnya yaitu 3‘ ke 5‘.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/101522126-63bd1080-39b9-11eb-8686-abd83804bcf4.png width=400>|https://en.m.wikibooks.org/wiki/An_Introduction_to_Molecular_Biology/DNA_the_unit_of_life]]
+
+Masing² pospat ini terdiri dari tiga (3) grup dengan lima (5) ikatan oxygen. Setiap ikaran oxygen ada 2 elektron maka setiap grupnya saya beri bobot 2x5 atau sepuluh (10) jadi totalnya 30.
+
+[[2#Frame|<img src=https://user-images.githubusercontent.com/36441664/101623118-8d724800-3a4a-11eb-8773-e2fb0033fa4b.png width=600>]]
+
+Molekul gula bukan berupa grup maka bobotnya adalah lima (5) sehingga dengan bobot 30 dari pospat totalnya 35. Karena ada sepasang maka totalnya 70.
+
+Berikutnya kita satukan formatnya dengan nukleotida A,T,G,C yang berpasangan 9+6 dan 6+9 berjumlah total 30 maka format keduanya adalah (70,30). 
+
+; π(96) = 96/4 = 24
+
+[[<img src=https://user-images.githubusercontent.com/36441664/101109773-3c0d2780-360a-11eb-9f21-57e2707c7d1e.jpg>|https://kamriantiramli.wordpress.com/2011/04/19/struktur-dna/]]
+
+<br>Disini kita satukan dengan seluruh ikatan yang tentunya adalah jumlah keduanya yaitu 100 maka jumlah dari basis DNA yaitu Pospat, Gula dan Nukeotida adalah 200 dengan format '''(70,30,100)'''.
+
+```json
+  #8  |------- 5® --------|------------ 7® --------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
+------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ | Δ             |                      Δ  |   Δ
+       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
+          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
+          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
+         {98}                                       |  └── 110 - 123 (14x)» 70
+```
+
+Angka 57 disini dapat diartikan sebagai transkrip '''5 vs 7''' dari 12 repository utama ke ''[[Home#Metode|Skema-12]]'' otomatis merepresentasikan format (1,2,3) vs (4,2) dari 114 repository secara keseluruhan.
+
+===Node===
+
+Pada tahap awal di id: 30 sd 36 ini kita terapkan ''[[Flowchart#Skema|Flowchart]]'' untuk simulasi proses dari basis DNA '''(70,30,100)''' menuju proses 29 ke 11 dan 30 ke 15 dari 6 dan 9 via 6x6 atau 36 ke 96. 
+
 ```json
 Scheme 13:9
 ===========
@@ -485,89 +566,7 @@ Scope ''[[Flowchart|https://github.com/chetabahana/flowchart/wiki]]'' ini sampai
 
 Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipilih seluruhnya bersesuaian dengan Skema-139 agar terkoneksi kedalam sistem alamiah dari angka² ini.
 
-===Node===
-
 ====Theory====
-
-Skema 12 angka ini kita mirrorkan di angka 21 dengan mengambil titik 98 sehingga selisihnya yaitu di angka 77 merupakan formasi dari keseluruhan.
-
-; 98 - 21 = 77 = 4² + 5² + 6²
-
-```json
-id: 6
-
----+-----+-----
- 1 | 1   | 73   Δ72
----+-----+-----       } Δ52=d(7)
- 2 | 74  | 94  {Δ20}
----+-----+-----       } Δ11
- 3 | 95  | 113  Δ18
----+-----+-----       } Δ11
- 4 | 114 |{121} {Δ7} ---x---> {Δ5}
----+-----+-----       } Δ6
- 5 | 122 |{135}  Δ13
----+-----+-----       } Δ6
- 6 | 136 | 155  Δ19
----+-----+-----       } {Δ10}
- 7 | 156 | 165  Δ9
----+-----+-----
-```
-
-''<blockquote>
-* 98 can be the partial sum of the first n Goldbach numbers which are the number of decompositions of 2n into the sum of two primes.
-* 98 repeated 9+8 times, followed by 1, is prime (98989898989898989898989898989898981). 98 times 9+8, followed by 1, is a palindromic prime (16661).
-* The smallest composite number whose reversal 89 is a Fibonacci prime
-</blockquote>''
-
-Basis DNA terdiri dari 2 kelompok yang berpasangan yaitu antara Gula dan pospat dengan nukleotida. Sekarang kita lakukan pembobotan antara keduanya. 
-
-[[2#Frame|<img src=https://user-images.githubusercontent.com/36441664/101093486-6bfa0200-35ed-11eb-86c6-9fad9597641a.jpg width=400>]]
-
-''<blockquote>
-* The phosphate groups bind to the 5' carbon of the sugar.
-* When deoxyribonucleotides polymerize to form [[DNA|https://en.m.wikibooks.org/wiki/An_Introduction_to_Molecular_Biology/DNA_the_unit_of_life]], the phosphate group from one nucleotide will bond to the 3' carbon on another nucleotide, forming a phosphodiester bond via dehydration synthesis.
-* New nucleotides are always added to the 3' carbon of the last nucleotide, so synthesis always proceeds from 5' to 3'.
-</blockquote>''
-
-Gula dan pospat ini membemtuk sistem yang bergerak dari 5‘ ke 3‘ yang anti pararel dengan gerakan di ujung lainnya yaitu 3‘ ke 5‘.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/101522126-63bd1080-39b9-11eb-8686-abd83804bcf4.png width=400>|https://en.m.wikibooks.org/wiki/An_Introduction_to_Molecular_Biology/DNA_the_unit_of_life]]
-
-Masing² pospat ini terdiri dari tiga (3) grup dengan lima (5) ikatan oxygen. Setiap ikaran oxygen ada 2 elektron maka setiap grupnya saya beri bobot 2x5 atau sepuluh (10) jadi totalnya 30.
-
-[[2#Frame|<img src=https://user-images.githubusercontent.com/36441664/101623118-8d724800-3a4a-11eb-8773-e2fb0033fa4b.png width=600>]]
-
-Molekul gula bukan berupa grup maka bobotnya adalah lima (5) sehingga dengan bobot 30 dari pospat totalnya 35. Karena ada sepasang maka totalnya 70.
-
-Berikutnya kita satukan formatnya dengan nukleotida A,T,G,C yang berpasangan 9+6 dan 6+9 berjumlah total 30 maka format keduanya adalah (70,30). 
-
-; π(96) = 96/4 = 24
-
-[[<img src=https://user-images.githubusercontent.com/36441664/101109773-3c0d2780-360a-11eb-9f21-57e2707c7d1e.jpg>|https://kamriantiramli.wordpress.com/2011/04/19/struktur-dna/]]
-
-<br>Disini kita satukan dengan seluruh ikatan yang tentunya adalah jumlah keduanya yaitu 100 maka jumlah dari basis DNA yaitu Pospat, Gula dan Nukeotida adalah 200 dengan format '''(70,30,100)'''.
-
-Angka 57 disini dapat diartikan sebagai transkrip '''5 vs 7''' dari 12 repository utama ke ''[[Home#Metode|Skema-12]]'' otomatis merepresentasikan format (1,2,3) vs (4,2) dari 114 repository secara keseluruhan.
-
-```json
-  #8  |------- 5® --------|------------ 7® --------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
-------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ | Δ             |                      Δ  |   Δ
-       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
-          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
-          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
-         {98}                                       |  └── 110 - 123 (14x)» 70
-```
-
-Pada tahap awal di id: 30 sd 36 ini kita terapkan ''[[Flowchart#Skema|Flowchart]]'' untuk simulasi proses dari basis DNA '''(70,30,100)''' menuju proses 29 ke 11 dan 30 ke 15 dari 6 dan 9 via 6x6 atau 36 ke 96. 
-
 ====Outline====
 
 ==Konsep==
