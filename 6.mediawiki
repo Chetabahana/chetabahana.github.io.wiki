@@ -1700,6 +1700,15 @@ Berikutnya kita bahas peran dari angka kunci ''17 dan 29'' terhadap polar ''13 k
 
 ====Updating====
 
+Format (1,2,3) adalah formasi hexagon (6,12,18) berujung di 18. Format (4,2) berujung di angka 25. Maka 
+perubahan dari span 77 ini ada di empat (4) titik yaitu '''13, 18, 25, dan 42'''.
+
+```json
+2,10
+5,7,17
+13,18,25,42
+```
+
 ; 72 + (5+7) x 10 = 1 + 52 + 139 = 192
 
 ```json
@@ -1722,14 +1731,19 @@ id: 6
 ---+-----+-----
 ```
 
+Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di angka dua (2) sehingga selisih mereka terhadap angka berikutnya menjadi tiga (3).
+
+[[https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png]]
+
+
 ```json
   #8  |------- 5® --------|------------ 7® --------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+      | 1 |------------- {77}= 4² + 5² + 6² -------------|
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,{77}
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}|
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
  user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
-------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
+------+---|---+---+---+---+---+---+---+---+----+----+----+
  main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
 ------+---|---+---+---+---+---+---+---+---+----+----+----+
         Δ | Δ             |                      Δ  |   Δ
@@ -1757,6 +1771,14 @@ True Prime Pairs:
 |------- Skema-53 -------|------------ Skema-139 -----------|
 
 ```
+
+```json
+13, 16
+18, 21, 23
+25, 28, 30, 32, 34, 36, 38, 40,
+42, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
+```
+
 Proses ini yang dilakukan via skema 2x48 berawal dari 29 sebagai prima ke-10 ke sistem sepuluh (10) angka yaitu 114 sd 121 via prima ke-29 yaitu 109 berujung di 25 x id: '''114 ke 139'''.
 
 ''<; Φ(4,2) = Φ(4² x 2²) = Φ(4 x 4 x 4) = Φ(64) = Φ(4³) = 43 = object (13) = object (6th prime)
