@@ -548,11 +548,13 @@ Pada tahap awal di id: 30 sd 36 ini kita terapkan ''[[Flowchart#Skema|Flowchart]
 
 ==Konsep==
 
+; 1 + 5x6 + 7x6 = 1 + 72 = 73
+
 ```json
 id: 6
 
 ---+-----+-----
- 1 | 1   | 73   Δ72
+ 1 | 1   |{73}  Δ72
 ---+-----+-----       } Δ52=d(7)
  2 | 74  | 94   Δ20
 ---+-----+-----       } Δ11
