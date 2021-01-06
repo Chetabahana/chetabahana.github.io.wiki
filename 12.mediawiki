@@ -141,29 +141,6 @@ Berdasarkan Skema-12 formasinya merupakan formasi '''11 dan 19''' ke angka 30 ma
         7  19  27  39  46  57  68  78  85   98  108  113
 ```
 
-====Frame====
-
-Karena 23 merupakan silang 2 ke 3 maka 30 ini harus mewakili formasi 3 ke 4 dari 13 ke 17 jadi di blok 19 yang kita susun harus kita teruskan sebanyak empat (4) kotak:
-
-```json
-
------+-----+-----+                                                            ---
- 12¨ |  9  | 10  | 2¤                    12¨                                  12¨
-     +-----+-----+-----+                ---  } 23                             ---
- 11¨ | 11  | 12  | 13  | {3¤}            11¨                                   |
------+-----+-----+-----+-----+          ---  } 30                             30¨
- 19¨ | 14  | 15  | 16  | 17  | {4¤}      19¨                                   |
------+-----+-----+-----+-----+                                                ---
-```
-
-Dengan demikian secara keseluruhan gabungan urutan 1 & 2 dengan 3 & 4 akan berupa formasi (2,3,4) berupa sembilan (9) proses dari angka 9 ke 17.
-
-; 36 + 48 + 6 = 36 + 54 = 9 x (4 + 6) = 9 x 10 = 90
-
-[[Home#Finalisasi|<img src=https://user-images.githubusercontent.com/36441664/93509585-201eb180-f94a-11ea-9247-174ca1130d6c.gif width=700>]]
-
-===Form===
-
 ; 1 + 618 = 619 = 114th prime
 
 [[10#Scheme|<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>]]
@@ -186,6 +163,29 @@ Scheme-139:
  13 |  5  |*2:2:2 |  1  |  30 |  4  |  10 | {50}|  -  |  -  |  -  |  95 |
 ----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
 ```
+
+====Frame====
+
+Karena 23 merupakan silang 2 ke 3 maka 30 ini harus mewakili formasi 3 ke 4 dari 13 ke 17 jadi di blok 19 yang kita susun harus kita teruskan sebanyak empat (4) kotak:
+
+```json
+
+-----+-----+-----+                                                            ---
+ 12¨ |  9  | 10  | 2¤                    12¨                                  12¨
+     +-----+-----+-----+                ---  } 23                             ---
+ 11¨ | 11  | 12  | 13  | {3¤}            11¨                                   |
+-----+-----+-----+-----+-----+          ---  } 30                             30¨
+ 19¨ | 14  | 15  | 16  | 17  | {4¤}      19¨                                   |
+-----+-----+-----+-----+-----+                                                ---
+```
+
+Dengan demikian secara keseluruhan gabungan urutan 1 & 2 dengan 3 & 4 akan berupa formasi (2,3,4) berupa sembilan (9) proses dari angka 9 ke 17.
+
+; 36 + 48 + 6 = 36 + 54 = 9 x (4 + 6) = 9 x 10 = 90
+
+[[Home#Finalisasi|<img src=https://user-images.githubusercontent.com/36441664/93509585-201eb180-f94a-11ea-9247-174ca1130d6c.gif width=700>]]
+
+===Form===
 
 Berdasarkan konfigurasi hexagon ini kita akan sampai pada pemetaan berupa matriks '''6x6''' dari formasi angka 66 seperti yang tampak pada gambar berikut di bawah ini:
 
