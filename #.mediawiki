@@ -1099,20 +1099,22 @@ Lokasi dari angka² ini dapat ditelusuri pada tabel berikut dimana yang diberi h
 
 Dengan mengatur penempatan angka ''[[0#pola| nol (0)]]'' maka semua angka ini akan muncul dimana angka 9, 19, 28, 37, 46, 91 dan 99 menjadi ''[[Program#pattern|titik terminasi]]'' pada masing² kelompok.
 
-```
+```json
 ---+---
  0.  -   10.  10   20.  200   29.  2000   38.  20000   55. 1000000
  1.  1   11.  20   21.  300   30.  3000   39.  30000   64. 10000000
  2.  2   12.  30   22.  400   31.  4000   40.  40000   73. 100000000
  3.  3   13.  40   23.  500   32.  5000   41.  50000   82. 1000000000
- 4.  4   14.  50   24.  600   33.  6000   42.  60000   91. 10000000000
+ 4.  4   14.  50   24.  600   33.  6000   42.  60000 {91}. 10000000000
  5.  5   15.  60   25.  700   34.  7000   43.  70000   ..
  6.  6   16.  70   26.  800   35.  8000   44.  80000   ..
  7.  7   17.  80   27.  900   36.  9000   45.  90000   ..
- 8.  8   18.  90   28. 1000   37. 10000   46. 100000   99. 90000000000
+ 8.  8   18.  90 {28}. 1000   37. 10000   46. 100000   99. 90000000000
  9.  9   19. 100
 ---+
 ```
+
+[[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72741939-45042e80-3bdb-11ea-9dc6-0096ec2a87d8.jpg width=800>|https://www.primesdemystified.com/#primingthesquares]]
 
@@ -1300,8 +1302,6 @@ Ini adalah bagan kromosom yang asli dari presentasi berjudul: ''[[Genetics|https
 Dia inilah yang berhasil membuktikan bahwa kromosom manusia terdiri dari '''''23 pasang''''', bukan 24 pasang seperti yang diyakini para ahli² genetika dunia pada saat itu sejak lama. 
 
 ''<blockquote>The number of human chromosomes was published in 1923 by Theophilus Painter. By inspection through the microscope, he counted 24 pairs, which would mean 48 chromosomes. His error was copied by others and it was not until 1956 that the true number, 46, was determined by Indonesia-born cytogeneticist Joe Hin Tjio. - ([[Wikipedia|https://en.wikipedia.org/wiki/Chromosome]])</blockquote>''
-
-[[https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg]]
 
 ```json
 
