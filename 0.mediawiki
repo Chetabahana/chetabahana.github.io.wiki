@@ -486,18 +486,6 @@ layer|  i    |   f
 
 '''''[[11#Pola|sebelas (11)]]'''''
 
-Perhatikan bahwa angka tujuh (7), tigabelas (13), dan sembilanbelas (19) ketiganya mempunyai karakter yang berdiri sendiri. Pada kelompok pertama karakter ini ada di faktor nya {167 (7), 271 (13), 195 (19)} sedangkan pada kelompok kedua ada di index nya {11:7, 13:9. 19:12}.
-
-Karakter ini tidak nampak pada kelompok ketiga, namun dia akan muncul jika kita ambil replikasi dari index dan faktor selain dari ketiga angka tersebut yaitu urutan{5®, 2®, 6® dan 6®}:
-
-```json
-5® + 2® = 7®
-7® + 6® = 13®
-13® + 6® = 19®
-```
-
-Dengan demikian konfigurasi ini tak lain adalah refleksi dari formasi-1729 namun sudah dengan menyertakan vektor sehingga formatnya kembali ke "true prime pairs".
-
 ```json
 layer|  i    |   f
 -----+-------+------
@@ -1775,9 +1763,19 @@ Permutation:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/89131380-98661a80-d536-11ea-8879-1e1311edba95.png>|https://github.com/chetabahana/skema/wiki]]
 
-<br>Berikut kita ulas skemanya.
-
 ====Manuscript====
+
+Perhatikan bahwa angka tujuh (7), tigabelas (13), dan sembilanbelas (19) ketiganya mempunyai karakter yang berdiri sendiri. Pada kelompok pertama karakter ini ada di faktor nya {167 (7), 271 (13), 195 (19)} sedangkan pada kelompok kedua ada di index nya {11:7, 13:9. 19:12}.
+
+Karakter ini tidak nampak pada kelompok ketiga, namun dia akan muncul jika kita ambil replikasi dari index dan faktor selain dari ketiga angka tersebut yaitu urutan{5®, 2®, 6® dan 6®}:
+
+```json
+5® + 2® = 7®
+7® + 6® = 13®
+13® + 6® = 19®
+```
+
+Dengan demikian konfigurasi ini tak lain adalah refleksi dari formasi-1729 namun sudah dengan menyertakan vektor sehingga formatnya kembali ke "true prime pairs".
 
 [[https://user-images.githubusercontent.com/36441664/97461452-5d765600-1970-11eb-89b8-6ba725d02a51.gif]]
 
