@@ -1226,13 +1226,13 @@ Berikut akan saya uraikan korelasi dengan topik yang sedang dibahas.
 
 Contoh simplenya bisa saya uraikan dengan proses terhadap pembagian dari suatu bilangan terhadap angka tujuh (7) seperti misalnya 8/7 adalah 1,142857142857142857142857... 
 
-* Kita bagi input angka dengan tujuh (7). Anda dapatkan bilangan berulang 1,4,2,8,5,7.
+* Kita bagi input angka dengan tujuh (7). Anda dapatkan bilangan berulang '''1,4,2,8,5,7'''.
 * Nah angka 1 adalah input terhadap angka 4,2,8,5 dan 7 yang terus berulang tadi,
 * Kemudian kita dapatkan hasil output yang pertama misalkan angkanya 100,
 * 100 ini harus berlaku angka 1 terhadap 4,2,8,5,7 urutan yang kedua,
 * Output yang ketiga juga berlaku angka 1 terhadap urutan ketiga,
 * Demikian seterusnya. Maka Anda lihat input dan output lain
-* Namun polanya sama, yaitu 4,2,8,5,7 tadi.
+* Namun '''polanya sama''', yaitu 4,2,8,5,7 tadi.
 
 Dari semua referensi yang saya dapat maka chart ini yang menurut saya paling mendekati kriteria yang saya uraikan di atas. Anda bisa lihat detilnya di halaman ''[[Home#Orientasi|Pratinjau]]''.
 
@@ -1246,8 +1246,8 @@ Disitu saya uraikan bagaimana cara mentabulasi angka² yang tertera pada chart n
 
 layer| 1st |       2nd       |                3rd                |∑(2,3)
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     |  7  |{19} | 38  | 62  | 63  | 64  | 93  | 94  | 95  | 139        |
-  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      5¨
+     |     | {7} |{19} | 38  | 62  | 63  | 64  | 93  | 94  | 95  | 139        |
+  i  + {1} +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      5¨
      |     |  8  | 20  | 39  | 65  | 66  | 68  | 96  | 97  | 98  |            |
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
      |     |  9  | 21  | 40  |{43} | 67  | 69  | 99  | 100 | 101 | 286        |
@@ -1268,7 +1268,7 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
      |     | 17  | 34  | 35  | 58  | 59  | 85  | 86  | 87  | 88  | 786        |
   o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     19¨
-     |     | 18  | 36  | 37  | 60  | 61  | 89  | 90  | 91  |{92} |            |
+     |     | 18  | 36  | 37  | 60  | 61  | 89  | 90  | 91  | 92  |            |
 -----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
   ∑  |  21 | 150 |     |     |     |     |     |     |     |     | 1729
 
@@ -1276,10 +1276,10 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |--------------------------------------- 15¨ ---|
      |--------------------------- 14¨ ---|
      |--------------- 13¨ ---|
-     |-- {12¨} --|
+     |--  12¨  --|
 ```
 
-Nah solusinya saya atur lagi sehingga hasil outputnya di angka '''17''' dimana dia ini adalah gabungan angka '''1 dan 7''' di formasi input. Ini yang akan kita bahas mulai dari angka '''''[[0#Skema|nol (0)]]'''''.
+Nah solusinya saya atur lagi sehingga hasil output di angka '''71 ke 17''' dimana dia adalah gabungan angka '''1 dan 7''' dari formasi input. Inilah yang akan kita bahas mulai dari angka '''''[[0#Skema|nol (0)]]'''''.
 
 Uraiannya akan banyak halaman. Berikut saya jelaskan secara garis besarnya.
 
