@@ -1908,52 +1908,28 @@ Permutation:
 
 '''''[[29#Pola|duapuluh sembilan (29)]]'''''
 
+Karakter ini tidak nampak pada kelompok ketiga, namun dia akan muncul jika kita ambil replikasi dari index dan faktor selain dari ketiga angka tersebut yaitu urutan{5®, 2®, 6® dan 6®}:
+
 ```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|      i   |   f
------+----------+------
-     |    1,2:1 | (2,3) --------------              -------------
-     +----------+                     |
-     |      3:2 | (7)                 |
-     +----------+------               |
-     |    4,6:3 | (10,11,12) ---      |
-  1  +----------+               |     |
-     |      7:4 | (13)          | 5®  |             5' and 3' = 8'
-     +----------+------         |     |
-     |   {8},9:5| (14,15) ------      |
-     +----------+                     |
-     |    10:{6}| (19)                |
------+----------+------               | 6®          ------------- } 2 x 8' = 28Δ
-     |     11:7 | (20)                |
-     +----------+                     |
-     |     12:8 | (26) ---------      |
-     +----------+               |     |  
-     |     13:9 | (27)          | 2®  |            3' and 5' = 8'
-  2  +----------+------         |     |
-     |    14:10 | (28)  --------      |
-     +----------+                     |
-     | 15,18:11 | (29,30,31,32) ------
-     +----------+
-     |    19:12 | (36)            28Δ
------+----------+----------------  | ------       <-------
-     |    20:13 | (38) = 3 & 8 = 2 & 8' + 1 & 8' 
-     +----------+                             |
-     | 21,22:14 | (40,41) ------------        |
-     +----------+                     |       |
-     |    23:15 | (42)                | 6®    8'= 3' and 5'
-  3  +----------+                     |
-     | 24,27:16 | (43,44,45,46) ------
-     +----------+
-     |    28:17 | (50)
-     +----------+
-     |    29:18 | ({68}) √
------+----------+------                           <-------
-
-Permutation:
-36 = 2² x 3² = 6 x 6
+5® + 2® = 7®
+7® + 6® = 13®
+13® + 6® = 19®
 ```
+
+Dengan demikian konfigurasi ini tak lain adalah refleksi dari formasi-1729 namun sudah dengan menyertakan vektor sehingga formatnya kembali ke "true prime pairs".
+
+[[https://user-images.githubusercontent.com/36441664/97461452-5d765600-1970-11eb-89b8-6ba725d02a51.gif]]
+
+; 168 + 618 = 786
+
+[[Program#internal|<img src=https://user-images.githubusercontent.com/36441664/81296848-b8538280-909c-11ea-98ec-a75475f0ad52.png>]]
+
+Skema ''2 dan 3'' ini akan berlanjut ke repository dari angka '''2 sd 114''' kecuali di angka ''[[9#pola|sembilan (9)]]'' jadi semua ada 112 repository dimana yang 12 adalah repository dari Skema 12.
+
+; 102 - 100 = 2
+
+[[https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif]]
+
 
 [[Home#Delegasi|<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>]]
 
@@ -2015,28 +1991,6 @@ Perhatikan bahwa angka tujuh (7), tigabelas (13), dan sembilanbelas (19) ketigan
 <br>Pada kelompok pertama karakter ini ada di faktor nya {167 (7), 271 (13), 195 (19)} sedangkan pada kelompok kedua ada di index nya {11:7, 13:9. 19:12}.
 
 ====Manuscript====
-
-Karakter ini tidak nampak pada kelompok ketiga, namun dia akan muncul jika kita ambil replikasi dari index dan faktor selain dari ketiga angka tersebut yaitu urutan{5®, 2®, 6® dan 6®}:
-
-```json
-5® + 2® = 7®
-7® + 6® = 13®
-13® + 6® = 19®
-```
-
-Dengan demikian konfigurasi ini tak lain adalah refleksi dari formasi-1729 namun sudah dengan menyertakan vektor sehingga formatnya kembali ke "true prime pairs".
-
-[[https://user-images.githubusercontent.com/36441664/97461452-5d765600-1970-11eb-89b8-6ba725d02a51.gif]]
-
-; 168 + 618 = 786
-
-[[Program#internal|<img src=https://user-images.githubusercontent.com/36441664/81296848-b8538280-909c-11ea-98ec-a75475f0ad52.png>]]
-
-Skema ''2 dan 3'' ini akan berlanjut ke repository dari angka '''2 sd 114''' kecuali di angka ''[[9#pola|sembilan (9)]]'' jadi semua ada 112 repository dimana yang 12 adalah repository dari Skema 12.
-
-; 102 - 100 = 2
-
-[[https://user-images.githubusercontent.com/36441664/84902333-e6ce6f80-b0d6-11ea-8289-aac5e1961cd6.gif]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86853354-88e2e580-c0e0-11ea-92e4-24de95335054.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Desain]]
 
