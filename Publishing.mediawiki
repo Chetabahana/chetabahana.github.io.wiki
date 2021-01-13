@@ -497,7 +497,93 @@ Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''
 
 ====Pewarisan====
 
+Disini saya lakukan pembagian objek hingga ''[[terhimpun|https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js]]'' dalam lingkup semua hal yang berkaitan berupa fungsi, skema, simbol, bentuk² geometri dan objek implementasi:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
+
+Pola yang digunakan adalah formasi angka² sedangkan tujuan yang disetel adalah supaya semua objek ''[[terintegrasi|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]'' mengikuti karakter dan komposisi dari bilangan² prima.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png width=800>|https://github.com/MarketLeader/pusblishing/wiki]]
+
+Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriented Programming)|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]''. Disini saya ambil metoda pembagian secara bertingkat yang terdiri dari enam (6) tahap:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>|https://www.google.com/search?q=object+oriented+programming&tbm=isch]]  
+
+Alurnya berupa segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]'' dan mulai berputar lagi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png>|https://youtu.be/fQL4KRH3wUQ]]
+
+Pola putaran ini terdiri dari tiga (3) minor hexagon berujung di angka 19 maka saya alokasikan dengan memakai pasangan bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'':
+
+; 5+7 + 11+13 + 17+19 = 12 + 24 + 36 = 72
+
+[[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg width=200>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
+
+<br>Mereka adalah pasangan² prima dengan selisih dua (2) yang disusun dalam tiga (3) layar maka semuanya ada enam (6) angka. Model ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''.
+
+```json
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  |  5
+  1  +-----+
+     |  2  |  7     
+-----+-----+------      
+     |  3  | 11
+  2  +-----+
+     |  4  | 13    
+-----+-----+------   
+     |  5  | 17
+  3  +-----+
+     | {6} | 19
+-----+-----+------
+```
+
+Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existensi angka enam (6) melainkan ''tigapuluh enam (36)'' seperti di ''[[Prime Curious! 36|https://primes.utm.edu/curios/page.php/36.html]]'' berikut ini:
+
+''<blockquote>
+* The smallest number which is the sum of two distinct odd primes in four ways (36 = 5 + 31 = 7 + 29 = 13 + 23 = 17 + 19).
+* The smallest square that is the sum of a Twin prime pair {17, 19}.
+* The smallest number expressible as the sum of consecutive primes in two ways (5 + 7 + 11 + 13 and 17 + 19).
+* 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins!
+</blockquote>''
+
 ====Komposisi====
+
+Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran ''minor hexagon'' ke angka 36.
+
+Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' maka dalam projek ini objek utamanya adalah '''duabelas (12) repository''' (lihat daftarnya di sidebar bagian atas).
+
+; 12 + 24 + 36 = 36 + 36 = 2 x 6² = 72
+
+[[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]
+
+<br>Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
+
+; 6 x 12 = 72
+
+[[Bentuk#Skema|<img width=400 src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png>]]
+
+<br>Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
+
+; (5+7) / 6 = 12 / 6 = 2 = 1st prime
+
+```json
+  #1  |------ {5®} -------|------------ {7®} ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 1
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+```
+
+Proses yang terjadi pada unit objek di level berikutnya akan persis dengan proses ketika awal dia menjadi ''event''. Jadi yang berbeda adalah objek ''input dan output'' sedangkan polanya sama.
+
+[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/core/wiki/%23#Manuscript]]
+
+Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 12 repository utama tadi akan ditunjang oleh 102 lainnya. Berikut akan saya uraikan detilnya.
+
+===Property===
 
 Cari sana-sini akhirnya saya temukan gambar ''[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]'' yaitu pertemuan dari '''dua (2)''' buah lingkaran yang membentuk bidang segi '''enam (6)''':
 
@@ -512,7 +598,7 @@ Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipil
 [[16#Skema|<img src=https://user-images.githubusercontent.com/36441664/103327329-afc61700-4a86-11eb-829c-fa63105b3f0f.jpg>]]
 [[16#Skema|<img src=https://user-images.githubusercontent.com/36441664/103327448-32e76d00-4a87-11eb-8c80-97e760eb61b8.jpg>]]
 
-===Property===
+====Antarmuka====
 
 Kita sudah membahas tentang cara ''[[cara daftar|daftar akun]]'' di GitHub berupa [[personal|akun personal]] dan [[organisasi|akun organisasi]] dimana kita dapat mengembangkan suatu project.
 
@@ -539,8 +625,6 @@ Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
 
 Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan terbentuk pola yang dikenal dengan istilah '''''[[6#shape|centered hexagonal]]''''' dimana subject berlaku sebagai bagian inti:
 
-====Antarmuka====
-
 ```
 10's of 70 = 351
 351 x 3 = 1053 = d(1,5,3) = d(9)
@@ -549,9 +633,11 @@ Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan te
 
 [[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
+====Mekanisme====
+
 Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk dapat dipakai memetakan adalah bentuk [[tetraktis|https://id.m.wikipedia.org/wiki/Tetraktis]]:
 
-[[https://user-images.githubusercontent.com/36441664/83331773-59abae00-a2c2-11ea-94e5-ae9035e4f2ff.jpg]]
+[[#|<img src=https://user-images.githubusercontent.com/36441664/83331773-59abae00-a2c2-11ea-94e5-ae9035e4f2ff.jpg width=500>]]
 
 ```
 6³ = 216
@@ -559,8 +645,6 @@ Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk
 21 = 7 + 8 + 6 = d(786)
 216 = 180 + 36 = (36 x 5) + 36 = d(9)
 ```
-
-====Mekanisme====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=600>]]
 
@@ -570,7 +654,7 @@ Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua 
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/85205814-e4268100-b347-11ea-96d3-630f169429f7.gif>]]
 
-===Modulasi===
+==Integrasi==
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>]]
 
@@ -578,7 +662,7 @@ Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua 
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
 
-==Integrasi==
+===Modulasi===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/92107050-5c60f680-ee0f-11ea-96bc-204c4fb57ad8.jpg width=700>|https://github.com/chetabahana/store/wiki]]
 
