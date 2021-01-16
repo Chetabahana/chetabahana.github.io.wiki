@@ -83,6 +83,46 @@ Alurnya akan ada tujuh (7) yaitu alur '''1 sd 6''' berikut alur dengan alur '''1
 
 ====Umum====
 
+Separasi antara '''4 ke 22''' mengantar angka 18 menjadi dominan karena memiliki skema (3,6,9). Dengan demikian proses dari tujuh (7) alur dapat diuraikan sebagai berikut:
+
+```json
+id: 18
+
+---+-----+-----
+ 1 | 1   | 5    ----
+---+-----+-----     |
+ 2 | 6   | 8        | 2nd
+---+-----+-----     |
+ 3 | 9   |{26}  --3-¤
+---+-----+-----     |
+ 4 |{27} | 28       | 3rd
+---+-----+-----     |
+ 5 | 29  | 31   ----
+---+-----+-----
+ 6 | 32  | 32   ----
+---+-----+-----     |
+ 7 | 33  | 44       |
+---+-----+-----     | 4th
+ 8 | 45  | 46       |
+---+-----+-----     |
+ 9 | 47  |{49}  --6-¤
+---+-----+-----     | 5th
+10 |{50} | 50   ----
+---+-----+-----    
+11 | 51  | 53   ----
+---+-----+-----     |
+12 | 54  | 59       |    
+---+-----+-----     | 6th
+13 | 60  | 82       |
+---+-----+-----     |
+14 | 83  |{102} --9-¤
+---+-----+-----     | 7th
+15 |{103}| 110  ----
+---+-----+-----
+```
+
+====Khusus====
+
 enam (6) ke sembilan (9)
 
 ```json
@@ -156,46 +196,6 @@ Disini kita satukan dengan seluruh ikatan yang tentunya adalah jumlah keduanya y
 Karena formasi 111+3 ini mulai dari angka 2, totalnya repdigit, tepat di angka 7 yaitu 11x7 atau '''[[77]]'''. Dengan demikian skema 111 objek pada angka 12 akan menjadi basis ke 114 angka dasar.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103138448-52883980-4705-11eb-85e6-5128c632f612.png>|https://github.com/chetabahana/flowchart/wiki/Bentuk]]
-
-====Khusus====
-
-Separasi antara '''4 ke 22''' mengantar angka 18 menjadi dominan karena memiliki skema (3,6,9). Dengan demikian proses dari tujuh (7) alur dapat diuraikan sebagai berikut:
-
-```json
-id: 18
-
----+-----+-----
- 1 | 1   | 5    ----
----+-----+-----     |
- 2 | 6   | 8        | 2nd
----+-----+-----     |
- 3 | 9   |{26}  --3-¤
----+-----+-----     |
- 4 |{27} | 28       | 3rd
----+-----+-----     |
- 5 | 29  | 31   ----
----+-----+-----
- 6 | 32  | 32   ----
----+-----+-----     |
- 7 | 33  | 44       |
----+-----+-----     | 4th
- 8 | 45  | 46       |
----+-----+-----     |
- 9 | 47  |{49}  --6-¤
----+-----+-----     | 5th
-10 |{50} | 50   ----
----+-----+-----    
-11 | 51  | 53   ----
----+-----+-----     |
-12 | 54  | 59       |    
----+-----+-----     | 6th
-13 | 60  | 82       |
----+-----+-----     |
-14 | 83  |{102} --9-¤
----+-----+-----     | 7th
-15 |{103}| 110  ----
----+-----+-----
-```
 
 ===Form===
 
