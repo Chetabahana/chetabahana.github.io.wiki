@@ -149,7 +149,7 @@ Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/
 =======+====+=====+====                 ===   ---    |    ---
 *2:4:9 | 20 | 200 | 38 = 36 + log 10²   10²    |     |     |
 -------+----+-----+----                        |     |     |
- 3:1:0 | 21 | 300 | 40 = 36 + log 10²x10²      |     |     |
+ 3:1:0 | 21 | 300 | 40 = 38 + log 10²          |     |     |
 -------+----+-----+----                        |     |     |
  3:2:1 | 22 | 400 | 41 = 40 + 1                |     |     |
 -------+----+-----+----                        |     |     |
@@ -164,10 +164,10 @@ Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/
 *3:4:6 | 27 | 900 | 46 = 40 + 6                |     |     |
 -------+----+-----+----                        |     |     |
  3:4:7 |{28}|1000 | 50 = 40 + 10               |     |     |
-=======+====+=====+====                       ===   ===   ===
-*3:4:8 |{29}|2000 | 68 = 65 + log 10³ <----  {10³} 1000  Δ600
-=======+====+=====+====                       ---   ---   ---
- 3:4:9 |{30}|3000 |{71}= 68 + log 10³
+=======+====+=====+====                       ===   ---    |
+*3:4:8 |{29}|2000 | 68 = 65 + log 10³ <----  {10³}  9“”    |
+=======+====+=====+====                       ---   ===   ===
+ 3:4:9 |{30}|3000 |{71}= 68 + log 10³                    Δ600
 ```
 
 Kedua formasi ini akan bergabung di ''Bagan Sequence'' sehingga memunculkan konfigurasi dari angka (2) yang merepresentasikan ujung framing dari seluruh objek dari 114 angka dasar.
