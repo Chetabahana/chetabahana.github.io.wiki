@@ -45,6 +45,48 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 18|https://en
 
 ===Pola===
 
+
+```
+5 + 6 + 7 = 18
+5² + 6² + 7² = 110
+```
+
+```ruby
+
+   a |  a² |
++----+-----+----
+   5 |  25 |  25
++----+-----+----
+   6 |  36 |  61
++----+-----+----
+   7 |  49 | 110
++----+-----+----
+  18 | 110 |
+```
+
+```
+3 + 6 + 9 = 18
+33 + 66 + 99 = 11 x 18
+```
+
+```ruby
+
+   a |  aa |
++----+-----+----
+   3 |  33 |  33
++----+-----+----
+   6 |  66 |  99
++----+-----+----
+   9 |  99 | 198
++----+-----+----
+  18 | 198 |
+```
+
+```
+5 + 11 + 2 = 18
+5 x 11 x 2 = 110
+```
+
 Separasi antara '''4 ke 22''' mengantar skema (3,6,9) dari '''id: 18''' menjadi dominan. Dengan demikian proses dari ''tujuh (7)'' alur dapat diuraikan dalam format '''1 vs 6''':
 
 ```json
@@ -370,57 +412,7 @@ Dalam project ini prosesnya dilakukan via ''[[GitHub Actions]]'' dan ''[[GitHub 
 Detilnya dibahas ''[[Attribute#node|terpisah]]'' yang akan berujung format konfigurasi ''[[Programming|Pemrograman]]'' dalam ''[[3#skema|tiga (3)]]'' proses: ''(1). '''[[Bagan]]''' (formasi-329), (2). '''[[Diagram]]''' (formasi-289), dan (3). '''[[Mapping]]''' (formasi-168)''.
 
 ===Form===
-
-```
-5 + 6 + 7 = 18
-5² + 6² + 7² = 110
-```
-
-```ruby
-
-   a |  a² |
-+----+-----+----
-   5 |  25 |  25
-+----+-----+----
-   6 |  36 |  61
-+----+-----+----
-   7 |  49 | 110
-+----+-----+----
-  18 | 110 |
-```
-
-```
-3 + 6 + 9 = 18
-33 + 66 + 99 = 11 x 18
-```
-
-```ruby
-
-   a |  aa |
-+----+-----+----
-   3 |  33 |  33
-+----+-----+----
-   6 |  66 |  99
-+----+-----+----
-   9 |  99 | 198
-+----+-----+----
-  18 | 198 |
-```
-
-```
-5 + 11 + 2 = 18
-5 x 11 x 2 = 110
-```
-
 ====Shape====
-
-[[Diagram|<img src=https://user-images.githubusercontent.com/36441664/82588868-92160280-9bc5-11ea-9018-e9f9b7107e69.jpg width=200>]]
-
-[[Diagram|<img src=https://user-images.githubusercontent.com/36441664/82588608-47948600-9bc5-11ea-9935-d4123a2bddd1.jpg width=300>]]
-
-[[34|<img src=https://user-images.githubusercontent.com/36441664/83051926-d9463c80-a078-11ea-9eb0-40126e5365d7.png width=400>]]
-
-[[https://user-images.githubusercontent.com/36441664/83051747-a2702680-a078-11ea-9e55-f02f057ae0db.png]]
 
 ====Profile====
 
@@ -448,6 +440,14 @@ Detilnya dibahas ''[[Attribute#node|terpisah]]'' yang akan berujung format konfi
 ====Updating====
 ===Delivery===
 ====Branching====
+[[Diagram|<img src=https://user-images.githubusercontent.com/36441664/82588868-92160280-9bc5-11ea-9018-e9f9b7107e69.jpg width=200>]]
+
+[[Diagram|<img src=https://user-images.githubusercontent.com/36441664/82588608-47948600-9bc5-11ea-9935-d4123a2bddd1.jpg width=300>]]
+
+[[34|<img src=https://user-images.githubusercontent.com/36441664/83051926-d9463c80-a078-11ea-9eb0-40126e5365d7.png width=400>]]
+
+[[https://user-images.githubusercontent.com/36441664/83051747-a2702680-a078-11ea-9e55-f02f057ae0db.png]]
+
 ====Manuscript====
 
 ==''Referensi''==
