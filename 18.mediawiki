@@ -204,40 +204,6 @@ id: 2
 
 Dengan demikian pada formasi bagan ini akan terhimpun semua komposisi objek dari ''[[Prime-114|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#realisasi]]'' dimana pewarisannya akan kita alihkan ke bagan dengan ''[[59#Pola|id: 59]]''.
 
-Hasil akhirnya adalah berupa tiga (3) struktur dengan formasi hexagonal yang terletak baik di bidang datar, vertikal maupun diagonal. Ini adalah struktur dasar dari projek ini.
-
-; 786 - 594 = 192 = 1 & 92 = 1 & (46 + 46)
-
-```json
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|{102}|   1 |   - |   - |   - |   - |   - |  36 | 139
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - | 200 |   - |   - |   - |   - |  47 | 247
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |  40 |   1 |   - |   - |  73 | 114
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - | 200 |   - |  86 | 286
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|   - |   - |   - |   - |   - |   - | {50}| 107 | 157
-+-----+-----+-----+-----+-----+-----+-----+-----+
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786
-+-----+-----+-----+-----+-----+-----+-----+-----+
- {168}|  31   208    90 |  31   208    50 | 943 | 1729
-
-Permutations:
-594 = 5' & 94 » 94 & 3' = 943
-943 - 594 = 349, 786 - 594 = 192
-31 + 208 + 90 + 31 + 208 + 50 = 618
-102 + 1 + 200 + 40 + 1 + 200 + 50 = 594
-66 + (31,8,50,31,8) = 78 + (50+66) » 786
-168+618=786, 786+157=943, 786+786+157=1729
-```
-
-Pada ujung pemetaan muncul angka 594 dimana selisihnya dengan 786 adalah 192. Angka ini merepresentasikan pemisahan kromosom dari 192 - 100 atau 92 ke 46 ke 23 via kelipatan 1/2.
-
-; XX + XY = 92 = 46 + 46 = (23,23) + (23,23)
-
-Skema dari formasi angka ''[[18|delapan belas (18)]]'' dibangun dari akar digitalnya yaitu angka '''''[[9|sembilan (9)]]''''' dengan mengambil siklus ''[[30|tigapuluh (30)]]'' bilangan sesuai ''[[Programming#struktur|prime hexagon]]''.
 
 ; 18 + 43 = 61 = 18th prime
 
@@ -251,6 +217,12 @@ True Prime Pairs:
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |----- 23 -----|--- 30 --|--------------- 139 --------------|
 ```
+
+Maka angka 22 merupakan unsur penting sehingga polanya kita bagi menjadi empat (4) bagian yang terdiri dari elemen '''4 vs 18''' dengan format 4 ke (1,3) vs 18 ke (3,6,9) seperti berikut ini:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/104811435-f8732380-582d-11eb-850f-5d807e6825f1.png>|https://github.com/chetabahana/trace/wiki/0#konsep]]
+
+Alurnya akan ada tujuh (7) yaitu alur '''1 sd 6''' berikut alur dengan alur '''1 ke 2''' via format 4 ke (1,3). Karena objeknya ada 22 maka 7 alur ini akan mewakili 227 objek dari angka 26.
 
 ====Frame====
 
