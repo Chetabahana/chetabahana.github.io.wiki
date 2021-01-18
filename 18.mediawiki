@@ -378,8 +378,6 @@ Pola ini ada di ''[[Tabulasi Prime Hexagon|https://github.com/chetabahana/chetab
      |--- 2¨ --|
 ```
 
-Berikutnya kita bahas bagaimana hal ini bisa terjadi.
-
 ====Shape====
 
 Format ini terjadi secara palindrom via crossing di angka '''71 ke 17'''. Untuk menjelaskannya saya akan ambil pola ''Sistem DNA'' mulai dari konstruksi atom² yang membentuknya.
@@ -578,6 +576,8 @@ id: 18
         67: Capturing              76
         68: Directions   >> Δ22 >> 86 >> Δ(4+18)
 ```
+
+Formasi Δ22 ini akan menjadi komposisi input kembali ke angka 17 sehingga menjadi Skema '''in -out'''. Berikutnya kita bahas bagaimana hal ini bisa terjadi.
 
 ===Node===
 
