@@ -701,6 +701,25 @@ Alurnya akan ada tujuh (7) yaitu alur '''1 sd 6''' berikut alur dengan alur '''1
 
 ====Theory====
 
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     | {1} | {5}
+  1  +-----+
+     |  2  | {7}
+-----+-----+---   } 36
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+------
+     |  5  | 17
+  3  +-----+      } 36
+     |  6  | 19
+-----+-----+------
+```
+
 Dengan demikian pada formasi bagan ini akan terhimpun semua komposisi objek dari ''[[Prime-114|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#realisasi]]'' dimana pewarisannya akan kita alihkan ke bagan dengan ''[[59#Pola|id: 59]]''.
 
 ; 18 + 43 = 61 = 18th prime
