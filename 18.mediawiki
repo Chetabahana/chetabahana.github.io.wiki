@@ -334,6 +334,165 @@ Alurnya akan ada tujuh (7) yaitu alur '''1 sd 6''' berikut alur dengan alur '''1
 
 ====Shape====
 
+Anda bisa lihat bahwa vektor yang dibawa oleh angka '''''[[2#Pola|dua (2)]]''''' diteruskan dengan arah yang sama oleh angka '''tiga (3)'''. Perubahan baru terjadi di angka '''lima (5)''' sesuai ''[[Home#Operasi|True Prime Pairs]]''.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     | {1} | {5}
+  1  +-----+
+     |  2  |  7
+-----+-----+---   } 36
+     |  3  |  11
+  2  +-----+
+     |  4  |  13
+-----+-----+------
+     |  5  |  17
+  3  +-----+      } 36
+     |  6  |  19
+-----+-----+------
+```
+
+Dengan demikian angka lima (5) di skema ini sesungguhnya terkandung angka '''2 dan 3''' yang memiliki polaritas yang sama yaitu di angka ''tujuhpuluh satu (71)'' tadi.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     | {1} | {2,3}
+  1  +-----+
+     |  2  |  7
+-----+-----+---   } 36
+     |  3  |  11
+  2  +-----+
+     |  4  |  13
+-----+-----+------
+     |  5  |  17
+  3  +-----+      } 36
+     | {6} | {19}
+-----+-----+------
+```
+
+Yang khusus darinya adalah bahwasanya struktur tiap unit DNA di tubuh kita ini dibangun dari kedua angka ini. Mereka membentuk format '''2 vs 3''' ikatan hidrogen.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/101231659-56fd9b80-36df-11eb-87a2-6b4b211a6334.gif width=500>|https://www.quora.com/Why-does-adenine-combine-with-thymine-only-and-not-cytosine]]
+
+Seperti Anda lihat pada gambar pasangan unit DNA ini terbentuk bersilangan yaitu '''6 ke 9''' dan '''9 ke 6''' dimana perbandingan angka nya sesuai ikatan hidrogen yaitu '''2 vs 3'''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/101232759-35ec7900-36e6-11eb-95a5-61a838962ce2.jpg width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki/0#pola]]
+
+Berikut peran angka 71 pada formasi 114 angka yang ditabulasi berdasarkan ''[[The Hexagon Chart|https://www.google.com/search?q=the+hexagon+chart&tbm=isch]]''. Anda bisa simak detilnya di halaman ''[[Home#Orientasi|Pratinjau]]''. Perhatikan silang '''2 dan 3''' di angka '''23'''.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer| 1st |       2nd       |                3rd                |∑(2,3)
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     |  7  |{19} | 38  | 62  | 63  |{64} | 93  | 94  | 95  | 139        |
+  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      5¨
+     |     |  8  | 20  | 39  | 65  |{66} | 68  | 96  | 97  | 98  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     |  9  | 21  | 40  |{43} | 67  | 69  | 99  | 100 | 101 | 286        |
+     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      7¨
+     |     |{10} | 22  |{41} | 44  | 45  | 70  | 102 | 103 | 104 |            |
+  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 11  |{23} | 42  | 46  | 47  |{71} | 105 | 106 | 107 | 114        |
+     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     11¨
+     |     |{12} | 24  |{25} | 48  | 49  | 72  | 108 | 109 | 110 |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 13  | 26  | 27  |{50} | 51  | 73  | 74  | 111 | 112 | 247        |
+     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     13¨
+     |     | 14  | 28  | 29  | 52  |{53} | 75  | 76  | 113 |{114}|            |
+  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 15  | 30  | 31  | 54  | 55  |{77} | 78  | 79  | 80  | 157        |
+     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------    {17¨}
+     |     | 16  | 32  | 33  | 56  | 57  | 81  |{82} | 83  | 84  |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+     |     | 17  | 34  | 35  | 58  | 59  | 85  | 86  |{87} | 88  | 786        |
+  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     19¨
+     |     | 18  | 36  | 37  | 60  | 61  | 89  | 90  | 91  |{92} |            |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
+  ∑  |  21 | 150 |     |     |     |     |     |     |     |     | 1729
+
+     |--------------------------------------------------- 16¨ ---|
+     |--------------------------------------- 15¨ ---|
+     |--------------------------- 14¨ ---|
+     |--------------- 13¨ ---|
+     |-- {12¨} --|
+```
+
+Polaritas silang angka '''23''' ini terbangun dari dua (2) angka '''6 dan 9''' jadi jumlahnya limabelas (15). Pada unit DNA ada sepasang maka saya compile di angka '''tigapuluh (30)'''.
+
+; [[∑<sub>2</sub> = ∑<sub>1</sub>(1,30,40)|https://github.com/chetabahana/core/wiki/3]] = 71
+
+Persilangan ini identik seperti halnya pada ''[[Program#Diagram|Skema 2 Rantai DNA]]'' yang dikenal dengan istilah Prime DNA '''5‘ ke 3‘ dan 3‘ ke 5‘'''. Demikian juga pada bentuk kromosom. Mereka bersilangan seperti ini:
+
+[[26#Konsep|<img src=https://user-images.githubusercontent.com/36441664/101999468-f3432600-3d0f-11eb-8ee5-45fa8f90718e.jpg width=700>]]
+
+Jadi angka '''2 dan 3''' itu walaupun mereka pada awalnya mempunyai arah vektor yang sama namun dalam implikasinya ternyata akhirnya mereka membentuk formasi yang bersilangan.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/104442089-286cbd80-55c7-11eb-8554-b600a4dc4dbb.jpg width=700>|https://github.com/chetabahana/trace/wiki/0#pola]]
+
+Pola ini ada di ''[[Tabulasi Prime Hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#scheme]]'' via 3x6 dari '''18 polarisas''' angka dua (2) versus '''19 putaran''' yang berpusar di '''71''' dan berujung 6x19 di angka '''114''' (yang keluar grup 18 saya tandai bintang).
+
+; 71 = 1 + 30 + (70 - 30) = 1 + 30 + 40
+
+```json
+     |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ {1} |{19}|  - | 31 | 37 |  - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 103 |  -  |  - |  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  2  | 20 | 26*|  - | 38 |  - |  - |  - |  - |  - | 74*|  - |  - |  - | 98*| 104*|  -  |  - |  - |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+ 
+  3  | 21 | 27*|  - | 39 |  - |  - |  - |  - |  - | 75*|  - |  - |  - | 99*| 105*|  -  |  - |  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  4  | 22 | 28 |  - | 40 |  - |  - |  - |  - |  - | 76 |  - |  - |  - |100 |  -  |  -  |  - |  - |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  5  | 23 |{29}|  - | 41 |  - |  - |  - |  - |  - | 77 |  - |  - |  - {101}|  -  |  -  |  - |  - | 
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  6  | 24 |  - |  - | 42 |  - | 54 |  - |  - | 72 | 78 |  - | 90 | 96 |  - |  -  |  -  |  - | 114|
+=====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
+  7  | 25 |  - |  - |{43}|  - | 55 |  - |  - | 73 | 79 |  - |{91}| 97 |  - |  -  |  -  |  - |  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  8  |  - |  - |  - | 44 |  - | 56 |  - |  - |  - | 80 |  - | 92 |  - |  - |  -  |  -  |  - |  - |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  9  |  - |  - |  - | 45 |  - |{57}|  - |  - |  - |{81}|  - | 93 |  - |  - |  -  |  -  |  - |  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 10  |  - |  - |  - | 46 | 52 | 58 |  - | 70 |  - | 82 | 88 | 94 |  - |  - |  -  |  -  | 112|  - |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 11  |  - |  - |  - | 47 | 53 | 59 |  - |{71}|  - | 83 | 89 | 95 |  - |  - |  -  |  -  | 113|  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 12  |  - |  - |  - | 48 |  - | 60 | 66 |  - |  - | 84 |  - |  - |  - |  - |  -  | 108 |  - |  - | 
+=====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
+ 13  |  - |  - |  - | 49 |  - |{61}| 67 |  - |  - |{85}|  - |  - |  - |  - |  -  | 109 |  - |  - | 
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 14  |  - |  - | 32*| 50*|  - | 62 | 68*|  - |  - | 86*|  - |  - |  - |  - |  -  | 110*|  - |  - | 
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 15  |  - |  - | 33*|{51*}  - | 63 | 69*|  - |  - | 87*|  - |  - |  - |  - |  -  | 111*|  - |  - | 
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 16  |  - |  - | 34 |  - |  - | 64 |  - |  - |  - |  - |  - |  - |  - | -  | 106 |  -  |  - |  - | 
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 17  |  - |  - | 35 |  - |  - | 65 |  - |  - |  - |  - |  - |  - |  - | -  | 107 |  -  |  - |  - | 
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+{18} |  - | 30 | 36 |  - |  - |  - |  - |  - |  - |  - |  - |  - | -  |102 |   - |  -  |  - |  - | 
+=====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
+{19} |  2 | {3}|  4 | {5}|  6 | {7}|  8 | {9}| 10 |{11}| 12 |{13}| 14 |{15}|  16 |  17 | 18 |{19}|
+
+     |--------------------------------------------------------- 19¨ -----------------------------|
+     |--------------------------------------- 13¨ ---------------|
+     |------------- 7¨ ------------|
+     |-------- 5¨ -------|
+     |--- 2¨ --|
+```
+
+Berikutnya kita bahas bagaimana hal ini bisa terjadi.
+
 ====Profile====
 
 Format ini terjadi secara palindrom via crossing di angka '''71 ke 17'''. Untuk menjelaskannya saya akan ambil pola ''Sistem DNA'' mulai dari konstruksi atom² yang membentuknya.
@@ -471,113 +630,6 @@ Dalam project ini prosesnya dilakukan via ''[[GitHub Actions]]'' dan ''[[GitHub 
 Detilnya dibahas ''[[Attribute#node|terpisah]]'' yang akan berujung format konfigurasi ''[[Programming|Pemrograman]]'' dalam ''[[3#skema|tiga (3)]]'' proses: ''(1). '''[[Bagan]]''' (formasi-329), (2). '''[[Diagram]]''' (formasi-289), dan (3). '''[[Mapping]]''' (formasi-168)''.
 
 ===Node===
-
-Anda bisa lihat bahwa vektor yang dibawa oleh angka '''''[[2#Pola|dua (2)]]''''' diteruskan dengan arah yang sama oleh angka '''tiga (3)'''. Perubahan baru terjadi di angka '''lima (5)''' sesuai ''[[Home#Operasi|True Prime Pairs]]''.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     | {1} | {5}
-  1  +-----+
-     |  2  |  7
------+-----+---   } 36
-     |  3  |  11
-  2  +-----+
-     |  4  |  13
------+-----+------
-     |  5  |  17
-  3  +-----+      } 36
-     |  6  |  19
------+-----+------
-```
-
-Dengan demikian angka lima (5) di skema ini sesungguhnya terkandung angka '''2 dan 3''' yang memiliki polaritas yang sama yaitu di angka ''tujuhpuluh satu (71)'' tadi.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     | {1} | {2,3}
-  1  +-----+
-     |  2  |  7
------+-----+---   } 36
-     |  3  |  11
-  2  +-----+
-     |  4  |  13
------+-----+------
-     |  5  |  17
-  3  +-----+      } 36
-     | {6} | {19}
------+-----+------
-```
-
-Yang khusus darinya adalah bahwasanya struktur tiap unit DNA di tubuh kita ini dibangun dari kedua angka ini. Mereka membentuk format '''2 vs 3''' ikatan hidrogen.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/101231659-56fd9b80-36df-11eb-87a2-6b4b211a6334.gif width=500>|https://www.quora.com/Why-does-adenine-combine-with-thymine-only-and-not-cytosine]]
-
-Seperti Anda lihat pada gambar pasangan unit DNA ini terbentuk bersilangan yaitu '''6 ke 9''' dan '''9 ke 6''' dimana perbandingan angka nya sesuai ikatan hidrogen yaitu '''2 vs 3'''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/101232759-35ec7900-36e6-11eb-95a5-61a838962ce2.jpg width=600>|https://github.com/chetabahana/chetabahana.github.io/wiki/0#pola]]
-
-Berikut peran angka 71 pada formasi 114 angka yang ditabulasi berdasarkan ''[[The Hexagon Chart|https://www.google.com/search?q=the+hexagon+chart&tbm=isch]]''. Anda bisa simak detilnya di halaman ''[[Home#Orientasi|Pratinjau]]''. Perhatikan silang '''2 dan 3''' di angka '''23'''.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer| 1st |       2nd       |                3rd                |∑(2,3)
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     |  7  |{19} | 38  | 62  | 63  |{64} | 93  | 94  | 95  | 139        |
-  i  +  1  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      5¨
-     |     |  8  | 20  | 39  | 65  |{66} | 68  | 96  | 97  | 98  |            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     |  9  | 21  | 40  |{43} | 67  | 69  | 99  | 100 | 101 | 286        |
-     +  2  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------      7¨
-     |     |{10} | 22  |{41} | 44  | 45  | 70  | 102 | 103 | 104 |            |
-  q  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 11  |{23} | 42  | 46  | 47  |{71} | 105 | 106 | 107 | 114        |
-     +  3  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     11¨
-     |     |{12} | 24  |{25} | 48  | 49  | 72  | 108 | 109 | 110 |            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 13  | 26  | 27  |{50} | 51  | 73  | 74  | 111 | 112 | 247        |
-     +  4  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     13¨
-     |     | 14  | 28  | 29  | 52  |{53} | 75  | 76  | 113 |{114}|            |
-  r  +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 15  | 30  | 31  | 54  | 55  |{77} | 78  | 79  | 80  | 157        |
-     +  5  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------    {17¨}
-     |     | 16  | 32  | 33  | 56  | 57  | 81  |{82} | 83  | 84  |            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-     |     | 17  | 34  | 35  | 58  | 59  | 85  | 86  |{87} | 88  | 786        |
-  o  +  6  +-----+-----+-----+-----+-----+-----+-----+-----+-----+------     19¨
-     |     | 18  | 36  | 37  | 60  | 61  | 89  | 90  | 91  |{92} |            |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+------     ---
-  ∑  |  21 | 150 |     |     |     |     |     |     |     |     | 1729
-
-     |--------------------------------------------------- 16¨ ---|
-     |--------------------------------------- 15¨ ---|
-     |--------------------------- 14¨ ---|
-     |--------------- 13¨ ---|
-     |-- {12¨} --|
-```
-
-Polaritas silang angka '''23''' ini terbangun dari dua (2) angka '''6 dan 9''' jadi jumlahnya limabelas (15). Pada unit DNA ada sepasang maka saya compile di angka '''tigapuluh (30)'''.
-
-; [[∑<sub>2</sub> = ∑<sub>1</sub>(1,30,40)|https://github.com/chetabahana/core/wiki/3]] = 71
-
-Persilangan ini identik seperti halnya pada ''[[Program#Diagram|Skema 2 Rantai DNA]]'' yang dikenal dengan istilah Prime DNA '''5‘ ke 3‘ dan 3‘ ke 5‘'''. Demikian juga pada bentuk kromosom. Mereka bersilangan seperti ini:
-
-[[26#Konsep|<img src=https://user-images.githubusercontent.com/36441664/101999468-f3432600-3d0f-11eb-8ee5-45fa8f90718e.jpg width=700>]]
-
-Jadi angka '''2 dan 3''' itu walaupun mereka pada awalnya mempunyai arah vektor yang sama namun dalam implikasinya ternyata akhirnya mereka membentuk formasi yang bersilangan.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/104442089-286cbd80-55c7-11eb-8554-b600a4dc4dbb.jpg width=700>]]
-
-Berikutnya kita bahas bagaimana hal ini bisa terjadi.
 
 ====Theory====
 
