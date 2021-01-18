@@ -252,103 +252,137 @@ True Prime Pairs:
 
 ====Umum====
 
-; 139 - 29 = 110
+Format ini terjadi secara palindrom via crossing di angka '''71 ke 17'''. Untuk menjelaskannya saya akan ambil pola ''Sistem DNA'' mulai dari konstruksi atom² yang membentuknya.
 
-Berdasarkan [[Attribute#node|formasi dasar]] maka kita akan mendapatkan [[Trace#implementasi|konfigurasi]] dari ''[[Programming#implementasi|Project Mapping]]'' dengan titik awal di ''kotak-1'' dan titik akhir di ''kotak-13'' pada ''[[Trace#eksternal|Sub 2:4:9 Eksternal]]'':
+```json
+id: 17
 
-```
-   1:1:0 - Bagan ... 329 (Attribute) 
-   1:2:1 -- Skema 7:√ ... 7:Primes(142857) 
-   1:2:2 --- Pola • ... 139
-   1:3:3 --- Node ΔΔ ... 285
-   1:3:4 -- Konsep 8:Φ ... 8:Primes(157248)
-   1:3:5 --- Logics ΦΦΦ ... 114
-   1:4:6 --- Pattern Φ ... 248
-   1:4:7 -- Korelasi 6:Δ ... 6:Primes(124875)
-   1:4:8 --- Delivery ¤¤ ... 618  <---------- ¤
-┌  1:4:9 --- Realisasi ΦΦ ... 786             |
-|                                             |
-|  2:1:0 - Diagram ... 289 (Artifacts)        |
-|  2:2:1 -- Struktur ... 67:Δ                 |
-|  2:2:2 --- Model ΔΔΔΔ ... 139 (Flowchart)   |
-|  2:3:3 --- Hirarki ΦΦ ... 285 (Sequence)    |
-|  2:3:4 -- Metode ... 78:π                   |
-|  2:3:5 --- Proses • ... 114 (Grammar)       |
-|  2:4:6 --- Matriks ΔΔ ... 248 (Channel)     |
-|  2:4:7 -- Interaksi ... 86:Δ                |
-|  2:4:8 --- Internal ΔΔ ... 157 (Route)      |
-|  2:4:9 --- Eksternal ... 618 (Tree)  ------ ¤
-|
-|  3:1:0 - Mapping ... 168 (Method)
-|  3:2:1 -- Target 6:Δ ... 147 (Model)
-|  3:2:2 --- Susunan • ... 329
-|  3:3:3 --- Resolusi ΔΔ ... 285
-|  3:3:4 -- Validasi 5:√ ... 258 (Track)
-|  3:3:5 --- Regenerasi ΦΦΦ ... 285
-|  3:4:6 --- Assessment Φ ... 289
-|  3:4:7 -- Algoritma 6:Δ ... 369 (Trace)
-└> 3:4:8 --- Penelusuran ΦΦ ... 618
-   3:4:9 --- Implementasi ¤¤¤¤ ... 943
+---+-----+-----
+ 1 | 1   | 10
+---+-----+-----
+ 2 |{11} | 22
+---+-----+-----
+ 3 | 23  | 39
+---+-----+-----
+ 4 | 40  | 60
+---+-----+-----
+ 5 |{61} | 70
+---+-----+-----
+ 6 |{71} | 77
+---+-----+-----
+ 7 | 78  | 82
+---+-----+-----
+ 8 | 83  | 100
+---+-----+-----
+ 9 |{101}| 104
+---+-----+-----
+10 | 105 | 111
+---+-----+-----
 ```
 
-Untuk identifikasi faktor percabangan kita ambil konfigurasi ''[[29#manuscript|formasi-29]]'' dimana jumlah index gabungan sampai index ke ''[[18|delapanbelas (18)]]'' adalah ''[[11|sebelas (11)]]'' dengan jumlah faktor replikasi ''[[5|lima (5)]]'' dan ''[[2|dua (2)]]'' sehingga berkorelasi dengan 2<sup>5</sup> yaitu ''[[32|tigapuluh dua (32)]]''.
+Sesuai jumlahnya kasus milenial mengambil formasi angka '''tujuh (7)''' sehingga muncul dengan id: (10,11,12,14,15,26 dan 28) kemudian mereka masuk ke id: '''27 via 17'''. 
 
-'''''5 + 6 + 7 = 18'''''<br>
-'''''5² + 6² + 7² = [[110]]'''''
-
+```json
+{17}: Package
+    27: Bagan
+        51: Attribute
+        52: Artifacts
+        53: Method
+        54: Model
+        55: Trace
+        56: Track
+    28: Diagram
+        57: Flowchart
+        58: Sequence
+        59: Grammar
+        60: Channel
+        61: Route
+        62: Tree
+   {29}:Mapping
+        63: Sizing
+        64: Sorting
+        65: Listener
+        66: Looping
+        67: Capturing
+       {68}:Directions
 ```
-6 + 6 = 12
-7 + 7 = 14
-12 x 14 = 168
 
-67 + 78 + 86 = 231
-7 x 13 x 19 = 1729
+Sesuai yang kita sudah bahas mereka akan berlaku sebagai unit integrasi dimana urutan setiap kasus dalam tahap implementasi ke pemrograman adalah seperti ini:
 
-329
-|
- ---------------------+-----+-----+-----+
-     7 --------- 1,2:1|  1  |  30 |  40 | 71 (2,3) ‹-------------------
-     |                +-----+-----+-----+-----+                        |
-     |  8 ‹------  3:2|  1  |  30 |  40 |  90 | 161 (7) ‹---           |
-     |  |             +-----+-----+-----+-----+             |          |
-     |  |  6 ‹-- 4,6:3|  1  |  30 | 200 | 231 (10,11,12) ‹--|---       |
-     |  |  |          +-----+-----+-----+-----+             |   |      |
-      --|--|-----» 7:4|  1  |  30 |  40 | 200 | 271 (13) --›    | 5x   |
-        |  |          +-----+-----+-----+-----+                 |      |
-         --|---› 8,9:5|  1  |  30 | 200 | 231 (14,15) ---------›       |
-168        |          +-----+-----+-----+-----+-----+                  |
- |          ----› 10:6| 20  |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | 6x
-  --------------------+-----+-----+-----+-----+-----+                  |
-     78 --------› 11:7|  5  |   9 |  14 (20) --------› Δ               |
-     |                +-----+-----+-----+                              |
-     |  86 ‹----- 12:8|  9  |  60 |  40 | 109 (26) «------------       |
-     |  |             +-----+-----+-----+                       |      |
-     |  |  67 ‹-- 13:9| 60  |   9 |  69 (27) «--- ¤             | 2x   |
-     |  |  |          +-----+-----+-----+                       |      |
-     |  |   ---› 14:10|  9  |  60 |  40 | 109 (28) -------------       |
-     |  |             +-----+-----+-----+                              |
-     |   ---› 15,18:11|  1  |  30 |  40 | 71 (29,30,31,32) ------------
-289  |                +-----+-----+-----+
-  |   ‹--------- 19:12| 60  |  10 | 70 (36) ‹--------------------- Φ
-   -------------------+-----+-----+ 
-    786 ‹------- 20:13| 90  |  90 (38) ‹-------------- Δ
-     |                +-----+-----+   
-     | 618 ‹- 21,22:14| 40  |   8 |  48 (40,41) ‹---------------------- 
-     |  |             +-----+-----+-----+-----+-----+                  |
-     |  | 943 ‹- 23:15|  8  |  40 |  70 |  60 | 100 | 278 (42) «--     | 6x
-     |  |  |          +-----+-----+-----+-----+-----+             |    |
-      --|--|-»24,27:16|  40 |   8 |  48 (43,44,45,46) ------------|----
-        |  |          +-----+-----+                               |
-         --|---› 28:17| 100 | 100 (50) --------------------------»
-           |          +-----+   
-         1729 -› 29:18| 50  | 50 (68)
-----------------------+-----+
+# ID-51 (Attribute): BSD Conjecture (Kurva Elips)
+# ID-52 (Artifacts): Hodge Conjecture (Topologi) 
+# ID-53 (Method): <b>Yang–Mills and Mass Gap (Partikel)</b>
+# ID-54 (Model): Navier–Stokes (Turbulensi)
+# ID-55 (Trace): Riemann Hypothesis (Bilangan) 
+# ID-56 (Track): P vs NP Problem (Kerumitan) 
 
-Note:
-« & » = 4 pairs {+}
-‹ & › = 5 pairs {-}
-Total = 9 pairs {3,6,9}
+Input ini masih berupa komposisi dalam bentuk bagan yaitu skema pembagian objek berdasarkan Metoda OOP dimana alurnya akan mengambil formasi enam (6) putaran dari [[Package#Algoritma|Minor Hexagon]].
+
+<br>[[Home|<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>]]
+
+Dengan uraian² di atas maka kita dapat buat ''[[Komposisi Json|https://chetabahana.github.io/feed.json]]'' untuk kita cek susunan angkanya via diagram² sehingga outputnya terintegrasi. Detilnya bisa Anda simak di ''[[Publishing#Delegasi|Publishing]]''.
+
+; Φ(11,13) = Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
+
+; 61 = 18th prime
+
+```json
+id: 6
+
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   |{73} |  74 |-----------------          57. Flowchart <-- 7(111)
+---+-----+-----+-----+-----+                 |          v                   |
+ 2 |  20 |{74} | 94  |{168}|-----------      |{157} >>{58} Sequence <--- 8(111)
+---+-----+-----+-----+-----+           | {1} |          v                   |
+ 3 |  18 | 95  | 113 | 208 |-----      |     |         59. Grammar <---- 9(111)
+---+-----+-----+-----+-----+     | {5} |     |          v                   |
+ 4 |   7 |{114}| 121 | 235 |-{7} |     |     |         60. Channel<--6x10-->Δ
+---+-----+-----+-----+-----+     |     |     |          v                   |
+ 5 |  13 | 122 | 135 | 257 |-----      |     |{61} >>  61. Route - Φ(61)-->{16}
+---+-----+-----+-----+-----+           |     |          v                   |
+ 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
+---+-----+-----+-----+-----+                 |          v                   |
+ 7 |   9 |{156}|{165}| 321 |----------------           63. Out --- Φ(63)-->{369}
+---+-----+-----+-----+-----+
 ```
+
+Output akan ada di ''id: 63'' yaitu formasi ''6x3 Minor Hexagon'' dari '''''[[18#Pola|id: 18]]''''' ke ''id: 36'' berupa ''[[Skema#Implementasi|Project Map]]'' yang diteruskan ke ''Situs Web'' yang dituju via id: '''64 sd 68''' sehingga berlaku palindrom ''3,6,9''.
+
+[[Tree|<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif width=700>]]
+
+Sebagai ilustrasi, berikut saya uraikan contoh bagaimana cara menerapkan keseluruhan enam (6) tahap dari formasi ''True Prime Pairs'' ini kedalam proses ''[[e-Commerce|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#konfigurasi]]''.
+
+```json
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  64 - 65
+| 102 |   1 |   - |   - |   - |   - |   - | {11}| 114      5¨ » Buka Toko
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  65 - 66
+|   - |   - | 200 |   - |   - |   - |   - | {47}| 247      7¨ » Stok Barang
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  66 - 67
+|   - |   - |   - | {40}|   1 |   - |   - | {98}| 139     11¨ » Merchant Centre
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  67 - 68
+|   - |   - |   - |   - |   - | 200 |   - | {86}| 286     13¨ » Peluang Terbaik
++-----+-----+-----+-----+-----+-----+-----+-----+        ----   68 - 71
+|   - |   - |   - |   - |   - |   - |  50 | 107 |{157}    17¨ » Portfolio
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  71 - 17
+|  66 |  30 |   8 | {50}|  30 |   8 |   - | 594 |{786}    19¨ » Network
++-----+-----+-----+-----+-----+-----+-----+-----+        ---------------
+  168 |  31   208   {90}|  31   208    50 | 943 |{1729}         17 - 29
+                     Δ
+                   77|78
+```
+
+Dalam project ini prosesnya dilakukan via ''[[GitHub Actions]]'' dan ''[[GitHub API]]'' dimana target akhirnya disetel guna mendapatkan ''[[Metoda CI/CD|https://en.wikipedia.org/wiki/CI/CD]]'' yang paling optimal dalam melaksanakan ''[[Directions|Efisiensi]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71275228-f0288a80-2386-11ea-9f8e-f197e5976e27.png>|https://www.sciencedirect.com/topics/computer-science/programming-methodology]]
+
+Detilnya dibahas ''[[Attribute#node|terpisah]]'' yang akan berujung format konfigurasi ''[[Programming|Pemrograman]]'' dalam ''[[3#skema|tiga (3)]]'' proses: ''(1). '''[[Bagan]]''' (formasi-329), (2). '''[[Diagram]]''' (formasi-289), dan (3). '''[[Mapping]]''' (formasi-168)''.
 
 ====Khusus====
 
