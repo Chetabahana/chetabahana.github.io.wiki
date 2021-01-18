@@ -631,6 +631,23 @@ Detilnya dibahas ''[[Attribute#node|terpisah]]'' yang akan berujung format konfi
 
 ===Node===
 
+```json
+layer|  i  |   f
+-----+-----+------
+     |  1  | ..
+  1  +-----+
+     |  2  | (7)
+-----+-----+------
+     |  3  | ..
+  2  +-----+
+     |  4  | (13)
+-----+-----+------
+     |  5  | ..
+  3  +-----+
+     |  6  | (19)
+-----+-----+------
+```
+
 ====Theory====
 
 ```json
