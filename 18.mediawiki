@@ -217,6 +217,29 @@ Penerapan siklus ''[[30|tigapuluh (30)]]'' terhadap konfigurasi ''[[9|sembilan (
 
 ====Frame====
 
+Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu proses pola angka enam (6) akan ditrigger oleh angka prima terkecil yang memunculkan polaritas ini.
+
+; 61 = 18th prime
+
+```json
+id: 6
+
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   | 73  |  74 |-----------------
+---+-----+-----+-----+-----+                 |
+ 2 |  20 | 74  | 94  | 168 |-----------      |
+---+-----+-----+-----+-----+           |     |
+ 3 |  18 | 95  | 113 | 208 |-----      |     |
+---+-----+-----+-----+-----+     |     |     |
+ 4 |  {7}| 114 | 121 | 235 |-  7 | 5   |  1  | 61 = 18th prime
+---+-----+-----+-----+-----+     |     |     |
+ 5 | {13}| 122 | 135 | 257 |-----      |     |
+---+-----+-----+-----+-----+           |     |
+ 6 | {19}| 136 | 155 | 291 |-----------      |
+---+-----+-----+-----+-----+                 |
+ 7 |   9 | 156 | 165 | 321 |----------------
+---+-----+-----+-----+-----+
+```
 ===Form===
 
 Angka 26 merupakan proyeksi dari angka '''2 dan 6''' maka selisih ''227 ke 286'' objek dari angka dua (2) ada di angka '''59 ke 60''' akan tampil di '''id: 4'''.
