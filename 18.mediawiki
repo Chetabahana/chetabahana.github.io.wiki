@@ -791,26 +791,26 @@ Sub    i    f    Δ
 ```json
 {17}: Package
     27: Bagan
-        51: Attribute
-        52: Artifacts
-        53: Method
-        54: Model
-        55: Trace
-        56: Track
+        51: Attribute              15
+        52: Artifacts              25
+        53: Method                 35
+        54: Model                  45
+        55: Trace                  55
+        56: Track                 {65}
     28: Diagram
-        57: Flowchart
-        58: Sequence
-        59: Grammar
-        60: Channel       6x10     60
-        61: Route
-        62: Tree
+        57: Flowchart              75
+        58: Sequence               85
+        59: Grammar                95
+        60: Channel       6x10     06
+        61: Route                  16
+        62: Tree                   26
    {29}:Mapping
-        63: Sizing
-        64: Sorting
-        65: Listener
-        66: Looping
-        67: Capturing
-       {68}:Directions
+        63: Sizing                 36
+        64: Sorting                46
+        65: Listener              {56}
+        66: Looping                66
+        67: Capturing              76
+        68: Directions             86
 
 ```
 
