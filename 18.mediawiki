@@ -923,7 +923,7 @@ Untuk menjelaskan siklus tiga (3) layar ini sekarang saya ajak Anda kita kembali
 ```json
      |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
 -----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-  1  | 19 |  - |{31}| 37 |  - |  - |  - |  - |  - |  - |  - |  - |  - |  - |{103}|  -  |  - |  - |
+  1  | 19 |  - |{31}| 37 |  - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 103 |  -  |  - |  - |
      +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
   2  | 20 |{26}|  - | 38 |  - |  - |  - |  - |  - | 74 |  - |  - |  - | 98 | 104 |  -  |  - |  - |
 -----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+ 
@@ -968,7 +968,7 @@ Untuk menjelaskan siklus tiga (3) layar ini sekarang saya ajak Anda kita kembali
      |--- 2¨ --|
 ```
 
-Angka 309 ini menjadi terbagi 3 menjadi 103 yang berada di ujung dimana karena Δ300 dia akan berujung sebagai input pada proses berikutnya yaitu di angka '''30 dan 31'''
+Angka 309 ini terdiri dari Δ300 dan Δ9 akan berlaku sebagai input pada proses berikutnya yaitu terhadap angka '''10 dan 9''' ke 300/10 dan 9/9 tepatnya di angka '''30 dan 31'''.
 
 ==Konsep==
 
