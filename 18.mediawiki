@@ -789,6 +789,32 @@ Sub    i    f    Δ
 ====Theory====
 
 ```json
+{17}: Package
+    27: Bagan
+        51: Attribute
+        52: Artifacts
+        53: Method
+        54: Model
+        55: Trace
+        56: Track
+    28: Diagram
+        57: Flowchart
+        58: Sequence
+        59: Grammar
+        60: Channel       6x10     60
+        61: Route
+        62: Tree
+   {29}:Mapping
+        63: Sizing
+        64: Sorting
+        65: Listener
+        66: Looping
+        67: Capturing
+       {68}:Directions
+
+```
+
+```json
   Sub  | i  |  β  | f   
 =======+====+=====+=======  ===   ===   ===   ===   ===   ===
  1:1:0 | 1  |   1 | 2 {71}   1     1     |     |     |     |
