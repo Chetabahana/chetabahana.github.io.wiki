@@ -1403,12 +1403,14 @@ layer | node | sub |  i  |  k  |  f
 ------|------|-----+-----+------
 ```
 
+Pada proses berikutnya ketiga layar merupakan '''tiga (3) unit''' sehingga mengantarkannya sebagi vektor bagi angka (2,3) di angka '''68 ke 71''' tepat persis seperti yang kita sudah bahas sebelumnya.
+
 ```json
 layer | node | sub |  i  |  k  |  f
 ------+------+-----+-----+-----+-----
-      |      |     |  1  | 1,2 |  2,3 {71} = 68 + 3 ----
+      |      |     |  1  | 1,2 |  {71=68+3} (2,3) -- 2x--
       |      |  1  +-----+-----+                         |
-      |  1   |     |  2  |  3  |  7                      |
+      |  1   |     |  2  |  3  |  161 (7)                |
       |      |-----+-----+-----+                         |
       |      |     |  3  | 4,6 |  10,11,12 --            |
   1   +------+  2  +-----+-----+             |           |
