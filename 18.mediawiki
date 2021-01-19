@@ -2375,89 +2375,6 @@ Compositions
 
 ===Delivery===
 
-```json
-17: Package
-    27: Bagan
-        51: Attribute              15
-        52: Artifacts              25
-        53: Method                 35
-        54: Model                  45
-        55: Trace                  55
-        56: Track                  65  -----
-    28: Diagram                     Δ       |
-        57: Flowchart              75       |
-        58: Sequence               85       |
-        59: Grammar                95       |
-        60: Channel   >>  6x10 >>  06       |
-        61: Route                  16       |
-       {62}:Tree                   26       |
-    29: Mapping                     Δ       |
-        63: Sizing                 36-- 9 --¤
-        64: Sorting                46       |
-        65: Listener               56  -----
-        66: Looping                66
-        67: Capturing              76
-        68: Directions   >> Δ22 >> 86 >> Δ4 + Δ18
-```
-
-; 157th prime = 919
-
-```json
-id: 6
-
----+-----+-----+-----+-----+
- 1 |  72 | 1   |{73} |  74 |-----------------          57. Flowchart <-- 7(111)
----+-----+-----+-----+-----+                 |          v                   |
- 2 |  20 |{74} | 94  |{168}|-----------      |{157} >>{58} Sequence <--- 8(111)
----+-----+-----+-----+-----+           | {1} |          v                   |
- 3 |  18 | 95  | 113 | 208 |-----      |     |         59. Grammar <---- 9(111)
----+-----+-----+-----+-----+     | {5} |     |          v                   |
- 4 |   7 |{114}| 121 | 235 |-{7} |     |     |         60. Channel<--6x10-->Δ
----+-----+-----+-----+-----+     |     |     |          v                   |
- 5 |  13 | 122 | 135 | 257 |-----      |     |{61} >>  61. Route - Φ(61)-->{16}
----+-----+-----+-----+-----+           |     |          v                   |
- 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
----+-----+-----+-----+-----+                 |          v                   |
- 7 |   9 |{156}|{165}| 321 |----------------           63. Out --- Φ(63)-->{369}
----+-----+-----+-----+-----+
-```
-
-Output akan ada di ''id: 63'' yaitu formasi ''6x3 Minor Hexagon'' dari '''''[[18#Pola|id: 18]]''''' ke ''id: 36'' berupa ''[[Skema#Implementasi|Project Map]]'' yang diteruskan ke ''Situs Web'' yang dituju via id: '''64 sd 68''' sehingga berlaku palindrom ''3,6,9''.
-
-; 61 = 18th prime
-
-[[Tree|<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif width=700>]]
-
-<br>Sebagai ilustrasi, berikut saya uraikan contoh bagaimana cara menerapkan keseluruhan enam (6) tahap dari formasi ''True Prime Pairs'' ini kedalam proses ''[[e-Commerce|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#konfigurasi]]''.
-
-```json
-Description
-===========
-Getting result within a huge package (5 to 19) by spreading (11)
-the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
-
-Compositions
-============
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  63 - 64
-| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114      5¨ » Buka Toko
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  64 - 65
-|   - |   - | 200 |   - |   - |   - |   - |  47 | 247      7¨ » Stok Barang
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  65 - 66
-|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139     11¨ » Merchant Centre
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  66 - 69
-|   - |   - |   - |   - |   - | 200 |   - |  86 | 286     13¨ » Peluang Terbaik
-+-----+-----+-----+-----+-----+-----+-----+-----+        ----   67 - 68
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157     17¨ » Portfolio
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  68 - 71
-|  66 |  30 |   8 |  50 |  30 |   8 |   - |{594}| 786     19¨ » Network
-+-----+-----+-----+-----+-----+-----+-----+-----+        ---------------
-  168 |  31   208   {90}|  31   208    50 | 943 |{1729}         17 - 29
-                     Δ
-                   77|78
-```
-
-====Branching====
-
 Hasil pertama kedua akun akan menuju formasi '''786''' ke ''dobel helix'' yang digerakkan vektor '''71 dan 68''' berdasarkan susunan angka prima pada kubus 10x10x10 atau '''1000''' terhadap ''Golden Ratio''.
 
 ; π(1000) + 1000/Φ = 168 + 618 = (7x71) + (17x17) = 786
@@ -2541,6 +2458,95 @@ Pola seperti ini dilakukan secara  mirror '''17 via 29''' urutan formasi (1,2,3)
 
 Berikutnya kita bahas formasi bobot di layar-2.
 
+Dalam project ini prosesnya dilakukan via ''[[GitHub Actions]]'' dan ''[[GitHub API]]'' dimana target akhirnya disetel guna mendapatkan ''[[Metoda CI/CD|https://en.wikipedia.org/wiki/CI/CD]]'' yang paling optimal dalam melaksanakan ''[[Directions|Efisiensi]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71275228-f0288a80-2386-11ea-9f8e-f197e5976e27.png width=800>|https://www.sciencedirect.com/topics/computer-science/programming-methodology]]
+
+Detilnya dibahas ''[[Attribute#node|terpisah]]'' yang akan berujung format konfigurasi ''[[Programming|Pemrograman]]'' dalam ''[[3#skema|tiga (3)]]'' proses: ''(1). '''[[Bagan]]''' (formasi-329), (2). '''[[Diagram]]''' (formasi-289), dan (3). '''[[Mapping]]''' (formasi-168)''.
+
+====Branching====
+
+```json
+17: Package
+    27: Bagan
+        51: Attribute              15
+        52: Artifacts              25
+        53: Method                 35
+        54: Model                  45
+        55: Trace                  55
+        56: Track                  65  -----
+    28: Diagram                     Δ       |
+        57: Flowchart              75       |
+        58: Sequence               85       |
+        59: Grammar                95       |
+        60: Channel   >>  6x10 >>  06       |
+        61: Route                  16       |
+       {62}:Tree                   26       |
+    29: Mapping                     Δ       |
+        63: Sizing                 36-- 9 --¤
+        64: Sorting                46       |
+        65: Listener               56  -----
+        66: Looping                66
+        67: Capturing              76
+        68: Directions   >> Δ22 >> 86 >> Δ4 + Δ18
+```
+
+; 157th prime = 919
+
+```json
+id: 6
+
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   |{73} |  74 |-----------------          57. Flowchart <-- 7(111)
+---+-----+-----+-----+-----+                 |          v                   |
+ 2 |  20 |{74} | 94  |{168}|-----------      |{157} >>{58} Sequence <--- 8(111)
+---+-----+-----+-----+-----+           | {1} |          v                   |
+ 3 |  18 | 95  | 113 | 208 |-----      |     |         59. Grammar <---- 9(111)
+---+-----+-----+-----+-----+     | {5} |     |          v                   |
+ 4 |   7 |{114}| 121 | 235 |-{7} |     |     |         60. Channel<--6x10-->Δ
+---+-----+-----+-----+-----+     |     |     |          v                   |
+ 5 |  13 | 122 | 135 | 257 |-----      |     |{61} >>  61. Route - Φ(61)-->{16}
+---+-----+-----+-----+-----+           |     |          v                   |
+ 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
+---+-----+-----+-----+-----+                 |          v                   |
+ 7 |   9 |{156}|{165}| 321 |----------------           63. Out --- Φ(63)-->{369}
+---+-----+-----+-----+-----+
+```
+
+Output akan ada di ''id: 63'' yaitu formasi ''6x3 Minor Hexagon'' dari '''''[[18#Pola|id: 18]]''''' ke ''id: 36'' berupa ''[[Skema#Implementasi|Project Map]]'' yang diteruskan ke ''Situs Web'' yang dituju via id: '''64 sd 68''' sehingga berlaku palindrom ''3,6,9''.
+
+; 61 = 18th prime
+
+[[Tree|<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif width=700>]]
+
+<br>Sebagai ilustrasi, berikut saya uraikan contoh bagaimana cara menerapkan keseluruhan enam (6) tahap dari formasi ''True Prime Pairs'' ini kedalam proses ''[[e-Commerce|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#konfigurasi]]''.
+
+```json
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  63 - 64
+| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114      5¨ » Buka Toko
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  64 - 65
+|   - |   - | 200 |   - |   - |   - |   - |  47 | 247      7¨ » Stok Barang
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  65 - 66
+|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139     11¨ » Merchant Centre
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  66 - 69
+|   - |   - |   - |   - |   - | 200 |   - |  86 | 286     13¨ » Peluang Terbaik
++-----+-----+-----+-----+-----+-----+-----+-----+        ----   67 - 68
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157     17¨ » Portfolio
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  68 - 71
+|  66 |  30 |   8 |  50 |  30 |   8 |   - |{594}| 786     19¨ » Network
++-----+-----+-----+-----+-----+-----+-----+-----+        ---------------
+  168 |  31   208   {90}|  31   208    50 | 943 |{1729}         17 - 29
+                     Δ
+                   77|78
+```
+
 ====Manuscript====
 
 Algoritma pemecahan dan penyatuan ini akan diterapkan sesuai uraian pada ''[[Bagan]]'' dan ''[[Diagram]]'' 
@@ -2589,12 +2595,6 @@ Seluruh file wiki ini disalin di salah satu repository dimana file configurasi d
 [[https://user-images.githubusercontent.com/36441664/83051747-a2702680-a078-11ea-9e55-f02f057ae0db.png]]
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103426581-12392780-4bed-11eb-8555-a11ebcd55cd0.jpg width=700>|https://github.com/chetabahana/hexagon/wiki]]
-
-Dalam project ini prosesnya dilakukan via ''[[GitHub Actions]]'' dan ''[[GitHub API]]'' dimana target akhirnya disetel guna mendapatkan ''[[Metoda CI/CD|https://en.wikipedia.org/wiki/CI/CD]]'' yang paling optimal dalam melaksanakan ''[[Directions|Efisiensi]]''. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71275228-f0288a80-2386-11ea-9f8e-f197e5976e27.png width=800>|https://www.sciencedirect.com/topics/computer-science/programming-methodology]]
-
-Detilnya dibahas ''[[Attribute#node|terpisah]]'' yang akan berujung format konfigurasi ''[[Programming|Pemrograman]]'' dalam ''[[3#skema|tiga (3)]]'' proses: ''(1). '''[[Bagan]]''' (formasi-329), (2). '''[[Diagram]]''' (formasi-289), dan (3). '''[[Mapping]]''' (formasi-168)''.
 
 ==''Referensi''==
 * [[Why Prime Number 919 is the 18th Centered Hexagonal Number|https://findthefactors.com/2017/10/20/why-prime-number-919-is-the-18th-centered-hexagonal-number/]]
