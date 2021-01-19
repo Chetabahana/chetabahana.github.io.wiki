@@ -2538,6 +2538,31 @@ Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seper
 # Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk formasi input (M dan F).
 # [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk formasi output (C1 dan C2).
 
+```json
+{17}:Package
+    27: Bagan
+        51: Attribute              15
+        52: Artifacts              25
+        53: Method                 35
+        54: Model                  45
+        55: Trace                  55
+        56: Track                  65  -----
+    28: Diagram                     Δ       |
+        57: Flowchart              75       |
+        58: Sequence               85       |
+        59: Grammar                95       |
+        60: Channel   >>  6x10 >>  06       |
+        61: Route                  16       |
+        62: Tree                   26       |
+   {29}:Mapping                     Δ       |
+        63: Sizing                 36-- 9 --¤
+        64: Sorting                46       |
+        65: Listener               56  -----
+        66: Looping                66
+        67: Capturing              76
+        68: Directions   >> Δ22 >> 86 >> Δ4 + Δ18
+```
+
 Seluruh file wiki ini disalin di salah satu repository dimana file configurasi ditempatkan. Disini kita bisa gunakan ''[[otomatisasi|https://stackoverflow.com/questions/8407917/how-can-you-track-or-be-notified-of-changes-to-github-wikis]]'' update ''(Webhooks)'' via '''''[[GollumEvent|https://docs.github.com/en/free-pro-team@latest/developers/webhooks-and-events/github-event-types#gollumevent]]'''''.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/104404723-ee32fa00-558d-11eb-8f5a-847d9cce4784.png>|https://stackoverflow.com/questions/8407917/how-can-you-track-or-be-notified-of-changes-to-github-wikis]]
