@@ -1531,7 +1531,7 @@ layer | node | sub |  i  |  k  |  f
 ------|------|-----+-----+------
 ```
 
-Perhatikan bahwa layar ke-2 ditutup oleh ururan ke-19. Berdasarkan '''P(7): 142857''', faktor tunggal berikutnya akan ada di empat (4) posisi pada angka 19+4 yaitu 23, ditutup oleh urutan ke-28 dan -29 sehingga akan tersisa persis enam (6) posisi yang menggenapi skema (7,13,19).
+Perhatikan bahwa layar ke-2 ditutup oleh ururan ke-19. Berdasarkan '''P(7): 142857''', faktor tunggal berikutnya akan ada di '''empat (4)''' posisi pada angka 19+4 yaitu 23, ditutup oleh urutan ke-28 dan 57-28 atau ke-29 sehingga akan tersisa persis '''enam (6)''' posisi yang menggenapi skema (7,13,19).
 
 ```json
 layer | node | sub |  i  |  k  |  f
@@ -1545,6 +1545,49 @@ layer | node | sub |  i  |  k  |  f
       |      |     |  4  |  7  |  13       5x ----       |
       |      +-----+-----+-----+           |      |      |
       |  2   |     |  5  | 8,9 |  2x  ----       {7x} +  6x = {13x}
+      |      |  3  +-----+-----+                  |      |
+      |      |     |  6  |  10 |  19              |      |
+------+------+-----+-----+-----+                  |      |
+      |      |     |  7  |  11 |  1x              |      |
+      |      |  4  +-----+-----+                  |      |
+      |  3   |     |  8  |  12 |  1x  ----        |      |
+      |      +-----+-----+-----+           |      |      |
+      |      |     |  9  |  13 |  1x       2x ----       |
+  2   +------|  5  +-----+-----+           |             |
+      |      |     |  10 |  14 |  1x  ----               |
+      |      |-----+-----+-----+                         |
+      |  4   |     |  11 |15,18|  4x = (11-7)x ----------
+      |      |  6  +-----+-----+
+      |      |     |  12 | {19}|  1x
+------+------+-----+-----+-----+
+      |      |     |  13 |  20 |  1x
+      |      |  7  +-----+-----+
+      |  5   |     |  14 |21,22|  2x = (19-17)x ---------
+      |      |-----+-----+-----+                         |
+      |      |     |  15 | {23}|  1x                     6x + 13x = {19x}
+  3   +------+  8  +-----+-----+                         |
+      |      |     |  16 |24,27|  4x = (17-13)x ---------
+      |      |-----+-----+-----+
+      |  6   |     |  17 | {28}|  1x
+      |      |  9  +-----+-----+
+      |      |     |  18 | {29}|  1x
+------|------|-----+-----+------
+```
+
+Faktor yang berada di kelompok harus dalam angka yang berurutan sehingga vektornya tidak terpecah. Dwngan itu kita dapat tentukan nilainya masing² sebagai berikut:
+
+```json
+layer | node | sub |  i  |  k  |  f
+------+------+-----+-----+-----+-----
+      |      |     |  1  | 1,2 |  2,3 -- 2x = (13-11)x --
+      |      |  1  +-----+-----+                         |
+      |  1   |     |  2  |  3  |  7                      |
+      |      |-----+-----+-----+                         |
+      |      |     |  3  | 4,6 | {10,12}-- (3x)          |
+  1   +------+  2  +-----+-----+            |            |
+      |      |     |  4  |  7  |  13        5x ---       |
+      |      +-----+-----+-----+            |     |      |
+      |  2   |     |  5  | 8,9 | {14,15}-- (2x)  {7x} +  6x = {13x}
       |      |  3  +-----+-----+                  |      |
       |      |     |  6  |  10 |  19              |      |
 ------+------+-----+-----+-----+                  |      |
