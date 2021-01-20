@@ -1005,7 +1005,9 @@ layer | node | sub |  i  |  f
 ------|------|-----+-----+------
 ```
 
-Dengan framing di angka 18 maka angka 19 kembali ke formasi angka satu (1). Ini menjelaskan kenapa bilangan prima itu tidak dimulai dari angka satu (1) melainkan angka dua (2).
+Dengan framing di angka 18 maka angka 19 bergabung ke formasi angka satu (1). Ini menjelaskan kenapa bilangan prima itu tidak dimulai dari angka satu (1) melainkan angka dua (2).
+
+; d(19) = d(1+9) = d(10) = d(1+0) = d(1)
 
 ```json
 layer | node | sub |  i  |  f
