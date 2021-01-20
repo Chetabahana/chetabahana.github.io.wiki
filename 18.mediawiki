@@ -469,7 +469,39 @@ Karena basis 18 ke 30 adalah '''tujuhbelas (17)''' dan '''duapuluh sembilan (29)
 
 [[<img src=https://user-images.githubusercontent.com/36441664/91359284-75214900-e81e-11ea-995f-fab5f3aa5180.png width=300>|https://github.com/chetabahana/chetabahana.github.io/wiki#prinsip]]
 
-<br>Sebagai objeknya saya putuskan untuk mengambil ''[[Package|Tujuh (7) Kasus Milenial]]'' yang dialokasikan di id: (10,11,12,14,15,26 dan 28) dimana mereka diproses 7xid: '''''[[36#Pola|30 sd 36]]''''' ke id: '''27 via 17'''. 
+<br>Skema inilah yang saya maksud dengan '''[[Home#Metode|111+3]]''' yang diproses via prima kembar ''11 dan 13'' dimana output di angka ''17 dan 29'' merupakan formasi dasar dari projek ini yaitu '''''Formasi-1729'''''.
+
+```json
+Scheme 13:9
+===========
+(1){1-7}: 7’
+(1) 8-13: 6‘
+(1)14-19: 6‘
+------------- 6+6 -------
+(2)20-24: 5’             |
+(2)25-29: 5’             |
+------------  5+5 -------
+(3)30-36:   7:{70,30,10²}|
+------------             |
+(4)37-48:   12• ---      |
+(5)49-59:   11°    |     |
+            --}30° 30•   |
+(6)60-78:   19°    |     |
+(7)79-96:   18• ---      |
+--------------           |
+(8)97-109:  13           |
+(9)110-139:{30}=5x6 <----x-- (129/17-139/27)
+            --
+           {43}
+```
+
+Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka''' lanjut ke angka 51 via 27 dimana selisih di '''10 ke 50''', jika kita hitung dari angka '''9 di 38''', 10 di 17, 11 di 27, 12 di 51 maka akan berujung '''''[[1#Skema|29 di 68]]'''''.
+
+''<blockquote>The smallest prime average of seven consecutive primes: 7, 11, 13, 17, 19, 23, 29.</blockquote>''
+
+[[2#Node|<img src=https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png>]]
+
+Sebagai objeknya saya putuskan untuk mengambil ''[[Package|Tujuh (7) Kasus Milenial]]'' yang dialokasikan di id: (10,11,12,14,15,26 dan 28) dimana mereka diproses 7xid: '''''[[36#Pola|30 sd 36]]''''' ke id: '''27 via 17'''. 
 
 ====Shape====
 
@@ -2515,38 +2547,6 @@ id: 18
 15 |{103}| 110  ----
 ---+-----+-----
 ```
-
-Skema inilah yang saya maksud dengan '''[[Home#Metode|111+3]]''' yang diproses via prima kembar ''11 dan 13'' dimana output di angka ''17 dan 29'' merupakan formasi dasar dari projek ini yaitu '''''Formasi-1729'''''.
-
-```json
-Scheme 13:9
-===========
-(1){1-7}: 7’
-(1) 8-13: 6‘
-(1)14-19: 6‘
-------------- 6+6 -------
-(2)20-24: 5’             |
-(2)25-29: 5’             |
-------------  5+5 -------
-(3)30-36:   7:{70,30,10²}|
-------------             |
-(4)37-48:   12• ---      |
-(5)49-59:   11°    |     |
-            --}30° 30•   |
-(6)60-78:   19°    |     |
-(7)79-96:   18• ---      |
---------------           |
-(8)97-109:  13           |
-(9)110-139:{30}=5x6 <----x-- (129/17-139/27)
-            --
-           {43}
-```
-
-Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka''' lanjut ke angka 51 via 27 dimana selisih di '''10 ke 50''', jika kita hitung dari angka '''9 di 38''', 10 di 17, 11 di 27, 12 di 51 maka akan berujung '''''[[1#Skema|29 di 68]]'''''.
-
-''<blockquote>The smallest prime average of seven consecutive primes: 7, 11, 13, 17, 19, 23, 29.</blockquote>''
-
-[[2#Node|<img src=https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png>]]
 
 ```json
 id: 26
