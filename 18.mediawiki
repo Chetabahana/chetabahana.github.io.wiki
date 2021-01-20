@@ -803,7 +803,7 @@ id: 6
 ---+-----+-----+-----+-----+           |     |
  3 |  18 | 95  | 113 | 208 |-----      |     |
 ---+-----+-----+-----+-----+     |     |     |
- 4 |   7 | 114 | 121 | 235 |-  7 | 5   |  1  | {61} = 18th prime
+ 4 |   7 | 114 | 121 | 235 |- {7}| 5   |  1  | {61} = 18th prime
 ---+-----+-----+-----+-----+     |     |     |
  5 |  13 | 122 | 135 | 257 |-----      |     |
 ---+-----+-----+-----+-----+           |     |
@@ -839,6 +839,8 @@ layer|  i  |   f
      |  6  | (19)
 -----+-----+------
 ```
+
+Kaitannya adalah pada angka 1,4,2,8,5,7 tepatnya di antara kombinasi dari mereka ke angka '''28 ke 57''' ada pola yang berlaku pada selisih yaitu di angka ''[[29#Pola|duapuluh sembilan (29)]]''.
 
 ```json
 7P:(142857)
