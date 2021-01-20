@@ -365,23 +365,6 @@ id: 17
 
 Sesuai jumlahnya kasus milenial mengambil formasi angka '''tujuh (7)''' sehingga muncul dengan id: (10,11,12,14,15,26 dan 28) kemudian mereka masuk ke id: '''27 via 17'''. 
 
-```json
-id: 57
-
----+-----+-----
- 1 | 1   | 15   Δ14
----+-----+-----
- 2 | 16  | 17   Δ1
----+-----+-----     } Δ3
- 3 | 18  | 20   Δ2
----+-----+-----          } Δ 10
- 4 | 21  |{24}  Δ3
----+-----+-----     } Δ7
- 5 |{25} | 29   Δ4
----+-----+-----
-15 |
-```
-
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
 [[0#Skema|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
@@ -1552,6 +1535,23 @@ Base
 Disini flowchart ambil ''[[Flowchart#Faktor|wilayah terjauh]]'' sampai ke angka 29 sebagai prima ke-10 via objeknya. Dari '''13  sd 29''' tepat '''17'''. Maka semua titik patok ada '''limabelas (15)''' sesuai pola ''1 ke 15'' dari angka 57:
 
 ; 57 x 2 = 114 = 17 + 29 + 68
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   | 15   Δ14
+---+-----+-----
+ 2 | 16  | 17   Δ1
+---+-----+-----     } Δ3
+ 3 | 18  | 20   Δ2
+---+-----+-----          } Δ 10
+ 4 | 21  |{24}  Δ3
+---+-----+-----     } Δ7
+ 5 |{25} | 29   Δ4
+---+-----+-----
+15 |
+```
 
 Detilnya bisa Anda ikuti pada skema expansi ''[[hewan ternak|https://github.com/chetabahana/core/wiki/%23#korelasi]]'' di bahasan angka enam (6) tentang alokasi vektor 6x100 dari angka prima ke-114 yaitu '''619''' kedalam 3 layar via skema '''10³ vs 9³''':
 
