@@ -692,6 +692,8 @@ Dengan demikian pada formasi bagan ini akan terhimpun semua komposisi objek dari
         68: Directions   >> Δ22 >> 86 >> Δ(4+18)
 ```
 
+Formasi Δ22 ini akan menjadi komposisi input kembali ke angka 17 sehingga menjadi Skema '''in -out'''. Berikutnya kita bahas bagaimana hal ini bisa terjadi.
+
 ```json
 id: 6
 
@@ -711,8 +713,6 @@ id: 6
  7 |  {9}|{156}|{165}| 321 |----------------
 ---+-----+-----+-----+-----+
 ```
-
-Formasi Δ22 ini akan menjadi komposisi input kembali ke angka 17 sehingga menjadi Skema '''in -out'''. Berikutnya kita bahas bagaimana hal ini bisa terjadi.
 
 Kedua formasi ini akan bergabung di ''Bagan Sequence'' sehingga memunculkan konfigurasi dari angka (2) yang merepresentasikan ujung framing dari seluruh objek dari 114 angka dasar.
 
