@@ -849,6 +849,8 @@ Kaitannya adalah pada angka 1,4,2,8,5,7 tepatnya di antara kombinasi dari mereka
 28 x 2 + 1 = 28 + 29 = 57
 ```
 
+Secara implisit hubungan ini sudah saya uraikan pada pembahasan tentang ''[[Skema#Pengelolaan|mapping]]'' yang pada prinsipnya dia memilah pola angka 18 kedalam '''tiga (3) alur''':
+
 ```json
 id: 18
 
@@ -859,9 +861,9 @@ id: 18
 ---+-----+-----     | 2nd
  3 | 9   | 26       |
 ---+-----+-----     |
- 4 | 27  | 28   --3-¤
+ 4 | 27  |{28}  --3-¤
 ---+-----+-----     | 3rd
- 5 | 29  | 31   ----
+ 5 |{29} | 31   ----
 ---+-----+-----
  6 | 32  | 32   ----
 ---+-----+-----     |
