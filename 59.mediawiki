@@ -51,64 +51,6 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 59|https://en
 ---+-----+-----
 ```
 
-Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki/Syntax_diagram]] maka berdasarkan ''[[Diagram#abstraction|Konsep Abstraction]]'' terpilih diagram yang digunakan untuk [[Grammar#visual-abstraction|visualisasi abstrak]] dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' sebagai ''[[Sequence#identifikasi|warisan]]'' dari [[Sequence|Diagram Sequence]] dengan menggunakan pustaka javascript: ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. 
-
-[[Grammar#Struktur|<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png width=700>]]
-
-Diagram ini akan kita ''[[18#Diagram|alokasikan]]'' dengan '''''id: 59''''' yang akan berfungsi dalam mengungkap benteng ''komunikasi rahasia'' yang tersirat secara abstrak dalam komposisi bilangan² prima pada '''''[[58#Pola|id: 58]]'''''.
-
-```json
-id: 6                   247
-                         Δ
----+-----+-----+-----+-----+
- 1 |  72 | 1   | 73  | {74}|-----------------          57. Flowchart <-- 7(111)
----+-----+-----+-----+-----+                 |          v                   |
- 2 |  20 | 74  |{94} | 168 |-----------      | 157  >> 58. Sequence <--- 8(111)
----+-----+-----+-----+-----+           |  1  |          v                   |
- 3 | {18}|{95} |{113}|{208}|-----      |     {95>94>49>59} Grammar <---- 9(111)
----+-----+-----+-----+-----+     |  5  |     |          v                   |
- 4 |   7 | 114 | 121 | 235 |- 7  |     |     |         60. Channel<--6x10-->Δ
----+-----+-----+-----+-----+     |     |     |          v                   |
- 5 |  13 | 122 | 135 | 257 |-----      |     |{61} >>  61. Route - Φ(61)-->{16}
----+-----+-----+-----+-----+           |     |          v                   |
- 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
----+-----+-----+-----+-----+                 |          v                   |
- 7 |   9 | 156 | 165 | 321 |----------------           63. Out --- Φ(63)-->{369}
----+-----+-----+-----+-----+
-```
-
-Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.IIcom/chetabahana/grammar]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/grammar/wiki]] terkait.  
-
-[[Grammar|<img width=700 src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>]]
-
-```json
-Description
-===========
-Getting result within a huge package (5 to 19) by spreading (11)
-the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
-
-Compositions
-============
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  63 - 64
-| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114      5¨ » Buka Toko
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  64 - 65
-|   - |   - | 200 |   - |   - |   - |   - |  47 | 247      7¨ » Stok Barang
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  65 - 66
-|   - |   - |   - |  40 |   1 |   - |   - | {98}| 139     11¨ » Merchant Centre
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  66 - 69
-|   - |   - |   - |   - |   - | 200 |   - |  86 | 286     13¨ » Peluang Terbaik
-+-----+-----+-----+-----+-----+-----+-----+-----+        ----   67 - 68
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157     17¨ » Portfolio
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  68 - 71
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786     19¨ » Network
-+-----+-----+-----+-----+-----+-----+-----+-----+        ---------------
-  168 |  31   208   {90}|  31   208    50 | 943 | 1729          17 - 29
-                     Δ
-                   77|78
-```
-
-====Basis====
-
 ```json
 id: 18
 
@@ -223,6 +165,38 @@ Daftar Isi
        {68}:Directions (103-110) ---¤->(111-113)->Φ(11,13)
 ```
 
+Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki/Syntax_diagram]] maka berdasarkan ''[[Diagram#abstraction|Konsep Abstraction]]'' terpilih diagram yang digunakan untuk [[Grammar#visual-abstraction|visualisasi abstrak]] dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' sebagai ''[[Sequence#identifikasi|warisan]]'' dari [[Sequence|Diagram Sequence]] dengan menggunakan pustaka javascript: ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. 
+
+[[Grammar#Struktur|<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png width=700>]]
+
+Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, mengenai detil [[paketnya|https://github.IIcom/chetabahana/grammar]] akan dibahas terpisah dibagian [[dokumentasi repository |https://github.com/chetabahana/grammar/wiki]] terkait.  
+
+====Basis====
+
+[[Grammar|<img width=700 src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>]]
+
+Diagram ini akan kita ''[[18#Diagram|alokasikan]]'' dengan '''''id: 59''''' yang akan berfungsi dalam mengungkap benteng ''komunikasi rahasia'' yang tersirat secara abstrak dalam komposisi bilangan² prima pada '''''[[58#Pola|id: 58]]'''''.
+
+```json
+id: 6                   247
+                         Δ
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   | 73  | {74}|-----------------          57. Flowchart <-- 7(111)
+---+-----+-----+-----+-----+                 |          v                   |
+ 2 |  20 | 74  |{94} | 168 |-----------      | 157  >> 58. Sequence <--- 8(111)
+---+-----+-----+-----+-----+           |  1  |          v                   |
+ 3 | {18}|{95} |{113}|{208}|-----      |     {95>94>49>59} Grammar <---- 9(111)
+---+-----+-----+-----+-----+     |  5  |     |          v                   |
+ 4 |   7 | 114 | 121 | 235 |- 7  |     |     |         60. Channel<--6x10-->Δ
+---+-----+-----+-----+-----+     |     |     |          v                   |
+ 5 |  13 | 122 | 135 | 257 |-----      |     |{61} >>  61. Route - Φ(61)-->{16}
+---+-----+-----+-----+-----+           |     |          v                   |
+ 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
+---+-----+-----+-----+-----+                 |          v                   |
+ 7 |   9 | 156 | 165 | 321 |----------------           63. Out --- Φ(63)-->{369}
+---+-----+-----+-----+-----+
+```
+
 Jadi semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada pusaran '''37 dan 61''' sehingga kedua angka prima berada satu basis baik terhadap angka 96 baik 12 maupun 18:
 
 ; 37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)
@@ -232,6 +206,32 @@ Jadi semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' p
 Berikutnya kita bahas secara detil bagaimana angka '''49 ke 96''' bekerja. Kita bagi menjadi dua (2) bagian yaitu dari id: '''53 ke 77''' untuk angka 49 dan id: '''78 ke 139''' untuk angka 96.
 
 ====Frame====
+
+```json
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  63 - 64
+| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114      5¨ » Buka Toko
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  64 - 65
+|   - |   - | 200 |   - |   - |   - |   - |  47 | 247      7¨ » Stok Barang
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  65 - 66
+|   - |   - |   - |  40 |   1 |   - |   - | {98}| 139     11¨ » Merchant Centre
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  66 - 69
+|   - |   - |   - |   - |   - | 200 |   - |  86 | 286     13¨ » Peluang Terbaik
++-----+-----+-----+-----+-----+-----+-----+-----+        ----   67 - 68
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157     17¨ » Portfolio
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  68 - 71
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786     19¨ » Network
++-----+-----+-----+-----+-----+-----+-----+-----+        ---------------
+  168 |  31   208   {90}|  31   208    50 | 943 | 1729          17 - 29
+                     Δ
+                   77|78
+```
 
 Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita bagi dalam dua (2) grup yaitu '''13 ke 68''' untuk Skema-23 (mulai dari ''[[Home|Pratinjau]]'') dan '''13 ke 139''' untuk Skema-34.
 
