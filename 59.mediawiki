@@ -165,6 +165,10 @@ Daftar Isi
        {68}:Directions (103-110) ---¤->(111-113)->Φ(11,13)
 ```
 
+; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = 68
+
+[[https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png]]
+
 ====Basis====
 
 Sesuai fungsinya sebagai [[diagram syntax|https://en.wikipedia.org/wiki/Syntax_diagram]] maka berdasarkan ''[[Diagram#abstraction|Konsep Abstraction]]'' saya sudah pilih diagram yang digunakan untuk [[Grammar#visual-abstraction|visualisasi abstrak]] dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' sebagai ''[[Sequence#identifikasi|warisan]]'' dari [[Sequence|Diagram Sequence]] dengan menggunakan pustaka javascript: ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. 
@@ -238,10 +242,6 @@ layer| 1st |       2nd       |                3rd                |∑(2,3)
      |--------------- 13¨ ---|
      |--- 12¨ ---|
 ```
-
-; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = 68
-
-[[https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png]]
 
 Berikutnya kita bahas secara detil bagaimana angka '''49 ke 96''' bekerja. Kita bagi menjadi dua (2) bagian yaitu dari id: '''53 ke 77''' untuk angka 49 dan id: '''78 ke 139''' untuk angka 96.
 
