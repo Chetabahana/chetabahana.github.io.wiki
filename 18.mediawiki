@@ -2696,6 +2696,35 @@ Compositions
 
 ====Grounds====
 
+Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[60#Pola|enampuluh (60)]]'' dimana sistem akan masuk ke ''[[26#Form|sistem pembobotan]]'' di angka ''[[10#Pola|sepuluh (10)]]'' yang polanya dilakukan via ''[[Program#Pola|akar digital]]''.
+
+```json
+---+---
+ 0.  -   10.  10   20.  200   29.  2000   38.  20000   55. 1000000
+ 1.  1  {11}.{20}  21.  300   30.  3000   39.  30000   64. 10000000
+ 2.  2   12.  30   22.  400   31.  4000   40.  40000   73. 100000000
+ 3.  3   13.  40   23.  500   32.  5000   41.  50000   82. 1000000000
+ 4.  4   14.  50   24.  600   33.  6000   42.  60000   91. 10000000000
+ 5.  5   15.  60   25.  700   34.  7000   43.  70000   ..
+ 6.  6   16.  70   26.  800   35.  8000   44.  80000   ..
+ 7.  7   17.  80   27.  900   36.  9000   45.  90000   ..
+ 8.  8   18.  90  {28}.{1000} 37. 10000   46. 100000   99. 90000000000
+ 9.  9   19. 100
+---+
+```
+
+Proses angka ini berperan signifikan terhadap susunan bilangan² prima. Sebagai contoh berikut ini saya tunjukkan bagaimana 5‘ dan 3‘ bisa berkorelasi dengan 3‘ dan 5‘ via '''53 dan 35'''.
+
+; β(53) = β(50) + β(3) = 14 + 3 = 17 = 12 + 5 = β(30) + β(5) = β(35)
+
+Selain itu pada operasi matriks maka fungsi angka seperti ini adalah solusi yang tepat untuk proses antar layar sehingga bisa terkoneksi satu sama lain.
+
+<br>[[Implementasi#Model|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
+
+Disini angka 10 akan berada dalam pola ''[[9#Pola|sembilan (9)]]'' sehingga angka yang berperan disini adalah ''[[19#Pola|sembilan belas (19)]]'' dengan demikian angka 29 akan ''[[Skema#Implementasi|berkorelasi]]'' dengan 19 x id: '''''[[78#Pola|60 ke 78]]'''''.
+
+====Diagram====
+
 ```json
 id: 18
 
@@ -2820,7 +2849,7 @@ True Prime Vektors ζ(s):
 ----------------------+-----+                                                ---
 ```
 
-====Diagram====
+===Template===
 
 Berdasarkan pemilahan objek secara homogen terhadap 114 repository ini kita akan dapatkan angka 57 yang terdisribusi atas pasangan angka '''(28,29)''' seperti berikut ini:
 
@@ -2943,35 +2972,6 @@ Pada skema alamiah korelasi antara angka '''50 ke 27''' ini adalah bahwasanya ra
 [[1#Basis|<img src=https://user-images.githubusercontent.com/36441664/96356174-26ed3f80-1115-11eb-8351-4c77b74653ea.png>]]
 
 <br>Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
-
-===Template===
-
-Pada proses angka sebelas (11) di atas sistem bergerak ke angka ''[[60#Pola|enampuluh (60)]]'' dimana sistem akan masuk ke ''[[26#Form|sistem pembobotan]]'' di angka ''[[10#Pola|sepuluh (10)]]'' yang polanya dilakukan via ''[[Program#Pola|akar digital]]''.
-
-```json
----+---
- 0.  -   10.  10   20.  200   29.  2000   38.  20000   55. 1000000
- 1.  1  {11}.{20}  21.  300   30.  3000   39.  30000   64. 10000000
- 2.  2   12.  30   22.  400   31.  4000   40.  40000   73. 100000000
- 3.  3   13.  40   23.  500   32.  5000   41.  50000   82. 1000000000
- 4.  4   14.  50   24.  600   33.  6000   42.  60000   91. 10000000000
- 5.  5   15.  60   25.  700   34.  7000   43.  70000   ..
- 6.  6   16.  70   26.  800   35.  8000   44.  80000   ..
- 7.  7   17.  80   27.  900   36.  9000   45.  90000   ..
- 8.  8   18.  90  {28}.{1000} 37. 10000   46. 100000   99. 90000000000
- 9.  9   19. 100
----+
-```
-
-Proses angka ini berperan signifikan terhadap susunan bilangan² prima. Sebagai contoh berikut ini saya tunjukkan bagaimana 5‘ dan 3‘ bisa berkorelasi dengan 3‘ dan 5‘ via '''53 dan 35'''.
-
-; β(53) = β(50) + β(3) = 14 + 3 = 17 = 12 + 5 = β(30) + β(5) = β(35)
-
-Selain itu pada operasi matriks maka fungsi angka seperti ini adalah solusi yang tepat untuk proses antar layar sehingga bisa terkoneksi satu sama lain.
-
-<br>[[Implementasi#Model|<img src=https://user-images.githubusercontent.com/36441664/71659208-5515b480-2d79-11ea-859f-a20dea0cf680.jpg>]]
-
-Disini angka 10 akan berada dalam pola ''[[9#Pola|sembilan (9)]]'' sehingga angka yang berperan disini adalah ''[[19#Pola|sembilan belas (19)]]'' dengan demikian angka 29 akan ''[[Skema#Implementasi|berkorelasi]]'' dengan 19 x id: '''''[[78#Pola|60 ke 78]]'''''.
 
 ====Package====
 
