@@ -2725,6 +2725,85 @@ Disini angka 10 akan berada dalam pola ''[[9#Pola|sembilan (9)]]'' sehingga angk
 
 ====Diagram====
 
+Filosofi dari uraian di atas adalah bahwa walaupun angka tujuh (7) berlaku dominan sebagai pola bagi apapun input output maka satu²nya yang tidak bisa dia garap adalah angka ''[[0#Pola|nol (0)]]''.
+
+```json
+17: Package
+    27: Bagan
+        51: Attribute              15
+        52: Artifacts              25
+        53: Method                 35
+        54: Model                  45
+        55: Trace                  55
+        56: Track                  65  -----
+    28: Diagram                     Δ       |
+        57: Flowchart              75       |
+        58: Sequence               85       |
+        59: Grammar                95       |
+       {60}:Channel   >>  6x10 >>  06       |
+        61: Route                  16       |
+        62: Tree                   26       |
+    29: Mapping                     Δ       |
+        63: Sizing                 36-- 9 --¤
+        64: Sorting                46       |
+        65: Listener               56  -----
+        66: Looping                66
+        67: Capturing              76
+        68: Directions   >> Δ22 >> 86 >> Δ4 + Δ18
+```
+
+Namun begitu ada angka lain yang menempel di angka nol maka sekecil apapun pola '''enam (6)''' angka berulang hasil pembagian tujuh (7) akan muncul. Disinilah letak dari skema angka 60.
+
+```json
+id: 6
+
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   | 73  |  74 |-----------------          57. Flowchart <-- 7(111)
+---+-----+-----+-----+-----+                 |          v                   |
+ 2 |  20 | 74  | 94  | 168 |-----------      | 157  >> 58. Sequence <--- 8(111)
+---+-----+-----+-----+-----+           |  1  |          v                   |
+ 3 |  18 | 95  | 113}| 208 |-----      |     |         59  Grammar <---- 9(111)
+---+-----+-----+-----+-----+     |  5  |     |          v                   |
+ 4 |   7 | 114 | 121 | 235 |- 7  |     |     |        {60} Channel<--6x10-->Δ
+---+-----+-----+-----+-----+     |     |     |          v                   |
+ 5 |  13 | 122 | 135 | 257 |-----      |     | 61  >>  61. Route - Φ(61)-->{16}
+---+-----+-----+-----+-----+           |     |          v                   |
+ 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
+---+-----+-----+-----+-----+                 |          v                   |
+ 7 |   9 | 156 | 165 | 321 |----------------           63. Out --- Φ(63)-->{369}
+---+-----+-----+-----+-----+
+```
+
+[[Channel|<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png width=700>]]
+
+```json
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  63 - 64
+| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114      5¨ » Buka Toko
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  64 - 65
+|   - |   - | 200 |   - |   - |   - |   - |  47 | 247      7¨ » Stok Barang
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  65 - 66
+|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139     11¨ » Merchant Centre
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  66 - 69
+|   - |   - |   - |   - |   - | 200 |   - | {86}| 286     13¨ » Peluang Terbaik
++-----+-----+-----+-----+-----+-----+-----+-----+        ----   67 - 68
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157     17¨ » Portfolio
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  68 - 71
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786     19¨ » Network
++-----+-----+-----+-----+-----+-----+-----+-----+        ---------------
+  168 |  31   208   {90}|  31   208    50 | 943 | 1729          17 - 29
+                     Δ
+                   77|78
+```
+
+===Template===
+
 ```json
 id: 18
 
@@ -2849,7 +2928,7 @@ True Prime Vektors ζ(s):
 ----------------------+-----+                                                ---
 ```
 
-===Template===
+====Package====
 
 Berdasarkan pemilahan objek secara homogen terhadap 114 repository ini kita akan dapatkan angka 57 yang terdisribusi atas pasangan angka '''(28,29)''' seperti berikut ini:
 
@@ -2972,85 +3051,6 @@ Pada skema alamiah korelasi antara angka '''50 ke 27''' ini adalah bahwasanya ra
 [[1#Basis|<img src=https://user-images.githubusercontent.com/36441664/96356174-26ed3f80-1115-11eb-8351-4c77b74653ea.png>]]
 
 <br>Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
-
-====Package====
-
-Filosofi dari uraian di atas adalah bahwa walaupun angka tujuh (7) berlaku dominan sebagai pola bagi apapun input output maka satu²nya yang tidak bisa dia garap adalah angka ''[[0#Pola|nol (0)]]''.
-
-```json
-17: Package
-    27: Bagan
-        51: Attribute              15
-        52: Artifacts              25
-        53: Method                 35
-        54: Model                  45
-        55: Trace                  55
-        56: Track                  65  -----
-    28: Diagram                     Δ       |
-        57: Flowchart              75       |
-        58: Sequence               85       |
-        59: Grammar                95       |
-       {60}:Channel   >>  6x10 >>  06       |
-        61: Route                  16       |
-        62: Tree                   26       |
-    29: Mapping                     Δ       |
-        63: Sizing                 36-- 9 --¤
-        64: Sorting                46       |
-        65: Listener               56  -----
-        66: Looping                66
-        67: Capturing              76
-        68: Directions   >> Δ22 >> 86 >> Δ4 + Δ18
-```
-
-Namun begitu ada angka lain yang menempel di angka nol maka sekecil apapun pola '''enam (6)''' angka berulang hasil pembagian tujuh (7) akan muncul. Disinilah letak dari skema angka 60.
-
-```json
-id: 6
-
----+-----+-----+-----+-----+
- 1 |  72 | 1   | 73  |  74 |-----------------          57. Flowchart <-- 7(111)
----+-----+-----+-----+-----+                 |          v                   |
- 2 |  20 | 74  | 94  | 168 |-----------      | 157  >> 58. Sequence <--- 8(111)
----+-----+-----+-----+-----+           |  1  |          v                   |
- 3 |  18 | 95  | 113}| 208 |-----      |     |         59  Grammar <---- 9(111)
----+-----+-----+-----+-----+     |  5  |     |          v                   |
- 4 |   7 | 114 | 121 | 235 |- 7  |     |     |        {60} Channel<--6x10-->Δ
----+-----+-----+-----+-----+     |     |     |          v                   |
- 5 |  13 | 122 | 135 | 257 |-----      |     | 61  >>  61. Route - Φ(61)-->{16}
----+-----+-----+-----+-----+           |     |          v                   |
- 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
----+-----+-----+-----+-----+                 |          v                   |
- 7 |   9 | 156 | 165 | 321 |----------------           63. Out --- Φ(63)-->{369}
----+-----+-----+-----+-----+
-```
-
-[[Channel|<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png width=700>]]
-
-```json
-Description
-===========
-Getting result within a huge package (5 to 19) by spreading (11)
-the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
-
-Compositions
-============
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  63 - 64
-| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114      5¨ » Buka Toko
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  64 - 65
-|   - |   - | 200 |   - |   - |   - |   - |  47 | 247      7¨ » Stok Barang
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  65 - 66
-|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139     11¨ » Merchant Centre
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  66 - 69
-|   - |   - |   - |   - |   - | 200 |   - | {86}| 286     13¨ » Peluang Terbaik
-+-----+-----+-----+-----+-----+-----+-----+-----+        ----   67 - 68
-|   - |   - |   - |   - |   - |   - |  50 | 107 | 157     17¨ » Portfolio
-+-----+-----+-----+-----+-----+-----+-----+-----+        -----  68 - 71
-|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786     19¨ » Network
-+-----+-----+-----+-----+-----+-----+-----+-----+        ---------------
-  168 |  31   208   {90}|  31   208    50 | 943 | 1729          17 - 29
-                     Δ
-                   77|78
-```
 
 ====Updating====
 
