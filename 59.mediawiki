@@ -683,10 +683,6 @@ Anda bisa lihat bagaimana vektor yang bermula di pusaran di '''lima (5)''' titik
 
 ==Realisasi==
 
-===Delivery===
-
-====Grounds====
-
 Konsep yang akan kita lakukan untuk merealisasikan skema yang sudah diuraikan di atas adalah skema ''[[ProofReading|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#flexible]]''. Pada Sistem DNA ''[[Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#model]]'' berkaitan dengan ''[[Replikasi Genetik|https://github.com/chetabahana/chetabahana.github.io/wiki/Artifacts#konfigurasi]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]
@@ -781,6 +777,29 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 [[<img src=https://user-images.githubusercontent.com/36441664/104811435-f8732380-582d-11eb-850f-5d807e6825f1.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/58#pola]]
 
 Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/chetabahana.github.io/wiki/58#pola]]''''' sebagai kelanjutan ''[[id: 57|https://github.com/chetabahana/chetabahana.github.io/wiki/57#pola]]''.
+
+===Delivery===
+
+Peran angka ''[[59#Pola|limapuluh sembilan (59)]]'' adalah 
+
+; 59 = 17th prime
+
+```json
+id: 59
+
+---+-----+-----
+ 1 | 1   | 5
+---+-----+-----
+ 2 | 6   | 10
+---+-----+-----
+ 3 | 11  | 17
+---+-----+-----
+ 4 | 18  |{24}
+---+-----+-----
+```
+
+
+====Grounds====
 
 ====Diagram====
 
@@ -913,25 +932,6 @@ Pada skema alamiah korelasi antara angka '''50 ke 27''' ini adalah bahwasanya ra
 Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
 
 ===Template===
-
-Peran angka ''[[59#Pola|limapuluh sembilan (59)]]'' adalah 
-
-; 59 = 17th prime
-
-```json
-id: 59
-
----+-----+-----
- 1 | 1   | 5
----+-----+-----
- 2 | 6   | 10
----+-----+-----
- 3 | 11  | 17
----+-----+-----
- 4 | 18  |{24}
----+-----+-----
-```
-
 
 ====Package====
 ====Updating====
