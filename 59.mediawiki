@@ -1115,6 +1115,115 @@ Maka selanjutnya topik bahasan untuk angka ''[[13#Pola|tigabelas (13)]]'' kita b
 
 ====Branching====
 
+Filosofi dari uraian di atas adalah bahwa walaupun angka tujuh (7) berlaku dominan sebagai pola bagi apapun input output maka satu²nya yang tidak bisa dia garap adalah angka ''[[0#Pola|nol (0)]]''.
+
+```json
+17: Package
+    27: Bagan
+        51: Attribute              15
+        52: Artifacts              25
+        53: Method                 35
+        54: Model                  45
+        55: Trace                  55
+        56: Track                  65  -----
+    28: Diagram                     Δ       |
+        57: Flowchart              75       |
+        58: Sequence               85       |
+        59: Grammar                95       |
+       {60}:Channel   >>  6x10 >>  06       |
+        61: Route                  16       |
+        62: Tree                   26       |
+    29: Mapping                     Δ       |
+        63: Sizing                 36-- 9 --¤
+        64: Sorting                46       |
+        65: Listener               56  -----
+        66: Looping                66
+        67: Capturing              76
+        68: Directions   >> Δ22 >> 86 >> Δ4 + Δ18
+```
+
+Namun begitu ada angka lain yang menempel di angka nol maka sekecil apapun pola '''enam (6)''' angka berulang hasil pembagian tujuh (7) akan muncul. Disinilah letak dari skema angka 60.
+
+```json
+id: 6
+
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   | 73  |  74 |-----------------          57. Flowchart <-- 7(111)
+---+-----+-----+-----+-----+                 |          v                   |
+ 2 |  20 | 74  | 94  | 168 |-----------      | 157  >> 58. Sequence <--- 8(111)
+---+-----+-----+-----+-----+           |  1  |          v                   |
+ 3 |  18 | 95  | 113}| 208 |-----      |     |         59  Grammar <---- 9(111)
+---+-----+-----+-----+-----+     |  5  |     |          v                   |
+ 4 |   7 | 114 | 121 | 235 |- 7  |     |     |        {60} Channel<--6x10-->Δ
+---+-----+-----+-----+-----+     |     |     |          v                   |
+ 5 |  13 | 122 | 135 | 257 |-----      |     | 61  >>  61. Route - Φ(61)-->{16}
+---+-----+-----+-----+-----+           |     |          v                   |
+ 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
+---+-----+-----+-----+-----+                 |          v                   |
+ 7 |   9 | 156 | 165 | 321 |----------------           63. Out --- Φ(63)-->{369}
+---+-----+-----+-----+-----+
+```
+
+[[Channel|<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png width=700>]]
+
+```json
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  63 - 64
+| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114      5¨ » Buka Toko
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  64 - 65
+|   - |   - | 200 |   - |   - |   - |   - |  47 | 247      7¨ » Stok Barang
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  65 - 66
+|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139     11¨ » Merchant Centre
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  66 - 69
+|   - |   - |   - |   - |   - | 200 |   - | {86}| 286     13¨ » Peluang Terbaik
++-----+-----+-----+-----+-----+-----+-----+-----+        ----   67 - 68
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157     17¨ » Portfolio
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  68 - 71
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786     19¨ » Network
++-----+-----+-----+-----+-----+-----+-----+-----+        ---------------
+  168 |  31   208   {90}|  31   208    50 | 943 | 1729          17 - 29
+                     Δ
+                   77|78
+```
+
+Pada akun user kita alokasikan 11 file yang mewakili formasi objek repository 2 sd 12 sehingga di angka 1 dan 2 akan didapat [[139#Frame|Formasi-1729]].
+
+* Formasi user dan organisasi berlaku sebagai karakter '''11 dan 13''' ke angka 77,
+* Akun user berlaku rangkap 77 ke 43 objek (4+3=7) maka jumlahnya 2 x 43 atau '''86''',
+* Akun organisasi berlaku rangkap 77 ke formasi 14 vektor maka jumlahnya 2x14 atau '''28'''.
+
+Jumlah seluruh repositori akan genap '''86 plus 28''' yaitu 114 dimana kita akan lakukan proses simulasinya berdasarkan matriks ke ''Formasi-1729'' via angka '''157''':
+
+; 139 + 286 + 114 + 247 + 157 + 786 = 786 + 157 + 786 = 1729 = 7 x 13 x 19
+
+Disini tatanan [[Mapping#Formulasi|100®]] dari [[Mapping#Interaksi|114®]] minus 14 yang terikat: <b><i>[[12#Pola|2,10 (12®)]]</i></b> dan disemat (6+6) sudah [[Mapping#Piramida|36®]] dipetakan. Dengan pemilihan program² untuk bagan dan diagram (6+6) maka tersisa 9®:
+
+; 36® - 9® (Angka 1,2,10,47,66,73,86,102,107) - 6°(diagram) - 12*® (pinned) = 36® - 27® = 9®
+
+```json
+M: 6® = (2,{3}), ({29,30,31,32}) --> 2,89+29,3 = 289+329 = 618 (main)
+F: 6'® = (40,41), (43,44,45,46) --> 30+30+10+10+10+10 = 60+40 (user)
+C1: 10°® = 3*®+3*®+4® = (7,13,19),(20,27,36),({38,42,50,68}) --> 200 (main)
+C2: 7® = 5®+2® = 1®+4*®+2*® = 1®+6*® = 10,(11,12,14,15,26,28) --> 168 (user)
+```
+
+Dari ''Formasi-1729'' kita akan terus bergerak sampai ke titik akhir yaitu skema '''[[Home#Prinsip|in-out]]'''. Agar sampai kesana maka disini saya sudah pilih program² untuk formasi angka ''10 dan 143'' ini. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png>|https://github.com/chetabahana/route/wiki]]
+
+Pada proses awal kita berlakukan semua angka sebagai ''dummy'' dengan cara ''bypass'' kemudian satu persatu kita alokasikan sebagai bagian dari 114 repository (lihat ''[[Skema#Implementasi|Project Map]]'').
+
+[[Publishing#Desain|<img src=https://user-images.githubusercontent.com/36441664/103327329-afc61700-4a86-11eb-829c-fa63105b3f0f.jpg>]]
+[[Publishing#Desain|<img src=https://user-images.githubusercontent.com/36441664/103327448-32e76d00-4a87-11eb-8c80-97e760eb61b8.jpg>]]
+
+Dari lima (5) tahapan ini angka '''78''' berlanjut ke tahap enam (6) yaitu ke angka '''786''' berupa skema kromosom dimana pada sistem 114 angka dasar ini semua menuju angka '''1729'''.
+
 ====Manuscript====
 
 Detilnya saya bahas ''[[Publishing#Property|terpisah]]'' yang menguraikan pasangan angka '''{6,7}''' dari ujung baris kedua yang  berjumlah tujuhbelas (17) menjadi pasangan '''{67,77}'''.
