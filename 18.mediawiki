@@ -2518,8 +2518,6 @@ Maka berdasarkan selisih angka ''25 ke 29'' kita ambil susunan dari 25 repositor
 
 ==Realisasi==
 
-Berikut dengan Bagan ''[[Flowchart]]'' dan ''[[Sequence]]'' semua diagram yang diguanakan sebagai visualisasi jumlahnya akan ada enam (6) yang dialokasikan di id '''57 sd 62'''.
-
 ```json
 id: 18
 
@@ -2643,6 +2641,30 @@ True Prime Vektors ζ(s):
 |         102 -› 29:18| 50  | 50(68) ---------> Δ                             |
 ----------------------+-----+                                                ---
 ```
+
+Berikut dengan Bagan ''[[Flowchart]]'' dan ''[[Sequence]]'' jumlah diagram yang digunakan untuk visualisasi jumlahnya akan ada enam (6) yang dialokasikan di id '''57 sd 62''' berujung di ''63 ke 36''.
+
+```json
+id: 6
+
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   | 73  |  74 |-----------------          57. Flowchart <-- 7(111)
+---+-----+-----+-----+-----+                 |          v                   |
+ 2 |  20 | 74  | 94  | 168 |-----------      | 157  >> 58. Sequence <--- 8(111)
+---+-----+-----+-----+-----+           |  1  |          v                   |
+ 3 |  18 | 95  | 113}| 208 |-----      |     |         59  Grammar <---- 9(111)
+---+-----+-----+-----+-----+     |  5  |     |          v                   |
+ 4 |   7 | 114 | 121 | 235 |- 7  |     |     |         60  Channel<--6x10-->Δ
+---+-----+-----+-----+-----+     |     |     |          v                   |
+ 5 |  13 | 122 | 135 | 257 |-----      |     | 61  >>  61. Route - Φ(61)-->{16}
+---+-----+-----+-----+-----+           |     |          v                   |
+ 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
+---+-----+-----+-----+-----+                 |          v                   |
+ 7 |   9 | 156 | 165 | 321 |----------------          {63} Out --- Φ(63)-->{369}
+---+-----+-----+-----+-----+
+```
+
+Sampai tahap ini kita sudah bahas format visualisai dari 10 ke 19. Urutan mulai dari ''Flowchart'' adalah  formasi (10,19,29,139,286,10143). Berikut saya uraikan secara garis besarnya.
 
 ===Korelasi===
 
