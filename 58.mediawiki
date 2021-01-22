@@ -206,8 +206,6 @@ Dengan demikian pada formasi bagan ini akan terhimpun semua komposisi objek dari
 
 ====Khusus====
 
-enam (6) ke sembilan (9)
-
 ```json
 id: 57
 
@@ -224,6 +222,39 @@ id: 57
 ---+-----+-----
 15 |
 ```
+
+Pola pada angka '''''[[sembilanpuluh enam (96)|https://github.com/chetabahana/iqro/wiki]]''''' ini adalah berupa '''[[19#pola|19]]''' tahapan terdiri dari gabungan '''[[96#Basis|proses (4+1)]]''' dengan paket berikutnya yaitu '''[[96#Frame|14 tahapan]]''' menuju sistem '''''[[Looping|114]]''''':
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
+```json
+id: 96
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 1   | 5  | 20 |  76 |  76
+---+-----+----+----+-----+-----
+ 2 | 6   | 8  | 11 |  11 |  87
+---+-----+----+----+-----+-----
+ 3 | 9   | 14 | 23 | 116 | 203
+---+-----+----+----+-----+-----
+ 4 | 15  | 18 | 13 |  62 | 265
+---+-----+----+----+-----+-----
+ 5 | 19  | 19 |  5 |  20 | 285
+===+=====+====+====+=====+=====
+15 | 50  | 64 | 72 | 285 | 285
+
+Permutations:
+5 = 1 + 4
+15 = 9 + 6
+19 = 5 + 14
+72 = 4 x 18
+114 = 72 + 42
+285 = 15 x 19
+47 = 15th prime
+```
+
+enam (6) ke sembilan (9)
 
 ; 5 + 2 + 58 + 35 = 5 + 60 + 35 = 65 + 35 = 100
 
