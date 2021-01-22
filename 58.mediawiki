@@ -314,6 +314,135 @@ Scheme-139:
 ===Delivery===
 ====Branching====
 ====Manuscript====
+
+; 18 + 43 = 61 = 18th prime
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|------------------------- Skema-12 ------------------------|
+|------------ 6¤ -------------|------------- 6¤ ------------|
+|--------------------------- 192 ---------------------------|
+|---- {23} ----|---- {49} ----|-- {29} -|--{30} --|-- 61 ---|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 |{13}| 17 | 19 | 17 |{12}| 11 | 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|---------  5¤  ---------|---- {48} ----|----- {48} ---|{43}|
+|---------  5¤  ---------|------------ {96} -----------|{43}|
+|--------- {53} ---------|-------------- {139} -------------|
+|------- Skema-23 -------|------------- Skema-34 -----------|
+```
+
+Dengan skema ini maka angka 17 akan bertransformasi ke Skema-23 via '''42 ke 43''' yang posisi vektornya berada tepat berada di indek ke-23.
+
+```json
+True Prime Vektors ζ(s):
+(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
+
+----------------------+-----+-----+-----+                                    ---
+     7 --------- 1,2:1|   1 |  30 |  40 | 71 (2,3) ‹-------------@----        |
+     |                +-----+-----+-----+-----+                        |      |
+     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨
+     |  |             +-----+-----+-----+-----+             |          |      |
+     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
+     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
+      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
+        |  |          +-----+-----+-----+-----+                 |      |      |
+         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
+289        |          +-----+-----+-----+-----+-----+                  |      |
+ |          ----› 10:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   |  6®  |
+  --------------------+-----+-----+-----+-----+-----+                  |     ---
+     67 --------› 11:7|   9 |   5 |  14 (20) --------› ¤               |      |
+     |                +-----+-----+-----+                              |      |
+     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
+     |  |             +-----+-----+-----+                       |      |      |
+     |  |  86‹--- 13:9|   9 |  60 |  69 (27) «--- Δ (Rep Fork)  |  2®  |      |
+     |  |  |          +-----+-----+-----+                       |      |     ---
+     |  |   ---› 14:10|   9 |  60 |  40 |  109 (28) ------------       |      |
+     |  |             +-----+-----+-----+                              |      |
+     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ------------      13¨
+329  |                +-----+-----+-----+                                     |
+  |   ‹--------- 19:12|  10 |  60 | 70 (36) ‹--------------------- Φ          |
+   -------------------+-----+-----+                                          ---
+    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
+     |                +-----+-----+                                           |
+     | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------     {17¨}
+     |  |             +-----+-----+-----+-----+-----+                  |      |
+     |  | 594 ‹{23}:15|   8 |  40 |  70 |  60 | 100 | 278 ({42}) «--   |{6'®} |
+     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
+      --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
+        |  |          +-----+-----+                               |           |
+         --|---› 28:17| 100 | 100 (50) --------------------------»           19¨
+{168}      |          +-----+                                                 |
+|         102 -› 29:18| 50  | 50(68) ---------> Δ                             |
+----------------------+-----+                                                ---
+```
+
+```json
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  63 - 64
+| 102 |   1 |   - |   - |   - |   - |   - |  11 | 114      5¨ » Buka Toko
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  64 - 65
+|   - |   - | 200 |   - |   - |   - |   - | {47}| 247      7¨ » Stok Barang
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  65 - 66
+|   - |   - |   - |  40 |   1 |   - |   - |  98 | 139     11¨ » Merchant Centre
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  66 - 69
+|   - |   - |   - |   - |   - | 200 |   - |  86 | 286     13¨ » Peluang Terbaik
++-----+-----+-----+-----+-----+-----+-----+-----+        ----   67 - 68
+|   - |   - |   - |   - |   - |   - |  50 | 107 | 157     17¨ » Portfolio
++-----+-----+-----+-----+-----+-----+-----+-----+        -----  68 - 71
+|  66 |  30 |   8 |  50 |  30 |   8 |   - | 594 | 786     19¨ » Network
++-----+-----+-----+-----+-----+-----+-----+-----+        ---------------
+  168 |  31   208   {90}|  31   208    50 | 943 | 1729          17 - 29
+                     Δ
+                   77|78
+```
+
+Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
+
+; Φ(11,13) = (114 - 10²) + 13 = 27
+
+```json
+1729 = 7 x 13 x 19
+1729 / 7 = 13 x 19 = 247
+
+1729 = 7 x 13 x 19
+       7 + 13 = 20 = d(2)
+                     └──  2 x 19 = 38
+
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {1}|  2 |  3 |  4 |  5 | {6}| {7}|  8 |  9 | 10 | 11 | 12 | 13 | 14 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {3}| {4}|  3 |  4 |  5 |  2 |  3 |  2 |  2 |  1 |  2 |  5 |  1 |  1 |{38}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+---- } 285
+|  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}|{247}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+|-- 38 ---|              |-- 33 ---|                        |-- {27}--|
+```
+
+Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 247 dimana via angka satu (1) menjadikan 10 terkoneksi dengan '''13 dan 14''' ke angka ''[[27#Pola|duapuluh tujuh (27)]]''.
+
+''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
+
+[[https://user-images.githubusercontent.com/36441664/104137844-5e951c00-53d2-11eb-92c2-6f94fe3432c6.png]]
+
+; 139 (output) = 77 (objek) = 50
+
+Pada skema alamiah korelasi antara angka '''50 ke 27''' ini adalah bahwasanya ragam genetika pada kromosom Y berkisar di angka 50 namun hanya 27 yang betul² merupakan bagian yang spesifik:
+
+''<blockquote>The X bears about 1,600 genes with varied functions. But the Y has hardly any genes; '''maybe 50, and only 27 of these are in the male-specific part of the Y'''. Many are present in multiple copies, most of them inactive, lying in giant loops of DNA. Most of the Y is made of repetitive “junk DNA”. Thus the human Y shows all the signs of a degraded chromosome near the end of its life.([[The Conversation|https://theconversation.com/sex-genes-the-y-chromosome-and-the-future-of-men-32893]])</blockquote>''
+
+[[1#Basis|<img src=https://user-images.githubusercontent.com/36441664/96356174-26ed3f80-1115-11eb-8351-4c77b74653ea.png>]]
+
+Dari angka 27 ini maka kita dapat mulai lakukan proses dengan mengambil vektor awal yaitu di angka 69 sebagai jumlah objek dari angka ''[[29#Pola|duapuluh sembilan (29)]]''.
+
 ==''Referensi''==
 
 <table>
