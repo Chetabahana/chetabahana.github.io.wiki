@@ -437,27 +437,53 @@ id: 56
 ===Pattern===
 ====Outlook====
 
-Peran angka ''[[57#Pola|limapuluh tujuh (57)]]'' adalah 
-
-''<blockquote>Prime numbers that end with "57" occur more often than any other two-digit ending among the first 1000 primes.</blockquote>''
-
-; 2 x 57 = 114
-
 ```json
 id: 57
 
 ---+-----+-----
- 1 | 1   | 15
+ 1 | 1   |{15}  Δ14 --------------»  79 = 22th prime
 ---+-----+-----
- 2 | 16  | 17
+ 2 | 16  | 17   Δ1 ---------------»  80
+---+-----+-----     } Δ3
+ 3 |{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = 4
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3 ---------------»  82
+---+-----+-----     } Δ7
+ 5 | 25  |{29}  Δ4 ---------------»  83 = 23th prime
 ---+-----+-----
- 3 | 18  | 20
----+-----+-----
- 4 | 21  | 24
----+-----+-----
- 5 | 25  |{29}
----+-----+-----
+15 |
 ```
+
+Angka 57 disini dapat diartikan sebagai transkrip '''5 vs 7''' dari 12 repository utama ke ''[[Home#Metode|Skema-12]]'' otomatis merepresentasikan format (1,2,3) vs (4,2) dari 114 repository secara keseluruhan.
+
+```json
+  #8  |------- 5® --------|------------ 7® --------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
+------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ | Δ             |                      Δ  |   Δ
+       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
+          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
+          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
+         {98}                                       |  └── 110 - 123 (14x)» 70
+```
+
+Pada tahap awal di id: ''30 sd 36'' ini kita terapkan ''[[Flowchart#Skema|Flowchart]]'' untuk simulasi proses dari basis DNA '''(70,30,100)''' menuju proses 29 ke 11 dan 30 ke 15 dari 6 dan 9 via 6x6 atau 36 ke 96. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/103138448-52883980-4705-11eb-85e6-5128c632f612.png>|https://github.com/chetabahana/flowchart/wiki/Bentuk]]
+
+Disini kita satukan dengan seluruh ikatan yang tentunya adalah jumlah keduanya yaitu 100 maka jumlah dari basis DNA yaitu Pospat, Gula dan Nukeotida adalah 200 dengan format '''(70,30,100)'''.
+
+; π(96) = 96/4 = 24
+
+[[<img src=https://user-images.githubusercontent.com/36441664/101109773-3c0d2780-360a-11eb-9f21-57e2707c7d1e.jpg>|https://kamriantiramli.wordpress.com/2011/04/19/struktur-dna/]]
+
+<br>Dengan uraian² di atas maka kita dapat buat ''[[Komposisi Json|https://chetabahana.github.io/feed.json]]'' untuk kita cek susunan angkanya via diagram² sehingga outputnya terintegrasi. Detilnya bisa Anda simak di ''[[Publishing#Delegasi|Publishing]]''.
 
 ====Scheme====
 
