@@ -169,8 +169,6 @@ Daftar Isi
 
 [[https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png]]
 
-====Basis====
-
 Sesuai fungsinya sebagai [[diagram syntax|https://en.wikipedia.org/wiki/Syntax_diagram]] maka berdasarkan ''[[Diagram#abstraction|Konsep Abstraction]]'' saya sudah pilih diagram yang digunakan untuk [[Grammar#visual-abstraction|visualisasi abstrak]] dari ''[[Pola Kerja|https://github.com/MarketLeader/marketleader.github.io/wiki]]'' sebagai ''[[Sequence#identifikasi|warisan]]'' dari [[Sequence|Diagram Sequence]] dengan menggunakan pustaka javascript: ''[[Grammar#lexer|Lexer]]'' dan ''[[Grammar#parser|Parser]]''. 
 
 [[Grammar#Struktur|<img src=https://user-images.githubusercontent.com/36441664/70385860-e5074f00-19c3-11ea-92f3-ec6f33bf9774.png width=700>]]
@@ -180,6 +178,8 @@ Pada sesi ini kita akan batasi pembahasan kedalam penggunaan diagram ini saja, m
 [[Grammar|<img width=700 src=https://user-images.githubusercontent.com/36441664/69475248-6cb66080-0dfd-11ea-9fa4-56cb43bc668a.png>]]
 
 Diagram ini akan kita ''[[18#Diagram|alokasikan]]'' dengan '''''id: 59''''' yang akan berfungsi dalam mengungkap benteng ''komunikasi rahasia'' yang tersirat secara abstrak dalam komposisi bilangan² prima pada '''''[[58#Pola|id: 58]]'''''.
+
+====Basis====
 
 ```json
 id: 6                   247
