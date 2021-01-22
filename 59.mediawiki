@@ -54,6 +54,38 @@ id: 59
 ---+-----+-----
 ```
 
+Peran angka ''[[59#Pola|limapuluh sembilan (59)]]'' adalah 
+
+; 59 = 17th prime
+
+```json
+id: 59
+
+---+-----+-----+
+ 1 | 1   | 5   | 5¤
+---+-----+-----+     } 10¤
+ 2 | 6   | 10  | 5¤
+---+-----+-----+             } 24¤
+ 3 | 11  | 17  | 7¤
+---+-----+-----+     } 14¤
+ 4 | 18  | 24  | 7¤
+---+-----+-----+
+```
+
+```json
+id: 59
+
+---+-----+-----+-----+-----+
+ 1 | 4   | 1   | 5   |  6  |---------
+---+-----+-----+-----+-----+         |
+ 2 | 4   | 6   | 10  | 16  |         |
+---+-----+-----+-----+-----+-- 2     2 
+ 3 | 6   | 11  | 17  | 28  |         |
+---+-----+-----+-----+-----+         |
+ 4 | 6   | 18  |{24} | 42  |---------
+---+-----+-----+-----+-----+
+```
+
 ''<blockquote>
 * 17 + 19 + 23 = 59
 * 59 and its reversal (95) begin fewer four-digit prime numbers (seven) than any other two-digit number.
@@ -786,38 +818,6 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/chetabahana.github.io/wiki/58#pola]]''''' sebagai kelanjutan ''[[id: 57|https://github.com/chetabahana/chetabahana.github.io/wiki/57#pola]]''.
 
 ===Delivery===
-
-Peran angka ''[[59#Pola|limapuluh sembilan (59)]]'' adalah 
-
-; 59 = 17th prime
-
-```json
-id: 59
-
----+-----+-----+
- 1 | 1   | 5   | 5¤
----+-----+-----+     } 10¤
- 2 | 6   | 10  | 5¤
----+-----+-----+             } 24¤
- 3 | 11  | 17  | 7¤
----+-----+-----+     } 14¤
- 4 | 18  | 24  | 7¤
----+-----+-----+
-```
-
-```json
-id: 59
-
----+-----+-----+-----+-----+
- 1 | 4   | 1   | 5   |  6  |---------
----+-----+-----+-----+-----+         |
- 2 | 4   | 6   | 10  | 16  |         |
----+-----+-----+-----+-----+-- 2     2 
- 3 | 6   | 11  | 17  | 28  |         |
----+-----+-----+-----+-----+         |
- 4 | 6   | 18  |{24} | 42  |---------
----+-----+-----+-----+-----+
-```
 
 
 ====Grounds====
