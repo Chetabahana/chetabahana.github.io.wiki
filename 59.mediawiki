@@ -40,7 +40,7 @@ Sebelum masuk ke detail, berikut ini daftar ''[[keistimewaan angka 59|https://en
 
 ===Pola===
 
-```
+```json
 id: 59
 
 ---+-----+-----
@@ -784,6 +784,20 @@ Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka�
 Peran angka ''[[59#Pola|limapuluh sembilan (59)]]'' adalah 
 
 ; 59 = 17th prime
+
+```json
+id: 59
+
+---+-----+-----+
+ 1 | 1   | 5   | 5¤
+---+-----+-----+     } 10¤
+ 2 | 6   | 10  | 5¤
+---+-----+-----+             } 24¤
+ 3 | 11  | 17  | 7¤
+---+-----+-----+     } 14¤
+ 4 | 18  | 24  | 7¤
+---+-----+-----+
+```
 
 ```json
 id: 59
