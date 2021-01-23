@@ -305,7 +305,7 @@ Dengan demikian pada formasi '''id: 58''' ini akan terhimpun semua komposisi obj
 
 ====Frame====
 
-Seperti yang Anda lihat proses ini diawali dari '''id: 57''' yang akan mengambil span 10 objek dimana dia diproses via objek yang mewakili angka prima ke-10 yaitu '''29 ke 85'''.
+Seperti yang Anda lihat proses ini diawali dari '''id: 57''' yang akan mengambil span 10 objek dimana dia diproses oleh '''id: 58''' via objek yang mewakili angka prima ke-10 yaitu '''29 ke 85'''.
 
 ; 29 = 10th prime 
 
@@ -325,6 +325,8 @@ id: 57
 ---+-----+-----
 15 |
 ```
+
+Perhatukan bahwa angka ''29 dan 85'' ada di layar-1 dan -3 maka selisih dua (2) layar ini kita kalikan dengan angka 100 sehingga jumlah objek adalah '''85 ke 285'''.
 
 ```json
 layer | node | sub |  i  |  f
