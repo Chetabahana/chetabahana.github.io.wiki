@@ -450,6 +450,10 @@ Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berda
 ```
 
 ====Shape====
+====Profile====
+===Node===
+====Theory====
+====Outline====
 
 ; β(10,13,15,18) = 289 + 95 + 126 + 61 = 285 + 286 = 571
 
@@ -466,7 +470,7 @@ Pada 10 baris pertama mewakili prinsip dasar dari projek. Skemanya diambil berda
 ----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
 ```
 
-====Profile====
+==Konsep==
 
 Perhatikan bahwa angka ''29 dan 85'' ada di layar-1 dan -3 maka selisih ada di angka 100 ke 300 atau Δ200 sehingga jumlah objek adalah '''85 ke 285'''. Inilah yang mewakili proses ''[[18#Theory|5 ke 7 alur]]''.
 
@@ -561,7 +565,7 @@ layer | node | sub |  i  |  f
      |--- 2¨ --|
 ```
 
-===Node===
+===Logics===
 
 Skema di angka 10 dijalankan dengan '''''[[57#Pola|id: 57]]''''' oleh 29 objek dari ''Bagan Flowchart''. Karena itu ruang lingkup bagan ini dimulai dari angka 30 di layar ke-2 dengan span ''[[60#Pola|enampuluh (60)]]''.
 
@@ -580,7 +584,7 @@ Scheme-139:
 ----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+ {
 ```
 
-====Theory====
+====Umum====
 
 Pola pada angka ''[[sembilanpuluh enam (96)|https://github.com/chetabahana/iqro/wiki]]'' ini adalah berupa ''[[19#pola|19]]'' tahapan terdiri dari gabungan ''[[96#Basis|proses (4+1)]]'' dengan paket berikutnya yaitu ''[[96#Frame|14 tahapan]]'' menuju sistem ''[[Looping|114]]'':
 
@@ -708,7 +712,7 @@ Scheme-139:
 ----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
 ```
 
-====Outline====
+====Khusus====
 
 ```json
 Scheme-139:
@@ -723,10 +727,6 @@ Scheme-139:
 ----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
 ```
 
-==Konsep==
-===Logics===
-====Umum====
-====Khusus====
 ===System===
 ====Filosofi====
 ====Analogi====
