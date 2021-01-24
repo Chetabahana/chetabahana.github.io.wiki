@@ -1580,6 +1580,18 @@ id: 18
 ---+-----+-----
 ```
 
+```json
+id:58
+
+---+-----+-----+
+ 1 |  1  | {4} | 4¤
+---+-----+-----+     }  13¤
+ 2 | {5} | 13  | 9¤           } 31¤
+---+-----+-----+     }  18¤
+ 3 | 14  |{22} | 9¤
+---+-----+-----+
+```
+
 Berikut adalah konfigurasi bagaimana skema ''17 ke 29'' dijalankan. Disini Anda bisa melihat posisi angka ''[[12#Pola|duabelas (12)]]'' berdasarkan peran 22 objek dari ''id: 58'' yang sedang kita bahas:
 
 ; 12 + (15 + 19) + 22 = (12 + 34) + 22 = 46 + 22 = 68
