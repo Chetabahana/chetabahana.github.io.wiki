@@ -1054,6 +1054,8 @@ Berikutnya kita bahas formasi bobot di layar-2.
 
 ===Logics===
 
+Dari 19 angka yang kita sudah dapatkan dari skema (7,13,19) ini kita akan rubah ke format (3,6,9) sehingga urutannya menjadi (3,4,3,3,6).
+
 ```json
 layer | node | sub |  i  |  f
 ------+------+-----+----------
@@ -1095,6 +1097,8 @@ layer | node | sub |  i  |  f
 ------|------|-----+-----+------
 ```
 
+Dengan rotasi angka 12 pada setiap angka maka akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) berkolerasi dengan 286 objek dari angka dua (2).
+
 ; 24434 / 19 = 1286
 
 ```json
@@ -1119,7 +1123,9 @@ id: 6
 ---+-----+-----+-----+-----+
       Δ                 Δ
      139               286              
-```
+``
+
+Palindrome antara (6,3,3,4,3) ke (2,4,4,3,4) ini adalah transformasi dari angka '''19 ke 17''' merupakan palindrome dari angka 71 maka disini kita dapatkan formasi dari Skema '''in-out'''.
 
 ; 71 = 1 + 30 + (70 - 30) = 1 + 30 + 40
 
