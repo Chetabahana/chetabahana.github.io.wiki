@@ -59,6 +59,10 @@ Pada setiap repository Anda bisa lihat ada halaman² wiki yang berjudul dari kat
 
 <br>[[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
 
+Seluruh file wiki ini disalin di salah satu repository dimana file configurasi ditempatkan. Disini kita bisa gunakan ''[[otomatisasi|https://stackoverflow.com/questions/8407917/how-can-you-track-or-be-notified-of-changes-to-github-wikis]]'' update ''(Webhooks)'' via '''''[[GollumEvent|https://docs.github.com/en/free-pro-team@latest/developers/webhooks-and-events/github-event-types#gollumevent]]'''''.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/104404723-ee32fa00-558d-11eb-8f5a-847d9cce4784.png>|https://stackoverflow.com/questions/8407917/how-can-you-track-or-be-notified-of-changes-to-github-wikis]]
+
 Pengaturan judul ini dimaksudkan untuk mendapatkan skema silang berdasarkan komposisi dari angka² seperti yang sudah dijelaskan pada halaman ''[[Home|pembukaan]]''.
 
 [[https://user-images.githubusercontent.com/36441664/83052030-f549de00-a078-11ea-9626-5e66e4fa91df.jpg]]
@@ -132,7 +136,7 @@ Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existens
 
 Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran ''minor hexagon'' ke angka 36.
 
-===Object===
+====Flexible====
 
 * [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
 
@@ -152,9 +156,22 @@ Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seper
 # Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk formasi input (M dan F).
 # [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk formasi output (C1 dan C2).
 
-Seluruh file wiki ini disalin di salah satu repository dimana file configurasi ditempatkan. Disini kita bisa gunakan ''[[otomatisasi|https://stackoverflow.com/questions/8407917/how-can-you-track-or-be-notified-of-changes-to-github-wikis]]'' update ''(Webhooks)'' via '''''[[GollumEvent|https://docs.github.com/en/free-pro-team@latest/developers/webhooks-and-events/github-event-types#gollumevent]]'''''.
+Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
 
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/104404723-ee32fa00-558d-11eb-8f5a-847d9cce4784.png>|https://stackoverflow.com/questions/8407917/how-can-you-track-or-be-notified-of-changes-to-github-wikis]]
+; 6 x 12 = 72
+
+[[Bentuk#Skema|<img width=400 src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png>]]
+
+<br>Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
+
+; (5+7) / 6 = 12 / 6 = 2 = 1st prime
+
+```json
+  #1  |------ {5®} -------|------------ {7®} ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 1
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+```
 
 Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' maka dalam projek ini objek utamanya adalah '''duabelas (12) repository''' (lihat daftarnya di sidebar bagian atas).
 
@@ -162,7 +179,11 @@ Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' m
 
 [[https://user-images.githubusercontent.com/36441664/92107048-5bc86000-ee0f-11ea-9874-bc1f6762d985.jpg]]
 
-<br>Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran minor hexagon ke angka 36. Anda bisa telusuri detilnya dengan kata kunci Prime Hexagon atau Minor Hexagon.
+<br>Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 12 repository utama tadi akan ditunjang oleh 102 lainnya. Berikut akan saya uraikan detilnya.
+
+===Object===
+
+Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran minor hexagon ke angka 36. Anda bisa telusuri detilnya dengan kata kunci Prime Hexagon atau Minor Hexagon.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
 
@@ -226,31 +247,6 @@ Compositions
 ```
 
 Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar 114 sekali lagi tampil dimana dia jatuh di angka enam (6) tepat pada putaran ujung yaitu yang ke-19.
-
-====Flexible====
-
-Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
-
-; 6 x 12 = 72
-
-[[Bentuk#Skema|<img width=400 src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png>]]
-
-<br>Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
-
-; (5+7) / 6 = 12 / 6 = 2 = 1st prime
-
-```json
-  #1  |------ {5®} -------|------------ {7®} ------------|
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 1
-------+---+---+---+---+---+---+---+---+---+----+----+----+
-```
-
-Proses yang terjadi pada unit objek di level berikutnya akan persis dengan proses ketika awal dia menjadi ''event''. Jadi yang berbeda adalah objek ''input dan output'' sedangkan polanya sama.
-
-[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/core/wiki/%23#Manuscript]]
-
-Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 12 repository utama tadi akan ditunjang oleh 102 lainnya. Berikut akan saya uraikan detilnya.
 
 ====Formasi====
 
@@ -921,6 +917,10 @@ Compositions
                      Δ
                    77|78
 ```
+
+Proses yang terjadi pada unit objek di level berikutnya akan persis dengan proses ketika awal dia menjadi ''event''. Jadi yang berbeda adalah objek ''input dan output'' sedangkan polanya sama.
+
+[[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/core/wiki/%23#Manuscript]]
 
 ====Implementasi====
 
