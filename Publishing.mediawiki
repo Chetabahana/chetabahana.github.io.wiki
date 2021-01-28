@@ -444,6 +444,26 @@ Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di M
 
 ===Delegasi===
 
+; 1 + 2 + 3 + 4 + 5 + 6 = 21 = mirror 12
+
+```json
+id: 16
+
+---+-----+-----
+ 1 | 1   |{21}
+---+-----+-----
+ 2 |{22} |{34}
+---+-----+-----
+ 3 |{35} |{89}
+---+-----+-----
+ 4 | 90  |{119}
+---+-----+-----
+ 5 | 120 | 124
+---+-----+-----
+ 6 |{125}|{128}
+---+-----+-----
+```
+
 [[#|<img src=https://user-images.githubusercontent.com/36441664/91654835-65cc2500-ead6-11ea-9d82-649c199d749b.jpeg>]]
 
 Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita silang ke 29 di '''[[50 ke 10|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''', maka jika kita hitung mulai angka 1 di 30 sd 9 di 38, lanjut '''10 di 17''', 11 di 27, dan 12 di 51 akan berujung '''''[[1#Skema|29 di 68]]'''''.
