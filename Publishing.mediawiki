@@ -307,6 +307,26 @@ Permutations:
 47 = 15th prime
 ```
 
+Perhartukan bahwa angka ''112 ke 114'' diapit oleh '''285 dan 397''' dari id: ''96 dan 98''. Angka 397 ini merupakan transkrip dari 156 yang kita ubah ke format translasi 285
+
+```json
+id: 96
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 1   | 5  | 20 |  76 |  76
+---+-----+----+----+-----+-----
+ 2 | 6   | 8  | 11 |  11 |  87
+---+-----+----+----+-----+-----
+ 3 | 9   | 14 | 23 | 116 | 203
+---+-----+----+----+-----+-----
+ 4 | 15  | 18 | 13 |  62 | 265
+---+-----+----+----+-----+-----
+ 5 | 19  | 19 |  5 |  20 | 285
+===+=====+====+====+=====+=====
+15 | 50  | 64 | 72 | 285 | 285
+```
+
 Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada ''Bagan Sequence'' dimana '''156 ke 165''' adalah titik sentral palindrom terhadap enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
 
 ; 6 & 7 = 67 = 19th prime
