@@ -55,17 +55,31 @@ Karena itulah maka halaman² wiki diambil sebagai solusi. Ini mungkin janggal ta
 
 * [[The Best Mind Mapping App|https://thesweetsetup.com/apps/best-mind-mapping-app/]]
 
+Pada halaman terpisah sudah dibahas tentang cara ''[[cara daftar|daftar akun]]'' di GitHub berupa [[personal|akun personal]] dan [[organisasi|akun organisasi]] dimana kita dapat mengembangkan suatu project.
+
+<br>[[#|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
+
 Pada setiap repository Anda bisa lihat ada halaman² wiki yang berjudul dari kata seperti halaman ''Publishing'' ini dan ada yang judulnya hanya dengan sebuah angka misal angka ''[[1|satu (1)]]''.
 
+[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+
+Pengaturan judul ini dimaksudkan untuk mendapatkan skema silang berdasarkan komposisi dari angka² seperti yang sudah dijelaskan pada halaman ''[[Home|pembukaan]]''.
+
+* Repository ini adalah situs user dari akun user menerapkan karakter angka "satu (1)".
+* Repository dari situs organisasi dari akun organisasi menerapkan karakter angka "dua (2)".
+
+Replikasi 
+
 <br>[[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
+
+Algoritma pemecahan dan penyatuan ini akan diterapkan sesuai uraian pada ''[[Bagan]]'' dan ''[[Diagram]]''. Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seperti ini:
+
+# Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk formasi input (M dan F).
+# [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk formasi output (C1 dan C2).
 
 Seluruh file wiki ini disalin di salah satu repository dimana file configurasi ditempatkan. Disini kita bisa gunakan ''[[otomatisasi|https://stackoverflow.com/questions/8407917/how-can-you-track-or-be-notified-of-changes-to-github-wikis]]'' update ''(Webhooks)'' via '''''[[GollumEvent|https://docs.github.com/en/free-pro-team@latest/developers/webhooks-and-events/github-event-types#gollumevent]]'''''.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/104404723-ee32fa00-558d-11eb-8f5a-847d9cce4784.png>|https://stackoverflow.com/questions/8407917/how-can-you-track-or-be-notified-of-changes-to-github-wikis]]
-
-Pengaturan judul ini dimaksudkan untuk mendapatkan skema silang berdasarkan komposisi dari angka² seperti yang sudah dijelaskan pada halaman ''[[Home|pembukaan]]''.
-
-[[https://user-images.githubusercontent.com/36441664/83052030-f549de00-a078-11ea-9626-5e66e4fa91df.jpg]]
 
 Setiap halaman wiki ini adalah sebuah file dalam repository. Didalamnya tertera apa yang kira tulis sebagai dokumentasi. Nah disini saya setel tautan baik dengan nama maupun gambar.
 
@@ -138,9 +152,11 @@ Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexag
 
 ====Flexible====
 
-Kita sudah membahas tentang cara ''[[cara daftar|daftar akun]]'' di GitHub berupa [[personal|akun personal]] dan [[organisasi|akun organisasi]] dimana kita dapat mengembangkan suatu project.
+* [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
 
-<br>[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+Berikutnya kita akan bahas detil dari kerangka kerja yang diterapkan pada Situs Web dari projek ini yang diintegrasikan berdasarkan ''[[Konsep Prime Hexagon|https://github.com/chetabahana/hexagon/wiki]]''.
+
+<br>[[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/hexagon/wiki]]
 
 Setiap project merupakan pengembangan program yang dikelola dalam ''[[repository|https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories]]''. Untuk setiap [[profile|https://help.github.com/en/enterprise/2.13/user/articles/about-your-profile]] kita dapat ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' sampai '''''[[6|enam (6)]]''''' project:
 
@@ -169,27 +185,11 @@ Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan te
 351 and 153 are mirror of 1 with 5'3' and 3'5'
 ```
 
-[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+[[https://user-images.githubusercontent.com/36441664/83052030-f549de00-a078-11ea-9626-5e66e4fa91df.jpg]]
 
-==
+Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 12 repository utama tadi akan ditunjang oleh 102 lainnya. Berikut akan saya uraikan detilnya.
 
-* [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
-
-Berikutnya kita akan bahas detil dari kerangka kerja yang diterapkan pada Situs Web dari projek ini yang diintegrasikan berdasarkan ''[[Konsep Prime Hexagon|https://github.com/chetabahana/hexagon/wiki]]''.
-
-<br>[[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/hexagon/wiki]]
-
-Algoritma pemecahan dan penyatuan ini akan diterapkan sesuai uraian pada ''[[Bagan]]'' dan ''[[Diagram]]'' 
-
-* Repository ini adalah situs user dari akun user menerapkan karakter angka "satu (1)".
-* Repository dari situs organisasi dari akun organisasi menerapkan karakter angka "dua (2)".
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/81185595-f89efc00-8fdb-11ea-9834-b2b1ea4045f8.png>]]
-
-Sedangkan objek yang berlaku sebagai dua (2) pasang kromosom saya tentukan seperti ini:
-
-# Profile [[Personal|User]] dan [[Organisasi|Organisasi]] berlaku untuk formasi input (M dan F).
-# [[Situs Project|https://chetabahana.github.io/]] dan [[Situs Toko|https://www.chetabahana.com/]] berlaku untuk formasi output (C1 dan C2).
+===Object===
 
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
 
@@ -214,11 +214,7 @@ Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' m
 
 [[https://user-images.githubusercontent.com/36441664/92107048-5bc86000-ee0f-11ea-9874-bc1f6762d985.jpg]]
 
-<br>Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 12 repository utama tadi akan ditunjang oleh 102 lainnya. Berikut akan saya uraikan detilnya.
-
-===Object===
-
-Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran minor hexagon ke angka 36. Anda bisa telusuri detilnya dengan kata kunci Prime Hexagon atau Minor Hexagon.
+<br>Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran minor hexagon ke angka 36. Anda bisa telusuri detilnya dengan kata kunci Prime Hexagon atau Minor Hexagon.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
 
@@ -843,6 +839,8 @@ Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tu
 * Konfigurasi '''duapuluh delapan (28)''' dibahas di ''[[Collections#Kelompok|Collections]]''.
 
 Prinsipnya [[Publishing#Penampilan|Skema 16]] ini menuju ''[[Skema#Operasional|Objek 17]]''. Kita bahas di ''[[Package#Implementasi|Package]]''.
+
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
 ===Identifikasi===
 
