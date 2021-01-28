@@ -53,6 +53,38 @@ Karena itulah maka halaman² wiki diambil sebagai solusi. Ini mungkin janggal ta
 
 ===Kelas===
 
+* [[The Best Mind Mapping App|https://thesweetsetup.com/apps/best-mind-mapping-app/]]
+
+Pada setiap repository Anda bisa lihat ada halaman² wiki yang berjudul dari kata seperti halaman ''Publishing'' ini dan ada yang judulnya hanya dengan sebuah angka misal angka ''[[1|satu (1)]]''.
+
+<br>[[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
+
+Pengaturan judul ini dimaksudkan untuk mendapatkan skema silang berdasarkan komposisi dari angka² seperti yang sudah dijelaskan pada halaman ''[[Home|pembukaan]]''.
+
+[[https://user-images.githubusercontent.com/36441664/83052030-f549de00-a078-11ea-9626-5e66e4fa91df.jpg]]
+
+Setiap halaman wiki ini adalah sebuah file dalam repository. Didalamnya tertera apa yang kira tulis sebagai dokumentasi. Nah disini saya setel tautan baik dengan nama maupun gambar.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Route#Identifikasi]]
+
+Tautan ini berupa halaman dengan kata atau angka tadi ke repository yang kita tuju. Karena setiap repository mewakili angka unik 1 sd 114 maka tautan ini adalah merupakan komposisi angka².
+
+[[Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png>]]
+
+Berikutnya kita setel otomatisasi update via ''[[GitHub Actions]]'' antara situs, repo, dan wiki. Hasilnya kita visualisasi guna mengecek sinkronisasi dari formasi angka² yang kita terapkan.
+
+[[https://user-images.githubusercontent.com/36441664/70026746-0686c600-15d3-11ea-9d4a-27c28b09de9d.png]]
+
+Mungkin Anda bertanya gimana cara kerjanya. Detilnya sangat panjang jika kita bahas sekarang. Kita langsung saja ke formasi. Berikut ini contoh yang disetel ke repository angka ''[[satu (1)|https://github.com/chetabahana/chetabahana.github.io]]'':
+
+; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
+
+[[Skema#Penampilan|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
+
+Setiap halaman akan mewakili ''[[Home#Polarisasi|komposisi angka²]]'' yang kita terapkan ke situs. Itu sebabnya pada setiap repository Anda akan jumpai banyak halaman wiki dengan judul angka² tadi.
+
+====Prinsip====
+
 Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriented Programming)|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]''. Disini saya ambil metoda pembagian secara bertingkat yang terdiri dari enam (6) tahap:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>|https://www.google.com/search?q=object+oriented+programming&tbm=isch]]  
@@ -100,7 +132,7 @@ Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existens
 
 Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran ''minor hexagon'' ke angka 36.
 
-====Prinsip====
+===Object===
 
 * [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
 
@@ -219,38 +251,6 @@ Proses yang terjadi pada unit objek di level berikutnya akan persis dengan prose
 [[<img src=https://user-images.githubusercontent.com/8466209/90985852-ca542500-e5a8-11ea-9027-9bfdcbe37966.jpg>|https://github.com/chetabahana/core/wiki/%23#Manuscript]]
 
 Pola ini akan berupa 114 repository masing² unik mewakili angka 1 sd 114. Jadi 12 repository utama tadi akan ditunjang oleh 102 lainnya. Berikut akan saya uraikan detilnya.
-
-===Object===
-
-* [[The Best Mind Mapping App|https://thesweetsetup.com/apps/best-mind-mapping-app/]]
-
-Pada setiap repository Anda bisa lihat ada halaman² wiki yang berjudul dari kata seperti halaman ''Publishing'' ini dan ada yang judulnya hanya dengan sebuah angka misal angka ''[[1|satu (1)]]''.
-
-<br>[[Program#model|<img src=https://user-images.githubusercontent.com/36441664/88602920-fd84c080-d09d-11ea-970d-dd63c12221fc.png>]]
-
-Pengaturan judul ini dimaksudkan untuk mendapatkan skema silang berdasarkan komposisi dari angka² seperti yang sudah dijelaskan pada halaman ''[[Home|pembukaan]]''.
-
-[[https://user-images.githubusercontent.com/36441664/83052030-f549de00-a078-11ea-9626-5e66e4fa91df.jpg]]
-
-Setiap halaman wiki ini adalah sebuah file dalam repository. Didalamnya tertera apa yang kira tulis sebagai dokumentasi. Nah disini saya setel tautan baik dengan nama maupun gambar.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/86481184-b72b9280-bd79-11ea-899b-51db929fc3d2.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Route#Identifikasi]]
-
-Tautan ini berupa halaman dengan kata atau angka tadi ke repository yang kita tuju. Karena setiap repository mewakili angka unik 1 sd 114 maka tautan ini adalah merupakan komposisi angka².
-
-[[Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png>]]
-
-Berikutnya kita setel otomatisasi update via ''[[GitHub Actions]]'' antara situs, repo, dan wiki. Hasilnya kita visualisasi guna mengecek sinkronisasi dari formasi angka² yang kita terapkan.
-
-[[https://user-images.githubusercontent.com/36441664/70026746-0686c600-15d3-11ea-9d4a-27c28b09de9d.png]]
-
-Mungkin Anda bertanya gimana cara kerjanya. Detilnya sangat panjang jika kita bahas sekarang. Kita langsung saja ke formasi. Berikut ini contoh yang disetel ke repository angka ''[[satu (1)|https://github.com/chetabahana/chetabahana.github.io]]'':
-
-; Input (12) + Query (15) + Result (19) + Ouput (22) = Total 68 Pages
-
-[[Skema#Penampilan|<img src=https://user-images.githubusercontent.com/36441664/90973443-4e2bf400-e54c-11ea-9f8b-de0981890297.png>]]
-
-Setiap halaman akan mewakili ''[[Home#Polarisasi|komposisi angka²]]'' yang kita terapkan ke situs. Itu sebabnya pada setiap repository Anda akan jumpai banyak halaman wiki dengan judul angka² tadi.
 
 ====Formasi====
 
