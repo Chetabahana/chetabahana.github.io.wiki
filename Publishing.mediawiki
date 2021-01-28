@@ -21,6 +21,10 @@
 
 Pada halaman ini akan diuraikan metoda yang digunakan dalam rangka publishing dari semua output yang disetel pada ''[[114 repository|https://github.com/chetabahana/chetabahana.github.io/wiki/Skema#Implementasi]]'' hingga seluruhnya terkoneksi secara online.
 
+[[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
+
+Pola yang digunakan adalah formasi angka² sedangkan tujuan yang disetel adalah supaya semua objek ''[[terintegrasi|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]'' mengikuti karakter dan komposisi dari bilangan² prima.
+
 __TOC__
 
 ==Desain==
@@ -48,6 +52,53 @@ Namun jika dia dikembangkan pada situs berbeda maka sinkronisasinya akan menjadi
 Karena itulah maka halaman² wiki diambil sebagai solusi. Ini mungkin janggal tapi bisa bekerja dengan aman. Berikut akan saya uraikan cara yang ditempuh agar tujuan ini bisa dicapai.
 
 ===Kelas===
+
+Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriented Programming)|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]''. Disini saya ambil metoda pembagian secara bertingkat yang terdiri dari enam (6) tahap:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>|https://www.google.com/search?q=object+oriented+programming&tbm=isch]]  
+
+Alurnya berupa segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]'' dan mulai berputar lagi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png>|https://youtu.be/fQL4KRH3wUQ]]
+
+Pola putaran ini terdiri dari tiga (3) minor hexagon berujung di angka 19 maka saya alokasikan dengan memakai pasangan bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'':
+
+; 5+7 + 11+13 + 17+19 = 12 + 24 + 36 = 72
+
+[[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg width=200>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
+
+<br>Mereka adalah pasangan² prima dengan selisih dua (2) yang disusun dalam tiga (3) layar maka semuanya ada enam (6) angka. Model ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''.
+
+```json
+Twin Primes: 
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+------
+     |  1  |  5
+  1  +-----+
+     |  2  |  7     
+-----+-----+------      
+     |  3  | 11
+  2  +-----+
+     |  4  | 13    
+-----+-----+------   
+     |  5  | 17
+  3  +-----+
+     | {6} | 19
+-----+-----+------
+```
+
+Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existensi angka enam (6) melainkan ''tigapuluh enam (36)'' seperti di ''[[Prime Curious! 36|https://primes.utm.edu/curios/page.php/36.html]]'' berikut ini:
+
+''<blockquote>
+* The smallest number which is the sum of two distinct odd primes in four ways (36 = 5 + 31 = 7 + 29 = 13 + 23 = 17 + 19).
+* The smallest square that is the sum of a Twin prime pair {17, 19}.
+* The smallest number expressible as the sum of consecutive primes in two ways (5 + 7 + 11 + 13 and 17 + 19).
+* 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins!
+</blockquote>''
+
+==
 
 * [[The Best Mind Mapping App|https://thesweetsetup.com/apps/best-mind-mapping-app/]]
 
@@ -151,6 +202,8 @@ Pada Sistem DNA ''[[Program#model|Rekombinasi]]'' berkaitan dengan ''[[Artifacts
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg>|https://github.com/chetabahana/trace/wiki/0#konsep]]
 
 ===Object===
+
+Disini saya lakukan pembagian objek hingga ''[[terhimpun|https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js]]'' dalam lingkup semua hal yang berkaitan berupa fungsi, skema, simbol, bentuk² geometri dan objek implementasi:
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/84945505-8c9ed000-b111-11ea-9a81-d0205ad0ea89.png width=350>]]
 
@@ -630,59 +683,6 @@ True Prime Vektors ζ(s):
 Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19) sehingga komposisi [[139#Form|(70,30,100)]] berujung di '''71 dan 68''' ke ''[[Home#Komposisi|Skema-139]]''.
 
 ====Pewarisan====
-
-Disini saya lakukan pembagian objek hingga ''[[terhimpun|https://cdn.freecodecamp.org/testable-projects-fcc/v1/bundle.js]]'' dalam lingkup semua hal yang berkaitan berupa fungsi, skema, simbol, bentuk² geometri dan objek implementasi:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/83422567-ecc81d80-a453-11ea-880c-1a9dff069339.jpeg>|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]
-
-Pola yang digunakan adalah formasi angka² sedangkan tujuan yang disetel adalah supaya semua objek ''[[terintegrasi|https://github.com/chetabahana/chetabahana.github.io/wiki#desain]]'' mengikuti karakter dan komposisi dari bilangan² prima.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/80677514-3a630a80-8ae3-11ea-8e71-90ef89be5f4e.png width=800>|https://github.com/MarketLeader/pusblishing/wiki]]
-
-Cara pembagian ini kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriented Programming)|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]''. Disini saya ambil metoda pembagian secara bertingkat yang terdiri dari enam (6) tahap:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>|https://www.google.com/search?q=object+oriented+programming&tbm=isch]]  
-
-Alurnya berupa segi enam dengan cara memutar sampai bilangan prima terpenuhi, kemudian melompat ke segi enam berikutnya yang istilahnya ''[[minor hexagon|https://www.google.com/search?q=minor+hexagon&tbm=isch]]'' dan mulai berputar lagi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/81180635-81ff0000-8fd5-11ea-8f70-ac2ea2ffd843.png>|https://youtu.be/fQL4KRH3wUQ]]
-
-Pola putaran ini terdiri dari tiga (3) minor hexagon berujung di angka 19 maka saya alokasikan dengan memakai pasangan bilangan prima yang dikenal sebagai bilangan ''[[prima kembar|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]'':
-
-; 5+7 + 11+13 + 17+19 = 12 + 24 + 36 = 72
-
-[[<img src=https://user-images.githubusercontent.com/36441664/90720864-ab703d00-e2e1-11ea-99c5-70405c78b6e0.jpg width=200>|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#konsep]]
-
-<br>Mereka adalah pasangan² prima dengan selisih dua (2) yang disusun dalam tiga (3) layar maka semuanya ada enam (6) angka. Model ini saya sebut dengan istilah ''[[True Prime Pairs|https://github.com/chetabahana/chetabahana.github.io/wiki#operasi]]''.
-
-```json
-Twin Primes: 
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+------
-     |  1  |  5
-  1  +-----+
-     |  2  |  7     
------+-----+------      
-     |  3  | 11
-  2  +-----+
-     |  4  | 13    
------+-----+------   
-     |  5  | 17
-  3  +-----+
-     | {6} | 19
------+-----+------
-```
-
-Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existensi angka enam (6) melainkan ''tigapuluh enam (36)'' seperti di ''[[Prime Curious! 36|https://primes.utm.edu/curios/page.php/36.html]]'' berikut ini:
-
-''<blockquote>
-* The smallest number which is the sum of two distinct odd primes in four ways (36 = 5 + 31 = 7 + 29 = 13 + 23 = 17 + 19).
-* The smallest square that is the sum of a Twin prime pair {17, 19}.
-* The smallest number expressible as the sum of consecutive primes in two ways (5 + 7 + 11 + 13 and 17 + 19).
-* 5+7+11+13 is the smallest square number expressible as the sum of four consecutive primes which are also two couples of prime twins!
-</blockquote>''
 
 ====Komposisi====
 
