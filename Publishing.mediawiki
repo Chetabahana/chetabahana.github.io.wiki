@@ -138,9 +138,44 @@ Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexag
 
 ====Flexible====
 
+Kita sudah membahas tentang cara ''[[cara daftar|daftar akun]]'' di GitHub berupa [[personal|akun personal]] dan [[organisasi|akun organisasi]] dimana kita dapat mengembangkan suatu project.
+
+<br>[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
+
+Setiap project merupakan pengembangan program yang dikelola dalam ''[[repository|https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories]]''. Untuk setiap [[profile|https://help.github.com/en/enterprise/2.13/user/articles/about-your-profile]] kita dapat ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' sampai '''''[[6|enam (6)]]''''' project:
+
+```
+GitHub Project (Title) => 1 Subject
+Pinned Repository (6 Repos) => 6 Project
+```
+
+Sesuai dengan tujuan setiap project maka apapun bentuknya dipastikan semuanya hanya terdiri dari ''[[2|dua (2)]]'' jenis proses yaitu ''[[internal|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Internal]]'' dan ''[[external|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Eksternal]]''. 
+
+[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
+
+Bila Anda sematkan ke ''[[6|enam (6)]]'' projek tersebut sesuai konfigurasi ini maka secara total akan didapat jumlah bagian² dari strukturnya seperti berikut:
+
+```
+Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
+∑Main = 1 Subject + ∑Ideas = 1 + 6 = 7
+∑Term = ∑Main + ∑Subs = 7 + 12 = 19
+```
+
+Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan terbentuk pola yang dikenal dengan istilah '''''[[6#shape|centered hexagonal]]''''' dimana subject berlaku sebagai bagian inti:
+
+```
+10's of 70 = 351
+351 x 3 = 1053 = d(1,5,3) = d(9)
+351 and 153 are mirror of 1 with 5'3' and 3'5'
+```
+
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+==
+
 * [[Finding a Number in the Hexagon|http://www.hexspin.com/finding-a-number-in-the-hexagon/]]
 
-Pada halaman ini kita akan bahas detil dari kerangka kerja yang diterapkan pada Situs Web dari projek ini yang diintegrasikan berdasarkan ''[[Konsep Prime Hexagon|https://github.com/chetabahana/hexagon/wiki]]''.
+Berikutnya kita akan bahas detil dari kerangka kerja yang diterapkan pada Situs Web dari projek ini yang diintegrasikan berdasarkan ''[[Konsep Prime Hexagon|https://github.com/chetabahana/hexagon/wiki]]''.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>|https://github.com/chetabahana/hexagon/wiki]]
 
@@ -728,39 +763,6 @@ Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipil
 [[16#Skema|<img src=https://user-images.githubusercontent.com/36441664/103327448-32e76d00-4a87-11eb-8c80-97e760eb61b8.jpg>]]
 
 ====Mekanisme====
-
-Kita sudah membahas tentang cara ''[[cara daftar|daftar akun]]'' di GitHub berupa [[personal|akun personal]] dan [[organisasi|akun organisasi]] dimana kita dapat mengembangkan suatu project.
-
-<br>[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/72317589-5b3a5800-36cc-11ea-99eb-06e776e1f62b.png width=350>]]
-
-Setiap project merupakan pengembangan program yang dikelola dalam ''[[repository|https://help.github.com/en/github/creating-cloning-and-archiving-repositories/about-repositories]]''. Untuk setiap [[profile|https://help.github.com/en/enterprise/2.13/user/articles/about-your-profile]] kita dapat ''[[sematkan|https://help.github.com/en/enterprise/2.13/user/articles/pinning-items-to-your-profile]]'' sampai '''''[[6|enam (6)]]''''' project:
-
-```
-GitHub Project (Title) => 1 Subject
-Pinned Repository (6 Repos) => 6 Project
-```
-
-Sesuai dengan tujuan setiap project maka apapun bentuknya dipastikan semuanya hanya terdiri dari ''[[2|dua (2)]]'' jenis proses yaitu ''[[internal|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Internal]]'' dan ''[[external|https://github.com/MarketLeader/marketleader.github.io/wiki/Pola-Eksternal]]''. 
-
-[[Program#bagan|<img src=https://user-images.githubusercontent.com/36441664/72317825-1236d380-36cd-11ea-9533-cf8d02b52c23.png width=500>]]
-
-Bila Anda sematkan ke ''[[6|enam (6)]]'' projek tersebut sesuai konfigurasi ini maka secara total akan didapat jumlah bagian² dari strukturnya seperti berikut:
-
-```
-Skema = 1 Subject + 6 Ideas + 12 Sub-Ideas
-∑Main = 1 Subject + ∑Ideas = 1 + 6 = 7
-∑Term = ∑Main + ∑Subs = 7 + 12 = 19
-```
-
-Jika urutan proses ini diberlakukan pada ''[[6|enam (6)]]'' project maka akan terbentuk pola yang dikenal dengan istilah '''''[[6#shape|centered hexagonal]]''''' dimana subject berlaku sebagai bagian inti:
-
-```
-10's of 70 = 351
-351 x 3 = 1053 = d(1,5,3) = d(9)
-351 and 153 are mirror of 1 with 5'3' and 3'5'
-```
-
-[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
 ==Integrasi==
 
