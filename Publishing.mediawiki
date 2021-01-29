@@ -712,6 +712,18 @@ Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana
 
 [[<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png>|https://github.com/chetabahana/core/wiki/%23#theory]]
 
+Repository '''''[[Core|https://github.com/chetabahana/core]]''''' ini disetel di angka enam (6). Putaran awal mewakili 12 repository via pasangan prima '''5 dan 7''' ke angka ''tujuhpuluh dua (72)''. Persis jumlah enam (6) angka ''True Prime Pairs''.
+
+; 5x6 + 7x6 = 30 + 42 = 72
+
+```json
+  #1  |------ {5®} -------|------------ {7®} ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 73
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+        6   6   6   6   6 | 6   6   6   6    6    6    6   
+```
+
 Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[68 dan 86|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''' dimana '''22''' selisihnya akan menjadi basis dari siklus 25 ke 43 dan 43 ke 71 sampai ke angka 114.
 
 ```json
