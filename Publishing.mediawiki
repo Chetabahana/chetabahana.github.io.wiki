@@ -438,6 +438,42 @@ Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di M
 
 [[https://user-images.githubusercontent.com/36441664/92107033-59660600-ee0f-11ea-8422-21a516b65c26.jpg]]
 
+Sampai tahap ini sistem sudah penuhi wadah '''tiga (3)''' sisi yaitu kubus 10x10x10 atau 1000 yang padanya terdapat angka prima berurut tersebar ke 29 blok dan 139 sel, maka total '''168'''.
+
+; π(1000) = 168 = 29 + 139
+
+```json
+Scheme 139:
+
+1 + 7 = 8 = 2 x 2 x 2 = 2³ » 23
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤                                             |
+-----+-----+-----+-----+-----+                                                |
+ 17¨ |  5¨ |  3¨ |  2¨ |  7¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                                |
+ 12¨ |  6¨ |  6¨ |  2¤ (M dan F)                                              |
+     +-----+-----+-----+                                                     17¤
+ 11¨ |  3¨ |  3¨ |  5¨ | 3¤                                                   |
+-----+-----+-----+-----+-----+                                                |
+ 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤                                             |
+     +-----+-----+-----+-----+                                               ---
+{18¨}|  5¨ |  5¨ |  8¨ | 3¤                                                   |
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 12¤
+ 43¨ |  3¨ |  5¨ |  5¨ |  5¨ |  3¨ |  7¨ |  5¨ |  3¨ |  7¨ | 9¤ (C1 dan C2)   |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
+ 139 |----- {13¨} -----|------ 15¨ ------|------ 15¨ ------|
+     |  1     2     3  |  4     5     6  |  7     8     9  |
+                    Δ                 Δ                 Δ      
+```
+
+Disini formasi sudah berlaku [[Flowchart#Extend|kubus hexagon]] di tiap titik format (1,3,9) dari '''30 ke 60''' menjadi 69 objek 3x3x3 di 27. Karenanya proses kita alihkan ke bagan berikut mulai lagi angka '''dua (2)'''.
+
+; Φ(2,5) = 2x11x13 + 5x10+10 = 286 + 500 = 786 = 168 + 618 = π(1000) + 1000/Φ
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
+
+<br>Scope ''[[Flowchart|https://github.com/chetabahana/flowchart/wiki]]'' ini sampai partisi 1 ke 11 via '''12 ke 57'''. Dilanjut 11 via '''13 ke 58''' pada ''[[Sequence]]'' sedangkan 5 partisi via ''50 ke 500'' sudah berada di level ''78 ke 786'' pada scope ''[[Mapping]]''. 
+
 ==Metode==
 
 Berikut ini akan diuraikan teknik yang dipakai untuk mendapatkan korelasi dari dua buah kasus yaitu dengan metoda segitiga dalam lingkaran
