@@ -83,15 +83,15 @@ Seluruh file wiki ini disalin di salah satu repository dimana file configurasi d
 
 Setiap halaman wiki ini adalah sebuah file dalam repository. Didalamnya tertera apa yang kira tulis sebagai dokumentasi. Nah disini saya setel tautan baik dengan nama maupun gambar.
 
-[[<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tree#Interaksi]]
+[[Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png width=700>]]
 
 Tautan ini berupa halaman dengan kata atau angka tadi ke repository yang kita tuju. Karena setiap repository mewakili angka unik 1 sd 114 maka tautan ini adalah merupakan komposisi angka².
 
-[[Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png>]]
+[[<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tree#Interaksi]]
 
-Berikutnya kita setel otomatisasi update via ''[[GitHub Actions]]'' antara situs, repo, dan wiki. Hasilnya kita visualisasi guna mengecek sinkronisasi dari formasi angka² yang kita terapkan.
+Berikutnya kita setel otomatisasi update via ''[[GitHub Actions]]'' antara wiki, repo, dan situs. Hasilnya kita visualisasi guna mengecek sinkronisasi dari formasi angka² yang kita terapkan.
 
-[[https://user-images.githubusercontent.com/36441664/70026746-0686c600-15d3-11ea-9d4a-27c28b09de9d.png]]
+[[GitHub Actions|<img src=https://user-images.githubusercontent.com/36441664/70026746-0686c600-15d3-11ea-9d4a-27c28b09de9d.png>]]
 
 Mungkin Anda bertanya gimana cara kerjanya. Detilnya sangat panjang jika kita bahas sekarang. Kita langsung saja ke formasi akhir. Berikut ini contoh yang disetel ke repository angka ''[[satu (1)|https://github.com/chetabahana/chetabahana.github.io]]'':
 
