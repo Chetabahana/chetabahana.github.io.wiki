@@ -206,75 +206,6 @@ Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' m
 
 ; 12 + 24 + 36 = 36 + 36 = 2 x 6² = 72
 
-[[https://user-images.githubusercontent.com/36441664/92107048-5bc86000-ee0f-11ea-9874-bc1f6762d985.jpg]]
-
-<br>Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran minor hexagon ke angka 36. Anda bisa telusuri detilnya dengan kata kunci Prime Hexagon atau Minor Hexagon.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
-
-Berikut ini saya tabulasikan angka berdasarkan 3x6 dari '''18 polarisasi''' angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]] ke '''19 putaran''' sehingga berujung 6x19 di angka '''114'''. Angka² yang keluar lingkup 18 saya tandai warna merah.
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-Description
-===========
-Getting result within a huge package (5 to 19) by spreading (11)
-the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
-
-Compositions
-============
-
-     |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
------+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-  1  | 19 |  - | 31 | 37 |  - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 103 |  -  |  - |  - |
-     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-  2  | 20 |{26}|  - | 38 |  - |  - |  - |  - |  - |{74}|  - |  - |  - |{98}|{104}|  -  |  - |  - |
------+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+ 
-  3  | 21 |{27}|  - | 39 |  - |  - |  - |  - |  - |{75}|  - |  - |  - |{99}|{105}|  -  |  - |  - |
-     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-  4  | 22 | 28 |  - | 40 |  - |  - |  - |  - |  - | 76 |  - |  - |  - |100 |  -  |  -  |  - |  - |
------+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-  5  | 23 | 29 |  - | 41 |  - |  - |  - |  - |  - | 77 |  - |  - |  - |101 |  -  |  -  |  - |  - | 
-     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-  6  | 24 |  - |  - | 42 |  - | 54 |  - |  - | 72 | 78 |  - | 90 | 96 |  - |  -  |  -  |  - | 114|
-=====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
-  7  | 25 |  - |  - | 43 |  - | 55 |  - |  - | 73 | 79 |  - | 91 | 97 |  - |  -  |  -  |  - |  - |
-     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-  8  |  - |  - |  - | 44 |  - | 56 |  - |  - |  - | 80 |  - | 92 |  - |  - |  -  |  -  |  - |  - |
------+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-  9  |  - |  - |  - | 45 |  - | 57*|  - |  - |  - | 81 |  - | 93 |  - |  - |  -  |  -  |  - |  - |
-     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
- 10  |  - |  - |  - | 46 | 52 | 58*|  - | 70 |  - | 82 | 88 | 94 |  - |  - |  -  |  -  | 112|  - |
------+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
- 11  |  - |  - |  - | 47 | 53 | 59*|  - | 71 |  - | 83 | 89 | 95 |  - |  - |  -  |  -  | 113|  - |
-     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
- 12  |  - |  - |  - | 48 |  - | 60*| 66 |  - |  - | 84 |  - |  - |  - |  - |  -  | 108 |  - |  - | 
-=====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
- 13  |  - |  - |  - | 49 |  - | 61*| 67 |  - |  - | 85 |  - |  - |  - |  - |  -  | 109 |  - |  - | 
-     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
- 14  |  - |  - |{32}|{50}|  - | 62*|{68}|  - |  - |{86}|  - |  - |  - |  - |  -  |{110}|  - |  - | 
------+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
- 15  |  - |  - |{33}|{51}|  - | 63 |{69}|  - |  - |{87}|  - |  - |  - |  - |  -  |{111}|  - |  - | 
-     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
- 16  |  - |  - | 34 |  - |  - | 64 |  - |  - |  - |  - |  - |  - |  - | -  | 106 |  -  |  - |  - | 
------+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
- 17  |  - |  - | 35 |  - |  - | 65 |  - |  - |  - |  - |  - |  - |  - | -  | 107 |  -  |  - |  - | 
-     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
- 18  |  - | 30 | 36 |  - |  - |  - |  - |  - |  - |  - |  - |  - | -  |102 |   - |  -  |  - |  - | 
-=====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
-  1  |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | 10 | 11 | 12 | 13 | 14 | 15 |  16 |  17 | 18 | 19 |
-
-     |---------------------------------------------------------------- 165 ----------------------|
-     |------------------------------ 136 --------------|
-     |------- 121 -------|
-```
-
-Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar 114 sekali lagi tampil dimana dia jatuh di angka enam (6) tepat pada putaran ujung yaitu yang ke-19.
-
-==
-
 Pola yang diberlakukan pada bagan adalah karakter angka yang dibahas pada halaman ''[[panduan|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Metode]]'' yaitu angka ''[[12 via 57|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]'' sebagai basis ''[[13 via 58|https://github.com/chetabahana/chetabahana.github.io/wiki/Sequence]]'' dimana porosnya adalah ''[[28 ke 29|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping]]'':
 
 ; 1 + 57 + 81 = 139
@@ -671,6 +602,79 @@ Jika garis singgung deltoid ditarik pada titik A dan B , mereka akan tegak lurus
 
 ====Komposisi====
 
+Cari sana-sini akhirnya saya temukan gambar ''[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]'' yaitu pertemuan dari '''dua (2)''' buah lingkaran yang membentuk bidang segi '''enam (6)''':
+
+[[<img src=https://user-images.githubusercontent.com/36441664/91134745-0934c880-e6d8-11ea-8569-ef12bdc35dbe.gif>|https://en.wikipedia.org/wiki/Hexagon]]
+
+[[https://user-images.githubusercontent.com/36441664/92107048-5bc86000-ee0f-11ea-9874-bc1f6762d985.jpg]]
+
+<br>Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran minor hexagon ke angka 36. Anda bisa telusuri detilnya dengan kata kunci Prime Hexagon atau Minor Hexagon.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>|https://github.com/chetabahana/chetabahana.github.io/wiki#delegasi]]
+
+Berikut ini saya tabulasikan angka berdasarkan 3x6 dari '''18 polarisasi''' angka [[dua (2)|https://github.com/chetabahana/core/wiki/%23#Skema]] ke '''19 putaran''' sehingga berujung 6x19 di angka '''114'''. Angka² yang keluar lingkup 18 saya tandai warna merah.
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+Description
+===========
+Getting result within a huge package (5 to 19) by spreading (11)
+the untouched objects (7) and tunneling (13) them in to a definite scheme (17).
+
+Compositions
+============
+
+     |         1st (Form)          |         2nd (Route)         |         3rd (Channel)         |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  1  | 19 |  - | 31 | 37 |  - |  - |  - |  - |  - |  - |  - |  - |  - |  - | 103 |  -  |  - |  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  2  | 20 |{26}|  - | 38 |  - |  - |  - |  - |  - |{74}|  - |  - |  - |{98}|{104}|  -  |  - |  - |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+ 
+  3  | 21 |{27}|  - | 39 |  - |  - |  - |  - |  - |{75}|  - |  - |  - |{99}|{105}|  -  |  - |  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  4  | 22 | 28 |  - | 40 |  - |  - |  - |  - |  - | 76 |  - |  - |  - |100 |  -  |  -  |  - |  - |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  5  | 23 | 29 |  - | 41 |  - |  - |  - |  - |  - | 77 |  - |  - |  - |101 |  -  |  -  |  - |  - | 
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  6  | 24 |  - |  - | 42 |  - | 54 |  - |  - | 72 | 78 |  - | 90 | 96 |  - |  -  |  -  |  - | 114|
+=====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
+  7  | 25 |  - |  - | 43 |  - | 55 |  - |  - | 73 | 79 |  - | 91 | 97 |  - |  -  |  -  |  - |  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  8  |  - |  - |  - | 44 |  - | 56 |  - |  - |  - | 80 |  - | 92 |  - |  - |  -  |  -  |  - |  - |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+  9  |  - |  - |  - | 45 |  - | 57*|  - |  - |  - | 81 |  - | 93 |  - |  - |  -  |  -  |  - |  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 10  |  - |  - |  - | 46 | 52 | 58*|  - | 70 |  - | 82 | 88 | 94 |  - |  - |  -  |  -  | 112|  - |
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 11  |  - |  - |  - | 47 | 53 | 59*|  - | 71 |  - | 83 | 89 | 95 |  - |  - |  -  |  -  | 113|  - |
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 12  |  - |  - |  - | 48 |  - | 60*| 66 |  - |  - | 84 |  - |  - |  - |  - |  -  | 108 |  - |  - | 
+=====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
+ 13  |  - |  - |  - | 49 |  - | 61*| 67 |  - |  - | 85 |  - |  - |  - |  - |  -  | 109 |  - |  - | 
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 14  |  - |  - |{32}|{50}|  - | 62*|{68}|  - |  - |{86}|  - |  - |  - |  - |  -  |{110}|  - |  - | 
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 15  |  - |  - |{33}|{51}|  - | 63 |{69}|  - |  - |{87}|  - |  - |  - |  - |  -  |{111}|  - |  - | 
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 16  |  - |  - | 34 |  - |  - | 64 |  - |  - |  - |  - |  - |  - |  - | -  | 106 |  -  |  - |  - | 
+-----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 17  |  - |  - | 35 |  - |  - | 65 |  - |  - |  - |  - |  - |  - |  - | -  | 107 |  -  |  - |  - | 
+     +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
+ 18  |  - | 30 | 36 |  - |  - |  - |  - |  - |  - |  - |  - |  - | -  |102 |   - |  -  |  - |  - | 
+=====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
+  1  |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | 10 | 11 | 12 | 13 | 14 | 15 |  16 |  17 | 18 | 19 |
+
+     |---------------------------------------------------------------- 165 ----------------------|
+     |------------------------------ 136 --------------|
+     |------- 121 -------|
+```
+
+Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar 114 sekali lagi tampil dimana dia jatuh di angka enam (6) tepat pada putaran ujung yaitu yang ke-19.
+
+====Pewarisan====
+
 Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk dapat dipakai memetakan adalah bentuk [[tetraktis|https://id.m.wikipedia.org/wiki/Tetraktis]]:
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/83331773-59abae00-a2c2-11ea-94e5-ae9035e4f2ff.jpg width=500>]]
@@ -684,29 +688,23 @@ Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk
 
 [[<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=600>]]
 
+Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² kita akan fokus ke hexagon yang mendukung tentang ''[[Package#Artifacts|distribusi bilangan]]'' prima saja seperti ini:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/92107050-5c60f680-ee0f-11ea-96bc-204c4fb57ad8.jpg width=700>|https://github.com/chetabahana/store/wiki]]
+
 Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua cabang yang ada. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari hasil query.  
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=800>]]
 
-[[#|<img src=https://user-images.githubusercontent.com/36441664/85205814-e4268100-b347-11ea-96d3-630f169429f7.gif>]]
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74975519-c27cc200-5459-11ea-882e-bf2fcb2ea10b.png>]]
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>]]
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/85205814-e4268100-b347-11ea-96d3-630f169429f7.gif>]]
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
-
-====Pewarisan====
-
-Cari sana-sini akhirnya saya temukan gambar ''[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]'' yaitu pertemuan dari '''dua (2)''' buah lingkaran yang membentuk bidang segi '''enam (6)''':
-
-[[<img src=https://user-images.githubusercontent.com/36441664/91134745-0934c880-e6d8-11ea-8569-ef12bdc35dbe.gif>|https://en.wikipedia.org/wiki/Hexagon]]
-
-[[<img src=https://user-images.githubusercontent.com/36441664/92107050-5c60f680-ee0f-11ea-96bc-204c4fb57ad8.jpg width=700>|https://github.com/chetabahana/store/wiki]]
-
-Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² kita akan fokus ke hexagon yang mendukung tentang ''[[Package#Artifacts|distribusi bilangan]]'' prima saja seperti ini:
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74975519-c27cc200-5459-11ea-882e-bf2fcb2ea10b.png>]]
 
 ===Delegasi===
 
