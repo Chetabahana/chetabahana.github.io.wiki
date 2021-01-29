@@ -275,6 +275,171 @@ Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar
 
 ====Formasi====
 
+Konsep yang akan kita lakukan untuk merealisasikan skema yang sudah diuraikan di atas adalah skema ''[[ProofReading|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#flexible]]''. Pada Sistem DNA ''[[Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#model]]'' berkaitan dengan ''[[Replikasi Genetik|https://github.com/chetabahana/chetabahana.github.io/wiki/Artifacts#konfigurasi]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]
+
+Skema ini dilakukan via [[0#Theory|formasi 1729]]. Ini dimulai dari komposisi angka dua (2) yang melibatkan semua angka² yang tidak masuk tabulasi vektor. Detilnya diulas di ''[[Publishing|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]''
+
+```json
+id: 2
+
+---+-----+-----+-----+-----+
+ 1 | 19  | 1   | 20  | 21  |-----------------------
+---+-----+-----+-----+-----+                       |
+ 2 | 18  | 21  | 39  | 60  |-----------------      |
+---+-----+-----+-----+-----+                 |     |
+ 3 |{63} | 40  | 103 | 143 |-----------      |     |
+---+-----+-----+-----+-----+           |     |     |
+ 4 | 37  | 104 | 141 | 245 |-----      |     |     |
+---+-----+-----+-----+-----+     |     |     |     |
+ 5 | 10  | 142 | 152 | 294 |- 10 | 13  | 12  | 12  | 18
+---+-----+-----+-----+-----+     |     |     |     |
+ 6 | 24  | 153 | 177 | 332 |-----      |     |     |
+---+-----+-----+-----+-----+           |     |     |
+ 7 | 75  | 178 | 253 | 431 |-----------      |     |
+---+-----+-----+-----+-----+                 |     |
+ 8 | 30  | 254 | 284 | 538 |-----------------      |
+---+-----+-----+-----+-----+                       |
+ 9 | 1   | 285 | 286 | 571 |-----------------------
+===+=====+=====+=====+=====+
+45 | 277 |
+---+-----+
+
+Permutation:
+143 x 2 = 286
+143 = d(8), 286 = d(7)
+10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
+```
+
+Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu pola ini ditrigger oleh angka dua (2) sebagai prima terkecil yang memunculkan polaritas 18.
+
+```json
+id: 26
+
+---+-----+-----+-----+-----+
+ 1 |  {5}|   1 |  6  |   7 |----------------------------
+---+-----+-----+-----+-----+                            |
+ 2 |  {2}|   7 |  9  |  16 |----------------------      |
+---+-----+-----+-----+-----+                      |     |                 
+ 3 | {58}|  10 |  68 |  78 |----------------      |     |
+---+-----+-----+-----+-----+                |     |     |
+ 4 |  35 | {69}| 104 | 173 |----------      |     |     |
+---+-----+-----+-----+-----+          |     |     |     |
+ 5 |  17 | 105 |{122}| 227 |          |     |     |     |
+---+-----+-----+-----+-----+- Cross  17  Δ26|43Δ30|13Δ17|30
+ 6 |  17 |{123}| 140 | 263 |          |     |     |     |
+---+-----+-----+-----+-----+          |     |     |     |
+ 7 | {18}| 141 | 159 | 300 |----------      |     |     |
+---+-----+-----+-----+-----+                |     |     |
+ 8 | {15}| 160 | 175 | 335 |----------------      |     |
+---+-----+-----+-----+-----+                      |     |
+ 9 | {15}| 176 | 191 | 367 |----------------------      |
+---+-----+-----+-----+-----+                            |
+10 |  35 |{192}| 227 | 419 |----------------------------   
+---+-----+-----+-----+-----+
+```
+
+; 2x10 + 9 = 20 + 9 = 29
+
+```json
+-----+-----+-----+-----+-----+
+  1' |  1  | {2} |  3  |  4  | 4¤
+     +-----+-----+-----+-----+
+  2' |  5  | {6} |  7  |  8  | 4¤
+     +-----+-----+-----+-----+
+  3' |  9  |{10} |  2¤ (M dan F)
+     +-----+-----+-----+      
+  4' | 11  | 12  | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
+     +-----+-----+-----+-----+                                        
+  5' | 14  | 15  | 16  | 17  | 4¤    
+     +-----+-----+-----+-----+
+  6' | 18  | 19  |{20} | 3¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  ∑  | 21  | 22  | 23  | 24  |{25} | 26  | 27  | 28  | 29  | 9¤
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+     |----------------------- {9'} ------------------------|
+```
+
+====Orientasi====
+
+916: 1, 2, 4, 229, 458, 916
+
+1, 2 , 4, 13, 17, 19
+
+```json
+Three Pairs:
+(1,2), (4,13), (17,19)
+
+layer|  i  |   f
+-----+-----+----- 
+     |  1  | 1
+  1  +-----+
+     |  2  | 2
+-----+-----+---  } 20
+     |  3  | 4
+  2  +-----+
+     |  4  | 13
+-----+-----+------      } {56}
+     | {5} | 17
+  3  +-----+     } 36
+     | {6} | 19
+-----+-----+-----
+```
+
+[[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
+
+Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
+
+<br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
+
+Urutan ini akan diawali konfigurasi '''baris ke-4: tiga (3) blok''', kemudian
+mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat baris seperti ini:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+           12/6 = 2
+              Δ
+|------------ 6 --------------|                          ┌─ 12/4 = 3
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 |{11}| 19 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+            3'           |----- 3 ------|----- 3 ------| 4|3|
+            Δ                   Δ              Δ         Δ Δ
+                             12/3 = 4       12/3 = 4       └── 12/3 = 4
+```
+
+Prosesnya dilakukan dengan mengambil area sentral '''(mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
+
+; 6 + 3 + 3 + 4 + 3 = 19
+
+```json
++-----+-----+-----+-----+
+|  3  |  4  |  6  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  3  |  2  |  7  | 17
++-----+-----+-----+-----+
+|  6  |  6  | 12 (M dan F)
++-----+-----+-----+
+|  3  |  3  |  5  | 11
++-----+-----+-----+-----+
+|  4  |  4  |  5  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  5  |  8  | 18
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+   1     2     3     4     5     6     7     8     9
+```
+
+Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di Mid Zone sehingga menyediakan ruang bagi sistem untuk memulai '''proses berulang''' via karakter bilateral dari angka sembilan (9).
+
+[[https://user-images.githubusercontent.com/36441664/92107033-59660600-ee0f-11ea-8422-21a516b65c26.jpg]]
+
+==Metode==
+
 Berikut ini akan diuraikan teknik yang dipakai untuk mendapatkan korelasi dari dua buah kasus yaitu dengan metoda segitiga dalam lingkaran
 
 ```
@@ -327,7 +492,7 @@ layer|  i  |   f
 
 [[Programming|<img src=https://user-images.githubusercontent.com/36441664/84676241-76e5ab00-af57-11ea-9b4e-d5dc45c0d825.jpg width=350>]]
 
-====Orientasi====
+===Properti===
 
 * [[The Simpson-Hawking Donut Universe|https://klotza.blogspot.com/2016/01/the-simpson-hawking-donut-universe.html?m=1]]
 * [[Plato's treatise on Pythagorean cosmology|https://www.smphillips.mysite.com/article11.htm]]
@@ -365,7 +530,7 @@ Jika garis singgung ditarik ke deltoid di beberapa titik, P , dan titik-titik di
 
 Jika garis singgung deltoid ditarik pada titik A dan B , mereka akan tegak lurus, dan mereka akan berpotongan pada titik di dalam deltoid yaitu rotasi 180 ° dari titik P tentang pusat lingkaran tetap.
 
-==Metode==
+====Komposisi====
 
 Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk dapat dipakai memetakan adalah bentuk [[tetraktis|https://id.m.wikipedia.org/wiki/Tetraktis]]:
 
@@ -392,19 +557,19 @@ Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua 
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
 
-===Properti===
+====Pewarisan====
 
 Cari sana-sini akhirnya saya temukan gambar ''[[hexagon|https://en.wikipedia.org/wiki/Hexagon]]'' yaitu pertemuan dari '''dua (2)''' buah lingkaran yang membentuk bidang segi '''enam (6)''':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/91134745-0934c880-e6d8-11ea-8569-ef12bdc35dbe.gif>|https://en.wikipedia.org/wiki/Hexagon]]
 
+[[<img src=https://user-images.githubusercontent.com/36441664/92107050-5c60f680-ee0f-11ea-96bc-204c4fb57ad8.jpg width=700>|https://github.com/chetabahana/store/wiki]]
+
 Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² kita akan fokus ke hexagon yang mendukung tentang ''[[Package#Artifacts|distribusi bilangan]]'' prima saja seperti ini:
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/74975519-c27cc200-5459-11ea-882e-bf2fcb2ea10b.png>]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/92107050-5c60f680-ee0f-11ea-96bc-204c4fb57ad8.jpg width=700>|https://github.com/chetabahana/store/wiki]]
-
-====Komposisi====
+===Delegasi===
 
 Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
 
@@ -448,7 +613,7 @@ Selebihnya kita kembalikan ke formasi dasarnya
 
 Ini adalah ''29 ke 92'' dari ''[[2#Manuscript|tabulasi vektor]]'' via transformasi ''34 ke 43 dan 89 ke 98'' berupa skema hexagon dari komposisi angka '''satu (1) dan enam (6)''' ke objek dari ''[[16#Pola|angka 16]]'' berikut ini:
 
-====Pewarisan====
+====Antarmuka====
 
 ```json
 id: 16
@@ -510,7 +675,7 @@ Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''
 
 Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implementasi|Project Map]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek.
 
-===Delegasi===
+====Mekanisme====
 
 Karena basis 18 ke 30 adalah '''tujuhbelas (17)''' dan '''duapuluh sembilan (29)''', sedangkan basis 69 objek dari 29 adalah '''enampuluh delapan (68)''' maka jumlah karakter semuanya akan ada '''114''':
 
@@ -617,7 +782,7 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 
 Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/chetabahana.github.io/wiki/58#pola]]''''' sebagai kelanjutan ''[[id: 57|https://github.com/chetabahana/chetabahana.github.io/wiki/57#pola]]''.
 
-====Antarmuka====
+==Integrasi==
 
 Arahnya mundur dari id: '''102 ke 92''' sehingga didapat konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,156,<b>397</b>,112,<b>285</b>,157,102,166,314) dimana 285 jatuh di id: 96.
 
@@ -717,7 +882,7 @@ Maka seperti yang Anda lihat pola ''[[57#Pola|id: 57]]'' mengambil pijakan ke ''
 
 Berikut kita bahas detil dari skema ini.
 
-====Mekanisme====
+===Modulasi===
 
 Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari format (6,12,18) ke (7,13,19).
 
@@ -778,7 +943,7 @@ Pola ini ada di ''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/
 
 Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[68 dan 86|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''' dimana '''22''' selisihnya akan menjadi basis dari siklus 25 ke 43 dan 43 ke 71 sampai ke angka 114.
 
-==Integrasi==
+====Operasional====
 
 Formasi dari ''[[6#Pola|id: 6]]'' saya alokasikan di repository yang saya beri nama '''''[[Core|https://github.com/chetabahana/core]]''''' dimana seperti sudah dibahas, algoritmanya diatur dalam format '''[[Publishing#Delegasi|1 dan 6]]''' via ''[[16#Pola|id: 16]]''.
 
@@ -908,171 +1073,6 @@ Proses pada pola 19xid: '''30 sd 48''' ini berujung di angka 85. Bagan Grammar a
 [[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png>]]
 
 Proses di alur '''156 ke 165''' akan mensimulasi ''[[Home#Model|Skema-369]]'' yang membawa id: '''96 ke 102''' sehingga berujung ke ''[[Home#Metode|Skema 111+3]]'' yang mengambil posisi '''103 ke 114'''.
-
-===Modulasi===
-
-916: 1, 2, 4, 229, 458, 916
-
-1, 2 , 4, 13, 17, 19
-
-```json
-Three Pairs:
-(1,2), (4,13), (17,19)
-
-layer|  i  |   f
------+-----+----- 
-     |  1  | 1
-  1  +-----+
-     |  2  | 2
------+-----+---  } 20
-     |  3  | 4
-  2  +-----+
-     |  4  | 13
------+-----+------      } {56}
-     | {5} | 17
-  3  +-----+     } 36
-     | {6} | 19
------+-----+-----
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
-
-Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
-
-<br>[[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
-
-Urutan ini akan diawali konfigurasi '''baris ke-4: tiga (3) blok''', kemudian
-mengisi blok sejumlah (2, 4, 4, 3, 4, 9) dengan urutan loncat baris seperti ini:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-           12/6 = 2
-              Δ
-|------------ 6 --------------|                          ┌─ 12/4 = 3
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 |{11}| 19 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-            3'           |----- 3 ------|----- 3 ------| 4|3|
-            Δ                   Δ              Δ         Δ Δ
-                             12/3 = 4       12/3 = 4       └── 12/3 = 4
-```
-
-Prosesnya dilakukan dengan mengambil area sentral '''(mid zone)''' dari skema "true prime pairs" yang bergeser karena transformasi 6 ke 7 yaitu dari (11' dan 13') ke 11'.
-
-; 6 + 3 + 3 + 4 + 3 = 19
-
-```json
-+-----+-----+-----+-----+
-|  3  |  4  |  6  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  3  |  2  |  7  | 17
-+-----+-----+-----+-----+
-|  6  |  6  | 12 (M dan F)
-+-----+-----+-----+
-|  3  |  3  |  5  | 11
-+-----+-----+-----+-----+
-|  4  |  4  |  5  |  6  | 19
-+-----+-----+-----+-----+
-|  5  |  5  |  8  | 18
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-   1     2     3     4     5     6     7     8     9
-```
-
-Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di Mid Zone sehingga menyediakan ruang bagi sistem untuk memulai '''proses berulang''' via karakter bilateral dari angka sembilan (9).
-
-[[https://user-images.githubusercontent.com/36441664/92107033-59660600-ee0f-11ea-8422-21a516b65c26.jpg]]
-
-====Operasional====
-
-Konsep yang akan kita lakukan untuk merealisasikan skema yang sudah diuraikan di atas adalah skema ''[[ProofReading|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#flexible]]''. Pada Sistem DNA ''[[Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#model]]'' berkaitan dengan ''[[Replikasi Genetik|https://github.com/chetabahana/chetabahana.github.io/wiki/Artifacts#konfigurasi]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]
-
-Skema ini dilakukan via [[0#Theory|formasi 1729]]. Ini dimulai dari komposisi angka dua (2) yang melibatkan semua angka² yang tidak masuk tabulasi vektor. Detilnya diulas di ''[[Publishing|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]''
-
-```json
-id: 2
-
----+-----+-----+-----+-----+
- 1 | 19  | 1   | 20  | 21  |-----------------------
----+-----+-----+-----+-----+                       |
- 2 | 18  | 21  | 39  | 60  |-----------------      |
----+-----+-----+-----+-----+                 |     |
- 3 |{63} | 40  | 103 | 143 |-----------      |     |
----+-----+-----+-----+-----+           |     |     |
- 4 | 37  | 104 | 141 | 245 |-----      |     |     |
----+-----+-----+-----+-----+     |     |     |     |
- 5 | 10  | 142 | 152 | 294 |- 10 | 13  | 12  | 12  | 18
----+-----+-----+-----+-----+     |     |     |     |
- 6 | 24  | 153 | 177 | 332 |-----      |     |     |
----+-----+-----+-----+-----+           |     |     |
- 7 | 75  | 178 | 253 | 431 |-----------      |     |
----+-----+-----+-----+-----+                 |     |
- 8 | 30  | 254 | 284 | 538 |-----------------      |
----+-----+-----+-----+-----+                       |
- 9 | 1   | 285 | 286 | 571 |-----------------------
-===+=====+=====+=====+=====+
-45 | 277 |
----+-----+
-
-Permutation:
-143 x 2 = 286
-143 = d(8), 286 = d(7)
-10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
-```
-
-Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu pola ini ditrigger oleh angka dua (2) sebagai prima terkecil yang memunculkan polaritas 18.
-
-```json
-id: 26
-
----+-----+-----+-----+-----+
- 1 |  {5}|   1 |  6  |   7 |----------------------------
----+-----+-----+-----+-----+                            |
- 2 |  {2}|   7 |  9  |  16 |----------------------      |
----+-----+-----+-----+-----+                      |     |                 
- 3 | {58}|  10 |  68 |  78 |----------------      |     |
----+-----+-----+-----+-----+                |     |     |
- 4 |  35 | {69}| 104 | 173 |----------      |     |     |
----+-----+-----+-----+-----+          |     |     |     |
- 5 |  17 | 105 |{122}| 227 |          |     |     |     |
----+-----+-----+-----+-----+- Cross  17  Δ26|43Δ30|13Δ17|30
- 6 |  17 |{123}| 140 | 263 |          |     |     |     |
----+-----+-----+-----+-----+          |     |     |     |
- 7 | {18}| 141 | 159 | 300 |----------      |     |     |
----+-----+-----+-----+-----+                |     |     |
- 8 | {15}| 160 | 175 | 335 |----------------      |     |
----+-----+-----+-----+-----+                      |     |
- 9 | {15}| 176 | 191 | 367 |----------------------      |
----+-----+-----+-----+-----+                            |
-10 |  35 |{192}| 227 | 419 |----------------------------   
----+-----+-----+-----+-----+
-```
-
-; 2x10 + 9 = 20 + 9 = 29
-
-```json
------+-----+-----+-----+-----+
-  1' |  1  | {2} |  3  |  4  | 4¤
-     +-----+-----+-----+-----+
-  2' |  5  | {6} |  7  |  8  | 4¤
-     +-----+-----+-----+-----+
-  3' |  9  |{10} |  2¤ (M dan F)
-     +-----+-----+-----+      
-  4' | 11  | 12  | 13  | 3¤  <----------- d(11) = d(17+12)= d(29)
-     +-----+-----+-----+-----+                                        
-  5' | 14  | 15  | 16  | 17  | 4¤    
-     +-----+-----+-----+-----+
-  6' | 18  | 19  |{20} | 3¤
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-  ∑  | 21  | 22  | 23  | 24  |{25} | 26  | 27  | 28  | 29  | 9¤
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-     |----------------------- {9'} ------------------------|
-```
 
 ====Pengelolaan====
 
