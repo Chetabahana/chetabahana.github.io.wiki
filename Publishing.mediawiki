@@ -903,6 +903,8 @@ id: 26
 
 ====Pengelolaan====
 
+Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19) sehingga komposisi [[139#Form|(70,30,100)]] berujung di '''71 dan 68''' ke ''[[Home#Komposisi|Skema-139]]''.
+
 ; 71 + 68 = 139
 
 ```json
@@ -988,7 +990,25 @@ True Prime Vektors ζ(s):
 ----------------------+-----+
 ```
 
-Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19) sehingga komposisi [[139#Form|(70,30,100)]] berujung di '''71 dan 68''' ke ''[[Home#Komposisi|Skema-139]]''.
+Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
+
+Φ(11,13) = (114 - 10²) + 13 = 27
+1729 = 7 x 13 x 19
+1729 / 7 = 13 x 19 = 247
+
+1729 = 7 x 13 x 19
+       7 + 13 = 20 = d(2)
+                     └──  2 x 19 = 38
+
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {1}|  2 |  3 |  4 |  5 | {6}| {7}|  8 |  9 | 10 | 11 | 12 | 13 | 14 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {3}| {4}|  3 |  4 |  5 |  2 |  3 |  2 |  2 |  1 |  2 |  5 |  1 |  1 |{38}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+---- } 285
+|  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}|{247}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+|-- 38 ---|              |-- 33 ---|                        |-- {27}--|
+```
 
 ===Identifikasi===
 
