@@ -990,6 +990,18 @@ Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan da
 
 [[<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png width=700>|https://github.com/chetabahana/core/wiki/%23#theory]]
 
+Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari format (6,12,18) ke (7,13,19).
+
+; 165 = d(1+65) = d(66)
+
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+<br>Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
+
+Berikut kita bahas detil dari skema ini.
+
+===Modulasi===
+
 Pola yang diberlakukan pada bagan adalah karakter angka yang dibahas pada halaman ''[[panduan|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Metode]]'' yaitu angka ''[[12 via 57|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]'' sebagai basis ''[[13 via 58|https://github.com/chetabahana/chetabahana.github.io/wiki/Sequence]]'' dimana porosnya adalah ''[[28 ke 29|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping]]'':
 
 ; 1 + 57 + 81 = 139
@@ -1013,21 +1025,9 @@ id: 57
 
 Poros ini diambil dari skema palindrome '''[[18#Pola|18 ke 81]]'''. Dimana jumlahnya dengan angka batas yaitu ''19 dan 81'' ini tepat di angka 100. Sehingga 114 ditansformasi ke angka 14.
 
-[[https://user-images.githubusercontent.com/36441664/75865734-93415a00-5e36-11ea-820e-5e8283f9bb9a.png]]
+[[81#Pola|<img src=https://user-images.githubusercontent.com/36441664/75865734-93415a00-5e36-11ea-820e-5e8283f9bb9a.png width=600>]]
 
 Maka seperti yang Anda lihat pola ''[[57#Pola|id: 57]]'' mengambil pijakan ke ''[[81#Pola|id: 81]]'' di angka '''10 dan 14''' dimana selisihnya adalah Δ4 sehingga titik awal pada basis sepuluh (10) jatuh di angka enam (6).
-
-Berikut kita bahas detil dari skema ini.
-
-===Modulasi===
-
-Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari format (6,12,18) ke (7,13,19).
-
-; 165 = d(1+65) = d(66)
-
-[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
-
-<br>Disini angka 114 akan dibawa ke prima ke-114 yaitu gabungan angka ''6 dan 19'' ke angka '''''619''''' dari pasangan prima ''(5,7)'' ke ''(11,13)'' via ''(17,19)'' yang tak lain adalah formasi [[Publishing#Prinsip|True Prime Pairs]].
 
 ; 1 + 11 + 102 = 12 + 112 = 114
 
@@ -1044,7 +1044,7 @@ Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga beruju
        Δ     Δ         Δ        Δ         Δ                   Δ     Δ
 ```
 
-Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
+Disini angka 114 akan dibawa ke prima ke-114 yaitu gabungan angka ''6 dan 19'' ke angka '''''619''''' dari pasangan prima ''(5,7)'' ke ''(11,13)'' via ''(17,19)'' yang tak lain adalah formasi [[Publishing#Prinsip|True Prime Pairs]].
 
 ; 24434 / 19 = 1286
 
