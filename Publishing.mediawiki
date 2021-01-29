@@ -118,6 +118,8 @@ Setiap halaman wiki ini adalah sebuah file dalam repository. Didalamnya tertera 
 
 [[Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png width=700>]]
 
+====Flexible====
+
 Tautan ini berupa halaman dengan kata atau angka tadi ke repository yang kita tuju. Karena setiap repository mewakili angka unik 1 sd 114 maka tautan ini adalah merupakan komposisi angka².
 
 [[<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tree#Interaksi]]
@@ -134,7 +136,7 @@ Mungkin Anda bertanya gimana cara kerjanya. Detilnya sangat panjang jika kita ba
 
 <br>Setiap halaman akan mewakili ''[[Home#Polarisasi|komposisi angka²]]'' yang kita terapkan ke situs. Itu sebabnya pada setiap repository Anda akan jumpai banyak halaman wiki dengan judul angka² tadi.
 
-====Flexible====
+===Object===
 
 Pengoperasiannya kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriented Programming)|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]''. Disini saya ambil metoda pembagian secara bertingkat yang terdiri dari enam (6) tahap:
 
@@ -183,7 +185,11 @@ Namun dari referensi² yang ada, formasi ini tidak dianggap muncul dari existens
 
 Hal ini berkaitan dengan alur dari bilangan² prima yang membentuk putaran hexagonal. Karenanya komposisi angka 6 prima ini baru muncul di 6 kali putaran ''minor hexagon'' ke angka 36.
 
-===Object===
+====Formasi====
+
+Konsep yang akan kita lakukan untuk merealisasikan skema yang sudah diuraikan di atas adalah skema ''[[ProofReading|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#flexible]]''. Pada Sistem DNA ''[[Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#model]]'' berkaitan dengan ''[[Replikasi Genetik|https://github.com/chetabahana/chetabahana.github.io/wiki/Artifacts#konfigurasi]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]
 
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
 
@@ -194,6 +200,39 @@ Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya
 <br>Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
 
 ; (5+7) / 6 = 12 / 6 = 2 = 1st prime
+
+```json
+id: 2
+
+---+-----+-----+-----+-----+
+ 1 | 19  | 1   | 20  | 21  |-----------------------
+---+-----+-----+-----+-----+                       |
+ 2 | 18  | 21  | 39  | 60  |-----------------      |
+---+-----+-----+-----+-----+                 |     |
+ 3 |{63} | 40  | 103 | 143 |-----------      |     |
+---+-----+-----+-----+-----+           |     |     |
+ 4 | 37  | 104 | 141 | 245 |-----      |     |     |
+---+-----+-----+-----+-----+     |     |     |     |
+ 5 | 10  | 142 | 152 | 294 |- 10 | 13  | 12  | 12  | 18
+---+-----+-----+-----+-----+     |     |     |     |
+ 6 | 24  | 153 | 177 | 332 |-----      |     |     |
+---+-----+-----+-----+-----+           |     |     |
+ 7 | 75  | 178 | 253 | 431 |-----------      |     |
+---+-----+-----+-----+-----+                 |     |
+ 8 | 30  | 254 | 284 | 538 |-----------------      |
+---+-----+-----+-----+-----+                       |
+ 9 | 1   | 285 | 286 | 571 |-----------------------
+===+=====+=====+=====+=====+
+45 | 277 |
+---+-----+
+
+Permutation:
+143 x 2 = 286
+143 = d(8), 286 = d(7)
+10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
+```
+
+Skema ini dilakukan via [[0#Theory|formasi 1729]]. Ini dimulai dari komposisi angka dua (2) yang melibatkan semua angka² yang tidak masuk tabulasi vektor. Detilnya diulas di ''[[Publishing|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]''
 
 ```json
   #1  |------ {5®} -------|------------ {7®} ------------|
@@ -300,45 +339,6 @@ Jadi prosesnya terjadi secara rangkap yaitu '''1 dan 2''' ke 12 beriringan '''2 
 
 Nah mereka inilah yang berperan membentuk '''format 111+3'''.<br>
 Berikut kita bahas lebih detil kolaborasinya.
-
-====Formasi====
-
-Konsep yang akan kita lakukan untuk merealisasikan skema yang sudah diuraikan di atas adalah skema ''[[ProofReading|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#flexible]]''. Pada Sistem DNA ''[[Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#model]]'' berkaitan dengan ''[[Replikasi Genetik|https://github.com/chetabahana/chetabahana.github.io/wiki/Artifacts#konfigurasi]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]
-
-Skema ini dilakukan via [[0#Theory|formasi 1729]]. Ini dimulai dari komposisi angka dua (2) yang melibatkan semua angka² yang tidak masuk tabulasi vektor. Detilnya diulas di ''[[Publishing|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]''
-
-```json
-id: 2
-
----+-----+-----+-----+-----+
- 1 | 19  | 1   | 20  | 21  |-----------------------
----+-----+-----+-----+-----+                       |
- 2 | 18  | 21  | 39  | 60  |-----------------      |
----+-----+-----+-----+-----+                 |     |
- 3 |{63} | 40  | 103 | 143 |-----------      |     |
----+-----+-----+-----+-----+           |     |     |
- 4 | 37  | 104 | 141 | 245 |-----      |     |     |
----+-----+-----+-----+-----+     |     |     |     |
- 5 | 10  | 142 | 152 | 294 |- 10 | 13  | 12  | 12  | 18
----+-----+-----+-----+-----+     |     |     |     |
- 6 | 24  | 153 | 177 | 332 |-----      |     |     |
----+-----+-----+-----+-----+           |     |     |
- 7 | 75  | 178 | 253 | 431 |-----------      |     |
----+-----+-----+-----+-----+                 |     |
- 8 | 30  | 254 | 284 | 538 |-----------------      |
----+-----+-----+-----+-----+                       |
- 9 | 1   | 285 | 286 | 571 |-----------------------
-===+=====+=====+=====+=====+
-45 | 277 |
----+-----+
-
-Permutation:
-143 x 2 = 286
-143 = d(8), 286 = d(7)
-10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
-```
 
 ====Orientasi====
 
