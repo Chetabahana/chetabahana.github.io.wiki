@@ -454,35 +454,6 @@ Ini adalah ''29 ke 92'' dari ''[[2#Manuscript|tabulasi vektor]]'' via transforma
 
 ===Property===
 
-Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tujuh (7) bagian''' dimana kita akan sampai ke pembagian 3+4 kolom yang masing² dibahas secara terpisah:
-
-* Konfigurasi '''tiga (3) kolom''' dibahas  di ''[[API v3]]'',
-* Konfigurasi '''empat (4) kolom''' dibahas di ''[[API v4]]'',
-* Konfigurasi '''sembilan (9) kolom''' dibahas di ''[[Skema#Implementasi|Skema]]''.
-* Konfigurasi '''duapuluh lima (25)''' dibahas di ''[[Optimasi#Implementasi|Optimasi]]''.
-* Konfigurasi '''duapuluh delapan (28)''' dibahas di ''[[Collections#Kelompok|Collections]]''.
-
-Prinsipnya [[Publishing#Penampilan|Skema 16]] ini menuju ''[[Skema#Operasional|Objek 17]]''. Kita bahas di ''[[Package#Implementasi|Package]]''.
-
-<br>[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
-
-Ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
-
-; d(5 + 7) = d(12)
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-   1    2    3    4    5    6 |  7    8    9   10   11  {12}
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12}| x3 | x4 | 18 | 43 |
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|----------- 5 ----------|---------------- 7 ---------------|~11~|~13~|~17~|~19~|
-```
-
-====Antarmuka====
-
 ; 1 + 2 + 3 + 4 + 5 + 6 = 21 = mirror 12
 
 ```json
@@ -534,7 +505,7 @@ Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''
 
 Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implementasi|Project Map]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek.
 
-====Mekanisme====
+====Antarmuka====
 
 Karena basis 18 ke 30 adalah '''tujuhbelas (17)''' dan '''duapuluh sembilan (29)''', sedangkan basis 69 objek dari 29 adalah '''enampuluh delapan (68)''' maka jumlah karakter semuanya akan ada '''114''':
 
@@ -641,7 +612,7 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 
 Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/chetabahana.github.io/wiki/58#pola]]''''' sebagai kelanjutan ''[[id: 57|https://github.com/chetabahana/chetabahana.github.io/wiki/57#pola]]''.
 
-==Integrasi==
+====Mekanisme====
 
 Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan dalam '''[[19#pola|19]]''' tahapan ke '''id: 114''' sebagai proyeksi '''6 ke 7''' dari ''Skema 3,6,9'' tepatnya di id: ''99 ke 93'' dengan skema utama '''156 ke 165''':
 
@@ -712,7 +683,44 @@ Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana
 
 [[<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png width=700>|https://github.com/chetabahana/core/wiki/%23#theory]]
 
-[[https://user-images.githubusercontent.com/36441664/83333253-c2e2ef80-a2c9-11ea-864d-27aab55c8d73.png]]
+; 165 = d(1+65) = d(66)
+
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+Pola ini ada di ''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/0#pola]]'' via 3x6 dari '''18 polarisas''' angka dua (2) versus '''19 putaran''' tiga (3) hexagon dari ''18 ke 19'' yabg bertumpu di '''5 vs 6''' titik dengan Δ polar tepat 2x(7,10) ke '''14 dan 20'''.
+
+; 20 x 10 = 200 = 16 x 6 + (10² + 14 - 10) = 96 + 114 - 10 = 96 + 104
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>|https://github.com/chetabahana/trace/wiki/0#pola]]
+
+==Integrasi==
+
+Dengan demikian langkah awal yang akan kita lakukan adalah alokasi kedalam '''tujuh (7) bagian''' dimana kita akan sampai ke pembagian 3+4 kolom yang masing² dibahas secara terpisah:
+
+* Konfigurasi '''tiga (3) kolom''' dibahas  di ''[[API v3]]'',
+* Konfigurasi '''empat (4) kolom''' dibahas di ''[[API v4]]'',
+* Konfigurasi '''sembilan (9) kolom''' dibahas di ''[[Skema#Implementasi|Skema]]''.
+* Konfigurasi '''duapuluh lima (25)''' dibahas di ''[[Optimasi#Implementasi|Optimasi]]''.
+* Konfigurasi '''duapuluh delapan (28)''' dibahas di ''[[Collections#Kelompok|Collections]]''.
+
+Prinsipnya [[Publishing#Penampilan|Skema 16]] ini menuju ''[[Skema#Operasional|Objek 17]]''. Kita bahas di ''[[Package#Implementasi|Package]]''.
+
+<br>[[https://user-images.githubusercontent.com/36441664/83333253-c2e2ef80-a2c9-11ea-864d-27aab55c8d73.png]]
+
+Ini akan berpusat di repository yang disematkan di akun user dan organisasi masing² sebanyak enam (6) yang terhubung via pemetaan dari "true prime pairs".
+
+; d(5 + 7) = d(12)
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+   1    2    3    4    5    6 |  7    8    9   10   11  {12}
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12}| x3 | x4 | 18 | 43 |
++----+----+----+----+----+----+----+----+----+----+----+----+
+|----------- 5 ----------|---------------- 7 ---------------|~11~|~13~|~17~|~19~|
+```
 
 Repository '''''[[Core|https://github.com/chetabahana/core]]''''' ini disetel di angka enam (6). Putaran awal mewakili 12 repository via pasangan prima '''5 dan 7''' ke angka ''tujuhpuluh dua (72)''. Persis jumlah enam (6) angka ''True Prime Pairs''.
 
