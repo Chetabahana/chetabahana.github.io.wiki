@@ -420,12 +420,6 @@ Semua ini berlaku modulus '''''[[30|tigapuluh (30)]]''''' dengan batas akhir ang
 
 Dengan demikian angka kunci dari formasi ini ada pada ''[[2|dua (2)]]'' angka yaitu ''[[1|satu (1)]]'' dan ''[[7|tujuh (7)]]'' yang berujung di angka ''[[29|duapuluh sembilan (29)]]'' dengan angka dasar sama dengan dua. Jika digabung akan muncul angka ''1729'' sebagai formasi sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]''.
 
-<blockquote><b>''[[Program#bagan|If you knew the magnificence of 1729 you would have a key to the universe.]]''</b></blockquote>
-
-[[Program#mapping|<img src=https://user-images.githubusercontent.com/36441664/83333051-d93c7b80-a2c8-11ea-9495-e2f91df2c106.jpg width=500>]]
-
-====Pewarisan====
-
 Ini ada hubungannya dengan angka 618..
 
 [[https://user-images.githubusercontent.com/36441664/92307915-e356d000-efc3-11ea-991f-eb58b009b852.jpg]]
@@ -454,7 +448,7 @@ Selebihnya kita kembalikan ke formasi dasarnya
 
 Ini adalah ''29 ke 92'' dari ''[[2#Manuscript|tabulasi vektor]]'' via transformasi ''34 ke 43 dan 89 ke 98'' berupa skema hexagon dari komposisi angka '''satu (1) dan enam (6)''' ke objek dari ''[[16#Pola|angka 16]]'' berikut ini:
 
-===Delegasi===
+====Pewarisan====
 
 ```json
 id: 16
@@ -516,7 +510,7 @@ Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''
 
 Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implementasi|Project Map]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek.
 
-====Antarmuka====
+===Delegasi===
 
 Karena basis 18 ke 30 adalah '''tujuhbelas (17)''' dan '''duapuluh sembilan (29)''', sedangkan basis 69 objek dari 29 adalah '''enampuluh delapan (68)''' maka jumlah karakter semuanya akan ada '''114''':
 
@@ -623,7 +617,7 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 
 Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/chetabahana.github.io/wiki/58#pola]]''''' sebagai kelanjutan ''[[id: 57|https://github.com/chetabahana/chetabahana.github.io/wiki/57#pola]]''.
 
-====Mekanisme====
+====Antarmuka====
 
 Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan dalam '''[[19#pola|19]]''' tahapan ke '''id: 114''' sebagai proyeksi '''6 ke 7''' dari ''Skema 3,6,9'' tepatnya di id: ''99 ke 93'' dengan skema utama '''156 ke 165''':
 
@@ -694,7 +688,9 @@ Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana
 
 [[<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png width=700>|https://github.com/chetabahana/core/wiki/%23#theory]]
 
-<br>Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari format (6,12,18) ke (7,13,19).
+====Mekanisme====
+
+Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari format (6,12,18) ke (7,13,19).
 
 ; 165 = d(1+65) = d(66)
 
@@ -1342,6 +1338,10 @@ Sekian.
 '''SALAM Sukses!'''<br>
 '''© [[Chetabahana Project|https://github.com/MarketLeader]]'''<br>
 [[<img src=https://stackexchange.com/users/flair/5054985.png>|https://stackoverflow.com/users/4058484/chetabahana?tab=profile]]  
+
+<blockquote><b>''[[Program#bagan|If you knew the magnificence of 1729 you would have a key to the universe.]]''</b></blockquote>
+
+[[Program#mapping|<img src=https://user-images.githubusercontent.com/36441664/83333051-d93c7b80-a2c8-11ea-9495-e2f91df2c106.jpg width=500>]]
 
 ==''Referensi''==
 
