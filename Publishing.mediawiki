@@ -698,7 +698,24 @@ Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana
 
 [[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
-<br>Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
+<br>Disini angka 114 akan dibawa ke prima ke-114 yaitu gabungan angka ''6 dan 19'' ke angka '''''619''''' dari pasangan prima ''(5,7)'' ke ''(11,13)'' via ''(17,19)'' yang tak lain adalah formasi [[Publishing#Prinsip|True Prime Pairs]].
+
+; 1 + 11 + 102 = 12 + 112 = 114
+
+```json
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 100| 101|{102} 103| 104| 105| 106| 107|{108} 109| 110| 111| 112| 113|{114}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 11 |{11}|  8 | {3}|  9 |  5 |  4 | {7}|  3 | {6}|  3 |  5 |  4 | {5}|  6 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+--
+|{40}| 36 | 28 | 14 |{33}| 23 |{17}| 25 | 10 | 26 |{19}| 23 |{15}| 23 | 20 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+--
+|164 |158 |123 | 71 |134 |{96}| 75 |114 | 42 | 95 | 80 |{81}| 47 | 71 | 80 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+       Δ     Δ         Δ        Δ         Δ                   Δ     Δ
+```
+
+Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
 
 ; 24434 / 19 = 1286
 
@@ -1188,23 +1205,6 @@ Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 2
 ''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
 
 Arahnya mundur dari id: '''102 ke 92''' sehingga sesuai konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,<b>156</b>,397,112,285,<b>157</b>,102,166,314) dimana 285 jatuh di id: 96.
-
-; 1 + 11 + 102 = 12 + 112 = 114
-
-```json
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 101|{102} 103| 104| 105| 106| 107|{108} 109| 110| 111| 112| 113|{114}
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-|{11}|  8 | {3}|  9 |  5 |  4 | {7}|  3 | {6}|  3 |  5 |  4 | {5}|  6 |
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+--
-| 36 | 28 | 14 |{33}| 23 |{17}| 25 | 10 | 26 |{19}| 23 |{15}| 23 | 20 |
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+--
-|158 |123 | 71 |134 |{96}| 75 |114 | 42 | 95 | 80 |{81}| 47 | 71 | 80 |
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-       Δ     Δ         Δ        Δ         Δ                   Δ     Δ
-```
-
-Disini angka 114 akan dibawa ke prima ke-114 yaitu gabungan angka ''6 dan 19'' ke angka '''''619''''' dari pasangan prima ''(5,7)'' ke ''(11,13)'' via ''(17,19)''. Jadi ini tak lain adalah formasi [[Publishing#Prinsip|True Prime Pairs]].
 
 ====Penampilan====
 
