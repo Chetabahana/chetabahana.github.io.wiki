@@ -304,25 +304,6 @@ Korelasi ke bagan secara vertikal terbagi ''[[lima (5)|https://github.com/chetab
            |--------------------------- 12x ---------------------------|
 ```
 
-Jadi prosesnya terjadi secara rangkap yaitu '''1 dan 2''' ke 12 beriringan '''2 dan 3''' ke 23. Perhatikan jika mereka yang berkolaborasi ini semua ada enam (6) angka '''(5,7,11,13,17,19)'''.
-
-; 168 - Φ(6,6) = Φ((1,2,3) + (4,2)) = 168 - Φ(123+42) = 168 - 165 = 3
-
-```json
-           |---------------------------- 5x ---------------------------|        
-  partisi  |---- 1¤----| 2¤  |---- 3¤----|------ 4¤ -------|--- 5¤ ----|
------------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-  index    |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  |  10 |
------------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-           | {2} | {3} |  5  |  7  |  11 |  13 |  17 |  19 | {23}|  29 |
-  prime    +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-           |     Δ3    | Δ2  |     Δ6    |        Δ8       |    Δ10    |
------------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-  proses   |-- {1x} ---|{2x} |--- {3x}---|------ {4x} -----|--- 2x ----|
-           |------------- 6x ------------|------------- 6x ------------|
-           |--------------------------- 12x ---------------------------|
-```
-
 Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita bagi berdasarkan arah panah yang masuk ke partisi yang bersangkutan maka semuanya akan ada '''''[[duabelas (12)|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#faktor]]''''':
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103060253-2a4fec00-45da-11eb-9c47-fbcd8e1faacf.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#faktor]]
@@ -1018,6 +999,25 @@ True Prime Pairs:
 |  5 |  7 | 11 | 13 | 17 | 19 | 17 |{12}| x3 | x4 | 18 | 43 |
 +----+----+----+----+----+----+----+----+----+----+----+----+
 |----------- 5 ----------|---------------- 7 ---------------|~11~|~13~|~17~|~19~|
+```
+
+Jadi prosesnya terjadi secara rangkap yaitu '''1 dan 2''' ke 12 beriringan '''2 dan 3''' ke 23. Perhatikan jika mereka yang berkolaborasi ini semua ada enam (6) angka '''(5,7,11,13,17,19)'''.
+
+; 168 - Φ(6,6) = Φ((1,2,3) + (4,2)) = 168 - Φ(123+42) = 168 - 165 = 3
+
+```json
+           |---------------------------- 5x ---------------------------|        
+  partisi  |---- 1¤----| 2¤  |---- 3¤----|------ 4¤ -------|--- 5¤ ----|
+-----------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  index    |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  |  10 |
+-----------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+           | {2} | {3} |  5  |  7  |  11 |  13 |  17 |  19 | {23}|  29 |
+  prime    +-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+           |     Δ3    | Δ2  |     Δ6    |        Δ8       |    Δ10    |
+-----------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  proses   |-- {1x} ---|{2x} |--- {3x}---|------ {4x} -----|--- 2x ----|
+           |------------- 6x ------------|------------- 6x ------------|
+           |--------------------------- 12x ---------------------------|
 ```
 
 Angka 72 ini persis jumlah enam (6) angka ''True Prime Pairs'' dimana dia akan dialokasikan di satu unit dengan ''[[73#Pola|id: 73]]'' yang akan mengantar kita ke formasi '''28 ke 29'''.
