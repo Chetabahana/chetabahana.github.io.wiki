@@ -294,7 +294,6 @@ Jika garis singgung ditarik ke deltoid di beberapa titik, P , dan titik-titik di
 Jika garis singgung deltoid ditarik pada titik A dan B , mereka akan tegak lurus, dan mereka akan berpotongan pada titik di dalam deltoid yaitu rotasi 180 ° dari titik P tentang pusat lingkaran tetap.
 
 ====Orientasi====
-==Metode==
 
 Cari sana-sini akhirnya saya temukan kesimpulan bahwasanya skema dari pasangan angka² ini mengarah ke bentuk komposisi dari hexagon.
 
@@ -373,7 +372,7 @@ Compositions
 
 Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar 114 sekali lagi tampil dimana dia jatuh di angka enam (6) tepat pada putaran ujung yaitu yang ke-19.
 
-===Properti===
+==Metode==
 
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
 
@@ -510,7 +509,7 @@ Korelasi ke bagan secara vertikal terbagi ''[[lima (5)|https://github.com/chetab
 
 Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[68 dan 86|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''' dimana '''22''' selisihnya akan menjadi basis dari siklus 25 ke 43 dan 43 ke 71 sampai ke angka 114.
 
-====Komposisi====
+===Properti===
 
 Formasi 10 objek versus 12 alur ini menjadi format '''(1,2,3)''' dan '''(4,2)''' pada flowchart. Detilnya bisa disimak halaman panduan pada ''[[repository terkait|https://github.com/chetabahana/flowchart/wiki#model]]'', berikut saya uraikan peran dari format ini.
 
@@ -565,7 +564,7 @@ Yang paling mungkin adalah posisi angka lima (5) harus berada '''di tengah'''. Y
 Nah mereka inilah yang berperan membentuk '''format 111+3'''.<br>
 Berikut kita bahas lebih detil kolaborasinya.
 
-====Pewarisan====
+====Komposisi====
 
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
@@ -676,7 +675,7 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 
 Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/chetabahana.github.io/wiki/58#pola]]''''' sebagai kelanjutan ''[[id: 57|https://github.com/chetabahana/chetabahana.github.io/wiki/57#pola]]''.
 
-===Delegasi===
+====Pewarisan====
 
 Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk dapat dipakai memetakan adalah bentuk [[tetraktis|https://id.m.wikipedia.org/wiki/Tetraktis]]:
 
@@ -705,7 +704,7 @@ Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua 
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/85205814-e4268100-b347-11ea-96d3-630f169429f7.gif>]]
 
-====Antarmuka====
+===Delegasi===
 
 Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
 
@@ -749,7 +748,7 @@ Selebihnya kita kembalikan ke formasi dasarnya
 
 Ini adalah ''29 ke 92'' dari ''[[2#Manuscript|tabulasi vektor]]'' via transformasi ''34 ke 43 dan 89 ke 98'' merupakan skema hexagon dari komposisi angka '''satu (1) dan enam (6)''' ke objek dari ''[[16#Pola|angka 16]]'' berikut ini:
 
-====Mekanisme====
+====Antarmuka====
 
 Peran ini bisa dilakukan karena angka 16 memiliki akar digital '''''tujuh (7)''''' yang prosesnya diawali dari angka 21 yaitu perkalian '''3 dan 7''' sekaligus jumlah angka '''1 sd 6'''.
 
@@ -877,7 +876,7 @@ Pada projek ini '''id: 59''' berfungsi untuk menggenapkan ''[[58#Template|Skema 
 
 Proses pada pola 19xid: '''30 sd 48''' ini berujung di angka 85. Bagan Grammar akan meneruskannya dengan Δ10 hingga berujung di angka ''[[58#Template|95 ke 96]]'' dengan mengambil pola 11xid: '''49 sd 59'''.
 
-===Modulasi===
+====Mekanisme====
 
 [[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
 
@@ -938,7 +937,7 @@ Pola ini akan identik dengan proses transcript dan translasi pada ''Sistem DNA''
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/91654838-6795e880-ead6-11ea-9b6a-87c6ef9443db.jpeg width=800>]]
 
-====Operasional====
+===Modulasi===
 
 Konsep yang akan kita lakukan untuk merealisasikan skema yang sudah diuraikan di atas adalah skema ''[[ProofReading|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#flexible]]''. Pada Sistem DNA ''[[Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#model]]'' berkaitan dengan ''[[Replikasi Genetik|https://github.com/chetabahana/chetabahana.github.io/wiki/Artifacts#konfigurasi]]''.
 
@@ -1068,7 +1067,7 @@ Scheme 139:
 
 Sampai tahap ini sistem sudah penuhi wadah '''tiga (3)''' sisi yaitu kubus 10x10x10 atau 1000 yang padanya terdapat angka prima berurut tersebar ke 29 blok dan 139 sel, maka total '''168'''.
 
-====Pengelolaan====
+====Operasional====
 
 Arahnya mundur dari id: '''102 ke 92''' sehingga didapat konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,156,<b>397</b>,112,<b>285</b>,157,102,166,314) dimana 285 jatuh di id: 96.
 
@@ -1151,6 +1150,14 @@ channel: 77-95 (19x)
 route: 96-113 (18x)
 tree: 1-19 (19x)
 ```
+
+Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
+
+; 24434 / 19 = 1286
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
+
+====Pengelolaan====
 
 Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript repository dari '''empat (4)''' angka yaitu (2,3,4,5) dimana sel ke-24 dari ''Skema-139'' adalah juga empat (4).
 
@@ -1235,13 +1242,7 @@ Semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada p
 
 [[Home#Finalisasi|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
 
-Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
-
-; 24434 / 19 = 1286
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
-
-Pola ini ada di ''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/0#pola]]'' via 3x6 dari '''18 polarisas''' angka dua (2) versus '''19 putaran''' tiga (3) hexagon dari ''18 ke 19'' yang bertumpu di '''5 vs 6''' titik dengan Δ polar tepat 2x(7,10) ke '''14 dan 20'''.
+<br>Pola ini ada di ''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/0#pola]]'' via 3x6 dari '''18 polarisas''' angka dua (2) versus '''19 putaran''' tiga (3) hexagon dari ''18 ke 19'' yang bertumpu di '''5 vs 6''' titik dengan Δ polar tepat 2x(7,10) ke '''14 dan 20'''.
 
 ; 20 x 10 = 200 = 16 x 6 + (10² + 14 - 10) = 96 + 114 - 10 = 96 + 104
 
