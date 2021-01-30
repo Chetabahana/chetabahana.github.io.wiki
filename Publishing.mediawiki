@@ -643,27 +643,6 @@ Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implement
 
 ===Delegasi===
 
-Pola yang diberlakukan pada bagan adalah karakter angka yang dibahas pada halaman ''[[panduan|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Metode]]'' yaitu angka ''[[12 via 57|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]'' sebagai basis ''[[13 via 58|https://github.com/chetabahana/chetabahana.github.io/wiki/Sequence]]'' dimana porosnya adalah ''[[28 ke 29|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping]]'':
-
-; 1 + 57 + 81 = 139
-
-```json
-id: 57
-
----+-----+-----
- 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
----+-----+-----
- 2 | 16  | 17   Δ1 ---------------»  80
----+-----+-----     } Δ3
-{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
----+-----+-----          } Δ 10
- 4 | 21  | 24   Δ3 ---------------»  82
----+-----+-----     } Δ7
- 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
----+-----+-----
-15 |
-```
-
 Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita bagi berdasarkan arah panah yang masuk ke partisi yang bersangkutan maka semuanya akan ada ''[[12#Pola|duabelas (12)]]'':
 
 ; [[Flowchart#Bentuk|Partisi-1]] (id: 79)
