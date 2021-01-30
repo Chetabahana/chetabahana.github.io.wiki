@@ -840,7 +840,27 @@ Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga beruju
 
 [[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
-<br>Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
+<br>Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|------------------------- Skema-12 ------------------------|
+|------------ 6¤ -------------|------------- 6¤ ------------|
+|--------------------------- 192 ---------------------------|
+|---- {23} ----|---- {49} ----|-- {29} -|--{30} --|-- 61 ---|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 |{13}| 17 | 19 | 17 |{12}| 11 | 19 | 18 | 43 | ∑id = {165}
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--- 12 --|------- {60} ------|---- {40} ----|-- 37 ---| 43 |
+|---------  5¤  ---------|---- {48} ----|----- {48} ---|{43}|
+|---------  5¤  ---------|------------ {96} -----------|{43}|
+|--------- {53} ---------|-------------- {139} -------------|
+|------- Skema-23 -------|------------- Skema-34 -----------|
+```
+
+Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
 
 [[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png width=700>|https://youtu.be/6rv5Z8EBXwY]]
 
@@ -1005,38 +1025,22 @@ Angka 72 ini persis jumlah enam (6) angka ''True Prime Pairs'' dimana dia akan d
 ; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
 
 ```json
-+-----+-----+-----+-----+
-|  1  |  2  |  3  |  4  | 4¤
-+-----+-----+-----+-----+
-|  5  |  6  |  7  |  8  | 4¤
-+-----+-----+-----+-----+
-|  9  | 10  | {2¤} (M dan F)
-+-----+-----+-----+      
-|{11} | 12  | 13  | {3¤} 
-+-----+-----+-----+-----+                                        
-| 14  | 15  | 16  | 17  | {4¤}
-+-----+-----+-----+-----+
-| 18  | 19  | 20  | 3¤
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-| 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  |{29} | 9¤ ∑id = {114}
-+-----+-----+-----+-----+-----+-----+-----+-----+-----+
-   1     1     1     1     1     1     1     1     1   
-```
-
-Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-|---------- 5¤ ----------|--------------- 7¤ ---------------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 | 13 | 17 | 19 | 17 | 12 | 11 | 19 | 18 |{43}| ∑id = {165}
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|--- 12 --|------- {60} ------|---- {40} ----|-- 37 ---| 43 |
-|---------- 53 ----------|------------ 96 -------------| 43 |
-|--------------------------- 192 ---------------------------|
-|--------------------------- 12¤ ---------------------------|
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ |  1  |  2  |  3  |  4  | 4¤                                             |
+-----+-----+-----+-----+-----+                                               1x
+ 17¨ |  5  |  6  |  7  |  8  | 4¤                                             |
+     +-----+-----+-----+-----+                                               ---
+ 12¨ | {9} |{10} |  2¤ (M dan F)                                            {2x}
+     +-----+-----+-----+                                                     ---
+ 11¨ | 11  | 12  |  13 |  3¤  <------ d(11) = d(17+12)= d(29)                3x
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ | 14  | 15  | 16  | 17  | 4¤                                            4x
+     +-----+-----+-----+-----+                                               ---
+ 18¨ | 18  | 19  | 20  | 3¤                                                   |
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 2x
+ 43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  | 29  | 9¤  ∑id = {114}  |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
+        1     1     1     1     1     1     1     1     1   
 ```
 
 Pada ''Bagan Flowchart'' dengan '''''[[57#Realisasi|id: 57]]''''' berlaku sebagai titik sentral di angka ''[[5#Pola|lima (5)]]'' berupa '''Uji Query''' yaitu ''[[59#Realisasi|Proses Proofreading]]'' yang dilakukan via ''[[7#Pola|tujuh (7)]]'' alur dari '''id: 30 sd 36'''.
