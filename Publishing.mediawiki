@@ -1145,10 +1145,29 @@ Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga beruju
 ```json
 id: 57 flowchart: 20-24 25-27 28-29 (10x)
 id: 58 sequence: 30-36 37-42 43-48 (19x)
-id: 59 grammar: 49-51 68-72 73-78 (14x)  <- io: {52-67} (16x)
-id: 60 channel: 79-83 84-88 89-96 (18x)
+id: 59 grammar: 49-51 68-72 73-78 (14x)  <- {52-67} (16x)
+id: 60 channel: {79-83} 84-88 89-96 (18x)
 id: 61 route: 97-99 100-102 103-114 (18x)
 id: 62 tree: 1-7 8-13 14-19 (19x)
+```
+
+Disini 5xid: '''79 sd 83''' akan dialokasikan ke '''id: 57''' sebagai sehingga total objek di awal pemetaan akan berjumlah 15 yang mewakili 5 partisi vs 10 bilangan prima sd 29.
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
+---+-----+-----
+ 2 | 16  | 17   Δ1 ---------------»  80
+---+-----+-----     } Δ3
+{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3 ---------------»  82
+---+-----+-----     } Δ7
+ 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
+---+-----+-----
+15 |
 ```
 
 Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
