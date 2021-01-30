@@ -130,6 +130,8 @@ Sesuai dengan karakternya sebagai [[diagram syntax|https://en.wikipedia.org/wiki
 
 [[Organisasi|<img src=https://user-images.githubusercontent.com/36441664/72322282-92af0180-36d8-11ea-8feb-76e06026a401.png width=700>]]
 
+Secara singkat skema yang dijalankan pada project ini adalah mengkonversi setiap proses yang diuraikan di atas menjadi siklus angka² dalam gerak dan warna.
+
 [[<img src=https://user-images.githubusercontent.com/36441664/72426022-85b70e80-37bb-11ea-806c-7d1730658ead.gif>|https://github.com/chetabahana/chetabahana.github.io/wiki/Tree#Interaksi]]
 
 Berikutnya kita setel otomatisasi update via ''[[GitHub Actions]]'' antara wiki, repo, dan situs. Hasilnya kita visualisasi guna mengecek sinkronisasi dari formasi angka² yang kita terapkan.
@@ -146,11 +148,11 @@ Mungkin Anda bertanya gimana cara kerjanya. Detilnya sangat panjang jika kita ba
 
 ===Object===
 
-Pengoperasiannya kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriented Programming)|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]''.
+Bentuk gerak dan warna ini akan mewakili proses yang terjadi pada setiap repository yang terkait. Ini dilakukan via [[Mapping#Arsitektur|Metoda OOP]]. Detilnya bisa disimak pada ''[[Bagan]]'' dan ''[[Diagram]]''.
 
 [[https://user-images.githubusercontent.com/36441664/71579452-2f956a80-2b2f-11ea-9b02-f86b92a4af1a.png]]
 
-Disini saya ambil metoda pembagian secara bertingkat yang terdiri dari enam (6) tahap:
+Pengoperasiannya kita lakukan dengan mengadopsi ''[[Metoda OOP (Object Oriented Programming)|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/]]''.Disini saya ambil metoda pembagian secara bertingkat yang terdiri dari enam (6) tahap:
 
 [[<img src=https://user-images.githubusercontent.com/36441664/69957702-c0c7f000-1535-11ea-9472-12725801ae67.png width=700>|https://www.google.com/search?q=object+oriented+programming&tbm=isch]]  
 
