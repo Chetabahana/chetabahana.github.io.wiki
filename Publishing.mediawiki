@@ -543,10 +543,6 @@ Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua 
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/85205814-e4268100-b347-11ea-96d3-630f169429f7.gif>]]
 
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
-
 ====Pewarisan====
 
 Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
@@ -835,11 +831,16 @@ Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan da
 
 Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari format (6,12,18) ke (7,13,19).
 
-; 165 = d(1+65) = d(66)
+```json
+flowchart: 20-29 (10x)
+sequence:30-36 37-48 (19x)
+grammar: 49-51 69-71 72-76 (29x)
+channel: 77-95 (19x)
+route: 96-113 (18x)
+tree: 1-19 (19x)
+```
 
-[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
-
-<br>Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
 
 ```json
 True Prime Pairs:
@@ -861,9 +862,11 @@ True Prime Pairs:
 
 Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
 
-[[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png width=700>|https://youtu.be/6rv5Z8EBXwY]]
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
 
-Berikut kita bahas detil dari skema ini.
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
+
+Berikutnya akan kita bahas lebih detil lagi tentang konfigurasi dari skema ini.
 
 ==Integrasi==
 
@@ -937,7 +940,9 @@ id: 6
      139               286              
 ```
 
-Pola ini ada di ''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/0#pola]]'' via 3x6 dari '''18 polarisas''' angka dua (2) versus '''19 putaran''' tiga (3) hexagon dari ''18 ke 19'' yabg bertumpu di '''5 vs 6''' titik dengan Δ polar tepat 2x(7,10) ke '''14 dan 20'''.
+[[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png width=700>|https://youtu.be/6rv5Z8EBXwY]]
+
+Pola ini ada di ''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/0#pola]]'' via 3x6 dari '''18 polarisas''' angka dua (2) versus '''19 putaran''' tiga (3) hexagon dari ''18 ke 19'' yang bertumpu di '''5 vs 6''' titik dengan Δ polar tepat 2x(7,10) ke '''14 dan 20'''.
 
 ; 20 x 10 = 200 = 16 x 6 + (10² + 14 - 10) = 96 + 114 - 10 = 96 + 104
 
@@ -1316,7 +1321,15 @@ Scheme 13:9
 (9)110-139:{30}=5x6 <--x-- (129/17-139/27)
             --
            {43}
+```
 
+Perhatikan bahwa format ini berawal dari proses pasangan prima pertama (5,7) yang dibawa oleh (6,6) ke selisih antara '''18 dan 43''' yaitu 25.
+
+; 165 = d(1+65) = d(66)
+
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+```json
 True Prime Vektors ζ(s):
 (2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
