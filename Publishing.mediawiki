@@ -294,6 +294,7 @@ Jika garis singgung ditarik ke deltoid di beberapa titik, P , dan titik-titik di
 Jika garis singgung deltoid ditarik pada titik A dan B , mereka akan tegak lurus, dan mereka akan berpotongan pada titik di dalam deltoid yaitu rotasi 180 ° dari titik P tentang pusat lingkaran tetap.
 
 ====Orientasi====
+==Metode==
 
 Cari sana-sini akhirnya saya temukan kesimpulan bahwasanya skema dari pasangan angka² ini mengarah ke bentuk komposisi dari hexagon.
 
@@ -372,7 +373,7 @@ Compositions
 
 Seperti yang Anda lihat pada tabulasi di atas ini maka fenomena dari angka dasar 114 sekali lagi tampil dimana dia jatuh di angka enam (6) tepat pada putaran ujung yaitu yang ke-19.
 
-==Metode==
+===Properti===
 
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
 
@@ -415,19 +416,6 @@ Permutation:
 10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
 ```
 
-Skema ini dilakukan via [[0#Theory|formasi 1729]]. Ini dimulai dari komposisi angka dua (2) yang melibatkan semua angka² yang tidak masuk tabulasi vektor. Detilnya diulas di ''[[Publishing|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]''
-
-```json
-  #1  |------ {5®} -------|------------ {7®} ------------|
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 1
-------+---+---+---+---+---+---+---+---+---+----+----+----+
-```
-
-Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' maka dalam projek ini objek utamanya adalah '''duabelas (12) repository''' (lihat daftarnya di sidebar bagian atas).
-
-; 12 + 24 + 36 = 36 + 36 = 2 x 6² = 72
-
 Pola yang diberlakukan pada bagan adalah karakter angka yang dibahas pada halaman ''[[panduan|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Metode]]'' yaitu angka ''[[12 via 57|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]'' sebagai basis ''[[13 via 58|https://github.com/chetabahana/chetabahana.github.io/wiki/Sequence]]'' dimana porosnya adalah ''[[28 ke 29|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping]]'':
 
 ; 1 + 57 + 81 = 139
@@ -449,9 +437,29 @@ id: 57
 15 |
 ```
 
+Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita bagi berdasarkan arah panah yang masuk ke partisi yang bersangkutan maka semuanya akan ada ''[[12#Pola|duabelas (12)]]'':
+
+; [[Flowchart#Bentuk|Partisi-1]] (id: 79)
+# Proses '''[[Flowchart#Similar|1 ke 2]]''': Insert '''15''' titik angka ''1 sd 12'' dan ''13,17,29'' via format (1,2,3) dan (4,2)
+; [[Flowchart#Logics|Partisi-2]] (id: 80): 
+# Proses '''[[Flowchart#Layout|2 ke 3]]''': Invers Vektor 27:16 ke 14 Vektor sehingga total 15+14=29
+# Proses '''[[Flowchart#Typical|4 ke 3]]''': Invers Vektor 17:11 ke 27:16 sehingga delta 16-11='''5'''
+; [[Flowchart#Struktur|Partisi-3]] (id: 81):
+# Proses '''[[Flowchart#Sinergi|3 ke 5]]''': Duplikasi Blok '''18''' ke (21,22,23,24) via 15.
+# Proses '''[[Flowchart#Matriks|5 ke 4]]''': Duplikasi Blok '''19''' ke (25,26) via 16.
+# Proses '''[[Flowchart#Internal|6 ke 4]]''': Duplikasi Blok '''20''' ke (27,28,29) via 17.
+; [[Flowchart#Interaksi|Partisi-4]] (id:82):
+# Proses '''[[Flowchart#Kategori|5 ke 7]]''': Duplikasi Blok '''21''' ke (30,31)
+# Proses '''[[Flowchart#Delegasi|7 ke 8]]''': Duplikasi Blok '''22''' ke (32,33)
+# Proses '''[[Flowchart#Interface|8 ke 6]]''': Duplikasi Blok '''23''' ke (34,35)
+# Proses '''[[Flowchart#Formulasi|6 ke 7]]''': Duplikasi Blok '''24''' ke (36,37,38)
+; [[Flowchart#Eksternal|Partisi-5]] (id:83):
+# Proses '''[[Flowchart#Parameter|8 ke 9]]''': Translokasi 12 Vektor ke (39,40,41,42,43) via '''(25,26)'''
+# Proses '''[[Flowchart#Identifikasi|9 ke 10]]''': Translokasi 17 Blok ke (44,45,46,47,48,49,50) via '''(27,29)'''
+
 Poros ini diambil dari skema palindrome '''[[18#Pola|18 ke 81]]'''. Dimana jumlahnya dengan angka batas yaitu ''19 dan 81'' ini tepat di angka 100. Sehingga 114 ditansformasi ke angka 14.
 
-[[81#Pola|<img src=https://user-images.githubusercontent.com/36441664/75865734-93415a00-5e36-11ea-820e-5e8283f9bb9a.png width=600>]]
+<br>[[81#Pola|<img src=https://user-images.githubusercontent.com/36441664/75865734-93415a00-5e36-11ea-820e-5e8283f9bb9a.png width=600>]]
 
 Maka seperti yang Anda lihat pola ''[[57#Pola|id: 57]]'' mengambil pijakan ke ''[[81#Pola|id: 81]]'' di angka '''10 dan 14''' dimana selisihnya adalah Δ4 sehingga titik awal pada basis sepuluh (10) jatuh di angka enam (6).
 
@@ -471,8 +479,6 @@ Maka seperti yang Anda lihat pola ''[[57#Pola|id: 57]]'' mengambil pijakan ke ''
 ```
 
 Disini angka 114 akan dibawa ke prima ke-114 yaitu gabungan angka ''6 dan 19'' ke angka '''''619''''' dari pasangan prima ''(5,7)'' ke ''(11,13)'' via ''(17,19)'' yang tak lain adalah formasi [[Publishing#Prinsip|True Prime Pairs]].
-
-; 24434 / 19 = 1286
 
 ```json
 id: 6
@@ -498,178 +504,15 @@ id: 6
      139               286              
 ```
 
-Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
-
-Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[68 dan 86|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''' dimana '''22''' selisihnya akan menjadi basis dari siklus 25 ke 43 dan 43 ke 71 sampai ke angka 114.
-
-===Properti===
-
-Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk dapat dipakai memetakan adalah bentuk [[tetraktis|https://id.m.wikipedia.org/wiki/Tetraktis]]:
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/83331773-59abae00-a2c2-11ea-94e5-ae9035e4f2ff.jpg width=500>]]
-
-```
-6³ = 216
-216 = 21 & 6
-21 = 7 + 8 + 6 = d(786)
-216 = 180 + 36 = (36 x 5) + 36 = d(9)
-```
-
-[[<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=600>]]
-
-Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² kita akan fokus ke hexagon yang mendukung tentang ''[[Package#Artifacts|distribusi bilangan]]'' prima saja seperti ini:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/92107050-5c60f680-ee0f-11ea-96bc-204c4fb57ad8.jpg width=700>|https://github.com/chetabahana/store/wiki]]
-
-Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua cabang yang ada. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari hasil query.  
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=800>]]
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74975519-c27cc200-5459-11ea-882e-bf2fcb2ea10b.png>]]
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>]]
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/85205814-e4268100-b347-11ea-96d3-630f169429f7.gif>]]
-
-====Komposisi====
-
-Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
-
-[[Program#pattern|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
-
-Konsekuensinya akan terjadi secara berulang terhadap angka ''[[27|duapuluh tujuh (27)]]'' via karakter dari pasangan  ''[[1#konsep|{11:9,13:7}]]'' atau index ''[[1#pola|{11:7,13:9}]]'' pada pola dari ''[[29#manuscript|formasi-29]]''.
-
-; 1+2+4+8+7+5 = 27 = 3³ = 6:6:6 = 18
-
-Semua ini berlaku modulus '''''[[30|tigapuluh (30)]]''''' dengan batas akhir angka ''[[29|duapuluh sembilan (29)]]'' sebagai bilangan prima terakhir dimana sistem akan kembali via akar digital ''[[11|sebelas (11)]]'' ke angka dasarnya yaitu ''[[2|dua (2)]]'' yang merepresentasikan pasangan bilangan prima awal. 
-
-<br>[[Program#realisasi|<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=550>]]
-
-Dengan demikian angka kunci dari formasi ini ada pada ''[[2|dua (2)]]'' angka yaitu ''[[1|satu (1)]]'' dan ''[[7|tujuh (7)]]'' yang berujung di angka ''[[29|duapuluh sembilan (29)]]'' dengan angka dasar sama dengan dua. Jika digabung akan muncul angka ''1729'' sebagai formasi sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]''.
-
-Ini ada hubungannya dengan angka 618..
-
-[[https://user-images.githubusercontent.com/36441664/92307915-e356d000-efc3-11ea-991f-eb58b009b852.jpg]]
-
-Prinsipnya semua ini adalah tentang angka 114.
-
-; 618 + 1 = 619 = 114th prime.. 
-
-[[Home#Prinsip|<img src=https://user-images.githubusercontent.com/36441664/92307894-cc17e280-efc3-11ea-956c-9071e7c35bbd.jpg>]]
-
-<br>Karena itu kita tidak akan pakai fenomena ini seterusnya, melainkan kita terminasi di suatu titik dimana dia akan kembali ke posisi natural. 
-
-[[89#Pola|<img src=https://user-images.githubusercontent.com/36441664/92307918-e487fd00-efc3-11ea-910b-17da1aa212cb.jpg width=400>]]
-
-Akhirnya ketemu. Ternyata baliknya di angka 89.<br>
-Disini Anda bisa lihat berapapun besar angka Fibonaci nya maka dia akan balik di angka 77.
-
-; 89 - 12 = 77
-
-[[89#Pola|<img src=https://user-images.githubusercontent.com/36441664/92307914-e2be3980-efc3-11ea-9ac4-4ef4d96765bf.png width=300>]]
-
-Jadi kita terminasi di angka ''[[77#Pola|tujuhpuluh tujuh (77)]]'' ini.<br>
-Selebihnya kita kembalikan ke formasi dasarnya
-
-<br>[[16#Pola|<img src=https://user-images.githubusercontent.com/36441664/74461885-cc368080-4ec1-11ea-814a-42acbfed8d09.png width=200>]]
-
-Ini adalah ''29 ke 92'' dari ''[[2#Manuscript|tabulasi vektor]]'' via transformasi ''34 ke 43 dan 89 ke 98'' merupakan skema hexagon dari komposisi angka '''satu (1) dan enam (6)''' ke objek dari ''[[16#Pola|angka 16]]'' berikut ini:
-
-====Pewarisan====
-
-Peran ini bisa dilakukan karena angka 16 memiliki akar digital '''''tujuh (7)''''' yang prosesnya diawali dari angka 21 yaitu perkalian '''3 dan 7''' sekaligus jumlah angka '''1 sd 6'''.
-
-; 1 + 2 + 3 + 4 + 5 + 6 = 21 = mirror 12
-
-```json
-id: 16
-
----+-----+-----
- 1 | 1   |{21}
----+-----+-----
- 2 |{22} |{34}
----+-----+-----
- 3 |{35} |{89}
----+-----+-----
- 4 | 90  |{119}
----+-----+-----
- 5 | 120 | 124
----+-----+-----
- 6 |{125}|{128}
----+-----+-----
-```
-
-Format ini akan mengambil input via 12 repository utama di ''[[13#Pola|id: 13]]'' kemudian sesuai angka Golden Ratio 1,618 x 1000 yaitu '''1618''' maka kita bawa '''16 ke 18''' berlanjut sampai 77.
-
-[[139#Shape|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
-
-Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita silang ke 29 di '''[[50 ke 10|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''', maka jika kita hitung mulai angka 1 di 30 sd 9 di 38, lanjut '''10 di 17''', 11 di 27, dan 12 di 51 akan berujung '''''[[1#Skema|29 di 68]]'''''.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/91654835-65cc2500-ead6-11ea-9d82-649c199d749b.jpeg>]]
-
-Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''. Silang ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' ini menjadi signifikan karena pada [[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] angka '''''50 dan 68''''' ada di kotak yang sama. 
-
-[[2#Node|<img src=https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png>]]
-
-```json
-13, 16
-18, 21, 23
-25, 28, 30, 32, 34, 36, 38, 40,
-42, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
-```
-
-```json
-#8  |------- 5® --------|------------ 7® --------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
-------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ | Δ             |                      Δ  |   Δ
-       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
-          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
-          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
-         {98}                                       |  └── 110 - 123 (14x)» 70
-```
-
-[[https://user-images.githubusercontent.com/36441664/92107033-59660600-ee0f-11ea-8422-21a516b65c26.jpg]]
-
-Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implementasi|Project Map]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek.
-
-===Delegasi===
-
-Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita bagi berdasarkan arah panah yang masuk ke partisi yang bersangkutan maka semuanya akan ada ''[[12#Pola|duabelas (12)]]'':
-
-; [[Flowchart#Bentuk|Partisi-1]] (id: 79)
-# Proses '''[[Flowchart#Similar|1 ke 2]]''': Insert '''15''' titik angka ''1 sd 12'' dan ''13,17,29'' via format (1,2,3) dan (4,2)
-; [[Flowchart#Logics|Partisi-2]] (id: 80): 
-# Proses '''[[Flowchart#Layout|2 ke 3]]''': Invers Vektor 27:16 ke 14 Vektor sehingga total 15+14=29
-# Proses '''[[Flowchart#Typical|4 ke 3]]''': Invers Vektor 17:11 ke 27:16 sehingga delta 16-11='''5'''
-; [[Flowchart#Struktur|Partisi-3]] (id: 81):
-# Proses '''[[Flowchart#Sinergi|3 ke 5]]''': Duplikasi Blok '''18''' ke (21,22,23,24) via 15.
-# Proses '''[[Flowchart#Matriks|5 ke 4]]''': Duplikasi Blok '''19''' ke (25,26) via 16.
-# Proses '''[[Flowchart#Internal|6 ke 4]]''': Duplikasi Blok '''20''' ke (27,28,29) via 17.
-; [[Flowchart#Interaksi|Partisi-4]] (id:82):
-# Proses '''[[Flowchart#Kategori|5 ke 7]]''': Duplikasi Blok '''21''' ke (30,31)
-# Proses '''[[Flowchart#Delegasi|7 ke 8]]''': Duplikasi Blok '''22''' ke (32,33)
-# Proses '''[[Flowchart#Interface|8 ke 6]]''': Duplikasi Blok '''23''' ke (34,35)
-# Proses '''[[Flowchart#Formulasi|6 ke 7]]''': Duplikasi Blok '''24''' ke (36,37,38)
-; [[Flowchart#Eksternal|Partisi-5]] (id:83):
-# Proses '''[[Flowchart#Parameter|8 ke 9]]''': Translokasi 12 Vektor ke (39,40,41,42,43) via '''(25,26)'''
-# Proses '''[[Flowchart#Identifikasi|9 ke 10]]''': Translokasi 17 Blok ke (44,45,46,47,48,49,50) via '''(27,29)'''
-
 Korelasi ke bagan secara vertikal terbagi ''[[lima (5)|https://github.com/chetabahana/chetabahana.github.io/wiki/5#Pola]]'' dimana angka '''empat (4)''' ada di partisi '''ketiga (3)''' berlaku sebagai poros horizontal dari proses via formasi angka ''[[tujuh (7)|https://github.com/chetabahana/chetabahana.github.io/wiki/7#Pola]]'' dimana 5+7 = 4x3 = 12.
 
 <br>[[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/flowchart/wiki#system]]
 
-Formasi 10 objek versus 12 alur ini menjadi format '''(1,2,3)''' dan '''(4,2)''' pada flowchart. Detilnya bisa disimak halaman panduan pada ''[[repository terkait|https://github.com/chetabahana/flowchart/wiki#model]]'', berikut saya uraikan peran dari format ini.
+Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[68 dan 86|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''' dimana '''22''' selisihnya akan menjadi basis dari siklus 25 ke 43 dan 43 ke 71 sampai ke angka 114.
 
-====Antarmuka====
+====Komposisi====
+
+Formasi 10 objek versus 12 alur ini menjadi format '''(1,2,3)''' dan '''(4,2)''' pada flowchart. Detilnya bisa disimak halaman panduan pada ''[[repository terkait|https://github.com/chetabahana/flowchart/wiki#model]]'', berikut saya uraikan peran dari format ini.
 
 ; 12x - 5x = 7x
 
@@ -722,7 +565,7 @@ Yang paling mungkin adalah posisi angka lima (5) harus berada '''di tengah'''. Y
 Nah mereka inilah yang berperan membentuk '''format 111+3'''.<br>
 Berikut kita bahas lebih detil kolaborasinya.
 
-====Mekanisme====
+====Pewarisan====
 
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
@@ -833,173 +676,82 @@ Pada projek ini kita gunakan ''[[Bagan Sequence|https://github.com/chetabahana/s
 
 Diagram ini merupakan perangkat yang dapat digunakan untuk menterjemahkan angka² kedalam bentuk dan warna. Padanya kita alokasikan 157 ke ''1+57'' atau '''''[[id: 58|https://github.com/chetabahana/chetabahana.github.io/wiki/58#pola]]''''' sebagai kelanjutan ''[[id: 57|https://github.com/chetabahana/chetabahana.github.io/wiki/57#pola]]''.
 
-==Integrasi==
+===Delegasi===
 
-Arahnya mundur dari id: '''102 ke 92''' sehingga didapat konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,156,<b>397</b>,112,<b>285</b>,157,102,166,314) dimana 285 jatuh di id: 96.
+Dari sekian banyak bentuk geometri maka satu²nya bentuk yang saya temukan untuk dapat dipakai memetakan adalah bentuk [[tetraktis|https://id.m.wikipedia.org/wiki/Tetraktis]]:
 
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114 = 43 +71
+[[#|<img src=https://user-images.githubusercontent.com/36441664/83331773-59abae00-a2c2-11ea-94e5-ae9035e4f2ff.jpg width=500>]]
 
-```json
-id: 96
-
- i | q   | r  | o  |   primes
-===+=====+====+====+=====+=====
- 1 | 1   | 5  | 20 |  76 |  76
----+-----+----+----+-----+-----
- 2 | 6   | 8  | 11 |  11 |  87
----+-----+----+----+-----+-----
- 3 | 9   | 14 | 23 | 116 | 203
----+-----+----+----+-----+-----
- 4 | 15  | 18 | 13 |  62 | 265
----+-----+----+----+-----+-----
- 5 | 19  | 19 |  5 |  20 | 285
-===+=====+====+====+=====+=====
-15 | 50  | 64 | 72 | 285 | 285
-
-Permutations:
-5 = 1 + 4
-15 = 9 + 6
-19 = 5 + 14
-72 = 4 x 18
-114 = 72 + 42
-285 = 15 x 19
-47 = 15th prime
+```
+6³ = 216
+216 = 21 & 6
+21 = 7 + 8 + 6 = d(786)
+216 = 180 + 36 = (36 x 5) + 36 = d(9)
 ```
 
-Angka ''112 ke 114'' diapit oleh '''285 dan 397''' yaitu objek id: ''96 dan 98'' yang berlaku sebagai format transkrip dan translasi Skema-12  dari '''139 ke 286''' pada proses ''156 ke 157''.
+[[<img src=https://user-images.githubusercontent.com/36441664/85205999-34521300-b349-11ea-98b5-b4b04681f050.jpg width=600>]]
 
-```json
-id: 98
+Bahasan soal ''hexagon'' merupakan topik yang sangat luas, ragamnya bermacam² kita akan fokus ke hexagon yang mendukung tentang ''[[Package#Artifacts|distribusi bilangan]]'' prima saja seperti ini:
 
- i | q   | r  | o  |   primes
-===+=====+====+====+=====+=====
- 1 | 31  | 12 | 12 |  55 | 55
----+-----+----+----+-----+-----
- 2 | 32  |  6 | 18 |  24 | 79
----+-----+----+----+-----+-----
- 3 | 33  |  3 | 21 |  11 | 90
----+-----+----+----+-----+-----
- 4 | 34  | 11 | 32 |  44 | 134
----+-----+----+----+-----+-----
- 5 | 35  | 16 | 48 |  78 | 212
----+-----+----+----+-----+-----
- 6 | 36  | 16 | 64 |  64 | 276
----+-----+----+----+-----+-----
- 7 | 37  |  9 | 73 |  41 | 317
----+-----+----+----+-----+-----
- 8 | 38  | 21 | 94 |  80 | 397
-===+=====+====+====+=====+=====
-36 | 39  | 94 | 94 | 397 | 397
-```
+[[<img src=https://user-images.githubusercontent.com/36441664/92107050-5c60f680-ee0f-11ea-96bc-204c4fb57ad8.jpg width=700>|https://github.com/chetabahana/store/wiki]]
 
-Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan dalam '''[[19#pola|19]]''' tahapan ke '''id: 114''' sebagai proyeksi '''6 ke 7''' dari ''Skema 3,6,9'' tepatnya di id: ''99 ke 93'' dengan skema utama '''156 ke 165''':
+Dalam rangka merangkum proses dengan arah di atas ini maka kita kumpulkan semua cabang yang ada. Pola dari hasil difokuskan untuk tetap mengacu ke pola dari hasil query.  
 
-; Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
+[[#|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=800>]]
 
-[[#|<img src=https://user-images.githubusercontent.com/36441664/90983348-9d4b4680-e597-11ea-97a5-039b05e1c70e.png width=300>]]
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74975519-c27cc200-5459-11ea-882e-bf2fcb2ea10b.png>]]
 
-<br>Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada ''Bagan Sequence'' dimana '''156 ke 165''' adalah titik sentral palindrom terhadap enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png>]]
 
-; 6 & 7 = 67 = 19th prime
+[[#|<img src=https://user-images.githubusercontent.com/36441664/85205814-e4268100-b347-11ea-96d3-630f169429f7.gif>]]
 
-[[<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png width=700>|https://github.com/chetabahana/core/wiki/%23#theory]]
+====Antarmuka====
 
-Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari id: '''[[Publishing#Antarmuka|52 sd 58]]''' via format (6,12,18) ke (7,13,19).
+Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
 
-; 10 + (19 + 11) + (18 + 19 + 18 + 19) = 10 + 30 + 74 = 114
+[[Program#pattern|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
 
-```json
-flowchart: 20-29 (10x)
-sequence:30-36 37-48 (19x)
-grammar: 49-51 69-71 72-76 (11x)  <- io: {52-68} (18x)
-channel: 77-95 (19x)
-route: 96-113 (18x)
-tree: 1-19 (19x)
-```
+Konsekuensinya akan terjadi secara berulang terhadap angka ''[[27|duapuluh tujuh (27)]]'' via karakter dari pasangan  ''[[1#konsep|{11:9,13:7}]]'' atau index ''[[1#pola|{11:7,13:9}]]'' pada pola dari ''[[29#manuscript|formasi-29]]''.
 
-Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript repository dari '''empat (4)''' angka yaitu (2,3,4,5) dimana sel ke-24 dari ''Skema-139'' adalah juga empat (4).
+; 1+2+4+8+7+5 = 27 = 3³ = 6:6:6 = 18
 
-; 1 + 2 + 3 + 4 = 10 = 6 + 4
+Semua ini berlaku modulus '''''[[30|tigapuluh (30)]]''''' dengan batas akhir angka ''[[29|duapuluh sembilan (29)]]'' sebagai bilangan prima terakhir dimana sistem akan kembali via akar digital ''[[11|sebelas (11)]]'' ke angka dasarnya yaitu ''[[2|dua (2)]]'' yang merepresentasikan pasangan bilangan prima awal. 
 
-```json
-            0   1   2   3  {4}  5   6   7    8   9   {10}
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-```
+<br>[[Program#realisasi|<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=550>]]
 
-Karena Repository ''Core'' ini disetel di angka enam (6) maka pada putaran awal akan mewakili 12 repository via pasangan prima '''5 dan 7''' ke angka ''tujuhpuluh dua (72)''.
+Dengan demikian angka kunci dari formasi ini ada pada ''[[2|dua (2)]]'' angka yaitu ''[[1|satu (1)]]'' dan ''[[7|tujuh (7)]]'' yang berujung di angka ''[[29|duapuluh sembilan (29)]]'' dengan angka dasar sama dengan dua. Jika digabung akan muncul angka ''1729'' sebagai formasi sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]''.
 
-; 5x6 + 7x6 = 30 + 42 = 72
+Ini ada hubungannya dengan angka 618..
 
-```json
-  #1  |------ {5®} -------|------------ {7®} ------------|
-------+---+---+---+---+---+---+---+---+---+----+----+----+
- repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 73
-------+---+---+---+---+---+---+---+---+---+----+----+----+
-        6   6   6   6   6 | 6   6   6   6    6    6    6   
-```
+[[https://user-images.githubusercontent.com/36441664/92307915-e356d000-efc3-11ea-991f-eb58b009b852.jpg]]
 
-Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+Prinsipnya semua ini adalah tentang angka 114.
 
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
+; 618 + 1 = 619 = 114th prime.. 
 
-|------------------------- Skema-12 ------------------------|
-|------------ 6¤ -------------|------------- 6¤ ------------|
-|--------------------------- 192 ---------------------------|
-|---- {23} ----|---- {49} ----|-- {29} -|--{30} --|-- 61 ---|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 |{13}| 17 | 19 | 17 |{12}| 11 | 19 | 18 | 43 | ∑id = {165}
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|--- 12 --|------- {60} ------|---- {40} ----|-- 37 ---| 43 |
-|---------  5¤  ---------|---- {48} ----|----- {48} ---|{43}|
-|---------  5¤  ---------|------------ {96} -----------|{43}|
-|--------- {53} ---------|-------------- {139} -------------|
-|------- Skema-23 -------|------------- Skema-34 -----------|
-```
+[[Home#Prinsip|<img src=https://user-images.githubusercontent.com/36441664/92307894-cc17e280-efc3-11ea-956c-9071e7c35bbd.jpg>]]
 
-Angka 72 ini persis jumlah enam (6) angka ''True Prime Pairs'' dimana dia akan dialokasikan di satu unit dengan ''[[73#Pola|id: 73]]'' yang akan mengantar prime-10 atau '''29 ke 10''' via (18,19,20) vise versa.
+<br>Karena itu kita tidak akan pakai fenomena ini seterusnya, melainkan kita terminasi di suatu titik dimana dia akan kembali ke posisi natural. 
 
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+[[89#Pola|<img src=https://user-images.githubusercontent.com/36441664/92307918-e487fd00-efc3-11ea-910b-17da1aa212cb.jpg width=400>]]
 
-```json
------+-----+-----+-----+-----+                                               ---
- 19¨ |  1  |  2  |  3  |  4  | 4¤                                             |
------+-----+-----+-----+-----+                                               1x
- 17¨ |  5  |  6  |  7  |  8  | 4¤                                             |
-     +-----+-----+-----+-----+                                               ---
- 12¨ |  9  |{10} |  2¤ (M dan F)                                            {2x}
-     +-----+-----+-----+                                                     ---
- 11¨ | 11  | 12  |  13 |  3¤  <------ d(11) = d(17+12)= d(29)                3x
------+-----+-----+-----+-----+                                               ---
- 19¨ | 14  | 15  | 16  | 17  | 4¤                                            4x
-     +-----+-----+-----+-----+                                               ---
- 18¨ | {18}| {19}|{20} | 3¤                                                   |
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 2x
- 43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  |{29} | 9¤  ∑id = {114}  |
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
-        1     1     1     1     1     1     1     1     1   
-```
+Akhirnya ketemu. Ternyata baliknya di angka 89.<br>
+Disini Anda bisa lihat berapapun besar angka Fibonaci nya maka dia akan balik di angka 77.
 
-Semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada pusaran '''37 dan 61''' yang memiliki selisih sama yaitu ''[[12#Pola|duabelas (12)]]'' via basis 2x6 (lihat simbol M dan F pada tabulasi).
+; 89 - 12 = 77
 
-; 37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)
+[[89#Pola|<img src=https://user-images.githubusercontent.com/36441664/92307914-e2be3980-efc3-11ea-9ac4-4ef4d96765bf.png width=300>]]
 
-[[Home#Finalisasi|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
+Jadi kita terminasi di angka ''[[77#Pola|tujuhpuluh tujuh (77)]]'' ini.<br>
+Selebihnya kita kembalikan ke formasi dasarnya
 
-Pola ini ada di ''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/0#pola]]'' via 3x6 dari '''18 polarisas''' angka dua (2) versus '''19 putaran''' tiga (3) hexagon dari ''18 ke 19'' yang bertumpu di '''5 vs 6''' titik dengan Δ polar tepat 2x(7,10) ke '''14 dan 20'''.
+<br>[[16#Pola|<img src=https://user-images.githubusercontent.com/36441664/74461885-cc368080-4ec1-11ea-814a-42acbfed8d09.png width=200>]]
 
-; 20 x 10 = 200 = 16 x 6 + (10² + 14 - 10) = 96 + 114 - 10 = 96 + 104
+Ini adalah ''29 ke 92'' dari ''[[2#Manuscript|tabulasi vektor]]'' via transformasi ''34 ke 43 dan 89 ke 98'' merupakan skema hexagon dari komposisi angka '''satu (1) dan enam (6)''' ke objek dari ''[[16#Pola|angka 16]]'' berikut ini:
 
-[[<img src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>|https://github.com/chetabahana/trace/wiki/0#pola]]
+====Mekanisme====
 
-<br>Berikutnya akan kita bahas lebih detil lagi tentang konfigurasi dari skema ini.
-
-===Modulasi===
-
-Formasi dari ''[[6#Pola|id: 6]]'' saya alokasikan di repository yang saya beri nama '''''[[Core|https://github.com/chetabahana/core]]''''' dimana seperti sudah dibahas, algoritmanya diatur dalam format '''[[Publishing#Delegasi|1 dan 6]]''' via ''[[16#Pola|id: 16]]''.
+Peran ini bisa dilakukan karena angka 16 memiliki akar digital '''''tujuh (7)''''' yang prosesnya diawali dari angka 21 yaitu perkalian '''3 dan 7''' sekaligus jumlah angka '''1 sd 6'''.
 
 ; 1 + 2 + 3 + 4 + 5 + 6 = 21 = mirror 12
 
@@ -1020,6 +772,50 @@ id: 16
  6 |{125}|{128}
 ---+-----+-----
 ```
+
+Format ini akan mengambil input via 12 repository utama di ''[[13#Pola|id: 13]]'' kemudian sesuai angka Golden Ratio 1,618 x 1000 yaitu '''1618''' maka kita bawa '''16 ke 18''' berlanjut sampai 77.
+
+[[139#Shape|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
+
+Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita silang ke 29 di '''[[50 ke 10|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''', maka jika kita hitung mulai angka 1 di 30 sd 9 di 38, lanjut '''10 di 17''', 11 di 27, dan 12 di 51 akan berujung '''''[[1#Skema|29 di 68]]'''''.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/91654835-65cc2500-ead6-11ea-9d82-649c199d749b.jpeg>]]
+
+Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''. Silang ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' ini menjadi signifikan karena pada [[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] angka '''''50 dan 68''''' ada di kotak yang sama. 
+
+[[2#Node|<img src=https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png>]]
+
+```json
+13, 16
+18, 21, 23
+25, 28, 30, 32, 34, 36, 38, 40,
+42, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
+```
+
+```json
+#8  |------- 5® --------|------------ 7® --------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
+------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ | Δ             |                      Δ  |   Δ
+       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
+          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
+          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
+         {98}                                       |  └── 110 - 123 (14x)» 70
+```
+
+[[https://user-images.githubusercontent.com/36441664/92107033-59660600-ee0f-11ea-8422-21a516b65c26.jpg]]
+
+Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implementasi|Project Map]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek.
+
+==Integrasi==
+
+Formasi dari ''[[6#Pola|id: 6]]'' saya alokasikan di repository yang saya beri nama '''''[[Core|https://github.com/chetabahana/core]]''''' dimana seperti sudah dibahas, algoritmanya diatur dalam format '''[[Publishing#Delegasi|1 dan 6]]''' via ''[[16#Pola|id: 16]]''.
 
 Prinsipnya [[Publishing#Penampilan|Skema 16]] ini menuju ''[[Skema#Operasional|Objek 17]]''. Ini akan dilakukan dengan mengalokasikan ''Tujuh (7) Kasus Milenial'' sebagai objek di 7xid: (10,11,12,14,15,26,28). Detilnya kita bahas di ''[[Package#Formasi|Package]]''.
 
@@ -1081,7 +877,7 @@ Pada projek ini '''id: 59''' berfungsi untuk menggenapkan ''[[58#Template|Skema 
 
 Proses pada pola 19xid: '''30 sd 48''' ini berujung di angka 85. Bagan Grammar akan meneruskannya dengan Δ10 hingga berujung di angka ''[[58#Template|95 ke 96]]'' dengan mengambil pola 11xid: '''49 sd 59'''.
 
-====Operasional====
+===Modulasi===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
 
@@ -1142,7 +938,7 @@ Pola ini akan identik dengan proses transcript dan translasi pada ''Sistem DNA''
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/91654838-6795e880-ead6-11ea-9b6a-87c6ef9443db.jpeg width=800>]]
 
-====Pengelolaan====
+====Operasional====
 
 Konsep yang akan kita lakukan untuk merealisasikan skema yang sudah diuraikan di atas adalah skema ''[[ProofReading|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#flexible]]''. Pada Sistem DNA ''[[Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#model]]'' berkaitan dengan ''[[Replikasi Genetik|https://github.com/chetabahana/chetabahana.github.io/wiki/Artifacts#konfigurasi]]''.
 
@@ -1244,8 +1040,6 @@ Prosesnya dilakukan dengan mengambil area sentral '''(mid zone)''' dari skema "t
 
 Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di Mid Zone sehingga menyediakan ruang bagi sistem untuk memulai '''proses berulang''' via karakter bilateral dari angka sembilan (9).
 
-Sampai tahap ini sistem sudah penuhi wadah '''tiga (3)''' sisi yaitu kubus 10x10x10 atau 1000 yang padanya terdapat angka prima berurut tersebar ke 29 blok dan 139 sel, maka total '''168'''.
-
 ; π(1000) = 168 = 29 + 139
 
 ```json
@@ -1272,13 +1066,188 @@ Scheme 139:
                     Δ                 Δ                 Δ      
 ```
 
-Disini formasi sudah berlaku [[Flowchart#Extend|kubus hexagon]] di tiap titik format (1,3,9) dari '''30 ke 60''' menjadi 69 objek 3x3x3 di 27. Karenanya proses kita alihkan ke bagan berikut mulai lagi angka '''dua (2)'''.
+Sampai tahap ini sistem sudah penuhi wadah '''tiga (3)''' sisi yaitu kubus 10x10x10 atau 1000 yang padanya terdapat angka prima berurut tersebar ke 29 blok dan 139 sel, maka total '''168'''.
 
-; Φ(2,5) = 2x11x13 + 5x10+10 = 286 + 500 = 786 = 168 + 618 = π(1000) + 1000/Φ
+====Pengelolaan====
 
-[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
+Arahnya mundur dari id: '''102 ke 92''' sehingga didapat konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,156,<b>397</b>,112,<b>285</b>,157,102,166,314) dimana 285 jatuh di id: 96.
 
-<br>Scope ''[[Flowchart|https://github.com/chetabahana/flowchart/wiki]]'' ini sampai partisi 1 ke 11 via '''12 ke 57'''. Dilanjut 11 via '''13 ke 58''' pada ''[[Sequence]]'' sedangkan 5 partisi via ''50 ke 500'' sudah berada di level ''78 ke 786'' pada scope ''[[Mapping]]''. 
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114 = 43 +71
+
+```json
+id: 96
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 1   | 5  | 20 |  76 |  76
+---+-----+----+----+-----+-----
+ 2 | 6   | 8  | 11 |  11 |  87
+---+-----+----+----+-----+-----
+ 3 | 9   | 14 | 23 | 116 | 203
+---+-----+----+----+-----+-----
+ 4 | 15  | 18 | 13 |  62 | 265
+---+-----+----+----+-----+-----
+ 5 | 19  | 19 |  5 |  20 | 285
+===+=====+====+====+=====+=====
+15 | 50  | 64 | 72 | 285 | 285
+
+Permutations:
+5 = 1 + 4
+15 = 9 + 6
+19 = 5 + 14
+72 = 4 x 18
+114 = 72 + 42
+285 = 15 x 19
+47 = 15th prime
+```
+
+Angka ''112 ke 114'' diapit oleh '''285 dan 397''' yaitu objek id: ''96 dan 98'' yang berlaku sebagai format transkrip dan translasi Skema-12  dari '''139 ke 286''' pada proses ''156 ke 157''.
+
+```json
+id: 98
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 31  | 12 | 12 |  55 | 55
+---+-----+----+----+-----+-----
+ 2 | 32  |  6 | 18 |  24 | 79
+---+-----+----+----+-----+-----
+ 3 | 33  |  3 | 21 |  11 | 90
+---+-----+----+----+-----+-----
+ 4 | 34  | 11 | 32 |  44 | 134
+---+-----+----+----+-----+-----
+ 5 | 35  | 16 | 48 |  78 | 212
+---+-----+----+----+-----+-----
+ 6 | 36  | 16 | 64 |  64 | 276
+---+-----+----+----+-----+-----
+ 7 | 37  |  9 | 73 |  41 | 317
+---+-----+----+----+-----+-----
+ 8 | 38  | 21 | 94 |  80 | 397
+===+=====+====+====+=====+=====
+36 | 39  | 94 | 94 | 397 | 397
+```
+
+Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan dalam '''[[19#pola|19]]''' tahapan ke '''id: 114''' sebagai proyeksi '''6 ke 7''' dari ''Skema 3,6,9'' tepatnya di id: ''99 ke 93'' dengan skema utama '''156 ke 165''':
+
+; Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/90983348-9d4b4680-e597-11ea-97a5-039b05e1c70e.png width=300>]]
+
+<br>Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada ''Bagan Sequence'' dimana '''156 ke 165''' adalah titik sentral palindrom terhadap enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
+
+; 6 & 7 = 67 = 19th prime
+
+[[<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png width=700>|https://github.com/chetabahana/core/wiki/%23#theory]]
+
+Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari id: '''[[Publishing#Antarmuka|52 sd 58]]''' via format (6,12,18) ke (7,13,19).
+
+; 10 + (19 + 11) + (18 + 19 + 18 + 19) = 10 + 30 + 74 = 114
+
+```json
+flowchart: 20-29 (10x)
+sequence:30-36 37-48 (19x)
+grammar: 49-51 69-71 72-76 (11x)  <- io: {52-68} (18x)
+channel: 77-95 (19x)
+route: 96-113 (18x)
+tree: 1-19 (19x)
+```
+
+Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript repository dari '''empat (4)''' angka yaitu (2,3,4,5) dimana sel ke-24 dari ''Skema-139'' adalah juga empat (4).
+
+; 1 + 2 + 3 + 4 = 10 = 6 + 4
+
+```json
+            0   1   2   3  {4}  5   6   7    8   9   {10}
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+```
+
+Kemunculan angka 36 diinisiasi oleh angka enam (6) sebanyak '''dua (2) kali''' maka dalam projek ini objek utamanya adalah '''duabelas (12) repository''' (lihat daftarnya di sidebar bagian atas).
+
+; 12 + 24 + 36 = 36 + 36 = 2 x 6² = 72
+
+```json
+  #1  |------ {5®} -------|------------ {7®} ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 1
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+```
+
+Karena Repository ''Core'' ini disetel di angka enam (6) maka pada putaran awal akan mewakili 12 repository via pasangan prima '''5 dan 7''' ke angka ''tujuhpuluh dua (72)''.
+
+; 5x6 + 7x6 = 30 + 42 = 72
+
+```json
+  #1  |------ {5®} -------|------------ {7®} ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ repo | 1 | 2 | 3 | 4 | 5 |{6}| 7 | 8 | 9 | 10 | 11 |{12}| ∑id = 73
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+        6   6   6   6   6 | 6   6   6   6    6    6    6   
+```
+
+Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[seluruhnya|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping#Penelusuran]]'' ke konfigurasi angka² berupa pola '''''[[66#pola|66]]''''' via 6 x 16 = '''''[[96#Pola|96]]''''' yang terbagi dalam 7 x 2 = '''''[[14#pola|14]]''''' tahapan proses dari '''''[[5#pola|5]]''''' objek ke π(619) = '''''[[114|https://github.com/chetabahana/wpt/wiki/%23#manuscript]]''''' berikut ini:
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+|------------------------- Skema-12 ------------------------|
+|------------ 6¤ -------------|------------- 6¤ ------------|
+|--------------------------- 192 ---------------------------|
+|---- {23} ----|---- {49} ----|-- {29} -|--{30} --|-- 61 ---|
++----+----+----+----+----+----+----+----+----+----+----+----+
+|  5 |  7 | 11 |{13}| 17 | 19 | 17 |{12}| 11 | 19 | 18 | 43 | ∑id = {165}
++----+----+----+----+----+----+----+----+----+----+----+----+
+|--- 12 --|------- {60} ------|---- {40} ----|-- 37 ---| 43 |
+|---------  5¤  ---------|---- {48} ----|----- {48} ---|{43}|
+|---------  5¤  ---------|------------ {96} -----------|{43}|
+|--------- {53} ---------|-------------- {139} -------------|
+|------- Skema-23 -------|------------- Skema-34 -----------|
+```
+
+Angka 72 ini persis jumlah enam (6) angka ''True Prime Pairs'' dimana dia akan dialokasikan di satu unit dengan ''[[73#Pola|id: 73]]'' yang akan mengantar prime-10 atau '''29 ke 10''' via (18,19,20) vise versa.
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114
+
+```json
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ |  1  |  2  |  3  |  4  | 4¤                                             |
+-----+-----+-----+-----+-----+                                               1x
+ 17¨ |  5  |  6  |  7  |  8  | 4¤                                             |
+     +-----+-----+-----+-----+                                               ---
+ 12¨ |  9  |{10} |  2¤ (M dan F)                                            {2x}
+     +-----+-----+-----+                                                     ---
+ 11¨ | 11  | 12  |  13 |  3¤  <------ d(11) = d(17+12)= d(29)                3x
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ | 14  | 15  | 16  | 17  | 4¤                                            4x
+     +-----+-----+-----+-----+                                               ---
+ 18¨ | {18}| {19}|{20} | 3¤                                                   |
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 2x
+ 43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  |{29} | 9¤  ∑id = {114}  |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
+        1     1     1     1     1     1     1     1     1   
+```
+
+Semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada pusaran '''37 dan 61''' yang memiliki selisih sama yaitu ''[[12#Pola|duabelas (12)]]'' via basis 2x6 (lihat simbol M dan F pada tabulasi).
+
+; 37 + 12 = 61 - 12 = 49 = 7 x 7 = d(13)
+
+[[Home#Finalisasi|<img src=https://user-images.githubusercontent.com/36441664/74591945-2b75cb80-504f-11ea-85dd-14d0a803ee6b.png>]]
+
+Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
+
+; 24434 / 19 = 1286
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
+
+Pola ini ada di ''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/0#pola]]'' via 3x6 dari '''18 polarisas''' angka dua (2) versus '''19 putaran''' tiga (3) hexagon dari ''18 ke 19'' yang bertumpu di '''5 vs 6''' titik dengan Δ polar tepat 2x(7,10) ke '''14 dan 20'''.
+
+; 20 x 10 = 200 = 16 x 6 + (10² + 14 - 10) = 96 + 114 - 10 = 96 + 104
+
+[[<img src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>|https://github.com/chetabahana/trace/wiki/0#pola]]
+
+<br>Berikutnya akan kita bahas lebih detil lagi tentang konfigurasi dari skema ini.
 
 ===Identifikasi===
 
@@ -1330,7 +1299,7 @@ Perhatikan bahwa format ini berawal dari proses pasangan prima pertama (5,7) yan
 
 [[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
 
-Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19) sehingga komposisi [[139#Form|(70,30,100)]] berujung di '''71 dan 68''' ke ''[[Home#Komposisi|Skema-139]]''.
+<br>Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19) sehingga komposisi [[139#Form|(70,30,100)]] berujung di '''71 dan 68''' ke ''[[Home#Komposisi|Skema-139]]''.
 
 ; 71 + 68 = 139
 
@@ -1403,11 +1372,13 @@ Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 2
 
 ''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
 
-Arahnya mundur dari id: '''102 ke 92''' sehingga sesuai konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,<b>156</b>,397,112,285,<b>157</b>,102,166,314) dimana 285 jatuh di id: 96.
+Disini formasi sudah berlaku [[Flowchart#Extend|kubus hexagon]] di tiap titik format (1,3,9) dari '''30 ke 60''' menjadi 69 objek 3x3x3 di 27. Karenanya proses kita alihkan ke bagan berikut mulai lagi angka '''dua (2)'''.
 
-[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png>]]
+; Φ(2,5) = 2x11x13 + 5x10+10 = 286 + 500 = 786 = 168 + 618 = π(1000) + 1000/Φ
 
-Proses di alur '''156 ke 165''' akan mensimulasi ''[[Home#Model|Skema-369]]'' yang membawa id: '''96 ke 102''' sehingga berujung ke ''[[Home#Metode|Skema 111+3]]'' yang mengambil posisi '''103 ke 114'''.
+[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
+
+Scope ''[[Flowchart|https://github.com/chetabahana/flowchart/wiki]]'' ini sampai partisi 1 ke 11 via '''12 ke 57'''. Dilanjut 11 via '''13 ke 58''' pada ''[[Sequence]]'' sedangkan 5 partisi via ''50 ke 500'' sudah berada di level ''78 ke 786'' pada scope ''[[Mapping]]''. 
 
 ====Penampilan====
 
@@ -1456,6 +1427,12 @@ Compositions
                      Δ
                    77|78
 ```
+
+Arahnya mundur dari id: '''102 ke 92''' sehingga sesuai konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,<b>156</b>,397,112,285,<b>157</b>,102,166,314) dimana 285 jatuh di id: 96.
+
+[[Home#Model|<img src=https://user-images.githubusercontent.com/36441664/74129262-b8fd8980-4c11-11ea-9e99-ae0a26bf187a.png>]]
+
+Proses di alur '''156 ke 165''' akan mensimulasi ''[[Home#Model|Skema-369]]'' yang membawa id: '''96 ke 102''' sehingga berujung ke ''[[Home#Metode|Skema 111+3]]'' yang mengambil posisi '''103 ke 114'''.
 
 Pola '''56''' ini ada di ''[[Tabulasi Prime Hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki/%23#scheme]]'' via 3x6 dari '''18 polarisas''' angka dua (2) vs '''19 putaran''' yang berpusar di '''71''' dan berujung 6x19 di angka '''114''' (yang keluar grup 18 saya tandai bintang).
 
