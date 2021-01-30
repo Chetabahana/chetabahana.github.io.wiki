@@ -1140,15 +1140,15 @@ Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan da
 
 Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari id: '''[[Publishing#Antarmuka|52 sd 58]]''' via format (6,12,18) ke (7,13,19).
 
-; 20 + (19 + 14) + (16 + 18 + 18 + 9) = 20 + 33 + 61 = 114
+; (10 + 19 + 14) + (16 + 18 + 18 + 19) = 43 + 71 = 114
 
 ```json
-id: 57 flowchart: 10-29 (20x)
-id: 58 sequence: 30-36 37-48 (19x)
+id: 57 flowchart: 20-24 25-27 28-29 (10x)
+id: 58 sequence: 30-36 37-42 43-48 (19x)
 id: 59 grammar: 49-51 68-72 73-78 (14x)  <- io: {52-67} (16x)
 id: 60 channel: 79-83 84-88 89-96 (18x)
-id: 61 route: 97-99 100-114 (18x)
-id: 62 tree: 1-9 (9x)
+id: 61 route: 97-99 100-102 103-114 (18x)
+id: 62 tree: 1-7 8-13 14-19 (19x)
 ```
 
 Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
