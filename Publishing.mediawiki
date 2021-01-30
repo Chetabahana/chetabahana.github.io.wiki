@@ -1151,7 +1151,9 @@ id: 61 route: 97-99 100-102 103-114 (18x)
 id: 62 tree: 1-7 8-13 14-19 (19x)
 ```
 
-Disini 5xid: '''79 sd 83''' akan dialokasikan ke '''id: 57''' sebagai interface sehingga total objek di awal pemetaan akan berjumlah 15 yang mewakili 5 partisi vs 10 bilangan prima sd 29.
+Disini 5xid: '''79 sd 83''' dialokasikan ke '''id: 57''' sebagai interface angka '''2 ke 16''' ke '''id: 62''' maka total objek awal berjumlah 15 mewakili 5 partisi vs 10 bilangan prima 2 sd 29.
+
+; 79 + 83 = 162 = d(16) + d (2)
 
 ```json
 id: 57
