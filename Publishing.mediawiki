@@ -1143,12 +1143,12 @@ Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga beruju
 ; 10 + (19 + 11) + 17 + (19 + 19 + 19) = 10 + 30 + 74 = 114
 
 ```json
-flowchart: 20-29 (10x)
+flowchart: 10-29 (20x)
 sequence:30-36 37-48 (19x)
 grammar: 49-51 69-71 72-76 (11x)  <- io: {52-68} (17x)
 channel: 77-95 (19x)
 route: 96-114 (19x)
-tree: 1-19 (19x)
+tree: 1-9 (9x)
 ```
 
 Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
