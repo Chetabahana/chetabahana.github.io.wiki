@@ -1035,6 +1035,34 @@ Filosofi dari uraian di atas adalah bahwa walaupun angka tujuh (7) berlaku domin
 Namun begitu ada angka lain yang menempel di angka nol maka sekecil apapun pola '''enam (6)''' angka berulang hasil pembagian tujuh (7) akan muncul. Disinilah letak dari skema angka 60.
 
 ```json
+id: 26
+
+---+-----+-----+-----+-----+
+ 1 |  {5}|   1 |  6  |   7 |----------------------------
+---+-----+-----+-----+-----+                            |
+ 2 |  {2}|   7 |  9  |  16 |----------------------      |
+---+-----+-----+-----+-----+                      |     |                 
+ 3 | {58}|  10 |  68 |  78 |----------------      |     |
+---+-----+-----+-----+-----+                |     |     |
+ 4 |  35 | {69}| 104 | 173 |----------      |     |     |
+---+-----+-----+-----+-----+          |     |     |     |
+ 5 |  17 | 105 |{122}| 227 |          |     |     |     |
+---+-----+-----+-----+-----+- Cross  17  Δ26|43Δ30|13Δ17|30
+ 6 |  17 |{123}| 140 | 263 |          |     |     |     |
+---+-----+-----+-----+-----+          |     |     |     |
+ 7 | {18}| 141 | 159 | 300 |----------      |     |     |
+---+-----+-----+-----+-----+                |     |     |
+ 8 | {15}| 160 | 175 | 335 |----------------      |     |
+---+-----+-----+-----+-----+                      |     |
+ 9 | {15}| 176 | 191 | 367 |----------------------      |
+---+-----+-----+-----+-----+                            |
+10 |  35 |{192}| 227 | 419 |----------------------------   
+---+-----+-----+-----+-----+
+```
+
+Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu pola ini ditrigger oleh angka dua (2) sebagai prima terkecil yang memunculkan polaritas 18.
+
+```json
 id: 6
 
 ---+-----+-----+-----+-----+
@@ -1214,34 +1242,6 @@ Dengan demikian '''29 objek''' ini dari akan terkoneksi dengan '''4xid''' yaitu 
 Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
 
 ====Pengelolaan====
-
-Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu pola ini ditrigger oleh angka dua (2) sebagai prima terkecil yang memunculkan polaritas 18.
-
-```json
-id: 26
-
----+-----+-----+-----+-----+
- 1 |  {5}|   1 |  6  |   7 |----------------------------
----+-----+-----+-----+-----+                            |
- 2 |  {2}|   7 |  9  |  16 |----------------------      |
----+-----+-----+-----+-----+                      |     |                 
- 3 | {58}|  10 |  68 |  78 |----------------      |     |
----+-----+-----+-----+-----+                |     |     |
- 4 |  35 | {69}| 104 | 173 |----------      |     |     |
----+-----+-----+-----+-----+          |     |     |     |
- 5 |  17 | 105 |{122}| 227 |          |     |     |     |
----+-----+-----+-----+-----+- Cross  17  Δ26|43Δ30|13Δ17|30
- 6 |  17 |{123}| 140 | 263 |          |     |     |     |
----+-----+-----+-----+-----+          |     |     |     |
- 7 | {18}| 141 | 159 | 300 |----------      |     |     |
----+-----+-----+-----+-----+                |     |     |
- 8 | {15}| 160 | 175 | 335 |----------------      |     |
----+-----+-----+-----+-----+                      |     |
- 9 | {15}| 176 | 191 | 367 |----------------------      |
----+-----+-----+-----+-----+                            |
-10 |  35 |{192}| 227 | 419 |----------------------------   
----+-----+-----+-----+-----+
-```
 
 Ini adalah ''29 ke 92'' dari ''[[2#Manuscript|tabulasi vektor]]'' via transformasi ''34 ke 43 dan 89 ke 98'' merupakan skema hexagon dari komposisi angka '''satu (1) dan enam (6)''' ke objek dari ''[[16#Pola|angka 16]]'' berikut ini:
 
