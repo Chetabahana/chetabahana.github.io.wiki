@@ -475,23 +475,6 @@ Format (1,2,3) adalah formasi hexagon (6,12,18) berujung di 18. Format (4,2) ber
 
 Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di angka dua (2) sehingga selisih mereka terhadap angka berikutnya menjadi tiga (3).
 
-```json
-#8  |------- 5® --------|------------ 7® --------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
-------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ | Δ             |                      Δ  |   Δ
-       Φ17|Φ29            |                    96-99|  100 - 123 ({24})
-          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
-          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
-         {98}                                       |  └── 110 - 123 (14x)» 70
-```
-
 [[https://user-images.githubusercontent.com/36441664/92107033-59660600-ee0f-11ea-8422-21a516b65c26.jpg]]
 
 Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implementasi|Project Map]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek.
@@ -1152,7 +1135,26 @@ Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan da
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/90983348-9d4b4680-e597-11ea-97a5-039b05e1c70e.png width=300>]]
 
-<br>Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada ''Bagan Sequence'' dimana '''[[156 ke 165|https://github.com/chetabahana/core/wiki/%23#theory]]''' adalah titik sentral palindrom terhadap enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
+<br>Berdasarkan formasi pada kedua angka '''96 dan 98''' kita akan simulasi konfigurasi dari Basis DNA (A,T,G,C) dengan format (70,30,100). Detilnya bisa Anda simak pada bahasan angka ''[[11#Pola|sebelas (11)]]''
+
+```json
+#8  |------- 5® --------|------------ 7® --------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
+------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ | Δ             |                      Δ  |   Δ
+       Φ17|Φ29            |                    {96} |100 - 123 ({24})
+          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
+          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
+         {98}                                       |  └── 110 - 123 (14x)» 70
+```
+
+Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada ''Bagan Sequence'' dimana '''[[156 ke 165|https://github.com/chetabahana/core/wiki/%23#theory]]''' adalah titik sentral palindrom terhadap enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
 
 ; 6 & 7 = 67 = 19th prime
 
