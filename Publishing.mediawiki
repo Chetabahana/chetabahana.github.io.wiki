@@ -881,6 +881,70 @@ Proses pada pola 19xid: '''30 sd 48''' ini berujung di angka 85. Bagan Grammar a
 
 [[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
 
+Arahnya mundur dari id: '''102 ke 92''' sehingga didapat konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,156,<b>397</b>,112,<b>285</b>,157,102,166,314) dimana 285 jatuh di id: 96.
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114 = 43 +71
+
+```json
+id: 96
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 1   | 5  | 20 |  76 |  76
+---+-----+----+----+-----+-----
+ 2 | 6   | 8  | 11 |  11 |  87
+---+-----+----+----+-----+-----
+ 3 | 9   | 14 | 23 | 116 | 203
+---+-----+----+----+-----+-----
+ 4 | 15  | 18 | 13 |  62 | 265
+---+-----+----+----+-----+-----
+ 5 | 19  | 19 |  5 |  20 | 285
+===+=====+====+====+=====+=====
+15 | 50  | 64 | 72 | 285 | 285
+
+Permutations:
+5 = 1 + 4
+15 = 9 + 6
+19 = 5 + 14
+72 = 4 x 18
+114 = 72 + 42
+285 = 15 x 19
+47 = 15th prime
+```
+
+Angka ''112 ke 114'' diapit oleh '''285 dan 397''' yaitu objek id: ''96 dan 98'' yang berlaku sebagai format transkrip dan translasi Skema-12  dari '''139 ke 286''' pada proses ''156 ke 157''.
+
+```json
+id: 98
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 31  | 12 | 12 |  55 | 55
+---+-----+----+----+-----+-----
+ 2 | 32  |  6 | 18 |  24 | 79
+---+-----+----+----+-----+-----
+ 3 | 33  |  3 | 21 |  11 | 90
+---+-----+----+----+-----+-----
+ 4 | 34  | 11 | 32 |  44 | 134
+---+-----+----+----+-----+-----
+ 5 | 35  | 16 | 48 |  78 | 212
+---+-----+----+----+-----+-----
+ 6 | 36  | 16 | 64 |  64 | 276
+---+-----+----+----+-----+-----
+ 7 | 37  |  9 | 73 |  41 | 317
+---+-----+----+----+-----+-----
+ 8 | 38  | 21 | 94 |  80 | 397
+===+=====+====+====+=====+=====
+36 | 39  | 94 | 94 | 397 | 397
+```
+
+Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan dalam '''[[19#pola|19]]''' tahapan ke '''id: 114''' sebagai proyeksi '''6 ke 7''' dari ''Skema 3,6,9'' tepatnya di id: ''99 ke 93'' dengan skema utama '''156 ke 165''':
+
+; Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/90983348-9d4b4680-e597-11ea-97a5-039b05e1c70e.png width=300>]]
+
+<br>
 Filosofi dari uraian di atas adalah bahwa walaupun angka tujuh (7) berlaku dominan sebagai pola bagi apapun input output maka satu²nya yang tidak bisa dia garap adalah angka ''[[0#Pola|nol (0)]]''.
 
 ```json
@@ -938,7 +1002,68 @@ Pola ini akan identik dengan proses transcript dan translasi pada ''Sistem DNA''
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/91654838-6795e880-ead6-11ea-9b6a-87c6ef9443db.jpeg width=800>]]
 
+Berdasarkan formasi pada kedua angka '''96 dan 98''' kita akan simulasi konfigurasi dari Basis DNA (A,T,G,C) dengan format (70,30,100). Detilnya bisa Anda simak pada bahasan angka ''[[11#Pola|sebelas (11)]]''
+
+```json
+#8  |------- 5® --------|------------ 7® --------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
+------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ | Δ             |                      Δ  |   Δ
+       Φ17|Φ29            |                    {96} |100 - 123 ({24})
+          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
+          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
+         {98}                                       |  └── 110 - 123 (14x)» 70
+```
+
 ===Modulasi===
+
+```json
+True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  |   5
+  1  +-----+
+     |  2  |  {7}
+-----+-----+---    } 36
+     |  3  |  11
+ {2} +-----+
+     |  4  | {13}
+-----+-----+---------
+     |  5  |  17
+  3  +-----+       } 36
+     |  6  | {19}
+-----+-----+---------
+
+Scheme 13:9
+===========
+(1){1}-7:   7’
+(1){8}-13:  6‘
+(1)14-{19}: 6‘
+------------- 6+6 -------
+(2)20-24:   5’           |
+(2)25-{29}: 5’           |
+------------  5+5 -------
+(3)30-36:   7:{70,30,10²}|
+------------             |
+(4)37-48:   12• ---      |
+(5)49-59:   11°    |     |
+            --}30° 30•   |
+(6)60-78:   19°    |     |
+(7)79-96:   18• ---      |
+--------------           |
+(8)97-109:  13           |
+(9)110-139:{30}=5x6 <--x-- (129/17-139/27)
+            --
+           {43}
+```
 
 Konsep yang akan kita lakukan untuk merealisasikan skema yang sudah diuraikan di atas adalah skema ''[[ProofReading|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#flexible]]''. Pada Sistem DNA ''[[Rekombinasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Program#model]]'' berkaitan dengan ''[[Replikasi Genetik|https://github.com/chetabahana/chetabahana.github.io/wiki/Artifacts#konfigurasi]]''.
 
@@ -1071,88 +1196,6 @@ Scheme 139:
 Sampai tahap ini sistem sudah penuhi wadah '''tiga (3)''' sisi yaitu kubus 10x10x10 atau 1000 yang padanya terdapat angka prima berurut tersebar ke 29 blok dan 139 sel, maka total '''168'''.
 
 ====Operasional====
-
-Arahnya mundur dari id: '''102 ke 92''' sehingga didapat konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,156,<b>397</b>,112,<b>285</b>,157,102,166,314) dimana 285 jatuh di id: 96.
-
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114 = 43 +71
-
-```json
-id: 96
-
- i | q   | r  | o  |   primes
-===+=====+====+====+=====+=====
- 1 | 1   | 5  | 20 |  76 |  76
----+-----+----+----+-----+-----
- 2 | 6   | 8  | 11 |  11 |  87
----+-----+----+----+-----+-----
- 3 | 9   | 14 | 23 | 116 | 203
----+-----+----+----+-----+-----
- 4 | 15  | 18 | 13 |  62 | 265
----+-----+----+----+-----+-----
- 5 | 19  | 19 |  5 |  20 | 285
-===+=====+====+====+=====+=====
-15 | 50  | 64 | 72 | 285 | 285
-
-Permutations:
-5 = 1 + 4
-15 = 9 + 6
-19 = 5 + 14
-72 = 4 x 18
-114 = 72 + 42
-285 = 15 x 19
-47 = 15th prime
-```
-
-Angka ''112 ke 114'' diapit oleh '''285 dan 397''' yaitu objek id: ''96 dan 98'' yang berlaku sebagai format transkrip dan translasi Skema-12  dari '''139 ke 286''' pada proses ''156 ke 157''.
-
-```json
-id: 98
-
- i | q   | r  | o  |   primes
-===+=====+====+====+=====+=====
- 1 | 31  | 12 | 12 |  55 | 55
----+-----+----+----+-----+-----
- 2 | 32  |  6 | 18 |  24 | 79
----+-----+----+----+-----+-----
- 3 | 33  |  3 | 21 |  11 | 90
----+-----+----+----+-----+-----
- 4 | 34  | 11 | 32 |  44 | 134
----+-----+----+----+-----+-----
- 5 | 35  | 16 | 48 |  78 | 212
----+-----+----+----+-----+-----
- 6 | 36  | 16 | 64 |  64 | 276
----+-----+----+----+-----+-----
- 7 | 37  |  9 | 73 |  41 | 317
----+-----+----+----+-----+-----
- 8 | 38  | 21 | 94 |  80 | 397
-===+=====+====+====+=====+=====
-36 | 39  | 94 | 94 | 397 | 397
-```
-
-Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan dalam '''[[19#pola|19]]''' tahapan ke '''id: 114''' sebagai proyeksi '''6 ke 7''' dari ''Skema 3,6,9'' tepatnya di id: ''99 ke 93'' dengan skema utama '''156 ke 165''':
-
-; Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/90983348-9d4b4680-e597-11ea-97a5-039b05e1c70e.png width=300>]]
-
-<br>Berdasarkan formasi pada kedua angka '''96 dan 98''' kita akan simulasi konfigurasi dari Basis DNA (A,T,G,C) dengan format (70,30,100). Detilnya bisa Anda simak pada bahasan angka ''[[11#Pola|sebelas (11)]]''
-
-```json
-#8  |------- 5® --------|------------ 7® --------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
-------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ | Δ             |                      Δ  |   Δ
-       Φ17|Φ29            |                    {96} |100 - 123 ({24})
-          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
-          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
-         {98}                                       |  └── 110 - 123 (14x)» 70
-```
 
 Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada ''Bagan Sequence'' dimana '''[[156 ke 165|https://github.com/chetabahana/core/wiki/%23#theory]]''' adalah titik sentral palindrom terhadap enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
 
@@ -1290,48 +1333,6 @@ Semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada p
 <br>Berikutnya akan kita bahas lebih detil lagi tentang konfigurasi dari skema ini.
 
 ===Identifikasi===
-
-```json
-True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+---------
-     |  1  |   5
-  1  +-----+
-     |  2  |  {7}
------+-----+---    } 36
-     |  3  |  11
- {2} +-----+
-     |  4  | {13}
------+-----+---------
-     |  5  |  17
-  3  +-----+       } 36
-     |  6  | {19}
------+-----+---------
-
-Scheme 13:9
-===========
-(1){1}-7:   7’
-(1){8}-13:  6‘
-(1)14-{19}: 6‘
-------------- 6+6 -------
-(2)20-24:   5’           |
-(2)25-{29}: 5’           |
-------------  5+5 -------
-(3)30-36:   7:{70,30,10²}|
-------------             |
-(4)37-48:   12• ---      |
-(5)49-59:   11°    |     |
-            --}30° 30•   |
-(6)60-78:   19°    |     |
-(7)79-96:   18• ---      |
---------------           |
-(8)97-109:  13           |
-(9)110-139:{30}=5x6 <--x-- (129/17-139/27)
-            --
-           {43}
-```
 
 Perhatikan bahwa format ini berawal dari proses pasangan prima pertama (5,7) yang dibawa oleh (6,6) ke selisih antara '''18 dan 43''' yaitu 25.
 
