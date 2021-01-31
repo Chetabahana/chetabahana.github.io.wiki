@@ -447,28 +447,6 @@ Ini adalah ''29 ke 92'' dari ''[[2#Manuscript|tabulasi vektor]]'' via transforma
 
 ===Properti===
 
-Peran ini bisa dilakukan karena angka 16 memiliki akar digital '''''tujuh (7)''''' yang prosesnya diawali dari angka 21 yaitu perkalian '''3 dan 7''' sekaligus jumlah angka '''1 sd 6'''.
-
-; 1 + 2 + 3 + 4 + 5 + 6 = 21 = mirror 12
-
-```json
-id: 16
-
----+-----+-----
- 1 | 1   |{21}
----+-----+-----
- 2 |{22} |{34}
----+-----+-----
- 3 |{35} |{89}
----+-----+-----
- 4 | 90  |{119}
----+-----+-----
- 5 | 120 | 124
----+-----+-----
- 6 |{125}|{128}
----+-----+-----
-```
-
 Format ini akan mengambil input via 12 repository utama di ''[[13#Pola|id: 13]]'' kemudian sesuai angka Golden Ratio 1,618 x 1000 yaitu '''1618''' maka kita bawa '''16 ke 18''' berlanjut sampai 77.
 
 [[139#Shape|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
@@ -833,9 +811,31 @@ Berikut kita bahas lebih detil kolaborasinya.
 
 ==Integrasi==
 
+Peran ini bisa dilakukan karena angka 16 memiliki akar digital '''''tujuh (7)''''' yang prosesnya diawali dari angka 21 yaitu perkalian '''3 dan 7''' sekaligus jumlah angka '''1 sd 6'''.
+
+; 1 + 2 + 3 + 4 + 5 + 6 = 21 = mirror 12
+
+```json
+id: 16
+
+---+-----+-----
+ 1 | 1   |{21}
+---+-----+-----
+ 2 |{22} |{34}
+---+-----+-----
+ 3 |{35} |{89}
+---+-----+-----
+ 4 | 90  |{119}
+---+-----+-----
+ 5 | 120 | 124
+---+-----+-----
+ 6 |{125}|{128}
+---+-----+-----
+```
+
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
-; 10 + 13 +17 = 40
+; 10 + 13 + 17 = 40
 
 [[13#Analogi|<img src=https://user-images.githubusercontent.com/36441664/91654832-649af800-ead6-11ea-9810-5ce4df731f6f.png>]]
 
