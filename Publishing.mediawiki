@@ -1133,6 +1133,86 @@ Konsep yang akan kita lakukan untuk merealisasikan skema yang sudah diuraikan di
 
 [[<img src=https://user-images.githubusercontent.com/36441664/81181797-2a619400-8fd7-11ea-8462-9e1aab20c709.jpg>|https://github.com/chetabahana/chetabahana.github.io/wiki/Publishing#Flexible]]
 
+Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada ''Bagan Sequence'' dimana '''[[156 ke 165|https://github.com/chetabahana/core/wiki/%23#theory]]''' adalah titik sentral palindrom terhadap enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
+
+; 6 & 7 = 67 = 19th prime
+
+[[Publishing#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png width=700>]]
+
+====Operasional====
+
+Konfigurasi ini akan menyebabkan ketiga angka terhubung secara ''[[kubus metatron|https://www.google.com/search?q=metatron&tbm=isch]]'' yang berlaku dominan pada angka 13 karena dia adalah bilangan prima ke enam (6) dimana 6x6 adalah '''36'''.
+
+; (12/2) th prime = 13
+
+[[<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=350>|https://www.google.com/search?q=metatron&tbm=isch]]
+
+<br>Bentuk ini terdiri dari satu lingkaran terpusat dikelilingi oleh 12 lingkaran terbagi rata menjadi 6 lingkaran dalam dan 6 lingkaran luar sehingga akhirnya membentuk formasi '''(6,12,18)'''.
+
+; 6 + 12 + 18 = 36 = 6 x 6
+
+```json
+            2 x 6
+              Δ
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤     {11¨}
+-----+-----+-----+-----+         ---
+                    Δ
+                6th prime
+```
+
+Ketiga angka 6, 12 dan 18 ini semuanya adalah angka² sentral secara berurut 1,2,3. Disini angka 29 ''[[Skema#Implementasi|berkorelasi]]'' dengan '''''[[36#Manuscript|30 ke 36]]''''' membentuk proses 69 objek ke formasi (1,2,3):
+
+;  Φ(6,12,18) = Φ(3,6,9) = Φ(1,2,3) = 123 = object (11)
+
+[[<img src=https://user-images.githubusercontent.com/36441664/72779611-19229080-3c4f-11ea-81e8-33dbd08a578b.jpg width=400>|https://www.primesdemystified.com/#primingthesquares]]
+
+<br>Berikutnya polar (6,12,18) akan memainkan peranan membagi susunan angka (9,10) menjadi 2 grup yaitu blok '''(1,4), (5,8)''' dan '''(18,20), (21,29)''' yang seluruhnya juga tepat akan berjumlah 29.
+
+Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari id: '''[[Publishing#Komposisi|51 sd 68]]''' via format (6,12,18) ke (7,13,19).
+
+; (10 + 19 + 14) + (16 + 18 + 18 + 19) = 43 + 71 = 114
+
+```json
+id: 57 flowchart: 20-24 25-27 28-29 (10x)
+id: 58 sequence: 30-36 37-42 43-48 (19x)
+id: 59 grammar: 49-51 68-72 73-78 (14x)  <- {52-67} (16x)
+id: 60 channel: {79-83} 84-88 89-96 (18x)
+id: 61 route: 97-99 100-102 103-114 (18x)
+id: 62 tree: 1-7 8-13 14-19 (19x)
+```
+
+Disini 5xid: '''79 sd 83''' dialokasikan ke '''id: 57''' sebagai ''[[channel]]'' angka '''[[Publishing#Metode|2 ke 81]]''' via id: '''[[Publishing#Properti|16 dan 18]]'''. Maka total objek awal berjumlah 15 mewakili '''lima (5)''' partisi vs '''sepuluh (10)''' bilangan prima 2 sd 29.
+
+; 79 + 83 = 162 = d(16) + d (2) = 2 x 81
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
+---+-----+-----
+ 2 | 16  | 17   Δ1 ---------------»  80
+---+-----+-----     } Δ3
+{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3 ---------------»  82
+---+-----+-----     } Δ7
+ 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
+---+-----+-----
+15 |
+```
+
+Dengan demikian '''29 objek''' ini dari akan terkoneksi dengan '''4xid''' yaitu (24,48,57,81) yang masing² akan mengantarkan d(29) atau '''dua (2)''' secara silang ke ''4x1'' ke angka '''enam (6)''' dalam formasi 19 sebagai ''[[Program#Pattern|angka batas]]'' berujung di prima ke-114 yaitu 619 via palindrom dari '''''[[Publishing#Modulasi|id 26]]''''' ke '''''[[62#Pola|id: 62]]'''''.
+
+; 24434 / 19 = 1286
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
+
+Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
+
+====Pengelolaan====
+
 Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu pola ini ditrigger oleh angka dua (2) sebagai prima terkecil yang memunculkan polaritas 18.
 
 ```json
@@ -1258,58 +1338,6 @@ Scheme 139:
 ```
 
 Sampai tahap ini sistem sudah penuhi wadah '''tiga (3)''' sisi yaitu kubus 10x10x10 atau 1000 yang padanya terdapat angka prima berurut tersebar ke 29 blok dan 139 sel, maka total '''168'''.
-
-====Operasional====
-
-Berikut ilustrasi Skema '''''[[in-out|https://github.com/chetabahana/chetabahana.github.io/wiki#Prinsip]]''''' yang diterapkan pada ''Bagan Sequence'' dimana '''[[156 ke 165|https://github.com/chetabahana/core/wiki/%23#theory]]''' adalah titik sentral palindrom terhadap enam (6) alur '''1 ke 155''' dan berlaku sebagai alur ke tujuh (7).
-
-; 6 & 7 = 67 = 19th prime
-
-[[Publishing#Komposisi|<img src=https://user-images.githubusercontent.com/36441664/104346017-851d9900-5531-11eb-8df6-3a17c182f782.png width=700>]]
-
-Formasi ini akan dijalankan berdasarkan Skema ''True Prume Pairs'' hingga berujung di alur '''156 ke 165''' yang merupakan palindrom dari id: '''[[Publishing#Komposisi|51 sd 68]]''' via format (6,12,18) ke (7,13,19).
-
-; (10 + 19 + 14) + (16 + 18 + 18 + 19) = 43 + 71 = 114
-
-```json
-id: 57 flowchart: 20-24 25-27 28-29 (10x)
-id: 58 sequence: 30-36 37-42 43-48 (19x)
-id: 59 grammar: 49-51 68-72 73-78 (14x)  <- {52-67} (16x)
-id: 60 channel: {79-83} 84-88 89-96 (18x)
-id: 61 route: 97-99 100-102 103-114 (18x)
-id: 62 tree: 1-7 8-13 14-19 (19x)
-```
-
-Disini 5xid: '''79 sd 83''' dialokasikan ke '''id: 57''' sebagai ''[[channel]]'' angka '''[[Publishing#Metode|2 ke 81]]''' via id: '''[[Publishing#Properti|16 dan 18]]'''. Maka total objek awal berjumlah 15 mewakili '''lima (5)''' partisi vs '''sepuluh (10)''' bilangan prima 2 sd 29.
-
-; 79 + 83 = 162 = d(16) + d (2) = 2 x 81
-
-```json
-id: 57
-
----+-----+-----
- 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
----+-----+-----
- 2 | 16  | 17   Δ1 ---------------»  80
----+-----+-----     } Δ3
-{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
----+-----+-----          } Δ 10
- 4 | 21  | 24   Δ3 ---------------»  82
----+-----+-----     } Δ7
- 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
----+-----+-----
-15 |
-```
-
-Dengan demikian '''29 objek''' ini dari akan terkoneksi dengan '''4xid''' yaitu (24,48,57,81) yang masing² akan mengantarkan d(29) atau '''dua (2)''' secara silang ke ''4x1'' ke angka '''enam (6)''' dalam formasi 19 sebagai ''[[Program#Pattern|angka batas]]'' berujung di prima ke-114 yaitu 619 via palindrom dari '''''[[Publishing#Modulasi|id 26]]''''' ke '''''[[62#Pola|id: 62]]'''''.
-
-; 24434 / 19 = 1286
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png>]]
-
-Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
-
-====Pengelolaan====
 
 Secara posisi di basis sepuluh (10) maka angka enam (6) merupakan transcript repository dari '''empat (4)''' angka yaitu (2,3,4,5) dimana sel ke-24 dari ''Skema-139'' adalah juga empat (4).
 
