@@ -1,6 +1,6 @@
 # Pratinjau
 
-You are on the **[[wiki|#]]** of our **[[repo|https://github.com/chetabahana/chetabahana.github.io/tree/master/_feeds/section]]**
+You are on the **[[wiki|#]]** of our **[[repo|https://chetabahana.github.io/feed.json]]**
 
 [![Chetabahana Project](https://chetabahana.github.io/logo.png?f=1)](https://chetabahana.github.io/)    
 
