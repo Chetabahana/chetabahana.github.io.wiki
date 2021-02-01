@@ -1212,12 +1212,12 @@ Ketiga angka 6, 12 dan 18 ini semuanya adalah angka² sentral secara berurut 1,2
 
 <br>Berikutnya polar (6,12,18) akan memainkan peranan membagi susunan angka (9,10) menjadi 2 grup yaitu blok '''(1,4), (5,8)''' dan '''(18,20), (21,29)''' yang seluruhnya juga tepat akan berjumlah 29.
 
-; (10 + 19 + 14) + (16 + 18 + 18 + 19) = 43 + 71 = 114
+; (10 + 19 + 13) + (17 + 18 + 18 + 19) = 42 + 72 = 114
 
 ```json
 id: 57 flowchart: 20-24 25-27 28-29 (10x)
 id: 58 sequence: 30-36 37-42 43-48 (19x)
-id: 59 grammar: 49-51 68-72 73-78 (14x)  <- {52-67} (16x)
+id: 59 grammar: 49,50,68 69-72 73-78 (13x)  <- {51-67} (17x)
 id: 60 channel: {79-83} 84-88 89-96 (18x)
 id: 61 route: 97-99 100-102 103-114 (18x)
 id: 62 tree: 1-7 8-13 14-19 (19x)
