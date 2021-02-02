@@ -1222,6 +1222,41 @@ id: 57
 15 |
 ```
 
+```json
+                {
+                    "id": 59,
+                    "weight": 3,
+                    "count": 11429,
+                    "title": "Grammar",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 49,
+                            "weight": 1,
+                            "count": 11409,
+                            "title": "Lexer",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 50,
+                                    "weight": 1,
+                                    "count": 11335,
+                                    "title": "Lexer1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 68,
+                                    "weight": 2,
+                                    "count": 11353,
+                                    "title": "Lexer2",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+```
+
 ; 68 - 13 = 55
 
 ```json
