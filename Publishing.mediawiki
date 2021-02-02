@@ -964,6 +964,7 @@ Proses pada pola 19xid: '''30 sd 48''' ini berujung di angka 85. Bagan Grammar a
 
 ==Integrasi==
 
+Pada proses awal kita berlakukan semua angka sebagai ''dummy'' dengan cara ''bypass'' kemudian satu persatu kita alokasikan sebagai bagian dari 114 repository (lihat ''[[Skema#Implementasi|Project Map]]'').
 
 ```json
 id: 55
@@ -1794,8 +1795,6 @@ Hal ini kita lakukan setahap demi setahap sedemikian sehingga program yang dipil
 
 [[16#Skema|<img src=https://user-images.githubusercontent.com/36441664/103327329-afc61700-4a86-11eb-829c-fa63105b3f0f.jpg>]]
 [[16#Skema|<img src=https://user-images.githubusercontent.com/36441664/103327448-32e76d00-4a87-11eb-8c80-97e760eb61b8.jpg>]]
-
-Pada proses awal kita berlakukan semua angka sebagai ''dummy'' dengan cara ''bypass'' kemudian satu persatu kita alokasikan sebagai bagian dari 114 repository (lihat ''[[Skema#Implementasi|Project Map]]'').
 
 Sampai disini saya kira secara garis besar Anda sudah dapat gambaran bagaimana projek ini bisa dikembangkan sehingga dapat diaplikasikan terhadap tujuan yang kita inginkan.
 
