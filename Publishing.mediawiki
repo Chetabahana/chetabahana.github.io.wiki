@@ -1214,21 +1214,7 @@ Konfigurasi ini akan menyebabkan ketiga angka terhubung secara ''[[kubus metatro
 
 [[<img src=https://user-images.githubusercontent.com/36441664/74094157-4e642500-4b0f-11ea-89b4-eb8cd7d90411.png width=350>|https://www.google.com/search?q=metatron&tbm=isch]]
 
-<br>Bentuk ini terdiri dari satu lingkaran terpusat dikelilingi oleh 12 lingkaran terbagi rata menjadi 6 lingkaran dalam dan 6 lingkaran luar sehingga akhirnya membentuk formasi '''(6,12,18)'''.
-
-; 6 + 12 + 18 = 36 = 6 x 6
-
-```json
-            2 x 6
-              Δ
------+-----+-----+-----+         ---
- 11¨ | 11  |{12} | 13  | 3¤     {11¨}
------+-----+-----+-----+         ---
-                    Δ
-                6th prime
-```
-
-Ketiga angka 6, 12 dan 18 ini semuanya adalah angka² sentral secara berurut 1,2,3. Disini angka 29 ''[[Skema#Implementasi|berkorelasi]]'' dengan '''''[[36#Manuscript|30 ke 36]]''''' membentuk proses 69 objek ke formasi (1,2,3):
+<br>Ketiga angka 6, 12 dan 18 ini semuanya adalah angka² sentral secara berurut 1,2,3. Disini angka 29 ''[[Skema#Implementasi|berkorelasi]]'' dengan '''''[[36#Manuscript|30 ke 36]]''''' membentuk proses 69 objek ke formasi (1,2,3):
 
 ;  Φ(6,12,18) = Φ(3,6,9) = Φ(1,2,3) = 123 = object (11)
 
@@ -1371,14 +1357,28 @@ id: 56
 ---+-----+-----
  3 | 27  | 40
 ---+-----+-----
- 4 | 41  | 56
+ 4 | 41  |{56}
 ---+-----+-----
- 5 | 57  | 74
+ 5 |{57} | 74
 ---+-----+-----
  6 | 75  | 82
 ---+-----+-----
  7 | 83  | 96
 ---+-----+-----
+```
+
+Bentuk ini terdiri dari satu lingkaran terpusat dikelilingi oleh 12 lingkaran terbagi rata menjadi 6 lingkaran dalam dan 6 lingkaran luar sehingga akhirnya membentuk formasi '''(6,12,18)'''.
+
+; 6 + 12 + 18 = 36 = 6 x 6
+
+```json
+            2 x 6
+              Δ
+-----+-----+-----+-----+         ---
+ 11¨ | 11  |{12} | 13  | 3¤     {11¨}
+-----+-----+-----+-----+         ---
+                    Δ
+                6th prime
 ```
 
 Seperti dijelaskan sebelumnya target koneksi disini adalah id: '''56 ke 57''' namun saat awal adanya di '''id: 55'''. Ini karena ''Piramida Skema'' belum menjadi ''Piramida Eksekusi''.
