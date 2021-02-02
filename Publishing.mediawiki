@@ -1059,28 +1059,6 @@ id: 26
 ---+-----+-----+-----+-----+
 ```
 
-Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu pola ini ditrigger oleh angka dua (2) sebagai prima terkecil yang memunculkan polaritas 18.
-
-```json
-id: 6
-
----+-----+-----+-----+-----+
- 1 |  72 | 1   | 73  |  74 |-----------------          57. Flowchart <-- 7(111)
----+-----+-----+-----+-----+                 |          v                   |
- 2 |  20 | 74  | 94  | 168 |-----------      | 157  >> 58. Sequence <--- 8(111)
----+-----+-----+-----+-----+           |  1  |          v                   |
- 3 |  18 | 95  | 113}| 208 |-----      |     |         59  Grammar <---- 9(111)
----+-----+-----+-----+-----+     |  5  |     |          v                   |
- 4 |   7 | 114 | 121 | 235 |- 7  |     |     |        {60} Channel<--6x10-->Δ
----+-----+-----+-----+-----+     |     |     |          v                   |
- 5 |  13 | 122 | 135 | 257 |-----      |     | 61  >> {61} Route - Φ(61)-->{16}
----+-----+-----+-----+-----+           |     |          v                   |
- 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
----+-----+-----+-----+-----+                 |          v                   |
- 7 |   9 | 156 | 165 | 321 |----------------           63. Out --- Φ(63)-->{369}
----+-----+-----+-----+-----+
-```
-
 Berdasarkan formasi pada kedua angka '''96 dan 98''' kita akan simulasi konfigurasi dari Basis DNA (A,T,G,C) dengan format (70,30,100). Detilnya bisa Anda simak pada bahasan angka ''[[11#Pola|sebelas (11)]]''
 
 ```json
@@ -1258,6 +1236,28 @@ id: 57
                              id: 56     Δ      id: 65 
                                      crossing
                                    id: 66,67,68
+```
+
+Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu pola ini ditrigger oleh angka dua (2) sebagai prima terkecil yang memunculkan polaritas 18.
+
+```json
+id: 6
+
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   | 73  |  74 |-----------------          57. Flowchart <-- 7(111)
+---+-----+-----+-----+-----+                 |          v                   |
+ 2 |  20 | 74  | 94  | 168 |-----------      | 157  >> 58. Sequence <--- 8(111)
+---+-----+-----+-----+-----+           |  1  |          v                   |
+ 3 |  18 | 95  | 113}| 208 |-----      |     |         59  Grammar <---- 9(111)
+---+-----+-----+-----+-----+     |  5  |     |          v                   |
+ 4 |   7 | 114 | 121 | 235 |- 7  |     |     |        {60} Channel<--6x10-->Δ
+---+-----+-----+-----+-----+     |     |     |          v                   |
+ 5 |  13 | 122 | 135 | 257 |-----      |     | 61  >> {61} Route - Φ(61)-->{16}
+---+-----+-----+-----+-----+           |     |          v                   |
+ 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
+---+-----+-----+-----+-----+                 |          v                   |
+ 7 |   9 | 156 | 165 | 321 |----------------           63. Out --- Φ(63)-->{369}
+---+-----+-----+-----+-----+
 ```
 
 Dengan demikian '''29 objek''' ini dari akan terkoneksi dengan '''4xid''' yaitu (24,48,57,81) yang masing² akan mengantarkan d(29) atau '''dua (2)''' secara silang ke ''4x1'' ke angka '''enam (6)''' dalam formasi 19 sebagai ''[[Program#Pattern|angka batas]]'' berujung di prima ke-114 yaitu 619 via palindrom dari id: ''[[Publishing#Modulasi|26 ke 62]]''.
