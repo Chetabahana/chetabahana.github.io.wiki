@@ -202,6 +202,253 @@ Compositions
 
 ====Orientasi====
 
+```json
+                 "id": 58,
+                    "weight": 2,
+                    "count": 11428,
+                    "title": "Sequence",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 30,
+                            "weight": 1,
+                            "count": 11411,
+                            "title": "Artifact",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 31,
+                                    "weight": 1,
+                                    "count": 11341,
+                                    "title": "Artifact1",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "internal",
+                                    "from": 1,
+                                    "init": "external",
+                                    "label": "Optimasi",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 2,
+                                    "items": []
+                                },
+                                {
+                                    "id": 32,
+                                    "weight": 2,
+                                    "count": 11359,
+                                    "title": "Artifact2",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "internal",
+                                    "from": 2,
+                                    "init": "internal",
+                                    "label": "Cloud-Task-API",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 3,
+                                    "items": []
+                                },
+                                {
+                                    "id": 33,
+                                    "weight": 3,
+                                    "count": 11373,
+                                    "title": "Artifact3",
+                                    "category": "main",
+                                    "event": "property",
+                                    "flow": "internal",
+                                    "from": 3,
+                                    "init": "internal",
+                                    "label": "Cloud-Site-API",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 4,
+                                    "items": []
+                                },
+                                {
+                                    "id": 34,
+                                    "weight": 4,
+                                    "count": 11385,
+                                    "title": "Artifact4",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "external",
+                                    "from": 4,
+                                    "init": "internal",
+                                    "label": "Google-Ads-API",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 5,
+                                    "items": []
+                                },
+                                {
+                                    "id": 35,
+                                    "weight": 5,
+                                    "count": 11393,
+                                    "title": "Artifact5",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "external",
+                                    "from": 5,
+                                    "init": "internal",
+                                    "label": "Google-Trend-API",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 2,
+                                    "items": []
+                                },
+                                {
+                                    "id": 36,
+                                    "weight": 6,
+                                    "count": 11400,
+                                    "title": "Artifact6",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "external",
+                                    "from": 5,
+                                    "init": "external",
+                                    "label": "eShop SEO",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 6,
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 37,
+                            "weight": 2,
+                            "count": 11417,
+                            "title": "Method",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 38,
+                                    "weight": 1,
+                                    "count": 11342,
+                                    "title": "Method1",
+                                    "category": "user",
+                                    "label": "Stok Barang",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 39,
+                                    "weight": 2,
+                                    "count": 11360,
+                                    "title": "Method2",
+                                    "category": "user",
+                                    "label": "Stok Barang",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 40,
+                                    "weight": 3,
+                                    "count": 11374,
+                                    "title": "Method3",
+                                    "category": "user",
+                                    "label": "Peluang Terbaik",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 41,
+                                    "weight": 4,
+                                    "count": 11386,
+                                    "title": "Method4",
+                                    "category": "user",
+                                    "label": "Portfolio",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 42,
+                                    "weight": 5,
+                                    "count": 11394,
+                                    "title": "Method5",
+                                    "category": "user",
+                                    "label": "Network",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 43,
+                            "weight": 3,
+                            "count": 11423,
+                            "title": "Property",
+                            "category": "user",
+                            "label": "Buka Toko",
+                            "run_time": "/bin/python",
+                            "tag_name": "ubuntu",
+                            "items": [
+                                {
+                                    "id": 44,
+                                    "weight": 1,
+                                    "count": 11343,
+                                    "title": "Property1",
+                                    "category": "user",
+                                    "label": "Stok Barang",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 45,
+                                    "weight": 2,
+                                    "count": 11361,
+                                    "title": "Property2",
+                                    "category": "user",
+                                    "label": "Stok Barang",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 46,
+                                    "weight": 3,
+                                    "count": 11375,
+                                    "title": "Property3",
+                                    "category": "user",
+                                    "label": "Peluang Terbaik",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 47,
+                                    "weight": 4,
+                                    "count": 11387,
+                                    "title": "Property4",
+                                    "category": "main",
+                                    "label": "Portfolio",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 48,
+                                    "weight": 5,
+                                    "count": 11395,
+                                    "title": "Property5",
+                                    "category": "main",
+                                    "label": "Network",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+```
+
 [[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
 
 ===Metode===
