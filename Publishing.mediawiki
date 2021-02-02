@@ -1266,8 +1266,8 @@ Prosesnya akan melibatkan gabungan 3 layar (2,3,5) dengan pertama 165 angka prim
 ```json
  id: 50-54
 |---------|
-  49 to 68
-     Δ
+  49 to 68.                                          π(61)={18}
+     Δ                                                   Δ
    id: 55   id: 57    id: 58    id: 59     id: 60      id: 61    id: 62-64
 |---------|---------|---------|---------|----------|-----------|-----------|
  {69}- 78   79 - 83   83 - 85   85 - 95  {96}- 113   114 - 139   140 - 165
@@ -1275,7 +1275,10 @@ Prosesnya akan melibatkan gabungan 3 layar (2,3,5) dengan pertama 165 angka prim
                              id: 56     Δ      id: 65
                                     156 - 165
                                      crossing
-                                   id: 66,67,68
+                              id: 65-67 x id: 68-71
+                                      Δ           Δ
+                                 π(67)={19}  π(71)={20}
+                                           
 ```
 
 Polaritas angka enam (6) ada di angka prima ke-18 yaitu enampuluh satu (61). Karena itu pola ini ditrigger oleh angka dua (2) sebagai prima terkecil yang memunculkan polaritas 18.
