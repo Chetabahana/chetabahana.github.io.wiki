@@ -1381,9 +1381,11 @@ id: 56
 ---+-----+-----
 ```
 
+Seperti dijelaskan sebelumnya target koneksi disini adalah id: '''56 ke 57''' namun saat awal adanya di '''id: 55'''. Ini karena ''Piramida Skema'' belum menjadi ''Piramida Eksekusi''.
+
 ```json
        {
-            "id": 55,
+            "id":{55},
             "weight": 5,
             "count": 11437,
             "title": "Skema",
