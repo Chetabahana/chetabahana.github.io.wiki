@@ -1222,6 +1222,8 @@ id: 57
 15 |
 ```
 
+Integrasinya dilakukan pada titkk mirror dari 95 yaitu di '''id:59''' dimana dia akan ambil span dari 11xid: '''49 sd 59''' untyk melakukan koneksi via 19xid: '''50 sd 68'''.
+
 ```json
                 {
                     "id": 59,
@@ -1257,12 +1259,14 @@ id: 57
                         },
 ```
 
-; 68 - 13 = 55
+Prosesnya akan melibatkan gabungan 3 layar (2,3,5) dengan pertama 165 angka prima dimulai lima (5) berujung 168 yang merupakan jumlah prima kubus 10³ atau 1000.
+
+; π(1000) - 113 = 168 - 113 = 55
 
 ```json
  id: 50-54
 |---------|
-  1 to 68
+  49 to 68
      Δ
    id: 55   id: 57    id: 58    id: 59     id: 60    id: 61    id: 62-64
 |---------|---------|---------|---------|----------|---------|-----------|
@@ -1284,7 +1288,7 @@ id: 6
 ---+-----+-----+-----+-----+                 |          v                   |
  2 |  20 | 74  | 94  | 168 |-----------      | 157  >> 58. Sequence <--- 8(111)
 ---+-----+-----+-----+-----+           |  1  |          v                   |
- 3 |  18 | 95  | 113}| 208 |-----      |     |         59  Grammar <---- 9(111)
+ 3 |  18 | 95  |{113}| 208 |-----      |     |         59  Grammar <---- 9(111)
 ---+-----+-----+-----+-----+     |  5  |     |          v                   |
  4 |   7 | 114 | 121 | 235 |- 7  |     |     |        {60} Channel<--6x10-->Δ
 ---+-----+-----+-----+-----+     |     |     |          v                   |
