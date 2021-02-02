@@ -450,6 +450,24 @@ Kita bahas lebih lanjut pada bagian berikutnya.
 
 ====Komposisi====
 
+```json
+id: 55
+
+---+-----+-----
+ 1 | 1   | 28
+---+-----+-----
+ 2 | 29  | 36
+---+-----+-----
+ 3 | 37  | 40
+---+-----+-----
+ 4 | 41  | 45
+---+-----+-----
+ 5 | 46  | 61
+---+-----+-----
+ 6 | 62  | 78
+---+-----+-----
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
 
 Karena base input ada di angka 12 maka span ada di angka '''''[[77#Pola|tujuhpuluh tujuh (77)]]'''''. Jadi kita terminasi di angka  ini. Selebihnya kita kembalikan ke formasi dasarnya
