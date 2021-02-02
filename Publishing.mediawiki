@@ -449,25 +449,6 @@ Jadi ada selisih 2x100 terhadap antara 2x17 ke 89 dengan 17². Apakah ini ada ko
 Kita bahas lebih lanjut pada bagian berikutnya.
 
 ====Komposisi====
-
-```json
-id: 55
-
----+-----+-----
- 1 | 1   | 28
----+-----+-----
- 2 | 29  | 36
----+-----+-----
- 3 | 37  | 40
----+-----+-----
- 4 | 41  | 45
----+-----+-----
- 5 | 46  | 61
----+-----+-----
- 6 | 62  | 78
----+-----+-----
-```
-
 [[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
 
 Karena base input ada di angka 12 maka span ada di angka '''''[[77#Pola|tujuhpuluh tujuh (77)]]'''''. Jadi kita terminasi di angka  ini. Selebihnya kita kembalikan ke formasi dasarnya
@@ -959,35 +940,23 @@ Proses pada pola 19xid: '''30 sd 48''' ini berujung di angka 85. Bagan Grammar a
 
 ==Integrasi==
 
-Arahnya mundur dari id: '''102 ke 92''' sehingga didapat konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,156,<b>397</b>,112,<b>285</b>,157,102,166,314) dimana 285 jatuh di id: 96.
-
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114 = 43 +71
 
 ```json
-id: 96
+id: 55
 
- i | q   | r  | o  |   primes
-===+=====+====+====+=====+=====
- 1 | 1   | 5  | 20 |  76 |  76
----+-----+----+----+-----+-----
- 2 | 6   | 8  | 11 |  11 |  87
----+-----+----+----+-----+-----
- 3 | 9   | 14 | 23 | 116 | 203
----+-----+----+----+-----+-----
- 4 | 15  | 18 | 13 |  62 | 265
----+-----+----+----+-----+-----
- 5 | 19  | 19 |  5 |  20 | 285
-===+=====+====+====+=====+=====
-15 | 50  | 64 | 72 | 285 | 285
-
-Permutations:
-5 = 1 + 4
-15 = 9 + 6
-19 = 5 + 14
-72 = 4 x 18
-114 = 72 + 42
-285 = 15 x 19
-47 = 15th prime
+---+-----+-----
+ 1 | 1   | 28
+---+-----+-----
+ 2 | 29  | 36
+---+-----+-----
+ 3 | 37  | 40
+---+-----+-----
+ 4 | 41  | 45
+---+-----+-----
+ 5 | 46  | 61
+---+-----+-----
+ 6 | 62  | 78
+---+-----+-----
 ```
 
 Angka ''112 ke 114'' diapit oleh '''285 dan 397''' yaitu objek id: ''96 dan 98'' yang berlaku sebagai format transkrip dan translasi Skema-12  dari '''139 ke 286''' pada proses ''156 ke 157''.
@@ -1022,7 +991,38 @@ Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan da
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/90983348-9d4b4680-e597-11ea-97a5-039b05e1c70e.png width=300>]]
 
-<br>Filosofi dari uraian di atas adalah bahwa walaupun angka tujuh (7) berlaku dominan sebagai pola bagi apapun input output maka satu²nya yang tidak bisa dia garap adalah angka ''[[0#Pola|nol (0)]]''.
+<br>Jadi arahnya mundur dari id: '''102 ke 92''' sehingga konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,156,<b>397</b>,112,<b>285</b>,157,102,166,314) dimana 285 jatuh di id: 96.
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114 = 43 +71
+
+```json
+id: 96
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 1   | 5  | 20 |  76 |  76
+---+-----+----+----+-----+-----
+ 2 | 6   | 8  | 11 |  11 |  87
+---+-----+----+----+-----+-----
+ 3 | 9   | 14 | 23 | 116 | 203
+---+-----+----+----+-----+-----
+ 4 | 15  | 18 | 13 |  62 | 265
+---+-----+----+----+-----+-----
+ 5 | 19  | 19 |  5 |  20 | 285
+===+=====+====+====+=====+=====
+15 | 50  | 64 | 72 | 285 | 285
+
+Permutations:
+5 = 1 + 4
+15 = 9 + 6
+19 = 5 + 14
+72 = 4 x 18
+114 = 72 + 42
+285 = 15 x 19
+47 = 15th prime
+```
+
+Filosofi dari uraian di atas adalah bahwa walaupun angka tujuh (7) berlaku dominan sebagai pola bagi apapun input output maka satu²nya yang tidak bisa dia garap adalah angka ''[[0#Pola|nol (0)]]''.
 
 ```json
 17: Package
