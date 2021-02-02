@@ -1381,6 +1381,64 @@ id: 56
 ---+-----+-----
 ```
 
+```json
+       {
+            "id": 55,
+            "weight": 5,
+            "count": 11437,
+            "title": "Skema",
+            "category": "user",
+            "items": [
+                {
+                    "id": 57,
+                    "weight": 1,
+                    "count": 11427,
+                    "title": "Flowchart",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 20,
+                            "weight": 1,
+                            "count": 11408,
+                            "title": "Operation",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 21,
+                                    "weight": 1,
+                                    "count": 11334,
+                                    "title": "Inputoutput",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 22,
+                                    "weight": 2,
+                                    "count": 11352,
+                                    "title": "Subroutine",
+                                    "category": "main",
+                                    "items": []
+                                },
+                                {
+                                    "id": 23,
+                                    "weight": 3,
+                                    "count": 11369,
+                                    "title": "Condition",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 24,
+                                    "weight": 4,
+                                    "count": 11382,
+                                    "title": "Parallel",
+                                    "category": "main",
+                                    "items": []
+                                }
+                            ]
+                        },
+```
+
 Disini kita akan lakukan Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
 
 [[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
