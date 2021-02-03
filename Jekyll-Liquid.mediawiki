@@ -301,12 +301,14 @@ id: 4
 62: Tree: 63-68 (6x)               6x+34x ------> 40x
 ```
 
+Sekarang kita palindrome '''34 ke 43''' dengan cara terminasi di span ''29 ke 50'' menjadi ''29 ke 43'' maka hasil akhirnya akan kita jumpai skema silang prime ke-114 yaitu 619.
+
 ```json
 57: Flowchart: 69-85 {17x}
 58: Sequence: 86-103 (18x)
 59: Grammar: 104-114 1-8 (19x)
 60: Channel: 9-28 (20x)
-61: Route: 29-43 (15x)
+61: Route: 29-{43} (15x)
 62: Tree: 44-49 50-68 {6,19}x ---> 6 & 19 = 619 = 114th prime
 ```
 
