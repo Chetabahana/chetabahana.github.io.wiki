@@ -54,6 +54,75 @@ Jadi saya apa boleh buat, solusi nya ya mesti mikir aja sendiri..
 
 ===Kelas===
 
+[[<img src=https://www.jekyll.com.cn/img/jekylllayoutconcept.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
+
+```
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "{{ site.title | xml_escape }}",
+    "description": {{ site.description | jsonify }},
+    "home_page_url": "{{ "/" | absolute_url }}",
+    "feed_url": "{{ page.url | absolute_url }}",{% if page.redirect.from %}
+    "redirect_from": "{{ page.redirect.from | absolute_url }}",{% endif %}
+    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
+    "items": [{% comment %} assign the required variables {% endcomment %}{% assign my_size = 0 %}{% assign my_tab = "    " %}{% assign my_path = "" | split: "," %}{% assign atributs = "weight, title, next, content, output, previous, relative_path, id, collection, excerpt, categories, ext, tags, path, url, draft, slug" | split:", " %}{% assign assets = site.assets | sort:0 %}{% comment %} get current size of json {% endcomment %}{% for asset in assets %}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size > my_size %}{% assign my_path = my_path | push:size %}{% assign my_size = size %}{% endif %}{% endfor %}{% comment %} sort the weight of json items {% endcomment %}{% assign assets = site.assets | sort: 'weight' %}{% assign my_paths = "" | split: "," %}{% for my_size in my_path reversed %}{% for asset in assets %}{% unless asset.layout == "assets/section" %}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size == my_size %}{% assign my_paths = my_paths | push:asset %}{{ asset.path }}
+    {% endif %}{% endunless %}{% endfor %}{% endfor %}
+    ]
+}
+```
+output
+```
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Chetabahana Project - A Way To Win The Market | GitHub Page",
+    "description": "Halaman Presentasi dari 'Chetabahana Project' berikut Tutorial Situs GitHub dengan Jeckyll",
+    "home_page_url": "https://chetabahana.github.io/",
+    "feed_url": "https://chetabahana.github.io/01/feed.json",
+    "redirect_from": "https://chetabahana.github.io/01/feed.json",
+    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
+    "items": [_assets/section/skema/sequence/method/method1.md
+    _assets/section/skema/sequence/object/object1.md
+    _assets/section/skema/railroad/sequence/cube.coffee
+    _assets/section/skema/sequence/method/method2.md
+    _assets/section/skema/sequence/object/object2.md
+    _assets/section/skema/railroad/sequence/square.coffee
+    _assets/section/skema/sequence/method/method3.md
+    _assets/section/skema/sequence/object/object3.md
+    _assets/section/skema/sequence/method/method4.md
+    _assets/section/skema/sequence/object/object4.md
+    _assets/section/skema/sequence/method/method5.md
+    _assets/section/skema/sequence/object/object5.md
+    _assets/section/skema/sequence/method/method6.md
+    _assets/section/skema/sequence/object/object6.md
+    _assets/section/skema/sequence/object.md
+    _assets/section/skema/flowchart/start.md
+    _assets/section/skema/railroad/Sequence.js
+    _assets/section/skema/sequence/method.md
+    _assets/section/skema/flowchart/end.md
+    _assets/section/skema/railroad/Stack.json
+    _assets/section/skema/flowchart/operation.md
+    _assets/section/skema/railroad/OptionalSequence.js
+    _assets/section/skema/flowchart/inputoutput.md
+    _assets/section/skema/railroad/Choice.css
+    _assets/section/skema/flowchart/subroutine.md
+    _assets/section/skema/railroad/MultipleChoice.md
+    _assets/section/skema/flowchart/condition.md
+    _assets/section/skema/railroad/Optional.md
+    _assets/section/skema/flowchart/parallel.md
+    _assets/section/skema/railroad/OneOrMore.md
+    _assets/section/skema/railroad/ZeroOrMore.md
+    _assets/section/skema/scenetree.md
+    _assets/section/skema/flowchart.md
+    _assets/section/skema/sequence.md
+    _assets/section/skema/nodelinks.md
+    _assets/section/skema/railroad.md
+    _assets/feed.md
+    ]
+}
+```
+
+====Prinsip====
+
 [[Home#Polarisasi|<img src=https://user-images.githubusercontent.com/36441664/79077925-0213ac00-7d2f-11ea-8de8-926dad33caf0.png width=700>]]
 
 ```json
@@ -113,8 +182,7 @@ Compositions
      |------- 121 -------|
 ```
 
-====Prinsip====
-
+====Flexible====
 
 ```json
 Chetabahana Project
@@ -443,7 +511,6 @@ Daftar Isi
 
 [[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
 
-====Flexible====
 ===Object===
 
 ```json
@@ -1158,73 +1225,6 @@ Permutation:
 [[<img src=https://user-images.githubusercontent.com/36441664/71596301-950a4b00-2b71-11ea-9fd2-a053c40103a1.png>|https://stackoverflow.blog/2017/09/06/incredible-growth-python/]]
 
 ===Interface===
-
-[[<img src=https://www.jekyll.com.cn/img/jekylllayoutconcept.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
-
-```
-{
-    "version": "https://jsonfeed.org/version/1",
-    "title": "{{ site.title | xml_escape }}",
-    "description": {{ site.description | jsonify }},
-    "home_page_url": "{{ "/" | absolute_url }}",
-    "feed_url": "{{ page.url | absolute_url }}",{% if page.redirect.from %}
-    "redirect_from": "{{ page.redirect.from | absolute_url }}",{% endif %}
-    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
-    "items": [{% comment %} assign the required variables {% endcomment %}{% assign my_size = 0 %}{% assign my_tab = "    " %}{% assign my_path = "" | split: "," %}{% assign atributs = "weight, title, next, content, output, previous, relative_path, id, collection, excerpt, categories, ext, tags, path, url, draft, slug" | split:", " %}{% assign assets = site.assets | sort:0 %}{% comment %} get current size of json {% endcomment %}{% for asset in assets %}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size > my_size %}{% assign my_path = my_path | push:size %}{% assign my_size = size %}{% endif %}{% endfor %}{% comment %} sort the weight of json items {% endcomment %}{% assign assets = site.assets | sort: 'weight' %}{% assign my_paths = "" | split: "," %}{% for my_size in my_path reversed %}{% for asset in assets %}{% unless asset.layout == "assets/section" %}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size == my_size %}{% assign my_paths = my_paths | push:asset %}{{ asset.path }}
-    {% endif %}{% endunless %}{% endfor %}{% endfor %}
-    ]
-}
-```
-output
-```
-{
-    "version": "https://jsonfeed.org/version/1",
-    "title": "Chetabahana Project - A Way To Win The Market | GitHub Page",
-    "description": "Halaman Presentasi dari 'Chetabahana Project' berikut Tutorial Situs GitHub dengan Jeckyll",
-    "home_page_url": "https://chetabahana.github.io/",
-    "feed_url": "https://chetabahana.github.io/01/feed.json",
-    "redirect_from": "https://chetabahana.github.io/01/feed.json",
-    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
-    "items": [_assets/section/skema/sequence/method/method1.md
-    _assets/section/skema/sequence/object/object1.md
-    _assets/section/skema/railroad/sequence/cube.coffee
-    _assets/section/skema/sequence/method/method2.md
-    _assets/section/skema/sequence/object/object2.md
-    _assets/section/skema/railroad/sequence/square.coffee
-    _assets/section/skema/sequence/method/method3.md
-    _assets/section/skema/sequence/object/object3.md
-    _assets/section/skema/sequence/method/method4.md
-    _assets/section/skema/sequence/object/object4.md
-    _assets/section/skema/sequence/method/method5.md
-    _assets/section/skema/sequence/object/object5.md
-    _assets/section/skema/sequence/method/method6.md
-    _assets/section/skema/sequence/object/object6.md
-    _assets/section/skema/sequence/object.md
-    _assets/section/skema/flowchart/start.md
-    _assets/section/skema/railroad/Sequence.js
-    _assets/section/skema/sequence/method.md
-    _assets/section/skema/flowchart/end.md
-    _assets/section/skema/railroad/Stack.json
-    _assets/section/skema/flowchart/operation.md
-    _assets/section/skema/railroad/OptionalSequence.js
-    _assets/section/skema/flowchart/inputoutput.md
-    _assets/section/skema/railroad/Choice.css
-    _assets/section/skema/flowchart/subroutine.md
-    _assets/section/skema/railroad/MultipleChoice.md
-    _assets/section/skema/flowchart/condition.md
-    _assets/section/skema/railroad/Optional.md
-    _assets/section/skema/flowchart/parallel.md
-    _assets/section/skema/railroad/OneOrMore.md
-    _assets/section/skema/railroad/ZeroOrMore.md
-    _assets/section/skema/scenetree.md
-    _assets/section/skema/flowchart.md
-    _assets/section/skema/sequence.md
-    _assets/section/skema/nodelinks.md
-    _assets/section/skema/railroad.md
-    _assets/feed.md
-    ]
-}
-```
 
 [[http://fabian-kostadinov.github.io/public/img/2014-11-13-installation-of-jekyll-auth.png]]
 
