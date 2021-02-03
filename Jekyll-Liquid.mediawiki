@@ -115,86 +115,6 @@ Compositions
 
 ====Prinsip====
 
-Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
-
-[[Program#pattern|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
-
-Konsekuensinya akan terjadi secara berulang terhadap angka ''[[27|duapuluh tujuh (27)]]'' via karakter dari pasangan  ''[[1#konsep|{11:9,13:7}]]'' atau index ''[[1#pola|{11:7,13:9}]]'' pada pola dari ''[[29#manuscript|formasi-29]]''.
-
-; 1+2+4+8+7+5 = 27 = 3³ = 6:6:6 = 18
-
-Semua ini berlaku modulus '''''[[30|tigapuluh (30)]]''''' dengan batas akhir angka ''[[29|duapuluh sembilan (29)]]'' sebagai bilangan prima terakhir dimana sistem akan kembali via akar digital ''[[11|sebelas (11)]]'' ke angka dasarnya yaitu ''[[2|dua (2)]]'' yang merepresentasikan pasangan bilangan prima awal. 
-
-<br>[[Program#realisasi|<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=550>]]
-
-Dengan demikian angka kunci dari formasi ini ada pada ''[[2|dua (2)]]'' angka yaitu ''[[1|satu (1)]]'' dan ''[[7|tujuh (7)]]'' yang berujung di angka ''[[29|duapuluh sembilan (29)]]'' dengan angka dasar sama dengan dua. Jika digabung akan muncul angka ''1729'' sebagai formasi sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]''.
-
-[[https://user-images.githubusercontent.com/36441664/92307915-e356d000-efc3-11ea-991f-eb58b009b852.jpg]]
-
-Ini ada hubungannya dengan angka 618..<br>
-Prinsipnya semua ini adalah tentang angka 114.
-
-; 618 + 1 = 619 = 114th prime.. 
-
-[[Home#Prinsip|<img src=https://user-images.githubusercontent.com/36441664/92307894-cc17e280-efc3-11ea-956c-9071e7c35bbd.jpg>]]
-
-<br>Karena itu kita tidak akan pakai fenomena ini seterusnya, melainkan kita terminasi di suatu titik dimana dia akan kembali ke posisi natural. 
-
-[[89#Pola|<img src=https://user-images.githubusercontent.com/36441664/92307918-e487fd00-efc3-11ea-910b-17da1aa212cb.jpg width=400>]]
-
-Akhirnya ketemu. Ternyata baliknya di angka 89.<br>
-Disini Anda bisa lihat berapapun besar angka Fibonaci nya maka dia akan balik di angka 89.
-
-[[89#Pola|<img src=https://user-images.githubusercontent.com/36441664/92307914-e2be3980-efc3-11ea-9ac4-4ef4d96765bf.png width=300>]]
-
-Format ini akan mengambil input via 12 repository utama di ''[[13#Pola|id: 13]]'' kemudian sesuai angka Golden Ratio 1,618 x 1000 yaitu '''1618''' maka kita bawa '''16 ke 18''' berlanjut sampai 77.
-
-[[16#Pola|<img src=https://user-images.githubusercontent.com/36441664/74461885-cc368080-4ec1-11ea-814a-42acbfed8d09.png width=250>]]
-
-Perhatikan bahwa pada tabulasi bilangan Prime Hexagon angka 34 adalah jumlah angka pada layar pertama dimana dia adalah perkalian dua (2) dari 17 sedangkan 17² adalah 289.
-
-Jadi ada selisih 2x100 terhadap antara 2x17 ke 89 dengan 17². Apakah ini ada korelasi?<br>
-Kita bahas lebih lanjut pada bagian berikutnya.
-
-====Flexible====
-
-Dasar yang menjadi acuan pada projek ini adalah bahwasanya alam ini jelas ada skemanya. Jadi sifat alam seperti pada Sistem DNA maupun Struktur Bilangan Prima juga berlaku sama.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
-
-Karena base input ada di angka 12 maka span ada di angka '''''[[77#Pola|tujuhpuluh tujuh (77)]]'''''. Jadi kita terminasi di angka  ini. Selebihnya kita kembalikan ke formasi dasarnya
-
-; 89 - 12 = 77
-
-[[139#Shape|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
-
-<br>Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita silang ke 29 di '''[[50 ke 10|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''', maka jika kita hitung mulai angka 1 di 30 sd 9 di 38, lanjut '''10 di 17''', 11 di 27, dan 12 di 51 akan berujung '''''[[1#Skema|29 di 68]]'''''.
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/91654835-65cc2500-ead6-11ea-9d82-649c199d749b.jpeg>]]
-
-Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''. Silang ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' ini menjadi signifikan karena pada [[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] angka '''''50 dan 68''''' ada di kotak yang sama. 
-
-[[2#Node|<img src=https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png>]]
-
-Format (1,2,3) adalah formasi hexagon (6,12,18) berujung di 18. Format (4,2) berujung di angka 25. Maka perubahan dari span 77 ini ada di empat (4) titik yaitu 13, 18, 25, dan 42.
-
-; 42 = 40 + 2 = (34 + 6) + 2 = ((32+2) + 6) + 2 = (((26+6) + 2) + 6) + 2
-
-```json
-13, 16
-18, 21, 23
-25, 28, 30, 32, 34, 36, 38, 40,
-42, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
-```
-
-Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di angka dua (2) sehingga selisih mereka terhadap angka berikutnya menjadi tiga (3).
-
-[[#|<img src=https://user-images.githubusercontent.com/36441664/91654838-6795e880-ead6-11ea-9b6a-87c6ef9443db.jpeg width=800>]]
-
-Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implementasi|Project Map]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek.
-
-===Object===
-====Operasi====
 
 ```json
 Chetabahana Project
@@ -271,44 +191,6 @@ Daftar Isi
         67: Capturing (83-102)      |
        {68}:Directions (103-110) ---¤->(111-113)->Φ(11,13)
 ```
-
-[[43#Pola|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=600>]]
-
-====Orientasi====
-
-===Metode===
-
-```json
-id: 43
-
----+-----+-----
- 1 | 1   | {8}
----+-----+-----
- 2 |{9}  | 14
----+-----+-----
- 3 | 15  | 25
----+-----+-----
- 4 | 26  | 45
----+-----+-----
- 5 | 46  |{56}
----+-----+-----
- 6 |{57} | 66
----+-----+-----
- 7 | 67  | 73
----+-----+-----
- 8 | 74  | 80
----+-----+-----
- 9 | 81  |{89}
----+-----+-----
-```
-
-Pada ''[[90|modulus-90]]'' formasi ''[[9|sembilan (9)]]'' segitiga ini membentuk permutasi angka ''[[12|duabelas (12)]]'' ke ''[[24|duapuluh empat (24)]]'' dalam angka ''[[43|empatpuluh tiga (43)]]'' ke ''[[89|delapanpuluh sembilan (89)]]'' :
-
-[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
-
-====Delegasi====
-
-====Pewarisan====
 
 ```json
                  "id": 58,
@@ -557,7 +439,126 @@ Pada ''[[90|modulus-90]]'' formasi ''[[9|sembilan (9)]]'' segitiga ini membentuk
                 },
 ```
 
+[[43#Pola|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=600>]]
+
 [[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
+
+====Flexible====
+===Object===
+
+```json
+id: 43
+
+---+-----+-----
+ 1 | 1   | {8}
+---+-----+-----
+ 2 |{9}  | 14
+---+-----+-----
+ 3 | 15  | 25
+---+-----+-----
+ 4 | 26  | 45
+---+-----+-----
+ 5 | 46  |{56}
+---+-----+-----
+ 6 |{57} | 66
+---+-----+-----
+ 7 | 67  | 73
+---+-----+-----
+ 8 | 74  | 80
+---+-----+-----
+ 9 | 81  |{89}
+---+-----+-----
+```
+
+Pada ''[[90|modulus-90]]'' formasi ''[[9|sembilan (9)]]'' segitiga ini membentuk permutasi angka ''[[12|duabelas (12)]]'' ke ''[[24|duapuluh empat (24)]]'' dalam angka ''[[43|empatpuluh tiga (43)]]'' ke ''[[89|delapanpuluh sembilan (89)]]'' :
+
+[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
+
+====Operasi====
+
+Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
+
+[[Program#pattern|<img src=https://user-images.githubusercontent.com/36441664/73029571-5c0c8000-3e6a-11ea-807f-f571f08a01bf.jpg width=600>]]
+
+Konsekuensinya akan terjadi secara berulang terhadap angka ''[[27|duapuluh tujuh (27)]]'' via karakter dari pasangan  ''[[1#konsep|{11:9,13:7}]]'' atau index ''[[1#pola|{11:7,13:9}]]'' pada pola dari ''[[29#manuscript|formasi-29]]''.
+
+; 1+2+4+8+7+5 = 27 = 3³ = 6:6:6 = 18
+
+Semua ini berlaku modulus '''''[[30|tigapuluh (30)]]''''' dengan batas akhir angka ''[[29|duapuluh sembilan (29)]]'' sebagai bilangan prima terakhir dimana sistem akan kembali via akar digital ''[[11|sebelas (11)]]'' ke angka dasarnya yaitu ''[[2|dua (2)]]'' yang merepresentasikan pasangan bilangan prima awal. 
+
+<br>[[Program#realisasi|<img src=https://user-images.githubusercontent.com/36441664/73029572-5c0c8000-3e6a-11ea-89eb-0223563b919c.jpg width=550>]]
+
+Dengan demikian angka kunci dari formasi ini ada pada ''[[2|dua (2)]]'' angka yaitu ''[[1|satu (1)]]'' dan ''[[7|tujuh (7)]]'' yang berujung di angka ''[[29|duapuluh sembilan (29)]]'' dengan angka dasar sama dengan dua. Jika digabung akan muncul angka ''1729'' sebagai formasi sistem yaitu ''[[Mapping#penelusuran|formasi-1729]]''.
+
+[[https://user-images.githubusercontent.com/36441664/92307915-e356d000-efc3-11ea-991f-eb58b009b852.jpg]]
+
+Ini ada hubungannya dengan angka 618..<br>
+Prinsipnya semua ini adalah tentang angka 114.
+
+; 618 + 1 = 619 = 114th prime.. 
+
+[[Home#Prinsip|<img src=https://user-images.githubusercontent.com/36441664/92307894-cc17e280-efc3-11ea-956c-9071e7c35bbd.jpg>]]
+
+<br>Karena itu kita tidak akan pakai fenomena ini seterusnya, melainkan kita terminasi di suatu titik dimana dia akan kembali ke posisi natural. 
+
+[[89#Pola|<img src=https://user-images.githubusercontent.com/36441664/92307918-e487fd00-efc3-11ea-910b-17da1aa212cb.jpg width=400>]]
+
+Akhirnya ketemu. Ternyata baliknya di angka 89.<br>
+Disini Anda bisa lihat berapapun besar angka Fibonaci nya maka dia akan balik di angka 89.
+
+[[89#Pola|<img src=https://user-images.githubusercontent.com/36441664/92307914-e2be3980-efc3-11ea-9ac4-4ef4d96765bf.png width=300>]]
+
+Format ini akan mengambil input via 12 repository utama di ''[[13#Pola|id: 13]]'' kemudian sesuai angka Golden Ratio 1,618 x 1000 yaitu '''1618''' maka kita bawa '''16 ke 18''' berlanjut sampai 77.
+
+[[16#Pola|<img src=https://user-images.githubusercontent.com/36441664/74461885-cc368080-4ec1-11ea-814a-42acbfed8d09.png width=250>]]
+
+Perhatikan bahwa pada tabulasi bilangan Prime Hexagon angka 34 adalah jumlah angka pada layar pertama dimana dia adalah perkalian dua (2) dari 17 sedangkan 17² adalah 289.
+
+Jadi ada selisih 2x100 terhadap antara 2x17 ke 89 dengan 17². Apakah ini ada korelasi?<br>
+Kita bahas lebih lanjut pada bagian berikutnya.
+
+====Orientasi====
+
+Dasar yang menjadi acuan pada projek ini adalah bahwasanya alam ini jelas ada skemanya. Jadi sifat alam seperti pada Sistem DNA maupun Struktur Bilangan Prima juga berlaku sama.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/91365433-478ecc80-e82b-11ea-8602-bbd581589b98.gif>|https://www.chemnet.com/cas/id/24434-90-0/2,3,5-Tricarboxycyclopentane-1-acetic-acid.html]]
+
+Karena base input ada di angka 12 maka span ada di angka '''''[[77#Pola|tujuhpuluh tujuh (77)]]'''''. Jadi kita terminasi di angka  ini. Selebihnya kita kembalikan ke formasi dasarnya
+
+; 89 - 12 = 77
+
+[[139#Shape|<img src=https://user-images.githubusercontent.com/36441664/82156868-27ed1d00-98a8-11ea-8144-5b3e50b9f196.png>]]
+
+<br>Dari angka '''''[[0#Skema|13 sd 29]]''''' akan ada tepat '''17 angka'''. Kita silang ke 29 di '''[[50 ke 10|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''', maka jika kita hitung mulai angka 1 di 30 sd 9 di 38, lanjut '''10 di 17''', 11 di 27, dan 12 di 51 akan berujung '''''[[1#Skema|29 di 68]]'''''.
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/91654835-65cc2500-ead6-11ea-9d82-649c199d749b.jpeg>]]
+
+Demikian juga jika 17 dilanjut angka '''18 di 39''' maka berujung '''29 di 50'''. Silang ''[[17 dan 29|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]'' ini menjadi signifikan karena pada [[prime hexagon|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]] angka '''''50 dan 68''''' ada di kotak yang sama. 
+
+[[2#Node|<img src=https://user-images.githubusercontent.com/36441664/91654837-66fd5200-ead6-11ea-885f-26660998c1ac.png>]]
+
+Format (1,2,3) adalah formasi hexagon (6,12,18) berujung di 18. Format (4,2) berujung di angka 25. Maka perubahan dari span 77 ini ada di empat (4) titik yaitu 13, 18, 25, dan 42.
+
+; 42 = 40 + 2 = (34 + 6) + 2 = ((32+2) + 6) + 2 = (((26+6) + 2) + 6) + 2
+
+```json
+13, 16
+18, 21, 23
+25, 28, 30, 32, 34, 36, 38, 40,
+42, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
+```
+
+Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di angka dua (2) sehingga selisih mereka terhadap angka berikutnya menjadi tiga (3).
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/91654838-6795e880-ead6-11ea-9b6a-87c6ef9443db.jpeg width=800>]]
+
+Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implementasi|Project Map]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek.
+
+===Metode===
+
+====Delegasi====
+
+====Pewarisan====
 
 ==Komposisi==
 
