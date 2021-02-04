@@ -123,6 +123,139 @@ output
 
 ====Prinsip====
 
+Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
+
+; 6 x 12 = 72
+
+[[Bentuk#Skema|<img width=400 src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png>]]
+
+<br>Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
+
+; (5+7) / 6 = 12 / 6 = 2 = 1st prime
+
+```json
+id: 2
+
+---+-----+-----+-----+-----+
+ 1 | 19  | 1   | 20  | 21  |-----------------------
+---+-----+-----+-----+-----+                       |
+ 2 | 18  | 21  | 39  | 60  |-----------------      |
+---+-----+-----+-----+-----+                 |     |
+ 3 |{63} | 40  | 103 | 143 |-----------      |     |
+---+-----+-----+-----+-----+           |     |     |
+ 4 | 37  | 104 | 141 | 245 |-----      |     |     |
+---+-----+-----+-----+-----+     |     |     |     |
+ 5 | 10  | 142 | 152 | 294 |- 10 | 13  | 12  | 12  | 18
+---+-----+-----+-----+-----+     |     |     |     |
+ 6 | 24  | 153 | 177 | 332 |-----      |     |     |
+---+-----+-----+-----+-----+           |     |     |
+ 7 | 75  | 178 | 253 | 431 |-----------      |     |
+---+-----+-----+-----+-----+                 |     |
+ 8 | 30  | 254 | 284 | 538 |-----------------      |
+---+-----+-----+-----+-----+                       |
+ 9 | 1   | 285 | 286 | 571 |-----------------------
+===+=====+=====+=====+=====+
+45 | 277 |
+---+-----+
+
+Permutation:
+143 x 2 = 286
+143 = d(8), 286 = d(7)
+10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
+```
+
+Pola yang diberlakukan pada bagan adalah karakter angka yang dibahas pada halaman ''[[panduan|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Metode]]'' yaitu angka ''[[12 via 57|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]'' sebagai basis ''[[13 via 58|https://github.com/chetabahana/chetabahana.github.io/wiki/Sequence]]'' dimana porosnya adalah ''[[28 ke 29|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping]]'':
+
+; 1 + 57 + 81 = 139
+
+```json
+id: 57
+
+---+-----+-----
+ 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
+---+-----+-----
+ 2 | 16  | 17   Δ1 ---------------»  80
+---+-----+-----     } Δ3
+{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
+---+-----+-----          } Δ 10
+ 4 | 21  | 24   Δ3 ---------------»  82
+---+-----+-----     } Δ7
+ 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
+---+-----+-----
+15 |
+```
+
+Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita bagi berdasarkan arah panah yang masuk ke partisi yang bersangkutan maka semuanya akan ada ''[[12#Pola|duabelas (12)]]'':
+
+; [[Flowchart#Bentuk|Partisi-1]] (id: 79)
+# Proses '''[[Flowchart#Similar|1 ke 2]]''': Insert '''15''' titik angka ''1 sd 12'' dan ''13,17,29'' via format (1,2,3) dan (4,2)
+; [[Flowchart#Logics|Partisi-2]] (id: 80): 
+# Proses '''[[Flowchart#Layout|2 ke 3]]''': Invers Vektor 27:16 ke 14 Vektor sehingga total 15+14=29
+# Proses '''[[Flowchart#Typical|4 ke 3]]''': Invers Vektor 17:11 ke 27:16 sehingga delta 16-11='''5'''
+; [[Flowchart#Struktur|Partisi-3]] (id: 81):
+# Proses '''[[Flowchart#Sinergi|3 ke 5]]''': Duplikasi Blok '''18''' ke (21,22,23,24) via 15.
+# Proses '''[[Flowchart#Matriks|5 ke 4]]''': Duplikasi Blok '''19''' ke (25,26) via 16.
+# Proses '''[[Flowchart#Internal|6 ke 4]]''': Duplikasi Blok '''20''' ke (27,28,29) via 17.
+; [[Flowchart#Interaksi|Partisi-4]] (id:82):
+# Proses '''[[Flowchart#Kategori|5 ke 7]]''': Duplikasi Blok '''21''' ke (30,31)
+# Proses '''[[Flowchart#Delegasi|7 ke 8]]''': Duplikasi Blok '''22''' ke (32,33)
+# Proses '''[[Flowchart#Interface|8 ke 6]]''': Duplikasi Blok '''23''' ke (34,35)
+# Proses '''[[Flowchart#Formulasi|6 ke 7]]''': Duplikasi Blok '''24''' ke (36,37,38)
+; [[Flowchart#Eksternal|Partisi-5]] (id:83):
+# Proses '''[[Flowchart#Parameter|8 ke 9]]''': Translokasi 12 Vektor ke (39,40,41,42,43) via '''(25,26)'''
+# Proses '''[[Flowchart#Identifikasi|9 ke 10]]''': Translokasi 17 Blok ke (44,45,46,47,48,49,50) via '''(27,29)'''
+
+Poros ini diambil dari skema palindrome '''[[18#Pola|18 ke 81]]'''. Dimana jumlahnya dengan angka batas yaitu ''19 dan 81'' ini tepat di angka 100. Sehingga 114 ditansformasi ke angka 14.
+
+<br>[[81#Pola|<img src=https://user-images.githubusercontent.com/36441664/75865734-93415a00-5e36-11ea-820e-5e8283f9bb9a.png width=600>]]
+
+Maka seperti yang Anda lihat pola ''[[57#Pola|id: 57]]'' mengambil pijakan ke ''[[81#Pola|id: 81]]'' di angka '''10 dan 14''' dimana selisihnya adalah Δ4 sehingga titik awal pada basis sepuluh (10) jatuh di angka enam (6).
+
+; 1 + 11 + 102 = 12 + 112 = 114
+
+```json
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 100| 101|{102} 103| 104| 105| 106| 107|{108} 109| 110| 111| 112| 113|{114}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| 11 |{11}|  8 | {3}|  9 |  5 |  4 | {7}|  3 | {6}|  3 |  5 |  4 | {5}|  6 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+--
+|{40}| 36 | 28 | 14 |{33}| 23 |{17}| 25 | 10 | 26 |{19}| 23 |{15}| 23 | 20 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+--
+|164 |158 |123 | 71 |134 |{96}| 75 |114 | 42 | 95 | 80 |{81}| 47 | 71 | 80 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+       Δ     Δ         Δ        Δ         Δ                   Δ     Δ
+```
+
+Disini angka 114 akan dibawa ke prima ke-114 yaitu gabungan angka ''6 dan 19'' ke angka '''''619''''' dari pasangan prima ''(5,7)'' ke ''(11,13)'' via ''(17,19)'' yang tak lain adalah formasi [[Publishing#Prinsip|True Prime Pairs]].
+
+```json
+id: 6
+
+      123              247
+       Δ                Δ
+---+-----+-----+-----+-----+
+ 1 |  72 | 1   |{73} |  74 |-----------------          57. Flowchart <-- 7(111)
+---+-----+-----+-----+-----+                 |          v                   |
+ 2 |  20 |{74} | 94  |{168}|-----------      |{157} >>{58} Sequence <--- 8(111)
+---+-----+-----+-----+-----+           | {1} |          v                   |
+ 3 |  18 | 95  | 113 | 208 |-----      |     |         59. Grammar <---- 9(111)
+---+-----+-----+-----+-----+     | {5} |     |          v                   |
+ 4 |   7 |{114}| 121 | 235 |-{7} |     |     |         60. Channel<--6x10-->Δ
+---+-----+-----+-----+-----+     |     |     |          v                   |
+ 5 |  13 | 122 | 135 | 257 |-----      |     |{61} >>  61. Route - Φ(61)-->{16}
+---+-----+-----+-----+-----+           |     |          v                   |
+ 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
+---+-----+-----+-----+-----+                 |          v                   |
+ 7 |   9 |{156}|{165}| 321 |----------------           63. Out --- Φ(63)-->{369}
+---+-----+-----+-----+-----+
+      Δ                 Δ
+     139               286              
+```
+
+Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[68 dan 86|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''' dimana '''22''' selisihnya akan menjadi basis dari siklus 25 ke 43 dan 43 ke 71 sampai ke angka 114.
+
+Formasi dari ''[[6#Pola|id: 6]]'' saya alokasikan di repository yang saya beri nama '''''[[Core|https://github.com/chetabahana/core]]''''' dimana seperti sudah dibahas, algoritmanya diatur dalam format '''[[Publishing#Delegasi|1 dan 6]]''' via ''[[16#Pola|id: 16]]''.
+
 ====Flexible====
 
 ```json
@@ -925,139 +1058,6 @@ Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4
 ====Faktorisasi====
 
 ===Modulasi===
-
-Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
-
-; 6 x 12 = 72
-
-[[Bentuk#Skema|<img width=400 src=https://user-images.githubusercontent.com/36441664/92217447-e5d10100-eec1-11ea-9953-2dd2122f4bf3.png>]]
-
-<br>Berdasarkan prinsip minor hexagon maka di akhir proses kita akan berujung di skema yang sama yaitu 0 ke 1 sehingga unit objek yang dihasilkan berlaku sebagai ''[[input|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/create-a-basic-javascript-object]]'' bagi proses berikutnya.
-
-; (5+7) / 6 = 12 / 6 = 2 = 1st prime
-
-```json
-id: 2
-
----+-----+-----+-----+-----+
- 1 | 19  | 1   | 20  | 21  |-----------------------
----+-----+-----+-----+-----+                       |
- 2 | 18  | 21  | 39  | 60  |-----------------      |
----+-----+-----+-----+-----+                 |     |
- 3 |{63} | 40  | 103 | 143 |-----------      |     |
----+-----+-----+-----+-----+           |     |     |
- 4 | 37  | 104 | 141 | 245 |-----      |     |     |
----+-----+-----+-----+-----+     |     |     |     |
- 5 | 10  | 142 | 152 | 294 |- 10 | 13  | 12  | 12  | 18
----+-----+-----+-----+-----+     |     |     |     |
- 6 | 24  | 153 | 177 | 332 |-----      |     |     |
----+-----+-----+-----+-----+           |     |     |
- 7 | 75  | 178 | 253 | 431 |-----------      |     |
----+-----+-----+-----+-----+                 |     |
- 8 | 30  | 254 | 284 | 538 |-----------------      |
----+-----+-----+-----+-----+                       |
- 9 | 1   | 285 | 286 | 571 |-----------------------
-===+=====+=====+=====+=====+
-45 | 277 |
----+-----+
-
-Permutation:
-143 x 2 = 286
-143 = d(8), 286 = d(7)
-10 + 13 + 12 + 12 + 18 = 65 = d(11) = d(2)
-```
-
-Pola yang diberlakukan pada bagan adalah karakter angka yang dibahas pada halaman ''[[panduan|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Metode]]'' yaitu angka ''[[12 via 57|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart]]'' sebagai basis ''[[13 via 58|https://github.com/chetabahana/chetabahana.github.io/wiki/Sequence]]'' dimana porosnya adalah ''[[28 ke 29|https://github.com/chetabahana/chetabahana.github.io/wiki/Mapping]]'':
-
-; 1 + 57 + 81 = 139
-
-```json
-id: 57
-
----+-----+-----
- 1 | 1   |{15}  Δ14 --------------» {79} = 22th prime
----+-----+-----
- 2 | 16  | 17   Δ1 ---------------»  80
----+-----+-----     } Δ3
-{3}|{18} | 20   Δ2 ---------------»  81 > β(81) = β(57) = {4}
----+-----+-----          } Δ 10
- 4 | 21  | 24   Δ3 ---------------»  82
----+-----+-----     } Δ7
- 5 | 25  |{29}  Δ4 ---------------» {83} = 23th prime
----+-----+-----
-15 |
-```
-
-Partisi ini dapat kita uraikan berdasarkan proses. Supaya tidak overlap, kita bagi berdasarkan arah panah yang masuk ke partisi yang bersangkutan maka semuanya akan ada ''[[12#Pola|duabelas (12)]]'':
-
-; [[Flowchart#Bentuk|Partisi-1]] (id: 79)
-# Proses '''[[Flowchart#Similar|1 ke 2]]''': Insert '''15''' titik angka ''1 sd 12'' dan ''13,17,29'' via format (1,2,3) dan (4,2)
-; [[Flowchart#Logics|Partisi-2]] (id: 80): 
-# Proses '''[[Flowchart#Layout|2 ke 3]]''': Invers Vektor 27:16 ke 14 Vektor sehingga total 15+14=29
-# Proses '''[[Flowchart#Typical|4 ke 3]]''': Invers Vektor 17:11 ke 27:16 sehingga delta 16-11='''5'''
-; [[Flowchart#Struktur|Partisi-3]] (id: 81):
-# Proses '''[[Flowchart#Sinergi|3 ke 5]]''': Duplikasi Blok '''18''' ke (21,22,23,24) via 15.
-# Proses '''[[Flowchart#Matriks|5 ke 4]]''': Duplikasi Blok '''19''' ke (25,26) via 16.
-# Proses '''[[Flowchart#Internal|6 ke 4]]''': Duplikasi Blok '''20''' ke (27,28,29) via 17.
-; [[Flowchart#Interaksi|Partisi-4]] (id:82):
-# Proses '''[[Flowchart#Kategori|5 ke 7]]''': Duplikasi Blok '''21''' ke (30,31)
-# Proses '''[[Flowchart#Delegasi|7 ke 8]]''': Duplikasi Blok '''22''' ke (32,33)
-# Proses '''[[Flowchart#Interface|8 ke 6]]''': Duplikasi Blok '''23''' ke (34,35)
-# Proses '''[[Flowchart#Formulasi|6 ke 7]]''': Duplikasi Blok '''24''' ke (36,37,38)
-; [[Flowchart#Eksternal|Partisi-5]] (id:83):
-# Proses '''[[Flowchart#Parameter|8 ke 9]]''': Translokasi 12 Vektor ke (39,40,41,42,43) via '''(25,26)'''
-# Proses '''[[Flowchart#Identifikasi|9 ke 10]]''': Translokasi 17 Blok ke (44,45,46,47,48,49,50) via '''(27,29)'''
-
-Poros ini diambil dari skema palindrome '''[[18#Pola|18 ke 81]]'''. Dimana jumlahnya dengan angka batas yaitu ''19 dan 81'' ini tepat di angka 100. Sehingga 114 ditansformasi ke angka 14.
-
-<br>[[81#Pola|<img src=https://user-images.githubusercontent.com/36441664/75865734-93415a00-5e36-11ea-820e-5e8283f9bb9a.png width=600>]]
-
-Maka seperti yang Anda lihat pola ''[[57#Pola|id: 57]]'' mengambil pijakan ke ''[[81#Pola|id: 81]]'' di angka '''10 dan 14''' dimana selisihnya adalah Δ4 sehingga titik awal pada basis sepuluh (10) jatuh di angka enam (6).
-
-; 1 + 11 + 102 = 12 + 112 = 114
-
-```json
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 100| 101|{102} 103| 104| 105| 106| 107|{108} 109| 110| 111| 112| 113|{114}
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| 11 |{11}|  8 | {3}|  9 |  5 |  4 | {7}|  3 | {6}|  3 |  5 |  4 | {5}|  6 |
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+--
-|{40}| 36 | 28 | 14 |{33}| 23 |{17}| 25 | 10 | 26 |{19}| 23 |{15}| 23 | 20 |
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+--
-|164 |158 |123 | 71 |134 |{96}| 75 |114 | 42 | 95 | 80 |{81}| 47 | 71 | 80 |
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-       Δ     Δ         Δ        Δ         Δ                   Δ     Δ
-```
-
-Disini angka 114 akan dibawa ke prima ke-114 yaitu gabungan angka ''6 dan 19'' ke angka '''''619''''' dari pasangan prima ''(5,7)'' ke ''(11,13)'' via ''(17,19)'' yang tak lain adalah formasi [[Publishing#Prinsip|True Prime Pairs]].
-
-```json
-id: 6
-
-      123              247
-       Δ                Δ
----+-----+-----+-----+-----+
- 1 |  72 | 1   |{73} |  74 |-----------------          57. Flowchart <-- 7(111)
----+-----+-----+-----+-----+                 |          v                   |
- 2 |  20 |{74} | 94  |{168}|-----------      |{157} >>{58} Sequence <--- 8(111)
----+-----+-----+-----+-----+           | {1} |          v                   |
- 3 |  18 | 95  | 113 | 208 |-----      |     |         59. Grammar <---- 9(111)
----+-----+-----+-----+-----+     | {5} |     |          v                   |
- 4 |   7 |{114}| 121 | 235 |-{7} |     |     |         60. Channel<--6x10-->Δ
----+-----+-----+-----+-----+     |     |     |          v                   |
- 5 |  13 | 122 | 135 | 257 |-----      |     |{61} >>  61. Route - Φ(61)-->{16}
----+-----+-----+-----+-----+           |     |          v                   |
- 6 |  19 | 136 | 155 | 291 |-----------      |         62. Tree -- Φ(62)-->{26}
----+-----+-----+-----+-----+                 |          v                   |
- 7 |   9 |{156}|{165}| 321 |----------------           63. Out --- Φ(63)-->{369}
----+-----+-----+-----+-----+
-      Δ                 Δ
-     139               286              
-```
-
-Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[68 dan 86|https://github.com/chetabahana/chetabahana.github.io/wiki#Delegasi]]''' dimana '''22''' selisihnya akan menjadi basis dari siklus 25 ke 43 dan 43 ke 71 sampai ke angka 114.
-
-Formasi dari ''[[6#Pola|id: 6]]'' saya alokasikan di repository yang saya beri nama '''''[[Core|https://github.com/chetabahana/core]]''''' dimana seperti sudah dibahas, algoritmanya diatur dalam format '''[[Publishing#Delegasi|1 dan 6]]''' via ''[[16#Pola|id: 16]]''.
 
 ====Antarmuka====
 
