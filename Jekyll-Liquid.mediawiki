@@ -497,8 +497,6 @@ Berikutnya akan kita bahas lebih detil lagi tentang konfigurasi dari skema ini.
 
 ====Pewarisan====
 
-===Interaksi===
-
 Dengan demikian proses eksekusi terjadi via 5 vs 6 titik crossing yang diwakili id: '''[[Publishing#Pewarisan|56 ke 65]]'''. Disini kita ambil pola dari ''7 Kasus Milenial'' untuk menyetel konfigurasi ''Dokumen Wiki'' ke ''Situs Web''.
 
 ```json
@@ -595,8 +593,9 @@ Seperti dijelaskan sebelumnya target koneksi disini adalah id: '''56 ke 57''' na
                         },
 ```
 
+===Interaksi===
+
 ====Komposisi====
-====Faktorisasi====
 
 Dari ''Situs Web'' kita tarik Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
 
@@ -785,9 +784,9 @@ Dengan demikian '''29 objek''' ini dari akan terkoneksi dengan '''4xid''' yaitu 
 
 Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
 
-===Modulasi===
-====Antarmuka====
+====Faktorisasi====
 
+===Modulasi===
 
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
 
@@ -922,8 +921,9 @@ Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[
 
 Formasi dari ''[[6#Pola|id: 6]]'' saya alokasikan di repository yang saya beri nama '''''[[Core|https://github.com/chetabahana/core]]''''' dimana seperti sudah dibahas, algoritmanya diatur dalam format '''[[Publishing#Delegasi|1 dan 6]]''' via ''[[16#Pola|id: 16]]''.
 
+====Antarmuka====
+
 ====Konfigurasi====
-==Integrasi==
 
 ; 50 + 43 + 40 + 43 = 176
 
@@ -1116,9 +1116,8 @@ Sekarang kita palindrome '''34 ke 43''' dengan cara terminasi di span ''29 ke 50
 
 [[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
 
+==Integrasi==
 ===Relevansi===
-
-====Mekanisme====
 
 ```json
 id: 43
@@ -1148,9 +1147,8 @@ Pada ''[[90|modulus-90]]'' formasi ''[[9|sembilan (9)]]'' segitiga ini membentuk
 
 [[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
 
+====Mekanisme====
 ====Penampilan====
-
-===Formulasi===
 
 ```json
 
@@ -1283,9 +1281,10 @@ items.json
 {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}]{% else %}{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"items": []{% endif %}
 
 ```
-====Operasional====
 
-====Pengelolaan====
+===Formulasi===
+
+====Operasional====
 
 item.json
 ```
@@ -1908,7 +1907,11 @@ output
 }
 ```
 
+====Pengelolaan====
+
 ===Identifikasi===
+
+[[https://user-images.githubusercontent.com/36441664/70721601-75c58e00-1d28-11ea-8329-d780c27ee7bd.png]]
 
 Bagan ke-2 ada di index ke-4 yaitu tigabelas (13). Titik temunya ada di 13 + 7 dengan selisih 10 dan 30 yaitu duapuluh (20) yang ada di indek ke-7. Jadi id bagan ke-3 ini adalah '''''id: 20'''''.
 
@@ -1916,11 +1919,9 @@ Bagan ke-2 ada di index ke-4 yaitu tigabelas (13). Titik temunya ada di 13 + 7 d
 
 ====Penelusuran====
 
-[[https://user-images.githubusercontent.com/36441664/70721601-75c58e00-1d28-11ea-8329-d780c27ee7bd.png]]
+====Implementasi====
 
 [[https://user-images.githubusercontent.com/36441664/69497959-189e9f80-0f15-11ea-86bd-457378ca7567.png]]
-
-====Implementasi====
 
 Pada 20 ini berlaku pemetaan mid zone 11' sehingga dalam pemrograman kita akan perlu pustaka javascript yang dapat dikelola secara kustom untuk peta komposisi 20 + 11 atau 31 vektor.
 
