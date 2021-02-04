@@ -1289,6 +1289,10 @@ items.json
 {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}]{% else %}{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"items": []{% endif %}
 
 ```
+====Operasional====
+
+====Pengelolaan====
+
 item.json
 ```
 {% assign my_asset_layout = my_asset.path | split: "/" | pop | join: "/" | append: "/" | append: my_asset.slug | replace: "_", "" | downcase %}{% assign my_layout_path = my_asset_layout | append: "/" %}{% assign my_childs = site.assets | where_exp:"item", "item.layout == my_asset_layout" | where_exp:"item", "item.path contains my_layout_path" %}{% if my_childs.size > 0 %}{% capture my_childs_output %}{% for my_child in my_childs %}{% if page.dir %}{{ my_child.output }}{% else %}{{ my_child.content }}{% endif %}{% endfor %}{% endcapture %}{% else %}{% assign my_childs_output = my_asset.output %}{% endif %}
@@ -1910,9 +1914,6 @@ output
 }
 ```
 
-====Operasional====
-
-====Pengelolaan====
 ===Identifikasi===
 
 ====Penelusuran====
