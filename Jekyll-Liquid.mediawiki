@@ -1284,6 +1284,179 @@ items.json
 
 ===Formulasi===
 
+Pada komposisi awal angka² berlaku ''dummy'' yaitu formasi ''bypass''. Maka ''[[Trace]]'' nya ada di '''[[Publishing#Komposisi|id: 55]]'''. Kemudian satu persatu kita alokasikan sebagai bagian dari 114 repository (lihat ''[[Skema#Implementasi|Project Map]]'').
+
+```json
+id: 55
+
+---+-----+-----
+ 1 | 1   | 28
+---+-----+-----
+ 2 | 29  | 36
+---+-----+-----
+ 3 | 37  | 40
+---+-----+-----
+ 4 | 41  | 45
+---+-----+-----
+ 5 | 46  | 61
+---+-----+-----
+ 6 | 62  | 78
+---+-----+-----
+```
+
+Angka ''112 ke 114'' diapit oleh '''285 dan 397''' yaitu objek id: ''96 dan 98'' yang berlaku sebagai format transkrip dan translasi Skema-12  dari '''139 ke 286''' pada proses ''156 ke 157''.
+
+```json
+id: 98
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 31  | 12 | 12 |  55 | 55
+---+-----+----+----+-----+-----
+ 2 | 32  |  6 | 18 |  24 | 79
+---+-----+----+----+-----+-----
+ 3 | 33  |  3 | 21 |  11 | 90
+---+-----+----+----+-----+-----
+ 4 | 34  | 11 | 32 |  44 | 134
+---+-----+----+----+-----+-----
+ 5 | 35  | 16 | 48 |  78 | 212
+---+-----+----+----+-----+-----
+ 6 | 36  | 16 | 64 |  64 | 276
+---+-----+----+----+-----+-----
+ 7 | 37  |  9 | 73 |  41 | 317
+---+-----+----+----+-----+-----
+ 8 | 38  | 21 | 94 |  80 | 397
+===+=====+====+====+=====+=====
+36 | 39  | 94 | 94 | 397 | 397
+```
+
+Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan dalam '''[[19#pola|19]]''' tahapan ke '''id: 114''' sebagai proyeksi '''6 ke 7''' dari ''Skema 3,6,9'' tepatnya di id: ''99 ke 93'' dengan skema utama '''156 ke 165''':
+
+; Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
+
+[[#|<img src=https://user-images.githubusercontent.com/36441664/90983348-9d4b4680-e597-11ea-97a5-039b05e1c70e.png width=300>]]
+
+<br>Jadi arahnya mundur dari id: '''102 ke 92''' sehingga konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,156,<b>397</b>,112,<b>285</b>,157,102,166,314) dimana 285 jatuh di id: 96.
+
+; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114 = 43 +71
+
+```json
+id: 96
+
+ i | q   | r  | o  |   primes
+===+=====+====+====+=====+=====
+ 1 | 1   | 5  | 20 |  76 |  76
+---+-----+----+----+-----+-----
+ 2 | 6   | 8  | 11 |  11 |  87
+---+-----+----+----+-----+-----
+ 3 | 9   | 14 | 23 | 116 | 203
+---+-----+----+----+-----+-----
+ 4 | 15  | 18 | 13 |  62 | 265
+---+-----+----+----+-----+-----
+ 5 | 19  | 19 |  5 |  20 | 285
+===+=====+====+====+=====+=====
+15 | 50  | 64 | 72 | 285 | 285
+
+Permutations:
+5 = 1 + 4
+15 = 9 + 6
+19 = 5 + 14
+72 = 4 x 18
+114 = 72 + 42
+285 = 15 x 19
+47 = 15th prime
+```
+
+Filosofi dari uraian di atas adalah bahwa walaupun angka tujuh (7) berlaku dominan sebagai pola bagi apapun input output maka satu²nya yang tidak bisa dia garap adalah angka ''[[0#Pola|nol (0)]]''.
+
+```json
+17: Package
+    27: Bagan
+        51: Attribute              15
+        52: Artifacts              25
+        53: Method                 35
+        54: Model                  45
+        55: Trace                  55
+        56: Track                  65  -----
+    28: Diagram                     Δ       |
+        57: Flowchart              75       |
+        58: Sequence               85       |
+        59: Grammar                95       |
+       {60}:Channel   >>  6x10 >> {06}      |
+        61: Route                  16       |
+        62: Tree                   26       |
+    29: Mapping                     Δ       |
+        63: Sizing                 36-- 9 --¤
+        64: Sorting                46       |
+        65: Listener               56  -----
+        66: Looping                66
+        67: Capturing              76
+        68: Directions   >> Δ22 >> 86 >> Δ4 + Δ18
+```
+
+Namun begitu ada angka lain yang menempel di angka nol maka sekecil apapun pola '''enam (6)''' angka berulang hasil pembagian tujuh (7) akan muncul. Disinilah letak dari skema angka 60.
+
+```json
+id: 26
+
+---+-----+-----+-----+-----+
+ 1 |  {5}|   1 |  6  |   7 |----------------------------
+---+-----+-----+-----+-----+                            |
+ 2 |  {2}|   7 |  9  |  16 |----------------------      |
+---+-----+-----+-----+-----+                      |     |                 
+ 3 | {58}|  10 |  68 |  78 |----------------      |     |
+---+-----+-----+-----+-----+                |     |     |
+ 4 |  35 | {69}| 104 | 173 |----------      |     |     |
+---+-----+-----+-----+-----+          |     |     |     |
+ 5 |  17 | 105 |{122}| 227 |          |     |     |     |
+---+-----+-----+-----+-----+- Cross  17  Δ26|43Δ30|13Δ17|30
+ 6 |  17 |{123}| 140 | 263 |          |     |     |     |
+---+-----+-----+-----+-----+          |     |     |     |
+ 7 | {18}| 141 | 159 | 300 |----------      |     |     |
+---+-----+-----+-----+-----+                |     |     |
+ 8 | {15}| 160 | 175 | 335 |----------------      |     |
+---+-----+-----+-----+-----+                      |     |
+ 9 | {15}| 176 | 191 | 367 |----------------------      |
+---+-----+-----+-----+-----+                            |
+10 |  35 |{192}| 227 | 419 |----------------------------   
+---+-----+-----+-----+-----+
+```
+
+Berdasarkan formasi pada kedua angka '''96 dan 98''' kita akan simulasi konfigurasi dari Basis DNA (A,T,G,C) dengan format (70,30,100). Detilnya bisa Anda simak pada bahasan angka ''[[11#Pola|sebelas (11)]]''
+
+```json
+#8  |------- 5® --------|------------ 7® --------------|
+      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
+------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
+ main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+        Δ | Δ             |                      Δ  |   Δ
+       Φ17|Φ29            |                    {96} |100 - 123 ({24})
+          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
+          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
+         {98}                                       |  └── 110 - 123 (14x)» 70
+```
+
+Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
+
+''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
+
+[[https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg]]
+
+Skema pembalikan ini akan kita keluarkan outputnya dengan ''[[Channel|Bagan Channel]]'' dengan '''''[[60#Pola|id: 60]]''''' yang akan mensimulasi proses replikasi antara id: ''55 ke 57'' ke '''id: 56'''.
+
+[[Channel|<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png width=700>]]
+
+Fungsi sentral ''id: 55'' ini identik proses transcript dan translasi pada ''Sistem DNA/RNA'' yang disebut ''[[Central Dogma|https://youtu.be/6rv5Z8EBXwY?t=1m11s]]''. Anda bisa simak detil videonya dengan klik gambar berikut ini:
+
+[[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png width=700>|https://youtu.be/6rv5Z8EBXwY?t=1m11s]]
+
+Dengan demikian bila output dari '''[[Publishing#Komposisi|id: 55]]''' keluar di '''[[Publishing#Pengelolaan|id: 56]]''' maka artinya apa yang kita polakan pada di ''Dokumen Wiki'' sesuai dengan yang terjadi pada ''Situs Web''.
+
 ====Operasional====
 
 item.json
@@ -1909,178 +2082,98 @@ output
 
 ====Pengelolaan====
 
-Pada komposisi awal angka² berlaku ''dummy'' yaitu formasi ''bypass''. Maka ''[[Trace]]'' nya ada di '''[[Publishing#Komposisi|id: 55]]'''. Kemudian satu persatu kita alokasikan sebagai bagian dari 114 repository (lihat ''[[Skema#Implementasi|Project Map]]'').
+Proses yang diinisiasi oleh angka prima ke-5 yaitu 11 ke angka prima ke-16 yaitu 53 dilakukan hingga muncul korelasi natural pada angka '''192''' sebagai jumlah dari ''53 dan 139''.
+
+; 192 = 139 + 53
+
+[[139#Profile|<img src=https://user-images.githubusercontent.com/36441664/99129100-38a40300-263f-11eb-8715-a657fec3aaf1.jpg width=450>]]
+
+<br>Perhatikan bahwa format ini berawal dari proses pasangan prima pertama (5,7) yang dibawa oleh (6,6) ke selisih antara '''18 dan 43''' yaitu 25.
+
+; 165 = d(1+65) = d(66)
+
+[[https://user-images.githubusercontent.com/36441664/83051968-e2cfa480-a078-11ea-8ff2-316a809a8fad.jpg]]
+
+<br>Susunan vektor ''25 dan 66'' ini mengantar '''2 ke 5''' kemudian '''enam (6)''' membawa mereka dua (2) kali ke (11,13) dan (17,19) sehingga komposisi [[139#Form|(70,30,100)]] berujung di '''71 dan 68''' ke ''[[Home#Komposisi|Skema-139]]''.
+
+; 71 + 68 = 139
 
 ```json
-id: 55
+True Prime Vektors ζ(s):
+(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
 
----+-----+-----
- 1 | 1   | 28
----+-----+-----
- 2 | 29  | 36
----+-----+-----
- 3 | 37  | 40
----+-----+-----
- 4 | 41  | 45
----+-----+-----
- 5 | 46  | 61
----+-----+-----
- 6 | 62  | 78
----+-----+-----
+----------------------+-----+-----+-----+                                    ---
+     7 --------- 1,2:1|   1 |  30 |  40 | 71 (2,3) ‹-------------@----        |
+     |                +-----+-----+-----+-----+                        |      |
+     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨
+     |  |             +-----+-----+-----+-----+             |          |      |
+     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
+     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
+      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
+        |  |          +-----+-----+-----+-----+                 |      |      |
+         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
+289        |          +-----+-----+-----+-----+-----+                  |      |
+ |          ----› 10:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | {6®} |
+  --------------------+-----+-----+-----+-----+-----+                  |     ---
+     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
+     |                +-----+-----+-----+                              |      |
+     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
+     |  |             +-----+-----+-----+                       |      |      |
+     |  |  86‹--- 13:9|   9 |  60 |  69 (27) «--- Δ (Rep Fork)  | {2®} |      |
+     |  |  |          +-----+-----+-----+                       |      |     ---
+     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
+     |  |             +-----+-----+-----+                              |      |
+     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ----------        13¨
+329  |                +-----+-----+-----+                                     |
+  |   ‹--------- 19:12|  10 |  60 | {70} (36) ‹--------------------- Φ        |
+   -------------------+-----+-----+                                          ---
+    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
+     |                +-----+-----+                                           |
+     | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------      17¨
+     |  |             +-----+-----+-----+-----+-----+                  |      |
+     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6'®} |
+     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
+      --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
+        |  |          +-----+-----+                               |           |
+         --|---› 28:17| 100 | {100} (50) ------------------------»           19¨
+168        |          +-----+                                                 |
+|         102 -› 29:18| 50  | 50(68) ---------> Δ                             |
+----------------------+-----+
 ```
 
-Angka ''112 ke 114'' diapit oleh '''285 dan 397''' yaitu objek id: ''96 dan 98'' yang berlaku sebagai format transkrip dan translasi Skema-12  dari '''139 ke 286''' pada proses ''156 ke 157''.
+Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
+
+; Φ(11,13) = (114 - 10²) + 13 = 27
 
 ```json
-id: 98
+1729 = 7 x 13 x 19
+1729 / 7 = 13 x 19 = 247
 
- i | q   | r  | o  |   primes
-===+=====+====+====+=====+=====
- 1 | 31  | 12 | 12 |  55 | 55
----+-----+----+----+-----+-----
- 2 | 32  |  6 | 18 |  24 | 79
----+-----+----+----+-----+-----
- 3 | 33  |  3 | 21 |  11 | 90
----+-----+----+----+-----+-----
- 4 | 34  | 11 | 32 |  44 | 134
----+-----+----+----+-----+-----
- 5 | 35  | 16 | 48 |  78 | 212
----+-----+----+----+-----+-----
- 6 | 36  | 16 | 64 |  64 | 276
----+-----+----+----+-----+-----
- 7 | 37  |  9 | 73 |  41 | 317
----+-----+----+----+-----+-----
- 8 | 38  | 21 | 94 |  80 | 397
-===+=====+====+====+=====+=====
-36 | 39  | 94 | 94 | 397 | 397
+1729 = 7 x 13 x 19
+       7 + 13 = 20 = d(2)
+                     └──  2 x 19 = 38
+
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {1}|  2 |  3 |  4 |  5 | {6}| {7}|  8 |  9 | 10 | 11 | 12 | 13 | 14 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {3}| {4}|  3 |  4 |  5 |  2 |  3 |  2 |  2 |  1 |  2 |  5 |  1 |  1 |{38}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+---- } 285
+|  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}|{247}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+|-- 38 ---|              |-- 33 ---|                        |-- {27}--|
 ```
 
-Pola angka '''[[96#Pola|id: 96]]''' ini adalah sebagai titik sentral pemetaan dalam '''[[19#pola|19]]''' tahapan ke '''id: 114''' sebagai proyeksi '''6 ke 7''' dari ''Skema 3,6,9'' tepatnya di id: ''99 ke 93'' dengan skema utama '''156 ke 165''':
+Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 247 dimana via angka satu (1) menjadikan 10 terkoneksi dengan '''13 dan 14''' ke angka ''[[27#Pola|duapuluh tujuh (27)]]''.
 
-; Φ(1,2,3) + Φ(4,2) = 123 + 42 = 165
+''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
 
-[[#|<img src=https://user-images.githubusercontent.com/36441664/90983348-9d4b4680-e597-11ea-97a5-039b05e1c70e.png width=300>]]
+Disini formasi sudah berlaku [[Flowchart#Extend|kubus hexagon]] di tiap titik format (1,3,9) dari '''30 ke 60''' menjadi 69 objek 3x3x3 di 27. Karenanya proses kita alihkan ke bagan berikut mulai lagi angka '''dua (2)'''.
 
-<br>Jadi arahnya mundur dari id: '''102 ke 92''' sehingga konfigurasi '''[[96#Basis|proses (4+1)]]''' dengan '''[[96#Frame|14 tahapan]]''' pada '''''[[Looping|Prime 114]]''''' yaitu (123,158,164,156,<b>397</b>,112,<b>285</b>,157,102,166,314) dimana 285 jatuh di id: 96.
+; Φ(2,5) = 2x11x13 + 5x10+10 = 286 + 500 = 786 = 168 + 618 = π(1000) + 1000/Φ
 
-; 6 x 19 = 6 x (1 & 9) = 6 x (1 & (4,5)) = π(6 & (14+5)) = π(6 & 19) = π(619) = 114 = 43 +71
+[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
 
-```json
-id: 96
-
- i | q   | r  | o  |   primes
-===+=====+====+====+=====+=====
- 1 | 1   | 5  | 20 |  76 |  76
----+-----+----+----+-----+-----
- 2 | 6   | 8  | 11 |  11 |  87
----+-----+----+----+-----+-----
- 3 | 9   | 14 | 23 | 116 | 203
----+-----+----+----+-----+-----
- 4 | 15  | 18 | 13 |  62 | 265
----+-----+----+----+-----+-----
- 5 | 19  | 19 |  5 |  20 | 285
-===+=====+====+====+=====+=====
-15 | 50  | 64 | 72 | 285 | 285
-
-Permutations:
-5 = 1 + 4
-15 = 9 + 6
-19 = 5 + 14
-72 = 4 x 18
-114 = 72 + 42
-285 = 15 x 19
-47 = 15th prime
-```
-
-Filosofi dari uraian di atas adalah bahwa walaupun angka tujuh (7) berlaku dominan sebagai pola bagi apapun input output maka satu²nya yang tidak bisa dia garap adalah angka ''[[0#Pola|nol (0)]]''.
-
-```json
-17: Package
-    27: Bagan
-        51: Attribute              15
-        52: Artifacts              25
-        53: Method                 35
-        54: Model                  45
-        55: Trace                  55
-        56: Track                  65  -----
-    28: Diagram                     Δ       |
-        57: Flowchart              75       |
-        58: Sequence               85       |
-        59: Grammar                95       |
-       {60}:Channel   >>  6x10 >> {06}      |
-        61: Route                  16       |
-        62: Tree                   26       |
-    29: Mapping                     Δ       |
-        63: Sizing                 36-- 9 --¤
-        64: Sorting                46       |
-        65: Listener               56  -----
-        66: Looping                66
-        67: Capturing              76
-        68: Directions   >> Δ22 >> 86 >> Δ4 + Δ18
-```
-
-Namun begitu ada angka lain yang menempel di angka nol maka sekecil apapun pola '''enam (6)''' angka berulang hasil pembagian tujuh (7) akan muncul. Disinilah letak dari skema angka 60.
-
-```json
-id: 26
-
----+-----+-----+-----+-----+
- 1 |  {5}|   1 |  6  |   7 |----------------------------
----+-----+-----+-----+-----+                            |
- 2 |  {2}|   7 |  9  |  16 |----------------------      |
----+-----+-----+-----+-----+                      |     |                 
- 3 | {58}|  10 |  68 |  78 |----------------      |     |
----+-----+-----+-----+-----+                |     |     |
- 4 |  35 | {69}| 104 | 173 |----------      |     |     |
----+-----+-----+-----+-----+          |     |     |     |
- 5 |  17 | 105 |{122}| 227 |          |     |     |     |
----+-----+-----+-----+-----+- Cross  17  Δ26|43Δ30|13Δ17|30
- 6 |  17 |{123}| 140 | 263 |          |     |     |     |
----+-----+-----+-----+-----+          |     |     |     |
- 7 | {18}| 141 | 159 | 300 |----------      |     |     |
----+-----+-----+-----+-----+                |     |     |
- 8 | {15}| 160 | 175 | 335 |----------------      |     |
----+-----+-----+-----+-----+                      |     |
- 9 | {15}| 176 | 191 | 367 |----------------------      |
----+-----+-----+-----+-----+                            |
-10 |  35 |{192}| 227 | 419 |----------------------------   
----+-----+-----+-----+-----+
-```
-
-Berdasarkan formasi pada kedua angka '''96 dan 98''' kita akan simulasi konfigurasi dari Basis DNA (A,T,G,C) dengan format (70,30,100). Detilnya bisa Anda simak pada bahasan angka ''[[11#Pola|sebelas (11)]]''
-
-```json
-#8  |------- 5® --------|------------ 7® --------------|
-      | 1 |-------------- 77 = 4² + 5² + 6² -------------|
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- repo |{1}|{2}| 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 |{12}| 1,77
-------+---|---+---+---+---+---+---+---+---+----+----+----+
- user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |
-------+---|---+---+---+---+---+---+---+---+----+----+----+ 7,78
- main | - | 9 | 7 | 9 | 6 | - | - | 8 | 5 |  - |  - |  - |
-------+---|---+---+---+---+---+---+---+---+----+----+----+
-        Δ | Δ             |                      Δ  |   Δ
-       Φ17|Φ29            |                    {96} |100 - 123 ({24})
-          |--- A,T,G,C ---|                         |  └── 100 - 103 (4x) » 100
-          Δ    2x2 = 4x   |-------  2x3 = 6x -------|  └── 104 - 109 (6x) » 30
-         {98}                                       |  └── 110 - 123 (14x)» 70
-```
-
-Proses ini identik dengan DNA dimana untai terdepan disintesis ke arah gerakan garpu replikasi sedangkan untaian tertinggal disintesis mundur dalam potongan kecil dan akhirnya bergabung.
-
-''<blockquote>'''Synthesis of leading and lagging strands of DNA''': The leading strand is synthesized continuously in the direction of replication fork movement. The lagging strand is synthesized in small pieces (Okazaki fragments) backward from the overall direction of replication. The Okazaki fragments are then joined by the action of DNA ligase.</blockquote>''
-
-[[https://user-images.githubusercontent.com/36441664/97624272-73137a80-1a59-11eb-8784-8f131e488847.jpg]]
-
-Skema pembalikan ini akan kita keluarkan outputnya dengan ''[[Channel|Bagan Channel]]'' dengan '''''[[60#Pola|id: 60]]''''' yang akan mensimulasi proses replikasi antara id: ''55 ke 57'' ke '''id: 56'''.
-
-[[Channel|<img src=https://user-images.githubusercontent.com/36441664/70742805-f1d3cc00-1d50-11ea-9ce5-30bec85bee9c.png width=700>]]
-
-Fungsi sentral ''id: 55'' ini identik proses transcript dan translasi pada ''Sistem DNA/RNA'' yang disebut ''[[Central Dogma|https://youtu.be/6rv5Z8EBXwY?t=1m11s]]''. Anda bisa simak detil videonya dengan klik gambar berikut ini:
-
-[[<img src=https://user-images.githubusercontent.com/36441664/100724943-01cb3c80-33f6-11eb-8564-c5a9ced2b668.png width=700>|https://youtu.be/6rv5Z8EBXwY?t=1m11s]]
-
-Dengan demikian bila output dari '''[[Publishing#Komposisi|id: 55]]''' keluar di '''[[Publishing#Pengelolaan|id: 56]]''' maka artinya apa yang kita polakan pada di ''Dokumen Wiki'' sesuai dengan yang terjadi pada ''Situs Web''.
+Scope ''[[Flowchart|https://github.com/chetabahana/flowchart/wiki]]'' ini sampai partisi 1 ke 11 via '''12 ke 57'''. Dilanjut 11 via '''13 ke 58''' pada ''[[Sequence]]'' sedangkan 5 partisi via ''50 ke 500'' sudah berada di level ''78 ke 786'' pada scope ''[[Mapping]]''. 
 
 ===Identifikasi===
 
