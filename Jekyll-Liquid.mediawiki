@@ -1911,6 +1911,1030 @@ output
 
 ===Identifikasi===
 
+```json
+    "items": [
+        {
+            "id": 51,
+            "weight": 1,
+            "count": 11433,
+            "title": "Head",
+            "category": "user",
+            "items": []
+        },
+        {
+            "id": 52,
+            "weight": 2,
+            "count": 11434,
+            "title": "Header",
+            "category": "user",
+            "items": []
+        },
+        {
+            "id": 53,
+            "weight": 3,
+            "count": 11435,
+            "title": "Beranda",
+            "category": "user",
+            "items": []
+        },
+        {
+            "id": 54,
+            "weight": 4,
+            "count": 11436,
+            "title": "Abstrak",
+            "category": "user",
+            "items": []
+        },
+        {
+            "id": 55,
+            "weight": 5,
+            "count": 11437,
+            "title": "Skema",
+            "category": "user",
+            "items": [
+                {
+                    "id": 57,
+                    "weight": 1,
+                    "count": 11427,
+                    "title": "Flowchart",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 69,
+                            "weight": 1,
+                            "count": 11408,
+                            "title": "Array",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 70,
+                                    "weight": 1,
+                                    "count": 11334,
+                                    "title": "Array1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 71,
+                                    "weight": 2,
+                                    "count": 11351,
+                                    "title": "Array2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 72,
+                                    "weight": 3,
+                                    "count": 11367,
+                                    "title": "Array3",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 73,
+                                    "weight": 4,
+                                    "count": 11381,
+                                    "title": "Array4",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 74,
+                                    "weight": 5,
+                                    "count": 11392,
+                                    "title": "Array5",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 75,
+                                    "weight": 6,
+                                    "count": 11399,
+                                    "title": "Array6",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 76,
+                            "weight": 2,
+                            "count": 11414,
+                            "title": "Module",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 77,
+                                    "weight": 1,
+                                    "count": 11335,
+                                    "title": "Module1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 78,
+                                    "weight": 2,
+                                    "count": 11352,
+                                    "title": "Module2",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 79,
+                            "weight": 3,
+                            "count": 11420,
+                            "title": "Operation",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 80,
+                                    "weight": 1,
+                                    "count": 11336,
+                                    "title": "Inputoutput",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 81,
+                                    "weight": 2,
+                                    "count": 11353,
+                                    "title": "Subroutine",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 82,
+                                    "weight": 3,
+                                    "count": 11368,
+                                    "title": "Condition",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 83,
+                                    "weight": 4,
+                                    "count": 11382,
+                                    "title": "Parallel",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 84,
+                            "weight": 4,
+                            "count": 11425,
+                            "title": "Start",
+                            "category": "user",
+                            "items": []
+                        },
+                        {
+                            "id": 85,
+                            "weight": 5,
+                            "count": 11426,
+                            "title": "End",
+                            "category": "user",
+                            "items": []
+                        }
+                    ]
+                },
+                {
+                    "id": 58,
+                    "weight": 2,
+                    "count": 11428,
+                    "title": "Sequence",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 86,
+                            "weight": 1,
+                            "count": 11411,
+                            "title": "Artifact",
+                            "category": "user",
+                            "event": "property",
+                            "flow": "external",
+                            "from": 5,
+                            "init": "external",
+                            "label": "eShop SEO",
+                            "run_time": "/bin/python",
+                            "tag_name": "ubuntu",
+                            "to": 6,
+                            "items": [
+                                {
+                                    "id": 87,
+                                    "weight": 1,
+                                    "count": 11343,
+                                    "title": "Artifact1",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "internal",
+                                    "from": 1,
+                                    "init": "external",
+                                    "label": "Optimasi",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 2,
+                                    "items": []
+                                },
+                                {
+                                    "id": 88,
+                                    "weight": 2,
+                                    "count": 11360,
+                                    "title": "Artifact2",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "internal",
+                                    "from": 2,
+                                    "init": "internal",
+                                    "label": "Cloud-Task-API",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 3,
+                                    "items": []
+                                },
+                                {
+                                    "id": 89,
+                                    "weight": 3,
+                                    "count": 11375,
+                                    "title": "Artifact3",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "internal",
+                                    "from": 3,
+                                    "init": "internal",
+                                    "label": "Cloud-Site-API",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 4,
+                                    "items": []
+                                },
+                                {
+                                    "id": 90,
+                                    "weight": 4,
+                                    "count": 11387,
+                                    "title": "Artifact4",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "external",
+                                    "from": 4,
+                                    "init": "internal",
+                                    "label": "Google-Ads-API",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 5,
+                                    "items": []
+                                },
+                                {
+                                    "id": 91,
+                                    "weight": 5,
+                                    "count": 11395,
+                                    "title": "Artifact5",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "external",
+                                    "from": 5,
+                                    "init": "internal",
+                                    "label": "Google-Trend-API",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 2,
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 99,
+                            "weight": 2,
+                            "count": 11417,
+                            "title": "Method",
+                            "category": "main",
+                            "label": "Buka Toko",
+                            "items": [
+                                {
+                                    "id": 104,
+                                    "weight": 1,
+                                    "count": 11344,
+                                    "title": "Method1",
+                                    "category": "user",
+                                    "label": "Stok Barang",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 114,
+                                    "weight": 2,
+                                    "count": 11361,
+                                    "title": "Method2",
+                                    "category": "user",
+                                    "label": "Merchant Center",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 113,
+                                    "weight": 3,
+                                    "count": 11376,
+                                    "title": "Method3",
+                                    "category": "user",
+                                    "label": "Peluang Terbaik",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 112,
+                                    "weight": 4,
+                                    "count": 11388,
+                                    "title": "Method4",
+                                    "category": "user",
+                                    "label": "Portfolio",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 111,
+                                    "weight": 5,
+                                    "count": 11396,
+                                    "title": "Method5",
+                                    "category": "user",
+                                    "label": "Network",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 110,
+                            "weight": 3,
+                            "count": 11423,
+                            "title": "Property",
+                            "category": "main",
+                            "label": "Buka Toko",
+                            "run_time": "/bin/python",
+                            "items": [
+                                {
+                                    "id": 109,
+                                    "weight": 1,
+                                    "count": 11345,
+                                    "title": "Property1",
+                                    "category": "user",
+                                    "label": "Stok Barang",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 108,
+                                    "weight": 2,
+                                    "count": 11362,
+                                    "title": "Property2",
+                                    "category": "user",
+                                    "label": "Merchant Center",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 107,
+                                    "weight": 3,
+                                    "count": 11377,
+                                    "title": "Property3",
+                                    "category": "user",
+                                    "label": "Peluang Terbaik",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 106,
+                                    "weight": 4,
+                                    "count": 11389,
+                                    "title": "Property4",
+                                    "category": "user",
+                                    "label": "Portfolio",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 105,
+                                    "weight": 5,
+                                    "count": 11397,
+                                    "title": "Property5",
+                                    "category": "user",
+                                    "label": "Network",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": 59,
+                    "weight": 3,
+                    "count": 11429,
+                    "title": "Grammar",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 98,
+                            "weight": 1,
+                            "count": 11409,
+                            "title": "Lexer",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 103,
+                                    "weight": 1,
+                                    "count": 11337,
+                                    "title": "Lexer1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 102,
+                                    "weight": 2,
+                                    "count": 11354,
+                                    "title": "Lexer2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 101,
+                                    "weight": 3,
+                                    "count": 11369,
+                                    "title": "Lexer3",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 100,
+                                    "weight": 4,
+                                    "count": 11383,
+                                    "title": "Lexer4",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 93,
+                            "weight": 2,
+                            "count": 11415,
+                            "title": "Parser",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 97,
+                                    "weight": 1,
+                                    "count": 11338,
+                                    "title": "Parser1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 96,
+                                    "weight": 2,
+                                    "count": 11355,
+                                    "title": "Parser2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 95,
+                                    "weight": 3,
+                                    "count": 11370,
+                                    "title": "Parser3",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 94,
+                                    "weight": 4,
+                                    "count": 11384,
+                                    "title": "Parser4",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 92,
+                            "weight": 3,
+                            "count": 11421,
+                            "title": "Syntax",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 1,
+                                    "weight": 1,
+                                    "count": 11339,
+                                    "title": "Syntax1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 2,
+                                    "weight": 2,
+                                    "count": 11356,
+                                    "title": "Syntax2",
+                                    "category": "main",
+                                    "items": []
+                                },
+                                {
+                                    "id": 3,
+                                    "weight": 3,
+                                    "count": 11371,
+                                    "title": "Syntax3",
+                                    "category": "main",
+                                    "items": []
+                                },
+                                {
+                                    "id": 4,
+                                    "weight": 4,
+                                    "count": 11385,
+                                    "title": "Syntax4",
+                                    "category": "main",
+                                    "items": []
+                                },
+                                {
+                                    "id": 5,
+                                    "weight": 5,
+                                    "count": 11393,
+                                    "title": "Syntax5",
+                                    "category": "main",
+                                    "items": []
+                                },
+                                {
+                                    "id": 6,
+                                    "weight": 6,
+                                    "count": 11400,
+                                    "title": "Syntax6",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 7,
+                                    "weight": 7,
+                                    "count": 11403,
+                                    "title": "Syntax7",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 8,
+                                    "weight": 8,
+                                    "count": 11405,
+                                    "title": "Syntax8",
+                                    "category": "main",
+                                    "items": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": 60,
+                    "weight": 4,
+                    "count": 11430,
+                    "title": "Channel",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 9,
+                            "weight": 1,
+                            "count": 11407,
+                            "title": "Form",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 10,
+                                    "weight": 1,
+                                    "count": 11330,
+                                    "title": "Form1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 11,
+                                    "weight": 2,
+                                    "count": 11348,
+                                    "title": "Form2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 12,
+                                    "weight": 3,
+                                    "count": 11364,
+                                    "title": "Form3",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 13,
+                            "weight": 2,
+                            "count": 11413,
+                            "title": "View",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 14,
+                                    "weight": 1,
+                                    "count": 11333,
+                                    "title": "View1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 15,
+                                    "weight": 2,
+                                    "count": 11350,
+                                    "title": "View2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 16,
+                                    "weight": 3,
+                                    "count": 11366,
+                                    "title": "View3",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 17,
+                                    "weight": 4,
+                                    "count": 11380,
+                                    "title": "View4",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 18,
+                                    "weight": 5,
+                                    "count": 11391,
+                                    "title": "View5",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 19,
+                                    "weight": 6,
+                                    "count": 11398,
+                                    "title": "View6",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 20,
+                                    "weight": 7,
+                                    "count": 11402,
+                                    "title": "View7",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 21,
+                                    "weight": 8,
+                                    "count": 11404,
+                                    "title": "View8",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 22,
+                            "weight": 3,
+                            "count": 11419,
+                            "title": "Scale",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 23,
+                                    "weight": 1,
+                                    "count": 11332,
+                                    "title": "Scale1",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 24,
+                            "weight": 4,
+                            "count": 11424,
+                            "title": "Model",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 25,
+                                    "weight": 1,
+                                    "count": 11331,
+                                    "title": "Model1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 26,
+                                    "weight": 2,
+                                    "count": 11349,
+                                    "title": "Model2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 27,
+                                    "weight": 3,
+                                    "count": 11365,
+                                    "title": "Model3",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 28,
+                                    "weight": 4,
+                                    "count": 11379,
+                                    "title": "Model4",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": 61,
+                    "weight": 5,
+                    "count": 11431,
+                    "title": "Route",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 29,
+                            "weight": 1,
+                            "count": 11410,
+                            "title": "Flowchart",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 30,
+                                    "weight": 1,
+                                    "count": 11340,
+                                    "title": "Condition",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 31,
+                                    "weight": 2,
+                                    "count": 11357,
+                                    "title": "Operation",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 32,
+                                    "weight": 3,
+                                    "count": 11372,
+                                    "title": "Paralel",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 33,
+                            "weight": 2,
+                            "count": 11416,
+                            "title": "Sequence",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 34,
+                                    "weight": 1,
+                                    "count": 11342,
+                                    "title": "Sequence1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 35,
+                                    "weight": 2,
+                                    "count": 11359,
+                                    "title": "Sequence2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 36,
+                                    "weight": 3,
+                                    "count": 11374,
+                                    "title": "Sequence3",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 37,
+                            "weight": 3,
+                            "count": 11422,
+                            "title": "Gammar",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 38,
+                                    "weight": 1,
+                                    "count": 11341,
+                                    "title": "Gammar1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 39,
+                                    "weight": 2,
+                                    "count": 11358,
+                                    "title": "Gammar2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 40,
+                                    "weight": 3,
+                                    "count": 11373,
+                                    "title": "Gammar3",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 41,
+                                    "weight": 4,
+                                    "count": 11386,
+                                    "title": "Gammar4",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 42,
+                                    "weight": 5,
+                                    "count": 11394,
+                                    "title": "Gammar5",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 43,
+                                    "weight": 6,
+                                    "count": 11401,
+                                    "title": "Gammar6",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": 62,
+                    "weight": 6,
+                    "count": 11432,
+                    "title": "Tree",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 44,
+                            "weight": 1,
+                            "count": 11412,
+                            "title": "Track",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 45,
+                                    "weight": 1,
+                                    "count": 11347,
+                                    "title": "Track1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 46,
+                                    "weight": 2,
+                                    "count": 11363,
+                                    "title": "Track2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 47,
+                                    "weight": 3,
+                                    "count": 11378,
+                                    "title": "Track3",
+                                    "category": "main",
+                                    "items": []
+                                },
+                                {
+                                    "id": 48,
+                                    "weight": 4,
+                                    "count": 11390,
+                                    "title": "Track4",
+                                    "category": "main",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 49,
+                            "weight": 2,
+                            "count": 11418,
+                            "title": "Trace",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 50,
+                                    "weight": 1,
+                                    "count": 11346,
+                                    "title": "Trace1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 68,
+                                    "weight": 19,
+                                    "count": 11406,
+                                    "title": "Trace2",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 56,
+            "weight": 6,
+            "count": 11438,
+            "title": "Eksekusi",
+            "category": "user",
+            "items": []
+        },
+        {
+            "id": 63,
+            "weight": 7,
+            "count": 11439,
+            "title": "Portfolio",
+            "category": "main",
+            "items": []
+        },
+        {
+            "id": 64,
+            "weight": 8,
+            "count": 11440,
+            "title": "Publikasi",
+            "category": "main",
+            "items": []
+        },
+        {
+            "id": 65,
+            "weight": 9,
+            "count": 11441,
+            "title": "Network",
+            "category": "main",
+            "items": []
+        },
+        {
+            "id": 66,
+            "weight": 10,
+            "count": 11442,
+            "title": "Diskusi",
+            "category": "main",
+            "items": []
+        },
+        {
+            "id": 67,
+            "weight": 11,
+            "count": 11443,
+            "title": "Bottom",
+            "category": "user",
+            "items": []
+        }
+    ]
+}
+```
+
 [[https://user-images.githubusercontent.com/36441664/70721601-75c58e00-1d28-11ea-8329-d780c27ee7bd.png]]
 
 Bagan ke-2 ada di index ke-4 yaitu tigabelas (13). Titik temunya ada di 13 + 7 dengan selisih 10 dan 30 yaitu duapuluh (20) yang ada di indek ke-7. Jadi id bagan ke-3 ini adalah '''''id: 20'''''.
