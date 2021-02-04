@@ -1491,6 +1491,44 @@ Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4
 
 ===Modulasi===
 
+```json
+id: 43
+
+---+-----+-----
+ 1 | 1   | {8}
+---+-----+-----
+ 2 |{9}  | 14
+---+-----+-----
+ 3 | 15  | 25
+---+-----+-----
+ 4 | 26  | 45
+---+-----+-----
+ 5 | 46  |{56}
+---+-----+-----
+ 6 |{57} | 66
+---+-----+-----
+ 7 | 67  | 73
+---+-----+-----
+ 8 | 74  | 80
+---+-----+-----
+ 9 | 81  |{89}
+---+-----+-----
+```
+
+[[43#Pola|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=600>]]
+
+Pada ''[[90|modulus-90]]'' formasi ''[[9|sembilan (9)]]'' segitiga ini membentuk permutasi angka ''[[12|duabelas (12)]]'' ke ''[[24|duapuluh empat (24)]]'' dalam angka ''[[43|empatpuluh tiga (43)]]'' ke ''[[89|delapanpuluh sembilan (89)]]'' :
+
+[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
+
+Maka tahap berikutnya kita alokasikan ke 10 angka prima secara urut dari '''2 ke 29''' ke titik output dengan polarisasi bilateral dari angka ''[[9#Pola|sembilan (9)]]'' yaitu di angka ''[[43#Pola|empatpuluh tiga (43)]]''. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/103135829-c74f7980-46ed-11eb-94ad-96f692c4d51d.png>|https://github.com/chetabahana/flowchart/wiki]]
+
+====Antarmuka====
+
+====Konfigurasi====
+
 ; 50 + 43 + 40 + 43 = 176
 
 ```json
@@ -1678,8 +1716,6 @@ Sekarang kita palindrome '''34 ke 43''' dengan cara terminasi di span ''29 ke 50
                         },
 ```
 
-[[43#Pola|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=600>]]
-
 [[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
 
 Elemen dari 309 ini terdiri dari Δ300 dan Δ9 akan berlaku sebagai input pada proses berikutnya terhadap angka '''10 dan 9''' yaitu ke 300/10 dan 9/9 tepatnya di angka '''30 ke 31'''.
@@ -1687,42 +1723,6 @@ Elemen dari 309 ini terdiri dari Δ300 dan Δ9 akan berlaku sebagai input pada p
 [[58#Skema|<img src=https://user-images.githubusercontent.com/36441664/105412087-d0892300-5c66-11eb-9c3e-19d8652b478c.png>]]
 
 Berdasarkan uraian tentang perpindahan layar yang diakibatkan oleh perubahan arah polaritas dari minor hexagon maka nilai vektor di tiap layar kita tambahkan Δ100.
-
-====Antarmuka====
-
-====Konfigurasi====
-
-```json
-id: 43
-
----+-----+-----
- 1 | 1   | {8}
----+-----+-----
- 2 |{9}  | 14
----+-----+-----
- 3 | 15  | 25
----+-----+-----
- 4 | 26  | 45
----+-----+-----
- 5 | 46  |{56}
----+-----+-----
- 6 |{57} | 66
----+-----+-----
- 7 | 67  | 73
----+-----+-----
- 8 | 74  | 80
----+-----+-----
- 9 | 81  |{89}
----+-----+-----
-```
-
-Pada ''[[90|modulus-90]]'' formasi ''[[9|sembilan (9)]]'' segitiga ini membentuk permutasi angka ''[[12|duabelas (12)]]'' ke ''[[24|duapuluh empat (24)]]'' dalam angka ''[[43|empatpuluh tiga (43)]]'' ke ''[[89|delapanpuluh sembilan (89)]]'' :
-
-[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
-
-Maka tahap berikutnya kita alokasikan ke 10 angka prima secara urut dari '''2 ke 29''' ke titik output dengan polarisasi bilateral dari angka ''[[9#Pola|sembilan (9)]]'' yaitu di angka ''[[43#Pola|empatpuluh tiga (43)]]''. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/103135829-c74f7980-46ed-11eb-94ad-96f692c4d51d.png>|https://github.com/chetabahana/flowchart/wiki]]
 
 ==Integrasi==
 
