@@ -123,6 +123,8 @@ output
 
 ====Prinsip====
 
+====Flexible====
+
 ```json
 Chetabahana Project
 
@@ -258,237 +260,9 @@ Compositions
      |------- 121 -------|
 ```
 
-====Flexible====
-
 ===Metode===
 
 ====Operasi====
-
-; 50 + 43 + 40 + 43 = 176
-
-```json
-id: 4
-
----+-----+-----
- 1 |  1  |{43}
----+-----+-----
- 2 | 44  |{57}
----+-----+-----
- 3 | 58  | 59
----+-----+-----
- 4 | 60  | 104
----+-----+-----
- 5 | 105 | 115
----+-----+-----
- 6 | 116 |{134}
----+-----+-----
- 7 | 135 |{162}
----+-----+-----
- 8 | 163 | 175
----+-----+-----
- 9 | 176 | 176
----+-----+-----
-```
-
-; (34/2)² = 17² = 289 = 200 + 89
-
-```json
-57: Flowchart: 69-85 {17x}
-58: Sequence: 86-103 (18x)
-59: Grammar: 104-114 1-8 (19x)
-60: Channel: 9-28 (20x)
-61: Route: 29-50 51-56 57-62 (22,6,6)x --> {34x}
-62: Tree: 63-68 (6x)               6x+34x ------> 40x
-```
-
-Sekarang kita palindrome '''34 ke 43''' dengan cara terminasi di span ''29 ke 50'' menjadi ''29 ke 43'' maka hasil akhirnya akan kita jumpai skema silang prime ke-114 yaitu 619.
-
-```json
-57: Flowchart: 69-85 {17x}
-58: Sequence: 86-103 (18x)
-59: Grammar: 104-114 1-8 (19x)
-60: Channel: 9-28 (20x)
-61: Route: 29-{43} (15x)
-62: Tree: 44-49 50-68 {6,19}x ---> 6 & 19 = 619 = 114th prime
-```
-
-```json
-                {
-                    "id": 62,
-                    "weight": 6,
-                    "count": 11432,
-                    "title": "Tree",
-                    "category": "main",
-                    "items": [
-                        {
-                            "id": 44,
-                            "weight": 1,
-                            "count": 11412,
-                            "title": "Track",
-                            "category": "user",
-                            "items": [
-                                {
-                                    "id": 45,
-                                    "weight": 1,
-                                    "count": 11347,
-                                    "title": "Track1",
-                                    "category": "user",
-                                    "items": []
-                                },
-                                {
-                                    "id": 46,
-                                    "weight": 2,
-                                    "count": 11364,
-                                    "title": "Track2",
-                                    "category": "user",
-                                    "items": []
-                                },
-                                {
-                                    "id": 47,
-                                    "weight": 3,
-                                    "count": 11378,
-                                    "title": "Track3",
-                                    "category": "user",
-                                    "items": []
-                                },
-                                {
-                                    "id": 48,
-                                    "weight": 4,
-                                    "count": 11391,
-                                    "title": "Track4",
-                                    "category": "main",
-                                    "items": []
-                                }
-                            ]
-                        },
-                        {
-                            "id": 49,
-                            "weight": 2,
-                            "count": 11418,
-                            "title": "Trace",
-                            "category": "main",
-                            "items": [
-                                {
-                                    "id": 50,
-                                    "weight": 1,
-                                    "count": 11346,
-                                    "title": "Trace1",
-                                    "category": "user",
-                                    "items": []
-                                },
-                                {
-                                    "id": 68,
-                                    "weight": 19,
-                                    "count": 11406,
-                                    "title": "Trace2",
-                                    "category": "user",
-                                    "items": []
-                                }
-                            ]
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": 56,
-            "weight": 6,
-            "count": 11438,
-            "title": "Eksekusi",
-            "category": "user",
-            "items": []
-        },
-        {
-            "id": 63,
-            "weight": 7,
-            "count": 11439,
-            "title": "Portfolio",
-            "category": "main",
-            "items": []
-        },
-```
-
-
-```json
-        {
-            "id": 55,
-            "weight": 5,
-            "count": 11437,
-            "title": "Skema",
-            "category": "user",
-            "items": [
-                {
-                    "id": 57,
-                    "weight": 1,
-                    "count": 11427,
-                    "title": "Flowchart",
-                    "category": "main",
-                    "items": [
-                        {
-                            "id": 69,
-                            "weight": 1,
-                            "count": 11408,
-                            "title": "Module",
-                            "category": "user",
-                            "items": [
-                                {
-                                    "id": 70,
-                                    "weight": 1,
-                                    "count": 11335,
-                                    "title": "Module1",
-                                    "category": "user",
-                                    "items": []
-                                },
-                                {
-                                    "id": 71,
-                                    "weight": 2,
-                                    "count": 11353,
-                                    "title": "Module2",
-                                    "category": "user",
-                                    "items": []
-                                }
-                            ]
-                        },
-```
-
-[[43#Pola|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=600>]]
-
-[[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
-
-====Orientasi====
-
-===Object===
-
-```json
-id: 43
-
----+-----+-----
- 1 | 1   | {8}
----+-----+-----
- 2 |{9}  | 14
----+-----+-----
- 3 | 15  | 25
----+-----+-----
- 4 | 26  | 45
----+-----+-----
- 5 | 46  |{56}
----+-----+-----
- 6 |{57} | 66
----+-----+-----
- 7 | 67  | 73
----+-----+-----
- 8 | 74  | 80
----+-----+-----
- 9 | 81  |{89}
----+-----+-----
-```
-
-Pada ''[[90|modulus-90]]'' formasi ''[[9|sembilan (9)]]'' segitiga ini membentuk permutasi angka ''[[12|duabelas (12)]]'' ke ''[[24|duapuluh empat (24)]]'' dalam angka ''[[43|empatpuluh tiga (43)]]'' ke ''[[89|delapanpuluh sembilan (89)]]'' :
-
-[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
-
-====Delegasi====
-
 
 Sesuai dengan karakter Angka Fibonaci pada sistem ''[[30|modulus-30]]'' maka ''[[Track|formasi-786]]'' ini akan berlaku pada semua bilangan kecuali pada angka terminasinya yaitu ''[[9|sembilan (9)]]''. 
 
@@ -531,7 +305,9 @@ Perhatikan bahwa pada tabulasi bilangan Prime Hexagon angka 34 adalah jumlah ang
 Jadi ada selisih 2x100 terhadap antara 2x17 ke 89 dengan 17². Apakah ini ada korelasi?<br>
 Kita bahas lebih lanjut pada bagian berikutnya.
 
-====Pewarisan====
+====Orientasi====
+
+===Object===
 
 Dasar yang menjadi acuan pada projek ini adalah bahwasanya alam ini jelas ada skemanya. Jadi sifat alam seperti pada Sistem DNA maupun Struktur Bilangan Prima juga berlaku sama.
 
@@ -568,7 +344,9 @@ Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di a
 
 Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implementasi|Project Map]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek.
 
-==Komposisi==
+====Delegasi====
+
+====Pewarisan====
 
 Konfigurasi ini akan menyebabkan ketiga angka terhubung secara ''[[kubus metatron|https://www.google.com/search?q=metatron&tbm=isch]]'' yang berlaku dominan pada angka 13 karena dia adalah bilangan prima ke enam (6) dimana 6x6 adalah '''36'''.
 
@@ -706,6 +484,8 @@ Semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada p
 <br>Angka 72 ini persis jumlah enam (6) angka ''True Prime Pairs'' dimana dia akan dialokasikan di satu unit dengan ''[[73#Pola|id: 73]]'' yang akan mengantar prime-10 atau '''29 ke 10''' via (18,19,20) vise versa.
 
 Berikutnya akan kita bahas lebih detil lagi tentang konfigurasi dari skema ini.
+
+==Komposisi==
 
 ===Property===
 
@@ -993,6 +773,7 @@ Dengan demikian '''29 objek''' ini dari akan terkoneksi dengan '''4xid''' yaitu 
 Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
 
 ====Antarmuka====
+====Mekanisme====
 
 Prosesnya dimulai dari pasangan prima pertama yaitu '''5 dan 7''' yang jumlahnya kita setel mewakili sistem biner 12 sehingga setiap ''[[event|https://www.freecodecamp.org/learn/javascript-algorithms-and-data-structures/object-oriented-programming/use-a-constructor-to-create-objects]]'' awal putaran dari 0 ke 1 merupakan '''satu (1) unit''' objek.
 
@@ -1127,15 +908,235 @@ Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[
 
 Formasi dari ''[[6#Pola|id: 6]]'' saya alokasikan di repository yang saya beri nama '''''[[Core|https://github.com/chetabahana/core]]''''' dimana seperti sudah dibahas, algoritmanya diatur dalam format '''[[Publishing#Delegasi|1 dan 6]]''' via ''[[16#Pola|id: 16]]''.
 
-====Mekanisme====
-
 ===Modulasi===
 ====Operasional====
-====Pengelolaan====
 
+; 50 + 43 + 40 + 43 = 176
+
+```json
+id: 4
+
+---+-----+-----
+ 1 |  1  |{43}
+---+-----+-----
+ 2 | 44  |{57}
+---+-----+-----
+ 3 | 58  | 59
+---+-----+-----
+ 4 | 60  | 104
+---+-----+-----
+ 5 | 105 | 115
+---+-----+-----
+ 6 | 116 |{134}
+---+-----+-----
+ 7 | 135 |{162}
+---+-----+-----
+ 8 | 163 | 175
+---+-----+-----
+ 9 | 176 | 176
+---+-----+-----
+```
+
+; (34/2)² = 17² = 289 = 200 + 89
+
+```json
+57: Flowchart: 69-85 {17x}
+58: Sequence: 86-103 (18x)
+59: Grammar: 104-114 1-8 (19x)
+60: Channel: 9-28 (20x)
+61: Route: 29-50 51-56 57-62 (22,6,6)x --> {34x}
+62: Tree: 63-68 (6x)               6x+34x ------> 40x
+```
+
+Sekarang kita palindrome '''34 ke 43''' dengan cara terminasi di span ''29 ke 50'' menjadi ''29 ke 43'' maka hasil akhirnya akan kita jumpai skema silang prime ke-114 yaitu 619.
+
+```json
+57: Flowchart: 69-85 {17x}
+58: Sequence: 86-103 (18x)
+59: Grammar: 104-114 1-8 (19x)
+60: Channel: 9-28 (20x)
+61: Route: 29-{43} (15x)
+62: Tree: 44-49 50-68 {6,19}x ---> 6 & 19 = 619 = 114th prime
+```
+
+```json
+                {
+                    "id": 62,
+                    "weight": 6,
+                    "count": 11432,
+                    "title": "Tree",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 44,
+                            "weight": 1,
+                            "count": 11412,
+                            "title": "Track",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 45,
+                                    "weight": 1,
+                                    "count": 11347,
+                                    "title": "Track1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 46,
+                                    "weight": 2,
+                                    "count": 11364,
+                                    "title": "Track2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 47,
+                                    "weight": 3,
+                                    "count": 11378,
+                                    "title": "Track3",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 48,
+                                    "weight": 4,
+                                    "count": 11391,
+                                    "title": "Track4",
+                                    "category": "main",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 49,
+                            "weight": 2,
+                            "count": 11418,
+                            "title": "Trace",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 50,
+                                    "weight": 1,
+                                    "count": 11346,
+                                    "title": "Trace1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 68,
+                                    "weight": 19,
+                                    "count": 11406,
+                                    "title": "Trace2",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 56,
+            "weight": 6,
+            "count": 11438,
+            "title": "Eksekusi",
+            "category": "user",
+            "items": []
+        },
+        {
+            "id": 63,
+            "weight": 7,
+            "count": 11439,
+            "title": "Portfolio",
+            "category": "main",
+            "items": []
+        },
+```
+
+
+```json
+        {
+            "id": 55,
+            "weight": 5,
+            "count": 11437,
+            "title": "Skema",
+            "category": "user",
+            "items": [
+                {
+                    "id": 57,
+                    "weight": 1,
+                    "count": 11427,
+                    "title": "Flowchart",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 69,
+                            "weight": 1,
+                            "count": 11408,
+                            "title": "Module",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 70,
+                                    "weight": 1,
+                                    "count": 11335,
+                                    "title": "Module1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 71,
+                                    "weight": 2,
+                                    "count": 11353,
+                                    "title": "Module2",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+```
+
+[[43#Pola|<img src=https://user-images.githubusercontent.com/36441664/72732089-93a7cd80-3bc7-11ea-96ac-36025857cb15.jpg width=600>]]
+
+[[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
+
+====Pengelolaan====
 ===Identifikasi===
+
+```json
+id: 43
+
+---+-----+-----
+ 1 | 1   | {8}
+---+-----+-----
+ 2 |{9}  | 14
+---+-----+-----
+ 3 | 15  | 25
+---+-----+-----
+ 4 | 26  | 45
+---+-----+-----
+ 5 | 46  |{56}
+---+-----+-----
+ 6 |{57} | 66
+---+-----+-----
+ 7 | 67  | 73
+---+-----+-----
+ 8 | 74  | 80
+---+-----+-----
+ 9 | 81  |{89}
+---+-----+-----
+```
+
+Pada ''[[90|modulus-90]]'' formasi ''[[9|sembilan (9)]]'' segitiga ini membentuk permutasi angka ''[[12|duabelas (12)]]'' ke ''[[24|duapuluh empat (24)]]'' dalam angka ''[[43|empatpuluh tiga (43)]]'' ke ''[[89|delapanpuluh sembilan (89)]]'' :
+
+[[Attribute|<img src=https://user-images.githubusercontent.com/36441664/76146565-6f944300-60c6-11ea-829d-16f98dc94163.png width=600>]]
+
 ====Penampilan====
+
 ====Implementasi====
+
 ```json
 
 id: 36
