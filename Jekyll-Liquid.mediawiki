@@ -1535,7 +1535,7 @@ id: 4
 ---+-----+-----
 ```
 
-Hal pertama yang harus sesuai adalah bahwa konfigurasinya ada '''dua (2)''' bagian yaitu format angka '''60 vs 40''' atau (2,60,40) yang mewakili angka 102.
+Hal pertama yang harus sesuai adalah bahwa konfigurasinya terdiri '''dua (2)''' bagian yaitu format angka '''60 vs 40''' atau (2,60,40) yang mewakili angka 102.
 
 ; (34/2)² = 17² = 289 = 200 + 89
 
@@ -1545,7 +1545,7 @@ Hal pertama yang harus sesuai adalah bahwa konfigurasinya ada '''dua (2)''' bagi
 59: Grammar: 104-114 1-8 (19x)
 60: Channel: 9-28 (20x)
 61: Route: 29-50 51-56 57-62 (22,6,6)x --> {34x}
-62: Tree: 63-68 (6x)               6x+34x ------> 40x
+62: Tree: 63-68 (6x)               6x+34x ------> {40x}
 ```
 
 Sekarang kita palindrome '''34 ke 43''' dengan cara terminasi di span ''29 ke 50'' menjadi ''29 ke 43'' maka hasil akhirnya akan kita jumpai skema silang prime ke-114 yaitu 619.
