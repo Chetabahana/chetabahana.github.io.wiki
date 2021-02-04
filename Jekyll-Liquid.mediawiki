@@ -346,7 +346,7 @@ Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implement
 
 ====Delegasi====
 
-====Pewarisan====
+====Interface====
 
 Konfigurasi ini akan menyebabkan ketiga angka terhubung secara ''[[kubus metatron|https://www.google.com/search?q=metatron&tbm=isch]]'' yang berlaku dominan pada angka 13 karena dia adalah bilangan prima ke enam (6) dimana 6x6 adalah '''36'''.
 
@@ -487,13 +487,13 @@ Berikutnya akan kita bahas lebih detil lagi tentang konfigurasi dari skema ini.
 
 ==Metode==
 
-===Interaksi===
+===Validasi===
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=500>|http://aosd.net/importance-of-modularity-in-programming/]]  
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71596301-950a4b00-2b71-11ea-9fd2-a053c40103a1.png>|https://stackoverflow.blog/2017/09/06/incredible-growth-python/]]
 
-====Interface====
+====Arsitektur====
 
 [[http://fabian-kostadinov.github.io/public/img/2014-11-13-installation-of-jekyll-auth.png]]
 
@@ -501,17 +501,17 @@ Berikutnya akan kita bahas lebih detil lagi tentang konfigurasi dari skema ini.
 
 [[https://user-images.githubusercontent.com/36441664/69497959-189e9f80-0f15-11ea-86bd-457378ca7567.png]]
 
-====Arsitektur====
-===Validasi===
+====Pewarisan====
+
+===Interaksi===
 ====Komposisi====
 ====Faktorisasi====
-===Formulasi===
+===Modulasi===
 ====Antarmuka====
 ====Konfigurasi====
 ==Integrasi==
 
-
-===Modulasi===
+===Relevansi===
 
 Dengan demikian proses eksekusi terjadi via 5 vs 6 titik crossing yang diwakili id: '''[[Publishing#Pewarisan|56 ke 65]]'''. Disini kita ambil pola dari ''7 Kasus Milenial'' untuk menyetel konfigurasi ''Dokumen Wiki'' ke ''Situs Web''.
 
@@ -932,7 +932,7 @@ Seperti sudah diuraikan sebelumnya pada struktur hexagon pada angka 50 ada '''[[
 
 Formasi dari ''[[6#Pola|id: 6]]'' saya alokasikan di repository yang saya beri nama '''''[[Core|https://github.com/chetabahana/core]]''''' dimana seperti sudah dibahas, algoritmanya diatur dalam format '''[[Publishing#Delegasi|1 dan 6]]''' via ''[[16#Pola|id: 16]]''.
 
-===Relevansi===
+===Formulasi===
 ====Operasional====
 
 ; 50 + 43 + 40 + 43 = 176
