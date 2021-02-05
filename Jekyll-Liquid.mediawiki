@@ -1841,8 +1841,6 @@ Dengan module [[Workspace Management|http://docs.notepad-plus-plus.org/index.php
 
 Ini memungkinkan untuk mengotomatiskan praktik pengembangan perangkat lunak Anda dengan ''[[57#Pola|Flowchart]]'' berupa alur kerja mencakup aliran Git dengan [[mengkodifikasinya|https://github.com/git/git]] ke seluruh repositori.
 
-Maka serah terima antara ''transcript'' ke ''translasi'' antara sumber dengan target sudah dalam format matang, target bisa langsung pakai tanpa banyak proses lagi.
-
 [[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#faktor]]
 
 Disini kita bisa kelola dan uji perubahan dalam proses pengembangan perangkat lunak dengan banyak repository, seperti permintaan tarik, penyebaran cabang, dan ulasan kode.
@@ -1862,7 +1860,9 @@ Disini kita bisa kelola dan uji perubahan dalam proses pengembangan perangkat lu
 {{ my_tab }}]
 }
 ```
+
 output
+
 ```
 {
     "version": "https://jsonfeed.org/version/1",
@@ -1948,6 +1948,8 @@ items.json
 {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}]{% else %}{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"items": []{% endif %}
 
 ```
+
+Maka serah terima antara ''transcript'' ke ''translasi'' antara sumber dengan target sudah dalam format matang, target bisa langsung pakai tanpa banyak proses lagi.
 
 ====Mekanisme====
 
