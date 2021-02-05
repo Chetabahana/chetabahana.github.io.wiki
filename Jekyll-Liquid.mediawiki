@@ -1767,12 +1767,16 @@ Sekarang kita palindrome '''34 ke 43''' dengan cara terminasi di span ''29 ke 50
 62: Tree: 44-49 50-68 {6,19}x ---> 6 & 19 = 619 = 114th prime
 ```
 
+Perhatikan bahwa angka 102 ini berada di ujung bawah lima (5) kotak antara '''15 dan 19''' menandakan adanya proses sebelum dia muncul yaitu di angka '''30 dan 36'''.
+
 ```json
      +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
- 18  |  - | 30 | 36 |  - |  - |  - |  - |  - |  - |  - |  - |  - | -  |102 |   - |  -  |  - |  - | 
+ 18  |  - |{30}|{36}|  - |  - |  - |  - |  - |  - |  - |  - |  - | -  |102 |   - |  -  |  - |  - | 
 =====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
   1  |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | 10 | 11 | 12 | 13 | 14 | 15 |  16 |  17 | 18 | 19 |
 ```
+
+Angka ''30 dan 36'' adalah proses ''[[58#Package|transformasi]]''. Karena jumlahnya 66 maka dengan 102 adalah 168 tepat jumlah bilangan² prima dalam kubus 10x10x10 atau 1000.
 
 ; π(1000) = π(Φ x 618) = 168 = 100 + 68 = (50x2) + (66+2) = 102 + 66
 
