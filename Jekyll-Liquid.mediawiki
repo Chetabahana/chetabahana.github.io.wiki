@@ -1839,32 +1839,6 @@ Karena (18,19,20) ini ditrigger oleh angka ''[[17#Pola|tujuh belas (17)]]'' maka
 
 ===Relevansi===
 
-```json
-
-id: 36
-
----+-----+-----
- 1 | 1   | 12
----+-----+-----
- 2 | 13  | 32
----+-----+-----
- 3 | 33  | 50
----+-----+-----
- 4 | 51  | 68
----+-----+-----
- 5 | 69  | 70
----+-----+-----
- 6 | 71  | 83
----+-----+-----
-
-Permutation:
-36 = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8
-8th lonely prime = 83
-83 = 71 + 12
-71 = d(8)
-12 = d(3)
-```
-
 Mengotomatiskan praktik pengembangan perangkat lunak Anda dengan file alur kerja mencakup aliran Git dengan [[mengkodifikasinya|https://github.com/git/git]] di repositori Anda.
 
 Kelola dan uji perubahan menggunakan proses pengembangan perangkat lunak Anda, seperti permintaan tarik, penyebaran cabang, dan ulasan kode.
@@ -2832,6 +2806,32 @@ Pola ini ada di ''[[Tabulasi Prime Hexagon|https://github.com/chetabahana/chetab
 Anda bisa lihat bagaimana vektor yang bermula di pusaran di '''lima (5)''' titik dengan formasi angka (2,3) secara diagonal 45° ''[[membelah|https://github.com/chetabahana/trace/wiki/0#pola]]'' komposisi bilangan² prima dengan '''enam (6)''' pusaran.
 
 ===Identifikasi===
+
+```json
+
+id: 36
+
+---+-----+-----
+ 1 | 1   | 12
+---+-----+-----
+ 2 | 13  | 32
+---+-----+-----
+ 3 | 33  | 50
+---+-----+-----
+ 4 | 51  | 68
+---+-----+-----
+ 5 |{69} | 70
+---+-----+-----
+ 6 | 71  |{83}
+---+-----+-----
+
+Permutation:
+36 = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8
+8th lonely prime = 83
+83 = 71 + 12
+71 = d(8)
+12 = d(3)
+```
 
 Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya koneksi antara id: '''56 dan 57''' sekaligus id: '''62 ke 63''' sehingga pola dari semua id akan berfungsi.
 
