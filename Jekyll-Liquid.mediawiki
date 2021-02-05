@@ -643,6 +643,64 @@ Berikut kita bahas lebih detil kolaborasinya.
 
 ====Orientasi====
 
+[[Sequence#proses|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
+
+; 1 + 2 + 3 + 4 = 10
+
+```json
+           |---------------------------- 5x ---------------------------|        
+  partisi  |--- 1¤ ----| 2¤  |--- 3¤ ----|------- 4¤-------|--- 5¤ ----|
+-----------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  index    |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  9  |  10 |
+-----------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+  proses   |-- {1x} ---| {2x}|-- {3x} ---|------ {4x} -----|-- {2x} ---|
+           |--------------------- 10x ---------------------|
+```
+
+; 10² + 11 + 12 = 111 + 12 = 123
+
+```json
+      |--------- 6® ----------|---------- 6® ------------|
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ user |{1}| - | - | - | - | 6 |{7}| - | - | 10 | 11 | 12 | ({1,2,3}) = 6®
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+ main | - |{2}| 3 | 4 | 5 | - | - | 8 |{9}|  - |  - |  - |   ({4,2}) = 6®
+------+---+---+---+---+---+---+---+---+---+----+----+----+
+      |-------- 5® -------|-------------- 7® ------------|
+```
+
+; 90 + 2 & 4 = 90 + 24 = 90 + 12 + 12 = 102 + 12 = 114
+
+```json
+ #8  |--------- 6® ----------|---------- 6® ------------|
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ repo |{1}| 2 | 3 | 4 | 5 | 6 | 7 | 8 |{9}|{10}| 11 | 12 |  (1,77) = 12®
+------+---|---+---+---+---+---+---+---+---+----+----+----+----
+ user | 7 | - | - | - | - | 7 | 8 | - | - |  8 |  8 |  3 |  (1,2,3) = 6®
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+ main | - |{9}| 7 |{9}| 6 | - | - | 8 | 5 |  - |  - |  - |    (4,2) = 6®
+------+---|---+---+---+---+---+---+---+---+----+----+----+
+            Δ       Δ                             Δ
+           Φ11     Φ13.                         96-99
+```
+
+; 90 + 56 + 95 = 241 = 2 & 4 & 1
+
+```json
+Scheme-139:
+
+ i  |  Φ  |   #   |  1  |  2  |  3  |  4  |  5  |  6  |  7  |  8  |  ∑° |  ∑
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
+ 11 |  3  | 2:1:0 |  40 |  30 |  20 |  -  |  -  |  -  |  -  |  -  | {90}|      3Φ
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+       |
+ 12 |  3  | 2:2:1 |  10 |  6  | {40}|  -  |  -  |  -  |  -  |  -  |  56 |  241
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+
+ 13 |  5  |*2:2:2 |  1  |  30 |  4  |  10 | {50}|  -  |  -  |  -  |  95 |
+----+-----+-------+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----
+```
+
+===Properti===
+
 ```json
 --------+
         | ⅓
@@ -752,7 +810,7 @@ Formasi ''(100,200,300)'' ini berhubungan dengan '''123''' objek dari angka ''[[
 Pada pemrograman kita dapat menganalisa dan perbaiki kesalahan² yang timbul.<br>
 Berikutnya kita ulas filosofinya.
 
-===Properti===
+====Delegasi====
 
 Konsekuensinya akan terjadi secara berulang terhadap angka ''[[27|duapuluh tujuh (27)]]'' via karakter dari pasangan  ''[[1#konsep|{11:9,13:7}]]'' atau index ''[[1#pola|{11:7,13:9}]]'' pada pola dari ''[[29#manuscript|formasi-29]]''.
 
@@ -791,7 +849,7 @@ Perhatikan bahwa pada tabulasi bilangan Prime Hexagon angka 34 adalah jumlah ang
 Jadi ada selisih 2x100 terhadap antara 2x17 ke 89 dengan 17². Apakah ini ada korelasi?<br>
 Kita bahas lebih lanjut pada bagian berikutnya.
 
-====Delegasi====
+====Interface====
 
 Dasar yang menjadi acuan pada projek ini adalah bahwasanya alam ini jelas ada skemanya. Jadi sifat alam seperti pada Sistem DNA maupun Struktur Bilangan Prima juga berlaku sama.
 
@@ -828,7 +886,7 @@ Karenanya keempat (4) angka ini mempunyai span dengan satu (1) dari selisih di a
 
 Selanjutnya kita bahas bagaimana metode ini diterapkan dalam ''[[Skema#Implementasi|Project Map]]'' yang diorientasikan untuk mendapatkan solusi terhadap suatu kasus yang kita sertakan sebagai bagian dari projek.
 
-====Interface====
+==Metode==
 
 Konfigurasi ini akan menyebabkan ketiga angka terhubung secara ''[[kubus metatron|https://www.google.com/search?q=metatron&tbm=isch]]'' yang berlaku dominan pada angka 13 karena dia adalah bilangan prima ke enam (6) dimana 6x6 adalah '''36'''.
 
@@ -966,8 +1024,6 @@ Semua ini terjadi dengan adanya transformasi titik sentral '''13 ke 49''' pada p
 <br>Angka 72 ini persis jumlah enam (6) angka ''True Prime Pairs'' dimana dia akan dialokasikan di satu unit dengan ''[[73#Pola|id: 73]]'' yang akan mengantar prime-10 atau '''29 ke 10''' via (18,19,20) vise versa.
 
 Berikutnya akan kita bahas lebih detil lagi tentang konfigurasi dari skema ini.
-
-==Metode==
 
 ===Validasi===
 
