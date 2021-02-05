@@ -2883,6 +2883,13 @@ Permutation:
 Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya koneksi antara id: '''56 dan 57''' sekaligus id: '''62 ke 63''' sehingga pola dari semua id akan berfungsi.
 
 ```json
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Chetabahana Project - A Way To Win The Market | GitHub Page",
+    "description": "Situs GitHub Toko Chetabahana | Projek prestisius dari Toko Chetabahana untuk e-Shop di Indonesia..",
+    "home_page_url": "https://chetabahana.github.io/",
+    "feed_url": "https://chetabahana.github.io/feed.json",
+    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format",
     "items": [
         {
             "id": 51,
@@ -2923,16 +2930,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
             "title": "Skema",
             "category": "user",
             "items": [
-        },
-        {
-            "id": {56},
-            "weight": 6,
-            "count": 11438,
-            "title": "Eksekusi",
-            "category": "user",
-            "items": []
                 {
-                    "id": {57},
+                    "id": 57,
                     "weight": 1,
                     "count": 11427,
                     "title": "Flowchart",
@@ -2964,7 +2963,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 72,
                                     "weight": 3,
-                                    "count": 11373,
+                                    "count": 11372,
                                     "title": "Output3",
                                     "category": "user",
                                     "items": []
@@ -2988,7 +2987,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 75,
                                     "weight": 6,
-                                    "count": 11401,
+                                    "count": 11400,
                                     "title": "Output6",
                                     "category": "user",
                                     "items": []
@@ -3063,7 +3062,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 84,
                                     "weight": 3,
-                                    "count": 11372,
+                                    "count": 11371,
                                     "title": "Condition",
                                     "category": "user",
                                     "items": []
@@ -3121,7 +3120,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 88,
                                     "weight": 2,
-                                    "count": 11365,
+                                    "count": 11364,
                                     "title": "Artifact2",
                                     "category": "user",
                                     "event": "property",
@@ -3153,7 +3152,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 90,
                                     "weight": 4,
-                                    "count": 11390,
+                                    "count": 11389,
                                     "title": "Artifact4",
                                     "category": "user",
                                     "event": "property",
@@ -3181,6 +3180,22 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                     "tag_name": "ubuntu",
                                     "to": 2,
                                     "items": []
+                                },
+                                {
+                                    "id": 92,
+                                    "weight": 6,
+                                    "count": 11402,
+                                    "title": "Artifact6",
+                                    "category": "user",
+                                    "event": "property",
+                                    "flow": "external",
+                                    "from": 6,
+                                    "init": "internal",
+                                    "label": "eShop-SEO",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "to": 1,
+                                    "items": []
                                 }
                             ]
                         },
@@ -3188,71 +3203,6 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                             "id": 99,
                             "weight": 2,
                             "count": 11416,
-                            "title": "Method",
-                            "category": "main",
-                            "label": "Buka Toko",
-                            "items": [
-                                {
-                                    "id": 96,
-                                    "weight": 1,
-                                    "count": 11347,
-                                    "title": "Method1",
-                                    "category": "user",
-                                    "label": "Stok Barang",
-                                    "run_time": "/bin/python",
-                                    "tag_name": "ubuntu",
-                                    "items": []
-                                },
-                                {
-                                    "id": 95,
-                                    "weight": 2,
-                                    "count": 11366,
-                                    "title": "Method2",
-                                    "category": "user",
-                                    "label": "Merchant Center",
-                                    "run_time": "/bin/python",
-                                    "tag_name": "ubuntu",
-                                    "items": []
-                                },
-                                {
-                                    "id": 94,
-                                    "weight": 3,
-                                    "count": 11380,
-                                    "title": "Method3",
-                                    "category": "user",
-                                    "label": "Peluang Terbaik",
-                                    "run_time": "/bin/python",
-                                    "tag_name": "ubuntu",
-                                    "items": []
-                                },
-                                {
-                                    "id": 93,
-                                    "weight": 4,
-                                    "count": 11391,
-                                    "title": "Method4",
-                                    "category": "user",
-                                    "label": "Portfolio",
-                                    "run_time": "/bin/python",
-                                    "tag_name": "ubuntu",
-                                    "items": []
-                                },
-                                {
-                                    "id": 92,
-                                    "weight": 5,
-                                    "count": 11398,
-                                    "title": "Method5",
-                                    "category": "user",
-                                    "label": "Network",
-                                    "run_time": "/bin/python",
-                                    "tag_name": "ubuntu",
-                                    "items": []
-                                }
-                            ]
-                        },
-                        {
-                            "id": 98,
-                            "weight": 3,
-                            "count": 11422,
                             "title": "Property",
                             "category": "main",
                             "label": "Buka Toko",
@@ -3272,7 +3222,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 101,
                                     "weight": 2,
-                                    "count": 11367,
+                                    "count": 11366,
                                     "title": "Property2",
                                     "category": "user",
                                     "label": "Merchant Center",
@@ -3294,7 +3244,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 103,
                                     "weight": 4,
-                                    "count": 11392,
+                                    "count": 11391,
                                     "title": "Property4",
                                     "category": "user",
                                     "label": "Portfolio",
@@ -3303,10 +3253,75 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                     "items": []
                                 },
                                 {
-                                    "id": 97,
-                                    "weight": 5,
-                                    "count": 11399,
+                                    "id": 104,
+                                    "weight": 4,
+                                    "count": 11392,
                                     "title": "Property5",
+                                    "category": "user",
+                                    "label": "Network",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 98,
+                            "weight": 3,
+                            "count": 11422,
+                            "title": "Method",
+                            "category": "main",
+                            "label": "Buka Toko",
+                            "items": [
+                                {
+                                    "id": 97,
+                                    "weight": 1,
+                                    "count": 11347,
+                                    "title": "Method1",
+                                    "category": "user",
+                                    "label": "Stok Barang",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 96,
+                                    "weight": 2,
+                                    "count": 11365,
+                                    "title": "Method2",
+                                    "category": "user",
+                                    "label": "Merchant Center",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 93,
+                                    "weight": 3,
+                                    "count": 11380,
+                                    "title": "Method3",
+                                    "category": "user",
+                                    "label": "Peluang Terbaik",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 94,
+                                    "weight": 4,
+                                    "count": 11390,
+                                    "title": "Method4",
+                                    "category": "user",
+                                    "label": "Portfolio",
+                                    "run_time": "/bin/python",
+                                    "tag_name": "ubuntu",
+                                    "items": []
+                                },
+                                {
+                                    "id": 95,
+                                    "weight": 5,
+                                    "count": 11398,
+                                    "title": "Method5",
                                     "category": "user",
                                     "label": "Network",
                                     "run_time": "/bin/python",
@@ -3325,14 +3340,14 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                     "category": "main",
                     "items": [
                         {
-                            "id": 104,
+                            "id": 114,
                             "weight": 1,
                             "count": 11408,
                             "title": "Lexer",
                             "category": "user",
                             "items": [
                                 {
-                                    "id": 105,
+                                    "id": 113,
                                     "weight": 1,
                                     "count": 11338,
                                     "title": "Lexer1",
@@ -3340,35 +3355,18 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                     "items": []
                                 },
                                 {
-                                    "id": 106,
+                                    "id": 112,
                                     "weight": 2,
                                     "count": 11357,
                                     "title": "Lexer2",
                                     "category": "user",
                                     "items": []
-                                }
-                            ]
-                        },
-                        {
-                            "id": 107,
-                            "weight": 2,
-                            "count": 11414,
-                            "title": "Parser",
-                            "category": "user",
-                            "items": [
-                                {
-                                    "id": 108,
-                                    "weight": 1,
-                                    "count": 11339,
-                                    "title": "Parser1",
-                                    "category": "user",
-                                    "items": []
                                 },
                                 {
-                                    "id": 109,
-                                    "weight": 2,
-                                    "count": 11358,
-                                    "title": "Parser2",
+                                    "id": 111,
+                                    "weight": 3,
+                                    "count": 11373,
+                                    "title": "Lexer3",
                                     "category": "user",
                                     "items": []
                                 }
@@ -3376,13 +3374,30 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         },
                         {
                             "id": 110,
-                            "weight": 3,
-                            "count": 11420,
-                            "title": "Rules",
+                            "weight": 2,
+                            "count": 11414,
+                            "title": "Parser",
                             "category": "main",
                             "items": [
                                 {
-                                    "id": 111,
+                                    "id": 109,
+                                    "weight": 1,
+                                    "count": 11339,
+                                    "title": "Parser1",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 108,
+                            "weight": 3,
+                            "count": 11420,
+                            "title": "Rules",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 107,
                                     "weight": 1,
                                     "count": 11340,
                                     "title": "Rules1",
@@ -3390,26 +3405,18 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                     "items": []
                                 },
                                 {
-                                    "id": 112,
+                                    "id": 106,
                                     "weight": 2,
-                                    "count": 11359,
+                                    "count": 11358,
                                     "title": "Rules2",
                                     "category": "user",
                                     "items": []
                                 },
                                 {
-                                    "id": 113,
+                                    "id": 105,
                                     "weight": 3,
                                     "count": 11374,
                                     "title": "Rules3",
-                                    "category": "user",
-                                    "items": []
-                                },
-                                {
-                                    "id": 114,
-                                    "weight": 4,
-                                    "count": 11387,
-                                    "title": "Rules4",
                                     "category": "user",
                                     "items": []
                                 }
@@ -3433,7 +3440,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 3,
                                     "weight": 2,
-                                    "count": 11360,
+                                    "count": 11359,
                                     "title": "Syntax2",
                                     "category": "main",
                                     "items": []
@@ -3449,7 +3456,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 5,
                                     "weight": 4,
-                                    "count": 11388,
+                                    "count": 11387,
                                     "title": "Syntax4",
                                     "category": "main",
                                     "items": []
@@ -3474,7 +3481,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 8,
                                     "weight": 2,
-                                    "count": 11361,
+                                    "count": 11360,
                                     "title": "Terms2",
                                     "category": "main",
                                     "items": []
@@ -3516,7 +3523,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 12,
                                     "weight": 3,
-                                    "count": 11369,
+                                    "count": 11368,
                                     "title": "Form3",
                                     "category": "user",
                                     "items": []
@@ -3549,7 +3556,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 16,
                                     "weight": 3,
-                                    "count": 11371,
+                                    "count": 11370,
                                     "title": "View3",
                                     "category": "user",
                                     "items": []
@@ -3573,7 +3580,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 19,
                                     "weight": 6,
-                                    "count": 11400,
+                                    "count": 11399,
                                     "title": "View6",
                                     "category": "user",
                                     "items": []
@@ -3639,7 +3646,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 27,
                                     "weight": 3,
-                                    "count": 11370,
+                                    "count": 11369,
                                     "title": "Model3",
                                     "category": "user",
                                     "items": []
@@ -3681,7 +3688,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 31,
                                     "weight": 2,
-                                    "count": 11362,
+                                    "count": 11361,
                                     "title": "Operation",
                                     "category": "user",
                                     "items": []
@@ -3714,7 +3721,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 35,
                                     "weight": 2,
-                                    "count": 11364,
+                                    "count": 11363,
                                     "title": "Sequence2",
                                     "category": "user",
                                     "items": []
@@ -3747,7 +3754,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 39,
                                     "weight": 2,
-                                    "count": 11363,
+                                    "count": 11362,
                                     "title": "Gammar2",
                                     "category": "user",
                                     "items": []
@@ -3763,7 +3770,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 41,
                                     "weight": 4,
-                                    "count": 11389,
+                                    "count": 11388,
                                     "title": "Gammar4",
                                     "category": "user",
                                     "items": []
@@ -3779,7 +3786,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 43,
                                     "weight": 6,
-                                    "count": 11402,
+                                    "count": 11401,
                                     "title": "Gammar6",
                                     "category": "user",
                                     "items": []
@@ -3789,7 +3796,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                     ]
                 },
                 {
-                    "id": {62},
+                    "id": 62,
                     "weight": 6,
                     "count": 11432,
                     "title": "Tree",
@@ -3798,14 +3805,14 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 44,
                             "weight": 1,
-                            "count": 11412,
+                            "count": 11411,
                             "title": "Track",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 45,
                                     "weight": 1,
-                                    "count": 11347,
+                                    "count": 11350,
                                     "title": "Track1",
                                     "category": "user",
                                     "items": []
@@ -3813,7 +3820,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 46,
                                     "weight": 2,
-                                    "count": 11363,
+                                    "count": 11367,
                                     "title": "Track2",
                                     "category": "user",
                                     "items": []
@@ -3821,7 +3828,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 47,
                                     "weight": 3,
-                                    "count": 11378,
+                                    "count": 11382,
                                     "title": "Track3",
                                     "category": "main",
                                     "items": []
@@ -3829,7 +3836,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 48,
                                     "weight": 4,
-                                    "count": 11390,
+                                    "count": 11393,
                                     "title": "Track4",
                                     "category": "main",
                                     "items": []
@@ -3839,14 +3846,14 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 49,
                             "weight": 2,
-                            "count": 11418,
+                            "count": 11417,
                             "title": "Trace",
                             "category": "main",
                             "items": [
                                 {
                                     "id": 50,
                                     "weight": 1,
-                                    "count": 11346,
+                                    "count": 11349,
                                     "title": "Trace1",
                                     "category": "user",
                                     "items": []
@@ -3854,7 +3861,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 68,
                                     "weight": 19,
-                                    "count": 11406,
+                                    "count": 11405,
                                     "title": "Trace2",
                                     "category": "user",
                                     "items": []
@@ -3866,7 +3873,15 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
             ]
         },
         {
-            "id": {63},
+            "id": 56,
+            "weight": 6,
+            "count": 11438,
+            "title": "Eksekusi",
+            "category": "user",
+            "items": []
+        },
+        {
+            "id": 63,
             "weight": 7,
             "count": 11439,
             "title": "Portfolio",
