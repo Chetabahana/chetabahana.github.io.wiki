@@ -1932,8 +1932,10 @@ output
 }
 ```
 
+Berikutnya kita sambungkan hirarki di ''Situs Web'' dengan ''Front Page''. Jadi dia bisa visualisasi walaupun berupa file statis karena sesungguhnya dia itu dinamis secara online.
 
-items.json
+; items.json
+
 ```
 {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{
 {% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"weight": {{ my_asset.weight | jsonify }},
