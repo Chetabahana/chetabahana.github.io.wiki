@@ -2881,10 +2881,10 @@ Permutation:
 ```
 
 ```json
-13, 16
-18, 21, 23
-25, 28, 30, 32, 34, 36, 38, 40,
-42, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
+{13}, 16,
+{18}, 21, 23, 
+{25}, 28, 30, 32, 34, 36, 38, 40, 
+{42}, 45, 47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77
 ```
 
 Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya koneksi antara id: '''56 dan 57''' sekaligus id: '''62 ke 63''' sehingga pola dari semua id akan berfungsi.
