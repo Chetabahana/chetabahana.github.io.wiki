@@ -1431,6 +1431,62 @@ Seperti dijelaskan sebelumnya target koneksi disini adalah id: '''56 ke 57''' na
 
 ====Komposisi====
 
+
+```json
++-----+-----+-----+-----+  --------------------¤----¤----¤
+|  5  |  3  |  2  |  7  | 17                   |    |    |
++-----+-----+-----+-----+    } 36              |    |    |
+|  3  |  4  |  6  |  6  | 19                  54    |    |
++-----+-----+-----+-----+ ---                  |   57    |
+|  5  |  5  |  8  | 18                         |    |    |
++-----+-----+-----+-----+----------------------¤    |   114
+                                              Δ3    |    |
+                            3 & 29 = {329} { --¤----¤    |
+                                              Δ29   |    |
++-----+-----+-----+----------------------------¤   57    |
+|  3  |  3  |  5  | Φ(11,17) = 17² = {289}--> 28    |    |
++-----+-----+-----+---------------------------------¤----¤
+```
+
+
+```json
++-----+-----+-----+-----+
+|  3  |  4  |  6  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  3  |  2  |  7  | 17
++-----+-----+-----+-----+
+|  6  |  6  | 12 (M dan F)
++-----+-----+-----+
+|  3  |  3  |  5  | 11
++-----+-----+-----+-----+
+|  4  |  4  |  5  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  5  |  8  | 18
++-----+-----+-----+
+```
+
+```json
++-----+-----+-----+-----+
+|  3  |  4  |  6  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  3  |  2  |  7  | 17
++-----+-----+-----+-----+
+|  6  |  6  | 12 (M dan F)
++-----+-----+-----+
+|  3  |  3  |  5  | 11
++-----+-----+-----+-----+
+|  4  |  4  |  5  |  6  | 19
++-----+-----+-----+-----+
+|  5  |  5  |  8  | 18
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+|  3  |  5  |  5  |  5  |  3  |  7  |  5  |  3  |  7  | 43 (C1 dan C2)
++-----+-----+-----+-----+-----+-----+-----+-----+-----+
+   1     2     3     4     5     6     7     8     9
+```
+
+
+====Faktorisasi====
+
 Dari ''Situs Web'' kita tarik Proses Enkapsulasi dari Metoda OOP untuk mengisi blok² yang terbentuk dengan urutan: 3 (13'), 5 (19), 2 (17'), 6 (18'), 1 (19'), dan 9 (43). 
 
 [[https://user-images.githubusercontent.com/36441664/71260772-46d59a80-236e-11ea-99f1-b7fa642a30f8.png]]
@@ -1590,7 +1646,7 @@ Dengan demikian '''29 objek''' ini dari akan terkoneksi dengan '''4xid''' yaitu 
 
 Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
 
-====Faktorisasi====
+===Modulasi===
 
 Pergeseran ke 11' ini menyisakan ''[[Bagan#Directions|Kesenjangan (Gap)]]'' di Mid Zone sehingga menyediakan ruang bagi sistem untuk memulai '''proses berulang''' via karakter bilateral dari angka sembilan (9).
 
@@ -1691,7 +1747,8 @@ Sekarang bandingkan pola di atas dengan distribusi angka² prima di bawah ini. D
 
 ''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/0#pola]]'' ini telah diuji dengan sejumlah besar bilangan sampai ''[[250 x 10<sup>9</sup> Roots|https://mathworld.wolfram.com/RiemannZetaFunction.html]]'' sehingga polanya saya jadikan ''[[basis|https://github.com/chetabahana/chetabahana.github.io/wiki/0#Skema]]'' tiga (3) hexagon polar ''[[18 ke 19|https://github.com/chetabahana/chetabahana.github.io/wiki/18#Theory]]'' sebagai properti dari angka ''1 dan 2''.
 
-===Modulasi===
+====Antarmuka====
+
 
 ```json
 id: 43
@@ -1726,8 +1783,6 @@ Pada ''[[90|modulus-90]]'' formasi ''[[9|sembilan (9)]]'' segitiga ini membentuk
 Maka tahap berikutnya kita alokasikan ke 10 angka prima secara urut dari '''2 ke 29''' ke titik output dengan polarisasi bilateral dari angka ''[[9#Pola|sembilan (9)]]'' yaitu di angka ''[[43#Pola|empatpuluh tiga (43)]]''. 
 
 [[<img src=https://user-images.githubusercontent.com/36441664/103135829-c74f7980-46ed-11eb-94ad-96f692c4d51d.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#Parameter]]
-
-====Antarmuka====
 
 ====Konfigurasi====
 
