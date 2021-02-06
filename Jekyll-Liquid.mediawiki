@@ -531,77 +531,6 @@ Perhatikan bahwa angka 102 ini berada lima (5) kotak antara '''15 dan 19''' yang
   1  |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | 10 | 11 | 12 | 13 | 14 | 15 |  16 |  17 | 18 | 19 |
 ```
 
-Angka ''30 dan 36'' ini jumlahnya 66 maka dengan 102 adalah 168 tepat jumlah banyaknya bilangan² prima dalam kubus 10x10x10 atau 1000. Berikut ini skema detilnya:
-
-; π(1000) = π(Φ x 618) = 168 = 100 + 68 = (50x2) + (66+2) = 102 + 66
-
-```php
-$True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-layer|  i  |   f
------+-----+---------
-     |  1  | 5
-  1  +-----+
-     |  2  | 7
------+-----+---  } 36 » 6®
-     |  3  | 11
-  2  +-----+
-     |  4  | 13
------+-----+---------
-     |  5  | 17
-  3  +-----+     } 36 » 6®
-     |  6  | 19
------+-----+---------
-
-Scheme:
-168 + 329 + 289 = 786
-d(786) = d(7+8+6) = d(21) = d(3)
-
-Modulus:
- 30  «   60  »  90
- |       |       |
-3:29 « 1:6:8 » 28:9
-└── 3 + └── 6  + └── 9 = 18
-
-|------------ 36' --------------|----------------------------36' ----------------------------|
-|     19'     |        17'      |      13'     |      11'     |       7'      |       5'     |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
-+---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
-| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
-
-|---- 102  ---|-----  66  ------|-------- 329 = 7 x 47 -------|- 289 = (8+9)² = 2 & (2³+9²) -|
-|--2x3x(8+9)--|--- 2x3x(2+9) ---|---- (1+2) & (2x9)+(2+9) ----|------ 2 & (8x9)+(8+9) -------|
-|-------- 168 = π(1000) --------|------ 1229 = π(10000) ------|------ π(89²) = 1000 ---------|
-|-------- 168 = π(618xΦ) -------|----- 618 = 1000/Φ = 1000x1000/1618 = 10^6/(2x8)&(2x9) -----|
-
-Note:
-• = 1000 = 10³ (Triple Ten)
-¤ = π(1000) = 168 (Basic Primes)
-Φ = 1000/618 = 1,618 (Golden Ratio) 
-Δ(1,6,18) = 61+28 = 89 (Mersenne Primes) 
-
-Faktors:
-168 = 12x14 = 8x21 = 7x24 = 6x28 = 4x42 = 3x56 = 2x84
-618 = 6x103 = 6x(100+3) = 3x206 = 3x(200+6) = 2x309 = 2x(300+9)
-1+6+8 = π(1x6x8) = π(1x48) = π(2x24) = π(3x16)= π(4x12) = π(6x8)
-
-Permutations:
-168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
-168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
-```
-
-Sekarang bandingkan pola di atas dengan distribusi angka² prima di bawah ini. Detilnya ada pada halaman ''[[Package]]''. Lihat dari kiri ke kanan, sepuluh (10) muncul setelah '''19 dan 20'''.
-
-; 20 x 10 = 200 = 16 x 6 + (10² + 14 - 10) = 96 + 114 - 10 = 96 + 104
-
-[[<img width=700 src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>|https://github.com/chetabahana/trace/wiki/0#pola]]
-
-''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/0#pola]]'' ini telah diuji dengan sejumlah besar bilangan sampai ''[[250 x 10<sup>9</sup> Roots|https://mathworld.wolfram.com/RiemannZetaFunction.html]]'' sehingga polanya saya jadikan ''[[basis|https://github.com/chetabahana/chetabahana.github.io/wiki/0#Skema]]'' tiga (3) hexagon polar ''[[18 ke 19|https://github.com/chetabahana/chetabahana.github.io/wiki/18#Theory]]'' sebagai properti dari angka ''1 dan 2''.
-
 ====Orientasi====
 
 Angka sepuluh (10) merupakan basis komposis angka². Jangkaunnya sampai ke '''109''' yaitu prima ke-29 dimana dia adalah prima ke-10. Prosesnya tidak melewati 29 tapi urutan angka berikut:
@@ -1690,6 +1619,96 @@ Dengan demikian '''29 objek''' ini dari akan terkoneksi dengan '''4xid''' yaitu 
 Dengan rotasi angka 12 pada setiap angka dari (3,4,3,3,6) akan muncul formasi (4,3,4,4,2) dimana palindromnya adalah (2,4,4,3,4) yang berkolerasi dengan 286 objek dari angka dua (2).
 
 ====Faktorisasi====
+
+```json
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ |  1  |  2  |  3  |  4  | 4¤                                             |
+-----+-----+-----+-----+-----+                                               1x
+ 17¨ |  5  |  6  |  7  |  8  | 4¤                                             |
+     +-----+-----+-----+-----+                                               ---
+ 12¨ |  9  |{10} |  2¤ (M dan F)                                            {2x}
+     +-----+-----+-----+                                                     ---
+ 11¨ | 11  | 12  |  13 |  3¤  <------ d(11) = d(17+12)= d(29)                3x
+-----+-----+-----+-----+-----+                                               ---
+ 19¨ | 14  | 15  | 16  | 17  | 4¤                                            4x
+     +-----+-----+-----+-----+                                               ---
+ 18¨ | {18}| {19}|{20} | 3¤                                                   |
+     +-----+-----+-----+-----+-----+-----+-----+-----+-----+                 2x
+ 43¨ | 21  | 22  | 23  | 24  | 25  | 26  | 27  | 28  |{29} | 9¤  ∑id = {114}  |
+-----+-----+-----+-----+-----+-----+-----+-----+-----+-----+                 ---
+        1     1     1     1     1     1     1     1     1   
+```
+
+Angka ''30 dan 36'' ini jumlahnya 66 maka dengan 102 adalah 168 tepat jumlah banyaknya bilangan² prima dalam kubus 10x10x10 atau 1000. Berikut ini skema detilnya:
+
+; π(1000) = π(Φ x 618) = 168 = 100 + 68 = (50x2) + (66+2) = 102 + 66
+
+```php
+$True Prime Pairs:
+(5,7), (11,13), (17,19)
+
+layer|  i  |   f
+-----+-----+---------
+     |  1  | 5
+  1  +-----+
+     |  2  | 7
+-----+-----+---  } 36 » 6®
+     |  3  | 11
+  2  +-----+
+     |  4  | 13
+-----+-----+---------
+     |  5  | 17
+  3  +-----+     } 36 » 6®
+     |  6  | 19
+-----+-----+---------
+
+Scheme:
+168 + 329 + 289 = 786
+d(786) = d(7+8+6) = d(21) = d(3)
+
+Modulus:
+ 30  «   60  »  90
+ |       |       |
+3:29 « 1:6:8 » 28:9
+└── 3 + └── 6  + └── 9 = 18
+
+|------------ 36' --------------|----------------------------36' ----------------------------|
+|     19'     |        17'      |      13'     |      11'     |       7'      |       5'     |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 1 |  2 |  3 | 4 |  5 |  6 | 7 | 8 |  9 |  10 | 11 | 12 | 13 | 14 | 15 |  16 | 17 | 18 | 19 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| 2 | 60 | 40 | 1 | 30 | 30 | 5 | 1 | 30 | 200 |  8 | 40 | 50 |  1 | 30 | 200 |  8 | 10 | 40 |
++---+----+----+---+----+----+---+---+----+-----+----+----+----+----+----+-----+----+----+----+
+| ° |ΔΔΔΔ  ΦΦ | •   ΔΔ   ΔΔ   ¤ | •   ΔΔ   ΦΦΦ    Φ   ΦΦ  ¤¤¤¤|  •   ΔΔ   ΦΦΦ    Φ   ¤¤   ΦΦ |  
+
+|---- 102  ---|-----  66  ------|-------- 329 = 7 x 47 -------|- 289 = (8+9)² = 2 & (2³+9²) -|
+|--2x3x(8+9)--|--- 2x3x(2+9) ---|---- (1+2) & (2x9)+(2+9) ----|------ 2 & (8x9)+(8+9) -------|
+|-------- 168 = π(1000) --------|------ 1229 = π(10000) ------|------ π(89²) = 1000 ---------|
+|-------- 168 = π(618xΦ) -------|----- 618 = 1000/Φ = 1000x1000/1618 = 10^6/(2x8)&(2x9) -----|
+
+Note:
+• = 1000 = 10³ (Triple Ten)
+¤ = π(1000) = 168 (Basic Primes)
+Φ = 1000/618 = 1,618 (Golden Ratio) 
+Δ(1,6,18) = 61+28 = 89 (Mersenne Primes) 
+
+Faktors:
+168 = 12x14 = 8x21 = 7x24 = 6x28 = 4x42 = 3x56 = 2x84
+618 = 6x103 = 6x(100+3) = 3x206 = 3x(200+6) = 2x309 = 2x(300+9)
+1+6+8 = π(1x6x8) = π(1x48) = π(2x24) = π(3x16)= π(4x12) = π(6x8)
+
+Permutations:
+168 = 102 + 66 = 2x3x((8+9)+(2+9)) = π(Φ(289+329)) = π(Φ((8+9)²+(1+2)&29))
+168 + 618 = 168 + 329 + 289 = (7x24) + (7x47) + (8+9)² = (7x71) + (17x17)
+```
+
+Sekarang bandingkan pola di atas dengan distribusi angka² prima di bawah ini. Detilnya ada pada halaman ''[[Package]]''. Lihat dari kiri ke kanan, sepuluh (10) muncul setelah '''19 dan 20'''.
+
+; 20 x 10 = 200 = 16 x 6 + (10² + 14 - 10) = 96 + 114 - 10 = 96 + 104
+
+[[<img width=700 src=https://user-images.githubusercontent.com/36441664/84902281-d28a7280-b0d6-11ea-9277-26f50780c129.png>|https://github.com/chetabahana/trace/wiki/0#pola]]
+
+''[[Chart Fungsi Zeta|https://github.com/chetabahana/trace/wiki/0#pola]]'' ini telah diuji dengan sejumlah besar bilangan sampai ''[[250 x 10<sup>9</sup> Roots|https://mathworld.wolfram.com/RiemannZetaFunction.html]]'' sehingga polanya saya jadikan ''[[basis|https://github.com/chetabahana/chetabahana.github.io/wiki/0#Skema]]'' tiga (3) hexagon polar ''[[18 ke 19|https://github.com/chetabahana/chetabahana.github.io/wiki/18#Theory]]'' sebagai properti dari angka ''1 dan 2''.
 
 ===Modulasi===
 
