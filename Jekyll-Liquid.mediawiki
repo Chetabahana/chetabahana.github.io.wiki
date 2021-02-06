@@ -2064,8 +2064,6 @@ Maka serah terima antara ''transcript'' ke ''translasi'' antara sumber dengan ta
 
 ====Mekanisme====
 
-====Penampilan====
-
 item.json
 ```
 {% assign my_asset_layout = my_asset.path | split: "/" | pop | join: "/" | append: "/" | append: my_asset.slug | replace: "_", "" | downcase %}{% assign my_layout_path = my_asset_layout | append: "/" %}{% assign my_childs = site.assets | where_exp:"item", "item.layout == my_asset_layout" | where_exp:"item", "item.path contains my_layout_path" %}{% if my_childs.size > 0 %}{% capture my_childs_output %}{% for my_child in my_childs %}{% if page.dir %}{{ my_child.output }}{% else %}{{ my_child.content }}{% endif %}{% endfor %}{% endcapture %}{% else %}{% assign my_childs_output = my_asset.output %}{% endif %}
@@ -2687,7 +2685,7 @@ output
 }
 ```
 
-===Formulasi===
+====Penampilan====
 
 Proses yang diinisiasi oleh angka prima ke-5 yaitu 11 ke angka prima ke-16 yaitu 53 dilakukan hingga muncul korelasi natural pada angka '''192''' sebagai jumlah dari ''53 dan 139''.
 
@@ -2856,7 +2854,7 @@ Disini formasi sudah berlaku [[Flowchart#Extend|kubus hexagon]] di tiap titik fo
 
 Scope ''[[Flowchart|https://github.com/chetabahana/flowchart/wiki]]'' ini sampai partisi 1 ke 11 via '''12 ke 57'''. Dilanjut 11 via '''13 ke 58''' pada ''[[Sequence]]'' sedangkan 5 partisi via ''50 ke 500'' sudah berada di level ''78 ke 786'' pada scope ''[[Mapping]]''. 
 
-====Operasional====
+===Formulasi===
 
 [[77#Pola|<img src=https://user-images.githubusercontent.com/36441664/72778989-276fad00-3c4d-11ea-9cf1-053dc9dc5af9.png width=200>]]
 
@@ -2922,7 +2920,7 @@ Pola ini ada di ''[[Tabulasi Prime Hexagon|https://github.com/chetabahana/chetab
 
 Anda bisa lihat bagaimana vektor yang bermula di pusaran di '''lima (5)''' titik dengan formasi angka (2,3) secara diagonal 45° ''[[membelah|https://github.com/chetabahana/trace/wiki/0#pola]]'' komposisi bilangan² prima dengan '''enam (6)''' pusaran.
 
-====Pengelolaan====
+====Operasional====
 
 Berikutnya saya uraikan cara sambungkan ''JSON'' dari ''Situs Web'' dengan ''Front Page''. Disini kita bisa visualisasi walaupun berupa file statis karena kita akan setel dia itu dinamis secara online.
 
@@ -4006,7 +4004,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
 }
 ```
 
-===Identifikasi===
+====Pengelolaan====
 
 Dengan tersambungnya id: ''62 ke 63'' ini maka id lain akan konek dengan struktur html yang ada di ''Front Page'' dimana strukturnya adalah juga merupakan bagan.
 
@@ -4015,6 +4013,8 @@ Dengan tersambungnya id: ''62 ke 63'' ini maka id lain akan konek dengan struktu
 Disini kita lakukan seperti yang diuraikan di atas dimana hasilnya akan tersambung komposisi angka² dengan ''Situs Web'' sehingga terbentuklah '''''[[Publishing#Implementasi|Skema in-out]]'''''.
 
 [[https://user-images.githubusercontent.com/36441664/71636056-bc3e4680-2c5d-11ea-81d9-2fd77b0212b5.png]]
+
+===Identifikasi===
 
 Pada 20 ini berlaku pemetaan mid zone 11' sehingga dalam pemrograman kita akan perlu pustaka javascript yang dapat dikelola secara kustom untuk peta komposisi 20 + 11 atau 31 vektor.
 
