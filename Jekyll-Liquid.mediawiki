@@ -4004,6 +4004,28 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
 
 ====Pengelolaan====
 
+```json
+id: 51
+
+---+-----+-----
+ 1 | 1   | 6
+---+-----+-----
+ 2 | 7   | 20
+---+-----+-----
+ 3 | 21  | 21
+---+-----+-----
+ 4 | 22  | 46
+---+-----+-----
+ 5 | 47  |{49}
+---+-----+-----
+ 6 |{50} | 57
+---+-----+-----
+ 7 | 58  | 58
+---+-----+-----
+ 8 | 59  | 60
+---+-----+-----
+```
+
 Skema '''[[Skema#Desain|dobel helix]]''' tampil di '''enam (6)''' x [[Mapping#Penelusuran|:twisted_rightwards_arrows:]] via repository angka ''[[2#Pola|dua (2)]]'' berupa ''[[286 objek|https://github.com/MarketLeader/marketleader.github.io]]'' prima kembar '''''2x11x13''''' pola '''[[25]]''' ke [[26|2x13]] vs [[11]] via '''[[4]]''' x id: ''[[29#Skema|26 sd 29]]'' dan proses via '''[[110]]''' x id: ''30 ke 139'':
 
 ; ∑(objek) = ∑(blok) x 110/11 + ∑(sel) x 26/13 = 20x10 + (18+25) x 2 = 200+86 = 286
@@ -4032,49 +4054,27 @@ Secara ''[[Home#Prinsip|prinsip]]'', kita akan sampai ''[[Mapping#Penelusuran|se
 
 Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bilangan yang unik dimana skema dan formasinya persis balik lagi ke awal yaitu 114 tadi.
 
-<br>Kesimpulannya ini adalah proyeksi formasi angka '''12''' dari angka '''1 dan 2''' via angka 10 format (2,5) dimana angka '''dua (2)''' mengantar pasangan ke-2 yaitu ''11 dan 13'' dari 286 ke format '''dobel helix''' di angka 12x10 atau 120 yang  prosesnya dilakukan dalam '''lima (5)''' tahap:
-
-# tahap [[2#Node|satu (1)]]: proses prima ke-5 yaitu sebelas (11) via [[2#Node|96 sd 99]] berujung 11x7 di angka 77.
-# tahap [[2#Logics|dua (2)]]: prose prima kembar ke-5 dan ke-7 yaitu ke 11 dan 13 berujung di angka 286
-# tahap [[2#System|tiga (3)]]: proses prima ke-11 yaitu tigapuluh satu (31) berujung 10x20 di angka 200
-# tahap [[2#Pattern|empat (4)]]: proses prima ke-14 yaitu empatpuluh tiga (43) via 90+86 di angka 176
-# tahap [[2#Korelasi|lima (5)]]: proses prima ke-16 yaitu limapuluh tiga (53) via 11+23+86 di angka 120
-
-Kelima tahap ada dalam span ''100 ke 500'' dari 10^2 atas releksi mirror ''201 ke 102'' yang terkorelasi hexagon via '''39 dan 45''' ke angka ''[[50#Pola|limapuluh (50)]]'' terhadap ''86 dan 68'' yang selisihnya 11x2 atau 22.
-
-; 2 x 11 x 13 - 2 x 43 = 286 - 86 = 200 = 70 + 30 + 100
-
-[[https://user-images.githubusercontent.com/36441664/107128127-c5ccc000-68ed-11eb-88c3-2c9eaac71be3.png]]
-
-<br>Formasi (3,4) mengantarkan angka dua (2) ke formasi (2,5) diawali dengan proses terhadap 200 objek hingga berujung di formasi sentral angka 25 terhadap selisih 286 antara span 500 ke 786.
-
-; digit (2,3,4,5) + object (286,200,176,120) = 4 + 286 + 496 = 786
-
-[[6#Node|<img src=https://user-images.githubusercontent.com/36441664/103147521-b30c8a80-4788-11eb-8a52-3dc6cb74f9a4.png>]]
-
-Dari tahap (3,4,5) proses akan masuk tahap [[2#Template|enam (6)]] yaitu dari angka 78 ke 786 yang berkorelasi dengan bilangan² berikutnya hingga berujung prima ke-114 menuju angka 1729.
-
 ===Identifikasi===
 
 ```json
-id: 51
+id: 50
 
 ---+-----+-----
- 1 | 1   | 6
+ 1 | 1   | 5
 ---+-----+-----
- 2 | 7   | 20
+ 2 | 6   | 11
 ---+-----+-----
- 3 | 21  | 21
+ 3 | 12  | 14
 ---+-----+-----
- 4 | 22  | 46
+ 4 | 15  | 15
 ---+-----+-----
- 5 | 47  |{49}
+ 5 | 16  | 30
 ---+-----+-----
- 6 |{50} | 57
+ 6 | 31  | 35
 ---+-----+-----
- 7 | 58  | 58
+ 7 | 36  | 38
 ---+-----+-----
- 8 | 59  | 60
+ 8 | 39  | 45
 ---+-----+-----
 ```
 
@@ -4237,6 +4237,28 @@ id: 51
                     ]
                 },
 ```
+
+Kesimpulannya ini adalah proyeksi formasi angka '''12''' dari angka '''1 dan 2''' via angka 10 format (2,5) dimana angka '''dua (2)''' mengantar pasangan ke-2 yaitu ''11 dan 13'' dari 286 ke format '''dobel helix''' di angka 12x10 atau 120 yang  prosesnya dilakukan dalam '''lima (5)''' tahap:
+
+# tahap [[2#Node|satu (1)]]: proses prima ke-5 yaitu sebelas (11) via [[2#Node|96 sd 99]] berujung 11x7 di angka 77.
+# tahap [[2#Logics|dua (2)]]: prose prima kembar ke-5 dan ke-7 yaitu ke 11 dan 13 berujung di angka 286
+# tahap [[2#System|tiga (3)]]: proses prima ke-11 yaitu tigapuluh satu (31) berujung 10x20 di angka 200
+# tahap [[2#Pattern|empat (4)]]: proses prima ke-14 yaitu empatpuluh tiga (43) via 90+86 di angka 176
+# tahap [[2#Korelasi|lima (5)]]: proses prima ke-16 yaitu limapuluh tiga (53) via 11+23+86 di angka 120
+
+Kelima tahap ada dalam span ''100 ke 500'' dari 10^2 atas releksi mirror ''201 ke 102'' yang terkorelasi hexagon via '''39 dan 45''' ke angka ''[[50#Pola|limapuluh (50)]]'' terhadap ''86 dan 68'' yang selisihnya 11x2 atau 22.
+
+; 2 x 11 x 13 - 2 x 43 = 286 - 86 = 200 = 70 + 30 + 100
+
+[[https://user-images.githubusercontent.com/36441664/107128127-c5ccc000-68ed-11eb-88c3-2c9eaac71be3.png]]
+
+<br>Formasi (3,4) mengantarkan angka dua (2) ke formasi (2,5) diawali dengan proses terhadap 200 objek hingga berujung di formasi sentral angka 25 terhadap selisih 286 antara span 500 ke 786.
+
+; digit (2,3,4,5) + object (286,200,176,120) = 4 + 286 + 496 = 786
+
+[[6#Node|<img src=https://user-images.githubusercontent.com/36441664/103147521-b30c8a80-4788-11eb-8a52-3dc6cb74f9a4.png>]]
+
+Dari tahap (3,4,5) proses akan masuk tahap [[2#Template|enam (6)]] yaitu dari angka 78 ke 786 yang berkorelasi dengan bilangan² berikutnya hingga berujung prima ke-114 menuju angka 1729.
 
 ====Penelusuran====
 
