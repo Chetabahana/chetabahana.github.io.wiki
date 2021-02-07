@@ -4011,27 +4011,26 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
 ====Pengelolaan====
 
 ```json
-id: 51
+id: 50
 
 ---+-----+-----
- 1 | 1   | 6
+ 1 | 1   | 5
 ---+-----+-----
- 2 | 7   | 20
+ 2 | 6   | 11
 ---+-----+-----
- 3 | 21  | 21
+ 3 | 12  | 14
 ---+-----+-----
- 4 | 22  | 46
+ 4 | 15  | 15
 ---+-----+-----
- 5 | 47  |{49}
+ 5 | 16  | 30
 ---+-----+-----
- 6 |{50} | 57
+ 6 | 31  | 35
 ---+-----+-----
- 7 | 58  | 58
+ 7 | 36  | 38
 ---+-----+-----
- 8 | 59  | 60
+ 8 | 39  | 45
 ---+-----+-----
 ```
-
 Skema '''[[Skema#Desain|dobel helix]]''' tampil di '''enam (6)''' x [[Mapping#Penelusuran|:twisted_rightwards_arrows:]] via repository angka ''[[2#Pola|dua (2)]]'' berupa ''[[286 objek|https://github.com/MarketLeader/marketleader.github.io]]'' prima kembar '''''2x11x13''''' pola '''[[25]]''' ke [[26|2x13]] vs [[11]] via '''[[4]]''' x id: ''[[29#Skema|26 sd 29]]'' dan proses via '''[[110]]''' x id: ''30 ke 139'':
 
 ; ∑(objek) = ∑(blok) x 110/11 + ∑(sel) x 26/13 = 20x10 + (18+25) x 2 = 200+86 = 286
@@ -4062,26 +4061,45 @@ Dengan demikian total penggandaan dikurang yang rangkap akan kembali tersusun bi
 
 ===Identifikasi===
 
+
 ```json
-id: 50
+id: 51
 
 ---+-----+-----
- 1 | 1   | 5
+ 1 | 1   | 6
 ---+-----+-----
- 2 | 6   | 11
+ 2 | 7   | 20
 ---+-----+-----
- 3 | 12  | 14
+ 3 | 21  | 21
 ---+-----+-----
- 4 | 15  | 15
+ 4 | 22  | 46
 ---+-----+-----
- 5 | 16  | 30
+ 5 | 47  |{49}
 ---+-----+-----
- 6 | 31  | 35
+ 6 |{50} | 57
 ---+-----+-----
- 7 | 36  | 38
+ 7 | 58  | 58
 ---+-----+-----
- 8 | 39  | 45
+ 8 | 59  | 60
 ---+-----+-----
+```
+
+```json
+50
+-----
+51
+52
+53
+54
+55
+56 {57} {58} {59} {60} 61 62
+63
+64
+65
+66
+67
+-----
+68
 ```
 
 ```json
@@ -4100,14 +4118,14 @@ id: 50
                     "category": "main",
                     "items": [
                         {
-                            "id": 51,
+                            "id": 54,
                             "weight": 1,
                             "count": 11407,
                             "title": "Input",
                             "category": "user",
                             "items": [
                                 {
-                                    "id": 52,
+                                    "id": 55,
                                     "weight": 1,
                                     "count": 11338,
                                     "title": "Input1",
@@ -4115,7 +4133,7 @@ id: 50
                                     "items": []
                                 },
                                 {
-                                    "id": 53,
+                                    "id": 56,
                                     "weight": 2,
                                     "count": 11357,
                                     "title": "Input2",
@@ -4158,14 +4176,14 @@ id: 50
                             ]
                         },
                         {
-                            "id": 58,
+                            "id": 53,
                             "weight": 3,
                             "count": 11419,
                             "title": "Result",
                             "category": "main",
                             "items": [
                                 {
-                                    "id": 59,
+                                    "id": 65,
                                     "weight": 1,
                                     "count": 11341,
                                     "title": "Result1",
@@ -4175,14 +4193,14 @@ id: 50
                             ]
                         },
                         {
-                            "id": 60,
+                            "id": 52,
                             "weight": 4,
                             "count": 11423,
                             "title": "Query",
                             "category": "user",
                             "items": [
                                 {
-                                    "id": 61,
+                                    "id": 62,
                                     "weight": 1,
                                     "count": 11340,
                                     "title": "Query1",
@@ -4190,7 +4208,7 @@ id: 50
                                     "items": []
                                 },
                                 {
-                                    "id": 62,
+                                    "id": 63,
                                     "weight": 2,
                                     "count": 11359,
                                     "title": "Query2",
@@ -4200,42 +4218,42 @@ id: 50
                             ]
                         },
                         {
-                            "id": 63,
+                            "id": 51,
                             "weight": 5,
                             "count": 11426,
                             "title": "Attribute",
-                            "category": "user",
+                            "category": "main",
                             "items": [
                                 {
-                                    "id": 64,
+                                    "id": 57,
                                     "weight": 1,
                                     "count": 11337,
-                                    "title": "Inputoutput",
+                                    "title": "main",
                                     "category": "user",
                                     "items": []
                                 },
                                 {
-                                    "id": 65,
+                                    "id": 58,
                                     "weight": 2,
                                     "count": 11356,
                                     "title": "Subroutine",
-                                    "category": "user",
+                                    "category": "main",
                                     "items": []
                                 },
                                 {
-                                    "id": 66,
+                                    "id": 59,
                                     "weight": 3,
                                     "count": 11376,
                                     "title": "Condition",
-                                    "category": "user",
+                                    "category": "main",
                                     "items": []
                                 },
                                 {
-                                    "id": 67,
+                                    "id": 60,
                                     "weight": 4,
                                     "count": 11391,
                                     "title": "Parallel",
-                                    "category": "user",
+                                    "category": "main",
                                     "items": []
                                 }
                             ]
