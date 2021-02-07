@@ -4006,28 +4006,6 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
 
 ====Pengelolaan====
 
-```json
-id: 51
-
----+-----+-----
- 1 | 1   | 6
----+-----+-----
- 2 | 7   | 20
----+-----+-----
- 3 | 21  | 21
----+-----+-----
- 4 | 22  | 46
----+-----+-----
- 5 | 47  |{49}
----+-----+-----
- 6 |{50} | 57
----+-----+-----
- 7 | 58  | 58
----+-----+-----
- 8 | 59  | 60
----+-----+-----
-```
-
 Skema '''[[Skema#Desain|dobel helix]]''' tampil di '''enam (6)''' x [[Mapping#Penelusuran|:twisted_rightwards_arrows:]] via repository angka ''[[2#Pola|dua (2)]]'' berupa ''[[286 objek|https://github.com/MarketLeader/marketleader.github.io]]'' prima kembar '''''2x11x13''''' pola '''[[25]]''' ke [[26|2x13]] vs [[11]] via '''[[4]]''' x id: ''[[29#Skema|26 sd 29]]'' dan proses via '''[[110]]''' x id: ''30 ke 139'':
 
 ; ∑(objek) = ∑(blok) x 110/11 + ∑(sel) x 26/13 = 20x10 + (18+25) x 2 = 200+86 = 286
@@ -4077,6 +4055,188 @@ Kelima tahap ada dalam span ''100 ke 500'' dari 10^2 atas releksi mirror ''201 k
 Dari tahap (3,4,5) proses akan masuk tahap [[2#Template|enam (6)]] yaitu dari angka 78 ke 786 yang berkorelasi dengan bilangan² berikutnya hingga berujung prima ke-114 menuju angka 1729.
 
 ===Identifikasi===
+
+```json
+id: 51
+
+---+-----+-----
+ 1 | 1   | 6
+---+-----+-----
+ 2 | 7   | 20
+---+-----+-----
+ 3 | 21  | 21
+---+-----+-----
+ 4 | 22  | 46
+---+-----+-----
+ 5 | 47  |{49}
+---+-----+-----
+ 6 |{50} | 57
+---+-----+-----
+ 7 | 58  | 58
+---+-----+-----
+ 8 | 59  | 60
+---+-----+-----
+```
+
+```json
+        {
+            "id": 50,
+            "weight": 6,
+            "count": 11438,
+            "title": "Eksekusi",
+            "category": "user",
+            "items": [
+                {
+                    "id": 68,
+                    "weight": 1,
+                    "count": 11427,
+                    "title": "Flowchart",
+                    "category": "main",
+                    "items": [
+                        {
+                            "id": 65,
+                            "weight": 1,
+                            "count": 11407,
+                            "title": "Input",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 66,
+                                    "weight": 1,
+                                    "count": 11338,
+                                    "title": "Input1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 67,
+                                    "weight": 2,
+                                    "count": 11357,
+                                    "title": "Input2",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 61,
+                            "weight": 2,
+                            "count": 11413,
+                            "title": "Output",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 62,
+                                    "weight": 1,
+                                    "count": 11339,
+                                    "title": "Output1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 63,
+                                    "weight": 2,
+                                    "count": 11358,
+                                    "title": "Output2",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 64,
+                                    "weight": 3,
+                                    "count": 11377,
+                                    "title": "Output3",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 59,
+                            "weight": 3,
+                            "count": 11419,
+                            "title": "Result",
+                            "category": "main",
+                            "items": [
+                                {
+                                    "id": 60,
+                                    "weight": 1,
+                                    "count": 11341,
+                                    "title": "Result1",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 56,
+                            "weight": 4,
+                            "count": 11423,
+                            "title": "Query",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 57,
+                                    "weight": 1,
+                                    "count": 11340,
+                                    "title": "Query1",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 58,
+                                    "weight": 2,
+                                    "count": 11359,
+                                    "title": "Query2",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        },
+                        {
+                            "id": 51,
+                            "weight": 5,
+                            "count": 11426,
+                            "title": "Attribute",
+                            "category": "user",
+                            "items": [
+                                {
+                                    "id": 52,
+                                    "weight": 1,
+                                    "count": 11337,
+                                    "title": "Inputoutput",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 53,
+                                    "weight": 2,
+                                    "count": 11356,
+                                    "title": "Subroutine",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 54,
+                                    "weight": 3,
+                                    "count": 11376,
+                                    "title": "Condition",
+                                    "category": "user",
+                                    "items": []
+                                },
+                                {
+                                    "id": 55,
+                                    "weight": 4,
+                                    "count": 11391,
+                                    "title": "Parallel",
+                                    "category": "user",
+                                    "items": []
+                                }
+                            ]
+                        }
+                    ]
+                },
+```
 
 Dengan tersambungnya id: ''62 ke 63'' ini maka id lain akan konek dengan struktur html yang ada di ''Front Page'' dimana strukturnya adalah juga merupakan bagan.
 
