@@ -36,7 +36,7 @@ Peran signifikan dari '''id: 53''' adalah dalam melakukan partisi dari id: '''49
 
 Fungsi ini akan dilakukan pada layar ketiga maka propertinya akan muncul di '''id: 153''' Berikut adalah alokasi dari masing² id dalam bentuk json.
 
-```json
+```php
     "items": [
         {
             "id": 152,
@@ -76,7 +76,7 @@ Fungsi ini akan dilakukan pada layar ketiga maka propertinya akan muncul di '''i
                 {
                     "id": 149, <--- id: 96 <--- id: 48
                     "weight": 3,
-                    "primes": 90, <--- id: 11 (40,30,20)
+                    "primes": 90, <--- id: 49,50,51 (40,30,20)
                     "count": 25894,
                     "title": "Webpack",
                     "category": "iqro",
@@ -91,6 +91,7 @@ Alur prosesnya pada bagan ''[[Flowchart]]'' ada di partisi pertama yang ditempat
 [[<img src=https://user-images.githubusercontent.com/36441664/107128127-c5ccc000-68ed-11eb-88c3-2c9eaac71be3.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid#identifikasi]]
 
 Untuk lengkap dan detilnya bisa Anda ikuti pada bahasan tentang ''[[Identifikasi|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid#identifikasi]]''.
+
 ====Umum====
 ====Khusus====
 ===Form===
