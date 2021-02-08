@@ -37,6 +37,16 @@ Peran signifikan dari '''id: 53''' adalah dalam melakukan partisi dari id: '''49
 Fungsi ini akan dilakukan pada layar ketiga maka propertinya kan muncul di '''id: 153''' Berikut adalah alokasi dari masing² id dalam bentuk json.
 
 ```json
+    "items": [
+        {
+            "id": 152,
+            "weight": 1,
+            "primes": 10143,
+            "count": 25905,
+            "title": "Head",
+            "category": "attribute",
+            "items": []
+        },
         {
             "id": 153,
             "weight": 2,
