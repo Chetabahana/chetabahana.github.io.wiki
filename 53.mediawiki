@@ -36,6 +36,43 @@ Peran signifikan dari '''id: 53''' adalah dalam melakukan partisi dari id: '''49
 
 Berikut adalah alokasi dari masing² id dalam bentuk json.
 
+        {
+            "id": 153,
+            "weight": 2,
+            "primes": 299,
+            "count": 25906,
+            "title": "Header",
+            "category": "artifacts",
+            "items": [
+                {
+                    "id": 151,
+                    "weight": 1,
+                    "primes": 9,
+                    "count": 25882,
+                    "title": "Input",
+                    "category": "inputoutput",
+                    "items": []
+                },
+                {
+                    "id": 150,
+                    "weight": 2,
+                    "primes": 200,
+                    "count": 25889,
+                    "title": "Get",
+                    "category": "start",
+                    "items": []
+                },
+                {
+                    "id": 149,
+                    "weight": 3,
+                    "primes": 90,
+                    "count": 25894,
+                    "title": "Webpack",
+                    "category": "iqro",
+                    "items": []
+                }
+            ]
+        },
 ====Umum====
 ====Khusus====
 ===Form===
