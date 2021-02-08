@@ -34,7 +34,7 @@ Peran signifikan dari '''id: 53''' adalah dalam melakukan partisi dari id: '''49
 
 [[49#Pola|<img src=https://user-images.githubusercontent.com/36441664/107236574-68a14d80-6a58-11eb-91d0-14d9deca72cf.png width=300>]]
 
-Fungsi ini akan dilakukan pada layar ketiga maka propertinya kan muncul di '''id: 153''' Berikut adalah alokasi dari masing² id dalam bentuk json.
+Fungsi ini akan dilakukan pada layar ketiga maka propertinya akan muncul di '''id: 153''' Berikut adalah alokasi dari masing² id dalam bentuk json.
 
 ```json
     "items": [
@@ -67,16 +67,16 @@ Fungsi ini akan dilakukan pada layar ketiga maka propertinya kan muncul di '''id
                 {
                     "id": 150,
                     "weight": 2,
-                    "primes": 200,
+                    "primes": 200,  <--- (70,30,100)
                     "count": 25889,
                     "title": "Get",
                     "category": "start",
                     "items": []
                 },
                 {
-                    "id": 149,
+                    "id": 149, <--- id: 96 <--- id: 48
                     "weight": 3,
-                    "primes": 90,
+                    "primes": 90, <--- id: 11 (40,30,20)
                     "count": 25894,
                     "title": "Webpack",
                     "category": "iqro",
@@ -86,7 +86,7 @@ Fungsi ini akan dilakukan pada layar ketiga maka propertinya kan muncul di '''id
         },
 ```
 
-Alur prosesnya pada bagan ''[[Flowchart]]'' ada di partisi pertama yang ditempati oleh 15 objek yang merupakan gabungan dari format ''6 dan 9'' dari ''Basis DNA'' pada '''id: 96'''.
+Alur prosesnya pada bagan ''[[Flowchart]]'' ada di partisi pertama yang ditempati oleh 15 objek yang merupakan gabungan dari ''6 dan 9'' format (70,30,100) dari ''Basis DNA'' pada '''id: 96'''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/107128127-c5ccc000-68ed-11eb-88c3-2c9eaac71be3.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Jekyll-Liquid#identifikasi]]
 
