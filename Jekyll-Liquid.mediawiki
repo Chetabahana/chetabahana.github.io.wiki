@@ -2995,70 +2995,174 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
     "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format",
     "items": [
         {
-            "id": 51,
+            "id": 152,
             "weight": 1,
-            "count": 11433,
+            "primes": 95,
+            "count": 5194,
             "title": "Head",
-            "category": "user",
+            "category": "attribute",
             "items": []
         },
         {
-            "id": 52,
+            "id": 153,
             "weight": 2,
-            "count": 11434,
+            "primes": 32,
+            "count": 5162,
             "title": "Header",
-            "category": "user",
-            "items": []
-        },
-        {
-            "id": 53,
-            "weight": 3,
-            "count": 11435,
-            "title": "Beranda",
-            "category": "user",
-            "items": []
-        },
-        {
-            "id": 54,
-            "weight": 4,
-            "count": 11436,
-            "title": "Abstrak",
-            "category": "user",
-            "items": []
-        },
-        {
-            "id": 55,
-            "weight": 5,
-            "count": 11437,
-            "title": "Skema",
-            "category": "user",
-            "items": []
-        },
-        {
-            "id": 56,
-            "weight": 6,
-            "count": 11438,
-            "title": "Eksekusi",
-            "category": "user",
+            "category": "artifacts",
             "items": [
                 {
-                    "id": 57,
+                    "id": 151,
                     "weight": 1,
-                    "count": 11427,
+                    "primes": 56,
+                    "count": 7392,
+                    "title": "Input",
+                    "category": "inputoutput",
+                    "items": []
+                },
+                {
+                    "id": 150,
+                    "weight": 2,
+                    "primes": 90,
+                    "count": 7478,
+                    "title": "Get",
+                    "category": "start",
+                    "items": []
+                },
+                {
+                    "id": 149,
+                    "weight": 3,
+                    "primes": 289,
+                    "count": 6801,
+                    "title": "Webpack",
+                    "category": "iqro",
+                    "items": []
+                }
+            ]
+        },
+        {
+            "id": 154,
+            "weight": 3,
+            "primes": 126,
+            "count": 5036,
+            "title": "Beranda",
+            "category": "model",
+            "items": [
+                {
+                    "id": 148,
+                    "weight": 1,
+                    "primes": 329,
+                    "count": 6843,
+                    "title": "Let",
+                    "category": "subroutine",
+                    "items": [
+                        {
+                            "id": 117,
+                            "weight": 1,
+                            "primes": 200,
+                            "count": 5013,
+                            "title": "Exports",
+                            "category": "let",
+                            "items": []
+                        },
+                        {
+                            "id": 116,
+                            "weight": 2,
+                            "primes": 10,
+                            "count": 5388,
+                            "title": "Define",
+                            "category": "query",
+                            "items": []
+                        },
+                        {
+                            "id": 115,
+                            "weight": 3,
+                            "primes": 1000,
+                            "count": 6956,
+                            "title": "Root",
+                            "category": "class",
+                            "items": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 155,
+            "weight": 4,
+            "primes": 38,
+            "count": 4998,
+            "title": "Abstrak",
+            "category": "trace",
+            "items": [
+                {
+                    "id": 147,
+                    "weight": 1,
+                    "primes": 231,
+                    "count": 7172,
+                    "title": "Fix",
+                    "category": "operation",
+                    "items": [
+                        {
+                            "id": 120,
+                            "weight": 1,
+                            "primes": 40,
+                            "count": 4813,
+                            "title": "Direction",
+                            "category": "fix",
+                            "items": []
+                        },
+                        {
+                            "id": 119,
+                            "weight": 2,
+                            "primes": 30,
+                            "count": 5378,
+                            "title": "Require",
+                            "category": "query",
+                            "items": []
+                        },
+                        {
+                            "id": 118,
+                            "weight": 3,
+                            "primes": 1,
+                            "count": 5956,
+                            "title": "Entry",
+                            "category": "object",
+                            "items": []
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 156,
+            "weight": 5,
+            "primes": 640,
+            "count": 4358,
+            "title": "Skema",
+            "category": "track",
+            "items": [
+                {
+                    "id": 157,
+                    "weight": 1,
+                    "primes": 61,
+                    "count": 6870,
                     "title": "Flowchart",
-                    "category": "main",
+                    "category": "flowchart",
                     "items": [
                         {
                             "id": 69,
                             "weight": 1,
-                            "count": 11407,
+                            "primes": 1,
+                            "count": 5176,
                             "title": "Input",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 70,
                                     "weight": 1,
-                                    "count": 11338,
+                                    "primes": 10,
+                                    "count": 670,
                                     "title": "Input1",
                                     "category": "user",
                                     "items": []
@@ -3066,7 +3170,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 71,
                                     "weight": 2,
-                                    "count": 11357,
+                                    "primes": 1,
+                                    "count": 1758,
                                     "title": "Input2",
                                     "category": "user",
                                     "items": []
@@ -3076,30 +3181,35 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 72,
                             "weight": 2,
-                            "count": 11413,
+                            "primes": 20,
+                            "count": 5508,
                             "title": "Output",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 73,
                                     "weight": 1,
-                                    "count": 11339,
+                                    "primes": 50,
+                                    "count": 1120,
                                     "title": "Output1",
                                     "category": "user",
                                     "items": []
-                                },
-                                {
-                                    "id": 74,
-                                    "weight": 2,
-                                    "count": 11358,
-                                    "title": "Output2",
-                                    "category": "user",
-                                    "items": []
-                                },
+                                }
+                            ]
+                        },
+                        {
+                            "id": 74,
+                            "weight": 3,
+                            "primes": 60,
+                            "count": 7024,
+                            "title": "Mirror",
+                            "category": "user",
+                            "items": [
                                 {
                                     "id": 75,
-                                    "weight": 3,
-                                    "count": 11377,
+                                    "weight": 1,
+                                    "primes": 400,
+                                    "count": 1070,
                                     "title": "Output3",
                                     "category": "user",
                                     "items": []
@@ -3108,15 +3218,17 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         },
                         {
                             "id": 76,
-                            "weight": 3,
-                            "count": 11419,
+                            "weight": 4,
+                            "primes": 70,
+                            "count": 7343,
                             "title": "Result",
                             "category": "main",
                             "items": [
                                 {
                                     "id": 77,
                                     "weight": 1,
-                                    "count": 11341,
+                                    "primes": 10,
+                                    "count": 1131,
                                     "title": "Result1",
                                     "category": "user",
                                     "items": []
@@ -3125,15 +3237,17 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         },
                         {
                             "id": 78,
-                            "weight": 4,
-                            "count": 11423,
+                            "weight": 5,
+                            "primes": 50,
+                            "count": 7399,
                             "title": "Query",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 79,
                                     "weight": 1,
-                                    "count": 11340,
+                                    "primes": 1,
+                                    "count": 1121,
                                     "title": "Query1",
                                     "category": "user",
                                     "items": []
@@ -3141,7 +3255,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 80,
                                     "weight": 2,
-                                    "count": 11359,
+                                    "primes": 5,
+                                    "count": 1763,
                                     "title": "Query2",
                                     "category": "user",
                                     "items": []
@@ -3150,15 +3265,17 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         },
                         {
                             "id": 81,
-                            "weight": 5,
-                            "count": 11426,
+                            "weight": 6,
+                            "primes": 4,
+                            "count": 7403,
                             "title": "Attribute",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 82,
                                     "weight": 1,
-                                    "count": 11337,
+                                    "primes": 50,
+                                    "count": 660,
                                     "title": "Inputoutput",
                                     "category": "user",
                                     "items": []
@@ -3166,7 +3283,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 83,
                                     "weight": 2,
-                                    "count": 11356,
+                                    "primes": 1,
+                                    "count": 1757,
                                     "title": "Subroutine",
                                     "category": "user",
                                     "items": []
@@ -3174,7 +3292,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 84,
                                     "weight": 3,
-                                    "count": 11376,
+                                    "primes": 1,
+                                    "count": 2896,
                                     "title": "Condition",
                                     "category": "user",
                                     "items": []
@@ -3182,7 +3301,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 85,
                                     "weight": 4,
-                                    "count": 11391,
+                                    "primes": 30,
+                                    "count": 4196,
                                     "title": "Parallel",
                                     "category": "user",
                                     "items": []
@@ -3192,16 +3312,18 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                     ]
                 },
                 {
-                    "id": 58,
+                    "id": 158,
                     "weight": 2,
-                    "count": 11428,
+                    "primes": 330,
+                    "count": 7084,
                     "title": "Sequence",
-                    "category": "main",
+                    "category": "sequence",
                     "items": [
                         {
                             "id": 86,
                             "weight": 1,
-                            "count": 11410,
+                            "primes": 90,
+                            "count": 5308,
                             "title": "Artifact",
                             "category": "user",
                             "event": "property",
@@ -3216,7 +3338,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 87,
                                     "weight": 1,
-                                    "count": 11348,
+                                    "primes": 200,
+                                    "count": 1507,
                                     "title": "Artifact1",
                                     "category": "user",
                                     "event": "property",
@@ -3232,7 +3355,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 88,
                                     "weight": 2,
-                                    "count": 11366,
+                                    "primes": 9,
+                                    "count": 2132,
                                     "title": "Artifact2",
                                     "category": "user",
                                     "event": "property",
@@ -3248,7 +3372,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 89,
                                     "weight": 3,
-                                    "count": 11384,
+                                    "primes": 1,
+                                    "count": 3106,
                                     "title": "Artifact3",
                                     "category": "user",
                                     "event": "property",
@@ -3264,7 +3389,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 90,
                                     "weight": 4,
-                                    "count": 11395,
+                                    "primes": 30,
+                                    "count": 4327,
                                     "title": "Artifact4",
                                     "category": "user",
                                     "event": "property",
@@ -3280,7 +3406,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 91,
                                     "weight": 5,
-                                    "count": 11400,
+                                    "primes": 40,
+                                    "count": 4617,
                                     "title": "Artifact5",
                                     "category": "user",
                                     "event": "property",
@@ -3296,7 +3423,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 92,
                                     "weight": 6,
-                                    "count": 11404,
+                                    "primes": 60,
+                                    "count": 4772,
                                     "title": "Artifact6",
                                     "category": "user",
                                     "event": "property",
@@ -3314,7 +3442,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 99,
                             "weight": 2,
-                            "count": 11416,
+                            "primes": 9,
+                            "count": 5947,
                             "title": "Property",
                             "category": "main",
                             "label": "Buka Toko",
@@ -3323,7 +3452,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 100,
                                     "weight": 1,
-                                    "count": 11350,
+                                    "primes": 1,
+                                    "count": 1598,
                                     "title": "Property1",
                                     "category": "user",
                                     "label": "Stok Barang",
@@ -3334,7 +3464,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 101,
                                     "weight": 2,
-                                    "count": 11368,
+                                    "primes": 30,
+                                    "count": 2562,
                                     "title": "Property2",
                                     "category": "user",
                                     "label": "Merchant Center",
@@ -3345,7 +3476,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 103,
                                     "weight": 3,
-                                    "count": 11386,
+                                    "primes": 700,
+                                    "count": 3906,
                                     "title": "Property3",
                                     "category": "user",
                                     "label": "Peluang Terbaik",
@@ -3356,7 +3488,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 104,
                                     "weight": 4,
-                                    "count": 11397,
+                                    "primes": 10,
+                                    "count": 4347,
                                     "title": "Property4",
                                     "category": "user",
                                     "label": "Portfolio",
@@ -3367,7 +3500,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 102,
                                     "weight": 5,
-                                    "count": 11402,
+                                    "primes": 50,
+                                    "count": 4707,
                                     "title": "Property5",
                                     "category": "user",
                                     "label": "Network",
@@ -3380,7 +3514,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 98,
                             "weight": 3,
-                            "count": 11421,
+                            "primes": 200,
+                            "count": 7225,
                             "title": "Method",
                             "category": "main",
                             "label": "Buka Toko",
@@ -3388,7 +3523,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 97,
                                     "weight": 1,
-                                    "count": 11349,
+                                    "primes": 90,
+                                    "count": 1597,
                                     "title": "Method1",
                                     "category": "user",
                                     "label": "Stok Barang",
@@ -3399,7 +3535,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 93,
                                     "weight": 2,
-                                    "count": 11367,
+                                    "primes": 400,
+                                    "count": 2532,
                                     "title": "Method2",
                                     "category": "user",
                                     "label": "Merchant Center",
@@ -3410,7 +3547,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 94,
                                     "weight": 3,
-                                    "count": 11385,
+                                    "primes": 100,
+                                    "count": 3206,
                                     "title": "Method3",
                                     "category": "user",
                                     "label": "Peluang Terbaik",
@@ -3421,7 +3559,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 95,
                                     "weight": 4,
-                                    "count": 11396,
+                                    "primes": 10,
+                                    "count": 4337,
                                     "title": "Method4",
                                     "category": "user",
                                     "label": "Portfolio",
@@ -3432,7 +3571,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 96,
                                     "weight": 5,
-                                    "count": 11401,
+                                    "primes": 40,
+                                    "count": 4657,
                                     "title": "Method5",
                                     "category": "user",
                                     "label": "Network",
@@ -3445,23 +3585,26 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                     ]
                 },
                 {
-                    "id": 59,
+                    "id": 159,
                     "weight": 3,
-                    "count": 11429,
+                    "primes": 681,
+                    "count": 6038,
                     "title": "Grammar",
-                    "category": "main",
+                    "category": "grammar",
                     "items": [
                         {
                             "id": 114,
                             "weight": 1,
-                            "count": 11408,
+                            "primes": 40,
+                            "count": 5216,
                             "title": "Lexer",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 113,
                                     "weight": 1,
-                                    "count": 11342,
+                                    "primes": 5,
+                                    "count": 1136,
                                     "title": "Lexer1",
                                     "category": "user",
                                     "items": []
@@ -3469,7 +3612,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 112,
                                     "weight": 2,
-                                    "count": 11360,
+                                    "primes": 10,
+                                    "count": 1773,
                                     "title": "Lexer2",
                                     "category": "user",
                                     "items": []
@@ -3477,7 +3621,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 111,
                                     "weight": 3,
-                                    "count": 11378,
+                                    "primes": 30,
+                                    "count": 2926,
                                     "title": "Lexer3",
                                     "category": "user",
                                     "items": []
@@ -3485,7 +3630,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 110,
                                     "weight": 4,
-                                    "count": 11392,
+                                    "primes": 70,
+                                    "count": 4266,
                                     "title": "Lexer4",
                                     "category": "main",
                                     "items": []
@@ -3495,14 +3641,16 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 109,
                             "weight": 2,
-                            "count": 11414,
+                            "primes": 400,
+                            "count": 5908,
                             "title": "Parser",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 108,
                                     "weight": 1,
-                                    "count": 11343,
+                                    "primes": 40,
+                                    "count": 1176,
                                     "title": "Parser1",
                                     "category": "user",
                                     "items": []
@@ -3510,7 +3658,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 107,
                                     "weight": 2,
-                                    "count": 11361,
+                                    "primes": 70,
+                                    "count": 1843,
                                     "title": "Parser2",
                                     "category": "user",
                                     "items": []
@@ -3518,7 +3667,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 106,
                                     "weight": 3,
-                                    "count": 11379,
+                                    "primes": 50,
+                                    "count": 2976,
                                     "title": "Parser3",
                                     "category": "user",
                                     "items": []
@@ -3526,7 +3676,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 105,
                                     "weight": 4,
-                                    "count": 11393,
+                                    "primes": 1,
+                                    "count": 4267,
                                     "title": "Parser4",
                                     "category": "user",
                                     "items": []
@@ -3536,14 +3687,16 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 1,
                             "weight": 4,
-                            "count": 11424,
+                            "primes": 2,
+                            "count": 7345,
                             "title": "Syntax",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 2,
                                     "weight": 1,
-                                    "count": 11344,
+                                    "primes": 60,
+                                    "count": 1236,
                                     "title": "Syntax1",
                                     "category": "main",
                                     "items": []
@@ -3551,7 +3704,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 3,
                                     "weight": 2,
-                                    "count": 11362,
+                                    "primes": 40,
+                                    "count": 1883,
                                     "title": "Syntax2",
                                     "category": "main",
                                     "items": []
@@ -3559,7 +3713,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 4,
                                     "weight": 3,
-                                    "count": 11380,
+                                    "primes": 1,
+                                    "count": 2977,
                                     "title": "Syntax3",
                                     "category": "main",
                                     "items": []
@@ -3567,7 +3722,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 5,
                                     "weight": 4,
-                                    "count": 11394,
+                                    "primes": 30,
+                                    "count": 4297,
                                     "title": "Syntax4",
                                     "category": "main",
                                     "items": []
@@ -3575,7 +3731,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 6,
                                     "weight": 5,
-                                    "count": 11399,
+                                    "primes": 30,
+                                    "count": 4577,
                                     "title": "Syntax5",
                                     "category": "user",
                                     "items": []
@@ -3583,7 +3740,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 7,
                                     "weight": 6,
-                                    "count": 11403,
+                                    "primes": 5,
+                                    "count": 4712,
                                     "title": "Syntax6",
                                     "category": "user",
                                     "items": []
@@ -3591,7 +3749,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 8,
                                     "weight": 7,
-                                    "count": 11405,
+                                    "primes": 1,
+                                    "count": 4773,
                                     "title": "Syntax7",
                                     "category": "main",
                                     "items": []
@@ -3601,23 +3760,26 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                     ]
                 },
                 {
-                    "id": 60,
+                    "id": 160,
                     "weight": 4,
-                    "count": 11430,
+                    "primes": 299,
+                    "count": 5771,
                     "title": "Channel",
-                    "category": "main",
+                    "category": "channel",
                     "items": [
                         {
                             "id": 9,
                             "weight": 1,
-                            "count": 11406,
+                            "primes": 30,
+                            "count": 5175,
                             "title": "Form",
                             "category": "main",
                             "items": [
                                 {
                                     "id": 10,
                                     "weight": 1,
-                                    "count": 11333,
+                                    "primes": 200,
+                                    "count": 569,
                                     "title": "Form1",
                                     "category": "user",
                                     "items": []
@@ -3625,7 +3787,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 11,
                                     "weight": 2,
-                                    "count": 11353,
+                                    "primes": 8,
+                                    "count": 1696,
                                     "title": "Form2",
                                     "category": "user",
                                     "items": []
@@ -3633,7 +3796,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 12,
                                     "weight": 3,
-                                    "count": 11371,
+                                    "primes": 40,
+                                    "count": 2649,
                                     "title": "Form3",
                                     "category": "user",
                                     "items": []
@@ -3643,14 +3807,16 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 13,
                             "weight": 2,
-                            "count": 11412,
+                            "primes": 50,
+                            "count": 5488,
                             "title": "View",
                             "category": "main",
                             "items": [
                                 {
                                     "id": 14,
                                     "weight": 1,
-                                    "count": 11336,
+                                    "primes": 1,
+                                    "count": 610,
                                     "title": "View1",
                                     "category": "user",
                                     "items": []
@@ -3658,7 +3824,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 15,
                                     "weight": 2,
-                                    "count": 11355,
+                                    "primes": 30,
+                                    "count": 1756,
                                     "title": "View2",
                                     "category": "user",
                                     "items": []
@@ -3666,7 +3833,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 16,
                                     "weight": 3,
-                                    "count": 11375,
+                                    "primes": 200,
+                                    "count": 2895,
                                     "title": "View3",
                                     "category": "user",
                                     "items": []
@@ -3676,14 +3844,16 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 17,
                             "weight": 3,
-                            "count": 11418,
+                            "primes": 8,
+                            "count": 6964,
                             "title": "Scale",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 18,
                                     "weight": 1,
-                                    "count": 11335,
+                                    "primes": 10,
+                                    "count": 609,
                                     "title": "Scale1",
                                     "category": "user",
                                     "items": []
@@ -3691,7 +3861,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 19,
                                     "weight": 3,
-                                    "count": 11373,
+                                    "primes": 40,
+                                    "count": 2694,
                                     "title": "Scale2",
                                     "category": "user",
                                     "items": []
@@ -3699,7 +3870,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 20,
                                     "weight": 3,
-                                    "count": 11374,
+                                    "primes": 1,
+                                    "count": 2695,
                                     "title": "Scale3",
                                     "category": "user",
                                     "items": []
@@ -3707,7 +3879,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 21,
                                     "weight": 4,
-                                    "count": 11390,
+                                    "primes": 30,
+                                    "count": 4166,
                                     "title": "Scale4",
                                     "category": "user",
                                     "items": []
@@ -3717,14 +3890,16 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 22,
                             "weight": 4,
-                            "count": 11422,
+                            "primes": 8,
+                            "count": 7273,
                             "title": "Assign",
                             "category": "main",
                             "items": [
                                 {
                                     "id": 23,
                                     "weight": 1,
-                                    "count": 11332,
+                                    "primes": 40,
+                                    "count": 369,
                                     "title": "Assign1",
                                     "category": "user",
                                     "items": []
@@ -3734,14 +3909,16 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 24,
                             "weight": 5,
-                            "count": 11425,
+                            "primes": 4,
+                            "count": 7349,
                             "title": "Model",
                             "category": "main",
                             "items": [
                                 {
                                     "id": 25,
                                     "weight": 1,
-                                    "count": 11334,
+                                    "primes": 30,
+                                    "count": 599,
                                     "title": "Model1",
                                     "category": "user",
                                     "items": []
@@ -3749,7 +3926,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 26,
                                     "weight": 2,
-                                    "count": 11354,
+                                    "primes": 30,
+                                    "count": 1726,
                                     "title": "Model2",
                                     "category": "user",
                                     "items": []
@@ -3757,7 +3935,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 27,
                                     "weight": 3,
-                                    "count": 11372,
+                                    "primes": 5,
+                                    "count": 2654,
                                     "title": "Model3",
                                     "category": "user",
                                     "items": []
@@ -3765,7 +3944,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 28,
                                     "weight": 4,
-                                    "count": 11389,
+                                    "primes": 200,
+                                    "count": 4136,
                                     "title": "Model4",
                                     "category": "user",
                                     "items": []
@@ -3775,23 +3955,26 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                     ]
                 },
                 {
-                    "id": 61,
+                    "id": 161,
                     "weight": 5,
-                    "count": 11431,
+                    "primes": 791,
+                    "count": 5850,
                     "title": "Route",
-                    "category": "main",
+                    "category": "route",
                     "items": [
                         {
                             "id": 29,
                             "weight": 1,
-                            "count": 11409,
+                            "primes": 2,
+                            "count": 5218,
                             "title": "Flowchart",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 30,
                                     "weight": 1,
-                                    "count": 11345,
+                                    "primes": 1,
+                                    "count": 1237,
                                     "title": "Condition",
                                     "category": "user",
                                     "items": []
@@ -3799,7 +3982,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 31,
                                     "weight": 2,
-                                    "count": 11363,
+                                    "primes": 30,
+                                    "count": 1913,
                                     "title": "Operation",
                                     "category": "user",
                                     "items": []
@@ -3807,7 +3991,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 32,
                                     "weight": 3,
-                                    "count": 11381,
+                                    "primes": 70,
+                                    "count": 3047,
                                     "title": "Paralel",
                                     "category": "user",
                                     "items": []
@@ -3817,14 +4002,16 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 33,
                             "weight": 2,
-                            "count": 11415,
+                            "primes": 30,
+                            "count": 5938,
                             "title": "Sequence",
                             "category": "main",
                             "items": [
                                 {
                                     "id": 34,
                                     "weight": 1,
-                                    "count": 11347,
+                                    "primes": 40,
+                                    "count": 1307,
                                     "title": "Sequence1",
                                     "category": "user",
                                     "items": []
@@ -3832,7 +4019,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 35,
                                     "weight": 2,
-                                    "count": 11365,
+                                    "primes": 10,
+                                    "count": 2123,
                                     "title": "Sequence2",
                                     "category": "user",
                                     "items": []
@@ -3840,7 +4028,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 36,
                                     "weight": 3,
-                                    "count": 11383,
+                                    "primes": 50,
+                                    "count": 3105,
                                     "title": "Sequence3",
                                     "category": "user",
                                     "items": []
@@ -3850,14 +4039,16 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 37,
                             "weight": 3,
-                            "count": 11420,
+                            "primes": 1,
+                            "count": 7025,
                             "title": "Grammar",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 38,
                                     "weight": 1,
-                                    "count": 11346,
+                                    "primes": 30,
+                                    "count": 1267,
                                     "title": "Grammar1",
                                     "category": "user",
                                     "items": []
@@ -3865,7 +4056,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 39,
                                     "weight": 2,
-                                    "count": 11364,
+                                    "primes": 200,
+                                    "count": 2113,
                                     "title": "Grammar2",
                                     "category": "user",
                                     "items": []
@@ -3873,7 +4065,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 40,
                                     "weight": 3,
-                                    "count": 11382,
+                                    "primes": 8,
+                                    "count": 3055,
                                     "title": "Grammar3",
                                     "category": "user",
                                     "items": []
@@ -3883,23 +4076,26 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                     ]
                 },
                 {
-                    "id": 62,
+                    "id": 162,
                     "weight": 6,
-                    "count": 11432,
+                    "primes": 561,
+                    "count": 5289,
                     "title": "Tree",
-                    "category": "main",
+                    "category": "tree",
                     "items": [
                         {
                             "id": 41,
                             "weight": 1,
-                            "count": 11411,
-                            "title": "Track",
+                            "primes": 40,
+                            "count": 5348,
+                            "title": "Submodul",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 42,
                                     "weight": 1,
-                                    "count": 11352,
+                                    "primes": 50,
+                                    "count": 1688,
                                     "title": "Track1",
                                     "category": "user",
                                     "items": []
@@ -3907,7 +4103,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 43,
                                     "weight": 2,
-                                    "count": 11370,
+                                    "primes": 1,
+                                    "count": 2609,
                                     "title": "Track2",
                                     "category": "user",
                                     "items": []
@@ -3915,7 +4112,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 44,
                                     "weight": 3,
-                                    "count": 11388,
+                                    "primes": 30,
+                                    "count": 3936,
                                     "title": "Track3",
                                     "category": "user",
                                     "items": []
@@ -3923,7 +4121,8 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                                 {
                                     "id": 45,
                                     "weight": 4,
-                                    "count": 11398,
+                                    "primes": 200,
+                                    "count": 4547,
                                     "title": "Track4",
                                     "category": "user",
                                     "items": []
@@ -3933,50 +4132,218 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
                         {
                             "id": 46,
                             "weight": 2,
-                            "count": 11417,
-                            "title": "Trace",
+                            "primes": 8,
+                            "count": 5955,
+                            "title": "Hooks",
                             "category": "user",
                             "items": [
                                 {
                                     "id": 47,
                                     "weight": 1,
-                                    "count": 11351,
-                                    "title": "Model",
+                                    "primes": 10,
+                                    "count": 1638,
+                                    "title": "Bigsize",
                                     "category": "main",
                                     "items": []
                                 },
                                 {
                                     "id": 48,
                                     "weight": 2,
-                                    "count": 11369,
-                                    "title": "Method",
+                                    "primes": 40,
+                                    "count": 2608,
+                                    "title": "Interface",
                                     "category": "main",
                                     "items": []
-                                },
+                                }
+                            ]
+                        },
+                        {
+                            "id": 49,
+                            "weight": 3,
+                            "primes": 40,
+                            "count": 7265,
+                            "title": "Branching",
+                            "category": "main",
+                            "items": [
                                 {
-                                    "id": 49,
-                                    "weight": 3,
-                                    "count": 11387,
-                                    "title": "Artifacts",
-                                    "category": "main",
+                                    "id": 50,
+                                    "weight": 1,
+                                    "primes": 30,
+                                    "count": 1628,
+                                    "title": "Application",
+                                    "category": "user",
                                     "items": [
                                         {
-                                            "id": 50,
+                                            "id": 51,
                                             "weight": 1,
-                                            "count": 11330,
-                                            "title": "Start",
+                                            "primes": 20,
+                                            "count": 185,
+                                            "title": "Attribute",
                                             "category": "user",
                                             "items": []
                                         },
                                         {
-                                            "id": 68,
+                                            "id": 52,
                                             "weight": 2,
-                                            "count": 11331,
-                                            "title": "End",
+                                            "primes": 10,
+                                            "count": 195,
+                                            "title": "Artifacts",
                                             "category": "user",
-                                            "items": []
+                                            "items": [
+                                                {
+                                                    "id": 53,
+                                                    "weight": 1,
+                                                    "primes": 6,
+                                                    "count": 6,
+                                                    "title": "Method",
+                                                    "category": "user",
+                                                    "items": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": 54,
+                                            "weight": 3,
+                                            "primes": 40,
+                                            "count": 235,
+                                            "title": "Model",
+                                            "category": "user",
+                                            "items": [
+                                                {
+                                                    "id": 55,
+                                                    "weight": 1,
+                                                    "primes": 1,
+                                                    "count": 21,
+                                                    "title": "Trace",
+                                                    "category": "user",
+                                                    "items": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": 56,
+                                            "weight": 4,
+                                            "primes": 30,
+                                            "count": 265,
+                                            "title": "Track",
+                                            "category": "user",
+                                            "items": [
+                                                {
+                                                    "id": 57,
+                                                    "weight": 1,
+                                                    "primes": 4,
+                                                    "count": 145,
+                                                    "title": "Flowchart",
+                                                    "category": "main",
+                                                    "items": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": 58,
+                                            "weight": 5,
+                                            "primes": 10,
+                                            "count": 275,
+                                            "title": "Sequence",
+                                            "category": "main",
+                                            "items": [
+                                                {
+                                                    "id": 59,
+                                                    "weight": 1,
+                                                    "primes": 50,
+                                                    "count": 71,
+                                                    "title": "Grammar",
+                                                    "category": "main",
+                                                    "items": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": 60,
+                                            "weight": 6,
+                                            "primes": 1,
+                                            "count": 276,
+                                            "title": "Channel",
+                                            "category": "main",
+                                            "items": [
+                                                {
+                                                    "id": 61,
+                                                    "weight": 1,
+                                                    "primes": 10,
+                                                    "count": 16,
+                                                    "title": "Route",
+                                                    "category": "main",
+                                                    "items": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": 62,
+                                            "weight": 7,
+                                            "primes": 1,
+                                            "count": 277,
+                                            "title": "Tree",
+                                            "category": "main",
+                                            "items": [
+                                                {
+                                                    "id": 63,
+                                                    "weight": 1,
+                                                    "primes": 20,
+                                                    "count": 165,
+                                                    "title": "Sizing",
+                                                    "category": "main",
+                                                    "items": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": 64,
+                                            "weight": 8,
+                                            "primes": 50,
+                                            "count": 327,
+                                            "title": "Sorting",
+                                            "category": "main",
+                                            "items": [
+                                                {
+                                                    "id": 65,
+                                                    "weight": 1,
+                                                    "primes": 70,
+                                                    "count": 141,
+                                                    "title": "Listener",
+                                                    "category": "main",
+                                                    "items": []
+                                                }
+                                            ]
+                                        },
+                                        {
+                                            "id": 66,
+                                            "weight": 9,
+                                            "primes": 2,
+                                            "count": 329,
+                                            "title": "Looping",
+                                            "category": "main",
+                                            "items": [
+                                                {
+                                                    "id": 67,
+                                                    "weight": 1,
+                                                    "primes": 4,
+                                                    "count": 20,
+                                                    "title": "Capturing",
+                                                    "category": "user",
+                                                    "items": []
+                                                }
+                                            ]
                                         }
                                     ]
+                                },
+                                {
+                                    "id": 68,
+                                    "weight": 2,
+                                    "primes": 6,
+                                    "count": 2568,
+                                    "title": "Directions",
+                                    "category": "user",
+                                    "items": []
                                 }
                             ]
                         }
@@ -3985,44 +4352,302 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
             ]
         },
         {
-            "id": 63,
+            "id": 163,
+            "weight": 6,
+            "primes": 155,
+            "count": 4203,
+            "title": "Eksekusi",
+            "category": "sizing",
+            "items": [
+                {
+                    "id": 121,
+                    "weight": 1,
+                    "primes": 1000,
+                    "count": 7448,
+                    "title": "Sizing1",
+                    "category": "test",
+                    "items": []
+                },
+                {
+                    "id": 122,
+                    "weight": 2,
+                    "primes": 800,
+                    "count": 7568,
+                    "title": "Sizing2",
+                    "category": "test",
+                    "items": []
+                },
+                {
+                    "id": 123,
+                    "weight": 3,
+                    "primes": 6,
+                    "count": 7090,
+                    "title": "Sizing3",
+                    "category": "test",
+                    "items": []
+                },
+                {
+                    "id": 124,
+                    "weight": 4,
+                    "primes": 2,
+                    "count": 6040,
+                    "title": "Sizing4",
+                    "category": "test",
+                    "items": []
+                },
+                {
+                    "id": 125,
+                    "weight": 5,
+                    "primes": 70,
+                    "count": 5841,
+                    "title": "Sizing5",
+                    "category": "test",
+                    "items": []
+                }
+            ]
+        },
+        {
+            "id": 164,
             "weight": 7,
-            "count": 11439,
+            "primes": 1210,
+            "count": 2993,
             "title": "Portfolio",
-            "category": "main",
-            "items": []
+            "category": "sorting",
+            "items": [
+                {
+                    "id": 146,
+                    "weight": 1,
+                    "primes": 202,
+                    "count": 7220,
+                    "title": "Sorting1",
+                    "category": "test",
+                    "items": []
+                },
+                {
+                    "id": 145,
+                    "weight": 2,
+                    "primes": 65,
+                    "count": 7414,
+                    "title": "Sorting2",
+                    "category": "test",
+                    "items": []
+                },
+                {
+                    "id": 144,
+                    "weight": 3,
+                    "primes": 83,
+                    "count": 6719,
+                    "title": "Sorting3",
+                    "category": "test",
+                    "items": []
+                }
+            ]
         },
         {
-            "id": 64,
+            "id": 165,
             "weight": 8,
-            "count": 11440,
+            "primes": 1879,
+            "count": 1114,
             "title": "Publikasi",
-            "category": "main",
-            "items": []
+            "category": "listener",
+            "items": [
+                {
+                    "id": 143,
+                    "weight": 1,
+                    "primes": 289,
+                    "count": 6931,
+                    "title": "Listener",
+                    "category": "test",
+                    "items": [
+                        {
+                            "id": 126,
+                            "weight": 1,
+                            "primes": 30,
+                            "count": 5084,
+                            "title": "Listener1",
+                            "category": "test",
+                            "items": []
+                        },
+                        {
+                            "id": 127,
+                            "weight": 1,
+                            "primes": 10,
+                            "count": 5094,
+                            "title": "Listener2",
+                            "category": "test",
+                            "items": []
+                        },
+                        {
+                            "id": 128,
+                            "weight": 1,
+                            "primes": 5,
+                            "count": 5099,
+                            "title": "Listener3",
+                            "category": "test",
+                            "items": []
+                        },
+                        {
+                            "id": 129,
+                            "weight": 1,
+                            "primes": 40,
+                            "count": 5139,
+                            "title": "Listener4",
+                            "category": "test",
+                            "items": []
+                        },
+                        {
+                            "id": 130,
+                            "weight": 1,
+                            "primes": 6,
+                            "count": 5145,
+                            "title": "Listener5",
+                            "category": "test",
+                            "items": []
+                        }
+                    ]
+                }
+            ]
         },
         {
-            "id": 65,
+            "id": 166,
             "weight": 9,
-            "count": 11441,
+            "primes": 155,
+            "count": 959,
             "title": "Network",
-            "category": "main",
-            "items": []
+            "category": "looping",
+            "items": [
+                {
+                    "id": 131,
+                    "weight": 1,
+                    "primes": 30,
+                    "count": 7422,
+                    "title": "Looping1",
+                    "category": "test",
+                    "items": []
+                },
+                {
+                    "id": 132,
+                    "weight": 2,
+                    "primes": 1,
+                    "count": 7479,
+                    "title": "Looping2",
+                    "category": "test",
+                    "items": []
+                },
+                {
+                    "id": 133,
+                    "weight": 3,
+                    "primes": 1,
+                    "count": 6802,
+                    "title": "Looping3",
+                    "category": "test",
+                    "items": []
+                },
+                {
+                    "id": 134,
+                    "weight": 4,
+                    "primes": 30,
+                    "count": 6070,
+                    "title": "Looping4",
+                    "category": "test",
+                    "items": []
+                },
+                {
+                    "id": 135,
+                    "weight": 5,
+                    "primes": 800,
+                    "count": 6641,
+                    "title": "Looping5",
+                    "category": "test",
+                    "items": []
+                }
+            ]
         },
         {
-            "id": 66,
+            "id": 167,
             "weight": 10,
-            "count": 11442,
+            "primes": 37,
+            "count": 922,
             "title": "Diskusi",
-            "category": "main",
-            "items": []
+            "category": "capturing",
+            "items": [
+                {
+                    "id": 142,
+                    "weight": 1,
+                    "primes": 329,
+                    "count": 6448,
+                    "title": "Capturing",
+                    "category": "test",
+                    "items": [
+                        {
+                            "id": 136,
+                            "weight": 1,
+                            "primes": 1,
+                            "count": 5054,
+                            "title": "Capturing1",
+                            "category": "test",
+                            "items": []
+                        }
+                    ]
+                }
+            ]
         },
         {
-            "id": 67,
+            "id": 168,
             "weight": 11,
-            "count": 11443,
+            "primes": 922,
+            "count": 0,
             "title": "Bottom",
-            "category": "user",
-            "items": []
+            "category": "directions",
+            "items": [
+                {
+                    "id": 141,
+                    "weight": 1,
+                    "primes": 66,
+                    "count": 6777,
+                    "title": "Directions1",
+                    "category": "test4",
+                    "items": [
+                        {
+                            "id": 137,
+                            "weight": 1,
+                            "primes": 30,
+                            "count": 5043,
+                            "title": "Test1",
+                            "category": "test",
+                            "items": []
+                        }
+                    ]
+                },
+                {
+                    "id": 140,
+                    "weight": 2,
+                    "primes": 102,
+                    "count": 6768,
+                    "title": "Directions2",
+                    "category": "test3",
+                    "items": [
+                        {
+                            "id": 138,
+                            "weight": 1,
+                            "primes": 10,
+                            "count": 5053,
+                            "title": "Test1",
+                            "category": "test",
+                            "items": []
+                        },
+                        {
+                            "id": 139,
+                            "weight": 2,
+                            "primes": 50,
+                            "count": 5438,
+                            "title": "Test2",
+                            "category": "test",
+                            "items": []
+                        }
+                    ]
+                }
+            ]
         }
     ]
 }
