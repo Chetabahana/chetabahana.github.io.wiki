@@ -3006,87 +3006,6 @@ layer | node | sub |  i  |  k  |  f
 
 Skema ini akan terus kembali berulang, jadi yang berbeda adalah input dan outputnya sedangkan prosesnya adalah dengan pola yang persis sama. Inilah yang saya sebut dengan [[18#Outline|Skema in-out]].
 
-Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan (69)]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat '''''[[71#Pola|tujuhpuluh satu (71)]]'''''.
-
-; 71 + 68 = 139
-
-```json
-True Prime Vektors ζ(s):
-(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
-
-----------------------+-----+-----+-----+                                    ---
-     7 --------- 1,2:1|   1 |  30 |  40 | 71 (2,3) ‹-------------@----        |
-     |                +-----+-----+-----+-----+                        |      |
-     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨
-     |  |             +-----+-----+-----+-----+             |          |      |
-     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
-     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
-      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
-        |  |          +-----+-----+-----+-----+                 |      |      |
-         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
-289        |          +-----+-----+-----+-----+-----+                  |      |
- |          ----› 10:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | {6®} |
-  --------------------+-----+-----+-----+-----+-----+                  |     ---
-     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
-     |                +-----+-----+-----+                              |      |
-     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
-     |  |             +-----+-----+-----+                       |      |      |
-     |  |  86‹--- 13:9|   9 |  60 |  69 (27) «--- Δ (Rep Fork)  | {2®} |      |
-     |  |  |          +-----+-----+-----+                       |      |     ---
-     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
-     |  |             +-----+-----+-----+                              |      |
-     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ----------        13¨
-329  |                +-----+-----+-----+                                     |
-  |   ‹--------- 19:12|  10 |  60 | {70} (36) ‹--------------------- Φ        |
-   -------------------+-----+-----+                                          ---
-    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
-     |                +-----+-----+                                           |
-     | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------      17¨
-     |  |             +-----+-----+-----+-----+-----+                  |      |
-     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6'®} |
-     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
-      --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
-        |  |          +-----+-----+                               |           |
-         --|---› 28:17| 100 | {100} (50) ------------------------»           19¨
-168        |          +-----+                                                 |
-|         102 -› 29:18| 50  | 50(68) ---------> Δ                             |
-----------------------+-----+
-```
-
-Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
-
-; Φ(11,13) = (114 - 10²) + 13 = 27
-
-```json
-1729 = 7 x 13 x 19
-1729 / 7 = 13 x 19 = 247
-
-1729 = 7 x 13 x 19
-       7 + 13 = 20 = d(2)
-                     └──  2 x 19 = 38
-
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| {1}|  2 |  3 |  4 |  5 | {6}| {7}|  8 |  9 | 10 | 11 | 12 | 13 | 14 |
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-| {3}| {4}|  3 |  4 |  5 |  2 |  3 |  2 |  2 |  1 |  2 |  5 |  1 |  1 |{38}
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+---- } 285
-|  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}|{247}
-+----+----+----+----+----+----+----+----+----+----+----+----+----+----+
-|-- 38 ---|              |-- 33 ---|                        |-- {27}--|
-```
-
-Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 247 dimana via angka satu (1) menjadikan 10 terkoneksi dengan '''13 dan 14''' ke angka ''[[27#Pola|duapuluh tujuh (27)]]''.
-
-''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
-
-Disini formasi sudah berlaku [[Flowchart#Extend|kubus hexagon]] di tiap titik format (1,3,9) dari '''30 ke 60''' menjadi 69 objek 3x3x3 di 27. Karenanya proses kita alihkan ke bagan berikut mulai lagi angka '''dua (2)'''.
-
-; Φ(2,5) = 2x11x13 + 5x10+10 = 286 + 500 = 786 = 168 + 618 = π(1000) + 1000/Φ
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
-
-Scope ''[[Flowchart|https://github.com/chetabahana/flowchart/wiki]]'' ini sampai partisi 1 ke 11 via '''12 ke 57'''. Dilanjut 11 via '''13 ke 58''' pada ''[[Sequence]]'' sedangkan 5 partisi via ''50 ke 500'' sudah berada di level ''78 ke 786'' pada scope ''[[Mapping]]''. 
-
 ===Formulasi===
 
 [[77#Pola|<img src=https://user-images.githubusercontent.com/36441664/72778989-276fad00-3c4d-11ea-9cf1-053dc9dc5af9.png width=200>]]
@@ -5255,7 +5174,88 @@ x ids = crossing P(7):142857
 total = 66xid (helix), 54xid (all lagging), 29xid (removed), remain 139xid
 ```
 
+Dengan demikian titik temunya ada di angka 68 ke ''[[69#Pola|enampuluh sembilan (69)]]'' maka jumlah semua halaman dari ''69 ke 139'' ini akan ada tepat '''''[[71#Pola|tujuhpuluh satu (71)]]'''''.
+
+; 71 + 68 = 139
+
 [[#|<img src=https://user-images.githubusercontent.com/36441664/107158605-e1070080-69bd-11eb-8f4f-aadaeae3f6c6.png width=300>]]
+
+```json
+True Prime Vektors ζ(s):
+(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...infinity
+
+----------------------+-----+-----+-----+                                    ---
+     7 --------- 1,2:1|   1 |  30 |  40 | 71 (2,3) ‹-------------@----        |
+     |                +-----+-----+-----+-----+                        |      |
+     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨
+     |  |             +-----+-----+-----+-----+             |          |      |
+     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
+     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
+      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
+        |  |          +-----+-----+-----+-----+                 |      |      |
+         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨
+289        |          +-----+-----+-----+-----+-----+                  |      |
+ |          ----› 10:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | {6®} |
+  --------------------+-----+-----+-----+-----+-----+                  |     ---
+     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
+     |                +-----+-----+-----+                              |      |
+     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------       |     11¨
+     |  |             +-----+-----+-----+                       |      |      |
+     |  |  86‹--- 13:9|   9 |  60 |  69 (27) «--- Δ (Rep Fork)  | {2®} |      |
+     |  |  |          +-----+-----+-----+                       |      |     ---
+     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
+     |  |             +-----+-----+-----+                              |      |
+     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ----------        13¨
+329  |                +-----+-----+-----+                                     |
+  |   ‹--------- 19:12|  10 |  60 | {70} (36) ‹--------------------- Φ        |
+   -------------------+-----+-----+                                          ---
+    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
+     |                +-----+-----+                                           |
+     | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------      17¨
+     |  |             +-----+-----+-----+-----+-----+                  |      |
+     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6'®} |
+     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
+      --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
+        |  |          +-----+-----+                               |           |
+         --|---› 28:17| 100 | {100} (50) ------------------------»           19¨
+168        |          +-----+                                                 |
+|         102 -› 29:18| 50  | 50(68) ---------> Δ                             |
+----------------------+-----+
+```
+
+Formasi ini kita urut berdasarkan jumlah faktor. Misal angka pertama yaitu 71 adalah 3 faktor, yg kedua yaitu 161 adalah 4 faktor dst maka kita akan dapatkan 14 kelompok berikut ini:
+
+; Φ(11,13) = (114 - 10²) + 13 = 27
+
+```json
+1729 = 7 x 13 x 19
+1729 / 7 = 13 x 19 = 247
+
+1729 = 7 x 13 x 19
+       7 + 13 = 20 = d(2)
+                     └──  2 x 19 = 38
+
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {1}|  2 |  3 |  4 |  5 | {6}| {7}|  8 |  9 | 10 | 11 | 12 | 13 | 14 |
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+| {3}| {4}|  3 |  4 |  5 |  2 |  3 |  2 |  2 |  1 |  2 |  5 |  1 |  1 |{38}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+---- } 285
+|  3 |  8 |  9 | 16 | 25 |{12}|{21}| 16 | 18 | 10 | 22 | 60 |{13}|{14}|{247}
++----+----+----+----+----+----+----+----+----+----+----+----+----+----+
+|-- 38 ---|              |-- 33 ---|                        |-- {27}--|
+```
+
+Dari susunan ini kita dapatkan jumlah seluruh vektor dengan urutannya di angka 247 dimana via angka satu (1) menjadikan 10 terkoneksi dengan '''13 dan 14''' ke angka ''[[27#Pola|duapuluh tujuh (27)]]''.
+
+''<blockquote>'''14=2*7->2147=19*113->192147113=857*224209'''. Note that each new [[semiprime|https://primes.utm.edu/glossary/xpage/Semiprime.html]] begins and ends with the ordered factors of the previous one. Can you find a larger chain? [[See for 139|https://primes.utm.edu/curios/page.php?curio_id=38329]].</blockquote>''
+
+Disini formasi sudah berlaku [[Flowchart#Extend|kubus hexagon]] di tiap titik format (1,3,9) dari '''30 ke 60''' menjadi 69 objek 3x3x3 di 27. Karenanya proses kita alihkan ke bagan berikut mulai lagi angka '''dua (2)'''.
+
+; Φ(2,5) = 2x11x13 + 5x10+10 = 286 + 500 = 786 = 168 + 618 = π(1000) + 1000/Φ
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71309214-f0cd2980-2437-11ea-837f-61ed14e3c213.png>|https://github.com/chetabahana/sequence/wiki]]
+
+Scope ''[[Flowchart|https://github.com/chetabahana/flowchart/wiki]]'' ini sampai partisi 1 ke 11 via '''12 ke 57'''. Dilanjut 11 via '''13 ke 58''' pada ''[[Sequence]]'' sedangkan 5 partisi via ''50 ke 500'' sudah berada di level ''78 ke 786'' pada scope ''[[Mapping]]''. 
 
 Kesimpulannya ini adalah proyeksi formasi angka '''12''' dari angka '''1 dan 2''' via angka 10 format (2,5) dimana angka '''dua (2)''' mengantar pasangan ke-2 yaitu ''11 dan 13'' dari 286 ke format '''dobel helix''' di angka 12x10 atau 120 yang  prosesnya dilakukan dalam '''lima (5)''' tahap:
 
