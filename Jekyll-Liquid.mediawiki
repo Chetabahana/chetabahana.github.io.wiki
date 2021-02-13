@@ -3129,41 +3129,40 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 150,
             "weight": 1,
             "primes": 299,
-            "count": 3612,
+            "count": 2814,
             "title": "Head",
             "category": "attribute",
             "value": [863,4,-1,-1],
             "items": [
                 {
-                    "id": 149,
+                    "id": 115,
                     "weight": 1,
-                    "primes": 9,
-                    "count": 7592,
-                    "title": "Input",
-                    "category": "inputoutput",
-                    "value": [859,5,-1,-1],
-                    "items": [
-                        {
-                            "id": 115,
-                            "weight": 1,
-                            "primes": 1000,
-                            "count": 6796,
-                            "title": "Get",
-                            "category": "class",
-                            "value": [631,1,-1,2],
-                            "items": []
-                        },
-                        {
-                            "id": 116,
-                            "weight": 2,
-                            "primes": 10,
-                            "count": 8813,
-                            "title": "Webpack",
-                            "category": "query",
-                            "value": [641,0,-1,2],
-                            "items": []
-                        }
-                    ]
+                    "primes": 1000,
+                    "count": 6053,
+                    "title": "Get",
+                    "category": "class",
+                    "value": [631,1,-1,2],
+                    "items": []
+                },
+                {
+                    "id": 116,
+                    "weight": 2,
+                    "primes": 10,
+                    "count": 3824,
+                    "title": "Webpack",
+                    "category": "query",
+                    "value": [641,0,-1,2],
+                    "items": []
+                },
+                {
+                    "id": 117,
+                    "weight": 3,
+                    "primes": 200,
+                    "count": 3824,
+                    "title": "Exports",
+                    "category": "let",
+                    "value": [643,5,-1,1],
+                    "items": []
                 }
             ]
         },
@@ -3171,35 +3170,25 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 151,
             "weight": 2,
             "primes": 791,
-            "count": 3313,
+            "count": 2515,
             "title": "Header",
             "category": "artifacts",
             "value": [877,3,-1,-1],
             "items": [
                 {
-                    "id": 148,
+                    "id": 149,
                     "weight": 1,
-                    "primes": 200,
-                    "count": 7583,
-                    "title": "Let",
-                    "category": "start",
-                    "value": [857,0,-1,0],
+                    "primes": 9,
+                    "count": 7053,
+                    "title": "Input",
+                    "category": "inputoutput",
+                    "value": [859,5,-1,-1],
                     "items": [
                         {
-                            "id": 117,
-                            "weight": 1,
-                            "primes": 200,
-                            "count": 7796,
-                            "title": "Exports",
-                            "category": "let",
-                            "value": [643,5,-1,1],
-                            "items": []
-                        },
-                        {
                             "id": 118,
-                            "weight": 2,
+                            "weight": 1,
                             "primes": 1,
-                            "count": 8823,
+                            "count": 7788,
                             "title": "Define",
                             "category": "object",
                             "value": [647,4,-1,1],
@@ -3207,12 +3196,22 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
                         },
                         {
                             "id": 119,
-                            "weight": 3,
+                            "weight": 2,
                             "primes": 30,
-                            "count": 9574,
+                            "count": 8670,
                             "title": "Root",
                             "category": "query",
                             "value": [653,4,1,1],
+                            "items": []
+                        },
+                        {
+                            "id": 120,
+                            "weight": 3,
+                            "primes": 40,
+                            "count": 8732,
+                            "title": "Direction",
+                            "category": "fix",
+                            "value": [659,4,-1,1],
                             "items": []
                         }
                     ]
@@ -3223,35 +3222,25 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 152,
             "weight": 3,
             "primes": 561,
-            "count": 2522,
+            "count": 1724,
             "title": "Beranda",
             "category": "model",
             "value": [881,2,-1,-1],
             "items": [
                 {
-                    "id": 147,
+                    "id": 148,
                     "weight": 1,
-                    "primes": 90,
-                    "count": 7632,
-                    "title": "Fix",
-                    "category": "iqro",
-                    "value": [853,1,-1,0],
+                    "primes": 200,
+                    "count": 7243,
+                    "title": "Let",
+                    "category": "start",
+                    "value": [857,0,-1,0],
                     "items": [
                         {
-                            "id": 120,
-                            "weight": 1,
-                            "primes": 40,
-                            "count": 5940,
-                            "title": "Direction",
-                            "category": "fix",
-                            "value": [659,4,-1,1],
-                            "items": []
-                        },
-                        {
                             "id": 121,
-                            "weight": 2,
+                            "weight": 1,
                             "primes": 1000,
-                            "count": 7763,
+                            "count": 5942,
                             "title": "Require",
                             "category": "test",
                             "value": [661,3,-1,1],
@@ -3259,12 +3248,22 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
                         },
                         {
                             "id": 122,
-                            "weight": 3,
+                            "weight": 2,
                             "primes": 800,
-                            "count": 8774,
+                            "count": 7864,
                             "title": "Entry",
                             "category": "test",
                             "value": [673,3,1,1],
+                            "items": []
+                        },
+                        {
+                            "id": 123,
+                            "weight": 3,
+                            "primes": 6,
+                            "count": 8696,
+                            "title": "Sizing",
+                            "category": "test",
+                            "value": [677,4,1,1],
                             "items": []
                         }
                     ]
@@ -3275,60 +3274,61 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 153,
             "weight": 4,
             "primes": 155,
-            "count": 1961,
+            "count": 1163,
             "title": "Abstrak",
             "category": "trace",
             "value": [883,1,-1,-1],
             "items": [
                 {
-                    "id": 123,
+                    "id": 147,
                     "weight": 1,
-                    "primes": 6,
-                    "count": 7626,
-                    "title": "Sizing1",
-                    "category": "test",
-                    "value": [677,4,1,1],
-                    "items": []
-                },
-                {
-                    "id": 124,
-                    "weight": 2,
-                    "primes": 2,
-                    "count": 5404,
-                    "title": "Sizing2",
-                    "category": "test",
-                    "value": [683,4,-1,1],
-                    "items": []
-                },
-                {
-                    "id": 125,
-                    "weight": 3,
-                    "primes": 70,
-                    "count": 3502,
-                    "title": "Sizing3",
-                    "category": "test",
-                    "value": [691,3,-1,1],
-                    "items": []
-                },
-                {
-                    "id": 126,
-                    "weight": 4,
-                    "primes": 30,
-                    "count": 3572,
-                    "title": "Sizing4",
-                    "category": "test",
-                    "value": [701,2,-1,1],
-                    "items": []
-                },
-                {
-                    "id": 127,
-                    "weight": 5,
-                    "primes": 10,
-                    "count": 3602,
-                    "title": "Sizing5",
-                    "category": "test",
-                    "value": [709,1,-1,1],
-                    "items": []
+                    "primes": 90,
+                    "count": 7333,
+                    "title": "Fix",
+                    "category": "iqro",
+                    "value": [853,1,-1,0],
+                    "items": [
+                        {
+                            "id": 124,
+                            "weight": 1,
+                            "primes": 2,
+                            "count": 5940,
+                            "title": "Sizing1",
+                            "category": "test",
+                            "value": [683,4,-1,1],
+                            "items": []
+                        },
+                        {
+                            "id": 125,
+                            "weight": 2,
+                            "primes": 70,
+                            "count": 7794,
+                            "title": "Sizing2",
+                            "category": "test",
+                            "value": [691,3,-1,1],
+                            "items": []
+                        },
+                        {
+                            "id": 126,
+                            "weight": 3,
+                            "primes": 30,
+                            "count": 8666,
+                            "title": "Sizing3",
+                            "category": "test",
+                            "value": [701,2,-1,1],
+                            "items": []
+                        },
+                        {
+                            "id": 127,
+                            "weight": 4,
+                            "primes": 10,
+                            "count": 7772,
+                            "title": "Sizing4",
+                            "category": "test",
+                            "value": [709,1,-1,1],
+                            "items": []
+                        }
+                    ]
                 }
             ]
         },
@@ -3336,69 +3336,49 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 154,
             "weight": 5,
             "primes": 3089,
-            "count": 1806,
+            "count": 1008,
             "title": "Skema",
             "category": "track",
             "value": [887,0,-1,-1],
             "items": [
                 {
-                    "id": 155,
+                    "id": 146,
                     "weight": 1,
-                    "primes": 1210,
-                    "count": 6614,
+                    "primes": 1879,
+                    "count": 5684,
                     "title": "Bagan",
                     "category": "test",
-                    "value": [907,5,-1,-2],
+                    "value": [839,2,-1,0],
                     "items": [
                         {
-                            "id": 146,
+                            "id": 128,
                             "weight": 1,
-                            "primes": 202,
-                            "count": 7996,
-                            "title": "Bagan1",
+                            "primes": 5,
+                            "count": 8020,
+                            "title": "Organization",
                             "category": "test",
-                            "value": [839,2,-1,0],
-                            "items": []
-                        },
-                        {
-                            "id": 145,
-                            "weight": 2,
-                            "primes": 10,
-                            "count": 8824,
-                            "title": "Bagan2",
-                            "category": "test",
-                            "value": [829,3,-1,0],
-                            "items": []
-                        },
-                        {
-                            "id": 144,
-                            "weight": 3,
-                            "primes": 200,
-                            "count": 9604,
-                            "title": "Bagan3",
-                            "category": "test",
-                            "value": [827,4,-1,0],
+                            "value": [719,0,-1,1],
                             "items": []
                         }
                     ]
                 },
                 {
-                    "id": 156,
+                    "id": 155,
                     "weight": 2,
-                    "primes": 1879,
-                    "count": 5381,
+                    "primes": 10,
+                    "count": 3834,
                     "title": "Diagram",
-                    "category": "test",
-                    "value": [911,4,-1,-2],
+                    "category": "basis",
+                    "value": [907,5,-1,-2],
                     "items": [
                         {
-                            "id": 157,
+                            "id": 156,
                             "weight": 1,
                             "primes": 31,
-                            "count": 7794,
+                            "count": 8025,
                             "title": "Flowchart",
                             "category": "flowchart",
-                            "value": [919,3,-1,-2],
+                            "value": [911,4,-1,-2],
                             "items": [
                                 {
                                     "id": 69,
@@ -3596,13 +3576,13 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
                             ]
                         },
                         {
-                            "id": 158,
+                            "id": 157,
                             "weight": 2,
                             "primes": 40,
-                            "count": 8814,
+                            "count": 8706,
                             "title": "Sequence",
                             "category": "sequence",
-                            "value": [929,2,-1,-2],
+                            "value": [919,3,-1,-2],
                             "items": [
                                 {
                                     "id": 86,
@@ -3908,13 +3888,13 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
                             ]
                         },
                         {
-                            "id": 159,
+                            "id": 158,
                             "weight": 3,
                             "primes": 1000,
-                            "count": 9404,
+                            "count": 8772,
                             "title": "Grammar",
                             "category": "grammar",
-                            "value": [937,1,-1,-2],
+                            "value": [929,2,-1,-2],
                             "items": [
                                 {
                                     "id": 114,
@@ -4035,7 +4015,7 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
                                     "title": "Syntax",
                                     "category": "user",
                                     "value": [2,0,1,0],
-                                    "feeds": null,
+                                    "feeds": [19,17,12,11,19,18,43],
                                     "items": [
                                         {
                                             "id": 2,
@@ -4119,13 +4099,13 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
                             ]
                         },
                         {
-                            "id": 160,
+                            "id": 159,
                             "weight": 4,
                             "primes": 800,
-                            "count": 8434,
+                            "count": 8141,
                             "title": "Channel",
                             "category": "channel",
-                            "value": [941,0,-1,-2],
+                            "value": [937,1,-1,-2],
                             "items": [
                                 {
                                     "id": 9,
@@ -4355,13 +4335,13 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
                             ]
                         },
                         {
-                            "id": 161,
+                            "id": 160,
                             "weight": 5,
                             "primes": 6,
-                            "count": 7634,
+                            "count": 7341,
                             "title": "Route",
                             "category": "route",
-                            "value": [947,0,1,-2],
+                            "value": [941,0,-1,-2],
                             "items": [
                                 {
                                     "id": 29,
@@ -4501,13 +4481,13 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
                             ]
                         },
                         {
-                            "id": 162,
+                            "id": 161,
                             "weight": 6,
                             "primes": 2,
-                            "count": 7628,
+                            "count": 7335,
                             "title": "Tree",
                             "category": "tree",
-                            "value": [953,0,-1,-2],
+                            "value": [947,0,1,-2],
                             "items": [
                                 {
                                     "id": 41,
@@ -4832,6 +4812,27 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
                             ]
                         }
                     ]
+                },
+                {
+                    "id": 145,
+                    "weight": 3,
+                    "primes": 1210,
+                    "count": 4024,
+                    "title": "Mapping",
+                    "category": "test",
+                    "value": [829,3,-1,0],
+                    "items": [
+                        {
+                            "id": 162,
+                            "weight": 1,
+                            "primes": 200,
+                            "count": 7994,
+                            "title": "Mapping1",
+                            "category": "layer",
+                            "value": [953,0,-1,-2],
+                            "items": []
+                        }
+                    ]
                 }
             ]
         },
@@ -4839,60 +4840,61 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 163,
             "weight": 6,
             "primes": 155,
-            "count": -1283,
+            "count": -2081,
             "title": "Eksekusi",
             "category": "sizing",
             "value": [967,5,-1,-3],
             "items": [
                 {
-                    "id": 128,
+                    "id": 144,
                     "weight": 1,
-                    "primes": 5,
-                    "count": 7182,
-                    "title": "Listener1",
-                    "category": "test",
-                    "value": [719,0,-1,1],
-                    "items": []
-                },
-                {
-                    "id": 129,
-                    "weight": 1,
-                    "primes": 40,
-                    "count": 7187,
-                    "title": "Listener2",
-                    "category": "test",
-                    "value": [727,5,-1,0],
-                    "items": []
-                },
-                {
-                    "id": 130,
-                    "weight": 1,
-                    "primes": 6,
-                    "count": 7227,
-                    "title": "Listener3",
-                    "category": "test",
-                    "value": [733,5,1,0],
-                    "items": []
-                },
-                {
-                    "id": 131,
-                    "weight": 1,
-                    "primes": 30,
-                    "count": 7233,
-                    "title": "Listener4",
-                    "category": "test",
-                    "value": [739,5,-1,0],
-                    "items": []
-                },
-                {
-                    "id": 132,
-                    "weight": 1,
-                    "primes": 329,
-                    "count": 7263,
-                    "title": "Listener5",
-                    "category": "subroutine",
-                    "value": [743,4,-1,0],
-                    "items": []
+                    "primes": 1000,
+                    "count": 7053,
+                    "title": "Mapping",
+                    "category": "frame",
+                    "value": [827,4,-1,0],
+                    "items": [
+                        {
+                            "id": 129,
+                            "weight": 1,
+                            "primes": 40,
+                            "count": 7748,
+                            "title": "Listener1",
+                            "category": "test",
+                            "value": [727,5,-1,0],
+                            "items": []
+                        },
+                        {
+                            "id": 130,
+                            "weight": 2,
+                            "primes": 6,
+                            "count": 8664,
+                            "title": "Listener2",
+                            "category": "test",
+                            "value": [733,5,1,0],
+                            "items": []
+                        },
+                        {
+                            "id": 131,
+                            "weight": 3,
+                            "primes": 30,
+                            "count": 8702,
+                            "title": "Listener3",
+                            "category": "test",
+                            "value": [739,5,-1,0],
+                            "items": []
+                        },
+                        {
+                            "id": 132,
+                            "weight": 4,
+                            "primes": 329,
+                            "count": 7782,
+                            "title": "Listener4",
+                            "category": "subroutine",
+                            "value": [743,4,-1,0],
+                            "items": []
+                        }
+                    ]
                 }
             ]
         },
@@ -4900,20 +4902,31 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 164,
             "weight": 7,
             "primes": 37,
-            "count": -1438,
+            "count": -2236,
             "title": "Portfolio",
             "category": "sorting",
             "value": [971,4,-1,-3],
             "items": [
                 {
-                    "id": 133,
+                    "id": 143,
                     "weight": 1,
-                    "primes": 231,
-                    "count": 7383,
-                    "title": "Setting1",
-                    "category": "operation",
-                    "value": [751,3,-1,0],
-                    "items": []
+                    "primes": 1000,
+                    "count": 7013,
+                    "title": "Setting",
+                    "category": "test",
+                    "value": [823,5,-1,0],
+                    "items": [
+                        {
+                            "id": 133,
+                            "weight": 1,
+                            "primes": 231,
+                            "count": 7789,
+                            "title": "Setting1",
+                            "category": "operation",
+                            "value": [751,3,-1,0],
+                            "items": []
+                        }
+                    ]
                 }
             ]
         },
@@ -4921,25 +4934,25 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 165,
             "weight": 8,
             "primes": 922,
-            "count": -1475,
+            "count": -2273,
             "title": "Publikasi",
             "category": "listener",
             "value": [977,4,1,-3],
             "items": [
                 {
-                    "id": 143,
+                    "id": 142,
                     "weight": 1,
-                    "primes": 1000,
-                    "count": 7614,
+                    "primes": 329,
+                    "count": 6013,
                     "title": "Sorting",
                     "category": "test",
-                    "value": [823,5,-1,0],
+                    "value": [821,0,-1,1],
                     "items": [
                         {
                             "id": 134,
                             "weight": 4,
                             "primes": 30,
-                            "count": 8404,
+                            "count": 8111,
                             "title": "Capturing",
                             "category": "test",
                             "value": [757,3,1,0],
@@ -4953,20 +4966,31 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 166,
             "weight": 9,
             "primes": 31,
-            "count": -2397,
+            "count": -3195,
             "title": "Network",
             "category": "looping",
             "value": [983,4,-1,-3],
             "items": [
                 {
-                    "id": 135,
-                    "weight": 2,
-                    "primes": 6,
-                    "count": 5375,
-                    "title": "Looping2",
-                    "category": "test",
-                    "value": [761,4,1,0],
-                    "items": []
+                    "id": 141,
+                    "weight": 1,
+                    "primes": 31,
+                    "count": 7044,
+                    "title": "Looping",
+                    "category": "test4",
+                    "value": [811,1,-1,1],
+                    "items": [
+                        {
+                            "id": 135,
+                            "weight": 2,
+                            "primes": 6,
+                            "count": 8700,
+                            "title": "Looping1",
+                            "category": "test",
+                            "value": [761,4,1,0],
+                            "items": []
+                        }
+                    ]
                 }
             ]
         },
@@ -4974,28 +4998,38 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 167,
             "weight": 10,
             "primes": 31,
-            "count": -2428,
+            "count": -3226,
             "title": "Diskusi",
             "category": "capturing",
             "value": [991,3,-1,-3],
             "items": [
                 {
-                    "id": 142,
-                    "weight": 1,
-                    "primes": 329,
-                    "count": 7511,
+                    "id": 140,
+                    "weight": 2,
+                    "primes": 31,
+                    "count": 3855,
                     "title": "Sorting",
-                    "category": "test",
-                    "value": [821,0,-1,1],
+                    "category": "test3",
+                    "value": [809,2,-1,1],
                     "items": [
                         {
                             "id": 136,
                             "weight": 1,
                             "primes": 6,
-                            "count": 6790,
+                            "count": 6942,
                             "title": "Sorting1",
                             "category": "test",
                             "value": [769,5,1,0],
+                            "items": []
+                        },
+                        {
+                            "id": 137,
+                            "weight": 1,
+                            "primes": 800,
+                            "count": 6948,
+                            "title": "Sorting2",
+                            "category": "test",
+                            "value": [773,0,1,1],
                             "items": []
                         }
                     ]
@@ -5006,62 +5040,30 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
             "id": 168,
             "weight": 11,
             "primes": 31,
-            "count": -2459,
+            "count": -3257,
             "title": "Bottom",
             "category": "directions",
             "value": [997,3,1,-3],
             "items": [
                 {
-                    "id": 141,
+                    "id": 138,
                     "weight": 1,
-                    "primes": 31,
-                    "count": 7542,
-                    "title": "Directions1",
-                    "category": "test4",
-                    "value": [811,1,-1,1],
-                    "items": [
-                        {
-                            "id": 137,
-                            "weight": 1,
-                            "primes": 800,
-                            "count": 5980,
-                            "title": "Object1",
-                            "category": "test",
-                            "value": [773,0,1,1],
-                            "items": []
-                        }
-                    ]
+                    "primes": 10,
+                    "count": 7043,
+                    "title": "Object1",
+                    "category": "test3",
+                    "value": [787,1,1,1],
+                    "items": []
                 },
                 {
-                    "id": 140,
+                    "id": 139,
                     "weight": 2,
-                    "primes": 31,
-                    "count": 5406,
-                    "title": "Directions2",
+                    "primes": 50,
+                    "count": 3805,
+                    "title": "Object2",
                     "category": "test3",
-                    "value": [809,2,-1,1],
-                    "items": [
-                        {
-                            "id": 138,
-                            "weight": 1,
-                            "primes": 10,
-                            "count": 6780,
-                            "title": "Object1",
-                            "category": "test3",
-                            "value": [787,1,1,1],
-                            "items": []
-                        },
-                        {
-                            "id": 139,
-                            "weight": 2,
-                            "primes": 50,
-                            "count": 8763,
-                            "title": "Object2",
-                            "category": "test3",
-                            "value": [797,2,1,1],
-                            "items": []
-                        }
-                    ]
+                    "value": [797,2,1,1],
+                    "items": []
                 }
             ]
         }
