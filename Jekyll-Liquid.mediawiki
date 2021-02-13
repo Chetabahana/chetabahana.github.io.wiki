@@ -5240,19 +5240,24 @@ Perhatikan bahwa pada skema ''156-165'' ada 6 x id berlaku sebagai pengirim data
 ```json
 50
 --+--------------
-0 | 150 115 116 117
+0 | 150 115 ~ 117
 1 | 151 149 118 ~ 121
 2 | 152 148 122 ~ 125
 3 | 153 147 126 ~ 127
-4 | 154 155 156 ~ 162 128
-5 | 163 146 129 ~ 132
-6 | 164 145 133
-7 | 165 144 134
-8 | 166 143 135
-9 | 167 142 136
-0 | 168 141 137 140 138 139
+4 | 154 155 ~ 162 x 146:128~
+5 | 163 145 129 ~ 132
+6 | 164 144 133~
+7 | 165 143 134~
+8 | 166 142 135 ~ 136
+9 | 167 141 137~
+0 | 168 140 138 ~ 139
 --+------------
 68
+
+Note:
+x ids = crossing P(7):142857
+~ ids = remain stay on the system (others removed)
+total = 66xid (helix), 54xid (all lagging), 29xid (removed), remain 139xid
 ```
 
 [[#|<img src=https://user-images.githubusercontent.com/36441664/107158605-e1070080-69bd-11eb-8f4f-aadaeae3f6c6.png width=300>]]
