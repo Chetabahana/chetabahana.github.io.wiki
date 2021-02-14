@@ -749,7 +749,9 @@ Berikut kita bahas lebih detil kolaborasinya.
 
 ====Delegasi====
 
-; 167 - 53 = 114
+; 30+36+102=168
+
+; 167 - 53 = 114 = 102 + 12
 
 ```json
 1 + 2 > 3th prime = 5
@@ -764,20 +766,20 @@ Berikut kita bahas lebih detil kolaborasinya.
 10 + 29 > 39th prime = 167
 ```
 
-[[Sequence#proses|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
-
-```json
-30+36+102=168
 ∑(17,19,18,20,28)=102
 
-*54*: 115-168 (54x)
+```json
 57: Flowchart: 69-85 (17x)
 58: Sequence: 86-104 (19x)
 59: Grammar: 105-114 1-8 (18x)
 60: Channel: 9-28 (20x)
-61: Route:  *29-40* (12x)
+61: Route: {29-40} (12x)
 62: Tree: 41-68 (28x)
+```
 
+; 115-168 (54x)
+
+```json
 154->155 (146,145,144)
 156->144: 61 62-->11 - 12
           145: 59 60-->18 - 20
@@ -794,8 +796,11 @@ Berikut kita bahas lebih detil kolaborasinya.
 166 143 135
 167 142 136
 168 141 137 140 138 139
-; 1 + 2 + 3 + 4 = 10
 ```
+
+; 1 + 2 + 3 + 4 = 10
+
+[[Sequence#proses|<img src=https://user-images.githubusercontent.com/36441664/79077930-0fc93180-7d2f-11ea-9044-0ecec0576a1b.jpg width=300>]]
 
 ```json
            |---------------------------- 5Φ ---------------------------|        
