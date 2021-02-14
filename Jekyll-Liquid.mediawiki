@@ -764,17 +764,6 @@ Berikut kita bahas lebih detil kolaborasinya.
 10 + 29 > 39th prime = 167
 ```
 
-; ∑(17,19,18,20,28)=102
-
-```json
-57: Flowchart: 69-85 (17x)
-58: Sequence: 86-104 (19x)
-59: Grammar: 105-114 1-8 (18x)
-60: Channel: 9-28 (20x)
-61: Route: {29-40} (12x)
-62: Tree: 41-68 (28x)
-```
-
 ; 115-168 (54x)
 
 ```json
@@ -798,6 +787,17 @@ Berikut kita bahas lebih detil kolaborasinya.
 156->144: 61 62-->11 - 12
           145: 59 60-->18 - 20
           146: 57 58-->17 - 19
+```
+
+; ∑(17,19,18,20,28)=102
+
+```json
+57: Flowchart: 69-85 (17x)
+58: Sequence: 86-104 (19x)
+59: Grammar: 105-114 1-8 (18x)
+60: Channel: 9-28 (20x)
+61: Route: {29-40} (12x) <------ 12 + 102 = 114
+62: Tree: 41-68 (28x)
 ```
 
 ; 1 + 2 + 3 + 4 = 10
