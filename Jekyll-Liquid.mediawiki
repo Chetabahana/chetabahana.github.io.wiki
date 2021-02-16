@@ -3155,19 +3155,19 @@ Permutation:
  151  161
  152  162
  153  163
------------------ return 6x
+------------ return 6x
  154  154
  155  155
  156  156
  157  157
  158  158
  159 {159}
------------------- crossing
+------------ crossing
 {160} 153
  161  152
  162  151
 {163} 150
--------------- return 5x
+------------ return 5x
  164 {164}
  165  165
  166  166
@@ -3189,150 +3189,7 @@ Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya konek
 Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari 10 pimpinan pusat plus 29 pimpinan cabang dan 100 kepala lapangan jadi total objeknya ada 168.
 
 ```json
-{
-    "name": "Project Maps",
-    "version": "https://jsonfeed.org/version/1",
-    "home_page_url": "https://chetabahana.github.io/",
-    "feed_url": "https://chetabahana.github.io/feed.json",
-    "title": "Toko Chetabahana | Projek e-Shop di Indonesia",
-    "description": "Chetabahana Project - A Way To Win The Market",
-    "user_comment": "This feed allows you to read the project mapping",
-    "items": [
-        {
-            "id": 150,
-            "weight": 1,
-            "primes": 299,
-            "count": 2814,
-            "title": "Head",
-            "category": "attribute",
-            "value": [863,4,-1,-1],
-            "items": [
-                {
-                    "id": 115,
-                    "weight": 1,
-                    "primes": 1000,
-                    "count": 6053,
-                    "title": "Get",
-                    "category": "class",
-                    "value": [631,1,-1,2],
-                    "items": []
-                },
-                {
-                    "id": 116,
-                    "weight": 2,
-                    "primes": 10,
-                    "count": 3824,
-                    "title": "Webpack",
-                    "category": "query",
-                    "value": [641,0,-1,2],
-                    "items": []
-                },
-                {
-                    "id": 117,
-                    "weight": 3,
-                    "primes": 200,
-                    "count": 3824,
-                    "title": "Exports",
-                    "category": "let",
-                    "value": [643,5,-1,1],
-                    "items": []
-                }
-            ]
-        },
-        {
-            "id": 151,
-            "weight": 2,
-            "primes": 791,
-            "count": 2515,
-            "title": "Header",
-            "category": "artifacts",
-            "value": [877,3,-1,-1],
-            "items": [
-                {
-                    "id": 149,
-                    "weight": 1,
-                    "primes": 9,
-                    "count": 7053,
-                    "title": "Input",
-                    "category": "inputoutput",
-                    "value": [859,5,-1,-1],
-                    "items": [
-                        {
-                            "id": 118,
-                            "weight": 1,
-                            "primes": 1,
-                            "count": 7788,
-                            "title": "Define",
-                            "category": "object",
-                            "value": [647,4,-1,1],
-                            "items": []
-                        },
-                        {
-                            "id": 119,
-                            "weight": 2,
-                            "primes": 30,
-                            "count": 8670,
-                            "title": "Root",
-                            "category": "query",
-                            "value": [653,4,1,1],
-                            "items": []
-                        },
-                        {
-                            "id": 120,
-                            "weight": 3,
-                            "primes": 40,
-                            "count": 8732,
-                            "title": "Direction",
-                            "category": "fix",
-                            "value": [659,4,-1,1],
-                            "items": []
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": 152,
-            "weight": 3,
-            "primes": 561,
-            "count": 1724,
-            "title": "Beranda",
-            "category": "model",
-            "value": [881,2,-1,-1],
-            "items": [
-                {
-                    "id": 148,
-                    "weight": 1,
-                    "primes": 200,
-                    "count": 7243,
-                    "title": "Let",
-                    "category": "start",
-                    "value": [857,0,-1,0],
-                    "items": [
-                        {
-                            "id": 121,
-                            "weight": 1,
-                            "primes": 1000,
-                            "count": 5942,
-                            "title": "Require",
-                            "category": "test",
-                            "value": [661,3,-1,1],
-                            "items": []
-                        },
-                        {
-                            "id": 122,
-                            "weight": 2,
-                            "primes": 800,
-                            "count": 7864,
-                            "title": "Entry",
-                            "category": "test",
-                            "value": [673,3,1,1],
-                            "items": []
-                        },
-                        {
-                            "id": 123,
-                            "weight": 3,
-                            "primes": 6,
+
                             "count": 8696,
                             "title": "Sizing",
                             "category": "test",
@@ -5111,37 +4968,6 @@ Kesimpulan ini seperti bentuk 29 dewan. Dengan komposisi final akan terdiri dari
         },
         {
             "id": 168,
-            "weight": 11,
-            "primes": 31,
-            "count": -3257,
-            "title": "Bottom",
-            "category": "directions",
-            "value": [997,3,1,-3],
-            "items": [
-                {
-                    "id": 138,
-                    "weight": 1,
-                    "primes": 10,
-                    "count": 7043,
-                    "title": "Object1",
-                    "category": "test3",
-                    "value": [787,1,1,1],
-                    "items": []
-                },
-                {
-                    "id": 139,
-                    "weight": 2,
-                    "primes": 50,
-                    "count": 3805,
-                    "title": "Object2",
-                    "category": "test3",
-                    "value": [797,2,1,1],
-                    "items": []
-                }
-            ]
-        }
-    ]
-}
 ```
 
 Jika dikembangkan lebih besar skemanya kembali angka 85 tadi plus 29 total 114 dimana ruang lingkupnya tentu lebih besar jadi akan diperlukan lagi banyak kepala lapangan.
