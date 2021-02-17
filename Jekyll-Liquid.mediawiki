@@ -54,7 +54,7 @@ Jadi saya apa boleh buat, solusi nya ya mesti mikir aja sendiri..
 
 [[<img src=https://www.jekyll.com.cn/img/jekylllayoutconcept.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
 
-```
+```ruby
 {
     "version": "https://jsonfeed.org/version/1",
     "title": "{{ site.title | xml_escape }}",
@@ -68,8 +68,10 @@ Jadi saya apa boleh buat, solusi nya ya mesti mikir aja sendiri..
     ]
 }
 ```
-output
-```
+
+Pada dasarnya kita akan bekerja dengan array seperti tampak dibawah ini. Kita tidak akan banyak bahas tentang bahasanya karena caranya mudah didapat dan Anda bisa simak di ''[[liquid-array|https://shopify.dev/docs/themes/liquid/reference/filters/array-filters]].
+
+```ruby
 {
     "version": "https://jsonfeed.org/version/1",
     "title": "Chetabahana Project - A Way To Win The Market | GitHub Page",
