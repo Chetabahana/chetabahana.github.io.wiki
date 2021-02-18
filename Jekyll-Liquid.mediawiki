@@ -2349,11 +2349,11 @@ Maka serah terima antara ''transcript'' ke ''translasi'' antara sumber dengan ta
 
 ```json
 Loop:
-π(10) = 4
-π(100) = 25
-π(1000) - 29 = 139
-π(10000) - 29th - 29 = 1091
-π(100000) - 109th - 109 = 8884
+Loop(10) => 4
+Loop(100) => 25
+Loop(1000) => 168 - 10th = 168 - 29 = 139
+Loop(10000) =>  - 29th - 10th =  - 109 - 29 = 1091
+Loop(100000) =>  - 109th - 29th = - 599 - 109 = 8884
 
 Node:
 node[168] = tree[168] - tree[168-1]
