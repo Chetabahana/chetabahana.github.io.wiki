@@ -2237,116 +2237,6 @@ Berdasarkan uraian tentang perpindahan layar yang diakibatkan oleh perubahan ara
 
 ===Relevansi===
 
-Jadi (18,19,20) ini ditrigger oleh 176 objek dari '''id: 4''' via ''[[17#Pola|tujuh belas (17)]]'' menjadi ''[[6#Pola|enam (6)]]'' crossing pada distribusi bilangan² prima antara '''17 dan 71'''. Ini yang akan kita eksekusi di ''Situs Web''.
-
-```
-{
-    "version": "https://jsonfeed.org/version/1",
-    "title": "{{ site.title | xml_escape }}",
-    "description": {{ site.description | jsonify }},
-    "home_page_url": "{{ "/" | absolute_url }}",
-    "feed_url": "{{ page.url | absolute_url }}",{% if page.redirect.from %}
-    "redirect_from": "{{ page.redirect.from | absolute_url }}",{% endif %}
-    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
-    "items": [{% comment %} assign the required variables {% endcomment %}{% assign my_size = 0 %}{% assign my_tab = "    " %}{% assign my_path = "" | split: "," %}{% assign atributs = "weight, title, next, content, output, previous, relative_path, id, collection, excerpt, categories, ext, tags, path, url, draft, slug" | split:", " %}{% assign assets = site.assets | sort:0 %}{% comment %} get current size of json {% endcomment %}{% for asset in assets %}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size > my_size %}{% assign my_path = my_path | push:size %}{% assign my_size = size %}{% endif %}{% endfor %}{% comment %} sort the weight of json items {% endcomment %}{% assign assets = site.assets | sort: 'weight' %}{% assign my_paths = "" | split: "," %}{% for my_size in my_path reversed %}{% for asset in assets %}{% unless asset.layout == "assets/section" %}{% assign my_split = asset.path | split: "/" %}{% assign size = my_split | size %}{% if size == my_size %}{% assign my_paths = my_paths | push:asset %}{% endif %}{% endunless %}{% endfor %}{% endfor %}{% comment %} capture the path of json {% endcomment %}{% assign my_captures = "" | split: "," %}{% for my_asset in my_paths %}{% assign my_split = my_asset.path | split: "/" %}{% assign my_path_size = my_split | size %}{% assign my_part = my_split | size | minus:2 %}{% assign my_size = my_split | size | times:2 | minus:2 %}{% assign my_dir = my_split[my_part] | prepend: "/" | append: "/" %}{% assign my_title = my_asset.title | downcase | prepend: my_dir | append: "/" %}{% assign my_index = "" | split: "," %}{% for my_push in my_paths %}{% assign my_num = my_push.path | split: "/" | size | minus:my_path_size %}{% if my_num == 1 and my_push.path contains my_title %}{% assign my_index = my_index | push:forloop.index0 %}{% endif %}{% endfor %}{% capture my_capture %}
-{% include items.json %}{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}}{% endcapture %}{% assign my_captures = my_captures | push:my_capture %}{% endfor %}{% assign my_assets = "" | split: "," %}{% for asset in assets %}{% if asset.layout == "assets/section" %}{% assign my_assets = my_assets | push:asset %}{% endif %}{% endfor %}{% for my_asset in my_assets %}{% assign my_title = my_asset.title | downcase | prepend: "_assets/" | append: "/" %}{% assign my_index = "" | split: "," %}{% for my_path in my_paths %}{% assign my_split = my_path.path | split: "/" | size %}{% if my_split == 3 and my_path.path contains my_title %}{% assign my_index = my_index | push:forloop.index0 %}{% endif %}{% endfor %}{% assign my_size = 2 %} 
-{% include items.json %}{{ my_tab }}{{ my_tab }}}{% unless forloop.last %},{% endunless %}{% endfor %}
-{{ my_tab }}]
-}
-```
-
-```
-{
-    "version": "https://jsonfeed.org/version/1",
-    "title": "Chetabahana Project - A Way To Win The Market | GitHub Page",
-    "description": "Halaman Presentasi dari 'Chetabahana Project' berikut Tutorial Situs GitHub dengan Jeckyll",
-    "home_page_url": "https://chetabahana.github.io/",
-    "feed_url": "https://chetabahana.github.io/01/feed.json",
-    "redirect_from": "https://chetabahana.github.io/01/feed.json",
-    "user_comment": "This feed allows you to read the skema from this site in any feed readers that support JSON-Feed format.",
-    "items": [ 
-        {
-            "weight": 0,
-            "path": "_assets/section/head.md",
-            "items": []
-        }, 
-        {
-            "weight": 1,
-            "path": "_assets/section/header.md",
-            "items": []
-        }, 
-        {
-            "weight": 2,
-            "path": "_assets/section/beranda.md",
-            "items": []
-        }, 
-        {
-            "weight": 3,
-            "path": "_assets/section/abstrak.md",
-            "items": []
-        }, 
-        {
-            "weight": 4,
-            "path": "_assets/section/skema.md",
-            "items": []
-        }, 
-        {
-            "weight": 5,
-            "path": "_assets/section/eksekusi.md",
-            "items": []
-        }, 
-        {
-            "weight": 6,
-            "path": "_assets/section/portfolio.md",
-            "items": []
-        }, 
-        {
-            "weight": 7,
-            "path": "_assets/section/network.md",
-            "items": []
-        }, 
-        {
-            "weight": 8,
-            "path": "_assets/section/publikasi.md",
-            "items": []
-        }, 
-        {
-            "weight": 9,
-            "path": "_assets/section/diskusi.md",
-            "items": []
-        }, 
-        {
-            "weight": 10,
-            "path": "_assets/section/bottom.md",
-            "items": []
-        }
-    ]
-}
-```
-
-; items.json
-
-```
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"weight": {{ my_asset.weight | jsonify }},
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"title": {{ my_asset.title | jsonify }},{% for item in my_asset %}{% unless atributs contains item %} 
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}{{ item | jsonify }}: {{ my_asset[item] | jsonify }},{% endunless %}{% endfor %}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"path": {{ my_asset.path | jsonify }},
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"input": {% assign my_input = "" %}{% for item_hash in site.data.skema %}{% assign item = item_hash[1] %}{% if item.title == my_asset.slug %}{% assign my_input = item.content %}{{ my_input | jsonify }}{% endif %}{% endfor %}{% if my_input == "" %}{% include item.json %}{% assign my_childs_array = my_childs_output | replace: "participant ", "participant," | replace: "--", "-" | replace: ">>", ">" | replace: "->", "," | replace: ": ", "," | replace: "\n", "," | append: "@@@@" | replace: ",@@@@", "" | replace: "@@@@", "" | split: "," %}{{ my_childs_array.first | jsonify }}{% endif %},
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"query": {% if my_asset.layout == "assets/skema" %}{% capture my_query_output %}{% include _assets/skema.json query=my_asset.title %}{% endcapture %}{{ my_query_output | jsonify }}{% else %}{% include item.json %}{{ my_childs_output | jsonify }}{% endif %},
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"result": {% include item.json %}{% assign my_childs_array = my_childs_output | replace: "participant ", "participant," | replace: "--", "-" | replace: ">>", ">" | replace: "->", "," | replace: ": ", "," | replace: "\n", "," | append: "@@@@" | replace: ",@@@@", "" | replace: "@@@@", "" | split: "," %}{{ my_childs_array.last | jsonify | replace: "\n", "" }},
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"output": {% include item.json %}{% assign my_childs_array = my_childs_output | replace: "--", "-" | replace: ">>", ">" | replace: "->", "," | replace: ": ", "," | replace: "\n", "," | append: "@@@@" | replace: ",@@@@", "" | replace: "@@@@", "" | split: "," | pop %}{{ my_childs_array.last | jsonify | replace: "\n", "" }},
-{% assign my_index_size = my_index | size %}{% if my_index_size > 0 %}{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"items": [{% for index in my_index %}{{ my_captures[index] }}{% unless forloop.last %},{% endunless %}{% endfor %}
-{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}]{% else %}{% for i in (1..my_size) %}{{ my_tab }}{% endfor %}{{ my_tab }}"items": []{% endif %}
-
-```
-
-Maka serah terima antara ''transcript'' ke ''translasi'' antara sumber dengan target sudah dalam format matang, target bisa langsung pakai tanpa banyak proses lagi.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/108380252-40c09f80-7239-11eb-9ab8-e267798e14fb.png>|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.js#L45]]
-
-====Mekanisme====
-
 ; include: 
 
 ```json
@@ -2431,6 +2321,12 @@ Sub  | i  |  β  | f
 
 [[https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png]]
 
+Jadi (18,19,20) ini ditrigger oleh 176 objek dari '''id: 4''' via ''[[17#Pola|tujuh belas (17)]]'' menjadi ''[[6#Pola|enam (6)]]'' crossing pada distribusi bilangan² prima antara '''17 dan 71'''. Ini yang akan kita eksekusi di ''Situs Web''.
+Maka serah terima antara ''transcript'' ke ''translasi'' antara sumber dengan target sudah dalam format matang, target bisa langsung pakai tanpa banyak proses lagi.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/108380252-40c09f80-7239-11eb-9ab8-e267798e14fb.png>|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.js#L45]]
+
+====Mekanisme====
 
 ```json
   Sub  | i  |  ii  β  | f   
