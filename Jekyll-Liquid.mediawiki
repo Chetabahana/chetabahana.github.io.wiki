@@ -2343,6 +2343,8 @@ Jadi (18,19,20) ini ditrigger oleh 176 objek dari '''id: 4''' via ''[[17#Pola|tu
 
 Maka serah terima antara ''transcript'' ke ''translasi'' antara sumber dengan target sudah dalam format matang, target bisa langsung pakai tanpa banyak proses lagi.
 
+[[https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png]]
+
 ====Mekanisme====
 
 ; include: 
@@ -2352,8 +2354,8 @@ Loop:
 Loop(10) => 4
 Loop(100) => 25
 Loop(1000) => 168 - 10th = 168 - 29 = 139
-Loop(10000) =>  - 29th - 10th =  - 109 - 29 = 1091
-Loop(100000) =>  - 109th - 29th = - 599 - 109 = 8884
+Loop(10000) => 1229 - 29th - 10th = 1229 - 109 - 29 = 1091
+Loop(100000) => 9592 - 109th - 29th = 9592 - 599 - 109 = 8884
 
 Node:
 node[168] = tree[168] - tree[168-1]
