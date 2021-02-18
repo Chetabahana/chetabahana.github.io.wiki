@@ -2345,20 +2345,22 @@ Maka serah terima antara ''transcript'' ke ''translasi'' antara sumber dengan ta
 
 ====Mekanisme====
 
-item.json
-```
-{% assign my_asset_layout = my_asset.path | split: "/" | pop | join: "/" | append: "/" | append: my_asset.slug | replace: "_", "" | downcase %}{% assign my_layout_path = my_asset_layout | append: "/" %}{% assign my_childs = site.assets | where_exp:"item", "item.layout == my_asset_layout" | where_exp:"item", "item.path contains my_layout_path" %}{% if my_childs.size > 0 %}{% capture my_childs_output %}{% for my_child in my_childs %}{% if page.dir %}{{ my_child.output }}{% else %}{{ my_child.content }}{% endif %}{% endfor %}{% endcapture %}{% else %}{% assign my_childs_output = my_asset.output %}{% endif %}
-```
+; include: 
 
-output
-```
-Primes:
-π(10) = 4 (flowchart)
-π(100) = 25 (sequence)
-π(1000) - 29 = 139 (grammar)
-π(10000) - 29th - 29 = 1091 (channel)
-π(100000) - 109th - 109 = 8884 (route)
-Sum: 4 + 25 + 139 + 1091 + 8884 = 10143 (tree)
+```json
+Loop:
+π(10) = 4
+π(100) = 25
+π(1000) - 29 = 139
+π(10000) - 29th - 29 = 1091
+π(100000) - 109th - 109 = 8884
+
+Node:
+node[168] = tree[168] - tree[168-1]
+tree[168] = 4 + 25 + 139 + 1091 + 8884 = 10143
+
+Form:
+
 ```
 
 [[<img src=https://user-images.githubusercontent.com/36441664/108380252-40c09f80-7239-11eb-9ab8-e267798e14fb.png>|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_layouts/default.js#L45]]
