@@ -46,9 +46,7 @@ Hasil yang diharapkan akan berupa [[Diagram#piramida|piramida data]] dengan form
 Namun karena projek ini di GitHub maka harus dengan menggunakan [[Jekyll/liquid|https://jekyllrb.com/docs/liquid/]]. 
 Itu dua-tiga mingguan saya paranin, nyari cara dan metoda nya kesana kemari akhirnya mentok, ada satu yang mendekati tapi sayangnya pakai [[javascript|https://stackoverflow.com/a/7220510/4058484]]. 
 
-Bikin ''[[pertanyaan online|https://stackoverflow.com/questions/50820724/how-to-get-jekyll-collections-as-json-base-on-weight-using-liquid]]'' pun bahkan sampe 6 (enam) bulan kagak ada satupun yg jawab, mungkin blom ada org berpikiran sampe kesitu.
-
-Jadi saya apa boleh buat, solusi nya ya mesti mikir aja sendiri..
+Bikin ''[[pertanyaan online|https://stackoverflow.com/questions/50820724/how-to-get-jekyll-collections-as-json-base-on-weight-using-liquid]]'' pun bahkan sampe 6 (enam) bulan kagak ada satupun yg jawab, mungkin blom ada org berpikiran sampe kesitu. Jadi saya apa boleh buat, solusi nya ya mesti mikir aja sendiri..
 
 [[<img src=https://www.jekyll.com.cn/img/jekylllayoutconcept.png>|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]
 
@@ -120,8 +118,6 @@ Pada dasarnya kita akan bekerja dengan array seperti tampak dibawah ini. Kita ti
     ]
 }
 ```
-
-Detilnya dibahas ''[[Attribute#branching|terpisah]]'' yang berujung pada konfigurasi ''[[Program]]'' dalam ''[[3#skema|tiga (3)]]'' proses: (1). '''''[[Bagan]]''''' (formasi-329), (2). '''''[[Diagram]]''''' (formasi-289), dan (3). '''''[[Mapping]]''''' (formasi-168).
 
 ===Kelas===
 
