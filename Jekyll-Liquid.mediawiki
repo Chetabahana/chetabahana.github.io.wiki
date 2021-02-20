@@ -121,6 +121,30 @@ Pada dasarnya kita akan bekerja dengan array seperti tampak dibawah ini. Kita ti
 
 ===Kelas===
 
+Jika Anda pakai mobile kemungkinan sulit untuk simak ''[[bagan json|https://chetabahana.github.io/feed.json"]]'' karena layar default tidak bisa diperkecil untuk melihat  ''[[secara grapik|https://graph.facebook.com/19292868552]]''. Karenanya saya salin seperti berikut ini:
+
+```js
+HTTP/1.1 400 Bad Request =>
+x-fb-rlafr => 0
+Content-Type => text/javascript; charset=UTF-8
+facebook-api-version => v3.2
+x-fb-request-id => AJxoLxYxuUBexPwhUqIei17
+Strict-Transport-Security => max-age=15552000; preload
+x-fb-trace-id => G1tfe3Jii/E
+x-fb-rev => 1003337533
+Cache-Control => no-store
+Vary => Accept-Encoding
+Pragma => no-cache
+Access-Control-Allow-Origin => *
+Expires => Sat, 01 Jan 2000 00:00:00 GMT
+WWW-Authenticate => OAuth "Facebook Platform" "invalid_token" "An access token is required to request this resource."
+X-FB-Debug => n7atD7PNEotY3hZHSAbgqbZGgySYzbb6uhGcF7Ni4zNrKLeFMThu7YlPTRMVzpFj6kNqSJfwwFE+vHve0X+o/Q==
+Date => Sat, 20 Feb 2021 18:17:50 GMT
+Alt-Svc => h3-29=":443"; ma=3600,h3-27=":443"; ma=3600
+Connection => close
+Content-Length => 151
+```
+
 Disini kita bisa kelola dan uji perubahan dalam proses pengembangan perangkat lunak dengan banyak repository, seperti ''[[permintaan tarik|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]'', ''[[penyebaran cabang|https://stackoverflow.com/questions/21976330/passing-parameters-to-inclusion-in-liquid-templates]]'', dan ''[[ulasan kode|https://stackoverflow.com/questions/tagged/jekyll]]''.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=500>|http://aosd.net/importance-of-modularity-in-programming/]]  
@@ -2611,8 +2635,6 @@ Permutation:
 Dalam kasus yang kita sedang bahas ini maka hal ini ditandai dengan adanya koneksi antara id: '''56 dan 57''' sekaligus id: '''62 ke 63''' sehingga pola dari semua id akan berfungsi.
 
 [[https://user-images.githubusercontent.com/36441664/107357342-84fac400-6b04-11eb-8200-7c72cef409db.png]]
-
-Jika Anda pakai mobile kemungkinan sulit untuk simak ''[[bagan json|https://chetabahana.github.io/feed.json"]]'' karena layar default tidak bisa diperkecil untuk melihatnya ''[[secara keseluruhan|https://graph.facebook.com/19292868552]]''. Karenanya saya salin seperti berikut ini:
 
 ```json
 {
