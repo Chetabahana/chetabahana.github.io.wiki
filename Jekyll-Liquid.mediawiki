@@ -119,7 +119,25 @@ Pada dasarnya kita akan bekerja dengan array seperti tampak dibawah ini. Kita ti
 }
 ```
 
+Dengannya maka kita dimudahkan untuk mengatur semua repository berdasarkan komposisi angka². Untuk mendapatkan gambarannya berikut ini saya akan uraikan secara garis besar.
+
 ===Kelas===
+
+Disini kita bisa kelola dan uji perubahan dalam proses pengembangan perangkat lunak dengan banyak repository, seperti ''[[permintaan tarik|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]'', ''[[penyebaran cabang|https://stackoverflow.com/questions/21976330/passing-parameters-to-inclusion-in-liquid-templates]]'', dan ''[[ulasan kode|https://stackoverflow.com/questions/tagged/jekyll]]''.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=500>|http://aosd.net/importance-of-modularity-in-programming/]]  
+
+Ini memungkinkan untuk mengotomatiskan praktik pengembangan perangkat lunak Anda dengan ''[[57#Pola|Flowchart]]'' berupa alur kerja mencakup aliran Git dengan [[mengkodifikasinya|https://github.com/git/git]] ke seluruh repositori.
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#faktor]]
+
+Realisasinya bisa bermacam, mulai dari membuat sendiri berupa ''[[package|paket]]'', menyusun sejumlah repository sebagai ''[[sub-modul]]'', sampai menutupi sisanya dengan salin dari ''[[0#Grounds|sumber² lain]]''.  
+
+[[<img src=https://user-images.githubusercontent.com/36441664/71596301-950a4b00-2b71-11ea-9fd2-a053c40103a1.png>|https://stackoverflow.blog/2017/09/06/incredible-growth-python/]]
+
+Dengan module [[Workspace Management|http://docs.notepad-plus-plus.org/index.php/Project_Management#Workspace_management]] dari Notepad++ maka penyusunan file dan folder dapat dihasilkan hirarki berupa ''[[Workspace files|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]'' sampai ke ukuran 10MB dengan cepat dan mudah. 
+
+[[<img src=https://user-images.githubusercontent.com/36441664/106998369-f827d180-67b6-11eb-9abe-e9890834a431.png>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Cygwin#management]]
 
 Jika Anda pakai mobile kemungkinan sulit untuk simak ''[[bagan json|https://chetabahana.github.io/feed.json"]]'' karena layar default tidak bisa diperkecil untuk melihat  ''[[secara grapik|https://graph.facebook.com/19292868552]]''. Karenanya saya salin seperti berikut ini:
 
@@ -144,24 +162,6 @@ Alt-Svc => h3-29=":443"; ma=3600,h3-27=":443"; ma=3600
 Connection => close
 Content-Length => 151
 ```
-
-Disini kita bisa kelola dan uji perubahan dalam proses pengembangan perangkat lunak dengan banyak repository, seperti ''[[permintaan tarik|https://www.jekyll.com.cn/tutorials/convert-site-to-jekyll/#how-layouts-work]]'', ''[[penyebaran cabang|https://stackoverflow.com/questions/21976330/passing-parameters-to-inclusion-in-liquid-templates]]'', dan ''[[ulasan kode|https://stackoverflow.com/questions/tagged/jekyll]]''.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71568015-74e97600-2af6-11ea-8bae-72507d036d3f.png width=500>|http://aosd.net/importance-of-modularity-in-programming/]]  
-
-Ini memungkinkan untuk mengotomatiskan praktik pengembangan perangkat lunak Anda dengan ''[[57#Pola|Flowchart]]'' berupa alur kerja mencakup aliran Git dengan [[mengkodifikasinya|https://github.com/git/git]] ke seluruh repositori.
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71985808-de3b5880-325d-11ea-9604-de20e3846293.png>|https://github.com/chetabahana/chetabahana.github.io/wiki/Flowchart#faktor]]
-
-Realisasinya bisa bermacam, mulai dari membuat sendiri berupa ''[[package|paket]]'', menyusun sejumlah repository sebagai ''[[sub-modul]]'', sampai menutupi sisanya dengan salin dari ''[[0#Grounds|sumber² lain]]''.  
-
-[[<img src=https://user-images.githubusercontent.com/36441664/71596301-950a4b00-2b71-11ea-9fd2-a053c40103a1.png>|https://stackoverflow.blog/2017/09/06/incredible-growth-python/]]
-
-Dengan module [[Workspace Management|http://docs.notepad-plus-plus.org/index.php/Project_Management#Workspace_management]] dari Notepad++ maka penyusunan file dan folder dapat dihasilkan hirarki berupa ''[[Workspace files|https://raw.githubusercontent.com/MarketLeader/Google-Sites-API/master/kelola_atribut/data_terkini/Workspace]]'' sampai ke ukuran 10MB dengan cepat dan mudah. 
-
-[[<img src=https://user-images.githubusercontent.com/36441664/106998369-f827d180-67b6-11eb-9abe-e9890834a431.png>|https://github.com/MarketLeader/Tutorial-Buka-Toko/wiki/Cygwin#management]]
-
-Dengannya maka kita dimudahkan untuk mengatur semua repository berdasarkan komposisi angka². Untuk mendapatkan gambarannya berikut ini saya akan uraikan secara garis besar.
 
 ====Prinsip====
 
