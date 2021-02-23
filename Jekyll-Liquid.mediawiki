@@ -1470,7 +1470,7 @@ Seperti dijelaskan sebelumnya target koneksi disini adalah id: '''56 ke 57''' na
 
 [[<img src=https://user-images.githubusercontent.com/36441664/108795741-a0140c00-75b9-11eb-9d84-ae054b3bb73d.png>|https://jekyllrb.com/docs/configuration/front-matter-defaults/#glob-patterns-in-front-matter-defaults]]
 
-Dengan [[<code>include_relative</code>|https://jekyllrb.com/docs/includes/]] kita dapat lakukan transfer data pada setiap halaman. Sebagai contoh pada [[file skema|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_includes/feeds/section/skema.html#L17]] saya tempatkan object diagram sequence yang berasal dari [[file data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/skema.json#L5]].
+Dengan [[<code>include_relative</code>|https://jekyllrb.com/docs/includes/]] dapat dilakukan transfer data pada setiap halaman. Sebagai contoh pada [[file skema|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_includes/feeds/section/skema.html#L17]] saya tempatkan object diagram sequence yang berasal dari [[file data|https://github.com/chetabahana/chetabahana.github.io/blob/Chetabahana/_data/_feeds/_section/skema.json#L5]].
 
 ```html
 <div class="editor-wrapper">
