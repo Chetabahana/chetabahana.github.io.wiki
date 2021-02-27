@@ -317,13 +317,13 @@ Total modal nya 6+2 tadi yaitu delapan (8) Dinar, sedangkan logo nya dibuat berb
 
 <br>[[Mapping#Validasi|<img src=https://user-images.githubusercontent.com/36441664/86161308-4301ac80-bb37-11ea-82de-5ff977329e53.png width=500>]]
 
-==Integrasi==
-
 Nah seperti itu uraiannya. Panjang kan? Belum lagi ''[[Mapping#Validasi|cara kerja]]'' mereka nanti terapkan formasi 66. Coba kalau dibikin rumus. Seperti apa itu rumusnya supaya nampak ada kaitan tiap² angka. 
 
 Yang jelas jangankan kita sendiri bahkan ilmuwan² yang katanya pintar sekalipun baru soal angka dua (2) saja tidak tahu sampai mana kemampuannya.
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86500053-b108d680-bdb8-11ea-92ac-1e781739da1b.png width=550>|https://github.com/MarketLeader/sizing/wiki]]. 
+
+==Integrasi==
 
 Tapi ada satu hal..<br>
 Sesakti apapun mereka angka² itu, ada yang tidak bisa mereka lakukan:
@@ -333,8 +333,6 @@ Sesakti apapun mereka angka² itu, ada yang tidak bisa mereka lakukan:
 Jadi cara satu²nya adalah mengkaitkan angka² ini.
 
 Pada project ini kita akan coba bahas keistimewaan² ini.<br>Bagaimana caranya? 
-
-===Modulasi===
 
 Kita ambil contoh proses dari angka satu (1) ke tujuh (7). Kita beri simbol prosesnya dengan gabungan kedua angka ini yaitu '''''[[Skema#Implementasi|17 (tujuhbelas)]]'''''.
 
@@ -361,6 +359,33 @@ Mulai ribet kan..
 Maka jika tidak bisa dikait dengan rumus yang cuma bikin persoalan tambah ribet, apa salahnya kita coba dengan cerita novel tadi.. Ya gak.. 
 
 Nah dengan begitu kita kaitkan aja enam (6) ini, nanti di dalam prosesnya terserah angka enam (6) nya, mau ambil penjumlahan apa perkalian kita serahkan aja sama dia. Selesai. 
+
+===Modulasi===
+
+```json
+id: 36
+
+---+-----+-----
+ 1 | 1   |{12}
+---+-----+-----
+ 2 | 13  | 32
+---+-----+-----
+ 3 | 33  |{50}
+---+-----+-----
+ 4 | 51  |{68}
+---+-----+-----
+ 5 | 69  | 70
+---+-----+-----
+ 6 |{71} | 83
+---+-----+-----
+
+Permutation:
+36 = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8
+8th lonely prime = 83
+83 = 71 + 12
+71 = d(8)
+12 = d(3)
+```
 
 ```json
 *  ----------------------+-----+-----+-----+                                    ---
