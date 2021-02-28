@@ -763,7 +763,7 @@ Permutation:
 *  -----+----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
 *   17  |  - |  - | 35 |  - |  - | 65 |  - |  - |  - |  - |  - |  - |  - | -  | 107 |  -  |  - |  - | 
 *       +----+----+----+----+----+----+----+----+----+----+----+----+----+----+-----+-----+----+----+
-*   18  |  - | 30 | 36 |  - |  - |  - |  - |  - |  - |  - |  - |  - | -  | 102|   - |  -  |  - |  - | <- ∑=168
+*   18  |  - | 30 |{36}|  - |  - |  - |  - |  - |  - |  - |  - |  - | -  | 102|   - |  -  |  - |  - | <- ∑=168
 *  =====+====+====+====+====+====+====+====+====+====+====+====+====+====+====+=====+=====+====+====+
 *    1  |  2 |  3 |  4 |  5 |  6 |  7 |  8 |  9 | 10 | 11 | 12 | 13 | 14 | 15 |  16 |  17 | 18 | 19 |
 *               Δ    Δ                                                     Δ
@@ -774,7 +774,7 @@ Permutation:
 * - Reinject number are excatly 102 to 103
 ```
 
-Berikutnya kita bahas bagaimana pola 114 angka ini dalam membentuk formasi ''dobel helix''. 
+Dari tabulasi ini dapat kita lihat peranan signifikan angka 36 yang ada diantara angka 30 dan 102. Berikutnya kita bahas bagaimana pola 114 angka ini dalam membentuk formasi ''dobel helix''. 
 
 ====Implementasi====
 
