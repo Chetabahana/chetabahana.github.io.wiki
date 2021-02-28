@@ -252,7 +252,6 @@ Semakin besar suatu angka akan berangsur semakin sedikit keistimewaanya, demikia
 
 Disitu bisa Anda lihat bahwa angka² diatas 300 selain ''[[1729|https://en.wikipedia.org/wiki/1729_(number)]]'' dan beberapa angka² lain maka mereka itu hampir semuanya hanya kebagian sebagai objek penggembira saja.
 
-===Property===
 Kekayaan angka² ini sulit jika kita ambil dalam bentuk mata uang kita karena nilai nya akan susut terus dari waktu ke waktu. Itu juga berlaku untuk semua mata uang saat ini.
 
 Contoh misal saya bilang 10 juta rupiah bisa jadi beberapa tahun kemudian nilainya susut menjadi seperti 5 juta sekarang, bahkan bisa jadi tinggal 1jt jika terus susut.
@@ -295,7 +294,7 @@ Tigapuluh (30) memang inginnya Satu (1) bikin usaha supaya ada kemajuan biar ana
 
 Anda mungkin heran sejarah anak dia yang orang kaya bisa²nya mau nikah sama Satu (1). Nanti akan saya ceritakan kisahnya yang romantis.
 
-====Antarmuka====
+===Property===
 
 Kongsi ini akan bergerak di bidang konstruksi sesuai keahlian Satu (1) ini yang bisanya sambung² kabel dia dikenal Kontraktor² Gedung dengan metoda jitu nya yang disebut ''[[Metoda 68|https://github.com/MarketLeader/storefront/wiki]]''.
 
@@ -321,7 +320,7 @@ Yang jelas jangankan kita sendiri bahkan ilmuwan² yang katanya pintar sekalipun
 
 [[<img src=https://user-images.githubusercontent.com/36441664/86500053-b108d680-bdb8-11ea-92ac-1e781739da1b.png width=550>|https://github.com/MarketLeader/sizing/wiki]]. 
 
-====Mekanisme====
+====Antarmuka====
 
 Tapi ada satu hal..<br>
 Sesakti apapun mereka angka² itu, ada yang tidak bisa mereka lakukan:
@@ -358,7 +357,7 @@ Maka jika tidak bisa dikait dengan rumus yang cuma bikin persoalan tambah ribet,
 
 Nah dengan begitu kita kaitkan aja enam (6) ini, nanti di dalam prosesnya terserah angka enam (6) nya, mau ambil penjumlahan apa perkalian kita serahkan aja sama dia. Selesai. 
 
-==Integrasi==
+====Mekanisme====
 
 * [[Makna Angka 17|https://www.google.com/search?q=makna+angka+17]]
 
@@ -391,7 +390,7 @@ Nah cerita di atas saya susun berdasarkan proses yang terkahir yaitu yang ke-6 d
 
 Dengan demikian semua ada 114 dan itu unik, artinya tidak dipakai lebih dari sekali. Contohnya Anda bisa ikuti tahap '''''[[Mapping#Penelusuran|7 ke 13]]''''' itu melibatkan tigapuluh enam (36) angka, semuanya unik.
 
-===Modulasi===
+==Integrasi==
 
 Sekarang coba kita balik tampilan ''[[Skema#penampilan|17 (tujuhbelas)]]'' dari operasi satu (1) ke tujuh (7) menjadi satu (1) dibagi dengan tujuh (7)..
 
@@ -431,7 +430,7 @@ Dilain pihak karena ini soal kaitan antara angka² maka tema cerita sama sekali 
 
 Nah cerita versi saya tadi baru beberapa angka saja yang tersentuh yaitu 0, 1, 2, 4, 5, 6, 7, 8, 29, 30, 66, 68, 100, dan 102. Baru 14 angka, relatif sedikit dari ''[[Program#Metode|114 angka dasar]]'' yang akan kita terapkan.
 
-====Operasional====
+===Modulasi===
 
 Skema pemetaan ini akan kita bahas detil kaitannya dengan [[Sistem DNA|https://github.com/chetabahana/chetabahana.github.io/wiki#kelas]] dimana ternyata [[formasi output|https://github.com/chetabahana/chetabahana.github.io/wiki#Realisasi]] ketiga layar '''(1 ke 3)''' dari input di angka '''10''' tadi terwakili oleh formasi '''13 ke 17''' seperti ini:
 
@@ -554,7 +553,7 @@ Karenanya pemetaan ''[[0#Skema|Tabulasi Vektor]]'' dan ''[[1#Skema|Formasi-1729]
 * 29 Faktor pada '''Tabulasi Vektor''' dipetakan via angka 13 sd 29 (17x) lanjut 39 sd 50 (12x)
 * 29 Blok pada '''Formasi-1729''' dipetakan via angka 30 sd 38 (9x), '''17 dan 27''' (2x), 51 sd 68 (18x)
 
-====Pengelolaan====
+====Operasional====
 
 Konfigurasi ini kita mulai dari Skema-12 berdasarkan angka silang '''43''' berupa susunan polarisasi '''12 ke 17''' dan '''17 ke 29''' dalam ''[[4#Pola|empat (4)]]'' kelompok yang masing² diproses dalam ''[[3#Pola|tiga (3)]]'' tahap:
 
@@ -572,7 +571,7 @@ Kekurangan komposisi di dua (2) angka ini ditutup oleh formasi ''dobel helix'' y
 
 Skema inilah yang saya maksud dengan '''[[Home#Metode|111+3]]''' yang diproses via prima kembar ''11 dan 13'' dimana output di angka ''17 dan 29'' merupakan formasi dasar dari projek ini yaitu '''''Formasi-1729'''''.
 
-===Identifikasi===
+====Pengelolaan====
 
 Itu sebabnya kita lebih memilih skema² yang dibuat berdasarkan kondisi yang terjadi secara alamiah bukan diatur (by design) contoh seperti ''[[Publishing#Identifikasi|chart astrologi]]'' yang sudah kita bahas.
 
@@ -648,7 +647,7 @@ layer| 1st |   2nd (Route)   |           3rd (Channel)           |∑(2,3)
 
 Dengan demikian yang menjadi fokus mensimulasi skema dengan cara mengatur ''[[Skema#Implementasi|komposisi objek]]'' dari situ kita gunakan sifat²nya sehingga otomatis akhirnya tak perlu rumus² lagi.
 
-====Penampilan====
+===Identifikasi===
 
 ```json
 id: 36
@@ -716,6 +715,8 @@ Permutation:
 ```
 
 [[18#Skema|<img width=700 src=https://user-images.githubusercontent.com/36441664/105412087-d0892300-5c66-11eb-9c3e-19d8652b478c.png>]]
+
+====Penampilan====
 
 [[https://user-images.githubusercontent.com/36441664/105903095-0e64bd80-6052-11eb-83ed-10190be497c5.png]]
 
