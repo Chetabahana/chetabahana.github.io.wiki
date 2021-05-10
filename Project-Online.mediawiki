@@ -126,6 +126,15 @@ Hubungan 43 dengan tujuh (7) adalah via akar digitalnya yaitu 4+3, sedangkan den
 
 ====Perangkat====
 
+```dos
+chkdsk /f /r
+icacls c:\windows\winsxs
+sfc /scannow
+net start vss
+rstrui /offline:C:\Windows=active
+bcdedit /set current bootstatuspolicy ignoreallfailures
+```
+
 [[<img src=https://user-images.githubusercontent.com/36441664/117559738-10f39c00-b0b2-11eb-832a-4635e49d1ee2.jpg>|https://www.troubleshootingcentral.com/fix-windows-resource-protection-could-not-perform-the-requested-operation-sfc-scannow-error-message/]]
 
 ==Layanan==
