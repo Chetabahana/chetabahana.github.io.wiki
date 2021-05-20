@@ -143,6 +143,20 @@ bcdedit /set current bootstatuspolicy ignoreallfailures
 
 [[<img src=https://user-images.githubusercontent.com/36441664/118561197-de722f00-b794-11eb-84bd-e777aeba59cc.png>|https://wincdemu.sysprogs.org/tutorials/create/]]
 
+Sebelum Anda memulai perangkat yang dipilih untuk mengembangkan project maka perlu kita pertimbangkan hal penting dalam mencadangkan operasi sistem.
+
+Hal ini dikarenakan kita akan banyak melalukan setting dalam pengoperasian sehingga kesalahan opetasi dapat mengakibatkan sistem utama mengalami kerusakan.
+
+Setelah melalui pertimbangan terhadap perbagai algoritma pencadangan yang ditawari baik oleh provider maupun dari Microsoft sendiri maka saya sarankan cara backup menyerupai operasi dengan git seperti betikut ini:
+
+* Pisahkan antara Windows dengan file project menggunakan partisi dalam perangkat drive yang sama atau betbeda. Misalkan Sistem Windows ada di drive C: kemudian file project ambil volume drive abjad besar misalkan P:
+
+* Setel Windows dengan file Project yang dioperasikan via dengan GitHub Dekstop. Setelah semua klir maka kita lakukan clone di perangkat drive yang berbeda dengan menggunakan Software cloning yang mumpuni.
+
+* Uji cloning Anda dengan memeriksa sistem operasinya persis seperti sumbernya. Setelah itu Anda kembali bekerja ke drive semula. Begitu ada petkembangam yang signifikan maka Anda clone kembali namun jika yang timbul adalah masalah maka Anda clone balik dari drive tadi.
+
+Dengan sistem ini maka resiko kerusakan baik pada sistrm opetasi maupun file project dapat kita perkecil seminim mungkin.
+
 ==Layanan==
 
 Selanjutnya setiap objek dari proses dari konfigurasi [[(17,29,68)|https://github.com/chetabahana/chetabahana.github.io/wiki#Orientasi]]. Komposisi dari integrasi ini dilakukan via angka '''7 dan 9''' seperti berikut ini:
