@@ -149,7 +149,7 @@ Hal ini dikarenakan kita akan banyak melalukan setting dalam pengoperasian sehin
 
 Setelah melalui pertimbangan terhadap perbagai algoritma pencadangan yang ditawari baik oleh provider maupun dari Microsoft sendiri maka saya sarankan cara backup menyerupai operasi dengan git seperti betikut ini:
 
-* Pisahkan antara Windows dengan file project menggunakan partisi dalam perangkat drive yang sama atau betbeda. Misalkan Sistem Windows ada di drive C: kemudian file project ambil volume drive abjad besar misalkan P:
+* Pisahkan antara Windows dengan file project menggunakan partisi dalam perangkat drive yang sama atau betbeda. Misalkan Sistem Windows ada di drive C: kemudian file project ambil volume drive dengan besar misalkan P:
 
 * Setel Windows dengan file Project yang dioperasikan via dengan GitHub Dekstop. Setelah semua klir maka kita lakukan clone drive C: tadi di perangkat drive yang berbeda dengan menggunakan Software cloning yang mumpuni.
 
