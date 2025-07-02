@@ -151,9 +151,9 @@ class fibbo(IStrategy):
     stoploss = -0.1
     minimal_roi = {
         "0": 0.298,
-        "115": 0.144,
-        "280": 0.055,
-        "507": 0
+        "8": 0.144,
+        "19": 0.055,
+        "34": 0
     }
 
     macd_profiles = {
@@ -236,19 +236,26 @@ class fibbo(IStrategy):
     def protections(self):
         prot = []
 
+        cooldown_candles = self.cooldown_lookback.value  # Already in candles
+        stop_duration_candles = self.stop_duration.value
+
+        # Extract timeframe in minutes from string like "15m", "1m", etc.
+        tf_minutes = int(self.timeframe.replace("m", ""))
+        lookback_24h = int((24 * 60) / tf_minutes)  # Number of candles in 24h for given timeframe
+
         # Cooldown period to prevent over-trading
         prot.append({
             "method": "CooldownPeriod",
-            "stop_duration_candles": self.cooldown_lookback.value
+            "stop_duration_candles": cooldown_candles
         })
 
         # Stoploss guard to limit losses
         if self.use_stop_protection.value:
             prot.append({
                 "method": "StoplossGuard",
-                "lookback_period_candles": 48,  # 24 hours * 4 quarters per hour (15min candles)
+                "lookback_period_candles": lookback_24h,
                 "trade_limit": self.trade_limit.value,
-                "stop_duration_candles": self.stop_duration.value,
+                "stop_duration_candles": stop_duration_candles,
                 "only_per_pair": False
             })
 
@@ -256,20 +263,20 @@ class fibbo(IStrategy):
         if self.use_max_drawdown_protection.value:
             prot.append({
                 "method": "MaxDrawdown",
-                "lookback_period_candles": 48,  # 24 hours * 4 quarters per hour (15min candles)
+                "lookback_period_candles": lookback_24h,
                 "trade_limit": self.max_drawdown_trade_limit.value,
                 "max_allowed_drawdown": 0.2,  # 20% drawdown
-                "stop_duration_candles": self.stop_duration.value,
+                "stop_duration_candles": stop_duration_candles,
                 "only_per_pair": False
             })
 
+        # Low profit protection
         if self.use_low_profit.value:
-            # Low profit pairs protection
             prot.append({
                 "method": "LowProfitPairs",
-                "lookback_period_candles": 48,
+                "lookback_period_candles": lookback_24h,
                 "trade_limit": self.low_profit_trade_limit.value,
-                "stop_duration": self.stop_duration.value,
+                "stop_duration": stop_duration_candles,
                 "required_profit": 0.02,
                 "only_per_pair": False,
             })
