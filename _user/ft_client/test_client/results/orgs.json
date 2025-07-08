@@ -201,13 +201,6 @@
           "default": "0.618",
           "optimize": true
         },
-        "buy_rsi": {
-          "type": "IntParameter",
-          "low": 0,
-          "high": 90,
-          "default": 45,
-          "optimize": true
-        },
         "buy_slow_ema": {
           "type": "CategoricalParameter",
           "choices": [
@@ -248,6 +241,13 @@
           "optimize": true
         },
         "smoothK": {
+          "type": "IntParameter",
+          "low": 0,
+          "high": 4,
+          "default": 2,
+          "optimize": true
+        },
+        "buy_rsi": {
           "type": "IntParameter",
           "low": 0,
           "high": 4,
