@@ -171,15 +171,12 @@
         }
       },
       "buy": {
-        "buy_fast_dema": {
+        "buy_additional_indicator": {
           "type": "CategoricalParameter",
           "choices": [
-            "5",
-            "8",
-            "13",
-            "21"
+            "NONE"
           ],
-          "default": "13",
+          "default": "FIBBO, STOCHRSI",
           "optimize": true
         },
         "buy_fib_level": {
@@ -242,16 +239,19 @@
         "smoothK": {
           "type": "IntParameter",
           "low": 0,
-          "high": 4,
-          "default": 2,
+          "high": 2,
+          "default": 1,
           "optimize": true
         },
-        "buy_additional_indicator": {
+        "buy_fast_dema": {
           "type": "CategoricalParameter",
           "choices": [
-            "NONE"
+            "5",
+            "8",
+            "13",
+            "21"
           ],
-          "default": "FIBBO, STOCHRSI",
+          "default": "8",
           "optimize": true
         }
       },
