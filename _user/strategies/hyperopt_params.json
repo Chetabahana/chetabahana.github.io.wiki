@@ -325,7 +325,7 @@
             "choices": [
               "NONE"
             ],
-            "default": "FIBBO, STOCHRSI",
+            "default": "NONE",
             "optimize": true
           },
           "buy_fast_dema": {
@@ -385,8 +385,8 @@
           "period": {
             "type": "IntParameter",
             "low": 0,
-            "high": 24,
-            "default": 12,
+            "high": 28,
+            "default": 14,
             "optimize": true
           },
           "smoothD": {
@@ -399,8 +399,8 @@
           "smoothK": {
             "type": "IntParameter",
             "low": 0,
-            "high": 2,
-            "default": 1,
+            "high": 4,
+            "default": 2,
             "optimize": true
           }
         },
