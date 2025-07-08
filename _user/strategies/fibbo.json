@@ -1,6 +1,12 @@
 {
   "strategy_name": "fibbo",
   "params": {
+    "roi": {
+      "0": 0.38,
+      "73": 0.121,
+      "221": 0.048,
+      "559": 0
+    },
     "stoploss": {
       "stoploss": -0.136
     },
@@ -14,16 +20,16 @@
       "max_open_trades": 100
     },
     "buy": {
-      "buy_additional_indicator": "NONE",
-      "buy_fast_dema": "13",
-      "buy_fib_level": "0.618",
-      "buy_rsi": 45,
-      "buy_slow_ema": "34",
-      "buy_stoch_osc": 29,
-      "buy_swing_period": 50,
+      "buy_additional_indicator": "STOCHRSI, TTM",
+      "buy_fast_dema": "21",
+      "buy_fib_level": "0.382",
+      "buy_rsi": 39,
+      "buy_slow_ema": "55",
+      "buy_stoch_osc": 50,
+      "buy_swing_period": 75,
       "period": 14,
-      "smoothD": 3,
-      "smoothK": 2
+      "smoothD": 1,
+      "smoothK": 1
     },
     "sell": {
       "sell_additional_indicator": "NONE",
@@ -42,14 +48,8 @@
       "use_low_profit": true,
       "use_max_drawdown_protection": false,
       "use_stop_protection": true
-    },
-    "roi": {
-      "0": 0.38,
-      "73": 0.121,
-      "221": 0.048,
-      "559": 0
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-07-07 02:20:03.207625+00:00"
+  "export_time": "2025-07-08 02:54:08.697895+00:00"
 }
