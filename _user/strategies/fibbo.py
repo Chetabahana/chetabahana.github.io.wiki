@@ -151,9 +151,9 @@ class fibbo(IStrategy):
     stoploss = -0.1
     minimal_roi = {
         "0": 0.298,
-        "8": 0.144,
-        "9": 0.055,
-        "34": 0
+        "115": 0.144,
+        "280": 0.055,
+        "507": 0
     }
 
     macd_profiles = {
@@ -212,6 +212,7 @@ class fibbo(IStrategy):
 
         # Override settings ONLY during hyperopt
         if config.get('runmode') == 'hyperopt':
+            self.protections = []
             self.trailing_stop = True
             self.use_exit_signal = False
             self.use_custom_stoploss = False

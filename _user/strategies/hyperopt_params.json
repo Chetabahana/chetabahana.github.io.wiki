@@ -228,8 +228,8 @@
         "roi": {
           "roi_t1": {
             "type": "IntParameter",
-            "low": 1,
-            "high": 40,
+            "low": 0,
+            "high": 600,
             "default": 507,
             "optimize": false
           },
@@ -243,8 +243,8 @@
           },
           "roi_t2": {
             "type": "IntParameter",
-            "low": 1,
-            "high": 40,
+            "low": 0,
+            "high": 600,
             "default": 280,
             "optimize": false
           },
@@ -258,8 +258,8 @@
           },
           "roi_t3": {
             "type": "IntParameter",
-            "low": 1,
-            "high": 40,
+            "low": 0,
+            "high": 600,
             "default": 115,
             "optimize": false
           },
@@ -320,6 +320,14 @@
           }
         },
         "buy": {
+          "buy_additional_indicator": {
+            "type": "CategoricalParameter",
+            "choices": [
+              "NONE"
+            ],
+            "default": "NONE",
+            "optimize": true
+          },
           "buy_fast_dema": {
             "type": "CategoricalParameter",
             "choices": [
@@ -345,8 +353,8 @@
           "buy_rsi": {
             "type": "IntParameter",
             "low": 0,
-            "high": 4,
-            "default": 2,
+            "high": 90,
+            "default": 45,
             "optimize": true
           },
           "buy_slow_ema": {
@@ -393,14 +401,6 @@
             "low": 0,
             "high": 4,
             "default": 2,
-            "optimize": true
-          },
-          "buy_additional_indicator": {
-            "type": "CategoricalParameter",
-            "choices": [
-              "NONE"
-            ],
-            "default": "STOCHRSI",
             "optimize": true
           }
         },
