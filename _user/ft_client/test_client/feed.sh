@@ -96,7 +96,7 @@ hyperopt() {
        "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/matrix.yml/dispatches"
     done
 
-    [[ "$GITHUB_JOB" == "lexering" ]] && epochs=$((epochs * 10))
+    [[ "$GITHUB_JOB" == "lexering" ]] && epochs=$((epochs * 100))
     spaces=$(echo "$pipeline" | jq -r '.spaces | join(" ")')  # Space-separated
 
     # Disable protections if 'all' or 'protection' is in the spaces
@@ -112,7 +112,7 @@ hyperopt() {
     freqtrade hyperopt --timerange ${start_date}-${end_date} --epochs ${epochs} -j 4 \
       --spaces ${spaces} --ignore-missing-spaces --hyperopt-loss ${loss} \
       ${enable_protections} --analyze-per-epoch --random-state ${id} \
-      --fee=$FEE --logfile /dev/null --print-json #> /dev/null 2>&1
+      --fee=$FEE --logfile /dev/null > /dev/null 2>&1 #--print-json
     freqtrade hyperopt-list
 
     echo -e "\n$hr\nRERUN BACKTEST\n$hr"
