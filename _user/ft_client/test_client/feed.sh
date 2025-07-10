@@ -44,6 +44,9 @@ export PATH="venv/bin:$PATH"
 
 hyperopt() {
 
+  # Extract clean list of hyperoptloss classes
+  hyperopts=$(printf '%s\n' "$(freqtrade list-hyperoptloss --one-column)" | jq -R . | jq -s .)
+  
   # Load JSON and filter by given ID
   jq -c --argjson ids "[$(echo "$*" | sed 's/ /,/g')]" '.pipelines[] | select(.id as $id | $ids | index($id))' $HYPERFILE | while read -r pipeline; do
     end_date=$(date +"%Y%m%d")
@@ -74,29 +77,27 @@ hyperopt() {
         -H "Authorization: token $GH_TOKEN" \
         -H "Accept: application/vnd.github.v3+json" \
         -d "$(jq -n \
-          --arg ref "$DEFAULT_BRANCH" \
-          --argjson params "$params" \
+          --argjson hyperopts "$hyperopts" \
           --arg runId "$GITHUB_RUN_ID" \
+          --arg ref "$DEFAULT_BRANCH" \
           --arg score "$SCORE" \
           --arg epochs "$epochs" \
           --arg space "$space" \
-          --arg loss "$loss" \
           '{ref: $ref, inputs: {
            matrix_json: (
              {
-               loss: $loss,
                space: $space,
                score: $score,
                run_id: $runId,
                epochs: $epochs,
-               params: $params
+               hyperopts: $hyperopts
              } | @json
            )
          }}')" \
        "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/matrix.yml/dispatches"
     done
 
-    [[ "$GITHUB_JOB" == "lexering" ]] && epochs=$((epochs * 100))
+    [[ "$GITHUB_JOB" == "lexering" ]] && epochs=$((epochs * 10))
     spaces=$(echo "$pipeline" | jq -r '.spaces | join(" ")')  # Space-separated
 
     # Disable protections if 'all' or 'protection' is in the spaces
@@ -109,10 +110,10 @@ hyperopt() {
     fi
 
     echo -e "\n$hr\nID: $id 👉 Running $loss\nSpaces: $spaces | Days: $days | Epochs: $epochs | Protection: $prot\n$hr"
-    freqtrade hyperopt --timerange ${start_date}-${end_date} --epochs ${epochs} -j 4 \
-      --spaces ${spaces} --ignore-missing-spaces --hyperopt-loss ${loss} \
+    freqtrade hyperopt --timerange ${start_date}-${end_date} --hyperopt-loss ${HYPEROPT:loss} -j 4 \
+      --spaces ${spaces} --ignore-missing-spaces --epochs ${epochs} --fee=$FEE \
       ${enable_protections} --analyze-per-epoch --random-state ${id} \
-      --fee=$FEE --logfile /dev/null > /dev/null 2>&1 #--print-json
+      --logfile /dev/null > /dev/null 2>&1 #--print-json
     freqtrade hyperopt-list
 
     echo -e "\n$hr\nRERUN BACKTEST\n$hr"
@@ -143,6 +144,7 @@ hyperopt() {
 }
 
 calculate_score() {
+
   sleep 5
   local dir="user_data/backtest_results"
   local latest_zip=$(ls -t "$dir/backtest-result-"*.zip 2>/dev/null | head -n 1)
@@ -275,7 +277,7 @@ else
   echo -e "\n$hr\nRUN HYPEROPT\n$hr"
   #Ref: https://www.freqtrade.io/en/stable/hyperopt
   freqtrade hyperopt --help
-  freqtrade list-hyperoptloss && hyperopt $ID
+  hyperopt $ID
 
   #echo -e "\n$hr\nANALYSIS\n$hr"
   #freqtrade backtesting-analysis --help
