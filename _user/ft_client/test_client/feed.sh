@@ -16,17 +16,17 @@ HYPERFILE=user_data/config_examples/config_hyperopt.example.json
 HYPERPY=venv/lib/python3.11/site-packages/freqtrade/optimize/hyperopt_tools.py
 
 # Define the backtesting duration (in days)
-BACKTESTING_DURATION=2  # Adjust as per your strategy
+BACKTESTING_DURATION=1  # In months. Adjust as per your strategy
 
 # Today's date in the required format (YYYYMMDD)
 TODAY=$(date -u +%Y%m%d)
 YESTERDAY=$(date -u -d "yesterday" +%Y%m%d)
 
 # 30 days ago in the required format
-EARLIEST_DATE=$(date -u -d "13 days ago" +%Y%m%d)
+EARLIEST_DATE=$(date -u -d "3 months ago" +%Y%m%d)
 
 # Backtesting start date in the required format (earliest_date + sliding window)
-BACKTESTING_START=$(date -u -d "$EARLIEST_DATE + $BACKTESTING_DURATION days" +%Y%m%d)
+BACKTESTING_START=$(date -u -d "$EARLIEST_DATE + $BACKTESTING_DURATION months" +%Y%m%d)
 
 # Time range for downloading data
 TD="$EARLIEST_DATE-$TODAY"
@@ -59,20 +59,6 @@ hyperopt() {
 
     # dispatch only for main workflow 
     if [[ "$GITHUB_JOB" == "lexering" ]]; then
-      spaces=$(echo "$pipeline" | jq -r '.spaces[]')  # One space per line
-    fi
-
-    # empty spaces if unset
-    for space in ${spaces:-}; do
-      # Extract params as raw JSON
-      #params=$(jq -c --arg key "$space" '.span[$key]' "$HYPEROPT_PARAM")
-      params=$(jq -r --arg key "$space" '.. | objects | select(has("span")) | .span[$key] | keys' "$HYPEROPT_PARAM")
-  
-      if [[ "$params" == "null" ]]; then
-        echo "Warning: No params found for space '$space'"
-        continue
-      fi
-
       curl -s -X POST \
         -H "Authorization: token $GH_TOKEN" \
         -H "Accept: application/vnd.github.v3+json" \
@@ -82,11 +68,9 @@ hyperopt() {
           --arg ref "$DEFAULT_BRANCH" \
           --arg score "$SCORE" \
           --arg epochs "$epochs" \
-          --arg space "$space" \
           '{ref: $ref, inputs: {
            matrix_json: (
              {
-               space: $space,
                score: $score,
                run_id: $runId,
                epochs: $epochs,
@@ -95,12 +79,12 @@ hyperopt() {
            )
          }}')" \
        "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/matrix.yml/dispatches"
-    done
-
-    [[ "$GITHUB_JOB" == "lexering" ]] && epochs=$((epochs * 3))
-    spaces=$(echo "$pipeline" | jq -r '.spaces | join(" ")')  # Space-separated
+      gh variable list | grep -q "HYPEROPT" && HYPEROPT=$(gh variable get HYPEROPT)
+      epochs=$((epochs * 2))
+    fi
 
     # Disable protections if 'all' or 'protection' is in the spaces
+    spaces=$(echo "$pipeline" | jq -r '.spaces | join(" ")')  # Space-separated
     if [[ "$spaces" =~ (^|[[:space:]])(all|protection)($|[[:space:]]) ]]; then
         enable_protections=""
         prot="disable"
@@ -109,7 +93,7 @@ hyperopt() {
         prot="enable"
     fi
 
-    echo -e "\n$hr\nID: $id 👉 Running ${HYPEROPT:-$loss}\nSpaces: $spaces | Days: $days | Epochs: $epochs | Protection: $prot\n$hr"
+    echo -e "\n$hr\nID: $id 👉 Running ${HYPEROPT:-$loss} | Days: $days\nSpaces: $spaces | Epochs: $epochs | Protection: $prot\n$hr"
     freqtrade hyperopt --timerange ${start_date}-${end_date} --hyperopt-loss ${HYPEROPT:-$loss} -j 4 \
       --spaces ${spaces} --ignore-missing-spaces --epochs ${epochs} --fee=$FEE \
       ${enable_protections} --analyze-per-epoch --random-state ${id} \
@@ -123,7 +107,6 @@ hyperopt() {
   
     calculate_score
     NEW_SCORE=$SCORE
-    echo "NEW SCORE: $NEW_SCORE"
     OLD_SCORE=$(gh variable get SCORE)
 
     if (( $(echo "$NEW_SCORE > $OLD_SCORE" | bc -l) )); then
@@ -141,6 +124,7 @@ hyperopt() {
       fi
     fi
   done
+
 }
 
 calculate_score() {
@@ -160,9 +144,9 @@ calculate_score() {
     return 1
   fi
 
-  local json_data=$(jq ".strategy_comparison[] | select(.key==\"fibbo\")" "$json_file")
+  local json_data=$(jq ".strategy_comparison[] | select(.key==\"Fibbo\")" "$json_file")
   if [[ -z "$json_data" ]]; then
-    echo "No data found for key: fibbo"
+    echo "No data found for key: Fibbo"
     return 1
   else
     echo "$json_data" | jq .
@@ -174,58 +158,108 @@ calculate_score() {
   local profit_total_pct=$(echo "$json_data" | jq -r '.profit_total_pct')
   local max_drawdown_account=$(echo "$json_data" | jq -r '.max_drawdown_account')
   local trades=$(echo "$json_data" | jq -r '.trades')
+  local cagr=$(echo "$json_data" | jq -r '.cagr')
+  local expectancy=$(echo "$json_data" | jq -r '.expectancy')
+  local sharpe=$(echo "$json_data" | jq -r '.sharpe')
+  local sortino=$(echo "$json_data" | jq -r '.sortino')
 
-  # Sanity check
   if [[ -z "$winrate" || -z "$profit_mean_pct" || -z "$profit_total_pct" || -z "$max_drawdown_account" || -z "$trades" ]]; then
     echo "Missing one or more required values."
     return 1
   fi
 
-  # 🧱 Zero-trade guard
-  if (( $(echo "$trades == 0" | bc -l) )); then
-    echo "SCORE: 0.00"
+  if (( $(echo "$trades == 0" | bc -l) || $(echo "$profit_total_pct == 0" | bc -l) )); then
     SCORE=0.00
     return
   fi
 
-  # Cap mean profit at 0.25 to prevent distortion
-  if (( $(echo "$profit_mean_pct > 0.25" | bc -l) )); then
-    profit_mean_pct=0.25
-  fi
+  [[ $(echo "$profit_mean_pct > 0.25" | bc -l) -eq 1 ]] && profit_mean_pct=0.25
+  [[ $(echo "$cagr > 1.0" | bc -l) -eq 1 ]] && cagr=1.0
+  [[ $(echo "$expectancy > 1.0" | bc -l) -eq 1 ]] && expectancy=1.0
+  [[ $(echo "$profit_total_pct > 200" | bc -l) -eq 1 ]] && profit_total_pct=200
 
-  # Winrate score: max 25
+  [[ $(echo "$profit_mean_pct < 0" | bc -l) -eq 1 ]] && profit_mean_pct=0
+  [[ $(echo "$profit_total_pct < 0" | bc -l) -eq 1 ]] && profit_total_pct=0
+  [[ $(echo "$cagr < 0" | bc -l) -eq 1 ]] && cagr=0
+  [[ $(echo "$expectancy < 0" | bc -l) -eq 1 ]] && expectancy=0
+
   local winrate_score=$(echo "$winrate * 25" | bc -l)
+  local profit_mean_score=$(echo "$profit_mean_pct * 100" | bc -l)
+  local profit_total_score=$(echo "$profit_total_pct * 0.1" | bc -l)
+  local cagr_score=$(echo "$cagr * 10" | bc -l)
+  local expectancy_score=$(echo "$expectancy * 5" | bc -l)
 
-  # Mean profit per trade score: max 25
-  local profit_per_trade_score=$(echo "$profit_mean_pct * 100" | bc -l)
-  if (( $(echo "$profit_per_trade_score > 25" | bc -l) )); then
-    profit_per_trade_score=25
-  fi
-
-  # Total profit score: scaled
-  local profit_total_score=$(echo "$profit_total_pct / 2" | bc -l)
-
-  # Max drawdown score — inversely scaled (lower drawdown = better)
-  local drawdown_ratio_score
+  local drawdown_score
   if (( $(echo "$max_drawdown_account == 0" | bc -l) )); then
-    # Instead of full score, give partial reward only
-    drawdown_ratio_score=5
+    drawdown_score=10
+  elif (( $(echo "$max_drawdown_account < 5" | bc -l) )); then
+    drawdown_score=7
+  elif (( $(echo "$max_drawdown_account < 10" | bc -l) )); then
+    drawdown_score=5
+  elif (( $(echo "$max_drawdown_account < 20" | bc -l) )); then
+    drawdown_score=2
   else
-    drawdown_ratio_score=$(echo "$profit_total_pct / ($max_drawdown_account * 100)" | bc -l)
-    if (( $(echo "$drawdown_ratio_score > 20" | bc -l) )); then
-      drawdown_ratio_score=20
-    fi
+    drawdown_score=0
   fi
 
-  # Trade count score: only reward high activity
-  local trade_count_score=0
+  local trade_score=0
   if (( $(echo "$trades > 2000" | bc -l) )); then
-    trade_count_score=5
+    trade_score=5
   fi
 
-  # Total score
-  SCORE=$(echo "$winrate_score + $profit_per_trade_score + $profit_total_score + $drawdown_ratio_score + $trade_count_score" | bc -l)
+  local bonus=0
+  if (( $(echo "$sharpe > 1.0" | bc -l) )); then
+    bonus=$(echo "$bonus + 2" | bc)
+  fi
+  if (( $(echo "$sortino > 1.0" | bc -l) )); then
+    bonus=$(echo "$bonus + 2" | bc)
+  fi
+  if (( $(echo "$sortino < 0" | bc -l) )); then
+    bonus=$(echo "$bonus - 3" | bc)
+  fi
+
+  SCORE=$(echo "$winrate_score + $profit_mean_score + $profit_total_score + $cagr_score + $expectancy_score + $drawdown_score + $trade_score + $bonus" | bc -l)
+
+  # 🔻 Apply penalties for low trade count
+  if (( $(echo "$trades < 3" | bc -l) )); then
+    SCORE=0
+  elif (( $(echo "$trades < 10" | bc -l) )); then
+    SCORE=$(echo "$SCORE * 0.25" | bc -l)
+  elif (( $(echo "$trades < 20" | bc -l) )); then
+    SCORE=$(echo "$SCORE * 0.5" | bc -l)
+  elif (( $(echo "$trades < 30" | bc -l) )); then
+    SCORE=$(echo "$SCORE * 0.75" | bc -l)
+  fi
+
   SCORE=$(printf "%.2f" "$SCORE")
+
+  echo ""
+  echo "📈 Strategy Summary for 'Fibbo'"
+  echo "---------------------------------"
+  echo "🧮 SCORE: $SCORE"
+  echo "💰 Total Profit: $profit_total_pct%"
+  echo "📊 Winrate: $winrate"
+  echo "🔁 Trades: $trades"
+  echo "📉 Max Drawdown: $max_drawdown_account%"
+  echo "📈 CAGR: $cagr"
+  echo "📦 Expectancy: $expectancy"
+  echo "📌 Sharpe: $sharpe"
+  echo "📌 Sortino: $sortino"
+
+  echo ""
+  echo "🔍 Behavior Profile:"
+  if (( $(echo "$profit_total_pct > 100" | bc -l) && $(echo "$trades > 1000" | bc -l) )); then
+    echo "✅ High-profit and active trading strategy"
+  elif (( $(echo "$profit_total_pct > 100" | bc -l) )); then
+    echo "⚖️ High-profit but with fewer trades – consider increasing volume"
+  elif (( $(echo "$profit_total_pct < 20" | bc -l) && $(echo "$trades > 1000" | bc -l) )); then
+    echo "⚠️ Active trading but low profitability – review signal precision"
+  elif (( $(echo "$max_drawdown_account > 20" | bc -l) )); then
+    echo "🛑 Risky strategy with high drawdown – requires protection tuning"
+  else
+    echo "📌 Balanced strategy – decent trade-off between risk and return"
+  fi
+
 }
 
 if [[ "$1" == "listing" ]]; then
@@ -233,6 +267,10 @@ if [[ "$1" == "listing" ]]; then
   echo -e "\n$hr\nLIST EXCHANGES\n$hr"
   freqtrade list-exchanges --help
   freqtrade list-exchanges
+
+  echo -e "\n$hr\nLIST MARKETS\n$hr"
+  freqtrade list-markets --help
+  freqtrade list-markets
 
   #freqtrade show-trades
   #freqtrade convert-db 
@@ -246,8 +284,10 @@ if [[ "$1" == "listing" ]]; then
 else
 #elif [[ "${RERUN_RUNNER}" != "true" ]]; then
 
-  echo -e "\n$hr\nTEST CCXT\n$hr"
-  python user_data/ft_client/test_client/test_client.py
+  if [[ "$GITHUB_JOB" == "lexering" ]]; then
+    echo -e "\n$hr\nTEST CCXT\n$hr"
+    python user_data/ft_client/test_client/test_client.py
+  fi
 
   echo -e "\n$hr\nSTRATEGIES\n$hr"
   freqtrade list-strategies --help
@@ -283,12 +323,12 @@ else
   fi
   
   OLD_SCORE=$SCORE
-  echo "SCORE: $OLD_SCORE"
-  if [[ "$OLD_SCORE" != "100" ]]; then
-    gh variable set SCORE --body "${SCORE}"
-  else
-    [[ "$GITHUB_JOB" == "lexering" ]] && gh workflow run "main.yml"
-    exit 1
+  if [[ "$GITHUB_JOB" == "lexering" ]]; then
+    if [[ "$OLD_SCORE" == "100" ]]; then
+      gh workflow run "main.yml"
+    else
+      gh variable set SCORE --body "${SCORE}"
+    fi
   fi
 
   echo -e "\n$hr\nRUN HYPEROPT\n$hr"
