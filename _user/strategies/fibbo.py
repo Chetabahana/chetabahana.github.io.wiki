@@ -5,7 +5,6 @@
 import numpy as np  # noqa
 import pandas as pd  # noqa
 from pandas import DataFrame
-from utils.indodax_patch import *
 from typing import Optional, Union
 
 from freqtrade.strategy import (
@@ -34,6 +33,7 @@ import talib.abstract as ta
 import pandas_ta as pd_ta
 import freqtrade.vendor.qtpylib.indicators as qtpylib
 from itertools import permutations
+from utils.indodax_patch import *
 
 
 # Define indicator sets (could also come from the JSON if needed)
@@ -156,8 +156,8 @@ class Fibbo(IStrategy):
     can_short: bool = False
 
     # Optimal timeframe for the strategy.
-    timeframe = "1m"
-    informative_timeframe = "15m"
+    timeframe = "15m"
+    informative_timeframe = "1h"
 
     # Hyperoptable parameters
     stoploss = -0.1
