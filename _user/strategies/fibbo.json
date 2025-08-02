@@ -2,54 +2,54 @@
   "strategy_name": "Fibbo",
   "params": {
     "buy": {
-      "buy_additional_indicator": "DEMA, STOCHRSI",
-      "buy_fast_dema": "21",
-      "buy_fib_level": "0.236",
-      "buy_rsi": 138,
+      "buy_additional_indicator": "STOCHRSI, TTM",
+      "buy_fast_dema": "13",
+      "buy_fib_level": "0.786",
+      "buy_rsi": 135,
       "buy_slow_ema": "144",
-      "buy_stoch_osc": 24,
+      "buy_stoch_osc": 15,
       "buy_swing_period": 0,
-      "period": 13,
-      "smoothD": 5,
-      "smoothK": 4
+      "period": 21,
+      "smoothD": 3,
+      "smoothK": 7
     },
     "sell": {
       "sell_additional_indicator": "FIBBO, MACD",
-      "sell_fib_level": "0.382",
-      "sell_rsi": 236,
-      "sell_rsi_threshold": 0,
-      "sell_stoch_osc": 1
+      "sell_fib_level": "0.786",
+      "sell_rsi": 216,
+      "sell_rsi_threshold": 6,
+      "sell_stoch_osc": 2
     },
     "protection": {
-      "cooldown_lookback": 141,
+      "cooldown_lookback": 60,
       "lookback_period_candles": 2,
-      "low_profit_trade_limit": 40,
-      "max_drawdown_trade_limit": 32,
-      "stop_duration_candles": 4,
-      "trade_limit": 1,
-      "use_low_profit": false,
+      "low_profit_trade_limit": 0,
+      "max_drawdown_trade_limit": 11,
+      "stop_duration_candles": 10,
+      "trade_limit": 0,
+      "use_low_profit": true,
       "use_max_drawdown_protection": false,
       "use_stop_protection": true
     },
     "roi": {
-      "0": 0.227,
-      "67": 0.164,
-      "237": 0.059,
-      "570": 0
+      "0": 0.152,
+      "105": 0.089,
+      "215": 0.029,
+      "525": 0
     },
     "stoploss": {
-      "stoploss": -0.15
+      "stoploss": -0.258
     },
     "trailing": {
       "trailing_stop": true,
-      "trailing_stop_positive": 0.192,
-      "trailing_stop_positive_offset": 0.271,
+      "trailing_stop_positive": 0.113,
+      "trailing_stop_positive_offset": 0.127,
       "trailing_only_offset_is_reached": false
     },
     "max_open_trades": {
-      "max_open_trades": 1
+      "max_open_trades": 10
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-08-02 11:55:47.223580+00:00"
+  "export_time": "2025-08-02 16:43:11.003415+00:00"
 }
