@@ -296,40 +296,64 @@ if [[ "$1" != "hyperopt" ]]; then
     freqtrade trade --help
 
     echo "Starting freqtrade trade..."
-    #freqtrade trade --freqaimodel LightGBMRegressor
     nohup freqtrade trade --dry-run --fee=$FEE > freqtrade.log 2>&1 &
     echo $! > freqtrade_pid.txt
-    tail -f freqtrade.log | while read LOGLINE
-    do
+
+    # Open descriptor to log stream
+    exec 3< <(tail -f freqtrade.log)
+
+    inside_pairs_block=false
+    full_pairs_line=""
+
+    while read -r LOGLINE <&3; do
       echo "$LOGLINE"
-      if [[ "${LOGLINE}" == *"state='RUNNING'"* ]]; then
+
+      # Detect the start of pair whitelist
+      if [[ "$LOGLINE" == *"Whitelist with"* && "$LOGLINE" == *"pairs:"* ]]; then
+        inside_pairs_block=true
+        full_pairs_line="$LOGLINE"
+        # Check if closing bracket already present
+        if [[ "$LOGLINE" == *"]" ]]; then
+          inside_pairs_block=false
+        fi
+        continue
+      fi
+
+      # Collect remaining lines if pair list is split
+      if $inside_pairs_block; then
+        full_pairs_line+="$LOGLINE"
+        if [[ "$LOGLINE" == *"]" ]]; then
+          inside_pairs_block=false
+        fi
+      fi
+
+      # Stop if Freqtrade has entered RUNNING state
+      if [[ "$LOGLINE" == *"state='RUNNING'"* ]]; then
         echo "Stopping freqtrade trade..."
         PID=$(cat freqtrade_pid.txt)
         kill -SIGTERM $PID
         echo "freqtrade trade stopped."
         break
       fi
-    done   
+    done
+
+    # Extract the JSON from the full_pairs_line
+    pairs=$(echo "$full_pairs_line" | sed -n "s/.*pairs: \(\[.*\]\).*/\1/p" | tr -d '\n' | sed "s/'/\"/g")
+
+    # Validate and update config
+    if [[ -z "$pairs" ]]; then
+      echo "❌ No pairs found in the log. Last line was:"
+      echo "$full_pairs_line"
+    else
+      jq --argjson pairs "$pairs" '.exchange.pair_whitelist = $pairs' "$EXCHANGE_FILE" > config.tmp && mv config.tmp "$EXCHANGE_FILE"
+      echo "✅ Updated pair whitelist in $EXCHANGE_FILE"
+      gh variable set PAIRS --body "$pairs"
+    fi
+
+    echo -e "\n$hr\nDOWNLOAD PAIRS\n$hr"
+    freqtrade download-data --help
+    freqtrade download-data --timeframes $TIMEFRAMES --timerange="$(date -u -d "3 months ago" +%Y%m%d)-$(date -u +%Y%m%d)" --verbose
   fi
-
-  # Get the most recent whitelist line from the log
-  log_line=$(grep "Whitelist with" "freqtrade.log" | tail -1)
-
-  # Extract the pair list and convert to JSON array format
-  pairs=$(echo "$log_line" | grep -o "\[.*\]" | sed "s/'/\"/g")
-
-  # Validate
-  if [[ -z "$pairs" ]]; then
-    echo "❌ No pairs found in the log. Aborting."
-  else
-    # Update config.json using jq
-    jq --argjson pairs "$pairs" '.exchange.pair_whitelist = $pairs' "$EXCHANGE_FILE" > config.tmp && mv config.tmp "$EXCHANGE_FILE"
-    echo "✅ Updated pair whitelist in $EXCHANGE_FILE"
-  fi
-
-  echo -e "\n$hr\nDOWNLOAD PAIRS\n$hr"
-  freqtrade download-data --help
-  freqtrade download-data --timeframes $TIMEFRAMES --timerange="$(date -u -d "3 months ago" +%Y%m%d)-$(date -u +%Y%m%d)" --verbose
 
 else
 
@@ -345,8 +369,10 @@ else
 
   #echo -e "\n$hr\nSHOW EDGE\n$hr"
   #freqtrade edge --help
+  pairs=$(gh variable get PAIRS)
   #jq --slurpfile new_edge $EDGEFILE '.edge = $new_edge[0].edge' $CONFIG > config.json
   jq '.pairlists = [{"method": "StaticPairList"}]' $PAIRFILE > tmp.json && mv tmp.json $PAIRFILE
+  jq --argjson pairs "$pairs" '.exchange.pair_whitelist = $pairs' "$EXCHANGE_FILE" > config.tmp && mv config.tmp "$EXCHANGE_FILE"
 
   if [[ "$SCORE" == "100" ]]; then
     echo -e "\n$hr\nRUN BACKTEST\n$hr"
