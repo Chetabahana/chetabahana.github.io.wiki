@@ -2,48 +2,48 @@
   "strategy_name": "Fibbo",
   "params": {
     "buy": {
-      "buy_additional_indicator": "MACD",
-      "buy_fast_dema": "13",
-      "buy_fib_level": "0.786",
-      "buy_rsi": 33,
-      "buy_slow_ema": "34",
-      "buy_stoch_osc": 16,
-      "buy_swing_period": 84,
-      "period": 70,
-      "smoothD": 8,
-      "smoothK": 17
+      "buy_additional_indicator": "BB, STOCHRSI",
+      "buy_fast_dema": "21",
+      "buy_fib_level": "0.382",
+      "buy_rsi": 24,
+      "buy_slow_ema": "55",
+      "buy_stoch_osc": 50,
+      "buy_swing_period": 37,
+      "period": 68,
+      "smoothD": 7,
+      "smoothK": 5
     },
     "sell": {
-      "sell_additional_indicator": "MACD",
-      "sell_fib_level": "0.236",
-      "sell_rsi": 81,
-      "sell_rsi_threshold": 103,
-      "sell_stoch_osc": 0
+      "sell_additional_indicator": "FIBBO, TTM",
+      "sell_fib_level": "0.382",
+      "sell_rsi": 50,
+      "sell_rsi_threshold": 166,
+      "sell_stoch_osc": 1
     },
     "protection": {
-      "cooldown_lookback": 4,
-      "lookback_period_candles": 19,
-      "low_profit_trade_limit": 16,
-      "max_drawdown_trade_limit": 91,
-      "stop_duration_candles": 30,
-      "trade_limit": 8,
-      "use_low_profit": true,
+      "cooldown_lookback": 5,
+      "lookback_period_candles": 20,
+      "low_profit_trade_limit": 3,
+      "max_drawdown_trade_limit": 123,
+      "stop_duration_candles": 45,
+      "trade_limit": 98,
+      "use_low_profit": false,
       "use_max_drawdown_protection": false,
-      "use_stop_protection": false
+      "use_stop_protection": true
     },
     "roi": {
-      "0": 0.254,
-      "119": 0.128,
-      "285": 0.022,
-      "627": 0
+      "0": 0.357,
+      "86": 0.134,
+      "225": 0.027,
+      "467": 0
     },
     "stoploss": {
-      "stoploss": -0.332
+      "stoploss": -0.087
     },
     "trailing": {
       "trailing_stop": true,
-      "trailing_stop_positive": 0.01,
-      "trailing_stop_positive_offset": 0.11,
+      "trailing_stop_positive": 0.228,
+      "trailing_stop_positive_offset": 0.309,
       "trailing_only_offset_is_reached": true
     },
     "max_open_trades": {
@@ -51,5 +51,5 @@
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-09-17 09:55:12.248601+00:00"
+  "export_time": "2025-09-21 04:40:46.811936+00:00"
 }
