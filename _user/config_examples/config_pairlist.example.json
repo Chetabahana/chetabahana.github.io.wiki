@@ -4,8 +4,7 @@
             "method": "VolumePairList",
             "sort_key": "quoteVolume", 
             "refresh_period": 1800,
-            "number_assets": 50,
-            "description": "Moderate initial filter"
+            "number_assets": 50
         },
         {
             "method": "AgeFilter",
@@ -36,19 +35,17 @@
         },
         {
             "method": "PerformanceFilter",
-            "lookback_period": 1440,
+            "lookback_period": 4320,
             "sort_key": "profit",
-            "min_periods": 24,
-            "number_assets": 30,
-            "description": "Intermediate filter by 1 day performance"
+            "min_periods": 72,
+            "number_assets": 30
         },
         {
             "method": "PerformanceFilter", 
             "lookback_period": 10080,
             "sort_key": "profit", 
             "min_periods": 168,
-            "number_assets": 20,
-            "description": "Final selection based on weekly performance"
+            "number_assets": 20
         }
     ]
 }
