@@ -8,8 +8,9 @@
         "identifier": "unique-id",
         "feature_parameters": {
             "include_timeframes": [
-                "1m",
-                "15m"
+                "15m",
+                "1h",
+                "1d"
             ],
             "include_corr_pairlist": [
                 "BTC/IDR",

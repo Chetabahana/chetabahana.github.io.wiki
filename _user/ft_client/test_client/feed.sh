@@ -6,7 +6,7 @@
 #
 hr='----------------------------------------------------------------------------------'
 FEE=0.003322
-TIMEFRAMES='1m 15m'
+TIMEFRAMES='15m 1h'
 [[ -z "${SCORE+x}" ]] && SCORE=100
 STRATEGY=user_data/strategies/fibbo.json
 HYPEROPT_PARAM=user_data/strategies/hyperopt_params.json
@@ -18,17 +18,17 @@ EXCHANGE_FILE=user_data/config_examples/config_exchange.example.json
 HYPERPY=venv/lib/python3.11/site-packages/freqtrade/optimize/hyperopt_tools.py
 
 # Define the starting point of backtesting duration (in months)
-BACKTESTING_DURATION=7 # In days. Adjust as per your strategy
+BACKTESTING_DURATION=2  # In months. Adjust as per your strategy
 
 # Today's date in the required format (YYYYMMDD)
 TODAY=$(date -u +%Y%m%d)
 YESTERDAY=$(date -u -d "yesterday" +%Y%m%d)
 
 # 30 days ago in the required format
-EARLIEST_DATE=$(date -u -d "14 days ago" +%Y%m%d)
+EARLIEST_DATE=$(date -u -d "3 months ago" +%Y%m%d)
 
 # Backtesting start date in the required format (earliest_date + sliding window)
-BACKTESTING_START=$(date -u -d "$EARLIEST_DATE + $BACKTESTING_DURATION days" +%Y%m%d)
+BACKTESTING_START=$(date -u -d "$EARLIEST_DATE + $BACKTESTING_DURATION months" +%Y%m%d)
 
 # Time range for downloading data
 TD="$EARLIEST_DATE-$TODAY"
@@ -353,7 +353,7 @@ if [[ "$1" != "hyperopt" ]]; then
 
     echo -e "\n$hr\nDOWNLOAD PAIRS\n$hr"
     freqtrade download-data --help
-    freqtrade download-data --timeframes $TIMEFRAMES --timerange="$(date -u -d "10 days ago" +%Y%m%d)-$(date -u +%Y%m%d)" --verbose
+    freqtrade download-data --timeframes $TIMEFRAMES --timerange="$(date -u -d "3 months ago" +%Y%m%d)-$(date -u +%Y%m%d)" --verbose
   fi
 
 else
