@@ -3,53 +3,53 @@
   "params": {
     "buy": {
       "buy_additional_indicator": "FIBBO",
-      "buy_fast_dema": "21",
-      "buy_fib_level": "0.618",
+      "buy_fast_dema": "8",
+      "buy_fib_level": "0.236",
       "buy_rsi": 38,
       "buy_slow_ema": "89",
       "buy_stoch_osc": 34,
       "buy_swing_period": 4,
       "period": 7,
-      "smoothD": 4,
-      "smoothK": 27
+      "smoothD": 2,
+      "smoothK": 11
     },
     "sell": {
-      "sell_additional_indicator": "STOCHRSI",
-      "sell_fib_level": "0.382",
-      "sell_rsi": 2,
-      "sell_rsi_threshold": 3,
-      "sell_stoch_osc": 236
+      "sell_additional_indicator": "FIBBO, STOCHRSI",
+      "sell_fib_level": "0.618",
+      "sell_rsi": 0,
+      "sell_rsi_threshold": 6,
+      "sell_stoch_osc": 223
     },
     "protection": {
-      "cooldown_lookback": 5,
-      "lookback_period_candles": 2,
-      "low_profit_trade_limit": 78,
-      "max_drawdown_trade_limit": 112,
-      "stop_duration_candles": 20,
-      "trade_limit": 10,
+      "cooldown_lookback": 16,
+      "lookback_period_candles": 5,
+      "low_profit_trade_limit": 39,
+      "max_drawdown_trade_limit": 62,
+      "stop_duration_candles": 60,
+      "trade_limit": 11,
       "use_low_profit": false,
       "use_max_drawdown_protection": false,
       "use_stop_protection": true
     },
     "roi": {
-      "0": 0.064,
-      "7": 0.028,
-      "19": 0.011,
-      "41": 0
+      "0": 0.104,
+      "4": 0.033,
+      "16": 0.013,
+      "30": 0
     },
     "stoploss": {
       "stoploss": -0.284
     },
     "trailing": {
       "trailing_stop": true,
-      "trailing_stop_positive": 0.121,
-      "trailing_stop_positive_offset": 0.122,
-      "trailing_only_offset_is_reached": false
+      "trailing_stop_positive": 0.205,
+      "trailing_stop_positive_offset": 0.293,
+      "trailing_only_offset_is_reached": true
     },
     "max_open_trades": {
-      "max_open_trades": -1
+      "max_open_trades": 8
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-09-27 06:51:19.533490+00:00"
+  "export_time": "2025-09-27 13:06:41.762606+00:00"
 }
